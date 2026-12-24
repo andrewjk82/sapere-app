@@ -16946,6 +16946,195 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the curve \\(y=4x^2-2x^3\\).",
+          "parts": [
+            {
+              "id": "sgs2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the stationary points of the curve \\(y=4x^2-2x^3\\). Determine their nature.",
+              "hint": "Set the first derivative to zero and test with the second.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(y'=8x-6x^2=2x(4-3x)\\)"
+                },
+                {
+                  "explain": "Stationary at.",
+                  "work": "\\(x=0,\\ \\dfrac{4}{3}\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(y''=8-12x\\)"
+                },
+                {
+                  "explain": "Test.",
+                  "work": "\\(y''(0)>0,\\ y''\\left(\\dfrac{4}{3}\\right)<0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They swap the nature or use other points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Use the second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Minimum at \\((0,0)\\), maximum at \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\)",
+                "Maximum at \\((0,0)\\), minimum at \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\)",
+                "Minimum at \\((0,0)\\), maximum at \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\)",
+                "Minimum at \\((0,0)\\), maximum at \\((2,0)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q21b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(b) Show that there is an inflection point at \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\) on the curve.",
+              "hint": "Solve y'' = 0 and check the sign change.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(8-12x=0\\Rightarrow x=\\dfrac{2}{3}\\)"
+                },
+                {
+                  "explain": "Sign changes from positive to negative.",
+                  "work": "\\(\\text{inflection}\\)"
+                },
+                {
+                  "explain": "y value.",
+                  "work": "\\(4\\left(\\dfrac{4}{9}\\right)-2\\left(\\dfrac{8}{27}\\right)=\\dfrac{32}{27}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inflection",
+                  "note": "Second derivative changes sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "answer": "\\(y''=8-12x=0\\) at \\(x=\\dfrac{2}{3}\\), changes sign, and \\(y=\\dfrac{32}{27}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-adv-q21c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) For what interval is the curve \\(y=4x^2-2x^3\\) increasing?",
+              "hint": "Increasing where the derivative is positive.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(2x(4-3x)>0\\)"
+                },
+                {
+                  "explain": "Between the roots.",
+                  "work": "\\(0<x<\\dfrac{4}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Outside this the curve falls."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "increasing",
+                  "note": "\\(y'>0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0<x<\\dfrac{4}{3}\\)",
+                "\\(x<0\\)",
+                "\\(x>\\dfrac{4}{3}\\)",
+                "\\(0<x<2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q21d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(d) Hence, sketch the graph of the curve \\(y=4x^2-2x^3\\). Clearly label the stationary points, the point of inflection and any intercepts with the axes.",
+              "hint": "Plot the special points first.",
+              "steps": [
+                {
+                  "explain": "Intercepts.",
+                  "work": "\\(2x^2(2-x)=0\\Rightarrow x=0,\\ 2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 240\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"190.0\" x2=\"363.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"370.0,190.0 362.0,193.2 362.0,186.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"234.0\" x2=\"110.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,14.0 113.2,22.0 106.8,22.0\" fill=\"#1e293b\"/><text x=\"382.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"4.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"48.0,79.2 50.3,88.1 52.5,96.5 54.8,104.5 57.1,112.0 59.3,119.2 61.6,126.0 63.9,132.4 66.1,138.4 68.4,144.0 70.7,149.3 72.9,154.2 75.2,158.7 77.5,162.9 79.7,166.8 82.0,170.3 84.3,173.6 86.5,176.5 88.8,179.1 91.1,181.4 93.3,183.4 95.6,185.1 97.9,186.6 100.1,187.8 102.4,188.7 104.7,189.4 106.9,189.8 109.2,190.0 111.5,190.0 113.7,189.7 116.0,189.2 118.3,188.6 120.5,187.7 122.8,186.6 125.1,185.4 127.3,184.0 129.6,182.4 131.9,180.6 134.1,178.7 136.4,176.7 138.7,174.5 140.9,172.2 143.2,169.8 145.5,167.2 147.7,164.6 150.0,161.8 152.3,159.0 154.5,156.1 156.8,153.1 159.1,150.0 161.3,146.9 163.6,143.7 165.9,140.5 168.1,137.3 170.4,134.0 172.7,130.7 174.9,127.4 177.2,124.0 179.5,120.7 181.7,117.4 184.0,114.1 186.3,110.8 188.5,107.6 190.8,104.4 193.1,101.2 195.3,98.2 197.6,95.1 199.9,92.2 202.1,89.3 204.4,86.5 206.7,83.8 208.9,81.2 211.2,78.7 213.5,76.3 215.7,74.1 218.0,72.0 220.3,70.0 222.5,68.2 224.8,66.5 227.1,65.0 229.3,63.6 231.6,62.5 233.9,61.5 236.1,60.7 238.4,60.2 240.7,59.8 242.9,59.6 245.2,59.7 247.5,60.0 249.7,60.6 252.0,61.4 254.3,62.4 256.5,63.7 258.8,65.3 261.1,67.2 263.3,69.3 265.6,71.8 267.9,74.5 270.1,77.5 272.4,80.9 274.7,84.6 276.9,88.6 279.2,93.0 281.5,97.7 283.7,102.8 286.0,108.2 288.3,114.0 290.5,120.2 292.8,126.8 295.1,133.7 297.3,141.1 299.6,148.9 301.9,157.1 304.1,165.7 306.4,174.7 308.7,184.2 310.9,194.1 313.2,204.5 315.5,215.4 317.7,226.7 320.0,238.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"86.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text><circle cx=\"243.3\" cy=\"59.6\" r=\"4\" fill=\"#dc2626\"/><text x=\"251.3\" y=\"49.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4/3, 64/27)</text><circle cx=\"176.7\" cy=\"124.8\" r=\"4\" fill=\"#dc2626\"/><text x=\"130.7\" y=\"118.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2/3, 32/27)</text><circle cx=\"310.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"332.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Join the points (blue).",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 240\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"190.0\" x2=\"363.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"370.0,190.0 362.0,193.2 362.0,186.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"234.0\" x2=\"110.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,14.0 113.2,22.0 106.8,22.0\" fill=\"#1e293b\"/><text x=\"382.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"110.0\" y=\"4.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"48.0,79.2 50.3,88.1 52.5,96.5 54.8,104.5 57.1,112.0 59.3,119.2 61.6,126.0 63.9,132.4 66.1,138.4 68.4,144.0 70.7,149.3 72.9,154.2 75.2,158.7 77.5,162.9 79.7,166.8 82.0,170.3 84.3,173.6 86.5,176.5 88.8,179.1 91.1,181.4 93.3,183.4 95.6,185.1 97.9,186.6 100.1,187.8 102.4,188.7 104.7,189.4 106.9,189.8 109.2,190.0 111.5,190.0 113.7,189.7 116.0,189.2 118.3,188.6 120.5,187.7 122.8,186.6 125.1,185.4 127.3,184.0 129.6,182.4 131.9,180.6 134.1,178.7 136.4,176.7 138.7,174.5 140.9,172.2 143.2,169.8 145.5,167.2 147.7,164.6 150.0,161.8 152.3,159.0 154.5,156.1 156.8,153.1 159.1,150.0 161.3,146.9 163.6,143.7 165.9,140.5 168.1,137.3 170.4,134.0 172.7,130.7 174.9,127.4 177.2,124.0 179.5,120.7 181.7,117.4 184.0,114.1 186.3,110.8 188.5,107.6 190.8,104.4 193.1,101.2 195.3,98.2 197.6,95.1 199.9,92.2 202.1,89.3 204.4,86.5 206.7,83.8 208.9,81.2 211.2,78.7 213.5,76.3 215.7,74.1 218.0,72.0 220.3,70.0 222.5,68.2 224.8,66.5 227.1,65.0 229.3,63.6 231.6,62.5 233.9,61.5 236.1,60.7 238.4,60.2 240.7,59.8 242.9,59.6 245.2,59.7 247.5,60.0 249.7,60.6 252.0,61.4 254.3,62.4 256.5,63.7 258.8,65.3 261.1,67.2 263.3,69.3 265.6,71.8 267.9,74.5 270.1,77.5 272.4,80.9 274.7,84.6 276.9,88.6 279.2,93.0 281.5,97.7 283.7,102.8 286.0,108.2 288.3,114.0 290.5,120.2 292.8,126.8 295.1,133.7 297.3,141.1 299.6,148.9 301.9,157.1 304.1,165.7 306.4,174.7 308.7,184.2 310.9,194.1 313.2,204.5 315.5,215.4 317.7,226.7 320.0,238.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"86.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 0)</text><circle cx=\"243.3\" cy=\"59.6\" r=\"4\" fill=\"#dc2626\"/><text x=\"251.3\" y=\"49.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4/3, 64/27)</text><circle cx=\"176.7\" cy=\"124.8\" r=\"4\" fill=\"#dc2626\"/><text x=\"130.7\" y=\"118.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2/3, 32/27)</text><circle cx=\"310.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"332.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use parts (a) and (b)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "21d",
+                "origin": "teacher"
+              },
+              "answer": "Minimum \\((0,0)\\), inflection \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\), maximum \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\), \\(x\\)-intercepts 0 and 2.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -40526,6 +40715,125 @@
             "Greatest 56 at \\(x=4\\); least 20 at \\(x=1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q29",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A closed cylindrical tank has a circular base of radius \\(r\\) metres and a height of \\(h\\) metres. It can hold \\(160\\pi\\) m\\(^3\\) of wheat. The material for the flat circular top and bottom costs \\(\\$10\\) per square metre and the material for the curved surface costs \\(\\$8\\) per square metre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 215\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"100\" cy=\"40\" rx=\"55\" ry=\"16\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 40 V190 A55 16 0 0 0 155 190 V40 A55 16 0 0 1 45 40 Z\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 190 A55 16 0 0 1 155 190\" fill=\"none\" stroke=\"#64748b\" stroke-dasharray=\"4 3\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"155.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"127.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"170.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,40.0 165.8,47.0 160.2,47.0\" fill=\"#1e293b\"/><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"184.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,190.0 160.2,183.0 165.8,183.0\" fill=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "sgs2021-adv-q29a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that the height of the tank is \\(h=\\dfrac{160}{r^2}\\).",
+              "hint": "Use the volume of a cylinder.",
+              "steps": [
+                {
+                  "explain": "Volume.",
+                  "work": "\\(\\pi r^2h=160\\pi\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 215\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"100\" cy=\"40\" rx=\"55\" ry=\"16\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 40 V190 A55 16 0 0 0 155 190 V40 A55 16 0 0 1 45 40 Z\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 190 A55 16 0 0 1 155 190\" fill=\"none\" stroke=\"#64748b\" stroke-dasharray=\"4 3\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"155.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"127.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"170.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,40.0 165.8,47.0 160.2,47.0\" fill=\"#1e293b\"/><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"184.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,190.0 160.2,183.0 165.8,183.0\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Make h the subject.",
+                  "work": "\\(h=\\dfrac{160}{r^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Volume formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\pi r^2h=160\\pi\\) so \\(h=\\dfrac{160}{r^2}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-adv-q29b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find the dimensions of the tank that minimise the cost of construction.",
+              "hint": "Write the cost with r only, then differentiate.",
+              "steps": [
+                {
+                  "explain": "Cost of top and bottom (yellow).",
+                  "work": "\\(2\\times\\pi r^2\\times10=20\\pi r^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 215\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"100\" cy=\"40\" rx=\"55\" ry=\"16\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 40 V190 A55 16 0 0 0 155 190 V40 A55 16 0 0 1 45 40 Z\" fill=\"#e0e7ff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M45 190 A55 16 0 0 1 155 190\" fill=\"none\" stroke=\"#64748b\" stroke-dasharray=\"4 3\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"155.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"127.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"170.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,40.0 165.8,47.0 160.2,47.0\" fill=\"#1e293b\"/><line x1=\"163.0\" y1=\"115.0\" x2=\"163.0\" y2=\"184.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"163.0,190.0 160.2,183.0 165.8,183.0\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Cost of the side.",
+                  "work": "\\(8\\times2\\pi rh=\\dfrac{2560\\pi}{r}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(C'=40\\pi r-\\dfrac{2560\\pi}{r^2}\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(r^3=64\\Rightarrow r=4\\)"
+                },
+                {
+                  "explain": "Check the second derivative.",
+                  "work": "\\(C''=40\\pi+\\dfrac{5120\\pi}{r^3}>0\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(h=10\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Their cost is larger than the minimum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimise",
+                  "note": "Derivative zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(r=4\\) m, \\(h=10\\) m",
+                "\\(r=10\\) m, \\(h=1.6\\) m",
+                "\\(r=8\\) m, \\(h=2.5\\) m",
+                "\\(r=5\\) m, \\(h=6.4\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },

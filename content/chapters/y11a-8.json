@@ -11413,6 +11413,53 @@
             "number": "32",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the following equation for \\(x\\) in terms of \\(a\\): \\(3\\log_ax+4=5\\log_ax\\)",
+          "hint": "Treat the logarithm as one unknown.",
+          "steps": [
+            {
+              "explain": "Collect the logs.",
+              "work": "\\(4=2\\log_ax\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\log_ax=2\\)"
+            },
+            {
+              "explain": "Index form.",
+              "work": "\\(x=a^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They confuse the log with a product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "Index form at the end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=a^2\\)",
+            "\\(x=2a\\)",
+            "\\(x=a^{\\frac{1}{2}}\\)",
+            "\\(x=a^4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

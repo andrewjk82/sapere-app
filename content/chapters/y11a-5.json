@@ -9073,6 +9073,113 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\dfrac{2}{x}\\) is translated upwards by 1 unit followed by a reflection in the \\(x\\)-axis.",
+          "parts": [
+            {
+              "id": "sgs2021-adv-q15a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) State the equation of the new graph.",
+              "hint": "Apply the changes in the order given.",
+              "steps": [
+                {
+                  "explain": "Up 1.",
+                  "work": "\\(y=\\dfrac{2}{x}+1\\)"
+                },
+                {
+                  "explain": "Reflect in the x-axis: change the sign of y.",
+                  "work": "\\(y=-\\dfrac{2}{x}-1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They do the steps in the other order or shift sideways."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "State the equation",
+                  "note": "Order matters."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=-\\dfrac{2}{x}-1\\)",
+                "\\(y=-\\dfrac{2}{x}+1\\)",
+                "\\(y=\\dfrac{2}{x}-1\\)",
+                "\\(y=-\\dfrac{2}{x-1}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q15b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Sketch the new graph. Clearly indicate any intercepts with the axes and any asymptotes.",
+              "hint": "Find the asymptotes and the intercept.",
+              "steps": [
+                {
+                  "explain": "Asymptotes.",
+                  "work": "\\(x=0,\\ y=-1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.0\" y1=\"120.0\" x2=\"319.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"326.0,120.0 318.0,123.2 318.0,116.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"228.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"20.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"50.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><polyline points=\"194.0,225.0 195.6,220.4 197.2,216.3 198.7,212.7 200.3,209.4 201.9,206.5 203.4,203.8 205.0,201.4 206.6,199.2 208.2,197.2 209.8,195.3 211.3,193.6 212.9,192.0 214.5,190.5 216.1,189.1 217.6,187.8 219.2,186.6 220.8,185.5 222.3,184.4 223.9,183.4 225.5,182.4 227.1,181.5 228.7,180.7 230.2,179.9 231.8,179.1 233.4,178.4 234.9,177.7 236.5,177.1 238.1,176.4 239.7,175.8 241.2,175.3 242.8,174.7 244.4,174.2 246.0,173.7 247.6,173.2 249.1,172.7 250.7,172.3 252.3,171.9 253.8,171.5 255.4,171.1 257.0,170.7 258.6,170.3 260.1,170.0 261.7,169.6 263.3,169.3 264.9,169.0 266.4,168.7 268.0,168.4 269.6,168.1 271.2,167.8 272.8,167.5 274.3,167.3 275.9,167.0 277.5,166.7 279.1,166.5 280.6,166.3 282.2,166.0 283.8,165.8 285.4,165.6 286.9,165.4 288.5,165.2 290.1,165.0 291.7,164.8 293.2,164.6 294.8,164.4 296.4,164.2 297.9,164.1 299.5,163.9 301.1,163.7 302.7,163.6 304.2,163.4 305.8,163.3 307.4,163.1 309.0,163.0 310.6,162.8 312.1,162.7 313.7,162.5 315.3,162.4 316.9,162.3 318.4,162.1 320.0,162.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"20.0,138.0 21.7,137.9 23.4,137.7 25.1,137.6 26.8,137.4 28.5,137.3 30.2,137.1 31.9,137.0 33.7,136.8 35.4,136.6 37.1,136.5 38.8,136.3 40.5,136.1 42.2,135.9 43.9,135.7 45.6,135.5 47.3,135.3 49.0,135.1 50.7,134.9 52.4,134.7 54.1,134.5 55.8,134.2 57.5,134.0 59.2,133.7 60.9,133.5 62.7,133.2 64.4,133.0 66.1,132.7 67.8,132.4 69.5,132.1 71.2,131.8 72.9,131.5 74.6,131.1 76.3,130.8 78.0,130.4 79.7,130.1 81.4,129.7 83.1,129.3 84.8,128.9 86.5,128.4 88.2,128.0 90.0,127.5 91.7,127.0 93.4,126.5 95.1,126.0 96.8,125.4 98.5,124.8 100.2,124.2 101.9,123.6 103.6,122.9 105.3,122.2 107.0,121.4 108.7,120.6 110.4,119.8 112.1,118.9 113.8,117.9 115.5,116.9 117.3,115.9 119.0,114.7 120.7,113.5 122.4,112.2 124.1,110.8 125.8,109.3 127.5,107.7 129.2,105.9 130.9,104.0 132.6,101.9 134.3,99.6 136.0,97.0 137.7,94.2 139.4,91.1 141.1,87.6 142.8,83.7 144.6,79.3 146.3,74.2 148.0,68.3 149.7,61.4 151.4,53.3 153.1,43.6 154.8,31.6 156.5,16.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"120.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"110.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, 0)</text><text x=\"197.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 0</text></svg>"
+                  }
+                },
+                {
+                  "explain": "x-intercept.",
+                  "work": "\\(-\\dfrac{2}{x}=1\\Rightarrow x=-2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.0\" y1=\"120.0\" x2=\"319.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"326.0,120.0 318.0,123.2 318.0,116.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"228.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"20.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"50.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><polyline points=\"194.0,225.0 195.6,220.4 197.2,216.3 198.7,212.7 200.3,209.4 201.9,206.5 203.4,203.8 205.0,201.4 206.6,199.2 208.2,197.2 209.8,195.3 211.3,193.6 212.9,192.0 214.5,190.5 216.1,189.1 217.6,187.8 219.2,186.6 220.8,185.5 222.3,184.4 223.9,183.4 225.5,182.4 227.1,181.5 228.7,180.7 230.2,179.9 231.8,179.1 233.4,178.4 234.9,177.7 236.5,177.1 238.1,176.4 239.7,175.8 241.2,175.3 242.8,174.7 244.4,174.2 246.0,173.7 247.6,173.2 249.1,172.7 250.7,172.3 252.3,171.9 253.8,171.5 255.4,171.1 257.0,170.7 258.6,170.3 260.1,170.0 261.7,169.6 263.3,169.3 264.9,169.0 266.4,168.7 268.0,168.4 269.6,168.1 271.2,167.8 272.8,167.5 274.3,167.3 275.9,167.0 277.5,166.7 279.1,166.5 280.6,166.3 282.2,166.0 283.8,165.8 285.4,165.6 286.9,165.4 288.5,165.2 290.1,165.0 291.7,164.8 293.2,164.6 294.8,164.4 296.4,164.2 297.9,164.1 299.5,163.9 301.1,163.7 302.7,163.6 304.2,163.4 305.8,163.3 307.4,163.1 309.0,163.0 310.6,162.8 312.1,162.7 313.7,162.5 315.3,162.4 316.9,162.3 318.4,162.1 320.0,162.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"20.0,138.0 21.7,137.9 23.4,137.7 25.1,137.6 26.8,137.4 28.5,137.3 30.2,137.1 31.9,137.0 33.7,136.8 35.4,136.6 37.1,136.5 38.8,136.3 40.5,136.1 42.2,135.9 43.9,135.7 45.6,135.5 47.3,135.3 49.0,135.1 50.7,134.9 52.4,134.7 54.1,134.5 55.8,134.2 57.5,134.0 59.2,133.7 60.9,133.5 62.7,133.2 64.4,133.0 66.1,132.7 67.8,132.4 69.5,132.1 71.2,131.8 72.9,131.5 74.6,131.1 76.3,130.8 78.0,130.4 79.7,130.1 81.4,129.7 83.1,129.3 84.8,128.9 86.5,128.4 88.2,128.0 90.0,127.5 91.7,127.0 93.4,126.5 95.1,126.0 96.8,125.4 98.5,124.8 100.2,124.2 101.9,123.6 103.6,122.9 105.3,122.2 107.0,121.4 108.7,120.6 110.4,119.8 112.1,118.9 113.8,117.9 115.5,116.9 117.3,115.9 119.0,114.7 120.7,113.5 122.4,112.2 124.1,110.8 125.8,109.3 127.5,107.7 129.2,105.9 130.9,104.0 132.6,101.9 134.3,99.6 136.0,97.0 137.7,94.2 139.4,91.1 141.1,87.6 142.8,83.7 144.6,79.3 146.3,74.2 148.0,68.3 149.7,61.4 151.4,53.3 153.1,43.6 154.8,31.6 156.5,16.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"120.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"110.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, 0)</text><text x=\"197.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 0</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw the two branches (blue).",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"14.0\" y1=\"120.0\" x2=\"319.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"326.0,120.0 318.0,123.2 318.0,116.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"228.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"20.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"50.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><polyline points=\"194.0,225.0 195.6,220.4 197.2,216.3 198.7,212.7 200.3,209.4 201.9,206.5 203.4,203.8 205.0,201.4 206.6,199.2 208.2,197.2 209.8,195.3 211.3,193.6 212.9,192.0 214.5,190.5 216.1,189.1 217.6,187.8 219.2,186.6 220.8,185.5 222.3,184.4 223.9,183.4 225.5,182.4 227.1,181.5 228.7,180.7 230.2,179.9 231.8,179.1 233.4,178.4 234.9,177.7 236.5,177.1 238.1,176.4 239.7,175.8 241.2,175.3 242.8,174.7 244.4,174.2 246.0,173.7 247.6,173.2 249.1,172.7 250.7,172.3 252.3,171.9 253.8,171.5 255.4,171.1 257.0,170.7 258.6,170.3 260.1,170.0 261.7,169.6 263.3,169.3 264.9,169.0 266.4,168.7 268.0,168.4 269.6,168.1 271.2,167.8 272.8,167.5 274.3,167.3 275.9,167.0 277.5,166.7 279.1,166.5 280.6,166.3 282.2,166.0 283.8,165.8 285.4,165.6 286.9,165.4 288.5,165.2 290.1,165.0 291.7,164.8 293.2,164.6 294.8,164.4 296.4,164.2 297.9,164.1 299.5,163.9 301.1,163.7 302.7,163.6 304.2,163.4 305.8,163.3 307.4,163.1 309.0,163.0 310.6,162.8 312.1,162.7 313.7,162.5 315.3,162.4 316.9,162.3 318.4,162.1 320.0,162.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"20.0,138.0 21.7,137.9 23.4,137.7 25.1,137.6 26.8,137.4 28.5,137.3 30.2,137.1 31.9,137.0 33.7,136.8 35.4,136.6 37.1,136.5 38.8,136.3 40.5,136.1 42.2,135.9 43.9,135.7 45.6,135.5 47.3,135.3 49.0,135.1 50.7,134.9 52.4,134.7 54.1,134.5 55.8,134.2 57.5,134.0 59.2,133.7 60.9,133.5 62.7,133.2 64.4,133.0 66.1,132.7 67.8,132.4 69.5,132.1 71.2,131.8 72.9,131.5 74.6,131.1 76.3,130.8 78.0,130.4 79.7,130.1 81.4,129.7 83.1,129.3 84.8,128.9 86.5,128.4 88.2,128.0 90.0,127.5 91.7,127.0 93.4,126.5 95.1,126.0 96.8,125.4 98.5,124.8 100.2,124.2 101.9,123.6 103.6,122.9 105.3,122.2 107.0,121.4 108.7,120.6 110.4,119.8 112.1,118.9 113.8,117.9 115.5,116.9 117.3,115.9 119.0,114.7 120.7,113.5 122.4,112.2 124.1,110.8 125.8,109.3 127.5,107.7 129.2,105.9 130.9,104.0 132.6,101.9 134.3,99.6 136.0,97.0 137.7,94.2 139.4,91.1 141.1,87.6 142.8,83.7 144.6,79.3 146.3,74.2 148.0,68.3 149.7,61.4 151.4,53.3 153.1,43.6 154.8,31.6 156.5,16.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"120.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"110.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, 0)</text><text x=\"197.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 0</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "asymptotes",
+                  "note": "Lines the curve approaches."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "answer": "Hyperbola with asymptotes \\(x=0\\) and \\(y=-1\\), crossing the \\(x\\)-axis at \\((-2,0)\\); no \\(y\\)-intercept.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
         }
       ]
     },

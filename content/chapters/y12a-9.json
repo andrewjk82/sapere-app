@@ -10171,6 +10171,154 @@
             "\\(a=0.1\\) and \\(b=0.1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The table above shows the probability distribution of a spinner for a board game. Let \\(X\\) be the outcome of the spinner.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 72\" width=\"100%\" height=\"auto\" style=\"max-width:292px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"86\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"186\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"236\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"86\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/10</text><rect x=\"136\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><rect x=\"186\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/10</text><rect x=\"236\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/10</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "sgs2021-adv-q20a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(P(X\\le3)\\).",
+              "hint": "Add the probabilities up to 3.",
+              "steps": [
+                {
+                  "explain": "Add the highlighted cells.",
+                  "work": "\\(\\dfrac{3+4+2}{10}=\\dfrac{9}{10}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 72\" width=\"100%\" height=\"auto\" style=\"max-width:292px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"86\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"186\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"236\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"6\" y=\"36\" width=\"80\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"86\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/10</text><rect x=\"136\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><rect x=\"186\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/10</text><rect x=\"236\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/10</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They leave out 3 or use the wrong end."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Includes 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{9}{10}\\)",
+                "\\(\\dfrac{7}{10}\\)",
+                "\\(\\dfrac{1}{10}\\)",
+                "\\(\\dfrac{2}{10}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q20b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the expected value \\(E(X)\\).",
+              "hint": "Multiply each value by its probability.",
+              "steps": [
+                {
+                  "explain": "Sum of x times P.",
+                  "work": "\\(0.3+0.8+0.6+0.4\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(E(X)=2.1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2.5 is the plain average of the values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "\\(\\sum xP(x)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "2.1",
+                "2.5",
+                "0.25",
+                "5.3"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q20c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the variance \\(\\operatorname{Var}(X)\\).",
+              "hint": "Find the mean of the squares, then take away the square of the mean.",
+              "steps": [
+                {
+                  "explain": "Mean of squares.",
+                  "work": "\\(E(X^2)=0.3+1.6+1.8+1.6=5.3\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(5.3-2.1^2=0.89\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget to subtract or take the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "variance",
+                  "note": "\\(E(X^2)-\\mu^2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.89",
+                "5.3",
+                "0.94",
+                "3.2"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },

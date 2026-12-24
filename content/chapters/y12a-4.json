@@ -20163,6 +20163,63 @@
             "\\(\\dfrac{9\\ln4}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q19b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For the diagram above, find the exact area bounded by the curve, \\(y=4x-e^x\\) and the \\(x\\)-axis between \\(x=1\\) and \\(x=2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"115.0,100.0 115.0,71.8 116.8,70.9 118.7,70.1 120.5,69.3 122.3,68.6 124.2,68.0 126.0,67.4 127.8,67.0 129.7,66.6 131.5,66.3 133.3,66.1 135.2,66.0 137.0,66.0 138.8,66.1 140.7,66.3 142.5,66.6 144.3,67.0 146.2,67.5 148.0,68.2 149.8,68.9 151.7,69.8 153.5,70.8 155.3,72.0 157.2,73.3 159.0,74.7 160.8,76.3 162.7,78.0 164.5,79.9 166.3,81.9 168.2,84.2 170.0,86.6 170.0,100.0\" fill=\"#c7c7c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"22.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"16.0,100.0 24.0,96.8 24.0,103.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"229.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"236.0,100.0 228.0,103.2 228.0,96.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"60.0\" y2=\"22.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,16.4 63.2,24.4 56.8,24.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"60.0\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,170.4 56.8,162.4 63.2,162.4\" fill=\"#1e293b\"/><polyline points=\"43.5,142.7 45.0,140.7 46.5,138.8 48.0,136.8 49.5,134.9 51.1,133.0 52.6,131.1 54.1,129.2 55.6,127.3 57.1,125.5 58.6,123.7 60.1,121.8 61.6,120.0 63.2,118.2 64.7,116.5 66.2,114.7 67.7,113.0 69.2,111.3 70.7,109.6 72.2,107.9 73.8,106.2 75.3,104.6 76.8,103.0 78.3,101.4 79.8,99.9 81.3,98.3 82.8,96.8 84.3,95.3 85.8,93.8 87.4,92.4 88.9,91.0 90.4,89.6 91.9,88.3 93.4,86.9 94.9,85.6 96.4,84.4 97.9,83.1 99.5,81.9 101.0,80.8 102.5,79.7 104.0,78.6 105.5,77.5 107.0,76.5 108.5,75.5 110.0,74.6 111.6,73.7 113.1,72.8 114.6,72.0 116.1,71.3 117.6,70.5 119.1,69.9 120.6,69.2 122.1,68.7 123.7,68.1 125.2,67.7 126.7,67.3 128.2,66.9 129.7,66.6 131.2,66.4 132.7,66.2 134.2,66.1 135.8,66.0 137.3,66.0 138.8,66.1 140.3,66.3 141.8,66.5 143.3,66.8 144.8,67.1 146.4,67.6 147.9,68.1 149.4,68.7 150.9,69.4 152.4,70.2 153.9,71.1 155.4,72.0 156.9,73.1 158.4,74.2 160.0,75.5 161.5,76.9 163.0,78.3 164.5,79.9 166.0,81.6 167.5,83.4 169.0,85.3 170.6,87.3 172.1,89.5 173.6,91.8 175.1,94.2 176.6,96.7 178.1,99.4 179.6,102.2 181.1,105.2 182.7,108.4 184.2,111.6 185.7,115.1 187.2,118.7 188.7,122.5 190.2,126.4 191.7,130.5 193.2,134.8 194.8,139.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"136.8\" x2=\"47.4\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"43.5,142.7 45.9,134.4 50.9,138.3\" fill=\"#1e293b\"/><line x1=\"190.2\" y1=\"126.4\" x2=\"192.6\" y2=\"133.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"194.8,139.3 189.1,132.9 195.1,130.7\" fill=\"#1e293b\"/><text x=\"115.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"164.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"244.2\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"18.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"203.0\" y=\"58.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 4x − eˣ</text></svg>"
+          },
+          "hint": "The curve is above the axis on this interval.",
+          "steps": [
+            {
+              "explain": "Set up the integral (yellow).",
+              "work": "\\(\\int_1^2(4x-e^x)\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"115.0,100.0 115.0,71.8 116.8,70.9 118.7,70.1 120.5,69.3 122.3,68.6 124.2,68.0 126.0,67.4 127.8,67.0 129.7,66.6 131.5,66.3 133.3,66.1 135.2,66.0 137.0,66.0 138.8,66.1 140.7,66.3 142.5,66.6 144.3,67.0 146.2,67.5 148.0,68.2 149.8,68.9 151.7,69.8 153.5,70.8 155.3,72.0 157.2,73.3 159.0,74.7 160.8,76.3 162.7,78.0 164.5,79.9 166.3,81.9 168.2,84.2 170.0,86.6 170.0,100.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"22.4\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"16.0,100.0 24.0,96.8 24.0,103.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"229.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"236.0,100.0 228.0,103.2 228.0,96.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"60.0\" y2=\"22.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,16.4 63.2,24.4 56.8,24.4\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"60.0\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,170.4 56.8,162.4 63.2,162.4\" fill=\"#1e293b\"/><polyline points=\"43.5,142.7 45.0,140.7 46.5,138.8 48.0,136.8 49.5,134.9 51.1,133.0 52.6,131.1 54.1,129.2 55.6,127.3 57.1,125.5 58.6,123.7 60.1,121.8 61.6,120.0 63.2,118.2 64.7,116.5 66.2,114.7 67.7,113.0 69.2,111.3 70.7,109.6 72.2,107.9 73.8,106.2 75.3,104.6 76.8,103.0 78.3,101.4 79.8,99.9 81.3,98.3 82.8,96.8 84.3,95.3 85.8,93.8 87.4,92.4 88.9,91.0 90.4,89.6 91.9,88.3 93.4,86.9 94.9,85.6 96.4,84.4 97.9,83.1 99.5,81.9 101.0,80.8 102.5,79.7 104.0,78.6 105.5,77.5 107.0,76.5 108.5,75.5 110.0,74.6 111.6,73.7 113.1,72.8 114.6,72.0 116.1,71.3 117.6,70.5 119.1,69.9 120.6,69.2 122.1,68.7 123.7,68.1 125.2,67.7 126.7,67.3 128.2,66.9 129.7,66.6 131.2,66.4 132.7,66.2 134.2,66.1 135.8,66.0 137.3,66.0 138.8,66.1 140.3,66.3 141.8,66.5 143.3,66.8 144.8,67.1 146.4,67.6 147.9,68.1 149.4,68.7 150.9,69.4 152.4,70.2 153.9,71.1 155.4,72.0 156.9,73.1 158.4,74.2 160.0,75.5 161.5,76.9 163.0,78.3 164.5,79.9 166.0,81.6 167.5,83.4 169.0,85.3 170.6,87.3 172.1,89.5 173.6,91.8 175.1,94.2 176.6,96.7 178.1,99.4 179.6,102.2 181.1,105.2 182.7,108.4 184.2,111.6 185.7,115.1 187.2,118.7 188.7,122.5 190.2,126.4 191.7,130.5 193.2,134.8 194.8,139.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"48.0\" y1=\"136.8\" x2=\"47.4\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"43.5,142.7 45.9,134.4 50.9,138.3\" fill=\"#1e293b\"/><line x1=\"190.2\" y1=\"126.4\" x2=\"192.6\" y2=\"133.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"194.8,139.3 189.1,132.9 195.1,130.7\" fill=\"#1e293b\"/><text x=\"115.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"164.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"244.2\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"18.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"203.0\" y=\"58.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 4x − eˣ</text></svg>"
+              }
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[2x^2-e^x\\right]_1^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\((8-e^2)-(2-e)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(6+e-e^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They have sign errors at the lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact area",
+              "note": "Keep e."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "19b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(6+e-e^2\\)",
+            "\\(6-e+e^2\\)",
+            "\\(8-e^2\\)",
+            "\\(6-e-e^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

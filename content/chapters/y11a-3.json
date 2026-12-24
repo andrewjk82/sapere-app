@@ -18919,6 +18919,49 @@
             "[−1, 1]"
           ],
           "answer": 1
+        },
+        {
+          "id": "sgs2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain of the function \\(f(x)=\\dfrac{1}{\\sqrt{x^2-9}}\\)?",
+          "hint": "The inside of the root must be positive.",
+          "steps": [
+            {
+              "explain": "The root is in the denominator, so it must be strictly positive.",
+              "work": "\\(x^2-9>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x<-3\\ \\text{or}\\ x>3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They include the ends or miss one side."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Strictly positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\infty,-3)\\cup(3,\\infty)\\)",
+            "\\((-\\infty,-3)\\)",
+            "\\([-\\infty,-3]\\cup[3,\\infty]\\)",
+            "\\((3,-3)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -33424,6 +33467,53 @@
           },
           "answer": "Graphs \\(y=e^x\\) and \\(y=3-2x\\) cross once, so there is one root.",
           "manual": true
+        },
+        {
+          "id": "sgs2021-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A function is defined by the rule \\(f(x)=\\begin{cases}1&\\text{for }x<1\\cr x+2&\\text{for }x\\ge1\\end{cases}\\). Which statement is incorrect?",
+          "hint": "Find which values the function can actually take.",
+          "steps": [
+            {
+              "explain": "Left piece: the value is always 1.",
+              "work": "\\(f(-2)=1\\)"
+            },
+            {
+              "explain": "Right piece starts at 3.",
+              "work": "\\(f(1)=3\\)"
+            },
+            {
+              "explain": "So the values are 1, or at least 3. Values between are missed.",
+              "work": "\\(\\text{range}=\\{1\\}\\cup[3,\\infty)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other statements are all true."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "incorrect",
+              "note": "Check the gap."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "The value of \\(f(-2)\\) is 1.",
+            "The graph is not continuous at \\(x=1\\).",
+            "The domain is all real values for \\(x\\).",
+            "The range is \\(f(x)\\ge1\\)."
+          ],
+          "answer": 3
         }
       ]
     },

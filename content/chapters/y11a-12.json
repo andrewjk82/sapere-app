@@ -13556,6 +13556,198 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Tom invented a dice game to play on his own. He throws a pair of six-sided dice repeatedly until the difference between the dice is 2 or 3. If the difference is 2, Tom wins and the game ends. If the difference is 3, Tom loses and the game ends. If the difference is any other number, he continues to throw until the difference is a 2 or 3.",
+          "parts": [
+            {
+              "id": "sgs2021-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the probability that Tom wins on his first throw of the dice is \\(\\dfrac{2}{9}\\).",
+              "hint": "List the pairs with difference 2.",
+              "steps": [
+                {
+                  "explain": "Pairs.",
+                  "work": "\\((1,3),(2,4),(3,5),(4,6)\\ \\text{and reversed}\\)"
+                },
+                {
+                  "explain": "Count.",
+                  "work": "\\(8\\)"
+                },
+                {
+                  "explain": "Probability.",
+                  "work": "\\(\\dfrac{8}{36}=\\dfrac{2}{9}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Count outcomes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "Eight of the 36 outcomes have difference 2, so \\(\\dfrac{8}{36}=\\dfrac{2}{9}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-adv-q31b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Calculate the probability that the game continues to a second throw.",
+              "hint": "Take away winning and losing.",
+              "steps": [
+                {
+                  "explain": "Lose (difference 3): 6 outcomes.",
+                  "work": "\\(\\dfrac{6}{36}\\)"
+                },
+                {
+                  "explain": "Continue.",
+                  "work": "\\(1-\\dfrac{14}{36}=\\dfrac{11}{18}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They give the chance of stopping or forget one case."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "continues",
+                  "note": "Neither 2 nor 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{11}{18}\\)",
+                "\\(\\dfrac{7}{18}\\)",
+                "\\(\\dfrac{7}{9}\\)",
+                "\\(\\dfrac{5}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q31c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) What is the probability that Tom wins in one of the first three throws? Leave your answer in unsimplified form.",
+              "hint": "Add the three separate ways of winning.",
+              "steps": [
+                {
+                  "explain": "Win on the first throw.",
+                  "work": "\\(\\dfrac{2}{9}\\)"
+                },
+                {
+                  "explain": "Continue once, then win.",
+                  "work": "\\(\\dfrac{11}{18}\\times\\dfrac{2}{9}\\)"
+                },
+                {
+                  "explain": "Continue twice, then win.",
+                  "work": "\\(\\left(\\dfrac{11}{18}\\right)^2\\times\\dfrac{2}{9}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{643}{1458}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They ignore that losing ends the game."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first three",
+                  "note": "Three disjoint cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{9}+\\dfrac{11}{18}\\times\\dfrac{2}{9}+\\left(\\dfrac{11}{18}\\right)^2\\times\\dfrac{2}{9}\\)",
+                "\\(3\\times\\dfrac{2}{9}\\)",
+                "\\(\\left(\\dfrac{11}{18}\\right)^2\\times\\dfrac{2}{9}\\)",
+                "\\(1-\\left(\\dfrac{7}{9}\\right)^3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-adv-q31d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(d) Calculate the probability that Tom wins the game.",
+              "hint": "The wins form an infinite geometric series.",
+              "steps": [
+                {
+                  "explain": "First term and ratio.",
+                  "work": "\\(a=\\dfrac{2}{9},\\ r=\\dfrac{11}{18}\\)"
+                },
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(\\dfrac{2}{9}\\div\\dfrac{7}{18}=\\dfrac{4}{7}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3 sevenths is the chance of losing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "wins the game",
+                  "note": "Any number of throws."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "31d",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{7}\\)",
+                "\\(\\dfrac{2}{9}\\)",
+                "\\(\\dfrac{3}{7}\\)",
+                "\\(\\dfrac{11}{18}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },

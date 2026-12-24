@@ -9689,6 +9689,104 @@
             "number": "19",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-adv-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "What is the nature and coordinates of the stationary point of the curve \\(y=\\dfrac{\\ln x}{x^3}\\)?",
+          "hint": "Differentiate with the quotient rule and set it to zero.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=\\dfrac{1-3\\ln x}{x^4}\\)"
+            },
+            {
+              "explain": "Set to zero.",
+              "work": "\\(\\ln x=\\dfrac{1}{3}\\Rightarrow x=e^{\\frac{1}{3}}\\)"
+            },
+            {
+              "explain": "Find y.",
+              "work": "\\(y=\\dfrac{1}{3e}\\)"
+            },
+            {
+              "explain": "The derivative goes from positive to negative.",
+              "work": "\\(\\text{maximum}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They swap the coordinates or the nature."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nature",
+              "note": "Sign of the derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "A minimum turning point at \\(\\left(e^{\\frac{1}{3}},\\dfrac{1}{3e}\\right)\\).",
+            "A maximum turning point at \\(\\left(\\dfrac{1}{3e},e^{\\frac{1}{3}}\\right)\\).",
+            "A minimum turning point at \\(\\left(\\dfrac{1}{3e},e^{\\frac{1}{3}}\\right)\\).",
+            "A maximum turning point at \\(\\left(e^{\\frac{1}{3}},\\dfrac{1}{3e}\\right)\\)."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sgs2021-adv-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate: \\(y=x^3\\ln x\\)",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Product rule.",
+              "work": "\\(u=x^3,\\ v=\\ln x\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(3x^2\\ln x+x^3\\cdot\\dfrac{1}{x}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(3x^2\\ln x+x^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They multiply the derivatives or drop a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3x^2\\ln x+x^2\\)",
+            "\\(3x^2\\ln x+x^3\\)",
+            "\\(3x\\)",
+            "\\(3x^2\\ln x\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19513,6 +19611,143 @@
             "\\(x+\\ln|2x-1|+C\\)",
             "\\(\\ln|2x-1|+C\\)",
             "\\(\\dfrac{1}{2}\\ln|2x-1|+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q19a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{5}{x}\\,dx\\).",
+          "hint": "Take the constant outside.",
+          "steps": [
+            {
+              "explain": "Take out 5.",
+              "work": "\\(5\\int\\dfrac{1}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(5\\ln|x|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reciprocal gives a log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "19a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5\\ln|x|+C\\)",
+            "\\(-\\dfrac{5}{x^2}+C\\)",
+            "\\(\\ln|5x|+C\\)",
+            "\\(\\dfrac{1}{5}\\ln|x|+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q27a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate: \\(\\displaystyle\\int\\dfrac{x}{x^2-5}\\,dx\\)",
+          "hint": "The top is half the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Adjust the top.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{2x}{x^2-5}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}\\ln|x^2-5|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They miss the factor one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "f′ over f."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "27a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln|x^2-5|+C\\)",
+            "\\(\\ln|x^2-5|+C\\)",
+            "\\(2\\ln|x^2-5|+C\\)",
+            "\\(\\dfrac{x^2}{2(x^2-5)}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q27b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate: \\(\\displaystyle\\int_1^5\\dfrac{x^2+3}{x}\\,dx\\)",
+          "hint": "Divide each term by x first.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int_1^5\\left(x+\\dfrac{3}{x}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac{x^2}{2}+3\\ln x\\right]_1^5\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{25}{2}+3\\ln5-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(12+3\\ln5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They forget the lower limit or the 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Split the fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "27b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(12+3\\ln5\\)",
+            "\\(12+\\ln5\\)",
+            "\\(24+3\\ln5\\)",
+            "\\(\\dfrac{25}{2}+3\\ln5\\)"
           ],
           "answer": 0
         }

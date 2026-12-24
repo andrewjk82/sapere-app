@@ -4046,6 +4046,49 @@
             "\\(4x+\\dfrac{3}{x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate: \\(y=\\sqrt{x}\\)",
+          "hint": "Write the root as a power.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(y=x^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Power rule.",
+              "work": "\\(\\dfrac{1}{2}x^{-\\frac{1}{2}}=\\dfrac{1}{2\\sqrt{x}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One integrates and others miss a factor or sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Power rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2\\sqrt{x}}\\)",
+            "\\(\\dfrac{2}{3}x\\sqrt{x}\\)",
+            "\\(\\dfrac{1}{\\sqrt{x}}\\)",
+            "\\(-\\dfrac{1}{2\\sqrt{x}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6522,6 +6565,53 @@
             "\\(y=-8x+8\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the equation of the tangent to the curve \\(y=x^3-x+4\\) at \\(x=1\\).",
+          "hint": "Get the gradient and the point.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=3x^2-1\\)"
+            },
+            {
+              "explain": "Gradient and point at 1.",
+              "work": "\\(m=2,\\ y=4\\)"
+            },
+            {
+              "explain": "Line.",
+              "work": "\\(y-4=2(x-1)\\Rightarrow y=2x+2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One is the normal, others use a wrong gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Derivative gives gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2x+2\\)",
+            "\\(y=2x+4\\)",
+            "\\(y=3x+1\\)",
+            "\\(y=-\\dfrac{1}{2}x+\\dfrac{9}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8442,6 +8532,53 @@
             "\\(\\dfrac{1+2\\ln x}{x^3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the derivative of \\(\\dfrac{e^{2-x}}{x^2}\\)?",
+          "hint": "Use the quotient rule with the chain rule.",
+          "steps": [
+            {
+              "explain": "Differentiate the parts.",
+              "work": "\\(u'=-e^{2-x},\\ v'=2x\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{-x^2e^{2-x}-2xe^{2-x}}{x^4}\\)"
+            },
+            {
+              "explain": "Cancel x.",
+              "work": "\\(\\dfrac{-2e^{2-x}-xe^{2-x}}{x^3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They have a sign error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{xe^{2-x}-2e^{2-x}}{x^3}\\)",
+            "\\(\\dfrac{-2e^{2-x}-xe^{2-x}}{x^3}\\)",
+            "\\(\\dfrac{xe^{2-x}+2e^{2-x}}{x^3}\\)",
+            "\\(\\dfrac{2e^{2-x}-xe^{2-x}}{x^3}\\)"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -36099,6 +36099,61 @@
             "5104"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many terms are there in the series \\(11+13+15+\\cdots\\) if the sum is 375?",
+          "hint": "Use the sum formula and solve a quadratic.",
+          "steps": [
+            {
+              "explain": "First term and difference.",
+              "work": "\\(a=11,\\ d=2\\)"
+            },
+            {
+              "explain": "Sum formula.",
+              "work": "\\(375=\\dfrac{n}{2}\\left(22+2(n-1)\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(n^2+10n-375=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((n-15)(n+25)=0\\)"
+            },
+            {
+              "explain": "Number of terms is positive.",
+              "work": "\\(n=15\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "25 is the size of the rejected root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many terms",
+              "note": "n must be positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "15",
+            "25",
+            "14",
+            "16"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -53299,6 +53354,53 @@
           },
           "answer": "\\(r=\\dfrac{2}{3},\\ a=27\\) or \\(r=-\\dfrac{2}{5},\\ a=75\\).",
           "manual": true
+        },
+        {
+          "id": "sgs2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the limiting sum of the series \\(\\dfrac{13}{6},\\dfrac{13}{36},\\dfrac{13}{216},\\ldots\\)?",
+          "hint": "Find the first term and the common ratio.",
+          "steps": [
+            {
+              "explain": "First term and ratio.",
+              "work": "\\(a=\\dfrac{13}{6},\\ r=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Use the formula.",
+              "work": "\\(S=\\dfrac{a}{1-r}\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(\\dfrac{13}{6}\\div\\dfrac{5}{6}=\\dfrac{13}{5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They add only some terms or use a wrong ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(S=\\dfrac{a}{1-r}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{65}{36}\\)",
+            "\\(\\dfrac{13}{7}\\)",
+            "\\(\\dfrac{13}{5}\\)",
+            "\\(\\dfrac{14}{3}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
