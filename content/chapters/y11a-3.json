@@ -18346,6 +18346,101 @@
             "Many-to-many"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q12",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "The damage caused by a moving car when it hits an object is called the ‘collision impact’ and is proportional to the square of the speed of the car.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q12a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "i) Write an equation to describe the relationship between collision impact (C) and the speed of the car (V) for some constant (K).",
+              "hint": "Proportional to a square.",
+              "steps": [
+                {
+                  "explain": "Model.",
+                  "work": "\\(C=KV^2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not direct proportion to the square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equation",
+                  "note": "Direct proportion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "12a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(C=KV^2\\)",
+                "\\(C=KV\\)",
+                "\\(C=\\dfrac{K}{V^2}\\)",
+                "\\(V=KC^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q12b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "ii) What happens to the collision impact when the speed of a car is reduced to one third?",
+              "hint": "Replace V with a third of V.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(K\\left(\\dfrac{V}{3}\\right)^2=\\dfrac{C}{9}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Squaring the third gives a ninth."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "one third",
+                  "note": "Square it."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "12b",
+                "origin": "teacher"
+              },
+              "options": [
+                "It becomes one ninth.",
+                "It becomes one third.",
+                "It becomes nine times larger.",
+                "It does not change."
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -30316,6 +30411,45 @@
             "\\(c=8\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval gives the range of the function \\(y=2\\sqrt{25-x^2}\\)?",
+          "hint": "Find the smallest and largest values.",
+          "steps": [
+            {
+              "explain": "Square root runs from 0 to 5, then doubles.",
+              "work": "\\([0,10]\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first option is the domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Output values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-5,5]\\)",
+            "\\([0,10]\\)",
+            "\\([-10,10]\\)",
+            "\\([0,5]\\)"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -12387,6 +12387,106 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-adv-q26",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A sector of a circle, centre \\(O\\), is shown below. The points \\(A\\) and \\(B\\) lie on the circle, such that the length of the chord \\(AB\\) is 104 metres, and the length of the arc \\(AB\\) is 126 metres. The radius is \\(r\\) metres and the angle subtended at the centre by the arc is \\(2\\alpha\\) radians.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"170.0\" y1=\"155.0\" x2=\"70.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"155.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"82.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"70.0,82.0 72.8,78.3 75.8,74.7 78.9,71.2 82.1,67.8 85.4,64.6 88.9,61.5 92.4,58.5 96.1,55.6 99.9,52.9 103.8,50.4 107.8,48.0 111.9,45.7 116.0,43.6 120.2,41.6 124.5,39.8 128.9,38.2 133.3,36.8 137.8,35.5 142.3,34.3 146.9,33.4 151.4,32.6 156.1,32.0 160.7,31.5 165.3,31.3 170.0,31.2 174.7,31.3 179.3,31.5 183.9,32.0 188.6,32.6 193.1,33.4 197.7,34.3 202.2,35.5 206.7,36.8 211.1,38.2 215.5,39.8 219.8,41.6 224.0,43.6 228.1,45.7 232.2,48.0 236.2,50.4 240.1,52.9 243.9,55.6 247.6,58.5 251.1,61.5 254.6,64.6 257.9,67.8 261.1,71.2 264.2,74.7 267.2,78.3 270.0,82.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">126 m</text><text x=\"170.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104 m</text><text x=\"58.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"282.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"170.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"115.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"170.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2α</text><line x1=\"118.0\" y1=\"121.0\" x2=\"124.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"113.0\" x2=\"222.0\" y2=\"121.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q26a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(\\sin\\alpha=\\dfrac{52\\alpha}{63}\\).",
+              "hint": "Use the arc and half the chord.",
+              "steps": [
+                {
+                  "explain": "Arc (blue).",
+                  "work": "\\(r=\\dfrac{63}{\\alpha}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"170.0\" y1=\"155.0\" x2=\"70.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"155.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"82.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"70.0,82.0 72.8,78.3 75.8,74.7 78.9,71.2 82.1,67.8 85.4,64.6 88.9,61.5 92.4,58.5 96.1,55.6 99.9,52.9 103.8,50.4 107.8,48.0 111.9,45.7 116.0,43.6 120.2,41.6 124.5,39.8 128.9,38.2 133.3,36.8 137.8,35.5 142.3,34.3 146.9,33.4 151.4,32.6 156.1,32.0 160.7,31.5 165.3,31.3 170.0,31.2 174.7,31.3 179.3,31.5 183.9,32.0 188.6,32.6 193.1,33.4 197.7,34.3 202.2,35.5 206.7,36.8 211.1,38.2 215.5,39.8 219.8,41.6 224.0,43.6 228.1,45.7 232.2,48.0 236.2,50.4 240.1,52.9 243.9,55.6 247.6,58.5 251.1,61.5 254.6,64.6 257.9,67.8 261.1,71.2 264.2,74.7 267.2,78.3 270.0,82.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">126 m</text><text x=\"170.0\" y=\"77.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104 m</text><text x=\"58.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"282.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"170.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"115.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"170.0\" y=\"138.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2α</text><line x1=\"118.0\" y1=\"121.0\" x2=\"124.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"113.0\" x2=\"222.0\" y2=\"121.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"155.0\" x2=\"170.0\" y2=\"82.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Half chord (red) in the right triangle.",
+                  "work": "\\(\\sin\\alpha=\\dfrac{52}{r}=\\dfrac{52\\alpha}{63}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Two facts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "answer": "\\(126=2r\\alpha\\) gives \\(r=\\dfrac{63}{\\alpha}\\), and \\(\\sin\\alpha=\\dfrac{52}{r}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) If \\(\\alpha=\\dfrac{\\pi}{3}\\), find the exact radius of the circle. Express your answer with a rational denominator.",
+              "hint": "Use half the chord.",
+              "steps": [
+                {
+                  "explain": "Chord.",
+                  "work": "\\(r=52\\div\\sin\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Rationalise.",
+                  "work": "\\(\\dfrac{104\\sqrt3}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong chord length or ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact radius",
+                  "note": "Half chord over sine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{104\\sqrt3}{3}\\) m",
+                "\\(\\dfrac{52\\sqrt3}{3}\\) m",
+                "\\(52\\sqrt3\\) m",
+                "\\(104\\sqrt3\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },

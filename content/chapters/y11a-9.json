@@ -6293,6 +6293,91 @@
             "\\(x=2\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q17a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the differentiation by first principles to verify that the gradient function of \\(y=3x^2-x\\) is \\(y'=6x-1\\).",
+          "hint": "Use the limit definition.",
+          "steps": [
+            {
+              "explain": "Set up.",
+              "work": "\\(\\dfrac{f(x+h)-f(x)}{h}\\)"
+            },
+            {
+              "explain": "Expand and cancel.",
+              "work": "\\(6x+3h-1\\)"
+            },
+            {
+              "explain": "Limit.",
+              "work": "\\(6x-1\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first principles",
+              "note": "Limit definition."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "17a",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\lim_{h\\to0}\\dfrac{3(x+h)^2-(x+h)-3x^2+x}{h}=\\lim_{h\\to0}(6x+3h-1)=6x-1\\).",
+          "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-adv-q17b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The line \\(y=mx+c\\) is a normal to the curve \\(y=x^3-3x+1\\) at the point \\((-2,-1)\\). Find the values of \\(m\\) and \\(c\\).",
+          "hint": "The normal is perpendicular to the tangent.",
+          "steps": [
+            {
+              "explain": "Tangent gradient.",
+              "work": "\\(3(4)-3=9\\)"
+            },
+            {
+              "explain": "Normal.",
+              "work": "\\(m=-\\dfrac{1}{9}\\)"
+            },
+            {
+              "explain": "Point.",
+              "work": "\\(c=-\\dfrac{11}{9}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second is the tangent."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "17b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=-\\dfrac{1}{9},\\ c=-\\dfrac{11}{9}\\)",
+            "\\(m=9,\\ c=17\\)",
+            "\\(m=-\\dfrac{1}{9},\\ c=-\\dfrac{7}{9}\\)",
+            "\\(m=\\dfrac{1}{9},\\ c=-\\dfrac{7}{9}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

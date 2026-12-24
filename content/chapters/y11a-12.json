@@ -12578,6 +12578,105 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-adv-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Desmond tosses a pair of dice. The sum on the uppermost faces are recorded.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q13ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "i. What is the probability that the sum is 9?",
+              "hint": "Count the pairs.",
+              "steps": [
+                {
+                  "explain": "Four of 36.",
+                  "work": "\\(\\dfrac{4}{36}=\\dfrac{1}{9}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others count the wrong number of pairs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sum is 9",
+                  "note": "List pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{9}\\)",
+                "\\(\\dfrac{1}{12}\\)",
+                "\\(\\dfrac{5}{36}\\)",
+                "\\(\\dfrac{1}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q13aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "ii. Find the probability that he will throw a sum of 9 before he throws a sum of 7.",
+              "hint": "Ignore every other sum.",
+              "steps": [
+                {
+                  "explain": "Ways.",
+                  "work": "\\(9:4\\quad 7:6\\)"
+                },
+                {
+                  "explain": "Ratio.",
+                  "work": "\\(\\dfrac{4}{10}=\\dfrac{2}{5}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Three fifths is for 7 first."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "before",
+                  "note": "Only 7 and 9 matter."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2}{5}\\)",
+                "\\(\\dfrac{1}{9}\\)",
+                "\\(\\dfrac{3}{5}\\)",
+                "\\(\\dfrac{2}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16948,6 +17047,143 @@
             "\\(\\dfrac{4}{5}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-adv-q13b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "If \\(X\\) is a random variable such that \\(P(X\\ge3)=m\\) and \\(P(X\\le9)=n\\). Show that \\(P(X<3|X>9)\\) is \\(\\dfrac{m-1}{n-1}\\).",
+          "hint": "Use complements.",
+          "steps": [
+            {
+              "explain": "Complements.",
+              "work": "\\(P(X<3)=1-m,\\ P(X>9)=1-n\\)"
+            },
+            {
+              "explain": "Intended ratio.",
+              "work": "\\(\\dfrac{1-m}{1-n}=\\dfrac{m-1}{n-1}\\)"
+            },
+            {
+              "explain": "Note on the wording.",
+              "work": "\\(P(X<3\\text{ and }X>9)=0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Complements."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(P(X<3)=1-m\\) and \\(P(X>9)=1-n\\), so their ratio is \\(\\dfrac{1-m}{1-n}=\\dfrac{m-1}{n-1}\\). Note: as printed, the events cannot both happen, so the paper intends this ratio.",
+          "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The manager of a team notices that the team has a probability of \\(\\dfrac{2}{3}\\) of winning the game if it is raining and if it is dry, the probability of the team winning is \\(\\dfrac{1}{5}\\). The probability that it will rain on a day when they play is \\(\\dfrac{1}{4}\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q24a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the probability that they will not win.",
+              "hint": "Add the two losing paths.",
+              "steps": [
+                {
+                  "explain": "Paths.",
+                  "work": "\\(\\dfrac{1}{4}\\cdot\\dfrac{1}{3}+\\dfrac{3}{4}\\cdot\\dfrac{4}{5}=\\dfrac{41}{60}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{19}{60}\\) is winning."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "not win",
+                  "note": "Both weathers."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{41}{60}\\)",
+                "\\(\\dfrac{19}{60}\\)",
+                "\\(\\dfrac{17}{15}\\)",
+                "\\(\\dfrac{3}{5}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Given that the team has won the game, calculate the probability that it rained on the day of the match.",
+              "hint": "Divide by the chance of winning.",
+              "steps": [
+                {
+                  "explain": "Rain and win.",
+                  "work": "\\(\\dfrac{1}{6}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1}{6}\\div\\dfrac{19}{60}=\\dfrac{10}{19}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "One sixth is not conditional."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given that",
+                  "note": "Conditional."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{10}{19}\\)",
+                "\\(\\dfrac{1}{6}\\)",
+                "\\(\\dfrac{1}{4}\\)",
+                "\\(\\dfrac{9}{19}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     }

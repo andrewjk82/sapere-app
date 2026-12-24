@@ -7177,6 +7177,186 @@
             "\\(\\dfrac{\\pi}{3}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneyboys2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The amplitude of the curve \\(y=\\dfrac{1}{2}\\sin\\left(3x+\\dfrac{\\pi}{6}\\right)\\) is",
+          "hint": "Look at the number in front of sine.",
+          "steps": [
+            {
+              "explain": "Amplitude.",
+              "work": "\\(\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The other numbers come from the angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude",
+              "note": "Coefficient of sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-adv-q28",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The length of daylight, \\(L(t)\\), is defined as the number of hours from sunrise to sunset, and can be modelled by the equation \\(L(t)=12+\\cos\\left(\\dfrac{2\\pi t}{366}\\right)\\) where \\(t\\) is the number of days after 21 December 2015, for \\(0\\le t\\le366\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q28a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the length of daylight on 21 December 2015.",
+              "hint": "Put t equal to zero.",
+              "steps": [
+                {
+                  "explain": "Value.",
+                  "work": "\\(12+1=13\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "12 is the average."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "21 December",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "options": [
+                "13 hours",
+                "12 hours",
+                "11 hours",
+                "14 hours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q28b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) What is the shortest length of daylight?",
+              "hint": "Cosine is at least −1.",
+              "steps": [
+                {
+                  "explain": "Value.",
+                  "work": "\\(12-1=11\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "13 is the longest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "shortest",
+                  "note": "Minimum cosine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "options": [
+                "11 hours",
+                "12 hours",
+                "13 hours",
+                "10 hours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q28c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) What are the two values of \\(t\\) for which the length of daylight is 12?",
+              "hint": "Cosine must be zero.",
+              "steps": [
+                {
+                  "explain": "Zero cosine.",
+                  "work": "\\(\\dfrac{2\\pi t}{366}=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=91.5,\\ 274.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 205\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"55.0\" y1=\"180.0\" x2=\"394.4\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"400.0,180.0 393.0,182.8 393.0,177.2\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"55.0\" y2=\"20.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,15.0 57.8,22.0 52.2,22.0\" fill=\"#1e293b\"/><text x=\"410.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"44.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"55.0\" y1=\"130.0\" x2=\"366.1\" y2=\"130.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"38.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">11</text><line x1=\"55.0\" y1=\"80.0\" x2=\"366.1\" y2=\"80.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"38.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><line x1=\"55.0\" y1=\"30.0\" x2=\"366.1\" y2=\"30.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"38.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13</text><text x=\"132.8\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">91.5</text><text x=\"210.5\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">183</text><text x=\"288.3\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">274.5</text><text x=\"366.1\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">366</text><polyline points=\"55.0,30.0 56.0,30.0 57.1,30.0 58.1,30.1 59.1,30.2 60.2,30.3 61.2,30.4 62.3,30.5 63.3,30.7 64.3,30.9 65.4,31.1 66.4,31.3 67.4,31.6 68.5,31.8 69.5,32.1 70.6,32.4 71.6,32.8 72.6,33.1 73.7,33.5 74.7,33.9 75.7,34.3 76.8,34.8 77.8,35.2 78.9,35.7 79.9,36.2 80.9,36.7 82.0,37.2 83.0,37.8 84.0,38.4 85.1,38.9 86.1,39.5 87.1,40.2 88.2,40.8 89.2,41.5 90.3,42.2 91.3,42.8 92.3,43.6 93.4,44.3 94.4,45.0 95.4,45.8 96.5,46.5 97.5,47.3 98.6,48.1 99.6,48.9 100.6,49.8 101.7,50.6 102.7,51.5 103.7,52.3 104.8,53.2 105.8,54.1 106.8,55.0 107.9,55.9 108.9,56.8 110.0,57.8 111.0,58.7 112.0,59.7 113.1,60.6 114.1,61.6 115.1,62.6 116.2,63.6 117.2,64.5 118.3,65.5 119.3,66.6 120.3,67.6 121.4,68.6 122.4,69.6 123.4,70.6 124.5,71.7 125.5,72.7 126.6,73.7 127.6,74.8 128.6,75.8 129.7,76.9 130.7,77.9 131.7,79.0 132.8,80.0 133.8,81.0 134.8,82.1 135.9,83.1 136.9,84.2 138.0,85.2 139.0,86.3 140.0,87.3 141.1,88.3 142.1,89.4 143.1,90.4 144.2,91.4 145.2,92.4 146.3,93.4 147.3,94.5 148.3,95.5 149.4,96.4 150.4,97.4 151.4,98.4 152.5,99.4 153.5,100.3 154.6,101.3 155.6,102.2 156.6,103.2 157.7,104.1 158.7,105.0 159.7,105.9 160.8,106.8 161.8,107.7 162.8,108.5 163.9,109.4 164.9,110.2 166.0,111.1 167.0,111.9 168.0,112.7 169.1,113.5 170.1,114.2 171.1,115.0 172.2,115.7 173.2,116.4 174.3,117.2 175.3,117.8 176.3,118.5 177.4,119.2 178.4,119.8 179.4,120.5 180.5,121.1 181.5,121.6 182.6,122.2 183.6,122.8 184.6,123.3 185.7,123.8 186.7,124.3 187.7,124.8 188.8,125.2 189.8,125.7 190.8,126.1 191.9,126.5 192.9,126.9 194.0,127.2 195.0,127.6 196.0,127.9 197.1,128.2 198.1,128.4 199.1,128.7 200.2,128.9 201.2,129.1 202.3,129.3 203.3,129.5 204.3,129.6 205.4,129.7 206.4,129.8 207.4,129.9 208.5,130.0 209.5,130.0 210.5,130.0 211.6,130.0 212.6,130.0 213.7,129.9 214.7,129.8 215.7,129.7 216.8,129.6 217.8,129.5 218.8,129.3 219.9,129.1 220.9,128.9 222.0,128.7 223.0,128.4 224.0,128.2 225.1,127.9 226.1,127.6 227.1,127.2 228.2,126.9 229.2,126.5 230.3,126.1 231.3,125.7 232.3,125.2 233.4,124.8 234.4,124.3 235.4,123.8 236.5,123.3 237.5,122.8 238.5,122.2 239.6,121.6 240.6,121.1 241.7,120.5 242.7,119.8 243.7,119.2 244.8,118.5 245.8,117.8 246.8,117.2 247.9,116.4 248.9,115.7 250.0,115.0 251.0,114.2 252.0,113.5 253.1,112.7 254.1,111.9 255.1,111.1 256.2,110.2 257.2,109.4 258.3,108.5 259.3,107.7 260.3,106.8 261.4,105.9 262.4,105.0 263.4,104.1 264.5,103.2 265.5,102.2 266.5,101.3 267.6,100.3 268.6,99.4 269.7,98.4 270.7,97.4 271.7,96.4 272.8,95.5 273.8,94.5 274.8,93.4 275.9,92.4 276.9,91.4 278.0,90.4 279.0,89.4 280.0,88.3 281.1,87.3 282.1,86.3 283.1,85.2 284.2,84.2 285.2,83.1 286.3,82.1 287.3,81.0 288.3,80.0 289.4,79.0 290.4,77.9 291.4,76.9 292.5,75.8 293.5,74.8 294.5,73.7 295.6,72.7 296.6,71.7 297.7,70.6 298.7,69.6 299.7,68.6 300.8,67.6 301.8,66.6 302.8,65.5 303.9,64.5 304.9,63.6 306.0,62.6 307.0,61.6 308.0,60.6 309.1,59.7 310.1,58.7 311.1,57.8 312.2,56.8 313.2,55.9 314.2,55.0 315.3,54.1 316.3,53.2 317.4,52.3 318.4,51.5 319.4,50.6 320.5,49.8 321.5,48.9 322.5,48.1 323.6,47.3 324.6,46.5 325.7,45.8 326.7,45.0 327.7,44.3 328.8,43.6 329.8,42.8 330.8,42.2 331.9,41.5 332.9,40.8 334.0,40.2 335.0,39.5 336.0,38.9 337.1,38.4 338.1,37.8 339.1,37.2 340.2,36.7 341.2,36.2 342.2,35.7 343.3,35.2 344.3,34.8 345.4,34.3 346.4,33.9 347.4,33.5 348.5,33.1 349.5,32.8 350.5,32.4 351.6,32.1 352.6,31.8 353.7,31.6 354.7,31.3 355.7,31.1 356.8,30.9 357.8,30.7 358.8,30.5 359.9,30.4 360.9,30.3 362.0,30.2 363.0,30.1 364.0,30.0 365.1,30.0 366.1,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"132.8\" cy=\"80.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"288.3\" cy=\"80.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others give maximum or minimum values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two values",
+                  "note": "\\(\\cos=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "28c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=91.5,\\ 274.5\\)",
+                "\\(t=0,\\ 183\\)",
+                "\\(t=183,\\ 366\\)",
+                "\\(t=92,\\ 184\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15875,6 +16055,88 @@
             "\\(y=x\\)",
             "\\(y=-x\\)",
             "\\(y=x+\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the equation of the tangent to the curve \\(y=\\sin x\\) at the origin?",
+          "hint": "Find the gradient at zero.",
+          "steps": [
+            {
+              "explain": "Gradient.",
+              "work": "\\(\\cos0=1\\)"
+            },
+            {
+              "explain": "Line.",
+              "work": "\\(y=x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A tangent is a straight line with gradient 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Use the derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-x\\)",
+            "\\(y=\\cos x\\)",
+            "\\(y=\\sin x\\)",
+            "\\(y=x\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-adv-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following with respect to \\(x\\): \\(\\dfrac{\\cos3x}{x^2}\\).",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Rule.",
+              "work": "\\(\\dfrac{-3x^2\\sin3x-2x\\cos3x}{x^4}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{3x\\sin3x+2\\cos3x}{x^3}\\)",
+            "\\(\\dfrac{3x\\sin3x-2\\cos3x}{x^3}\\)",
+            "\\(-\\dfrac{3\\sin3x}{2x}\\)",
+            "\\(-\\dfrac{3x\\sin3x-2\\cos3x}{x^3}\\)"
           ],
           "answer": 0
         }
@@ -26672,6 +26934,49 @@
             "\\(-\\dfrac{1}{2}\\cos(4x-9)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{4\\sin\\left(\\dfrac{5x}{3}\\right)}{7}\\,dx\\).",
+          "hint": "Divide by the coefficient of x.",
+          "steps": [
+            {
+              "explain": "Constant.",
+              "work": "\\(\\dfrac{4}{7}\\times\\dfrac{3}{5}=\\dfrac{12}{35}\\)"
+            },
+            {
+              "explain": "Sign.",
+              "work": "\\(-\\dfrac{12}{35}\\cos\\dfrac{5x}{3}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Integrating sine gives a negative cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reverse chain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{12}{35}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(\\dfrac{12}{35}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(-\\dfrac{20}{21}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)",
+            "\\(-\\dfrac{4}{7}\\cos\\left(\\dfrac{5x}{3}\\right)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -29802,6 +30107,96 @@
             "0.04"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Use the parts below in order.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(\\dfrac{d}{dx}\\left(\\log_e(\\cos x)\\right)\\).",
+              "hint": "Chain rule.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(\\dfrac{-\\sin x}{\\cos x}=-\\tan x\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others lose the sign or the ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\tan x\\)",
+                "\\(\\tan x\\)",
+                "\\(\\dfrac{1}{\\cos x}\\)",
+                "\\(-\\cot x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q21b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Hence, show that the area enclosed by the curve \\(y=\\tan x\\), the \\(x\\)-axis and the ordinate \\(x=\\dfrac{\\pi}{3}\\) is \\(\\ln2\\).",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "Primitive.",
+                  "work": "\\(\\int\\tan x\\,dx=-\\ln\\cos x\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(-\\ln\\dfrac{1}{2}+\\ln1=\\ln2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\left[-\\ln\\cos x\\right]_0^{\\frac{\\pi}{3}}=\\ln2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },

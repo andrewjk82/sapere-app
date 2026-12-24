@@ -13849,6 +13849,105 @@
             "\\(n+6\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-adv-q31",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Alex buys a tractor under a buy-back scheme. This scheme gives Alex the right to sell the tractor back to the dealer. The recurrence relation below can be used to calculate the price Alex sells the tractor back to the dealer (\\(P_n\\)), after \\(n\\) years: \\(P_0=56000\\), \\(P_n=P_{n-1}-7000\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q31a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Write the general rule to find the value of \\(P_n\\) in terms of n.",
+              "hint": "Subtract the same amount each year.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(56000-7000n\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Year one should be 49000."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "general rule",
+                  "note": "Arithmetic."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(P_n=56000-7000n\\)",
+                "\\(P_n=49000-7000n\\)",
+                "\\(P_n=56000\\times7000^n\\)",
+                "\\(P_n=56000-7000(n-1)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q31b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) After how many years will the dealer offer to buy back Alex’s tractor at half of its original value.",
+              "hint": "Half of 56000.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(56000-7000n=28000\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(n=4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "8 years makes it worth nothing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half",
+                  "note": "\\(P_n=28000\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "4",
+                "5",
+                "3",
+                "8"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -34828,6 +34927,149 @@
             "\\(a=19\\), \\(d=4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The third term of an arithmetic series is 32 and the sixth term is 17. Find the sum of the first ten terms.",
+          "hint": "Find the first term and difference.",
+          "steps": [
+            {
+              "explain": "Difference and first term.",
+              "work": "\\(d=-5,\\ a=42\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(5(84-45)=195\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "42 is the first term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum of the first ten terms",
+              "note": "Use a and d."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "−5",
+            "42",
+            "49",
+            "195"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "northsydneyboys2021-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Lachlan works in a Moolworths store and he is making a stack of oranges against a sloping display panel. The oranges are stacked in layers, as shown, where each layer contains one orange less than the layer below it. When he has finished, there are five oranges in the top layer, six in the next and so on. There are \\(n\\) layers altogether.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 140\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"110\" cy=\"15\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"125\" cy=\"15\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"140\" cy=\"15\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"155\" cy=\"15\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"170\" cy=\"15\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"103\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"118\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"133\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"148\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"163\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"178\" cy=\"29\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"96\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"111\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"126\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"141\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"156\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"171\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"186\" cy=\"43\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"30\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"45\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"60\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"230\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"245\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"260\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"62.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,58.0 102.4,64.0 97.6,64.0\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"103.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,108.0 97.6,102.0 102.4,102.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"85.0\" x2=\"190.0\" y2=\"62.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"190.0,58.0 192.4,64.0 187.6,64.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"85.0\" x2=\"190.0\" y2=\"103.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"190.0,108.0 187.6,102.0 192.4,102.0\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><line x1=\"145.0\" y1=\"120.0\" x2=\"76.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"72.0,120.0 78.0,117.6 78.0,122.4\" fill=\"#1e293b\"/><line x1=\"145.0\" y1=\"120.0\" x2=\"210.2\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 209.0,122.4 209.0,117.6\" fill=\"#1e293b\"/><rect x=\"135\" y=\"112\" width=\"20\" height=\"16\" fill=\"#fff\"/><text x=\"145.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><text x=\"230.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Top Layer</text><text x=\"304.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">nth Layer</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q18a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show there are \\(\\dfrac{1}{2}n(n+9)\\) oranges in the stack.",
+              "hint": "Sum an arithmetic series.",
+              "steps": [
+                {
+                  "explain": "First term and difference.",
+                  "work": "\\(a=5,\\ d=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 140\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"110\" cy=\"15\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"125\" cy=\"15\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"140\" cy=\"15\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"155\" cy=\"15\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"170\" cy=\"15\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"103\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"118\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"133\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"148\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"163\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"178\" cy=\"29\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"96\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"111\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"126\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"141\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"156\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"171\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"186\" cy=\"43\" r=\"7.5\" fill=\"#fed7aa\" stroke=\"#1e293b\"/><circle cx=\"30\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"45\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"60\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"230\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"245\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><circle cx=\"260\" cy=\"120\" r=\"7.5\" fill=\"none\" stroke=\"#1e293b\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"62.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,58.0 102.4,64.0 97.6,64.0\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"85.0\" x2=\"100.0\" y2=\"103.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,108.0 97.6,102.0 102.4,102.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"85.0\" x2=\"190.0\" y2=\"62.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"190.0,58.0 192.4,64.0 187.6,64.0\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"85.0\" x2=\"190.0\" y2=\"103.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"190.0,108.0 187.6,102.0 192.4,102.0\" fill=\"#1e293b\"/><text x=\"145.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><line x1=\"145.0\" y1=\"120.0\" x2=\"76.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"72.0,120.0 78.0,117.6 78.0,122.4\" fill=\"#1e293b\"/><line x1=\"145.0\" y1=\"120.0\" x2=\"210.2\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 209.0,122.4 209.0,117.6\" fill=\"#1e293b\"/><rect x=\"135\" y=\"112\" width=\"20\" height=\"16\" fill=\"#fff\"/><text x=\"145.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><text x=\"230.0\" y=\"19.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Top Layer</text><text x=\"304.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">nth Layer</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{n}{2}(10+n-1)=\\dfrac{n(n+9)}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Series sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "answer": "Arithmetic series with \\(a=5\\), \\(d=1\\): \\(\\dfrac{n}{2}(10+n-1)=\\dfrac{1}{2}n(n+9)\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneyboys2021-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) If Lachlan has 300 oranges to create his display, how many full rows can he create, if the top row still contains five oranges?",
+              "hint": "Solve the quadratic and round down.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(n^2+9n-600=0\\)"
+                },
+                {
+                  "explain": "Positive root.",
+                  "work": "\\(n\\approx20.4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "21 rows need more than 300."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "full rows",
+                  "note": "Round down."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "20",
+                "21",
+                "24",
+                "29"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -51354,6 +51596,109 @@
             "school": "Normanhurst Boys High School",
             "grade": "12",
             "number": "30",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-adv-q22",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "An infinite geometric series is given by \\(1-\\tan^2x+\\tan^4x-\\tan^6x+\\cdots\\). for \\(0\\le x\\le2\\pi\\)",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q22a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the limiting sum of the series in simplest form",
+              "hint": "The common ratio is negative.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{1}{1+\\tan^2x}=\\cos^2x\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The third uses the wrong sign for the ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum",
+                  "note": "Use \\(\\dfrac{a}{1-r}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos^2x\\)",
+                "\\(\\sec^2x\\)",
+                "\\(\\dfrac{1}{1-\\tan^2x}\\)",
+                "\\(\\sin^2x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q22b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) For what values of \\(x\\) is the limiting sum equal \\(\\dfrac{1}{4}\\)?",
+              "hint": "Check that the series converges.",
+              "steps": [
+                {
+                  "explain": "Candidates.",
+                  "work": "\\(\\cos x=\\pm\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Convergence needs a small tangent.",
+                  "work": "\\(\\tan^2x=3>1\\)"
+                },
+                {
+                  "explain": "So every candidate fails.",
+                  "work": "\\(\\text{no solution}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The candidates give a divergent series."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "values of",
+                  "note": "Check the ratio."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "No values of x",
+                "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
+                "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
+                "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "22",
             "origin": "teacher"
           }
         }

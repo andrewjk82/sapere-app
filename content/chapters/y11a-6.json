@@ -23185,6 +23185,45 @@
           },
           "answer": "Combine over a common denominator.",
           "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\sec^2\\theta-\\tan^2\\theta\\).",
+          "hint": "Recall the Pythagorean identity.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(\\sec^2\\theta=1+\\tan^2\\theta\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The difference is a constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "1",
+            "\\(\\sin^2\\theta\\)",
+            "\\(\\cot^2\\theta\\)",
+            "2"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -25888,6 +25927,105 @@
             "school": "Hornsby Girls High School",
             "grade": "12",
             "number": "24",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(5\\cot^2x-2\\,\\text{cosec}\\,x+2\\).",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q20a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Express \\(5\\cot^2x-2\\,\\text{cosec}\\,x+2\\) in terms of \\(\\text{cosec}\\,x\\).",
+              "hint": "Use the identity for cot squared.",
+              "steps": [
+                {
+                  "explain": "Replace.",
+                  "work": "\\(5(\\text{cosec}^2x-1)-2\\,\\text{cosec}\\,x+2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others slip on the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Identity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\,\\text{cosec}^2x-2\\,\\text{cosec}\\,x-3\\)",
+                "\\(5\\,\\text{cosec}^2x-2\\,\\text{cosec}\\,x+7\\)",
+                "\\(5\\,\\text{cosec}^2x-2\\,\\text{cosec}\\,x+1\\)",
+                "\\(3\\,\\text{cosec}^2x-3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q20b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence, solve the equation \\(5\\cot^2x-2\\,\\text{cosec}\\,x+2=0\\) for \\(0\\le x\\le2\\pi\\).",
+              "hint": "Factorise and check each root.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\text{cosec}\\,x-1)(5\\,\\text{cosec}\\,x+3)=0\\)"
+                },
+                {
+                  "explain": "Only one works.",
+                  "work": "\\(\\sin x=1\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The other root needs a sine below −1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{\\pi}{2}\\)",
+                "\\(x=\\dfrac{3\\pi}{2}\\)",
+                "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\)",
+                "No solution"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "20",
             "origin": "teacher"
           }
         }
@@ -31983,6 +32121,55 @@
             "8 m"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the area of the triangle below. (Answer to the nearest cm\\(^2\\).)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 160\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"105.0\" x2=\"235.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"15.0\" x2=\"210.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"105.0\" x2=\"210.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><text x=\"208.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48°</text><g transform=\"translate(120 137) rotate(10)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">49 cm</text></g><g transform=\"translate(240 80) rotate(-80)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35 cm</text></g><text x=\"300.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"300.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "You need the angle between the two given sides.",
+          "steps": [
+            {
+              "explain": "Included angle (purple).",
+              "work": "\\(180^\\circ-32^\\circ-48^\\circ=100^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 160\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"105.0\" x2=\"235.0\" y2=\"15.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"15.0\" x2=\"210.0\" y2=\"135.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"105.0\" x2=\"210.0\" y2=\"135.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><text x=\"208.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">48°</text><g transform=\"translate(120 137) rotate(10)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">49 cm</text></g><g transform=\"translate(240 80) rotate(-80)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">35 cm</text></g><text x=\"300.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"300.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><text x=\"196.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100°</text></svg>"
+              }
+            },
+            {
+              "explain": "Area (red and green sides).",
+              "work": "\\(\\dfrac{1}{2}(49)(35)\\sin100^\\circ\\approx844\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Using 32 or 48 degrees uses an angle that is not between the sides."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Half ab sin C."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "422 cm\\(^2\\)",
+            "637 cm\\(^2\\)",
+            "844 cm\\(^2\\)",
+            "858 cm\\(^2\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -43964,6 +44151,122 @@
             "school": "Moriah College",
             "grade": "12",
             "number": "21",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-adv-q16",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A block of land is in the shape of the quadrilateral \\(ABCD\\) shown below. The diagonal \\(AC\\) has been drawn. The following measurements have been taken: \\(AD=75\\) m, \\(BC=90\\) m. \\(D\\) is 135 m due south of \\(B\\). \\(\\angle CAD=53^\\circ\\) and \\(\\angle ACD=32^\\circ\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 272\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"170.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"105.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"245.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.8,15.0 147.2,15.0\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"160.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"28.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"277.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"222.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><text x=\"150.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135 m</text><text x=\"82.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 m</text><polyline points=\"64.9,177.6 65.1,176.8 65.3,176.0 65.5,175.2 65.6,174.4 65.7,173.6 65.8,172.8 65.9,172.0 66.0,171.2 66.0,170.4 66.0,169.5 66.0,168.7 65.9,167.9 65.8,167.1 65.7,166.3 65.6,165.5 65.5,164.7 65.3,163.9 65.1,163.1 64.8,162.3 64.6,161.5 64.3,160.8 64.0,160.0 63.7,159.3 63.3,158.5 63.0,157.8 62.6,157.1 62.1,156.4 61.7,155.7 61.2,155.0 60.8,154.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><polyline points=\"236.5,114.3 236.6,114.8 236.8,115.3 237.0,115.8 237.2,116.4 237.5,116.9 237.7,117.4 237.9,117.9 238.2,118.4 238.4,118.9 238.7,119.4 238.9,119.9 239.2,120.4 239.5,120.8 239.8,121.3 240.1,121.8 240.4,122.2 240.8,122.7 241.1,123.1 241.4,123.6 241.8,124.0 242.2,124.4 242.5,124.9 242.9,125.3 243.3,125.7 243.7,126.1 244.1,126.5 244.5,126.9 244.9,127.2 245.3,127.6 245.7,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneyboys2021-adv-q16a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the length of \\(CD\\). (Answer correct to the nearest metre.)",
+              "hint": "Sine rule in triangle ACD.",
+              "steps": [
+                {
+                  "explain": "Sine rule (red over blue).",
+                  "work": "\\(\\dfrac{CD}{\\sin53^\\circ}=\\dfrac{75}{\\sin32^\\circ}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 272\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"170.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"105.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"245.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.8,15.0 147.2,15.0\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"160.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"28.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"277.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"222.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><text x=\"150.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135 m</text><text x=\"82.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 m</text><polyline points=\"64.9,177.6 65.1,176.8 65.3,176.0 65.5,175.2 65.6,174.4 65.7,173.6 65.8,172.8 65.9,172.0 66.0,171.2 66.0,170.4 66.0,169.5 66.0,168.7 65.9,167.9 65.8,167.1 65.7,166.3 65.6,165.5 65.5,164.7 65.3,163.9 65.1,163.1 64.8,162.3 64.6,161.5 64.3,160.8 64.0,160.0 63.7,159.3 63.3,158.5 63.0,157.8 62.6,157.1 62.1,156.4 61.7,155.7 61.2,155.0 60.8,154.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><polyline points=\"236.5,114.3 236.6,114.8 236.8,115.3 237.0,115.8 237.2,116.4 237.5,116.9 237.7,117.4 237.9,117.9 238.2,118.4 238.4,118.9 238.7,119.4 238.9,119.9 239.2,120.4 239.5,120.8 239.8,121.3 240.1,121.8 240.4,122.2 240.8,122.7 241.1,123.1 241.4,123.6 241.8,124.0 242.2,124.4 242.5,124.9 242.9,125.3 243.3,125.7 243.7,126.1 244.1,126.5 244.5,126.9 244.9,127.2 245.3,127.6 245.7,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Value.",
+                  "work": "\\(CD\\approx113\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others swap the angles."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "length",
+                  "note": "Opposite pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "113 m",
+                "50 m",
+                "141 m",
+                "89 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-adv-q16b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find the size of \\(\\angle CBD\\) and hence give the bearing of \\(C\\) from \\(B\\). (Give your answer correct to the nearest degree.)",
+              "hint": "Cosine rule, then measure from north.",
+              "steps": [
+                {
+                  "explain": "Cosine rule (green, blue, red).",
+                  "work": "\\(\\cos B=\\dfrac{90^2+135^2-113^2}{2(90)(135)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 272\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"170.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"105.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"245.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"265.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"245.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.8,15.0 147.2,15.0\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"160.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"28.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"277.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"222.0\" y=\"57.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><text x=\"150.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135 m</text><text x=\"82.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75 m</text><polyline points=\"64.9,177.6 65.1,176.8 65.3,176.0 65.5,175.2 65.6,174.4 65.7,173.6 65.8,172.8 65.9,172.0 66.0,171.2 66.0,170.4 66.0,169.5 66.0,168.7 65.9,167.9 65.8,167.1 65.7,166.3 65.6,165.5 65.5,164.7 65.3,163.9 65.1,163.1 64.8,162.3 64.6,161.5 64.3,160.8 64.0,160.0 63.7,159.3 63.3,158.5 63.0,157.8 62.6,157.1 62.1,156.4 61.7,155.7 61.2,155.0 60.8,154.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><polyline points=\"236.5,114.3 236.6,114.8 236.8,115.3 237.0,115.8 237.2,116.4 237.5,116.9 237.7,117.4 237.9,117.9 238.2,118.4 238.4,118.9 238.7,119.4 238.9,119.9 239.2,120.4 239.5,120.8 239.8,121.3 240.1,121.8 240.4,122.2 240.8,122.7 241.1,123.1 241.4,123.6 241.8,124.0 242.2,124.4 242.5,124.9 242.9,125.3 243.3,125.7 243.7,126.1 244.1,126.5 244.5,126.9 244.9,127.2 245.3,127.6 245.7,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(B\\approx56^\\circ\\)"
+                },
+                {
+                  "explain": "Bearing: D is due south and C is east.",
+                  "work": "\\(180^\\circ-56^\\circ=124^\\circ\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "056 measures from north the wrong way round."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "bearing",
+                  "note": "Clockwise from north."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Boys High School",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(56^\\circ\\); \\(124^\\circ\\)T",
+                "\\(56^\\circ\\); \\(056^\\circ\\)T",
+                "\\(34^\\circ\\); \\(146^\\circ\\)T",
+                "\\(124^\\circ\\); \\(236^\\circ\\)T"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "number": "16",
             "origin": "teacher"
           }
         }
