@@ -11677,6 +11677,154 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving in a straight line with a velocity given by \\(\\dfrac{dx}{dt}=8\\cos\\left(2t-\\dfrac{\\pi}{2}\\right)\\), where \\(x\\) is the displacement from the origin in metres and \\(t\\) is time measured in seconds. The particle is initially at rest 4 m to the right of the origin.",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the displacement of the particle is given by \\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+8\\).",
+              "hint": "Integrate and use the starting position.",
+              "steps": [
+                {
+                  "explain": "Integrate the velocity.",
+                  "work": "\\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+c\\)"
+                },
+                {
+                  "explain": "At the start the position is 4.",
+                  "work": "\\(4=4\\sin\\left(-\\dfrac{\\pi}{2}\\right)+c\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(c=8\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Integrate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=4\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)+c\\) with \\(x(0)=4\\) gives \\(c=8\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the first time when the particle comes to rest again.",
+              "hint": "At rest means velocity zero.",
+              "steps": [
+                {
+                  "explain": "Set the velocity to zero.",
+                  "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{2}\\right)=0\\)"
+                },
+                {
+                  "explain": "Solutions of the angle.",
+                  "work": "\\(2t-\\dfrac{\\pi}{2}=-\\dfrac{\\pi}{2},\\ \\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "The first is the start, so take the next.",
+                  "work": "\\(t=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They skip a solution or forget the shift."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "again",
+                  "note": "Not the start."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{2}\\) s",
+                "\\(\\pi\\) s",
+                "\\(\\dfrac{\\pi}{4}\\) s",
+                "\\(\\dfrac{3\\pi}{2}\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q31c",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(c) By finding a function for the acceleration, describe the motion of the particle directly after \\(\\dfrac{\\pi}{2}\\)s and before it next comes to rest.",
+              "hint": "Differentiate the velocity and compare the signs.",
+              "steps": [
+                {
+                  "explain": "Differentiate the velocity.",
+                  "work": "\\(a=-16\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Just after the stop the velocity is negative.",
+                  "work": "\\(v<0:\\ \\text{moving left}\\)"
+                },
+                {
+                  "explain": "At that moment the acceleration is negative.",
+                  "work": "\\(a\\left(\\dfrac{\\pi}{2}\\right)=-16\\)"
+                },
+                {
+                  "explain": "The acceleration changes sign halfway.",
+                  "work": "\\(t=\\dfrac{3\\pi}{4}:\\ a=0\\)"
+                },
+                {
+                  "explain": "So it speeds up, then slows down, and stops.",
+                  "work": "\\(t=\\pi:\\ v=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "describe the motion",
+                  "note": "Direction and speed."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=-16\\sin\\left(2t-\\dfrac{\\pi}{2}\\right)\\). For \\(\\dfrac{\\pi}{2}<t<\\pi\\) it moves left, speeding up until \\(t=\\dfrac{3\\pi}{4}\\), then slowing until it stops at \\(t=\\pi\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16185,6 +16333,251 @@
             "54.74"
           ],
           "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A heated metal ball is dropped into a liquid. As the ball cools, its temperature, \\(T^\\circ\\)C, \\(t\\) minutes after it enters the liquid is given by, \\(T=400e^{-0.05t}+25,\\ t\\ge0\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"230.0\" x2=\"432.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"440.0,230.0 430.0,234.0 430.0,226.0\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"230.0\" x2=\"80.0\" y2=\"23.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"80.0,15.0 84.0,25.0 76.0,25.0\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"230.0\" x2=\"80.0\" y2=\"257.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"80.0,265.0 76.0,255.0 84.0,255.0\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"450.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-adv-q24a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the initial temperature of the ball as it enters the liquid.",
+              "hint": "Initial means \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute zero for t.",
+                  "work": "\\(T=400e^0+25\\)"
+                },
+                {
+                  "explain": "Since any number to the power 0 is 1.",
+                  "work": "\\(T=425\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget the constant or subtract it."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "425°C",
+                "400°C",
+                "25°C",
+                "375°C"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the value of \\(t\\) for which \\(T=200\\), giving you answer to 3 decimal places.",
+              "hint": "Get the exponential alone, then take natural logs.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(200=400e^{-0.05t}+25\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{-0.05t}=\\dfrac{175}{400}\\)"
+                },
+                {
+                  "explain": "Take natural logs.",
+                  "work": "\\(-0.05t=\\ln0.4375\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t\\approx16.534\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget to subtract 25 first or divide wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "3 decimal places",
+                  "note": "Round at the end."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "16.534",
+                "13.863",
+                "8.267",
+                "41.589"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q24c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the rate at which the temperature of the ball is decreasing after 50 minutes, giving your answer to 3 decimal places.",
+              "hint": "Differentiate T and substitute 50.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dT}{dt}=-20e^{-0.05t}\\)"
+                },
+                {
+                  "explain": "Substitute 50.",
+                  "work": "\\(-20e^{-2.5}\\approx-1.642\\)"
+                },
+                {
+                  "explain": "The negative sign shows a decrease, so the rate of decrease is positive.",
+                  "work": "\\(1.642\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the temperature or lose the factor 0.05."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "decreasing",
+                  "note": "Give the size of the rate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "24c",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.642 °C per minute",
+                "32.834 °C per minute",
+                "0.082 °C per minute",
+                "57.834 °C per minute"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q24d",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(d) As it cools the ball will eventually approach what temperature?",
+              "hint": "See what happens to the exponential for very large t.",
+              "steps": [
+                {
+                  "explain": "The exponential term dies away.",
+                  "work": "\\(e^{-0.05t}\\to0\\)"
+                },
+                {
+                  "explain": "So the temperature approaches the constant.",
+                  "work": "\\(T\\to25\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They are the start value or ignore the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "eventually",
+                  "note": "Let \\(t\\to\\infty\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "24d",
+                "origin": "teacher"
+              },
+              "options": [
+                "25°C",
+                "0°C",
+                "425°C",
+                "400°C"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q24e",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(e) Sketch the graph of \\(T\\).",
+              "hint": "Plot the start and draw the asymptote.",
+              "steps": [
+                {
+                  "explain": "Start point.",
+                  "work": "\\((0,\\ 425)\\)"
+                },
+                {
+                  "explain": "Horizontal asymptote.",
+                  "work": "\\(T=25\\)"
+                },
+                {
+                  "explain": "Draw a falling curve that flattens towards the asymptote (blue).",
+                  "work": "\\(\\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 270\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"230.0\" x2=\"432.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"440.0,230.0 430.0,234.0 430.0,226.0\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"230.0\" x2=\"80.0\" y2=\"23.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"80.0,15.0 84.0,25.0 76.0,25.0\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"230.0\" x2=\"80.0\" y2=\"257.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"80.0,265.0 76.0,255.0 84.0,255.0\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"450.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><line x1=\"80.0\" y1=\"218.8\" x2=\"416.0\" y2=\"218.8\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"66.0\" y=\"222.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><text x=\"64.0\" y=\"42.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">425</text><polyline points=\"80.0,38.8 84.2,47.5 88.4,55.9 92.6,63.8 96.8,71.4 101.0,78.6 105.2,85.4 109.4,91.9 113.6,98.1 117.8,104.0 122.0,109.6 126.2,114.9 130.4,120.0 134.6,124.8 138.8,129.4 143.0,133.7 147.2,137.9 151.4,141.8 155.6,145.6 159.8,149.1 164.0,152.5 168.2,155.8 172.4,158.8 176.6,161.8 180.8,164.5 185.0,167.2 189.2,169.7 193.4,172.1 197.6,174.4 201.8,176.5 206.0,178.6 210.2,180.5 214.4,182.4 218.6,184.2 222.8,185.9 227.0,187.5 231.2,189.0 235.4,190.4 239.6,191.8 243.8,193.1 248.0,194.4 252.2,195.6 256.4,196.7 260.6,197.8 264.8,198.8 269.0,199.8 273.2,200.7 277.4,201.6 281.6,202.4 285.8,203.2 290.0,204.0 294.2,204.7 298.4,205.4 302.6,206.0 306.8,206.7 311.0,207.2 315.2,207.8 319.4,208.3 323.6,208.8 327.8,209.3 332.0,209.8 336.2,210.2 340.4,210.6 344.6,211.0 348.8,211.4 353.0,211.8 357.2,212.1 361.4,212.4 365.6,212.7 369.8,213.0 374.0,213.3 378.2,213.6 382.4,213.8 386.6,214.1 390.8,214.3 395.0,214.5 399.2,214.7 403.4,214.9 407.6,215.1 411.8,215.3 416.0,215.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"38.8\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Intercept and asymptote."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "24e",
+                "origin": "teacher"
+              },
+              "answer": "Decreasing exponential from \\((0,425)\\) towards the asymptote \\(T=25\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     }

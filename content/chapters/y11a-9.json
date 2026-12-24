@@ -3995,6 +3995,57 @@
             "\\(\\dfrac{x^6}{6}-x^3+9x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the derivative of \\(f(x)=2x^2-\\dfrac{3}{x}\\)",
+          "hint": "Write the fraction as a negative power first.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(f(x)=2x^2-3x^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate the first term.",
+              "work": "\\(4x\\)"
+            },
+            {
+              "explain": "Differentiate the second term: multiply by the power and lower it by one.",
+              "work": "\\(-3\\times(-1)x^{-2}=\\dfrac{3}{x^2}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(f'(x)=4x+\\dfrac{3}{x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose the sign change or do not lower the power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Power rule with a negative index."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4x+\\dfrac{3}{x^2}\\)",
+            "\\(4x-\\dfrac{3}{x^2}\\)",
+            "\\(4x-3\\)",
+            "\\(4x+\\dfrac{3}{x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8295,6 +8346,53 @@
             "4",
             "1",
             "−2"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(\\dfrac{\\tan3x}{x^3}\\right)\\)",
+          "hint": "Use the quotient rule and remember the chain rule on \\(\tan3x\\).",
+          "steps": [
+            {
+              "explain": "Name the parts and differentiate each.",
+              "work": "\\(u=\\tan3x,\\ u'=3\\sec^23x\\)\n\\(v=x^3,\\ v'=3x^2\\)"
+            },
+            {
+              "explain": "Apply the quotient rule.",
+              "work": "\\(\\dfrac{3x^3\\sec^23x-3x^2\\tan3x}{x^6}\\)"
+            },
+            {
+              "explain": "Divide top and bottom by x squared.",
+              "work": "\\(\\dfrac{3x\\sec^23x-3\\tan3x}{x^4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They drop the factor 3, differentiate top and bottom separately or use a plus sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3x\\sec^23x-3\\tan3x}{x^4}\\)",
+            "\\(\\dfrac{x\\sec^23x-3\\tan3x}{x^4}\\)",
+            "\\(\\dfrac{3\\sec^23x}{3x^2}\\)",
+            "\\(\\dfrac{3x\\sec^23x+3\\tan3x}{x^4}\\)"
           ],
           "answer": 0
         }

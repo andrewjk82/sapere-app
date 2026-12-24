@@ -9535,6 +9535,160 @@
             "\\(\\log_e(2x)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(\\ln\\sqrt{3-x}\\right)\\)",
+          "hint": "Use a log law to bring the square root down as a factor.",
+          "steps": [
+            {
+              "explain": "A square root is a power of one half.",
+              "work": "\\(\\ln\\sqrt{3-x}=\\dfrac{1}{2}\\ln(3-x)\\)"
+            },
+            {
+              "explain": "Differentiate. The inside has derivative −1.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{-1}{3-x}\\)"
+            },
+            {
+              "explain": "Write the answer.",
+              "work": "\\(-\\dfrac{1}{2(3-x)}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose the negative sign or the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Use the log law first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{2(3-x)}\\)",
+            "\\(\\dfrac{1}{2(3-x)}\\)",
+            "\\(-\\dfrac{1}{3-x}\\)",
+            "\\(\\dfrac{1}{\\sqrt{3-x}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-adv-q19a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Differentiate \\((1+\\ln x)^4\\).",
+              "hint": "Use the chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate the outer power.",
+                  "work": "\\(4(1+\\ln x)^3\\)"
+                },
+                {
+                  "explain": "Multiply by the derivative of the inside.",
+                  "work": "\\(\\dfrac{d}{dx}(1+\\ln x)=\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{4(1+\\ln x)^3}{x}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They forget the inside derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4(1+\\ln x)^3}{x}\\)",
+                "\\(4(1+\\ln x)^3\\)",
+                "\\(\\dfrac{4(1+\\ln x)^3}{1+x}\\)",
+                "\\(\\dfrac{(1+\\ln x)^5}{5}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-adv-q19b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Hence, find \\(\\displaystyle\\int\\dfrac{(1+\\ln x)^3}{x}\\,dx\\).",
+              "hint": "The integrand is a quarter of the derivative in part (a).",
+              "steps": [
+                {
+                  "explain": "From part (a).",
+                  "work": "\\(\\dfrac{d}{dx}(1+\\ln x)^4=\\dfrac{4(1+\\ln x)^3}{x}\\)"
+                },
+                {
+                  "explain": "So divide by 4.",
+                  "work": "\\(\\int\\dfrac{(1+\\ln x)^3}{x}\\,dx=\\dfrac{(1+\\ln x)^4}{4}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They miss the factor of one quarter or keep an extra x."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Reverse part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{(1+\\ln x)^4}{4}+C\\)",
+                "\\((1+\\ln x)^4+C\\)",
+                "\\(4(1+\\ln x)^4+C\\)",
+                "\\(\\dfrac{(1+\\ln x)^4}{4x}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19261,6 +19415,57 @@
             "\\(5\\ln|x|-\\dfrac{3}{x}+C\\)",
             "\\(\\dfrac{5}{x}+\\dfrac{3}{x^2}+C\\)",
             "\\(5\\ln|x|+\\dfrac{3}{x^3}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q17",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_2^3\\dfrac{x-3}{x^2-6x+5}\\,dx\\)",
+          "hint": "The top is half the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Differentiate the bottom.",
+              "work": "\\(\\dfrac{d}{dx}(x^2-6x+5)=2x-6=2(x-3)\\)"
+            },
+            {
+              "explain": "So the integral is half a logarithm.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\ln|x^2-6x+5|\\right]_2^3\\)"
+            },
+            {
+              "explain": "Substitute the limits. Use absolute values because the bottom is negative.",
+              "work": "\\(x=3:\\ |-4|=4\\)\n\\(x=2:\\ |-3|=3\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose the half, swap the limits or double instead of halving."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Look for f′ over f."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{3}\\)",
+            "\\(\\ln\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{3}{4}\\)",
+            "\\(2\\ln\\dfrac{4}{3}\\)"
           ],
           "answer": 0
         }

@@ -18872,6 +18872,53 @@
             "\\(x<-3\\), \\(x>3\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which interval gives the range of the function \\(y=\\dfrac{\\sqrt{25-x^2}}{5}\\)?",
+          "hint": "Find the smallest and largest value the square root can take, then divide by 5.",
+          "steps": [
+            {
+              "explain": "The expression under the root cannot be negative, so the domain is from −5 to 5.",
+              "work": "\\(25-x^2\\ge0\\Rightarrow-5\\le x\\le5\\)"
+            },
+            {
+              "explain": "The root is smallest at the ends and largest in the middle.",
+              "work": "\\(x=\\pm5:\\ \\sqrt{25-25}=0\\)\n\\(x=0:\\ \\sqrt{25}=5\\)"
+            },
+            {
+              "explain": "Divide both values by 5.",
+              "work": "\\(0\\le y\\le1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One forgets to divide by 5, one is the domain and one allows negative roots."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Output values, not input values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "[0, 5]",
+            "[0, 1]",
+            "[−5, 5]",
+            "[−1, 1]"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -11204,6 +11204,57 @@
             "\\(x=\\dfrac{3}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(0<x<4\\) and \\(\\log_5(4-x)-\\log_53x=1\\), find the value of \\(x\\).",
+          "hint": "Join the two logs into one, then change to index form.",
+          "steps": [
+            {
+              "explain": "Subtracting logs divides the inputs.",
+              "work": "\\(\\log_5\\dfrac{4-x}{3x}=1\\)"
+            },
+            {
+              "explain": "Change to index form.",
+              "work": "\\(\\dfrac{4-x}{3x}=5\\)"
+            },
+            {
+              "explain": "Multiply out.",
+              "work": "\\(4-x=15x\\)"
+            },
+            {
+              "explain": "Solve. The answer lies in the allowed interval.",
+              "work": "\\(x=\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They subtract the inputs or set the fraction equal to 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(1\\)",
+            "\\(\\dfrac{4}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
