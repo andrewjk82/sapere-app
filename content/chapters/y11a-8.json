@@ -5254,6 +5254,57 @@
             "\\(n=8x-20y\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(10^x\\), given that \\(\\dfrac{4^x}{2^{x+1}}=\\dfrac{3}{5^x}\\). (You are not required to find the value of \\(x\\).)",
+          "hint": "Gather every power of x on one side.",
+          "steps": [
+            {
+              "explain": "Multiply both sides by both denominators.",
+              "work": "\\(4^x\\times5^x=3\\times2^{x+1}\\)"
+            },
+            {
+              "explain": "Combine the bases on the left.",
+              "work": "\\(20^x=3\\times2\\times2^x=6\\times2^x\\)"
+            },
+            {
+              "explain": "Divide by the power of two.",
+              "work": "\\(\\left(\\dfrac{20}{2}\\right)^x=6\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(10^x=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "3 forgets the extra factor of two."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Aim for \\(10^x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "6",
+            "3",
+            "1.5",
+            "12"
+          ],
+          "answer": 0
         }
       ]
     },

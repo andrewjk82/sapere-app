@@ -12677,6 +12677,49 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Two standard unbiased dice (with faces numbered 1 to 6) are rolled. What is the probability of rolling at least one six?",
+          "hint": "Think about the opposite event.",
+          "steps": [
+            {
+              "explain": "The opposite is no six on either die.",
+              "work": "\\(P(\\text{no six})=\\dfrac{5}{6}\\times\\dfrac{5}{6}=\\dfrac{25}{36}\\)"
+            },
+            {
+              "explain": "Subtract from one.",
+              "work": "\\(1-\\dfrac{25}{36}=\\dfrac{11}{36}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The third option is the chance of no six at all."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{11}{36}\\)",
+            "\\(\\dfrac{25}{36}\\)",
+            "\\(\\dfrac{5}{6}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -17182,6 +17225,155 @@
             "school": "North Sydney Boys High School",
             "grade": "12",
             "number": "24",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A bag contains 2 white and 5 yellow tokens. In a group of people, each person draws a token randomly from the bag, with replacement. If the token is white, they answer the question “Are you a smoker?” If a yellow token is drawn, they answer the question “Are you a non-smoker?” They then answer either “Yes” or “No”, depending on whether they smoke or not. Let \\(p\\) be the probability that a randomly selected person is a smoker.",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the probability that a randomly selected person answered “Yes” is given by \\(P(Yes)=\\dfrac{5-3p}{7}\\).",
+              "hint": "Split by the colour of the token.",
+              "steps": [
+                {
+                  "explain": "A white token gives Yes if the person smokes.",
+                  "work": "\\(\\dfrac{2}{7}\\times p\\)"
+                },
+                {
+                  "explain": "A yellow token gives Yes if the person does not smoke.",
+                  "work": "\\(\\dfrac{5}{7}\\times(1-p)\\)"
+                },
+                {
+                  "explain": "Add and simplify.",
+                  "work": "\\(\\dfrac{2p+5-5p}{7}=\\dfrac{5-3p}{7}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Two branches."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{2}{7}p+\\dfrac{5}{7}(1-p)=\\dfrac{5-3p}{7}\\)",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-adv-q31bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) It is now known that the group has 91 people and 50 of them answered “Yes”. (i) Find \\(p\\).",
+              "hint": "Set the formula equal to the observed fraction.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\dfrac{5-3p}{7}=\\dfrac{50}{91}\\)"
+                },
+                {
+                  "explain": "Multiply by 91.",
+                  "work": "\\(13(5-3p)=50\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(p=\\dfrac{15}{39}=\\dfrac{5}{13}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second is the chance of not smoking."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Use \\(P(Yes)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "31bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{5}{13}\\)",
+                "\\(\\dfrac{8}{13}\\)",
+                "\\(\\dfrac{50}{91}\\)",
+                "\\(\\dfrac{3}{13}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-adv-q31bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Given a person answered “No”, find the probability that they are a non-smoker.",
+              "hint": "Conditional probability with No.",
+              "steps": [
+                {
+                  "explain": "Chance of No.",
+                  "work": "\\(1-\\dfrac{50}{91}=\\dfrac{41}{91}\\)"
+                },
+                {
+                  "explain": "A non-smoker says No only with a white token.",
+                  "work": "\\(\\dfrac{2}{7}\\times\\dfrac{8}{13}=\\dfrac{16}{91}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{16}{91}\\div\\dfrac{41}{91}=\\dfrac{16}{41}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second ignores the condition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given",
+                  "note": "Divide by the chance of No."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "31bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{16}{41}\\)",
+                "\\(\\dfrac{8}{13}\\)",
+                "\\(\\dfrac{16}{91}\\)",
+                "\\(\\dfrac{25}{41}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "31",
             "origin": "teacher"
           }
         }

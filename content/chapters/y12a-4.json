@@ -25255,6 +25255,57 @@
             "\\(y'=(2x+1)\\cdot3^{2x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(2\\displaystyle\\int_0^1 7^{-2x}\\,dx\\) correct to three decimal places.",
+          "hint": "Integrate the exponential using its natural log.",
+          "steps": [
+            {
+              "explain": "Integral of a power of seven.",
+              "work": "\\(\\int7^{-2x}\\,dx=\\dfrac{7^{-2x}}{-2\\ln7}\\)"
+            },
+            {
+              "explain": "Put in the limits.",
+              "work": "\\(\\dfrac{1-7^{-2}}{2\\ln7}\\)"
+            },
+            {
+              "explain": "Multiply by the 2 in front.",
+              "work": "\\(\\dfrac{1-\\dfrac{1}{49}}{\\ln7}=\\dfrac{48}{49\\ln7}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\approx0.503\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "1.007 forgets the 2 from the power. 0.252 forgets the 2 in front."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three decimal places",
+              "note": "Divide by the log and by the inside coefficient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.503",
+            "1.007",
+            "0.252",
+            "−1.958"
+          ],
+          "answer": 0
         }
       ]
     },

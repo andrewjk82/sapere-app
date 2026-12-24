@@ -20730,6 +20730,117 @@
             "\\(-3072x^{11}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneygirls2022-adv-q14",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "The fourth term of a geometric series with common ratio \\(r=-0.9\\) is \\(-21141\\).",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-adv-q14a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the first term.",
+              "hint": "The fourth term is the first term times r cubed.",
+              "steps": [
+                {
+                  "explain": "Write the fourth term.",
+                  "work": "\\(ar^3=-21141\\)"
+                },
+                {
+                  "explain": "Cube the ratio.",
+                  "work": "\\((-0.9)^3=-0.729\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(a=\\dfrac{-21141}{-0.729}=29000\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Two negatives make a positive first term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first term",
+                  "note": "\\(T_n=ar^{n-1}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "options": [
+                "29 000",
+                "−29 000",
+                "23 490",
+                "15 412"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-adv-q14b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the sum of the first 18 terms, correct to one decimal place.",
+              "hint": "Use the geometric sum with a negative ratio.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_{18}=\\dfrac{a(1-r^{18})}{1-r}\\)"
+                },
+                {
+                  "explain": "An even power of a negative number is positive.",
+                  "work": "\\(r^{18}\\approx0.150095\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{29000(1-0.150095)}{1.9}\\approx12972.2\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong sign for r or drop a term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first 18 terms",
+                  "note": "Sum formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "12 972.2",
+                "246 527.8",
+                "15 263.2",
+                "17 553.9"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -35070,6 +35181,61 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-adv-q30",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Brendan and Michelle are taking turns in an eating competition. In the first round, Brendan eats one M&M, with a volume of 0.5 cm\\(^3\\), or half a millilitre, and Michelle then follows by eating two M&Ms. In the second round, Brendan eats three M&Ms and then Michelle eats four. If they continue in this manner, how many M&Ms will Brendan eat in the final round before he runs out of room in his stomach, if it can hold 3 Litres?",
+          "hint": "Brendan's amounts form an arithmetic series.",
+          "steps": [
+            {
+              "explain": "Brendan eats one, three, five and so on.",
+              "work": "\\(a=1,\\ d=2\\)"
+            },
+            {
+              "explain": "Find how many M&Ms fit.",
+              "work": "\\(\\dfrac{3000}{0.5}=6000\\)"
+            },
+            {
+              "explain": "Sum of n rounds.",
+              "work": "\\(S_n=\\dfrac{n}{2}\\left(2+2(n-1)\\right)=n^2\\)"
+            },
+            {
+              "explain": "Largest whole number of full rounds.",
+              "work": "\\(n^2\\le6000\\Rightarrow n=77\\)"
+            },
+            {
+              "explain": "The amount in that round.",
+              "work": "\\(T_{77}=1+76\\times2=153\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "77 is the number of rounds. 155 is the round he cannot finish."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "final round",
+              "note": "Count only full rounds."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          },
+          "options": [
+            "153",
+            "155",
+            "77",
+            "6000"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -51701,6 +51867,53 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-adv-q34",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(-\\dfrac{\\pi}{2}<x<\\dfrac{\\pi}{2}\\), simplify the expression below as a single trigonometric ratio, \\(\\sqrt{1+\\sin^2x+\\sin^4x+\\sin^6x+\\ldots}\\)",
+          "hint": "The terms inside form a geometric series.",
+          "steps": [
+            {
+              "explain": "Common ratio.",
+              "work": "\\(r=\\sin^2x<1\\)"
+            },
+            {
+              "explain": "Limiting sum.",
+              "work": "\\(\\dfrac{1}{1-\\sin^2x}=\\dfrac{1}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "Take the root; cosine is positive in this domain.",
+              "work": "\\(\\sqrt{\\dfrac{1}{\\cos^2x}}=\\sec x\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets that the sum is the reciprocal."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single trigonometric ratio",
+              "note": "Limiting sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sec x\\)",
+            "\\(\\cos x\\)",
+            "\\(\\text{cosec}\\,x\\)",
+            "\\(\\tan x\\)"
+          ],
+          "answer": 0
         }
       ]
     },

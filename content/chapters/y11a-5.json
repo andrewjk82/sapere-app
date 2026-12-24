@@ -21088,6 +21088,59 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(f(x)=|ax+b|\\) is shown below. Find the value of \\(a\\) and \\(b\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.0\" y1=\"190.0\" x2=\"329.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"336.0,190.0 328.0,193.2 328.0,186.8\" fill=\"#1e293b\"/><line x1=\"240.0\" y1=\"218.6\" x2=\"240.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"240.0,18.4 243.2,26.4 236.8,26.4\" fill=\"#1e293b\"/><text x=\"344.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"228.0\" y=\"26.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"187.0\" x2=\"40.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"80.0\" y1=\"187.0\" x2=\"80.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"120.0\" y1=\"187.0\" x2=\"120.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"160.0\" y1=\"187.0\" x2=\"160.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"200.0\" y1=\"187.0\" x2=\"200.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"280.0\" y1=\"187.0\" x2=\"280.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"320.0\" y1=\"187.0\" x2=\"320.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"237.0\" y1=\"168.0\" x2=\"243.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"237.0\" y1=\"146.0\" x2=\"243.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"237.0\" y1=\"124.0\" x2=\"243.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"237.0\" y1=\"102.0\" x2=\"243.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"237.0\" y1=\"80.0\" x2=\"243.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"237.0\" y1=\"58.0\" x2=\"243.0\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"237.0\" y1=\"36.0\" x2=\"243.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polyline points=\"104.0,22.8 180.0,190.0 256.0,22.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Use the vertex and the y-intercept.",
+          "steps": [
+            {
+              "explain": "The y-intercept (blue) gives the value of the inside at zero.",
+              "work": "\\(|b|=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.0\" y1=\"190.0\" x2=\"329.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"336.0,190.0 328.0,193.2 328.0,186.8\" fill=\"#1e293b\"/><line x1=\"240.0\" y1=\"218.6\" x2=\"240.0\" y2=\"24.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"240.0,18.4 243.2,26.4 236.8,26.4\" fill=\"#1e293b\"/><text x=\"344.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"228.0\" y=\"26.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"187.0\" x2=\"40.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"80.0\" y1=\"187.0\" x2=\"80.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"120.0\" y1=\"187.0\" x2=\"120.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"160.0\" y1=\"187.0\" x2=\"160.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"200.0\" y1=\"187.0\" x2=\"200.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"280.0\" y1=\"187.0\" x2=\"280.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"320.0\" y1=\"187.0\" x2=\"320.0\" y2=\"193.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"207.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"237.0\" y1=\"168.0\" x2=\"243.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"237.0\" y1=\"146.0\" x2=\"243.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"237.0\" y1=\"124.0\" x2=\"243.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"237.0\" y1=\"102.0\" x2=\"243.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"237.0\" y1=\"80.0\" x2=\"243.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"237.0\" y1=\"58.0\" x2=\"243.0\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"237.0\" y1=\"36.0\" x2=\"243.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polyline points=\"104.0,22.8 180.0,190.0 256.0,22.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"190.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"240.0\" cy=\"58.0\" r=\"5\" fill=\"#2563eb\"/><line x1=\"180.0\" y1=\"190.0\" x2=\"240.0\" y2=\"190.0\" stroke=\"#16a34a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"190.0\" x2=\"240.0\" y2=\"58.0\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "The vertex (red) is where the inside is zero.",
+              "work": "\\(a(-1.5)+b=0\\)"
+            },
+            {
+              "explain": "Take b positive and solve.",
+              "work": "\\(-1.5a+6=0\\Rightarrow a=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "A negative b with positive a would put the vertex on the right."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Vertex and intercept."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=4,\\ b=6\\)",
+            "\\(a=6,\\ b=4\\)",
+            "\\(a=4,\\ b=-6\\)",
+            "\\(a=-1.5,\\ b=6\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -23931,6 +23984,104 @@
             "\\(x=\\dfrac{3\\pi}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given that \\(f(x)=x^2+3\\) and \\(g(x)=x+4\\):",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-adv-q23a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find simplified expressions for \\(f(g(x))\\) and \\(g(f(x))\\).",
+              "hint": "Put one whole function inside the other.",
+              "steps": [
+                {
+                  "explain": "Put g inside f.",
+                  "work": "\\(f(g(x))=(x+4)^2+3=x^2+8x+19\\)"
+                },
+                {
+                  "explain": "Put f inside g.",
+                  "work": "\\(g(f(x))=(x^2+3)+4=x^2+7\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The order of composition matters, and the square has a middle term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplified",
+                  "note": "Order matters."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(f(g(x))=x^2+8x+19,\\ g(f(x))=x^2+7\\)",
+                "\\(f(g(x))=x^2+7,\\ g(f(x))=x^2+8x+19\\)",
+                "\\(f(g(x))=x^2+19,\\ g(f(x))=x^2+7\\)",
+                "\\(f(g(x))=x^3+4x^2+3x+12,\\ g(f(x))=x^2+7\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-adv-q23b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that \\(f(g(x))+g(f(x))=0\\) has no real roots.",
+              "hint": "Use the discriminant.",
+              "steps": [
+                {
+                  "explain": "Add the two results.",
+                  "work": "\\(2x^2+8x+26=0\\)"
+                },
+                {
+                  "explain": "Discriminant.",
+                  "work": "\\(\\Delta=8^2-4(2)(26)=-144\\)"
+                },
+                {
+                  "explain": "It is negative.",
+                  "work": "\\(\\Delta<0\\Rightarrow\\text{no real roots}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "no real roots",
+                  "note": "\\(\\Delta<0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "North Sydney Girls High School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "answer": "\\(2x^2+8x+26=0\\) has \\(\\Delta=64-208=-144<0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -30501,6 +30652,49 @@
           },
           "answer": "\\(g\\) starts at \\((-4,-1)\\) and passes through \\((-3,1)\\), \\((0,3)\\), \\((5,5)\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The only stationary point on the graph \\(y=f(x)\\) is the point \\((a,b)\\). What are the coordinates of the only stationary point on the graph \\(y=-f(2x)\\)?",
+          "hint": "Treat the change to x and the change to y separately.",
+          "steps": [
+            {
+              "explain": "Replacing x with 2x squashes the graph horizontally.",
+              "work": "\\(2x=a\\Rightarrow x=\\dfrac{a}{2}\\)"
+            },
+            {
+              "explain": "The minus sign outside reflects in the x-axis.",
+              "work": "\\(y=-b\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others reflect in the wrong axis or stretch."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "only stationary point",
+              "note": "Track the point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(\\dfrac{1}{2}a,-b\\right)\\)",
+            "\\((2a,-b)\\)",
+            "\\(\\left(-\\dfrac{1}{2}a,b\\right)\\)",
+            "\\((-2a,b)\\)"
+          ],
+          "answer": 0
         }
       ]
     },

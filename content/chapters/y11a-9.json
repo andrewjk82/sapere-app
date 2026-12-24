@@ -6378,6 +6378,48 @@
             "\\(m=\\dfrac{1}{9},\\ c=-\\dfrac{7}{9}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-adv-q25",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(f(x)=3-x^2\\) from first principles. You may use \\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\).",
+          "hint": "Expand \\(f(x+h)\\) carefully.",
+          "steps": [
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(\\dfrac{\\left(3-(x+h)^2\\right)-(3-x^2)}{h}\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(\\dfrac{3-x^2-2xh-h^2-3+x^2}{h}\\)"
+            },
+            {
+              "explain": "Cancel and divide by h.",
+              "work": "\\(-2x-h\\)"
+            },
+            {
+              "explain": "Take the limit.",
+              "work": "\\(f'(x)=-2x\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first principles",
+              "note": "Use the limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\lim_{h\\to0}(-2x-h)=-2x\\)",
+          "manual": true
         }
       ]
     },
