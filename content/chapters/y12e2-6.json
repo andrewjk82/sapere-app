@@ -6419,6 +6419,147 @@
             "\\(\\dfrac12\\ln(x^4+x^2+1)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{x\\,dx}{\\sqrt[3]{x^2+1}}\\)?",
+          "hint": "Let \\(u=x^2+1\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(du=2x\\,dx\\).",
+              "work": "\\(\\dfrac12\\int u^{-\\frac13}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\times\\dfrac32u^{\\frac23}=\\dfrac34u^{\\frac23}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Include the one half from \\(du\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "u = x² + 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac32\\sqrt[3]{(x^2+1)^2}+C\\)",
+            "\\(\\dfrac12\\sqrt[3]{(x^2+1)^2}+C\\)",
+            "\\(\\dfrac34\\sqrt[3]{(x^2+1)^2}+C\\)",
+            "\\(\\dfrac23\\sqrt[3]{(x^2+1)^2}+C\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "kinross2023-ext2-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use the substitution \\(x=\\tan^2\\theta\\), \\(0\\le\\theta\\le\\dfrac{\\pi}{2}\\) to evaluate in simplest exact form \\(\\displaystyle\\int_0^1\\dfrac{\\sqrt x}{(1+x)^3}\\,dx\\)",
+          "hint": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(dx=2\\tan\\theta\\sec^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\cos^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Double angles.",
+              "work": "\\(\\dfrac14\\int_0^{\\frac{\\pi}{4}}(1-\\cos4\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{\\pi}{16}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The upper limit is \\(\\dfrac{\\pi}{4}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "\\(x=\\tan^2\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{16}\\)",
+            "\\(\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac{\\pi}{32}\\)",
+            "\\(\\dfrac14\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q15e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate, to two decimal places: \\(\\displaystyle\\int_3^5\\dfrac{2x-1}{3x+2}\\,dx\\)",
+          "hint": "Write \\(2x-1=\\dfrac23(3x+2)-\\dfrac73\\).",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int_3^5\\left(\\dfrac23-\\dfrac{7}{3(3x+2)}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac{2x}{3}-\\dfrac79\\ln(3x+2)\\right]_3^5\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac43-\\dfrac79\\ln\\dfrac{17}{11}\\approx0.99\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Divide by 3 again after splitting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "Divide first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "15e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.99\\)",
+            "\\(1.67\\)",
+            "\\(0.32\\)",
+            "\\(1.33\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10590,6 +10731,109 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Partial fractions.",
+          "parts": [
+            {
+              "id": "kinross2023-ext2-q16bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find real numbers \\(A,B,C\\) and \\(D\\) such that \\(\\dfrac{5x^3-3x^2+2x-1}{x^2(x^2+1)}=\\dfrac Ax+\\dfrac{B}{x^2}+\\dfrac{Cx+D}{x^2+1}\\)",
+              "hint": "Clear denominators and compare coefficients.",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\(5x^3-3x^2+2x-1=Ax(x^2+1)+B(x^2+1)+(Cx+D)x^2\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(B=-1,\\ A=2,\\ C=3,\\ D=-2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check each power of \\(x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find real numbers",
+                  "note": "Coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=2\\), \\(B=-1\\), \\(C=3\\), \\(D=-2\\)",
+                "\\(A=2\\), \\(B=-1\\), \\(C=3\\), \\(D=-4\\)",
+                "\\(A=-2\\), \\(B=1\\), \\(C=7\\), \\(D=-2\\)",
+                "\\(A=2\\), \\(B=-1\\), \\(C=5\\), \\(D=-3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "kinross2023-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence find \\(\\displaystyle\\int\\dfrac{5x^3-3x^2+2x-1}{x^2(x^2+1)}\\,dx\\).",
+              "hint": "Split the last fraction.",
+              "steps": [
+                {
+                  "explain": "Terms.",
+                  "work": "\\(\\dfrac2x-\\dfrac{1}{x^2}+\\dfrac{3x}{x^2+1}-\\dfrac{2}{x^2+1}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(2\\ln|x|+\\dfrac1x+\\dfrac32\\ln(x^2+1)-2\\tan^{-1}x+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\displaystyle\\int -x^{-2}dx=x^{-1}\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Four terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\ln|x|+\\dfrac1x+\\dfrac32\\ln(x^2+1)-2\\tan^{-1}x+C\\)",
+                "\\(2\\ln|x|-\\dfrac1x+\\dfrac32\\ln(x^2+1)-2\\tan^{-1}x+C\\)",
+                "\\(2\\ln|x|+\\dfrac1x+3\\ln(x^2+1)-2\\tan^{-1}x+C\\)",
+                "\\(2\\ln|x|+\\dfrac1x+\\dfrac32\\ln(x^2+1)+2\\tan^{-1}x+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13146,6 +13390,92 @@
             "\\(\\sin^{-1}\\dfrac{2x-1}{2}+C\\)",
             "\\(\\dfrac12\\sin^{-1}(2x-1)+C\\)",
             "\\(\\dfrac14\\sin^{-1}\\dfrac{2x-1}{2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{1}{x^2-\\sqrt3\\,x+1}\\,dx\\)?",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(\\left(x-\\dfrac{\\sqrt3}{2}\\right)^2+\\dfrac14\\)"
+            },
+            {
+              "explain": "Use \\(a=\\dfrac12\\).",
+              "work": "\\(2\\tan^{-1}(2x-\\sqrt3)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The factor in front is \\(\\dfrac1a=2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}(x-\\sqrt3)+C\\)",
+            "\\(2\\tan^{-1}(x-\\sqrt3)+C\\)",
+            "\\(\\tan^{-1}(2x-\\sqrt3)+C\\)",
+            "\\(2\\tan^{-1}(2x-\\sqrt3)+C\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "kinross2023-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By completing the square, find \\(\\displaystyle\\int\\dfrac{1}{9x^2+6x+5}\\,dx\\).",
+          "hint": "\\(9x^2+6x+5=(3x+1)^2+4\\).",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\((3x+1)^2+4\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac13\\times\\dfrac12\\tan^{-1}\\dfrac{3x+1}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Divide by 3 for the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "completing the square",
+              "note": "(3x+1)² + 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac16\\tan^{-1}\\dfrac{3x+1}{2}+C\\)",
+            "\\(\\dfrac12\\tan^{-1}\\dfrac{3x+1}{2}+C\\)",
+            "\\(\\dfrac13\\tan^{-1}(3x+1)+C\\)",
+            "\\(\\dfrac16\\tan^{-1}(3x+1)+C\\)"
           ],
           "answer": 0
         }
@@ -16312,6 +16642,53 @@
             "\\(F(t)=te^{t}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "kinross2023-ext2-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\pi}x^2\\sin x\\,dx\\)",
+          "hint": "Integrate by parts twice.",
+          "steps": [
+            {
+              "explain": "First.",
+              "work": "\\(\\left[-x^2\\cos x\\right]_0^{\\pi}+\\int_0^{\\pi}2x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Second.",
+              "work": "\\(\\left[2x\\sin x\\right]_0^{\\pi}-\\int_0^{\\pi}2\\sin x\\,dx=-4\\)"
+            },
+            {
+              "explain": "Total.",
+              "work": "\\(\\pi^2-4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\cos\\pi=-1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Parts twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi^2-4\\)",
+            "\\(\\pi^2+4\\)",
+            "\\(\\pi^2-2\\)",
+            "\\(\\pi^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18102,6 +18479,49 @@
             "\\(\\sin x+\\dfrac{2}{3}\\sin^3x+\\dfrac15\\sin^5x+C\\)",
             "\\(\\dfrac16\\cos^6x+C\\)",
             "\\(\\sin x-\\dfrac13\\sin^3x+\\dfrac15\\sin^5x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(\\displaystyle\\int_{-k}^{k}\\{f(x)-f(-x)\\}\\,dx\\)?",
+          "hint": "Is the integrand odd or even?",
+          "steps": [
+            {
+              "explain": "Let \\(g(x)=f(x)-f(-x)\\).",
+              "work": "\\(g(-x)=-g(x)\\)"
+            },
+            {
+              "explain": "Odd over a symmetric interval.",
+              "work": "\\(0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "This holds for every \\(f\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Odd integrand."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\)",
+            "\\(\\displaystyle\\int_0^kf(x)\\,dx\\)",
+            "\\(2\\displaystyle\\int_0^kf(x)\\,dx\\)",
+            "\\(4\\displaystyle\\int_0^kf(x)\\,dx\\)"
           ],
           "answer": 0
         }

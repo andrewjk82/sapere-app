@@ -4666,6 +4666,99 @@
             "\\(p=13\\), \\(q=-4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What are the values of real numbers \\(p\\) and \\(q\\) such that \\(2-i\\) is a root of the equation \\(z^3+pz+q=0\\)?",
+          "hint": "Use the conjugate and the sum of roots.",
+          "steps": [
+            {
+              "explain": "Roots.",
+              "work": "\\(2\\pm i,\\ -4\\)"
+            },
+            {
+              "explain": "Pairs and product.",
+              "work": "\\(p=5-16=-11,\\ q=-(5)(-4)=20\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(q\\) is minus the product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "root",
+              "note": "Conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=-11\\) and \\(q=-20\\)",
+            "\\(p=-11\\) and \\(q=20\\)",
+            "\\(p=11\\) and \\(q=-20\\)",
+            "\\(p=11\\) and \\(q=20\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "kinross2023-ext2-q15b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The roots \\(\\alpha,\\beta,\\gamma,\\delta\\) of the equation \\(z^4+az^3+bz^2+cz+d=0\\) (\\(a,b,c,d\\) real) are represented by the vertices of square \\(PQRS\\) in an Argand diagram. Each of the four quadrants contains exactly one vertex of the square, and one of the roots of the equation is \\(1+2i\\). Find the values of \\(a\\) and \\(d\\).",
+          "hint": "Real coefficients force conjugate vertices.",
+          "steps": [
+            {
+              "explain": "\\(1-2i\\) is a vertex, so the side is 4. The others are \\(-3\\pm2i\\).",
+              "work": "\\(1\\pm2i,\\ -3\\pm2i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"39.0\" y1=\"120.0\" x2=\"298.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"305.0,120.0 297.0,123.2 297.0,116.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"225.0\" x2=\"200.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,15.0 203.2,23.0 196.8,23.0\" fill=\"#1e293b\"/><text x=\"319.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"200.0\" y=\"7.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polygon points=\"235.0,50.0 95.0,50.0 95.0,190.0 235.0,190.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"235.0\" cy=\"50.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"257.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + 2i</text><circle cx=\"95.0\" cy=\"50.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"79.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3 + 2i</text><circle cx=\"95.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"79.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3 − 2i</text><circle cx=\"235.0\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"257.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − 2i</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum of roots.",
+              "work": "\\(-a=-4\\Rightarrow a=4\\)"
+            },
+            {
+              "explain": "Product.",
+              "work": "\\(d=5\\times13=65\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(5\\pm2i\\) would leave two quadrants empty."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "square",
+              "note": "Conjugate pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=4\\), \\(d=65\\)",
+            "\\(a=-4\\), \\(d=65\\)",
+            "\\(a=4\\), \\(d=25\\)",
+            "\\(a=0\\), \\(d=25\\)"
+          ],
+          "answer": 0
         }
       ]
     },

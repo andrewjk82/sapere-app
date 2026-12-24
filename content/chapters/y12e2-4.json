@@ -4751,6 +4751,84 @@
             "number": "15d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the magnitude of the vector \\(\\underset{\\sim}{i}-3\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)?",
+          "hint": "Square each component and add.",
+          "steps": [
+            {
+              "explain": "Magnitude.",
+              "work": "\\(\\sqrt{1+9+25}=\\sqrt{35}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The square root is needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "magnitude",
+              "note": "3D length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{17}\\)",
+            "\\(\\sqrt{35}\\)",
+            "\\(17\\)",
+            "\\(35\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "kinross2023-ext2-q13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The point \\(A\\) has position vector \\(\\overrightarrow{OA}=2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\) relative to an origin \\(O\\). Find a unit vector parallel to \\(\\overrightarrow{OA}\\).",
+          "hint": "Divide by the magnitude.",
+          "steps": [
+            {
+              "explain": "Magnitude.",
+              "work": "\\(\\sqrt{4+36+9}=7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "49 is the square of the magnitude."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Divide by 7."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac17\\left(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\dfrac{1}{49}\\left(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\dfrac15\\left(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\dfrac{1}{\\sqrt{31}}\\left(2\\underset{\\sim}{i}+6\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8379,6 +8457,135 @@
             "Both parallel and perpendicular"
           ],
           "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "With respect to a fixed origin \\(O\\), the lines \\(L_1\\) and \\(L_2\\) have vector equations \\(\\underset{\\sim}{r_1}=(-9+2\\lambda)\\underset{\\sim}{i}+\\lambda\\underset{\\sim}{j}+(10-\\lambda)\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{r_2}=(3+3\\mu)\\underset{\\sim}{i}+(1-\\mu)\\underset{\\sim}{j}+(17+5\\mu)\\underset{\\sim}{k}\\) respectively where \\(\\lambda,\\mu\\) are scalar parameters. The point \\(A\\) with position vector \\(5\\underset{\\sim}{i}+7\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\) lies on \\(L_1\\). The point \\(B\\) is the reflection of the point \\(A\\) in the line \\(L_2\\).",
+          "parts": [
+            {
+              "id": "kinross2023-ext2-q16ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the position vector of the point of intersection \\(P\\) of the lines \\(L_1\\) and \\(L_2\\).",
+              "hint": "Equate components.",
+              "steps": [
+                {
+                  "explain": "\\(\\lambda=1-\\mu\\) in the first equation.",
+                  "work": "\\(\\mu=-2,\\ \\lambda=3\\)"
+                },
+                {
+                  "explain": "Check third: \\(10-3=17-10\\).",
+                  "work": "\\(P=(-3,3,7)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Always test the third equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersection",
+                  "note": "Equate components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-3\\underset{\\sim}{i}+3\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{i}+\\underset{\\sim}{j}+17\\underset{\\sim}{k}\\)",
+                "\\(-3\\underset{\\sim}{i}+3\\underset{\\sim}{j}+13\\underset{\\sim}{k}\\)",
+                "\\(-9\\underset{\\sim}{i}+10\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "kinross2023-ext2-q16aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that \\(L_1\\) and \\(L_2\\) are perpendicular to each other.",
+              "hint": "Dot the direction vectors.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(6-1-5=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Directions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "\\((2,1,-1)\\cdot(3,-1,5)=0\\).",
+              "manual": true
+            },
+            {
+              "id": "kinross2023-ext2-q16aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the position vector of the point \\(B\\).",
+              "hint": "\\(AP\\) is perpendicular to \\(L_2\\), so \\(P\\) is the midpoint of \\(AB\\).",
+              "steps": [
+                {
+                  "explain": "Reflect.",
+                  "work": "\\(B=2P-A=(-11,-1,11)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "This uses part (ii): \\(A\\) is on \\(L_1\\perp L_2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "position vector",
+                  "note": "P is the midpoint."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-11\\underset{\\sim}{i}-\\underset{\\sim}{j}+11\\underset{\\sim}{k}\\)",
+                "\\(-8\\underset{\\sim}{i}-4\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)",
+                "\\(13\\underset{\\sim}{i}+11\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+                "\\(\\underset{\\sim}{i}+5\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19350,6 +19557,49 @@
             "\\(\\dfrac{26}{3}\\left(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\right)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "kinross2023-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the size of the acute angle \\(\\theta\\) between the vectors \\(\\underset{\\sim}{a}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{b}=2\\underset{\\sim}{i}-2\\underset{\\sim}{k}\\)?",
+          "hint": "Use the dot product.",
+          "steps": [
+            {
+              "explain": "Dot product and lengths.",
+              "work": "\\(a\\cdot b=6,\\ |a|=\\sqrt6,\\ |b|=\\sqrt8\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{6}{\\sqrt{48}}=\\dfrac{\\sqrt3}{2},\\ \\theta=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\underset{\\sim}{b}\\) has no \\(\\underset{\\sim}{j}\\) component."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acute angle",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta=\\dfrac{\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{5}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{4}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

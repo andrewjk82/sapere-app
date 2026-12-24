@@ -9578,6 +9578,138 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kinross2023-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement \\(P(x)\\) is odd \\(\\Rightarrow P'(x)\\) is even where \\(P(x)\\) is a non-zero polynomial. Which of the following is correct?",
+          "hint": "A contrapositive has the same truth value as the statement. Test the converse with a constant term.",
+          "steps": [
+            {
+              "explain": "The statement is true: odd powers differentiate to even powers.",
+              "work": "\\(\\text{contrapositive true}\\)"
+            },
+            {
+              "explain": "Converse fails for \\(P=x^3+1\\).",
+              "work": "\\(P'=3x^2\\ \\text{even},\\ P\\ \\text{not odd}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A constant disappears on differentiation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct",
+              "note": "Constant term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "The contrapositive statement is false and the converse statement is false.",
+            "The contrapositive statement is true and the converse statement is false.",
+            "The contrapositive statement is false and the converse statement is true.",
+            "The contrapositive statement is true and the converse statement is true."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "kinross2023-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Primes of the form \\(2^n-1\\).",
+          "parts": [
+            {
+              "id": "kinross2023-ext2-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\((2^p-1)\\left(1+2^p+2^{2p}+\\cdots+2^{(q-1)p}\\right)=2^{pq}-1\\) for positive integers \\(p,q\\).",
+              "hint": "Sum the series.",
+              "steps": [
+                {
+                  "explain": "Geometric series.",
+                  "work": "\\(1+2^p+\\cdots+2^{(q-1)p}=\\dfrac{2^{pq}-1}{2^p-1}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(2^{pq}-1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "It is a geometric series with ratio \\(2^p\\).",
+              "manual": true
+            },
+            {
+              "id": "kinross2023-ext2-q12aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, use the contrapositive to prove the statement If \\(2^n-1\\) is prime, then \\(n\\) is prime",
+              "hint": "Start with \\(n\\) not prime.",
+              "steps": [
+                {
+                  "explain": "\\(n=1\\) gives 1, not prime. Otherwise \\(n=pq\\) with \\(p,q>1\\).",
+                  "work": "\\(2^n-1=(2^p-1)(1+2^p+\\cdots+2^{(q-1)p})\\)"
+                },
+                {
+                  "explain": "Both factors exceed 1.",
+                  "work": "\\(2^n-1\\ \\text{is not prime}\\)"
+                },
+                {
+                  "explain": "The contrapositive holds.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Proper factors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "answer": "If \\(n=pq\\) with \\(p,q>1\\) then \\(2^p-1\\) is a proper factor.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15329,6 +15461,87 @@
             "school": "Killara",
             "grade": "12",
             "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kinross2023-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(a,b\\) and \\(c\\) be real numbers such that \\(a>b>c>1\\).",
+          "parts": [
+            {
+              "id": "kinross2023-ext2-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(a^{a-b}b^{b-c}>c^{a-c}\\).",
+              "hint": "Replace the bases by \\(c\\).",
+              "steps": [
+                {
+                  "explain": "Positive indices.",
+                  "work": "\\(a^{a-b}>c^{a-b},\\ b^{b-c}>c^{b-c}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(a^{a-b}b^{b-c}>c^{a-c}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Smaller base."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "\\(a>c\\) and \\(b>c\\) with positive indices.",
+              "manual": true
+            },
+            {
+              "id": "kinross2023-ext2-q14dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence show that \\(a^ab^bc^c>a^bb^cc^a\\).",
+              "hint": "Multiply both sides.",
+              "steps": [
+                {
+                  "explain": "Multiply (i) by \\(a^bb^cc^c>0\\).",
+                  "work": "\\(a^ab^bc^c>a^bb^cc^{a}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Multiply."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Kinross Wolaroi",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "Multiply (i) by \\(a^bb^cc^c\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "14d",
             "origin": "teacher"
           }
         }
@@ -22411,6 +22624,44 @@
             "I and II are both true."
           ],
           "answer": 0
+        },
+        {
+          "id": "kinross2023-ext2-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that \\(\\ln(1+x)>\\dfrac{2x}{x+2}\\) for x > 0",
+          "hint": "Differentiate the difference.",
+          "steps": [
+            {
+              "explain": "Let",
+              "work": "\\(f(x)=\\ln(1+x)-\\dfrac{2x}{x+2}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(f'=\\dfrac{1}{1+x}-\\dfrac{4}{(x+2)^2}=\\dfrac{x^2}{(1+x)(x+2)^2}>0\\)"
+            },
+            {
+              "explain": "\\(f(0)=0\\) and \\(f\\) increases.",
+              "work": "\\(f(x)>0\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Increasing function."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kinross Wolaroi School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Kinross Wolaroi",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\dfrac{x^2}{(1+x)(x+2)^2}>0\\) and \\(f(0)=0\\).",
+          "manual": true
         }
       ]
     },
