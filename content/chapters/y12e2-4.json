@@ -4171,7 +4171,11 @@
               "hint": "Square, add, square root.",
               "steps": [
                 {
-                  "explain": "Distance.",
+                  "explain": "Use the distance formula from \\((0,0,0)\\).",
+                  "work": "\\(\\sqrt{4^2+(-6)^2+3^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
                   "work": "\\(\\sqrt{16+36+9}=\\sqrt{61}\\)"
                 },
                 {
@@ -4210,8 +4214,16 @@
               "hint": "Drop the \\(x\\) coordinate.",
               "steps": [
                 {
-                  "explain": "Nearest point on the axis is \\((4,0,0)\\).",
-                  "work": "\\(\\sqrt{36+9}=\\sqrt{45}=3\\sqrt5\\)"
+                  "explain": "The nearest point on the \\(x\\)-axis keeps the same \\(x\\).",
+                  "work": "\\((4,0,0)\\)"
+                },
+                {
+                  "explain": "The distance uses only \\(y\\) and \\(z\\).",
+                  "work": "\\(\\sqrt{(-6)^2+3^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\sqrt{45}=3\\sqrt5\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4266,8 +4278,16 @@
               "hint": "End minus start.",
               "steps": [
                 {
-                  "explain": "\\(B-A\\).",
-                  "work": "\\((-2,2,-1)\\)"
+                  "explain": "A vector is the end point minus the start point.",
+                  "work": "\\(\\overrightarrow{AB}=B-A\\)"
+                },
+                {
+                  "explain": "Subtract components.",
+                  "work": "\\((-1-1,\\ 2-0,\\ 4-5)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4305,8 +4325,20 @@
               "hint": "\\(\\overrightarrow{DC}=\\overrightarrow{AB}\\).",
               "steps": [
                 {
-                  "explain": "So \\(D=C-\\overrightarrow{AB}\\).",
-                  "work": "\\((3,5,2)-(-2,2,-1)=(5,3,3)\\)"
+                  "explain": "In a parallelogram \\(ABCD\\), \\(DC\\) equals \\(AB\\).",
+                  "work": "\\(\\overrightarrow{DC}=\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(D=C-\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\((3,5,2)-(-2,2,-1)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\((5,3,3)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4344,16 +4376,24 @@
               "hint": "Test one angle of the parallelogram.",
               "steps": [
                 {
-                  "explain": "Adjacent sides.",
-                  "work": "\\(\\overrightarrow{AB}=(-2,2,-1),\\ \\overrightarrow{AD}=(4,3,-2)\\)"
+                  "explain": "Find two adjacent sides.",
+                  "work": "\\(\\overrightarrow{AB}=(-2,2,-1)\\)"
                 },
                 {
-                  "explain": "Dot product.",
+                  "explain": "And the other.",
+                  "work": "\\(\\overrightarrow{AD}=(4,3,-2)\\)"
+                },
+                {
+                  "explain": "Take the dot product.",
                   "work": "\\(-8+6+2=0\\)"
                 },
                 {
+                  "explain": "The angle at \\(A\\) is a right angle.",
+                  "work": "\\(\\angle DAB=90^\\circ\\)"
+                },
+                {
                   "explain": "A parallelogram with a right angle is a rectangle.",
-                  "work": "\\(ABCD\\ \\text{is a rectangle}\\ \\blacksquare\\)"
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -4399,12 +4439,20 @@
               "hint": "Use the \\(x\\) component to find \\(\\lambda\\).",
               "steps": [
                 {
-                  "explain": "\\(x=0\\).",
-                  "work": "\\(2-\\lambda=0,\\ \\lambda=2\\)"
+                  "explain": "\\(P\\) has \\(x=0\\).",
+                  "work": "\\(2-\\lambda=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(y=7,\\ z=1\\)"
+                  "explain": "Solve.",
+                  "work": "\\(\\lambda=2\\)"
+                },
+                {
+                  "explain": "Find \\(y\\).",
+                  "work": "\\(y=1+3(2)=7\\)"
+                },
+                {
+                  "explain": "Find \\(z\\).",
+                  "work": "\\(z=-1+2=1\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4442,11 +4490,19 @@
               "hint": "\\(\\overrightarrow{OQ}\\cdot d=0\\).",
               "steps": [
                 {
-                  "explain": "Dot product.",
-                  "work": "\\(-(2-\\lambda)+3(1+3\\lambda)+(-1+\\lambda)=11\\lambda=0\\)"
+                  "explain": "A general point on the line is this.",
+                  "work": "\\(Q=(2-\\lambda,\\ 1+3\\lambda,\\ -1+\\lambda)\\)"
                 },
                 {
-                  "explain": "So \\(\\lambda=0\\).",
+                  "explain": "\\(OQ\\) is perpendicular to the direction \\((-1,3,1)\\).",
+                  "work": "\\(-(2-\\lambda)+3(1+3\\lambda)+(-1+\\lambda)=0\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(11\\lambda=0\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(Q=(2,1,-1)\\)"
                 },
                 {
@@ -4485,12 +4541,24 @@
               "hint": "The right angle is at \\(Q\\).",
               "steps": [
                 {
-                  "explain": "Sides.",
-                  "work": "\\(|OQ|=\\sqrt6,\\ |PQ|=\\sqrt{4+36+4}=\\sqrt{44}\\)"
+                  "explain": "The angle at \\(Q\\) is a right angle since \\(OQ\\perp L\\).",
+                  "work": "\\(\\text{Area}=\\dfrac12|OQ|\\,|PQ|\\)"
                 },
                 {
-                  "explain": "Area.",
-                  "work": "\\(\\dfrac12\\sqrt6\\sqrt{44}=\\sqrt{66}\\)"
+                  "explain": "First side.",
+                  "work": "\\(|OQ|=\\sqrt{4+1+1}=\\sqrt6\\)"
+                },
+                {
+                  "explain": "Second side, with \\(P=(0,7,1)\\).",
+                  "work": "\\(|PQ|=\\sqrt{4+36+4}=\\sqrt{44}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\dfrac12\\sqrt{264}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\sqrt{66}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9210,12 +9278,20 @@
               "hint": "Compare the direction vectors.",
               "steps": [
                 {
-                  "explain": "Suppose \\((4,-11,3)=k(1,4,1)\\). The first entry gives \\(k=4\\), but then the second would be 16.",
-                  "work": "\\(4\\ne k\\ \\text{consistently}\\)"
+                  "explain": "Parallel lines have direction vectors that are multiples.",
+                  "work": "\\((4,-11,3)=k(1,4,1)\\)"
                 },
                 {
-                  "explain": "So not parallel.",
-                  "work": "\\(r_1\\nparallel r_2\\)"
+                  "explain": "The first entry would need this.",
+                  "work": "\\(k=4\\)"
+                },
+                {
+                  "explain": "The second would then be 16, not \\(-11\\).",
+                  "work": "\\(4k=16\\ne-11\\)"
+                },
+                {
+                  "explain": "So the lines are not parallel.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9244,16 +9320,28 @@
               "hint": "Solve two equations and test the third.",
               "steps": [
                 {
-                  "explain": "Components.",
-                  "work": "\\(2+\\lambda=-4+4\\mu,\\ 1+\\lambda=2+3\\mu\\)"
+                  "explain": "Equate the components.",
+                  "work": "\\(2+\\lambda=-4+4\\mu,\\ -3+4\\lambda=6-11\\mu,\\ 1+\\lambda=2+3\\mu\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(\\mu=7,\\ \\lambda=22\\)"
+                  "explain": "Subtract the third from the first.",
+                  "work": "\\(1=-6+\\mu\\ \\Rightarrow\\ \\mu=7\\)"
                 },
                 {
-                  "explain": "Second equation.",
-                  "work": "\\(-3+88=85,\\ 6-77=-71\\)"
+                  "explain": "Then",
+                  "work": "\\(\\lambda=22\\)"
+                },
+                {
+                  "explain": "Test the second equation on the left.",
+                  "work": "\\(-3+4(22)=85\\)"
+                },
+                {
+                  "explain": "And on the right.",
+                  "work": "\\(6-11(7)=-71\\)"
+                },
+                {
+                  "explain": "They differ, so the lines do not intersect.",
+                  "work": "\\(85\\ne-71\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14021,16 +14109,28 @@
           "hint": "Look at \\(x\\) and \\(y\\) together, then \\(z\\).",
           "steps": [
             {
-              "explain": "\\(x^2+y^2=\\cos^2t+\\sin^2t\\).",
-              "work": "\\(x^2+y^2=1\\)"
+              "explain": "Look at the \\(x\\) and \\(y\\) parts.",
+              "work": "\\(x^2+y^2=\\cos^2t+\\sin^2t=1\\)"
             },
             {
-              "explain": "Start point.",
+              "explain": "So the point stays on a cylinder of radius 1 and circles anticlockwise seen from above.",
+              "work": "\\(r=1\\)"
+            },
+            {
+              "explain": "Find the start.",
               "work": "\\(t=0:\\ (1,0,0)\\)"
             },
             {
-              "explain": "\\(z=t\\) increases steadily; one turn takes \\(t=2\\pi\\).",
-              "work": "\\(\\text{rises }2\\pi\\ \\text{per turn}\\)"
+              "explain": "The height increases steadily.",
+              "work": "\\(z=t\\)"
+            },
+            {
+              "explain": "One revolution takes \\(t=2\\pi\\).",
+              "work": "\\(\\text{rise per turn}=2\\pi\\)"
+            },
+            {
+              "explain": "The curve is a circular helix about the \\(z\\)-axis.",
+              "work": "\\(\\text{helix}\\)"
             }
           ],
           "keyPoints": [
@@ -20729,16 +20829,20 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\) and keep the sign.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(2-6-1=-5\\)"
+              "explain": "Find the dot product.",
+              "work": "\\(2(1)+(-3)(2)+1(-1)=-5\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(\\sqrt{14},\\ \\sqrt6\\)"
+              "explain": "Find the lengths.",
+              "work": "\\(\\sqrt{14},\\quad\\sqrt6\\)"
             },
             {
-              "explain": "Angle.",
-              "work": "\\(\\cos\\theta=-\\dfrac{5}{\\sqrt{84}},\\ \\theta\\approx123^\\circ\\)"
+              "explain": "Use the angle formula.",
+              "work": "\\(\\cos\\theta=-\\dfrac{5}{\\sqrt{84}}\\)"
+            },
+            {
+              "explain": "Take inverse cosine.",
+              "work": "\\(\\theta\\approx123^\\circ\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20776,16 +20880,20 @@
           "hint": "Projecting ON \\(q\\) gives a multiple of \\(q\\).",
           "steps": [
             {
+              "explain": "The projection formula is this.",
+              "work": "\\(\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{q}|^2}\\underset{\\sim}{q}\\)"
+            },
+            {
               "explain": "Dot product.",
               "work": "\\(6-8-12=-14\\)"
             },
             {
-              "explain": "Length squared of \\(q\\).",
+              "explain": "Squared length of \\(q\\).",
               "work": "\\(4+4+1=9\\)"
             },
             {
-              "explain": "Projection.",
-              "work": "\\(-\\dfrac{14}{9}\\left(2i+2j-k\\right)\\)"
+              "explain": "So",
+              "work": "\\(-\\dfrac{14}{9}\\left(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20823,16 +20931,24 @@
           "hint": "Set the dot product to zero.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\lambda(\\lambda-1)+2-8=0\\)"
+              "explain": "Perpendicular means the dot product is zero.",
+              "work": "\\(\\lambda(\\lambda-1)+1(2)+2(-4)=0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\lambda^2-\\lambda-6=0\\)"
             },
             {
               "explain": "Factorise.",
               "work": "\\((\\lambda-3)(\\lambda+2)=0\\)"
             },
             {
-              "explain": "Substitute both values.",
-              "work": "\\(\\lambda=3,\\ -2\\)"
+              "explain": "For \\(\\lambda=3\\).",
+              "work": "\\(a=(3,1,2),\\ b=(2,2,-4)\\)"
+            },
+            {
+              "explain": "For \\(\\lambda=-2\\).",
+              "work": "\\(a=(-2,1,2),\\ b=(-3,2,-4)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

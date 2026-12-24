@@ -6359,12 +6359,20 @@
           "hint": "Let \\(u=\\log_ex\\).",
           "steps": [
             {
-              "explain": "Substitute \\(du=\\dfrac{dx}{x}\\).",
+              "explain": "Let \\(u=\\log_ex\\).",
+              "work": "\\(du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Rewrite.",
               "work": "\\(\\int u^{-2}\\,du\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(-\\dfrac{1}{u}+c=-\\dfrac{1}{\\log_ex}+c\\)"
+              "work": "\\(-\\dfrac1u+c\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(-\\dfrac{1}{\\log_ex}+c\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6402,20 +6410,28 @@
           "hint": "Try \\(x=3\\sec\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(x=3\\sec\\theta,\\ dx=3\\sec\\theta\\tan\\theta\\,d\\theta\\)"
+              "explain": "Use a secant substitution.",
+              "work": "\\(x=3\\sec\\theta,\\quad dx=3\\sec\\theta\\tan\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(3\\sqrt2\\to\\dfrac{\\pi}{4},\\ 6\\to\\dfrac{\\pi}{3}\\)"
+              "explain": "Change the limits.",
+              "work": "\\(3\\sqrt2\\to\\dfrac{\\pi}{4},\\quad6\\to\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the root.",
+              "work": "\\(\\sqrt{9\\sec^2\\theta-9}=3\\tan\\theta\\)"
+            },
+            {
+              "explain": "Simplify the integrand.",
               "work": "\\(\\dfrac19\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\dfrac19\\left(\\dfrac{\\sqrt3}{2}-\\dfrac{\\sqrt2}{2}\\right)=\\dfrac{\\sqrt3-\\sqrt2}{18}\\)"
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac19\\left(\\sin\\dfrac{\\pi}{3}-\\sin\\dfrac{\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac{\\sqrt3-\\sqrt2}{18}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11480,16 +11496,24 @@
               "hint": "Clear denominators, then substitute \\(x=2\\) and \\(x=0\\).",
               "steps": [
                 {
-                  "explain": "Identity.",
+                  "explain": "Multiply both sides by \\(x^2(2-x)\\).",
                   "work": "\\(5=(ax+b)(2-x)+cx^2\\)"
                 },
                 {
-                  "explain": "\\(x=2\\) and \\(x=0\\).",
-                  "work": "\\(c=\\dfrac54,\\ b=\\dfrac52\\)"
+                  "explain": "Put \\(x=2\\).",
+                  "work": "\\(5=4c\\ \\Rightarrow\\ c=\\dfrac54\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^2\\).",
-                  "work": "\\(-a+c=0,\\ a=\\dfrac54\\)"
+                  "explain": "Put \\(x=0\\).",
+                  "work": "\\(5=2b\\ \\Rightarrow\\ b=\\dfrac52\\)"
+                },
+                {
+                  "explain": "Compare the \\(x^2\\) coefficients.",
+                  "work": "\\(-a+c=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(a=\\dfrac54\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11527,11 +11551,23 @@
               "hint": "20 is four times 5.",
               "steps": [
                 {
-                  "explain": "Multiply (i) by 4.",
-                  "work": "\\(\\dfrac5x+\\dfrac{10}{x^2}+\\dfrac{5}{2-x}\\)"
+                  "explain": "20 is 4 times 5, so multiply (i) by 4.",
+                  "work": "\\(\\dfrac{20}{x^2(2-x)}=\\dfrac5x+\\dfrac{10}{x^2}+\\dfrac{5}{2-x}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "First term.",
+                  "work": "\\(5\\ln|x|\\)"
+                },
+                {
+                  "explain": "Second term.",
+                  "work": "\\(-\\dfrac{10}{x}\\)"
+                },
+                {
+                  "explain": "Third term carries a minus from the inner derivative.",
+                  "work": "\\(-5\\ln|2-x|\\)"
+                },
+                {
+                  "explain": "Combine.",
                   "work": "\\(5\\ln|x|-\\dfrac{10}{x}-5\\ln|2-x|+C\\)"
                 },
                 {
@@ -14602,10 +14638,14 @@
           "steps": [
             {
               "explain": "Complete the square.",
-              "work": "\\(9-(x+1)^2\\)"
+              "work": "\\(8-2x-x^2=9-(x+1)^2\\)"
             },
             {
-              "explain": "Standard form.",
+              "explain": "Match the inverse sine form with \\(a=3\\).",
+              "work": "\\(u=x+1\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\sin^{-1}\\dfrac{x+1}{3}+C\\)"
             },
             {
@@ -20088,12 +20128,24 @@
           "hint": "An odd function integrates to zero over a symmetric interval.",
           "steps": [
             {
-              "explain": "B's left side is zero.",
-              "work": "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}f=0\\)"
+              "explain": "For an odd function the integral over a symmetric interval is zero.",
+              "work": "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}f(x)\\,dx=0\\)"
             },
             {
-              "explain": "Its right side is twice a half interval, the rule for EVEN functions. For \\(f=\\sin2x\\) it is 2.",
-              "work": "\\(2\\int_0^{\\frac{\\pi}{2}}\\sin2x\\,dx=2\\)"
+              "explain": "The statement in question equates this with twice a half interval.",
+              "work": "\\(2\\int_0^{\\frac{\\pi}{2}}f(x)\\,dx\\)"
+            },
+            {
+              "explain": "That rule is for even functions.",
+              "work": "\\(f(-x)=f(x)\\)"
+            },
+            {
+              "explain": "Test \\(f=\\sin2x\\).",
+              "work": "\\(2\\int_0^{\\frac{\\pi}{2}}\\sin2x\\,dx=2\\ne0\\)"
+            },
+            {
+              "explain": "So it is false.",
+              "work": "\\(\\text{false statement}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20131,15 +20183,27 @@
           "hint": "Keep one \\(\\cos x\\) and convert the rest to sine.",
           "steps": [
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int(1-\\sin^2x)^2\\cos x\\,dx\\)"
+              "explain": "Keep one cosine aside.",
+              "work": "\\(\\cos^5x=(1-\\sin^2x)^2\\cos x\\)"
             },
             {
-              "explain": "\\(u=\\sin x\\).",
+              "explain": "Let \\(u=\\sin x\\).",
+              "work": "\\(du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int(1-u^2)^2\\,du\\)"
+            },
+            {
+              "explain": "Expand.",
               "work": "\\(\\int(1-2u^2+u^4)\\,du\\)"
             },
             {
               "explain": "Integrate.",
+              "work": "\\(u-\\dfrac23u^3+\\dfrac15u^5+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\sin x-\\dfrac23\\sin^3x+\\dfrac15\\sin^5x+C\\)"
             },
             {
@@ -26802,15 +26866,27 @@
               "hint": "Integrate \\(\\sqrt{1-x}\\) and differentiate \\(x^n\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=\\left[-\\dfrac23x^n(1-x)^{\\frac32}\\right]_0^1+\\dfrac{2n}{3}\\int_0^1x^{n-1}(1-x)^{\\frac32}dx\\)"
+                  "explain": "Use parts with \\(u=x^n\\).",
+                  "work": "\\(du=nx^{n-1}dx,\\quad v=-\\dfrac23(1-x)^{\\frac32}\\)"
                 },
                 {
-                  "explain": "Write \\((1-x)^{\frac32}=(1-x)\\sqrt{1-x}\\).",
-                  "work": "\\(I_n=\\dfrac{2n}{3}\\left(I_{n-1}-I_n\\right)\\)"
+                  "explain": "The boundary term is zero.",
+                  "work": "\\(I_n=\\dfrac{2n}{3}\\int_0^1x^{n-1}(1-x)^{\\frac32}\\,dx\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Split one factor of \\(1-x\\).",
+                  "work": "\\((1-x)^{\\frac32}=(1-x)\\sqrt{1-x}\\)"
+                },
+                {
+                  "explain": "Expand into two integrals.",
+                  "work": "\\(I_n=\\dfrac{2n}{3}(I_{n-1}-I_n)\\)"
+                },
+                {
+                  "explain": "Collect \\(I_n\\).",
+                  "work": "\\((2n+3)I_n=2nI_{n-1}\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(I_n=\\dfrac{2n}{2n+3}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
@@ -26840,12 +26916,20 @@
               "hint": "Start with \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "\\(I_0\\).",
-                  "work": "\\(\\dfrac23\\)"
+                  "explain": "Find the starting value.",
+                  "work": "\\(I_0=\\int_0^1\\sqrt{1-x}\\,dx=\\dfrac23\\)"
                 },
                 {
-                  "explain": "Apply the formula three times.",
-                  "work": "\\(I_1=\\dfrac4{15},\\ I_2=\\dfrac{16}{105},\\ I_3=\\dfrac{32}{315}\\)"
+                  "explain": "\\(n=1\\).",
+                  "work": "\\(I_1=\\dfrac25\\times\\dfrac23=\\dfrac{4}{15}\\)"
+                },
+                {
+                  "explain": "\\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac47\\times\\dfrac{4}{15}=\\dfrac{16}{105}\\)"
+                },
+                {
+                  "explain": "\\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac69\\times\\dfrac{16}{105}=\\dfrac{32}{315}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26883,16 +26967,28 @@
               "hint": "Unroll the formula down to \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "Unroll.",
-                  "work": "\\(I_n=\\dfrac{2n}{2n+3}\\cdot\\dfrac{2n-2}{2n+1}\\cdots\\dfrac{2}{5}\\cdot\\dfrac23\\)"
+                  "explain": "Apply the recurrence down to \\(I_0\\).",
+                  "work": "\\(I_n=\\dfrac{2n}{2n+3}\\cdot\\dfrac{2n-2}{2n+1}\\cdots\\dfrac25\\cdot\\dfrac23\\)"
                 },
                 {
-                  "explain": "Top is \\(2^{n+1}n!\\).",
+                  "explain": "Collect the even numbers on top.",
+                  "work": "\\(2^{n+1}n!\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(I_n=\\dfrac{2^{n+1}n!}{(2n+3)(2n+1)\\cdots5\\cdot3}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by \\((2n+2)(2n)\\cdots2=2^{n+1}(n+1)!\\).",
-                  "work": "\\(I_n=\\dfrac{4^{n+1}n!\\,(n+1)!}{(2n+3)!}\\ \\blacksquare\\)"
+                  "explain": "Multiply top and bottom by the missing even factors.",
+                  "work": "\\((2n+2)(2n)\\cdots2=2^{n+1}(n+1)!\\)"
+                },
+                {
+                  "explain": "The bottom becomes a factorial.",
+                  "work": "\\((2n+3)!\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I_n=\\dfrac{4^{n+1}\\,n!\\,(n+1)!}{(2n+3)!}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [

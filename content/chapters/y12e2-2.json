@@ -4035,12 +4035,20 @@
           "hint": "Negate an “and” statement.",
           "steps": [
             {
-              "explain": "De Morgan's law.",
-              "work": "\\(\\neg(P\\wedge Q)=\\neg P\\vee\\neg Q\\)"
+              "explain": "The statement joins two parts with 'and'.",
+              "work": "\\(P\\wedge Q\\)"
             },
             {
-              "explain": "So at least one of the two is not done.",
-              "work": "\\(\\text{D}\\)"
+              "explain": "It is false, so its negation is true.",
+              "work": "\\(\\neg(P\\wedge Q)\\)"
+            },
+            {
+              "explain": "De Morgan's law.",
+              "work": "\\(\\neg P\\vee\\neg Q\\)"
+            },
+            {
+              "explain": "In words.",
+              "work": "\\(\\text{I will not clean my room or I will not do my homework.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4078,11 +4086,23 @@
           "hint": "Try a large \\(x\\).",
           "steps": [
             {
-              "explain": "Take \\(x=2\\).",
-              "work": "\\(y^2=2-4=-2\\)"
+              "explain": "The statement claims every real \\(x\\) has a matching \\(y\\), so one bad \\(x\\) disproves it.",
+              "work": "\\(x^2+y^2=2\\)"
             },
             {
-              "explain": "No real \\(y\\) exists.",
+              "explain": "Choose \\(x=2\\).",
+              "work": "\\(4+y^2=2\\)"
+            },
+            {
+              "explain": "Solve for \\(y^2\\).",
+              "work": "\\(y^2=-2\\)"
+            },
+            {
+              "explain": "No real number has a negative square.",
+              "work": "\\(\\text{no real }y\\)"
+            },
+            {
+              "explain": "So the statement is false.",
               "work": "\\(\\text{False}\\)"
             }
           ],
@@ -6638,8 +6658,12 @@
           "hint": "Assume the opposite of what you want to prove.",
           "steps": [
             {
-              "explain": "Negate “infinitely many”.",
-              "work": "\\(\\text{finitely many primes}\\)"
+              "explain": "Proof by contradiction starts by assuming the negation.",
+              "work": "\\(\\neg(\\text{infinitely many primes})\\)"
+            },
+            {
+              "explain": "The negation of 'infinitely many' is 'finitely many'.",
+              "work": "\\(\\text{There is a finite number of primes.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6677,19 +6701,27 @@
           "hint": "Assume it is a fraction.",
           "steps": [
             {
-              "explain": "Assume",
-              "work": "\\(\\log_25=\\dfrac pq,\\ p,q\\in\\mathbb{Z}^+\\)"
+              "explain": "Assume the number is rational.",
+              "work": "\\(\\log_25=\\dfrac pq,\\quad p,q\\ \\text{positive integers}\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(2^{\\frac{p}{q}}=5\\Rightarrow 2^p=5^q\\)"
+              "explain": "Write in index form.",
+              "work": "\\(2^{\\frac pq}=5\\)"
             },
             {
-              "explain": "Left side even, right side odd.",
-              "work": "\\(\\text{contradiction}\\)"
+              "explain": "Raise to the power \\(q\\).",
+              "work": "\\(2^p=5^q\\)"
             },
             {
-              "explain": "So",
+              "explain": "The left side is even since \\(p\\ge1\\).",
+              "work": "\\(2^p\\ \\text{even}\\)"
+            },
+            {
+              "explain": "The right side is odd.",
+              "work": "\\(5^q\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "This is a contradiction.",
               "work": "\\(\\log_25\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
@@ -9846,12 +9878,20 @@
               "hint": "Negate both parts and swap.",
               "steps": [
                 {
-                  "explain": "Negate “\\(m\\) and \\(n\\) are odd”.",
+                  "explain": "Name the parts of the statement.",
+                  "work": "\\(P:\\ mn\\ \\text{odd},\\quad Q:\\ m,n\\ \\text{both odd}\\)"
+                },
+                {
+                  "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\).",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                },
+                {
+                  "explain": "Negating 'both odd' gives 'at least one even'.",
                   "work": "\\(m\\ \\text{even or}\\ n\\ \\text{even}\\)"
                 },
                 {
-                  "explain": "Swap.",
-                  "work": "\\(\\Rightarrow mn\\ \\text{even}\\)"
+                  "explain": "So",
+                  "work": "\\(\\text{If }m\\text{ or }n\\text{ is even, then }mn\\text{ is even.}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9889,15 +9929,19 @@
               "hint": "Let one of them be even.",
               "steps": [
                 {
-                  "explain": "Without loss of generality let \\(m=2p\\).",
+                  "explain": "Suppose one of them is even; say \\(m\\), by symmetry.",
+                  "work": "\\(m=2p,\\quad p\\in\\mathbb{Z}\\)"
+                },
+                {
+                  "explain": "Multiply.",
                   "work": "\\(mn=2pn\\)"
                 },
                 {
-                  "explain": "\\(pn\\) is an integer, so \\(mn\\) is even.",
-                  "work": "\\(mn\\ \\text{even}\\)"
+                  "explain": "\\(pn\\) is an integer, so this is twice an integer.",
+                  "work": "\\(mn\\ \\text{is even}\\)"
                 },
                 {
-                  "explain": "The contrapositive is true, so the statement is true.",
+                  "explain": "The contrapositive is true, so the original statement is true.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -16157,12 +16201,24 @@
           "hint": "Try \\(a\\) only slightly bigger than \\(b\\).",
           "steps": [
             {
-              "explain": "A: \\(a-b>0\\). B: \\(\\dfrac{a^2-b^2}{ab}>0\\). C: add \\(b\\) to \\(a>b\\).",
-              "work": "\\(\\text{always true}\\)"
+              "explain": "Test each option using \\(a>b>0\\).",
+              "work": "\\(a>b>0\\)"
             },
             {
-              "explain": "D fails for \\(a=3\\), \\(b=2.5\\).",
-              "work": "\\(6>7.5\\ \\text{false}\\)"
+              "explain": "A follows at once.",
+              "work": "\\(a-b>0\\)"
+            },
+            {
+              "explain": "B follows because the larger fraction has the larger top.",
+              "work": "\\(\\dfrac ab-\\dfrac ba=\\dfrac{a^2-b^2}{ab}>0\\)"
+            },
+            {
+              "explain": "C is adding \\(b\\) to both sides.",
+              "work": "\\(a+b>2b\\)"
+            },
+            {
+              "explain": "D can fail.",
+              "work": "\\(a=3,\\ b=2.5:\\ 6>7.5\\ \\text{false}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16200,19 +16256,27 @@
           "hint": "Show the second bracket is non-negative.",
           "steps": [
             {
-              "explain": "Sum of squares.",
-              "work": "\\(x^2+y^2+z^2-xy-xz-yz=\\dfrac{(x-y)^2+(y-z)^2+(z-x)^2}{2}\\ge0\\)"
+              "explain": "Rewrite the second bracket as squares.",
+              "work": "\\(\\dfrac{(x-y)^2+(y-z)^2+(z-x)^2}{2}\\ge0\\)"
             },
             {
-              "explain": "First bracket is positive.",
+              "explain": "For positive values the first bracket is positive.",
+              "work": "\\(x+y+z>0\\)"
+            },
+            {
+              "explain": "So the product is not negative.",
+              "work": "\\(x^3+y^3+z^3-3xyz\\ge0\\)"
+            },
+            {
+              "explain": "Rearrange.",
               "work": "\\(x^3+y^3+z^3\\ge3xyz\\)"
             },
             {
-              "explain": "Replace \\(x,y,z\\) by \\(\\sqrt[3]{x},\\sqrt[3]{y},\\sqrt[3]{z}\\).",
+              "explain": "Replace \\(x,y,z\\) by their cube roots.",
               "work": "\\(x+y+z\\ge3\\sqrt[3]{xyz}\\)"
             },
             {
-              "explain": "So",
+              "explain": "Divide by 3.",
               "work": "\\(\\dfrac{x+y+z}{3}\\ge\\sqrt[3]{xyz}\\ \\blacksquare\\)"
             }
           ],
@@ -21419,15 +21483,19 @@
               "hint": "Substitute each case.",
               "steps": [
                 {
-                  "explain": "\\(k=2x\\).",
-                  "work": "\\(k^2+k=2(2x^2+x)\\)"
+                  "explain": "Every positive integer is even or odd. Take the even case.",
+                  "work": "\\(k=2x:\\quad k^2+k=4x^2+2x=2(2x^2+x)\\)"
                 },
                 {
-                  "explain": "\\(k=2x+1\\).",
-                  "work": "\\(k^2+k=2(2x^2+3x+1)\\)"
+                  "explain": "Now the odd case.",
+                  "work": "\\(k=2x+1:\\quad k^2+k=4x^2+6x+2\\)"
                 },
                 {
-                  "explain": "Both even.",
+                  "explain": "Factor out 2.",
+                  "work": "\\(2(2x^2+3x+1)\\)"
+                },
+                {
+                  "explain": "Both cases are twice an integer, so always even.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -21457,20 +21525,28 @@
               "hint": "Separate the assumed expression.",
               "steps": [
                 {
-                  "explain": "\\(n=1\\).",
+                  "explain": "Check \\(n=1\\).",
                   "work": "\\(1+5=6\\)"
                 },
                 {
-                  "explain": "Assume",
+                  "explain": "Assume it for \\(n=k\\).",
                   "work": "\\(k^3+5k=6M\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\((k+1)^3+5(k+1)=6M+3(k^2+k)+6\\)"
+                  "explain": "Expand the next case.",
+                  "work": "\\((k+1)^3+5(k+1)=k^3+3k^2+8k+6\\)"
                 },
                 {
-                  "explain": "By (i), \\(k^2+k=2p\\).",
-                  "work": "\\(=6(M+p+1)\\ \\blacksquare\\)"
+                  "explain": "Separate the assumption.",
+                  "work": "\\((k^3+5k)+3(k^2+k)+6\\)"
+                },
+                {
+                  "explain": "Use (i): \\(k^2+k=2p\\).",
+                  "work": "\\(6M+6p+6\\)"
+                },
+                {
+                  "explain": "This is \\(6(M+p+1)\\), so it holds for \\(k+1\\).",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23992,11 +24068,23 @@
               "hint": "Take \\(u=\\ln x\\), \\(dv=dx\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
+                  "explain": "Use parts with \\(u=\\ln x\\), \\(dv=dx\\).",
+                  "work": "\\(du=\\dfrac{dx}{x},\\quad v=x\\)"
+                },
+                {
+                  "explain": "Apply.",
                   "work": "\\(\\left[x\\ln x\\right]_1^n-\\int_1^n1\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the bracket.",
+                  "work": "\\(n\\ln n-0\\)"
+                },
+                {
+                  "explain": "Evaluate the integral.",
+                  "work": "\\(n-1\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\(n\\ln n-n+1\\)"
                 },
                 {
@@ -24038,15 +24126,23 @@
               "hint": "Use the left end of each strip for the height.",
               "steps": [
                 {
-                  "explain": "Heights are \\(\\ln1,\\ln2,\\ldots,\\ln(n-1)\\), width 1.",
-                  "work": "\\(A=\\ln2+\\ln3+\\cdots+\\ln(n-1)\\)",
+                  "explain": "Each rectangle has width 1 and its height is the curve at the left end.",
+                  "work": "\\(\\ln1,\\ \\ln2,\\ \\ldots,\\ \\ln(n-1)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 240\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"170.0\" x2=\"393.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"400.0,170.0 392.0,173.2 392.0,166.8\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"235.0\" x2=\"30.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"30.0,12.0 33.2,20.0 26.8,20.0\" fill=\"#1e293b\"/><polygon points=\"114.0,170.0 114.0,127.0 156.0,127.0 156.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"156.0,170.0 156.0,101.9 198.0,101.9 198.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"198.0,170.0 198.0,84.0 240.0,84.0 240.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"324.0,170.0 324.0,49.4 366.0,49.4 366.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polyline points=\"46.8,226.8 48.9,219.5 51.0,213.0 53.1,207.1 55.2,201.7 57.3,196.7 59.4,192.1 61.5,187.8 63.6,183.8 65.7,180.1 67.8,176.5 69.9,173.2 72.0,170.0 74.1,167.0 76.2,164.1 78.3,161.3 80.4,158.7 82.5,156.2 84.6,153.7 86.7,151.4 88.8,149.1 90.9,147.0 93.0,144.9 95.1,142.8 97.2,140.9 99.3,139.0 101.4,137.1 103.5,135.3 105.6,133.6 107.7,131.9 109.8,130.2 111.9,128.6 114.0,127.0 116.1,125.5 118.2,124.0 120.3,122.5 122.4,121.1 124.5,119.7 126.6,118.4 128.7,117.0 130.8,115.7 132.9,114.4 135.0,113.2 137.1,112.0 139.2,110.8 141.3,109.6 143.4,108.4 145.5,107.3 147.6,106.2 149.7,105.1 151.8,104.0 153.9,102.9 156.0,101.9 158.1,100.9 160.2,99.9 162.3,98.9 164.4,97.9 166.5,96.9 168.6,96.0 170.7,95.0 172.8,94.1 174.9,93.2 177.0,92.3 179.1,91.4 181.2,90.6 183.3,89.7 185.4,88.9 187.5,88.1 189.6,87.2 191.7,86.4 193.8,85.6 195.9,84.8 198.0,84.0 200.1,83.3 202.2,82.5 204.3,81.8 206.4,81.0 208.5,80.3 210.6,79.6 212.7,78.8 214.8,78.1 216.9,77.4 219.0,76.7 221.1,76.1 223.2,75.4 225.3,74.7 227.4,74.1 229.5,73.4 231.6,72.7 233.7,72.1 235.8,71.5 237.9,70.8 240.0,70.2 242.1,69.6 244.2,69.0 246.3,68.4 248.4,67.8 250.5,67.2 252.6,66.6 254.7,66.0 256.8,65.4 258.9,64.9 261.0,64.3 263.1,63.7 265.2,63.2 267.3,62.6 269.4,62.1 271.5,61.5 273.6,61.0 275.7,60.5 277.8,60.0 279.9,59.4 282.0,58.9 284.1,58.4 286.2,57.9 288.3,57.4 290.4,56.9 292.5,56.4 294.6,55.9 296.7,55.4 298.8,54.9 300.9,54.4 303.0,53.9 305.1,53.5 307.2,53.0 309.3,52.5 311.4,52.1 313.5,51.6 315.6,51.2 317.7,50.7 319.8,50.2 321.9,49.8 324.0,49.4 326.1,48.9 328.2,48.5 330.3,48.0 332.4,47.6 334.5,47.2 336.6,46.8 338.7,46.3 340.8,45.9 342.9,45.5 345.0,45.1 347.1,44.7 349.2,44.3 351.3,43.8 353.4,43.4 355.5,43.0 357.6,42.6 359.7,42.2 361.8,41.9 363.9,41.5 366.0,41.1 368.1,40.7 370.2,40.3 372.3,39.9 374.4,39.5 376.5,39.2 378.6,38.8 380.7,38.4 382.8,38.0 384.9,37.7 387.0,37.3 389.1,37.0 391.2,36.6 393.3,36.2 395.4,35.9 397.5,35.5 399.6,35.2 401.7,34.8 403.8,34.5 405.9,34.1 408.0,33.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"114.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"156.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"198.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"240.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"324.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"366.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"265.2\" y=\"49.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text></svg>"
                   }
                 },
                 {
-                  "explain": "Log law.",
-                  "work": "\\(A=\\ln\\left((n-1)!\\right)\\ \\blacksquare\\)"
+                  "explain": "Add the areas; \\(\\ln1=0\\).",
+                  "work": "\\(\\ln2+\\ln3+\\cdots+\\ln(n-1)\\)"
+                },
+                {
+                  "explain": "A sum of logs is the log of a product.",
+                  "work": "\\(\\ln\\left(2\\times3\\times\\cdots\\times(n-1)\\right)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\ln\\left((n-1)!\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24075,22 +24171,26 @@
               "hint": "Draw rectangles above the curve too.",
               "steps": [
                 {
-                  "explain": "Lower rectangles sit under the curve.",
-                  "work": "\\(\\ln((n-1)!)<\\int_1^n\\ln x\\,dx\\)",
+                  "explain": "\\(\\ln x\\) is increasing, so left-end rectangles lie below the curve.",
+                  "work": "\\(\\ln\\left((n-1)!\\right)<\\int_1^n\\ln x\\,dx\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 240\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"170.0\" x2=\"393.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"400.0,170.0 392.0,173.2 392.0,166.8\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"235.0\" x2=\"30.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"30.0,12.0 33.2,20.0 26.8,20.0\" fill=\"#1e293b\"/><polygon points=\"114.0,170.0 114.0,127.0 156.0,127.0 156.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"156.0,170.0 156.0,101.9 198.0,101.9 198.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"198.0,170.0 198.0,84.0 240.0,84.0 240.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"324.0,170.0 324.0,49.4 366.0,49.4 366.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polyline points=\"46.8,226.8 48.9,219.5 51.0,213.0 53.1,207.1 55.2,201.7 57.3,196.7 59.4,192.1 61.5,187.8 63.6,183.8 65.7,180.1 67.8,176.5 69.9,173.2 72.0,170.0 74.1,167.0 76.2,164.1 78.3,161.3 80.4,158.7 82.5,156.2 84.6,153.7 86.7,151.4 88.8,149.1 90.9,147.0 93.0,144.9 95.1,142.8 97.2,140.9 99.3,139.0 101.4,137.1 103.5,135.3 105.6,133.6 107.7,131.9 109.8,130.2 111.9,128.6 114.0,127.0 116.1,125.5 118.2,124.0 120.3,122.5 122.4,121.1 124.5,119.7 126.6,118.4 128.7,117.0 130.8,115.7 132.9,114.4 135.0,113.2 137.1,112.0 139.2,110.8 141.3,109.6 143.4,108.4 145.5,107.3 147.6,106.2 149.7,105.1 151.8,104.0 153.9,102.9 156.0,101.9 158.1,100.9 160.2,99.9 162.3,98.9 164.4,97.9 166.5,96.9 168.6,96.0 170.7,95.0 172.8,94.1 174.9,93.2 177.0,92.3 179.1,91.4 181.2,90.6 183.3,89.7 185.4,88.9 187.5,88.1 189.6,87.2 191.7,86.4 193.8,85.6 195.9,84.8 198.0,84.0 200.1,83.3 202.2,82.5 204.3,81.8 206.4,81.0 208.5,80.3 210.6,79.6 212.7,78.8 214.8,78.1 216.9,77.4 219.0,76.7 221.1,76.1 223.2,75.4 225.3,74.7 227.4,74.1 229.5,73.4 231.6,72.7 233.7,72.1 235.8,71.5 237.9,70.8 240.0,70.2 242.1,69.6 244.2,69.0 246.3,68.4 248.4,67.8 250.5,67.2 252.6,66.6 254.7,66.0 256.8,65.4 258.9,64.9 261.0,64.3 263.1,63.7 265.2,63.2 267.3,62.6 269.4,62.1 271.5,61.5 273.6,61.0 275.7,60.5 277.8,60.0 279.9,59.4 282.0,58.9 284.1,58.4 286.2,57.9 288.3,57.4 290.4,56.9 292.5,56.4 294.6,55.9 296.7,55.4 298.8,54.9 300.9,54.4 303.0,53.9 305.1,53.5 307.2,53.0 309.3,52.5 311.4,52.1 313.5,51.6 315.6,51.2 317.7,50.7 319.8,50.2 321.9,49.8 324.0,49.4 326.1,48.9 328.2,48.5 330.3,48.0 332.4,47.6 334.5,47.2 336.6,46.8 338.7,46.3 340.8,45.9 342.9,45.5 345.0,45.1 347.1,44.7 349.2,44.3 351.3,43.8 353.4,43.4 355.5,43.0 357.6,42.6 359.7,42.2 361.8,41.9 363.9,41.5 366.0,41.1 368.1,40.7 370.2,40.3 372.3,39.9 374.4,39.5 376.5,39.2 378.6,38.8 380.7,38.4 382.8,38.0 384.9,37.7 387.0,37.3 389.1,37.0 391.2,36.6 393.3,36.2 395.4,35.9 397.5,35.5 399.6,35.2 401.7,34.8 403.8,34.5 405.9,34.1 408.0,33.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"114.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"156.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"198.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"240.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"324.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"366.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"265.2\" y=\"49.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text></svg>"
                   }
                 },
                 {
-                  "explain": "Upper rectangles use the right end of each strip.",
-                  "work": "\\(\\ln2+\\cdots+\\ln n=\\ln(n!)\\)",
+                  "explain": "Right-end rectangles lie above it.",
+                  "work": "\\(\\int_1^n\\ln x\\,dx<\\ln2+\\ln3+\\cdots+\\ln n\\)"
+                },
+                {
+                  "explain": "The upper sum is a log of a factorial.",
+                  "work": "\\(\\ln(n!)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 240\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"170.0\" x2=\"393.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"400.0,170.0 392.0,173.2 392.0,166.8\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"235.0\" x2=\"30.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"30.0,12.0 33.2,20.0 26.8,20.0\" fill=\"#1e293b\"/><polygon points=\"114.0,170.0 114.0,101.9 156.0,101.9 156.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"156.0,170.0 156.0,84.0 198.0,84.0 198.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"198.0,170.0 198.0,70.2 240.0,70.2 240.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"324.0,170.0 324.0,41.1 366.0,41.1 366.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"72.0,170.0 72.0,127.0 114.0,127.0 114.0,170.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polyline points=\"46.8,226.8 48.9,219.5 51.0,213.0 53.1,207.1 55.2,201.7 57.3,196.7 59.4,192.1 61.5,187.8 63.6,183.8 65.7,180.1 67.8,176.5 69.9,173.2 72.0,170.0 74.1,167.0 76.2,164.1 78.3,161.3 80.4,158.7 82.5,156.2 84.6,153.7 86.7,151.4 88.8,149.1 90.9,147.0 93.0,144.9 95.1,142.8 97.2,140.9 99.3,139.0 101.4,137.1 103.5,135.3 105.6,133.6 107.7,131.9 109.8,130.2 111.9,128.6 114.0,127.0 116.1,125.5 118.2,124.0 120.3,122.5 122.4,121.1 124.5,119.7 126.6,118.4 128.7,117.0 130.8,115.7 132.9,114.4 135.0,113.2 137.1,112.0 139.2,110.8 141.3,109.6 143.4,108.4 145.5,107.3 147.6,106.2 149.7,105.1 151.8,104.0 153.9,102.9 156.0,101.9 158.1,100.9 160.2,99.9 162.3,98.9 164.4,97.9 166.5,96.9 168.6,96.0 170.7,95.0 172.8,94.1 174.9,93.2 177.0,92.3 179.1,91.4 181.2,90.6 183.3,89.7 185.4,88.9 187.5,88.1 189.6,87.2 191.7,86.4 193.8,85.6 195.9,84.8 198.0,84.0 200.1,83.3 202.2,82.5 204.3,81.8 206.4,81.0 208.5,80.3 210.6,79.6 212.7,78.8 214.8,78.1 216.9,77.4 219.0,76.7 221.1,76.1 223.2,75.4 225.3,74.7 227.4,74.1 229.5,73.4 231.6,72.7 233.7,72.1 235.8,71.5 237.9,70.8 240.0,70.2 242.1,69.6 244.2,69.0 246.3,68.4 248.4,67.8 250.5,67.2 252.6,66.6 254.7,66.0 256.8,65.4 258.9,64.9 261.0,64.3 263.1,63.7 265.2,63.2 267.3,62.6 269.4,62.1 271.5,61.5 273.6,61.0 275.7,60.5 277.8,60.0 279.9,59.4 282.0,58.9 284.1,58.4 286.2,57.9 288.3,57.4 290.4,56.9 292.5,56.4 294.6,55.9 296.7,55.4 298.8,54.9 300.9,54.4 303.0,53.9 305.1,53.5 307.2,53.0 309.3,52.5 311.4,52.1 313.5,51.6 315.6,51.2 317.7,50.7 319.8,50.2 321.9,49.8 324.0,49.4 326.1,48.9 328.2,48.5 330.3,48.0 332.4,47.6 334.5,47.2 336.6,46.8 338.7,46.3 340.8,45.9 342.9,45.5 345.0,45.1 347.1,44.7 349.2,44.3 351.3,43.8 353.4,43.4 355.5,43.0 357.6,42.6 359.7,42.2 361.8,41.9 363.9,41.5 366.0,41.1 368.1,40.7 370.2,40.3 372.3,39.9 374.4,39.5 376.5,39.2 378.6,38.8 380.7,38.4 382.8,38.0 384.9,37.7 387.0,37.3 389.1,37.0 391.2,36.6 393.3,36.2 395.4,35.9 397.5,35.5 399.6,35.2 401.7,34.8 403.8,34.5 405.9,34.1 408.0,33.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"114.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"156.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"198.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"240.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"324.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"366.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"265.2\" y=\"49.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text></svg>"
                   }
                 },
                 {
-                  "explain": "Combine with (i).",
-                  "work": "\\(\\ln((n-1)!)<n\\ln n-n+1<\\ln(n!)\\ \\blacksquare\\)"
+                  "explain": "Put in the integral from (i).",
+                  "work": "\\(\\ln\\left((n-1)!\\right)<n\\ln n-n+1<\\ln(n!)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24119,11 +24219,19 @@
               "hint": "Raise \\(e\\) to each part.",
               "steps": [
                 {
-                  "explain": "\\(e^x\\) is increasing.",
+                  "explain": "\\(e^x\\) is increasing, so exponentiating keeps the inequalities.",
                   "work": "\\((n-1)!<e^{n\\ln n-n+1}<n!\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Split the exponent.",
+                  "work": "\\(e^{n\\ln n}\\times e^{1-n}\\)"
+                },
+                {
+                  "explain": "Use \\(e^{n\\ln n}=n^n\\).",
+                  "work": "\\(n^ne^{1-n}\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\((n-1)!<n^ne^{1-n}<n!\\ \\blacksquare\\)"
                 }
               ],

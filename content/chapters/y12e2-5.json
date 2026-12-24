@@ -1888,12 +1888,16 @@
           "hint": "\\(1+\\cos x=2\\cos^2\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Double angle.",
-              "work": "\\(\\int\\dfrac12\\sec^2\\dfrac{x}{2}\\,dx\\)"
+              "explain": "Use the double angle identity.",
+              "work": "\\(1+\\cos x=2\\cos^2\\dfrac x2\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\tan\\dfrac{x}{2}+C\\)"
+              "explain": "Rewrite the integrand.",
+              "work": "\\(\\dfrac12\\sec^2\\dfrac x2\\)"
+            },
+            {
+              "explain": "The integral of \\(\\sec^2\\) is \\(\\tan\\); divide by the inner derivative \\(\\dfrac12\\).",
+              "work": "\\(\\tan\\dfrac x2+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
