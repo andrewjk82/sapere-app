@@ -4623,6 +4623,44 @@
             "\\(1-\\dfrac32i\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that, for complex numbers \\(z,w\\): \\(|z-w|^2+|z+w|^2=2\\left(|z|^2+|w|^2\\right)\\).",
+          "hint": "Write each modulus with conjugates.",
+          "steps": [
+            {
+              "explain": "Conjugate form.",
+              "work": "\\((z-w)(\\overline z-\\overline w)+(z+w)(\\overline z+\\overline w)\\)"
+            },
+            {
+              "explain": "Expand; the cross terms cancel.",
+              "work": "\\(2z\\overline z+2w\\overline w\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(2\\left(|z|^2+|w|^2\\right)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "z times its conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "Use \\(|u|^2=u\\overline{u}\\) and expand.",
+          "manual": true
         }
       ]
     },
@@ -7189,6 +7227,49 @@
             "\\(1+2i,\\ -2i\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A quadratic equation with positive real coefficients has complex roots \\(\\alpha,\\beta\\). The value of \\(\\arg\\alpha+\\arg\\beta\\) could be",
+          "hint": "The roots are conjugates.",
+          "steps": [
+            {
+              "explain": "Real coefficients give conjugate roots.",
+              "work": "\\(\\arg\\beta=-\\arg\\alpha\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Conjugates reflect in the real axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complex roots",
+              "note": "Conjugates."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi\\)",
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(0\\)",
+            "\\(\\dfrac{3\\pi}{2}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -14094,6 +14175,290 @@
           },
           "answer": "The sum is \\(\\dfrac{16}{16-e^{3i\\theta}}\\).",
           "manual": true
+        },
+        {
+          "id": "manly2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\omega=\\mathrm{cis}\\left(\\dfrac{\\pi}{6}\\right)\\), then \\(\\mathrm{Im}(\\omega^4+1)\\) is:",
+          "hint": "Use de Moivre.",
+          "steps": [
+            {
+              "explain": "De Moivre.",
+              "work": "\\(\\omega^4=\\mathrm{cis}\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Imaginary part (adding 1 does not change it).",
+              "work": "\\(\\sin\\dfrac{2\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(-\\dfrac12\\) is the real part of \\(\\omega^4\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then",
+              "note": "De Moivre."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt3}{2}\\)",
+            "\\(-\\dfrac12\\)",
+            "\\(1+\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac12\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(z=\\dfrac{1+i}{1-i}\\) and \\(w=\\dfrac{\\sqrt2}{1-i}\\).",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q11bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write each of \\(z\\) and \\(w\\) in modulus-argument form.",
+              "hint": "Divide moduli and subtract arguments.",
+              "steps": [
+                {
+                  "explain": "\\(z\\).",
+                  "work": "\\(z=i=\\mathrm{cis}\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "\\(w\\).",
+                  "work": "\\(w=\\mathrm{cis}\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\arg(1-i)=-\\dfrac{\\pi}{4}\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "modulus-argument",
+                  "note": "Subtract arguments."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(z=\\mathrm{cis}\\dfrac{\\pi}{2}\\), \\(w=\\mathrm{cis}\\dfrac{\\pi}{4}\\)",
+                "\\(z=\\mathrm{cis}\\dfrac{\\pi}{4}\\), \\(w=\\mathrm{cis}\\dfrac{\\pi}{2}\\)",
+                "\\(z=\\sqrt2\\,\\mathrm{cis}\\dfrac{\\pi}{2}\\), \\(w=\\mathrm{cis}\\dfrac{\\pi}{4}\\)",
+                "\\(z=\\mathrm{cis}\\left(-\\dfrac{\\pi}{2}\\right)\\), \\(w=\\mathrm{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q11bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) On the same Argand diagram, sketch the points \\(z,w\\) and \\(z+w\\) as position vectors.",
+              "hint": "Use the parallelogram rule.",
+              "steps": [
+                {
+                  "explain": "Draw \\(z\\) and \\(w\\), both of length 1.",
+                  "work": "\\(z=i,\\ w=\\dfrac{1+i}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Complete the rhombus.",
+                  "work": "\\(z+w=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"34.0\" y1=\"170.0\" x2=\"259.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"266.0,170.0 258.0,173.2 258.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"194.0\" x2=\"130.0\" y2=\"8.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,2.0 133.2,10.0 126.8,10.0\" fill=\"#1e293b\"/><text x=\"280.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"-6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"90.0\" x2=\"186.6\" y2=\"33.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"186.6\" y1=\"113.4\" x2=\"186.6\" y2=\"33.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"97.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"130.0,90.0 133.6,99.0 126.4,99.0\" fill=\"#2563eb\"/><text x=\"118.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"181.5\" y2=\"118.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"186.6,113.4 182.8,122.3 177.7,117.2\" fill=\"#2563eb\"/><text x=\"200.6\" y=\"117.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><line x1=\"130.0\" y1=\"170.0\" x2=\"183.8\" y2=\"40.1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"186.6,33.4 186.5,43.1 179.8,40.4\" fill=\"#dc2626\"/><text x=\"212.6\" y=\"29.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z + w</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sketch",
+                  "note": "Parallelogram rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(z+w\\) is the diagonal of the parallelogram (rhombus) on \\(z\\) and \\(w\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q11biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Deduce the exact value of \\(\\tan\\left(\\dfrac{3\\pi}{8}\\right)\\).",
+              "hint": "The diagonal of a rhombus bisects the angle.",
+              "steps": [
+                {
+                  "explain": "\\(\\arg(z+w)\\) is halfway.",
+                  "work": "\\(\\dfrac12\\left(\\dfrac{\\pi}{2}+\\dfrac{\\pi}{4}\\right)=\\dfrac{3\\pi}{8}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"34.0\" y1=\"170.0\" x2=\"259.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"266.0,170.0 258.0,173.2 258.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"194.0\" x2=\"130.0\" y2=\"8.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,2.0 133.2,10.0 126.8,10.0\" fill=\"#1e293b\"/><text x=\"280.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"130.0\" y=\"-6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"130.0\" y1=\"90.0\" x2=\"186.6\" y2=\"33.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"186.6\" y1=\"113.4\" x2=\"186.6\" y2=\"33.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"130.0\" y2=\"97.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"130.0,90.0 133.6,99.0 126.4,99.0\" fill=\"#2563eb\"/><text x=\"118.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"130.0\" y1=\"170.0\" x2=\"181.5\" y2=\"118.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"186.6,113.4 182.8,122.3 177.7,117.2\" fill=\"#2563eb\"/><text x=\"200.6\" y=\"117.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><line x1=\"130.0\" y1=\"170.0\" x2=\"183.8\" y2=\"40.1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"186.6,33.4 186.5,43.1 179.8,40.4\" fill=\"#dc2626\"/><text x=\"212.6\" y=\"29.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z + w</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Tangent is imaginary over real.",
+                  "work": "\\(\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}=\\sqrt2+1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{3\\pi}{8}\\) is more than \\(\\dfrac{\\pi}{4}\\), so the value exceeds 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Rhombus diagonal."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt2+1\\)",
+                "\\(\\sqrt2-1\\)",
+                "\\(\\sqrt3+1\\)",
+                "\\(\\dfrac{\\sqrt2+1}{\\sqrt2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2021-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Powers of a unit complex number.",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q14ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) If \\(z=e^{i\\theta}\\), show that \\(z^n+z^{-n}=2\\cos(n\\theta)\\).",
+              "hint": "Use de Moivre.",
+              "steps": [
+                {
+                  "explain": "Powers.",
+                  "work": "\\(z^{\\pm n}=\\cos n\\theta\\pm i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(2\\cos n\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "De Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "Add \\(\\mathrm{cis}\\,n\\theta\\) and \\(\\mathrm{cis}(-n\\theta)\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, or otherwise, determine the values of \\(\\theta\\), where \\(0\\le\\theta<2\\pi\\) such that: \\(|e^{4i\\theta}+1|=\\sqrt3\\).",
+              "hint": "\\(|e^{4i\\theta}+1|^2=2+2\\cos4\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\(2+2\\cos4\\theta=3\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos4\\theta=\\dfrac12,\\quad 0\\le4\\theta<8\\pi\\)"
+                },
+                {
+                  "explain": "List all eight.",
+                  "work": "\\(4\\theta=\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3},\\ldots,\\dfrac{23\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Four full turns give eight solutions."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "values",
+                  "note": "Range of \\(4\\theta\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{7\\pi}{12},\\dfrac{11\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{17\\pi}{12},\\dfrac{19\\pi}{12},\\dfrac{23\\pi}{12}\\)",
+                "\\(\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}\\)",
+                "\\(\\dfrac{\\pi}{6},\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{5\\pi}{6},\\dfrac{7\\pi}{6},\\dfrac{4\\pi}{3},\\dfrac{5\\pi}{3},\\dfrac{11\\pi}{6}\\)",
+                "\\(\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24560,6 +24925,86 @@
             "\\(2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let the complex number \\(z\\) satisfy the equation \\(|z+4i|=3\\). What are the greatest and least values of \\(|z+3|\\)?",
+          "hint": "Find the distance from \\(-3\\) to the centre.",
+          "steps": [
+            {
+              "explain": "Centre \\(-4i\\), radius 3. Distance to \\(-3\\).",
+              "work": "\\(\\sqrt{9+16}=5\\)"
+            },
+            {
+              "explain": "Add and subtract the radius.",
+              "work": "\\(8,\\ 2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(|z+3|\\) is the distance to \\(-3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greatest and least",
+              "note": "Distance ± radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "8 and 5",
+            "5 and 2",
+            "8 and 3",
+            "8 and 2"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "manly2021-ext2-q11c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "On the Argand diagram, shade the region where both \\(|z-1-i|<1\\) and \\(0\\le\\arg z<\\dfrac{\\pi}{4}\\) hold simultaneously.",
+          "hint": "Draw the circle, then the two rays.",
+          "steps": [
+            {
+              "explain": "Circle centre \\((1,1)\\), radius 1, dashed because \\(<\\).",
+              "work": "\\((x-1)^2+(y-1)^2<1\\)"
+            },
+            {
+              "explain": "Rays: real axis (included) and \\(y=x\\) (dashed).",
+              "work": "\\(0\\le\\arg z<\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"86.4,173.6 89.8,176.9 93.4,179.9 97.1,182.8 101.0,185.5 105.0,187.9 109.1,190.2 113.4,192.2 117.7,194.0 122.2,195.6 126.7,196.9 131.3,198.0 135.9,198.9 140.6,199.5 145.3,199.9 150.0,200.0 154.7,199.9 159.4,199.5 164.1,198.9 168.7,198.0 173.3,196.9 177.8,195.6 182.3,194.0 186.6,192.2 190.9,190.2 195.0,187.9 199.0,185.5 202.9,182.8 206.6,179.9 210.2,176.9 213.6,173.6 216.9,170.2 219.9,166.6 222.8,162.9 225.5,159.0 227.9,155.0 230.2,150.9 232.2,146.6 234.0,142.3 235.6,137.8 236.9,133.3 238.0,128.7 238.9,124.1 239.5,119.4 239.9,114.7 240.0,110.0 239.9,105.3 239.5,100.6 238.9,95.9 238.0,91.3 236.9,86.7 235.6,82.2 234.0,77.7 232.2,73.4 230.2,69.1 227.9,65.0 225.5,61.0 222.8,57.1 219.9,53.4 216.9,49.8 213.6,46.4\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"200.0\" x2=\"287.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"294.0,200.0 286.0,203.2 286.0,196.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"236.0\" x2=\"60.0\" y2=\"-0.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,-7.0 63.2,1.0 56.8,1.0\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"60.0\" y=\"-15.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"150\" cy=\"110\" r=\"90\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"253.5\" y2=\"6.5\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"240.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"110.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"128.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + i</text><text x=\"150.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"240.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"255.5\" y=\"-1.5\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "shade",
+              "note": "Strict means dashed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "answer": "Inside the circle centre \\(1+i\\), radius 1, below the line \\(y=x\\) and above the real axis (boundaries of circle and \\(y=x\\) dotted).",
+          "manual": true
         }
       ]
     },

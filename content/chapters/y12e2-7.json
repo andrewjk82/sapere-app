@@ -4142,6 +4142,134 @@
             "At times \\(t=1\\) and \\(t=2\\) seconds."
           ],
           "answer": 2
+        },
+        {
+          "id": "manly2021-ext2-q12f",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving along the \\(x\\)-axis. The square of its velocity is given by \\(v^2=-2x^4+14x^2-24\\) where \\(v\\) m/s is the velocity and \\(x\\) is the displacement in metres from the origin. Initially the particle is stationary at \\(x=2\\).",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q12fi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(a=-4x\\left(x^2-\\dfrac72\\right)\\) where \\(a\\) is the acceleration of the particle.",
+              "hint": "Differentiate half of \\(v^2\\).",
+              "steps": [
+                {
+                  "explain": "Half.",
+                  "work": "\\(\\dfrac12v^2=-x^4+7x^2-12\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=-4x^3+14x=-4x\\left(x^2-\\dfrac72\\right)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "½v²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "12fi",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=-4x^3+14x\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q12fii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Explain why the object starts moving in the negative direction.",
+              "hint": "Look at the acceleration at the start.",
+              "steps": [
+                {
+                  "explain": "At \\(x=2\\).",
+                  "work": "\\(a=-8\\left(4-\\dfrac72\\right)=-4<0\\)"
+                },
+                {
+                  "explain": "From rest with negative acceleration it moves in the negative direction.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Sign of a."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "12fii",
+                "origin": "teacher"
+              },
+              "answer": "At \\(x=2\\), \\(v=0\\) and \\(a=-4<0\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q12fiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Where does the particle next come to rest?",
+              "hint": "Factorise \\(v^2\\).",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(v^2=-2(x^2-3)(x^2-4)\\)"
+                },
+                {
+                  "explain": "Moving left from 2, the next zero is",
+                  "work": "\\(x=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(v^2<0\\) for \\(|x|<\\sqrt3\\), so it cannot go further."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "next",
+                  "note": "First zero to the left."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "12fiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\sqrt3\\)",
+                "\\(x=-2\\)",
+                "\\(x=-\\sqrt3\\)",
+                "\\(x=0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "12f",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7622,6 +7750,178 @@
             "\\((8-\\sqrt2)a\\) at \\(t=\\dfrac{3\\pi}{16}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Assume that the tides rise and fall in simple harmonic motion. At low tide, the channel in a harbour is 8 metres deep, while at high tide the depth is 12 metres. Low tide occurs at 9 am and high tide occurs at 4 pm.",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q15bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) What is the depth of the channel at 12:30 pm?",
+              "hint": "12:30 pm is halfway between low and high tide.",
+              "steps": [
+                {
+                  "explain": "Halfway in time means the centre.",
+                  "work": "\\(10\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "In SHM the midpoint in time is the centre of motion."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "depth",
+                  "note": "Halfway."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "10 m",
+                "9 m",
+                "11 m",
+                "8.5 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q15bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) What is the amplitude of the motion?",
+              "hint": "Half the range.",
+              "steps": [
+                {
+                  "explain": "Half.",
+                  "work": "\\(\\dfrac{12-8}{2}=2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4 m is the whole range."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amplitude",
+                  "note": "Half the range."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "2 m",
+                "4 m",
+                "10 m",
+                "1 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q15biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Show that the depth \\(y\\) metres of the water in the channel is given by \\(y=10-2\\cos\\left(\\dfrac{\\pi}{7}t\\right)\\) where \\(t\\) is the number of hours after low tide.",
+              "hint": "Find centre, amplitude and period.",
+              "steps": [
+                {
+                  "explain": "Low to high takes 7 h, so the period is 14 h.",
+                  "work": "\\(n=\\dfrac{2\\pi}{14}=\\dfrac{\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Starts at the minimum.",
+                  "work": "\\(y=10-2\\cos\\dfrac{\\pi t}{7}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Period 14 h."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "Centre 10, amplitude 2, period 14 hours, minimum at \\(t=0\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q15biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) A ship needs at least 9 metres of water to pass through the channel safely. The ship takes one hour to traverse the length of the channel. Find the times between which the ship can navigate safely through the channel.",
+              "hint": "Solve \\(y\\ge9\\), then allow one hour.",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\cos\\dfrac{\\pi t}{7}\\le\\dfrac12\\Rightarrow\\dfrac73\\le t\\le\\dfrac{35}{3}\\)"
+                },
+                {
+                  "explain": "Clock times.",
+                  "work": "\\(11{:}20\\ \\text{am to}\\ 8{:}40\\ \\text{pm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The ship needs one hour inside this window."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "safely",
+                  "note": "One hour to cross."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "Between 11:20 am and 8:40 pm (entering no later than 7:40 pm)",
+                "Between 11:20 am and 8:40 pm, entering at any time up to 8:40 pm",
+                "Between 10:20 am and 7:40 pm (entering no later than 6:40 pm)",
+                "Between 9 am and 4 pm (entering no later than 3 pm)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13224,6 +13524,187 @@
             "Centre \\(x=1\\), period \\(\\pi\\) seconds"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving in simple harmonic motion with an amplitude of 3 metres. Its speed is 4 m/s when the particle is 1 metre from the centre of motion. What is the period of the motion?",
+          "hint": "Use \\(v^2=n^2(a^2-x^2)\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(16=n^2(9-1),\\ n=\\sqrt2\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt2}=\\sqrt2\\,\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Find \\(n\\) first."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "Find n."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt3\\,\\pi\\)",
+            "\\(\\sqrt2\\,\\pi\\)",
+            "\\(\\dfrac{\\pi}{\\sqrt3}\\)",
+            "\\(\\dfrac{\\pi}{\\sqrt2}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "manly2021-ext2-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity \\(v\\) m/s of a particle moving in simple harmonic motion along the \\(x\\)-axis is given by: \\(v^2=8-2x-x^2\\), where \\(x\\) is in metres.",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the acceleration of the particle in terms of \\(x\\).",
+              "hint": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=\\dfrac{d}{dx}\\left(4-x-\\dfrac12x^2\\right)=-1-x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Halve before differentiating."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "½v²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-1-x\\)",
+                "\\(-2-2x\\)",
+                "\\(1+x\\)",
+                "\\(8x-x^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q11eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find the centre and the amplitude of the motion.",
+              "hint": "Find where \\(v=0\\).",
+              "steps": [
+                {
+                  "explain": "\\(v=0\\).",
+                  "work": "\\(x=-4,\\ 2\\)"
+                },
+                {
+                  "explain": "Centre and amplitude.",
+                  "work": "\\(-1,\\ 3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Amplitude is half the distance between the ends."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "centre",
+                  "note": "Ends of the motion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "Centre \\(x=-1\\), amplitude 3",
+                "Centre \\(x=1\\), amplitude 3",
+                "Centre \\(x=-1\\), amplitude 6",
+                "Centre \\(x=-1\\), amplitude 9"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q11eiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) What is the maximum speed of the particle?",
+              "hint": "Speed is greatest at the centre.",
+              "steps": [
+                {
+                  "explain": "At \\(x=-1\\).",
+                  "work": "\\(v^2=9,\\ |v|=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Take the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum speed",
+                  "note": "At the centre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "11eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "3 m/s",
+                "9 m/s",
+                "\\(\\sqrt8\\) m/s",
+                "2 m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },

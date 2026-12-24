@@ -6748,6 +6748,143 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Without evaluating the integrals, which of the following integrals has the largest value?",
+          "hint": "Check for odd functions and signs.",
+          "steps": [
+            {
+              "explain": "A and D have odd integrands.",
+              "work": "\\(\\text{both}=0\\)"
+            },
+            {
+              "explain": "C: \\(2^{-x}-1<0\\).",
+              "work": "\\(\\text{negative}\\)"
+            },
+            {
+              "explain": "B: \\(\\ln(x^2+1)\\ge0\\).",
+              "work": "\\(\\text{positive}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Only B is positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "largest value",
+              "note": "Odd and sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_{-\\pi}^{\\pi}x\\cos x\\,dx\\)",
+            "\\(\\displaystyle\\int_{-1}^{1}\\ln(x^2+1)\\,dx\\)",
+            "\\(\\displaystyle\\int_0^1(2^{-x}-1)\\,dx\\)",
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\left(\\sin^{-1}x\\right)^3dx\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "manly2021-ext2-q13e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^3}{x^8+3}\\,dx\\).",
+          "hint": "Let \\(u=x^4\\).",
+          "steps": [
+            {
+              "explain": "\\(du=4x^3dx\\).",
+              "work": "\\(\\dfrac14\\int\\dfrac{du}{u^2+3}\\)"
+            },
+            {
+              "explain": "Standard form.",
+              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\dfrac{x^4}{\\sqrt3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(a=\\sqrt3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = x⁴."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^4}{\\sqrt3}\\right)+C\\)",
+            "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^4}{\\sqrt3}\\right)+C\\)",
+            "\\(\\dfrac14\\tan^{-1}\\left(\\dfrac{x^4}{3}\\right)+C\\)",
+            "\\(\\dfrac14\\ln(x^8+3)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q16ai",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find: \\(\\displaystyle\\int_0^{\\frac{3\\sqrt3}{2}}\\dfrac{x^3}{(4x^2+9)^{\\frac32}}\\,dx\\)",
+          "hint": "Let \\(u=4x^2+9\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(x\\,dx=\\dfrac{du}{8},\\ x^2=\\dfrac{u-9}{4},\\ u:9\\to36\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{1}{32}\\int_9^{36}\\left(u^{-\\frac12}-9u^{-\\frac32}\\right)du\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{32}\\left[2\\sqrt u+\\dfrac{18}{\\sqrt u}\\right]_9^{36}=\\dfrac{3}{32}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Change the limits with the variable."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "\\(u=4x^2+9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "16ai",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{32}\\)",
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(\\dfrac{3}{16}\\)",
+            "\\(\\dfrac{9}{32}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11069,6 +11206,104 @@
             "\\(\\dfrac{-4}{x-1}+\\dfrac{5x+3}{x^2-x+2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(f(x)=\\dfrac{2+x^2}{4-x^2}\\).",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q13ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(f(x)=\\dfrac{2+x^2}{4-x^2}\\) can be written as \\(f(x)=-1+\\dfrac{6}{4-x^2}\\).",
+              "hint": "Rewrite the numerator.",
+              "steps": [
+                {
+                  "explain": "Numerator.",
+                  "work": "\\(2+x^2=6-(4-x^2)\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(f(x)=-1+\\dfrac{6}{4-x^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Rewrite the top."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(x^2+2=-(4-x^2)+6\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the exact area enclosed by the graph of \\(y=f(x)\\), the \\(x\\)-axis and the ordinates at \\(x=-1\\) and \\(x=1\\).",
+              "hint": "Use partial fractions.",
+              "steps": [
+                {
+                  "explain": "Even function.",
+                  "work": "\\(2\\int_0^1\\left(-1+\\dfrac{3}{2(2-x)}+\\dfrac{3}{2(2+x)}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(2\\left[-x+\\dfrac32\\ln\\dfrac{2+x}{2-x}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(3\\ln3-2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(f(x)>0\\) on the interval."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact area",
+                  "note": "Partial fractions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\ln3-2\\)",
+                "\\(3\\ln3+2\\)",
+                "\\(\\dfrac32\\ln3-2\\)",
+                "\\(6\\ln3-2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16924,6 +17159,96 @@
             "\\(\\pi^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equivalent to \\(\\displaystyle\\int(\\ln x)^2\\,dx\\)?",
+          "hint": "Integrate by parts with \\(dv=dx\\).",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=(\\ln x)^2,\\ du=\\dfrac{2\\ln x}{x}dx,\\ v=x\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x(\\ln x)^2-2\\int\\ln x\\,dx\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The \\(x\\) cancels with \\(\\dfrac1x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\displaystyle\\int(\\ln x)\\,dx\\)",
+            "\\((\\ln x)^2-2\\displaystyle\\int(\\ln x)\\,dx\\)",
+            "\\(x(\\ln x)^2-2\\displaystyle\\int x(\\ln x)\\,dx\\)",
+            "\\(x(\\ln x)^2-2\\displaystyle\\int(\\ln x)\\,dx\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "manly2021-ext2-q14d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int e^{2\\sqrt{x+1}}\\,dx\\).",
+          "hint": "Let \\(w=\\sqrt{x+1}\\), then use parts.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(x=w^2-1,\\ dx=2w\\,dw\\)"
+            },
+            {
+              "explain": "Parts on \\(2we^{2w}\\).",
+              "work": "\\(we^{2w}-\\int e^{2w}\\,dw\\)"
+            },
+            {
+              "explain": "Result.",
+              "work": "\\(\\left(\\sqrt{x+1}-\\dfrac12\\right)e^{2\\sqrt{x+1}}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiate to check."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Substitute, then parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(\\sqrt{x+1}-\\dfrac12\\right)e^{2\\sqrt{x+1}}+C\\)",
+            "\\(\\left(\\sqrt{x+1}+\\dfrac12\\right)e^{2\\sqrt{x+1}}+C\\)",
+            "\\(\\dfrac12e^{2\\sqrt{x+1}}+C\\)",
+            "\\(\\left(2\\sqrt{x+1}-1\\right)e^{2\\sqrt{x+1}}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18800,6 +19125,49 @@
             "\\(\\ln(1+\\sin^2x)+\\tan^{-1}(\\cos x)+C\\)",
             "\\(\\dfrac12\\ln(1+\\sin^2x)+\\tan^{-1}(\\sin x)+C\\)",
             "\\(\\ln(1+\\sin^2x)+\\sin^{-1}(\\sin x)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q11d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\cos^3x\\,dx\\).",
+          "hint": "\\(\\cos^2x=1-\\sin^2x\\).",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int(1-\\sin^2x)\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "\\(u=\\sin x\\).",
+              "work": "\\(\\sin x-\\dfrac13\\sin^3x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Keep one cosine for \\(du\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Odd power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin x-\\dfrac13\\sin^3x+C\\)",
+            "\\(\\sin x+\\dfrac13\\sin^3x+C\\)",
+            "\\(\\dfrac14\\cos^4x+C\\)",
+            "\\(\\cos x-\\dfrac13\\cos^3x+C\\)"
           ],
           "answer": 0
         }
@@ -25565,6 +25933,177 @@
             "school": "Knox",
             "grade": "12",
             "number": "13a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(I_n=\\displaystyle\\int_0^1x^n\\tan^{-1}x\\,dx\\) where \\(n=0,1,2\\ldots\\)",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\((n+1)I_n=\\dfrac{\\pi}{4}-\\displaystyle\\int_0^1\\dfrac{x^{n+1}}{1+x^2}\\,dx\\) for \\(n\\ge0\\).",
+              "hint": "Integrate by parts.",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\dfrac{1}{n+1}\\int_0^1\\dfrac{x^{n+1}}{1+x^2}dx\\)"
+                },
+                {
+                  "explain": "Multiply by \\(n+1\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "Parts with \\(u=\\tan^{-1}x\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Hence, or otherwise, find the value of \\(I_0\\) in simplest exact form.",
+              "hint": "Put \\(n=0\\).",
+              "steps": [
+                {
+                  "explain": "\\(n=0\\).",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^2}dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The integral of \\(\\dfrac{x}{1+x^2}\\) has a half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value",
+                  "note": "\\(n=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)",
+                "\\(\\dfrac{\\pi}{4}+\\dfrac12\\ln2\\)",
+                "\\(\\dfrac{\\pi}{4}-\\ln2\\)",
+                "\\(\\dfrac{\\pi}{2}-\\dfrac12\\ln2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q15aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Show that \\((n+3)I_{n+2}+(n+1)I_n=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\).",
+              "hint": "Use (i) twice.",
+              "steps": [
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{\\pi}{2}-\\int_0^1\\dfrac{x^{n+1}(1+x^2)}{1+x^2}dx\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Add two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "answer": "Add (i) for \\(n\\) and \\(n+2\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q15aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Hence find the value of \\(I_4\\).",
+              "hint": "Use \\(n=0\\), then \\(n=2\\).",
+              "steps": [
+                {
+                  "explain": "\\(n=0\\).",
+                  "work": "\\(3I_2=\\dfrac{\\pi}{2}-\\dfrac12-I_0\\)"
+                },
+                {
+                  "explain": "\\(n=2\\).",
+                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac14-3I_2=\\dfrac14+I_0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I_4=\\dfrac{\\pi+1-2\\ln2}{20}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Keep track of the signs when subtracting."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Two steps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "15aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi+1-2\\ln2}{20}\\)",
+                "\\(\\dfrac{\\pi-1+2\\ln2}{20}\\)",
+                "\\(\\dfrac{\\pi+1-2\\ln2}{4}\\)",
+                "\\(\\dfrac{\\pi-1-2\\ln2}{20}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "15a",
             "origin": "teacher"
           }
         }

@@ -4900,6 +4900,53 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-ext2-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The cubic polynomial \\(P(x)=2(x-4)^3+16\\) has one real solution. Solve \\(P(x)=0\\).",
+          "hint": "Let \\(u=x-4\\) and solve \\(u^3=-8\\).",
+          "steps": [
+            {
+              "explain": "Simplify.",
+              "work": "\\(u^3=-8\\)"
+            },
+            {
+              "explain": "Cube roots.",
+              "work": "\\(u=-2,\\ 1\\pm i\\sqrt3\\)"
+            },
+            {
+              "explain": "Add 4.",
+              "work": "\\(x=2,\\ 5\\pm i\\sqrt3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Add 4 to every root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Cube roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=2,\\ 5\\pm i\\sqrt3\\)",
+            "\\(x=2,\\ 3\\pm i\\sqrt3\\)",
+            "\\(x=6,\\ 3\\pm i\\sqrt3\\)",
+            "\\(x=2,\\ -1\\pm i\\sqrt3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

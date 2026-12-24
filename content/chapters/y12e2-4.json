@@ -4965,6 +4965,138 @@
           },
           "answer": "Each diameter pair adds to \\(2\\overrightarrow{PO}\\).",
           "manual": true
+        },
+        {
+          "id": "manly2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the parallelogram \\(|\\underset{\\sim}{a}|=2|\\underset{\\sim}{b}|\\). Which one of the following statements is true?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"75.0\" x2=\"222.8\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"230.0,75.0 221.0,78.6 221.0,71.4\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"75.0\" x2=\"257.9\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"262.0,28.0 259.9,37.5 254.0,33.4\" fill=\"#1e293b\"/><line x1=\"262.0\" y1=\"28.0\" x2=\"79.2\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"72.0,28.0 81.0,24.4 81.0,31.6\" fill=\"#1e293b\"/><line x1=\"72.0\" y1=\"28.0\" x2=\"44.1\" y2=\"69.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,75.0 42.1,65.5 48.0,69.6\" fill=\"#1e293b\"/><text x=\"135.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"135.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"259.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"259.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"167.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"167.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"42.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"42.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+          },
+          "hint": "Look at the arrow directions.",
+          "steps": [
+            {
+              "explain": "Opposite sides are equal in length and the arrows point opposite ways.",
+              "work": "\\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"75.0\" x2=\"222.8\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"230.0,75.0 221.0,78.6 221.0,71.4\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"75.0\" x2=\"257.9\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"262.0,28.0 259.9,37.5 254.0,33.4\" fill=\"#1e293b\"/><line x1=\"262.0\" y1=\"28.0\" x2=\"79.2\" y2=\"28.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"72.0,28.0 81.0,24.4 81.0,31.6\" fill=\"#dc2626\"/><line x1=\"72.0\" y1=\"28.0\" x2=\"44.1\" y2=\"69.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,75.0 42.1,65.5 48.0,69.6\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"75.0\" x2=\"222.8\" y2=\"75.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"230.0,75.0 221.0,78.6 221.0,71.4\" fill=\"#2563eb\"/><text x=\"135.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"135.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"259.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"259.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"167.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"167.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text><text x=\"42.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"42.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) are not parallel."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is true",
+              "note": "Directions of arrows."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{a}=2\\underset{\\sim}{b}\\)",
+            "\\(\\underset{\\sim}{a}+\\underset{\\sim}{b}=\\underset{\\sim}{c}+\\underset{\\sim}{d}\\)",
+            "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}=0\\)",
+            "\\(\\underset{\\sim}{a}-\\underset{\\sim}{b}=\\underset{\\sim}{c}-\\underset{\\sim}{d}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "manly2021-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the unit vector that has the same direction as \\(\\underset{\\sim}{v}=\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)?",
+          "hint": "Divide by the magnitude.",
+          "steps": [
+            {
+              "explain": "Magnitude.",
+              "work": "\\(\\sqrt{36+9+1}=\\sqrt{46}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The squares are all added."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Divide by length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{46}}\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{46}\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{\\sqrt{44}}\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{8}\\begin{pmatrix}6\\cr 3\\cr -1\\end{pmatrix}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q16c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The faces of tetrahedron \\(ODEF\\) are comprised of equilateral triangles of side length 1 unit. Its base lies flat on the \\(x\\)-\\(y\\) plane with vertices at \\(O\\), \\(D(1,0,0)\\) and \\(E\\left(\\dfrac12,\\dfrac{\\sqrt3}{2},0\\right)\\) as shown. Prove the coordinates of \\(M\\), the midpoint of \\(FO\\), is \\(\\left(\\dfrac14,\\dfrac{\\sqrt3}{12},\\dfrac{\\sqrt6}{6}\\right)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"75.0\" x2=\"200.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,12.0 203.2,20.0 196.8,20.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"279.3\" y2=\"115.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,118.0 276.4,117.2 279.3,111.5\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"50.6\" y2=\"159.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.0 50.4,156.3 53.5,161.9\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"200.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"178.5\" cy=\"57.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"211.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"89.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"226.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"186.5\" y=\"48.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"212.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"285.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"32.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+          },
+          "hint": "\\(F\\) is above the centroid of the base.",
+          "steps": [
+            {
+              "explain": "\\(F\\) is equidistant from \\(O,D,E\\), so it is above the centroid.",
+              "work": "\\(\\left(\\dfrac12,\\dfrac{\\sqrt3}{6}\\right)\\)"
+            },
+            {
+              "explain": "\\(OF=1\\).",
+              "work": "\\(z^2=1-\\dfrac14-\\dfrac1{12}=\\dfrac23,\\ z=\\dfrac{\\sqrt6}{3}\\)"
+            },
+            {
+              "explain": "Midpoint of \\(FO\\).",
+              "work": "\\(M=\\left(\\dfrac14,\\dfrac{\\sqrt3}{12},\\dfrac{\\sqrt6}{6}\\right)\\ \\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"200.0\" y1=\"75.0\" x2=\"200.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,12.0 203.2,20.0 196.8,20.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"279.3\" y2=\"115.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,118.0 276.4,117.2 279.3,111.5\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"50.6\" y2=\"159.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"45.0,163.0 50.4,156.3 53.5,161.9\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"75.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"135.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"218.0\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"40.0\" x2=\"200.0\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"178.5\" cy=\"57.5\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"211.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"89.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"226.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"186.5\" y=\"48.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"212.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"285.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"32.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Centroid first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          },
+          "answer": "\\(F=\\left(\\dfrac12,\\dfrac{\\sqrt3}{6},\\dfrac{\\sqrt6}{3}\\right)\\).",
+          "manual": true
         }
       ]
     },
@@ -8833,6 +8965,49 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-ext2-q13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The equations of intersecting lines \\(L\\) and \\(M\\) are given below with respect to a fixed origin \\(O\\). \\(L:\\underset{\\sim}{r_1}=11\\underset{\\sim}{i}+2\\underset{\\sim}{j}+17\\underset{\\sim}{k}+\\lambda\\left(-2\\underset{\\sim}{i}+\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\right)\\) and \\(M:\\underset{\\sim}{r_2}=-5\\underset{\\sim}{i}+11\\underset{\\sim}{j}+\\underset{\\sim}{k}+\\mu\\left(p\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\right)\\) where \\(\\lambda\\) and \\(\\mu\\) are parameters and \\(p\\) is a constant. If \\(L\\) and \\(M\\) are perpendicular, what is the value of \\(p\\)?",
+          "hint": "Dot the direction vectors.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(-2p+2-8=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Only the directions matter."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Directions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(5\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13560,6 +13735,49 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-ext2-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the centre and radius of the sphere with equation \\(x^2+y^2+z^2-x+2y+3z=1\\).",
+          "hint": "Complete the square three times.",
+          "steps": [
+            {
+              "explain": "Complete the squares.",
+              "work": "\\(\\left(x-\\dfrac12\\right)^2+(y+1)^2+\\left(z+\\dfrac32\\right)^2=\\dfrac92\\)"
+            },
+            {
+              "explain": "Read off.",
+              "work": "\\(r=\\dfrac{3}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac92\\) is \\(r^2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centre and radius",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "Centre \\(\\left(\\dfrac12,-1,-\\dfrac32\\right)\\), radius \\(\\dfrac{3}{\\sqrt2}\\)",
+            "Centre \\(\\left(-\\dfrac12,1,\\dfrac32\\right)\\), radius \\(\\dfrac{3}{\\sqrt2}\\)",
+            "Centre \\(\\left(\\dfrac12,-1,-\\dfrac32\\right)\\), radius \\(\\dfrac92\\)",
+            "Centre \\((1,-2,-3)\\), radius 1"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19894,6 +20112,229 @@
             "\\(\\alpha=3,\\beta=4\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If the vectors \\(\\underset{\\sim}{a}=m\\underset{\\sim}{i}+4\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{b}=m\\underset{\\sim}{i}+m\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\) are perpendicular, then:",
+          "hint": "The dot product is 0.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(m^2+4m-12=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((m+6)(m-2)=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Check the signs of the factors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=-6\\) or \\(m=2\\)",
+            "\\(m=-2\\) or \\(m=6\\)",
+            "\\(m=-2\\) or \\(m=0\\)",
+            "\\(m=-1\\) or \\(m=1\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q12e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(|\\underset{\\sim}{a}|=3\\), \\(|\\underset{\\sim}{b}|=2\\) and \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=4\\), calculate the length of \\(2\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\).",
+          "hint": "Square the length and expand.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(4|a|^2-12\\,a\\cdot b+9|b|^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(36-48+36=24\\)"
+            },
+            {
+              "explain": "Root.",
+              "work": "\\(2\\sqrt6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "24 is the square of the length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "length",
+              "note": "Square it first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sqrt6\\)",
+            "\\(24\\)",
+            "\\(\\sqrt{120}\\)",
+            "\\(6\\sqrt2\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The points A and B have position vectors given by \\(\\overrightarrow{OA}=\\begin{pmatrix}1\\cr 2\\cr 2\\end{pmatrix}\\) and \\(\\overrightarrow{OB}=\\begin{pmatrix}-1\\cr 3\\cr 4\\end{pmatrix}\\).",
+          "parts": [
+            {
+              "id": "manly2021-ext2-q14ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find an expression for the vector \\(\\overrightarrow{AB}\\) in the form of \\(x\\underset{\\sim}{i}+y\\underset{\\sim}{j}+z\\underset{\\sim}{k}\\).",
+              "hint": "End minus start.",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(B\\) minus \\(A\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expression",
+                  "note": "B − A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2\\underset{\\sim}{i}+\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+                "\\(2\\underset{\\sim}{i}-\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+                "\\(5\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)",
+                "\\(-2\\underset{\\sim}{i}+5\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-ext2-q14aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that the cosine of the angle between the vectors \\(\\overrightarrow{OA}\\) and \\(\\overrightarrow{AB}\\) is \\(\\dfrac49\\).",
+              "hint": "Use the dot product.",
+              "steps": [
+                {
+                  "explain": "Dot product and lengths.",
+                  "work": "\\(-2+2+4=4,\\ |OA|=|AB|=3\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos\\theta=\\dfrac49\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{4}{3\\times3}\\).",
+              "manual": true
+            },
+            {
+              "id": "manly2021-ext2-q14aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence, find the exact value of the area \\(\\triangle OAB\\).",
+              "hint": "Find \\(\\sin\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Sine.",
+                  "work": "\\(\\sin\\theta=\\dfrac{\\sqrt{65}}{9}\\)"
+                },
+                {
+                  "explain": "Area.",
+                  "work": "\\(\\dfrac12\\times3\\times3\\times\\dfrac{\\sqrt{65}}{9}=\\dfrac{\\sqrt{65}}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The angle at \\(A\\) is supplementary, so it has the same sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "area",
+                  "note": "½ab sin C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+                "school": "Manly",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt{65}}{2}\\)",
+                "\\(\\sqrt{65}\\)",
+                "\\(2\\)",
+                "\\(\\dfrac92\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -2039,6 +2039,53 @@
             "\\(4\\ln2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-ext2-q16aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find: \\(\\displaystyle\\int\\dfrac{1}{4+5\\cos x}\\,dx\\) using \\(t=\\tan\\dfrac x2\\)",
+          "hint": "Replace \\(\\cos x\\) and \\(dx\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int\\dfrac{2\\,dt}{9-t^2}\\)"
+            },
+            {
+              "explain": "Partial fractions.",
+              "work": "\\(\\dfrac13\\int\\left(\\dfrac{1}{3+t}+\\dfrac{1}{3-t}\\right)dt\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac13\\ln\\left|\\dfrac{3+t}{3-t}\\right|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The integral of \\(\\dfrac{1}{3-t}\\) is \\(-\\ln|3-t|\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective Campus 2021 Trial Examination Mathematics Extension 2",
+            "school": "Manly",
+            "grade": "12",
+            "number": "16aii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\ln\\left|\\dfrac{3+\\tan\\dfrac x2}{3-\\tan\\dfrac x2}\\right|+C\\)",
+            "\\(\\dfrac16\\ln\\left|\\dfrac{3+\\tan\\dfrac x2}{3-\\tan\\dfrac x2}\\right|+C\\)",
+            "\\(\\dfrac23\\tan^{-1}\\left(\\dfrac{\\tan\\dfrac x2}{3}\\right)+C\\)",
+            "\\(\\dfrac13\\ln\\left|\\dfrac{3-\\tan\\dfrac x2}{3+\\tan\\dfrac x2}\\right|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
