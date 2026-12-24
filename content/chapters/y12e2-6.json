@@ -5419,6 +5419,116 @@
           },
           "answer": "With \\(u=1+\\sin x\\) the integral is \\([e^u]_1^2=e^2-e\\).",
           "manual": true
+        },
+        {
+          "id": "cranbrook2021-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(I_1=\\displaystyle\\int_0^{\\pi}\\dfrac{x\\sin x}{1+\\cos^2x}\\,dx\\) and \\(I_2=\\displaystyle\\int_0^{\\pi}\\dfrac{(\\pi-x)\\sin x}{1+\\cos^2x}\\,dx\\).",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q13ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Using the substitution \\(u=\\pi-x\\), show that \\(I_1=I_2\\)",
+              "hint": "Use the symmetry of sine and cosine.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(u=\\pi-x,\\ du=-dx\\)"
+                },
+                {
+                  "explain": "Limits swap.",
+                  "work": "\\(I_1=\\int_{\\pi}^0\\dfrac{(\\pi-u)\\sin(\\pi-u)}{1+\\cos^2(\\pi-u)}(-du)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\int_0^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\cos^2u}\\,du\\)"
+                },
+                {
+                  "explain": "Rename \\(u\\).",
+                  "work": "\\(I_1=I_2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Reflection substitution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin(\\pi-u)=\\sin u\\), \\(\\cos^2(\\pi-u)=\\cos^2u\\); limits swap.",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q13aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, evaluate \\(I_1\\).",
+              "hint": "Add \\(I_1\\) and \\(I_2\\).",
+              "steps": [
+                {
+                  "explain": "Add.",
+                  "work": "\\(2I_1=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
+                },
+                {
+                  "explain": "Let \\(w=\\cos x\\).",
+                  "work": "\\(2I_1=\\pi\\int_{-1}^1\\dfrac{dw}{1+w^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\pi\\cdot\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(I_1=\\dfrac{\\pi^2}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The final halving was missed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "evaluate",
+                  "note": "Add the two forms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi^2}{4}\\)",
+                "\\(\\dfrac{\\pi^2}{2}\\)",
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8618,6 +8728,69 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "By writing \\(\\dfrac{8-2x}{(1+x)(4+x^2)}\\) in the form \\(\\dfrac{a}{1+x}+\\dfrac{bx+c}{4+x^2}\\), evaluate \\(\\displaystyle\\int_0^4\\dfrac{8-2x}{(1+x)(4+x^2)}\\,dx\\)",
+          "hint": "Find \\(a\\) with \\(x=-1\\), then compare coefficients.",
+          "steps": [
+            {
+              "explain": "Multiply through.",
+              "work": "\\(8-2x=a(4+x^2)+(bx+c)(1+x)\\)"
+            },
+            {
+              "explain": "Put \\(x=-1\\).",
+              "work": "\\(10=5a\\Rightarrow a=2\\)"
+            },
+            {
+              "explain": "Coefficient of \\(x^2\\).",
+              "work": "\\(a+b=0\\Rightarrow b=-2\\)"
+            },
+            {
+              "explain": "Constants.",
+              "work": "\\(4a+c=8\\Rightarrow c=0\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[2\\ln(1+x)-\\ln(4+x^2)\\right]_0^4\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2\\ln5-\\ln20+\\ln4\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\ln5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The lower limit was ignored or a log rule misused."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Lower limit is not zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln5\\)",
+            "\\(\\ln25\\)",
+            "\\(\\ln\\dfrac{5}{4}\\)",
+            "\\(2\\ln5\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13287,6 +13460,104 @@
             "\\(e^x(\\sin x+\\cos x)+C\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "cranbrook2021-ext2-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use integration by parts to find \\(\\displaystyle\\int x3^x\\,dx\\)",
+          "hint": "The integral of \\(3^x\\) is \\(\\dfrac{3^x}{\\ln3}\\).",
+          "steps": [
+            {
+              "explain": "Choose.",
+              "work": "\\(u=x,\\quad dv=3^x\\,dx\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(du=dx,\\quad v=\\dfrac{3^x}{\\ln3}\\)"
+            },
+            {
+              "explain": "Parts.",
+              "work": "\\(\\dfrac{x3^x}{\\ln3}-\\int\\dfrac{3^x}{\\ln3}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate again.",
+              "work": "\\(\\dfrac{x3^x}{\\ln3}-\\dfrac{3^x}{(\\ln3)^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The logarithm was multiplied instead of divided, or lost."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "Choose u = x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x3^x}{\\ln3}-\\dfrac{3^x}{(\\ln3)^2}+C\\)",
+            "\\(\\dfrac{x3^x}{\\ln3}-\\dfrac{3^x}{\\ln3}+C\\)",
+            "\\(x3^x\\ln3-3^x(\\ln3)^2+C\\)",
+            "\\(\\dfrac{x3^x}{\\ln3}+\\dfrac{3^x}{(\\ln3)^2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q15d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using integration by parts, calculate \\(\\displaystyle\\int(1+2x^2)e^{x^2}\\,dx\\). You may wish to consider this integral as the sum of two integrals.",
+          "hint": "Apply parts to one of the two pieces only.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int e^{x^2}dx+\\int x\\cdot2xe^{x^2}dx\\)"
+            },
+            {
+              "explain": "Parts with \\(u=x\\), \\(dv=2xe^{x^2}dx\\).",
+              "work": "\\(xe^{x^2}-\\int e^{x^2}dx\\)"
+            },
+            {
+              "explain": "The hard integrals cancel.",
+              "work": "\\(xe^{x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating them does not give the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "Hard parts cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(xe^{x^2}+C\\)",
+            "\\(x^2e^{x^2}+C\\)",
+            "\\(2xe^{x^2}+C\\)",
+            "\\(\\left(x+\\dfrac{2x^3}{3}\\right)e^{x^2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14518,6 +14789,69 @@
             "\\(\\dfrac{\\cos^3x}{3}-\\dfrac{\\cos^5x}{5}+C\\)",
             "\\(\\dfrac{\\sin^4x}{4}\\cdot\\dfrac{\\cos^3x}{3}+C\\)",
             "\\(\\dfrac{\\sin^5x}{5}-\\dfrac{\\sin^3x}{3}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q15b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int x^2\\sqrt{1-x^2}\\,dx\\)",
+          "hint": "Let \\(x=\\sin\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(x=\\sin\\theta,\\quad dx=\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\sin^2\\theta\\cos^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(=\\dfrac{1}{4}\\int\\sin^22\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Again.",
+              "work": "\\(=\\dfrac{1}{8}\\int(1-\\cos4\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\dfrac{\\theta}{8}-\\dfrac{\\sin4\\theta}{32}+C\\)"
+            },
+            {
+              "explain": "Expand \\(\\sin4\\theta\\).",
+              "work": "\\(\\sin4\\theta=4\\sin\\theta\\cos\\theta(1-2\\sin^2\\theta)\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{1}{8}\\sin^{-1}x-\\dfrac{1}{8}x\\sqrt{1-x^2}(1-2x^2)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A sign or constant was lost."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Trigonometric substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{8}\\sin^{-1}x-\\dfrac{1}{8}x\\sqrt{1-x^2}\\,(1-2x^2)+C\\)",
+            "\\(\\dfrac{1}{8}\\sin^{-1}x+\\dfrac{1}{8}x\\sqrt{1-x^2}\\,(1-2x^2)+C\\)",
+            "\\(\\dfrac{1}{4}\\sin^{-1}x-\\dfrac{1}{4}x\\sqrt{1-x^2}\\,(1-2x^2)+C\\)",
+            "\\(-\\dfrac{1}{3}(1-x^2)^{\\frac{3}{2}}+C\\)"
           ],
           "answer": 0
         }
@@ -19707,6 +20041,103 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(I_{2n+1}=\\displaystyle\\int_0^1x^{2n+1}e^{x^2}\\,dx\\) where \\(n\\) is a positive integer.",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q16bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Prove that \\(I_{2n+1}=\\dfrac{e}{2}-nI_{2n-1}\\).",
+              "hint": "Split off one \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Split.",
+                  "work": "\\(I_{2n+1}=\\int_0^1x^{2n}\\cdot xe^{x^2}dx\\)"
+                },
+                {
+                  "explain": "Parts.",
+                  "work": "\\(=\\left[x^{2n}\\cdot\\dfrac{e^{x^2}}{2}\\right]_0^1-\\int_0^12nx^{2n-1}\\cdot\\dfrac{e^{x^2}}{2}dx\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\dfrac{e}{2}-nI_{2n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Integration by parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "Parts with \\(u=x^{2n}\\), \\(dv=xe^{x^2}dx\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q16bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence or otherwise, prove that \\(2\\displaystyle\\int_0^1x^{2n-1}(1+x^2)e^{x^2}\\,dx\\le e\\) for \\(n\\ge1\\).",
+              "hint": "Write the integral using \\(I_{2n-1}\\) and \\(I_{2n+1}\\).",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\text{LHS}=2(I_{2n-1}+I_{2n+1})\\)"
+                },
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(=2I_{2n-1}+e-2nI_{2n-1}\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(=e-2(n-1)I_{2n-1}\\)"
+                },
+                {
+                  "explain": "\\(I_{2n-1}>0\\) and \\(n\\ge1\\).",
+                  "work": "\\(\\text{LHS}\\le e\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence or otherwise",
+                  "note": "Use the reduction formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "LHS \\(=2(I_{2n-1}+I_{2n+1})=e-2(n-1)I_{2n-1}\\le e\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21995,6 +22426,108 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which integral has the smallest value?",
+          "hint": "Compare the integrands on the interval, without integrating.",
+          "steps": [
+            {
+              "explain": "On \\(\\left(0,\\dfrac{\\pi}{4}\\right)\\):",
+              "work": "\\(\\sin x<\\cos x,\\qquad\\sin x<\\tan x\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\sin x>0\\).",
+              "work": "\\(\\sin^2x<\\sin x\\cos x,\\qquad\\sin^2x<\\sin x\\tan x\\)"
+            },
+            {
+              "explain": "Also",
+              "work": "\\(\\sin^2x<\\cos^2x\\)"
+            },
+            {
+              "explain": "So \\(\\sin^2x\\) is the smallest integrand everywhere.",
+              "work": "\\(\\text{smallest: A}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Their integrands are larger at every point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest value",
+              "note": "Compare integrands."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\sin^2x\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\cos^2x\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\sin x\\cos x\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\sin x\\tan x\\,dx\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What value of \\(a\\) will minimise the integral \\(\\displaystyle\\int_0^1(x^2-a)^2\\,dx\\)?",
+          "hint": "Integrate first; the result is a quadratic in \\(a\\).",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(\\int_0^1(x^4-2ax^2+a^2)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\dfrac{1}{5}-\\dfrac{2a}{3}+a^2\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(a\\).",
+              "work": "\\(2a-\\dfrac{2}{3}=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{4}{45}\\) is the minimum value, not the value of \\(a\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimise",
+              "note": "A quadratic in a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=\\dfrac{1}{2}\\)",
+            "\\(a=\\dfrac{1}{\\sqrt2}\\)",
+            "\\(a=\\dfrac{4}{45}\\)",
+            "\\(a=\\dfrac{1}{3}\\)"
+          ],
+          "answer": 3
         }
       ]
     },

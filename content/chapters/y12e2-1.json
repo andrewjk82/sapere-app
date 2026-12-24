@@ -3057,6 +3057,103 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2021-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(z=4-3i\\) and \\(w=2+5i\\), evaluate",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q11ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\dfrac{w}{\\bar z}=\\dfrac{23+14i}{25}\\).",
+              "hint": "Multiply by the conjugate of the denominator.",
+              "steps": [
+                {
+                  "explain": "Conjugate of \\(z\\).",
+                  "work": "\\(\\bar z=4+3i\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom.",
+                  "work": "\\(\\dfrac{(2+5i)(4-3i)}{16+9}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(8-6i+20i+15=23+14i\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{w}{\\bar z}=\\dfrac{23+14i}{25}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Real denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{2+5i}{4+3i}\\times\\dfrac{4-3i}{4-3i}=\\dfrac{23+14i}{25}\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q11aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Show that \\((w+\\bar z)(\\bar w+z)=100\\).",
+              "hint": "The two brackets are conjugates.",
+              "steps": [
+                {
+                  "explain": "First bracket.",
+                  "work": "\\(w+\\bar z=6+8i\\)"
+                },
+                {
+                  "explain": "Second bracket.",
+                  "work": "\\(\\bar w+z=6-8i\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(36+64=100\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Conjugate pair."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "answer": "\\((6+8i)(6-8i)=100\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4300,6 +4397,104 @@
             "\\(\\pm(3+2i)\\)",
             "\\(\\pm(2-3i)\\)",
             "\\(\\pm(3-2i)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which value of \\(z\\) satisfy \\(z^2=7+24i\\)?",
+          "hint": "Square each option, or let \\(z=a+ib\\).",
+          "steps": [
+            {
+              "explain": "Let \\(z=a+ib\\).",
+              "work": "\\(a^2-b^2=7,\\quad2ab=24\\)"
+            },
+            {
+              "explain": "So \\(ab=12\\) with the same sign.",
+              "work": "\\(a=4,\\ b=3\\)"
+            },
+            {
+              "explain": "Check.",
+              "work": "\\((4+3i)^2=16+24i-9=7+24i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Their squares have the wrong sign in one part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "satisfy",
+              "note": "Compare real and imaginary parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4+3i\\)",
+            "\\(-4+3i\\)",
+            "\\(-3+4i\\)",
+            "\\(3+4i\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the square roots of \\(15-8i\\). Show all working.",
+          "hint": "Let \\((a+ib)^2=15-8i\\).",
+          "steps": [
+            {
+              "explain": "Compare parts.",
+              "work": "\\(a^2-b^2=15,\\quad2ab=-8\\)"
+            },
+            {
+              "explain": "Substitute \\(b=-\\dfrac{4}{a}\\).",
+              "work": "\\(a^4-15a^2-16=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((a^2-16)(a^2+1)=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a=\\pm4,\\ b=\\mp1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Squaring them does not give \\(15-8i\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "square roots",
+              "note": "Two answers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pm(4-i)\\)",
+            "\\(\\pm(4+i)\\)",
+            "\\(\\pm(1-4i)\\)",
+            "\\(\\pm(\\sqrt{15}-\\sqrt8\\,i)\\)"
           ],
           "answer": 0
         }
@@ -17557,6 +17752,110 @@
             "Centre \\((1,-1)\\) and radius 9"
           ],
           "answer": 3
+        },
+        {
+          "id": "cranbrook2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about a circle and a ray on an Argand diagram.",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q12ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) On the same Argand diagram, draw a neat sketch of \\(|z-4-4i|=2\\) and \\(\\arg(z)=\\dfrac{\\pi}{4}\\).",
+              "hint": "A circle and a ray from the origin.",
+              "steps": [
+                {
+                  "explain": "The circle.",
+                  "work": "\\(\\text{centre}(4,4),\\ r=2\\)"
+                },
+                {
+                  "explain": "The ray passes through the centre and crosses the circle twice.",
+                  "work": "\\(y=x,\\ x>0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.8\" y1=\"240.0\" x2=\"276.8\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"283.2,240.0 275.2,243.2 275.2,236.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"259.2\" x2=\"40.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,22.4 43.2,30.4 36.8,30.4\" fill=\"#1e293b\"/><text x=\"297.2\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"14.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"104.0\" y1=\"237.0\" x2=\"104.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"176.0\" x2=\"43.0\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"168.0\" y1=\"237.0\" x2=\"168.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"112.0\" x2=\"43.0\" y2=\"112.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"237.0\" x2=\"232.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"37.0\" y1=\"48.0\" x2=\"43.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"168\" cy=\"112\" r=\"64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"168.0\" cy=\"112.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><line x1=\"40.0\" y1=\"240.0\" x2=\"251.2\" y2=\"28.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z = π∕4</text><circle cx=\"122.7\" cy=\"157.3\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"213.3\" cy=\"66.7\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sketch",
+                  "note": "The ray goes through the centre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "Circle centre \\(4+4i\\), radius 2; ray from \\(O\\) (excluded) at \\(45^\\circ\\) through the centre.",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence write down all the values of \\(z\\) which satisfy \\(|z-4-4i|=2\\) and \\(\\arg(z)=\\dfrac{\\pi}{4}\\) simultaneously.",
+              "hint": "Go 2 units each way from the centre along the line.",
+              "steps": [
+                {
+                  "explain": "A point on the ray.",
+                  "work": "\\(z=t(1+i),\\ t>0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.8\" y1=\"240.0\" x2=\"276.8\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"283.2,240.0 275.2,243.2 275.2,236.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"259.2\" x2=\"40.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,22.4 43.2,30.4 36.8,30.4\" fill=\"#1e293b\"/><text x=\"297.2\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"14.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"104.0\" y1=\"237.0\" x2=\"104.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"176.0\" x2=\"43.0\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"168.0\" y1=\"237.0\" x2=\"168.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"112.0\" x2=\"43.0\" y2=\"112.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"237.0\" x2=\"232.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"37.0\" y1=\"48.0\" x2=\"43.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"168\" cy=\"112\" r=\"64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"168.0\" cy=\"112.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><line x1=\"40.0\" y1=\"240.0\" x2=\"251.2\" y2=\"28.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z = π∕4</text><circle cx=\"122.7\" cy=\"157.3\" r=\"4\" fill=\"#dc2626\"/><text x=\"86.7\" y=\"153.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"213.3\" cy=\"66.7\" r=\"4\" fill=\"#dc2626\"/><text x=\"247.3\" y=\"72.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Distance from the centre.",
+                  "work": "\\(2(t-4)^2=4\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=4\\pm\\sqrt2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The radius must be split into equal horizontal and vertical parts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simultaneously",
+                  "note": "Intersection points."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(z=(4\\pm\\sqrt2)(1+i)\\)",
+                "\\(z=(4\\pm2)(1+i)\\)",
+                "\\(z=4\\pm\\sqrt2+4i\\)",
+                "\\(z=(2\\sqrt2\\pm1)(1+i)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },

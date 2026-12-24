@@ -9719,6 +9719,107 @@
             "number": "15c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2021-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(z=\\cos\\theta+i\\sin\\theta\\).",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q14di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Given \\(z=\\cos\\theta+i\\sin\\theta\\), prove that \\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\).",
+              "hint": "Use De Moivre for \\(n\\) and \\(-n\\).",
+              "steps": [
+                {
+                  "explain": "De Moivre.",
+                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Reciprocal.",
+                  "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(z^n-z^{-n}=2i\\sin n\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "De Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "\\(z^n-z^{-n}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q14dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, by considering the expansion of \\(\\left(z-\\dfrac{1}{z}\\right)^5\\), show that \\(\\sin^5\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac{5}{8}\\sin\\theta\\)",
+              "hint": "Expand and pair the terms.",
+              "steps": [
+                {
+                  "explain": "Left side.",
+                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=(2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
+                },
+                {
+                  "explain": "Pair.",
+                  "work": "\\(\\left(z^5-z^{-5}\\right)-5\\left(z^3-z^{-3}\\right)+10\\left(z-z^{-1}\\right)\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Divide by \\(32i\\).",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac{5}{8}\\sin\\theta\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i) on each pair."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(32i\\sin^5\\theta=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14128,6 +14229,197 @@
             "school": "Trinity Grammar School",
             "grade": "12",
             "number": "15b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cranbrook2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "It is given that \\(z=2+i\\) is a root of \\(z^3+az^2-bz+5=0\\), where \\(a\\) and \\(b\\) are real numbers. What is the value of \\(a\\)?",
+          "hint": "Real coefficients give a conjugate root.",
+          "steps": [
+            {
+              "explain": "The other root.",
+              "work": "\\(2-i\\)"
+            },
+            {
+              "explain": "Product of the pair.",
+              "work": "\\((2+i)(2-i)=5\\)"
+            },
+            {
+              "explain": "Product of all roots is \\(-5\\).",
+              "work": "\\(5r=-5\\Rightarrow r=-1\\)"
+            },
+            {
+              "explain": "Sum of roots is \\(-a\\).",
+              "work": "\\((2+i)+(2-i)-1=3=-a\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The sign in the sum or product was wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of \\(a\\)",
+              "note": "Sum and product of roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-5\\)",
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(5\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "cranbrook2021-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question is about the seventh roots of unity.",
+          "parts": [
+            {
+              "id": "cranbrook2021-ext2-q16ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find all the roots of \\(z^7-1=0\\) in exponential form.",
+              "hint": "Write 1 as \\(e^{2k\\pi i}\\).",
+              "steps": [
+                {
+                  "explain": "Write",
+                  "work": "\\(z^7=e^{2k\\pi i}\\)"
+                },
+                {
+                  "explain": "Take the seventh root.",
+                  "work": "\\(z=e^{\\frac{2k\\pi i}{7}},\\ k=0,\\ldots,6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The wrong spacing, or the root 1 was left out."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "all the roots",
+                  "note": "Seven of them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(z=e^{\\frac{2k\\pi i}{7}},\\ k=0,1,\\ldots,6\\)",
+                "\\(z=e^{\\frac{k\\pi i}{7}},\\ k=0,1,\\ldots,6\\)",
+                "\\(z=e^{\\frac{2k\\pi i}{7}},\\ k=1,2,\\ldots,6\\) only",
+                "\\(z=e^{\\frac{(2k+1)\\pi i}{7}},\\ k=0,1,\\ldots,6\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cranbrook2021-ext2-q16aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Using \\(z^7-1=(z-1)(z^6+z^5+z^4+z^3+z^2+z+1)\\), or otherwise, prove that \\(\\dfrac{2\\pi}{7}\\), \\(\\dfrac{4\\pi}{7}\\) and \\(\\dfrac{6\\pi}{7}\\) are solutions to \\(2\\cos3\\theta+2\\cos2\\theta+2\\cos\\theta+1=0\\)",
+              "hint": "Divide the second factor by \\(z^3\\).",
+              "steps": [
+                {
+                  "explain": "For \\(z=e^{i\\theta}\\ne1\\) a seventh root,",
+                  "work": "\\(z^6+z^5+z^4+z^3+z^2+z+1=0\\)"
+                },
+                {
+                  "explain": "Divide by \\(z^3\\).",
+                  "work": "\\((z^3+z^{-3})+(z^2+z^{-2})+(z+z^{-1})+1=0\\)"
+                },
+                {
+                  "explain": "Use cosines.",
+                  "work": "\\(2\\cos3\\theta+2\\cos2\\theta+2\\cos\\theta+1=0\\)"
+                },
+                {
+                  "explain": "The angles",
+                  "work": "\\(\\theta=\\dfrac{2\\pi}{7},\\ \\dfrac{4\\pi}{7},\\ \\dfrac{6\\pi}{7}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Divide by the middle power."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "Divide the sextic by \\(z^3\\) and use \\(z^n+z^{-n}=2\\cos n\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2021-ext2-q16aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence, or otherwise, prove that \\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac{1}{2}\\).",
+              "hint": "Put \\(\\theta=\\dfrac{2\\pi}{7}\\).",
+              "steps": [
+                {
+                  "explain": "Substitute in (ii).",
+                  "work": "\\(2\\cos\\dfrac{6\\pi}{7}+2\\cos\\dfrac{4\\pi}{7}+2\\cos\\dfrac{2\\pi}{7}+1=0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac{1}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "One substitution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(\\theta=\\dfrac{2\\pi}{7}\\) in (ii).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "16a",
             "origin": "teacher"
           }
         }

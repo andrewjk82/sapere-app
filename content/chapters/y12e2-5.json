@@ -1592,6 +1592,61 @@
             "\\(0.203\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cranbrook2021-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{\\theta}{2}\\) to evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{d\\theta}{1+\\sin\\theta+\\cos\\theta}\\).",
+          "hint": "Replace \\(d\\theta\\), \\(\\sin\\theta\\) and \\(\\cos\\theta\\) in terms of \\(t\\).",
+          "steps": [
+            {
+              "explain": "The formulae.",
+              "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\ \\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\ d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "The denominator.",
+              "work": "\\(1+\\sin\\theta+\\cos\\theta=\\dfrac{2+2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(\\theta=0\\to t=0,\\quad\\theta=\\dfrac{\\pi}{2}\\to t=1\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_0^1\\dfrac{dt}{1+t}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\ln(1+t)\\right]_0^1=\\ln2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A factor of 2 or a limit is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\ln3\\)",
+            "\\(\\dfrac{1}{2}\\ln2\\)",
+            "\\(2\\ln2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
