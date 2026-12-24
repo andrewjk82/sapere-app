@@ -3524,6 +3524,104 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cgs2024-ext2-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle initially at rest at the origin starts to move along the \\(x\\) axis. Its velocity at any time \\(t\\) in seconds is \\(v\\) m s\\(^{-1}\\). The acceleration of the particle is given by \\(a=(1+v^2)^{\\frac{3}{2}}\\). Which of the following is the correct expression of the velocity \\(v\\) ?",
+          "hint": "Write \\(dt\\) in terms of \\(dv\\) and let \\(v=\\tan\\theta\\).",
+          "steps": [
+            {
+              "explain": "Separate.",
+              "work": "\\(t=\\int_0^v\\dfrac{dv}{(1+v^2)^{\\frac{3}{2}}}\\)"
+            },
+            {
+              "explain": "Let \\(v=\\tan\\theta\\).",
+              "work": "\\(t=\\int\\cos\\theta\\,d\\theta=\\sin\\theta\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\theta=\\sin^{-1}t,\\ v=\\tan(\\sin^{-1}t)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not give \\(v=0\\) at \\(t=0\\) with \\(a=1\\) there."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initially at rest",
+              "note": "\\(v=0\\) at \\(t=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2024 Year 12 Mathematics Extension 2 Trial Examination",
+            "school": "Cheltenham Girls",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=\\tan(\\cos^{-1}t)\\)",
+            "\\(v=\\tan(\\sin^{-1}t)\\)",
+            "\\(v=\\sin^{-1}(\\tan t)\\)",
+            "\\(v=\\cos(\\sin^{-1}t)\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "cgs2024-ext2-q12e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle starts from \\(x=\\ln(e^4+1)\\) and moves with initial velocity \\(e\\) and acceleration given by \\(v^2(e^4+\\ln v)\\), where \\(v\\) is the velocity of the particle. Find an expression for \\(x\\), the displacement of the particle, in terms of \\(v\\).",
+          "hint": "Use \\(a=v\\dfrac{dv}{dx}\\).",
+          "steps": [
+            {
+              "explain": "Equation.",
+              "work": "\\(v\\dfrac{dv}{dx}=v^2(e^4+\\ln v)\\)"
+            },
+            {
+              "explain": "Separate.",
+              "work": "\\(dx=\\dfrac{dv}{v(e^4+\\ln v)}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(x=\\ln(e^4+\\ln v)+C\\)"
+            },
+            {
+              "explain": "\\(v=e\\) at the start.",
+              "work": "\\(\\ln(e^4+1)=\\ln(e^4+1)+C\\Rightarrow C=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They fail the initial condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initial velocity",
+              "note": "Use it to find the constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2024 Year 12 Mathematics Extension 2 Trial Examination",
+            "school": "Cheltenham Girls",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\ln(e^4+\\ln v)\\)",
+            "\\(x=\\ln(e^4+v)\\)",
+            "\\(x=\\ln(\\ln v)+4\\)",
+            "\\(x=\\ln(e^4+\\ln v)+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6477,6 +6575,53 @@
             "\\(x=60\\sin\\left(\\dfrac{\\pi t}{20}\\right)+4\\)",
             "\\(x=60\\sin(10t)+4\\)",
             "\\(x=60\\sin(20t)+4\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cgs2024-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving in simple harmonic motion. The displacement \\(x\\) of the particle is given by \\(x=1+4\\sin\\left(2t-\\dfrac{\\pi}{5}\\right)\\). Which of the following is the first time the velocity of the particle is at a minimum?",
+          "hint": "Differentiate, then find where the cosine is \\(-1\\).",
+          "steps": [
+            {
+              "explain": "Velocity.",
+              "work": "\\(v=8\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)\\)"
+            },
+            {
+              "explain": "Minimum when the angle is \\(\\pi\\).",
+              "work": "\\(2t-\\dfrac{\\pi}{5}=\\pi\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(t=\\dfrac{3\\pi}{5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{\\pi}{10}\\) gives the maximum velocity."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum",
+              "note": "Most negative value, not zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2024 Year 12 Mathematics Extension 2 Trial Examination",
+            "school": "Cheltenham Girls",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3\\pi}{5}\\)",
+            "\\(\\dfrac{\\pi}{10}\\)",
+            "\\(\\dfrac{7\\pi}{10}\\)",
+            "\\(\\dfrac{2\\pi}{5}\\)"
           ],
           "answer": 0
         }
@@ -11558,6 +11703,57 @@
             "\\(0.429\\) s",
             "\\(0.309\\) s",
             "\\(0.155\\) s"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cgs2024-ext2-q11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle is moving along the \\(x\\) axis in simple harmonic motion centred at \\(x=2\\) and with amplitude \\(3\\). The velocity of the particle is given by \\(v^2=p+qx-6x^2\\), where \\(p\\) and \\(q\\) are constants. Find the value of \\(p\\) and \\(q\\), and the period of the motion.",
+          "hint": "Compare with \\(v^2=n^2(a^2-(x-c)^2)\\).",
+          "steps": [
+            {
+              "explain": "Match the \\(x^2\\) term.",
+              "work": "\\(n^2=6\\)"
+            },
+            {
+              "explain": "Write the SHM form.",
+              "work": "\\(v^2=6\\left(9-(x-2)^2\\right)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(v^2=30+24x-6x^2\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Signs or \\(n\\) instead of \\(n^2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centred at \\(x=2\\)",
+              "note": "Centre and amplitude fix the formula."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2024 Year 12 Mathematics Extension 2 Trial Examination",
+            "school": "Cheltenham Girls",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=30\\), \\(q=24\\), period \\(\\dfrac{2\\pi}{\\sqrt6}\\)",
+            "\\(p=24\\), \\(q=30\\), period \\(\\dfrac{2\\pi}{\\sqrt6}\\)",
+            "\\(p=30\\), \\(q=24\\), period \\(\\dfrac{\\pi}{3}\\)",
+            "\\(p=30\\), \\(q=-24\\), period \\(\\dfrac{2\\pi}{\\sqrt6}\\)"
           ],
           "answer": 0
         }
