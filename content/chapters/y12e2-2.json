@@ -3077,6 +3077,53 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the negation of the following statement? If today is Friday, then I have a maths exam.",
+          "hint": "When is an “if … then” statement false?",
+          "steps": [
+            {
+              "explain": "Name the parts.",
+              "work": "\\(F\\): today is Friday. \\(E\\): I have a maths exam."
+            },
+            {
+              "explain": "The statement \\(F\\Rightarrow E\\) is false in only one case: \\(F\\) is true and \\(E\\) is false.",
+              "work": "\\(\\neg(F\\Rightarrow E)\\equiv F\\wedge\\neg E\\)"
+            },
+            {
+              "explain": "Write that in words.",
+              "work": "Today is Friday and I do not have a maths exam."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is the converse, C is the contrapositive and B negates the wrong part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "The negation of an implication is an “and” statement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "If I have a maths exam, then today is Friday.",
+            "Today is not Friday and I do not have a maths exam.",
+            "If I do not have a maths exam, then today is not Friday.",
+            "Today is Friday and I do not have a maths exam."
+          ],
+          "answer": 3
         }
       ]
     },
@@ -4929,6 +4976,57 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(a\\) and \\(b\\) are integers, which one of the following statements has a converse that is always true?",
+          "hint": "Reverse each statement and look for a counterexample.",
+          "steps": [
+            {
+              "explain": "Converse of the first: if \\(a+b\\) is even then both are even. Counterexample:",
+              "work": "\\(a=1,\\ b=3\\)"
+            },
+            {
+              "explain": "Converse of the second: if \\(a\\) is even then 8 divides \\(a\\). Counterexample:",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Converse of the fourth: if \\(a-b\\) is even then both are odd. Counterexample:",
+              "work": "\\(a=4,\\ b=2\\)"
+            },
+            {
+              "explain": "Converse of the third: if \\(ab\\) is odd then both are odd. This is true, because one even factor makes the product even.",
+              "work": "\\(ab\\ \\text{odd}\\Rightarrow a,b\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Each has the counterexample shown above."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "converse",
+              "note": "Swap the two parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "If \\(a\\) and \\(b\\) are even, then \\(a+b\\) is even",
+            "If \\(a\\) is divisible by 8, then \\(a\\) is even",
+            "If \\(a\\) and \\(b\\) are odd, then \\(a\\times b\\) is odd",
+            "If \\(a\\) and \\(b\\) are odd, then \\(a-b\\) is even"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -7103,6 +7201,159 @@
             "If \\(5x-11\\) is odd, then \\(x\\) is even."
           ],
           "answer": 1
+        },
+        {
+          "id": "barker2021-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the following statement, \\(P\\), for integers \\(x\\) and \\(y\\): \\(P\\): If \\(x^2+y^2\\) is divisible by 4 then \\(x\\) and \\(y\\) are not both odd.",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) State the contrapositive of \\(P\\).",
+              "hint": "Swap and negate.",
+              "steps": [
+                {
+                  "explain": "Contrapositive of \\(A\\Rightarrow B\\).",
+                  "work": "\\(\\neg B\\Rightarrow\\neg A\\)"
+                },
+                {
+                  "explain": "\\(\\neg B\\): both are odd. \\(\\neg A\\): not divisible by 4.",
+                  "work": "If \\(x\\) and \\(y\\) are both odd then \\(x^2+y^2\\) is not divisible by 4."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They are the converse, inverse or a different statement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Negate both and swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(x\\) and \\(y\\) are both odd then \\(x^2+y^2\\) is not divisible by 4",
+                "If \\(x\\) and \\(y\\) are not both odd then \\(x^2+y^2\\) is divisible by 4",
+                "If \\(x^2+y^2\\) is not divisible by 4 then \\(x\\) and \\(y\\) are both odd",
+                "If \\(x\\) and \\(y\\) are both even then \\(x^2+y^2\\) is divisible by 4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-ext2-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, prove \\(P\\) by using the contrapositive.",
+              "hint": "Write two odd numbers algebraically.",
+              "steps": [
+                {
+                  "explain": "Let both be odd.",
+                  "work": "\\(x=2k+1,\\ y=2j+1,\\quad k,j\\in\\mathbb{Z}\\)"
+                },
+                {
+                  "explain": "Square and add.",
+                  "work": "\\(x^2+y^2=4k^2+4k+1+4j^2+4j+1\\)"
+                },
+                {
+                  "explain": "Factor out 4.",
+                  "work": "\\(=4(k^2+k+j^2+j)+2\\)"
+                },
+                {
+                  "explain": "This leaves remainder 2 on division by 4.",
+                  "work": "\\(4\\nmid x^2+y^2\\)"
+                },
+                {
+                  "explain": "The contrapositive is true, so \\(P\\) is true.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "by using the contrapositive",
+                  "note": "Prove the contrapositive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "For \\(x=2k+1\\), \\(y=2j+1\\): \\(x^2+y^2=4(k^2+k+j^2+j)+2\\), not divisible by 4.",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q12diii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Without providing a proof, state the conditions on \\(x\\) and \\(y\\) for \\(x^2+y^2\\) to be divisible by 4.",
+              "hint": "Check the three parity cases.",
+              "steps": [
+                {
+                  "explain": "Both odd gives remainder 2.",
+                  "work": "\\(\\text{not divisible}\\)"
+                },
+                {
+                  "explain": "One odd, one even gives an odd sum.",
+                  "work": "\\(\\text{not divisible}\\)"
+                },
+                {
+                  "explain": "Both even gives a multiple of 4.",
+                  "work": "\\((2k)^2+(2j)^2=4(k^2+j^2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Those cases leave a remainder."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "conditions",
+                  "note": "Parity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\) and \\(y\\) are both even",
+                "\\(x\\) and \\(y\\) are both odd",
+                "Exactly one of \\(x\\) and \\(y\\) is even",
+                "\\(x=y\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11289,6 +11540,56 @@
             "number": "16b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "For positive real numbers \\(a\\) and \\(b\\), prove that \\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge\\dfrac{4}{a+b}\\).",
+          "hint": "Look at LHS minus RHS as a single fraction.",
+          "steps": [
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{4}{a+b}\\)"
+            },
+            {
+              "explain": "Common denominator.",
+              "work": "\\(=\\dfrac{b(a+b)+a(a+b)-4ab}{ab(a+b)}\\)"
+            },
+            {
+              "explain": "Expand the top.",
+              "work": "\\(=\\dfrac{a^2-2ab+b^2}{ab(a+b)}\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(=\\dfrac{(a-b)^2}{ab(a+b)}\\)"
+            },
+            {
+              "explain": "Top is a square and the bottom is positive.",
+              "work": "\\(\\ge0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge\\dfrac{4}{a+b}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "positive real numbers",
+              "note": "Keeps the denominator positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\text{LHS}-\\text{RHS}=\\dfrac{(a-b)^2}{ab(a+b)}\\ge0\\).",
+          "manual": true
         }
       ]
     },

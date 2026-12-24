@@ -9614,6 +9614,111 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question uses \\(t=\\tan\\theta\\).",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q15ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Use de Moivre’s Theorem to show that \\(\\tan7\\theta=\\dfrac{7t-35t^3+21t^5-t^7}{1-21t^2+35t^4-7t^6}\\) where \\(t=\\tan\\theta\\).",
+              "hint": "Expand with the binomial theorem.",
+              "steps": [
+                {
+                  "explain": "De Moivre.",
+                  "work": "\\((c+is)^7=\\cos7\\theta+i\\sin7\\theta\\)"
+                },
+                {
+                  "explain": "Imaginary part.",
+                  "work": "\\(\\sin7\\theta=7c^6s-35c^4s^3+21c^2s^5-s^7\\)"
+                },
+                {
+                  "explain": "Real part.",
+                  "work": "\\(\\cos7\\theta=c^7-21c^5s^2+35c^3s^4-7cs^6\\)"
+                },
+                {
+                  "explain": "Divide, then divide top and bottom by \\(c^7\\).",
+                  "work": "\\(\\tan7\\theta=\\dfrac{7t-35t^3+21t^5-t^7}{1-21t^2+35t^4-7t^6}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "de Moivre",
+                  "note": "Binomial expansion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\((\\cos\\theta+i\\sin\\theta)^7\\), take imaginary over real, divide by \\(\\cos^7\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q15cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, show that the roots of the equation \\(x^3-21x^2+35x-7=0\\) are \\(\\tan^2\\left(\\dfrac{\\pi}{7}\\right)\\), \\(\\tan^2\\left(\\dfrac{2\\pi}{7}\\right)\\) and \\(\\tan^2\\left(\\dfrac{3\\pi}{7}\\right)\\)",
+              "hint": "Set the numerator to zero.",
+              "steps": [
+                {
+                  "explain": "\\(\\tan7\\theta=0\\) when",
+                  "work": "\\(\\theta=\\dfrac{n\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Then the numerator is zero.",
+                  "work": "\\(-t(t^6-21t^4+35t^2-7)=0\\)"
+                },
+                {
+                  "explain": "The non-zero values of \\(t\\) satisfy the sextic. Let \\(x=t^2\\).",
+                  "work": "\\(x^3-21x^2+35x-7=0\\)"
+                },
+                {
+                  "explain": "\\(\\tan^2\\) of \\(\\dfrac{n\\pi}{7}\\) and \\(\\dfrac{(7-n)\\pi}{7}\\) are equal, so three distinct values remain.",
+                  "work": "\\(x=\\tan^2\\dfrac{\\pi}{7},\\ \\tan^2\\dfrac{2\\pi}{7},\\ \\tan^2\\dfrac{3\\pi}{7}\\)"
+                },
+                {
+                  "explain": "A cubic has only three roots, so these are all of them.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan7\\theta=0\\) gives \\(t(t^6-21t^4+35t^2-7)=0\\); let \\(x=t^2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },

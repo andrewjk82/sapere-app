@@ -1199,6 +1199,66 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Two particles with mass \\(m_1\\) kg and \\(m_2\\) kg are connected by a taut light string that passes over a smooth pulley. The particles sit on smooth inclined planes as shown in the diagram. If the system is in equilibrium, what is the value of \\(\\dfrac{m_1}{m_2}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,104.7 109.2,85.3 94.3,72.0 76.9,91.3\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"93.1\" y=\"92.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><polygon points=\"240.8,93.4 263.2,106.6 273.3,89.4 250.9,76.2\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"257.1\" y=\"95.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><circle cx=\"150\" cy=\"38\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"101.8\" y1=\"78.6\" x2=\"143.5\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"245.9\" y1=\"84.8\" x2=\"156.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"274.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "hint": "Each particle has a component of weight down its plane, balanced by the same tension.",
+          "steps": [
+            {
+              "explain": "Resolve each weight down its own plane.",
+              "work": "\\(m_1g\\sin2\\theta\\quad\\text{and}\\quad m_2g\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,104.7 109.2,85.3 94.3,72.0 76.9,91.3\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"93.1\" y=\"92.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><polygon points=\"240.8,93.4 263.2,106.6 273.3,89.4 250.9,76.2\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"257.1\" y=\"95.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><circle cx=\"150\" cy=\"38\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"101.8\" y1=\"78.6\" x2=\"143.5\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"245.9\" y1=\"84.8\" x2=\"156.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"274.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"93.1\" y1=\"88.3\" x2=\"66.6\" y2=\"117.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"62.3,122.5 65.3,114.4 70.0,118.7\" fill=\"#dc2626\"/><text x=\"35.1\" y=\"110.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁g sin 2θ</text><line x1=\"257.1\" y1=\"91.4\" x2=\"291.2\" y2=\"111.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"296.7,114.7 288.2,113.4 291.4,107.9\" fill=\"#2563eb\"/><text x=\"323.1\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂g sin θ</text></svg>"
+              }
+            },
+            {
+              "explain": "In equilibrium each equals the tension.",
+              "work": "\\(T=m_1g\\sin2\\theta=m_2g\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,104.7 109.2,85.3 94.3,72.0 76.9,91.3\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"93.1\" y=\"92.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><polygon points=\"240.8,93.4 263.2,106.6 273.3,89.4 250.9,76.2\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"257.1\" y=\"95.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><circle cx=\"150\" cy=\"38\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"101.8\" y1=\"78.6\" x2=\"143.5\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"245.9\" y1=\"84.8\" x2=\"156.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"274.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"93.1\" y1=\"88.3\" x2=\"66.6\" y2=\"117.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"62.3,122.5 65.3,114.4 70.0,118.7\" fill=\"#dc2626\"/><text x=\"35.1\" y=\"110.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁g sin 2θ</text><line x1=\"257.1\" y1=\"91.4\" x2=\"291.2\" y2=\"111.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"296.7,114.7 288.2,113.4 291.4,107.9\" fill=\"#2563eb\"/><text x=\"323.1\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂g sin θ</text><text x=\"105.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"215.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
+              }
+            },
+            {
+              "explain": "Make the ratio the subject.",
+              "work": "\\(\\dfrac{m_1}{m_2}=\\dfrac{\\sin\\theta}{\\sin2\\theta}\\)"
+            },
+            {
+              "explain": "Use the double angle formula.",
+              "work": "\\(=\\dfrac{\\sin\\theta}{2\\sin\\theta\\cos\\theta}=\\dfrac{\\sec\\theta}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The ratio was inverted or the double angle was cancelled wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equilibrium",
+              "note": "Tensions are equal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sec\\theta}{2}\\)",
+            "\\(2\\sec\\theta\\)",
+            "\\(2\\cos\\theta\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5176,6 +5236,163 @@
             "\\(16\\) metres"
           ],
           "answer": 3
+        },
+        {
+          "id": "barker2021-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line. Its displacement, \\(x\\) metres, after \\(t\\) seconds is given by \\(x=2\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)+3\\).",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove the particle is moving in simple harmonic motion about \\(x=3\\) by showing that \\(\\ddot x=-4(x-3)\\).",
+              "hint": "Differentiate twice.",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\(\\dot x=-4\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "From the displacement.",
+                  "work": "\\(2\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=x-3\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\ddot x=-4(x-3)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Differentiate twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=-4(x-3)\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) What is the period of the motion?",
+              "hint": "Read \\(n\\) from the formula.",
+              "steps": [
+                {
+                  "explain": "Here",
+                  "work": "\\(n=2\\)"
+                },
+                {
+                  "explain": "Period.",
+                  "work": "\\(T=\\dfrac{2\\pi}{2}=\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the wrong value of \\(n\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "\\(T=\\dfrac{2\\pi}{n}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pi\\)",
+                "\\(2\\pi\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(4\\pi\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-ext2-q13ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Find all times within the first \\(\\pi\\) seconds when the particle is moving at \\(2\\) metres per second in either direction.",
+              "hint": "Speed 2 means velocity \\(+2\\) or \\(-2\\).",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(-4\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)=\\pm2\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)=\\pm\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "The range of the angle for \\(0\\le t\\le\\pi\\).",
+                  "work": "\\(-\\dfrac{2\\pi}{3}\\le2t-\\dfrac{2\\pi}{3}\\le\\dfrac{4\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Angles in that range.",
+                  "work": "\\(-\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6},\\ \\dfrac{7\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Solve for \\(t\\).",
+                  "work": "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{11\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Only one direction was used."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "either direction",
+                  "note": "Use \\(\\pm2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{11\\pi}{12}\\)",
+                "\\(t=\\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)",
+                "\\(t=\\dfrac{\\pi}{12},\\ \\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)",
+                "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{11\\pi}{12}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11595,6 +11812,174 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is moving such that \\(\\ddot x=18x^3+27x^2+9x\\). Initially, \\(x=-2\\) and the velocity, \\(v=-6\\).",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(v^2=9x^2(1+x)^2\\).",
+              "hint": "Write \\(\\ddot x\\) as a derivative with respect to \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Use",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=18x^3+27x^2+9x\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{2}v^2=\\dfrac{9}{2}x^4+9x^3+\\dfrac{9}{2}x^2+C\\)"
+                },
+                {
+                  "explain": "At \\(x=-2\\), \\(v=-6\\).",
+                  "work": "\\(18=72-72+18+C\\Rightarrow C=0\\)"
+                },
+                {
+                  "explain": "Double.",
+                  "work": "\\(v^2=9x^4+18x^3+9x^2\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(v^2=9x^2(1+x)^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Integrate with respect to \\(x\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\); the constant is 0.",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, show that \\(\\displaystyle\\int\\dfrac{1}{x(1+x)}\\,dx=-3t\\).",
+              "hint": "Choose the sign of \\(v\\) using the initial values.",
+              "steps": [
+                {
+                  "explain": "Square root.",
+                  "work": "\\(v=\\pm3x(1+x)\\)"
+                },
+                {
+                  "explain": "At \\(x=-2\\), \\(3x(1+x)=6\\) but \\(v=-6\\).",
+                  "work": "\\(v=-3x(1+x)\\)"
+                },
+                {
+                  "explain": "Write as a derivative.",
+                  "work": "\\(\\dfrac{dx}{dt}=-3x(1+x)\\)"
+                },
+                {
+                  "explain": "Separate and integrate.",
+                  "work": "\\(\\int\\dfrac{dx}{x(1+x)}=\\int-3\\,dt\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\int\\dfrac{1}{x(1+x)}\\,dx=-3t\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence, or otherwise",
+                  "note": "Fix the sign first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(v=-3x(1+x)\\) from the initial condition, then separate.",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q15aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Hence, find \\(x\\) as a function of \\(t\\).",
+              "hint": "Use partial fractions.",
+              "steps": [
+                {
+                  "explain": "Partial fractions.",
+                  "work": "\\(\\dfrac{1}{x(1+x)}=\\dfrac{1}{x}-\\dfrac{1}{x+1}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\ln\\left|\\dfrac{x}{x+1}\\right|=-3t+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), \\(x=-2\\).",
+                  "work": "\\(C=\\ln2\\)"
+                },
+                {
+                  "explain": "Exponentiate.",
+                  "work": "\\(\\dfrac{x}{x+1}=2e^{-3t}\\)"
+                },
+                {
+                  "explain": "Solve for \\(x\\).",
+                  "work": "\\(x\\left(1-2e^{-3t}\\right)=2e^{-3t}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(x=\\dfrac{2}{e^{3t}-2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check \\(x=-2\\) when \\(t=0\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "function of \\(t\\)",
+                  "note": "Partial fractions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{2}{e^{3t}-2}\\)",
+                "\\(x=\\dfrac{2}{2-e^{3t}}\\)",
+                "\\(x=\\dfrac{-2}{1+e^{-3t}}\\)",
+                "\\(x=\\dfrac{1}{e^{3t}-2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14368,6 +14753,183 @@
             "\\(v=g\\left(e^{k(T-t)}-1\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A ball of mass \\(m\\) kg is thrown vertically downwards off a very high cliff with speed \\(20\\) m.s⁻¹. It experiences acceleration due to gravity of \\(10\\) m.s⁻² and a force due to air resistance of \\(\\dfrac{1}{100}mv^2\\) where \\(v\\) is the velocity of the ball.",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find the terminal velocity that the ball would reach in m.s⁻¹.",
+              "hint": "Acceleration is zero at terminal velocity.",
+              "steps": [
+                {
+                  "explain": "Take down as positive.",
+                  "work": "\\(\\ddot x=10-\\dfrac{v^2}{100}\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(v^2=1000\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(v=10\\sqrt{10}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check the factor of 100."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "terminal velocity",
+                  "note": "Zero acceleration."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10\\sqrt{10}\\)",
+                "\\(100\\)",
+                "\\(\\sqrt{10}\\)",
+                "\\(10\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2021-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Find the distance through which the ball falls to reach a speed of \\(30\\) m.s⁻¹. Give your answer in metres in simplest exact form.",
+              "hint": "Use \\(v\\dfrac{dv}{dx}\\).",
+              "steps": [
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{1000-v^2}{100}\\)"
+                },
+                {
+                  "explain": "Separate.",
+                  "work": "\\(dx=\\dfrac{100v\\,dv}{1000-v^2}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=-50\\ln(1000-v^2)+C\\)"
+                },
+                {
+                  "explain": "At \\(x=0\\), \\(v=20\\).",
+                  "work": "\\(C=50\\ln600\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(x=50\\ln\\dfrac{600}{1000-v^2}\\)"
+                },
+                {
+                  "explain": "Put \\(v=30\\).",
+                  "work": "\\(x=50\\ln\\dfrac{600}{100}=50\\ln6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Wrong start speed or constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "Use \\(v\\,\\dfrac{dv}{dx}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(50\\ln6\\)",
+                "\\(50\\ln3\\)",
+                "\\(100\\ln6\\)",
+                "\\(50\\ln\\dfrac{9}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2021-ext2-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) kg is projected vertically upwards with a velocity of \\(\\sqrt{\\dfrac{g}{k}}\\) m.s⁻¹ where \\(g\\) is the magnitude of the acceleration due to gravity. It experiences air resistance of magnitude \\(mkv^2\\). Show that the time taken to reach its maximum height is \\(\\dfrac{\\pi}{4\\sqrt{gk}}\\).",
+          "hint": "Use \\(\\dfrac{dv}{dt}\\); both forces act downwards on the way up.",
+          "steps": [
+            {
+              "explain": "Take up as positive.",
+              "work": "\\(m\\ddot x=-mg-mkv^2\\)"
+            },
+            {
+              "explain": "Cancel \\(m\\).",
+              "work": "\\(\\dfrac{dv}{dt}=-(g+kv^2)\\)"
+            },
+            {
+              "explain": "Separate.",
+              "work": "\\(dt=-\\dfrac{dv}{g+kv^2}\\)"
+            },
+            {
+              "explain": "Integrate from the start speed to \\(0\\).",
+              "work": "\\(T=\\int_0^{\\sqrt{\\frac{g}{k}}}\\dfrac{dv}{g+kv^2}\\)"
+            },
+            {
+              "explain": "Factor out \\(k\\).",
+              "work": "\\(T=\\dfrac{1}{k}\\int_0^{\\sqrt{\\frac{g}{k}}}\\dfrac{dv}{\\dfrac{g}{k}+v^2}\\)"
+            },
+            {
+              "explain": "Inverse tan.",
+              "work": "\\(T=\\dfrac{1}{k}\\sqrt{\\dfrac{k}{g}}\\left[\\tan^{-1}\\left(v\\sqrt{\\dfrac{k}{g}}\\right)\\right]_0^{\\sqrt{\\frac{g}{k}}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(T=\\dfrac{1}{\\sqrt{gk}}\\tan^{-1}1=\\dfrac{\\pi}{4\\sqrt{gk}}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum height",
+              "note": "\\(v=0\\) there."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "\\(t=\\dfrac{1}{\\sqrt{gk}}\\left(\\dfrac{\\pi}{4}-\\tan^{-1}\\left(v\\sqrt{\\dfrac{k}{g}}\\right)\\right)\\); put \\(v=0\\).",
+          "manual": true
         }
       ]
     },

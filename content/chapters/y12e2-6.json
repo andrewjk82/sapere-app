@@ -5212,6 +5212,120 @@
             "\\(\\dfrac{(\\log_ex)^7}{7}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\displaystyle\\int_1^e\\dfrac{1}{x}\\cos(\\ln x)\\,dx\\). Give your answer in simplest exact form.",
+          "hint": "The derivative of \\(\\ln x\\) is sitting in the integrand.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Change limits.",
+              "work": "\\(x=1\\Rightarrow u=0,\\quad x=e\\Rightarrow u=1\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int_0^1\\cos u\\,du=\\left[\\sin u\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(=\\sin1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The limits or the integral of cosine were wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact form",
+              "note": "Leave as \\(\\sin1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin1\\)",
+            "\\(\\cos1\\)",
+            "\\(\\sin e\\)",
+            "\\(\\sin1-\\sin e\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using the substitution \\(x=4\\sin^2\\theta\\), evaluate \\(\\displaystyle\\int_0^2\\sqrt{\\dfrac{x}{4-x}}\\,dx\\). Give your answer in simplest exact form.",
+          "hint": "Change the limits, \\(dx\\) and the root.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(dx=8\\sin\\theta\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0\\Rightarrow\\theta=0,\\quad x=2\\Rightarrow\\sin^2\\theta=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "The root.",
+              "work": "\\(\\sqrt{\\dfrac{4\\sin^2\\theta}{4\\cos^2\\theta}}=\\tan\\theta\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan\\theta\\cdot8\\sin\\theta\\cos\\theta\\,d\\theta=8\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the double angle.",
+              "work": "\\(=4\\int_0^{\\frac{\\pi}{4}}(1-\\cos2\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=4\\left[\\theta-\\dfrac{1}{2}\\sin2\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(=4\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)=\\pi-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A constant factor was lost."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change limits too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi-2\\)",
+            "\\(\\pi-1\\)",
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(2\\pi-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8237,6 +8351,69 @@
           },
           "answer": "\\(\\dfrac{2-x}{(1+5x^2)(1+10x)}=\\dfrac{-x}{1+5x^2}+\\dfrac{2}{1+10x}\\); integrate to get \\(\\dfrac{1}{5}\\ln11-\\dfrac{1}{10}\\ln6\\).",
           "manual": true
+        },
+        {
+          "id": "barker2021-ext2-q12e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use a suitable substitution to evaluate \\(\\displaystyle\\int_1^9\\dfrac{dx}{x(2\\sqrt x-1)}\\). Give your answer in simplest exact form.",
+          "hint": "Let \\(x=u^2\\), then use partial fractions.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(x=u^2,\\quad dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=1\\Rightarrow u=1,\\quad x=9\\Rightarrow u=3\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_1^3\\dfrac{2u\\,du}{u^2(2u-1)}=\\int_1^3\\dfrac{2\\,du}{u(2u-1)}\\)"
+            },
+            {
+              "explain": "Partial fractions.",
+              "work": "\\(\\dfrac{2}{u(2u-1)}=\\dfrac{A}{u}+\\dfrac{B}{2u-1}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(A=-2,\\quad B=4\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-2\\ln u+2\\ln(2u-1)\\right]_1^3\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(=-2\\ln3+2\\ln5=\\ln\\dfrac{25}{9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A factor of 2 was lost or a limit is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "suitable substitution",
+              "note": "Remove the root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln\\dfrac{25}{9}\\)",
+            "\\(\\ln\\dfrac{5}{3}\\)",
+            "\\(\\ln\\dfrac{25}{3}\\)",
+            "\\(2\\ln5\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10218,6 +10395,53 @@
             "\\(\\ln(x^2+10x+29)+\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)",
             "\\(\\ln(x^2+10x+29)-3\\tan^{-1}\\dfrac{x+5}{2}+C\\)",
             "\\(2\\ln(x^2+10x+29)-\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-ext2-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{3-2x-x^2}}\\)",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(3-2x-x^2=4-(x+1)^2\\)"
+            },
+            {
+              "explain": "This is the inverse sine form with \\(a=2\\).",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^2-(x+1)^2}}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong shift, an extra factor, or the wrong standard form."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}\\dfrac{x+1}{2}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)",
+            "\\(\\dfrac{1}{2}\\sin^{-1}\\dfrac{x+1}{2}+C\\)",
+            "\\(\\ln\\left(x+1+\\sqrt{3-2x-x^2}\\right)+C\\)"
           ],
           "answer": 0
         }
@@ -12708,6 +12932,57 @@
             "\\(\\dfrac{e^x(\\cos10x-10\\sin10x)}{101}+C\\)",
             "\\(\\dfrac{e^x(\\cos10x+10\\sin10x)}{99}+C\\)",
             "\\(\\dfrac{e^x(10\\cos10x+\\sin10x)}{101}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2021-ext2-q15b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int(1+2x^2)e^{x^2}\\,dx\\).",
+          "hint": "Split it, and use parts on one piece only.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int e^{x^2}\\,dx+\\int x\\cdot2xe^{x^2}\\,dx\\)"
+            },
+            {
+              "explain": "Parts on the second with \\(u=x\\), \\(dv=2xe^{x^2}dx\\).",
+              "work": "\\(\\int x\\cdot2xe^{x^2}\\,dx=xe^{x^2}-\\int e^{x^2}\\,dx\\)"
+            },
+            {
+              "explain": "The awkward integrals cancel.",
+              "work": "\\(=xe^{x^2}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(e^{x^2}+2x^2e^{x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating them does not give the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "The hard parts cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(xe^{x^2}+C\\)",
+            "\\(x^2e^{x^2}+C\\)",
+            "\\(2xe^{x^2}+C\\)",
+            "\\(\\left(x+\\dfrac{2x^3}{3}\\right)e^{x^2}+C\\)"
           ],
           "answer": 0
         }
@@ -18784,6 +19059,204 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "For integers \\(n\\ge0\\), let \\(I_n(x)=\\displaystyle\\int_0^xt^ne^{-t}\\,dt\\).",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q16bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Prove by induction that \\(I_n(x)=n!\\left[1-e^{-x}\\left(1+x+\\dfrac{x^2}{2!}+\\dfrac{x^3}{3!}+\\cdots+\\dfrac{x^n}{n!}\\right)\\right]\\)",
+              "hint": "The step uses integration by parts once.",
+              "steps": [
+                {
+                  "explain": "\\(n=0\\).",
+                  "work": "\\(I_0=\\int_0^xe^{-t}dt=1-e^{-x}\\)"
+                },
+                {
+                  "explain": "Assume true for \\(n=k\\).",
+                  "work": "\\(I_k=k!\\left[1-e^{-x}\\left(1+x+\\cdots+\\dfrac{x^k}{k!}\\right)\\right]\\)"
+                },
+                {
+                  "explain": "Parts.",
+                  "work": "\\(I_{k+1}=\\left[-t^{k+1}e^{-t}\\right]_0^x+(k+1)I_k\\)"
+                },
+                {
+                  "explain": "Substitute the assumption.",
+                  "work": "\\(I_{k+1}=-x^{k+1}e^{-x}+(k+1)!\\left[1-e^{-x}\\left(1+\\cdots+\\dfrac{x^k}{k!}\\right)\\right]\\)"
+                },
+                {
+                  "explain": "Take the first term inside.",
+                  "work": "\\(I_{k+1}=(k+1)!\\left[1-e^{-x}\\left(1+\\cdots+\\dfrac{x^k}{k!}+\\dfrac{x^{k+1}}{(k+1)!}\\right)\\right]\\)"
+                },
+                {
+                  "explain": "By induction it is true for all \\(n\\ge0\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "by induction",
+                  "note": "Base, assumption, step."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "True for \\(n=0\\); integrate by parts for the step.",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q16bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that \\(0\\le\\displaystyle\\int_0^1t^ne^{-t}\\,dt\\le\\dfrac{1}{n+1}\\)",
+              "hint": "Bound \\(e^{-t}\\) on the interval.",
+              "steps": [
+                {
+                  "explain": "On \\(0\\le t\\le1\\).",
+                  "work": "\\(0\\le e^{-t}\\le1\\)"
+                },
+                {
+                  "explain": "Multiply by \\(t^n\\ge0\\).",
+                  "work": "\\(0\\le t^ne^{-t}\\le t^n\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(0\\le\\int_0^1t^ne^{-t}dt\\le\\int_0^1t^ndt\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compare integrands."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(0\\le t^ne^{-t}\\le t^n\\) on \\([0,1]\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q16biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Hence, show that \\(0\\le1-e^{-1}\\left(1+\\dfrac{1}{1!}+\\dfrac{1}{2!}+\\cdots+\\dfrac{1}{n!}\\right)\\le\\dfrac{1}{(n+1)!}\\)",
+              "hint": "Put \\(x=1\\) in part (i).",
+              "steps": [
+                {
+                  "explain": "Part (i) with \\(x=1\\).",
+                  "work": "\\(I_n(1)=n!\\left[1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\right]\\)"
+                },
+                {
+                  "explain": "Use part (ii).",
+                  "work": "\\(0\\le I_n(1)\\le\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "Divide by \\(n!\\).",
+                  "work": "\\(0\\le1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\le\\dfrac{1}{(n+1)!}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Combine (i) and (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(x=1\\) in (i) and divide (ii) by \\(n!\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q16biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Hence, find the limiting value of \\(1+\\dfrac{1}{1!}+\\dfrac{1}{2!}+\\cdots+\\dfrac{1}{n!}\\) as \\(n\\to\\infty\\). Show working to justify your answer.",
+              "hint": "Squeeze with part (iii).",
+              "steps": [
+                {
+                  "explain": "As \\(n\\) grows,",
+                  "work": "\\(\\dfrac{1}{(n+1)!}\\to0\\)"
+                },
+                {
+                  "explain": "So by the squeeze,",
+                  "work": "\\(1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\to0\\)"
+                },
+                {
+                  "explain": "Therefore",
+                  "work": "\\(e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\to1\\)"
+                },
+                {
+                  "explain": "Multiply by \\(e\\).",
+                  "work": "\\(1+\\dfrac{1}{1!}+\\cdots+\\dfrac{1}{n!}\\to e\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The sum starts with 1, and the squeeze gives \\(e\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting value",
+                  "note": "Squeeze."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(e\\)",
+                "\\(e-1\\)",
+                "\\(\\dfrac{1}{e}\\)",
+                "\\(2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20920,6 +21393,158 @@
             "\\(\\displaystyle\\int_{-2}^{2}\\tan^{-1}(x^3)\\,dx\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "barker2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\displaystyle\\int_a^bf(x)\\,dx>\\int_a^bg(x)\\,dx>0\\), which one of the following must be true?",
+          "hint": "Suppose the option were false: what would that say about the integrals?",
+          "steps": [
+            {
+              "explain": "An integral compares totals, not every point. So the “for all” statements need not hold.",
+              "work": "\\(f\\) may dip below \\(g\\), and \\(g\\) may be negative somewhere."
+            },
+            {
+              "explain": "Suppose instead \\(f(x)\\le g(x)\\) everywhere.",
+              "work": "\\(\\int_a^bf\\,dx\\le\\int_a^bg\\,dx\\)"
+            },
+            {
+              "explain": "That contradicts what is given.",
+              "work": "\\(\\exists x\\in[a,b]\\ (f(x)>g(x))\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Each can fail for suitable functions."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "must be true",
+              "note": "Argue by contradiction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\forall x\\in[a,b]\\ (f(x)>g(x))\\)",
+            "\\(\\forall x\\in[a,b]\\ (g(x)>0)\\)",
+            "\\(\\exists x\\in[a,b]\\ (f(x)>g(x))\\)",
+            "\\(\\exists x\\in[a,b]\\ (g(x)>f(x))\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "barker2021-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question is about a reflection property of definite integrals.",
+          "parts": [
+            {
+              "id": "barker2021-ext2-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) For a function \\(g(x)\\), continuous on \\([a,b]\\), prove that \\(\\displaystyle\\int_a^bg(x)\\,dx=\\int_a^bg(a+b-x)\\,dx\\)",
+              "hint": "Substitute \\(u=a+b-x\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(u=a+b-x,\\ du=-dx\\)"
+                },
+                {
+                  "explain": "Limits swap.",
+                  "work": "\\(x=a\\Rightarrow u=b,\\quad x=b\\Rightarrow u=a\\)"
+                },
+                {
+                  "explain": "Rewrite the right side.",
+                  "work": "\\(\\int_b^ag(u)(-du)=\\int_a^bg(u)\\,du\\)"
+                },
+                {
+                  "explain": "\\(u\\) is a dummy variable.",
+                  "work": "\\(=\\int_a^bg(x)\\,dx\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "One substitution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "Substitute \\(u=a+b-x\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2021-ext2-q16aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, or otherwise, for an even function \\(f(x)\\), continuous on \\([-a,a]\\), show that \\(\\displaystyle\\int_{-a}^a\\dfrac{f(x)}{1+e^x}\\,dx=\\int_0^af(x)\\,dx\\)",
+              "hint": "Apply part (i) with limits \\(-a\\) and \\(a\\), then add.",
+              "steps": [
+                {
+                  "explain": "Call the integral \\(I\\) and replace \\(x\\) by \\(-x\\).",
+                  "work": "\\(I=\\int_{-a}^a\\dfrac{f(-x)}{1+e^{-x}}\\,dx\\)"
+                },
+                {
+                  "explain": "Use \\(f\\) even and multiply by \\(\\dfrac{e^x}{e^x}\\).",
+                  "work": "\\(I=\\int_{-a}^a\\dfrac{e^xf(x)}{e^x+1}\\,dx\\)"
+                },
+                {
+                  "explain": "Add the two forms.",
+                  "work": "\\(2I=\\int_{-a}^af(x)\\,dx\\)"
+                },
+                {
+                  "explain": "\\(f\\) is even.",
+                  "work": "\\(2I=2\\int_0^af(x)\\,dx\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I=\\int_0^af(x)\\,dx\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "even function",
+                  "note": "\\(f(-x)=f(x)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(I=\\int\\dfrac{f(x)e^x}{1+e^x}dx\\) as well, so \\(2I=\\int_{-a}^af=2\\int_0^af\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2021 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
