@@ -3443,6 +3443,62 @@
             "15%"
           ],
           "answer": 0
+        },
+        {
+          "id": "roseville2023-adv-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The heights of students in a class are represented in the boxplot below. A new student, who will become the tallest member, is joining the class. What is the maximum height the new student can be so they are not classified as an outlier?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 165\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.8\" y1=\"110.0\" x2=\"439.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"105.0\" x2=\"40.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"77.0\" y1=\"105.0\" x2=\"77.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"77.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">145</text><line x1=\"114.0\" y1=\"105.0\" x2=\"114.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150</text><line x1=\"151.0\" y1=\"105.0\" x2=\"151.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><line x1=\"188.0\" y1=\"105.0\" x2=\"188.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"225.0\" y1=\"105.0\" x2=\"225.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">165</text><line x1=\"262.0\" y1=\"105.0\" x2=\"262.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">170</text><line x1=\"299.0\" y1=\"105.0\" x2=\"299.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"299.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">175</text><line x1=\"336.0\" y1=\"105.0\" x2=\"336.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"373.0\" y1=\"105.0\" x2=\"373.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">185</text><line x1=\"410.0\" y1=\"105.0\" x2=\"410.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">190</text><rect x=\"151.0\" y=\"35\" width=\"111.0\" height=\"40\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"188.0\" y1=\"35.0\" x2=\"188.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"55.0\" x2=\"151.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"55.0\" x2=\"336.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"45.0\" x2=\"91.8\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"336.0\" y1=\"45.0\" x2=\"336.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Height (cm)</text></svg>"
+          },
+          "hint": "Find the upper fence from the two quartiles.",
+          "steps": [
+            {
+              "explain": "Read the quartiles from the box (yellow).",
+              "work": "\\(Q_1=155,\\ Q_3=170\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 165\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.8\" y1=\"110.0\" x2=\"439.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"105.0\" x2=\"40.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"77.0\" y1=\"105.0\" x2=\"77.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"77.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">145</text><line x1=\"114.0\" y1=\"105.0\" x2=\"114.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150</text><line x1=\"151.0\" y1=\"105.0\" x2=\"151.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><line x1=\"188.0\" y1=\"105.0\" x2=\"188.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"225.0\" y1=\"105.0\" x2=\"225.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">165</text><line x1=\"262.0\" y1=\"105.0\" x2=\"262.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">170</text><line x1=\"299.0\" y1=\"105.0\" x2=\"299.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"299.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">175</text><line x1=\"336.0\" y1=\"105.0\" x2=\"336.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"373.0\" y1=\"105.0\" x2=\"373.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">185</text><line x1=\"410.0\" y1=\"105.0\" x2=\"410.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">190</text><rect x=\"151.0\" y=\"35\" width=\"111.0\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"188.0\" y1=\"35.0\" x2=\"188.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"55.0\" x2=\"151.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"55.0\" x2=\"336.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"45.0\" x2=\"91.8\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"336.0\" y1=\"45.0\" x2=\"336.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Height (cm)</text><line x1=\"428.5\" y1=\"25.0\" x2=\"428.5\" y2=\"105.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"395.2\" y=\"20.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">upper fence 192.5</text><text x=\"151.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><text x=\"262.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">170</text></svg>"
+              }
+            },
+            {
+              "explain": "Interquartile range.",
+              "work": "\\(170-155=15\\)"
+            },
+            {
+              "explain": "Upper fence.",
+              "work": "\\(170+1.5\\times15=192.5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 165\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.8\" y1=\"110.0\" x2=\"439.6\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"105.0\" x2=\"40.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">140</text><line x1=\"77.0\" y1=\"105.0\" x2=\"77.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"77.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">145</text><line x1=\"114.0\" y1=\"105.0\" x2=\"114.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150</text><line x1=\"151.0\" y1=\"105.0\" x2=\"151.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><line x1=\"188.0\" y1=\"105.0\" x2=\"188.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">160</text><line x1=\"225.0\" y1=\"105.0\" x2=\"225.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">165</text><line x1=\"262.0\" y1=\"105.0\" x2=\"262.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">170</text><line x1=\"299.0\" y1=\"105.0\" x2=\"299.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"299.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">175</text><line x1=\"336.0\" y1=\"105.0\" x2=\"336.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180</text><line x1=\"373.0\" y1=\"105.0\" x2=\"373.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"373.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">185</text><line x1=\"410.0\" y1=\"105.0\" x2=\"410.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">190</text><rect x=\"151.0\" y=\"35\" width=\"111.0\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"188.0\" y1=\"35.0\" x2=\"188.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"55.0\" x2=\"151.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"55.0\" x2=\"336.0\" y2=\"55.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"45.0\" x2=\"91.8\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"336.0\" y1=\"45.0\" x2=\"336.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Height (cm)</text><line x1=\"428.5\" y1=\"25.0\" x2=\"428.5\" y2=\"105.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"395.2\" y=\"20.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">upper fence 192.5</text><text x=\"151.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><text x=\"262.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">170</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others use the wrong box edge or multiplier."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "outlier",
+              "note": "Upper fence."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "187.5 cm",
+            "192.5 cm",
+            "197.5 cm",
+            "202.5 cm"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -9202,6 +9258,181 @@
             "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "number": "26",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "roseville2023-adv-q30",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The population of a town over a 7 year period and the number of boats stolen each year is recorded below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 72\" width=\"100%\" height=\"auto\" style=\"max-width:492px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"130\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Population (P)</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text><rect x=\"186\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1800</text><rect x=\"236\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2400</text><rect x=\"286\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"311.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3000</text><rect x=\"336\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"361.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3600</text><rect x=\"386\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"411.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4200</text><rect x=\"436\" y=\"6\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"461.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5000</text><rect x=\"6\" y=\"36\" width=\"130\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"71.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Boats stolen (N)</text><rect x=\"136\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><rect x=\"186\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">78</text><rect x=\"236\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">92</text><rect x=\"286\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"311.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"336\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"361.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">104</text><rect x=\"386\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"411.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120</text><rect x=\"436\" y=\"36\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"461.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">116</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "roseville2023-adv-q30a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Find the correlation coefficient \\(r\\), correct to 2 decimal places, and comment on the strength of the relationship.",
+              "hint": "Use the statistics mode of the calculator.",
+              "steps": [
+                {
+                  "explain": "Calculator.",
+                  "work": "\\(r\\approx0.94\\)"
+                },
+                {
+                  "explain": "Comment.",
+                  "work": "\\(\\text{strong positive}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The sign is positive since N rises with P."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "correlation coefficient",
+                  "note": "Calculator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.94, strong positive",
+                "0.89, moderate positive",
+                "0.94, weak positive",
+                "−0.94, strong negative"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "roseville2023-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the equation of the least squares regression line for this data.",
+              "hint": "Read intercept and gradient from the calculator.",
+              "steps": [
+                {
+                  "explain": "Calculator.",
+                  "work": "\\(A\\approx65.63,\\ B\\approx0.01117\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "99.14 is the mean of N."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "regression line",
+                  "note": "\\(y=A+Bx\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(N=65.63+0.011P\\)",
+                "\\(N=0.011+65.63P\\)",
+                "\\(N=99.14+0.011P\\)",
+                "\\(N=65.63+0.94P\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "roseville2023-adv-q30c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(c) Using the least squares regression line, estimate the number of boats stolen if the population is 9000.",
+              "hint": "Substitute 9000.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(65.63+0.01117\\times9000\\approx166\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "101 leaves out the intercept."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "9000",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "options": [
+                "About 166",
+                "About 101",
+                "About 126",
+                "About 260"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "roseville2023-adv-q30d",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(d) Comment on the reliability of this prediction from your answer in part c).",
+              "hint": "Compare 9000 with the data.",
+              "steps": [
+                {
+                  "explain": "Range of data.",
+                  "work": "\\(1000\\le P\\le5000\\)"
+                },
+                {
+                  "explain": "Conclusion.",
+                  "work": "\\(9000\\ \\text{is extrapolation}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "reliability",
+                  "note": "Extrapolation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "30d",
+                "origin": "teacher"
+              },
+              "answer": "Not reliable: 9000 is well outside the data range 1000 to 5000 (extrapolation).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "30",
             "origin": "teacher"
           }
         }

@@ -14046,6 +14046,117 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2023-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For an arithmetic series the third term (\\(T_3\\)) is 32 and the sixth term (\\(T_6\\)) is 17.",
+          "parts": [
+            {
+              "id": "roseville2023-adv-q21a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the common difference and the first term.",
+              "hint": "Write two equations in a and d.",
+              "steps": [
+                {
+                  "explain": "Equations.",
+                  "work": "\\(a+2d=32,\\ a+5d=17\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(3d=-15\\Rightarrow d=-5\\)"
+                },
+                {
+                  "explain": "First term.",
+                  "work": "\\(a=42\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others fail one of the terms."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "common difference",
+                  "note": "Two equations."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(d=-5,\\ a=42\\)",
+                "\\(d=5,\\ a=22\\)",
+                "\\(d=-3,\\ a=38\\)",
+                "\\(d=-5,\\ a=47\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "roseville2023-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the sum of the terms from \\(T_{10}\\) to \\(T_{20}\\) inclusive.",
+              "hint": "Take the sum to 20 minus the sum to 9.",
+              "steps": [
+                {
+                  "explain": "Sum to 20.",
+                  "work": "\\(10(84-95)=-110\\)"
+                },
+                {
+                  "explain": "Sum to 9.",
+                  "work": "\\(\\dfrac{9}{2}(84-40)=198\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(-110-198=-308\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "−110 is the whole sum to 20."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inclusive",
+                  "note": "Subtract the sum to 9, not to 10."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "−308",
+                "−110",
+                "−365",
+                "−255"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -52298,6 +52409,91 @@
             "−162"
           ],
           "answer": 0
+        },
+        {
+          "id": "roseville2023-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "roseville2023-adv-q25a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(\\log_9x\\) can be expressed as \\(\\dfrac{1}{2}\\log_3x\\).",
+              "hint": "Change the base to 3.",
+              "steps": [
+                {
+                  "explain": "Change of base.",
+                  "work": "\\(\\dfrac{\\log_3x}{\\log_39}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{1}{2}\\log_3x\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Change of base."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\log_9x=\\dfrac{\\log_3x}{\\log_39}=\\dfrac{1}{2}\\log_3x\\).",
+              "manual": true
+            },
+            {
+              "id": "roseville2023-adv-q25b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Using this result, or otherwise, show that the sum to infinity of the series \\(\\log_3x+\\log_9x+\\log_{81}x+\\ldots\\) is equal to \\(\\log_3x^2\\)",
+              "hint": "Show it is geometric.",
+              "steps": [
+                {
+                  "explain": "Terms.",
+                  "work": "\\(\\log_3x\\left(1+\\dfrac{1}{2}+\\dfrac{1}{4}+\\ldots\\right)\\)"
+                },
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(\\log_3x\\div\\dfrac{1}{2}=2\\log_3x=\\log_3x^2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sum to infinity",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Roseville College",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=\\log_3x\\), \\(r=\\dfrac{1}{2}\\), \\(S=2\\log_3x=\\log_3x^2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },

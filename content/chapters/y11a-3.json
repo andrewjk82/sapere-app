@@ -31076,6 +31076,53 @@
           },
           "answer": "Centre \\((-3,-2)\\), radius 4.",
           "manual": true
+        },
+        {
+          "id": "roseville2023-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the domain for the circle \\(x^2-4x+y^2+6y-3=0\\)",
+          "hint": "Complete the square to find centre and radius.",
+          "steps": [
+            {
+              "explain": "Complete squares.",
+              "work": "\\((x-2)^2+(y+3)^2=16\\)"
+            },
+            {
+              "explain": "Centre and radius.",
+              "work": "\\((2,-3),\\ r=4\\)"
+            },
+            {
+              "explain": "Domain.",
+              "work": "\\(2\\pm4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second is the range."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Centre x plus or minus r."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\le x\\le6\\)",
+            "\\(-7\\le x\\le1\\)",
+            "\\(-6\\le x\\le2\\)",
+            "\\(-4\\le x\\le4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

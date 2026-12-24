@@ -25439,6 +25439,49 @@
             "\\(7^x\\times\\log_e7\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "roseville2023-adv-q16a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the integrals. (a) \\(\\displaystyle\\int2^x\\,dx\\)",
+          "hint": "Divide by the log of the base.",
+          "steps": [
+            {
+              "explain": "Derivative of the power.",
+              "work": "\\(\\dfrac{d}{dx}2^x=2^x\\ln2\\)"
+            },
+            {
+              "explain": "So reverse.",
+              "work": "\\(\\dfrac{2^x}{\\ln2}+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The third uses the power rule wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the integrals",
+              "note": "Exponential base 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2^x}{\\ln2}+C\\)",
+            "\\(2^x\\ln2+C\\)",
+            "\\(\\dfrac{2^{x+1}}{x+1}+C\\)",
+            "\\(2^x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

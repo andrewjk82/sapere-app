@@ -13066,6 +13066,63 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "roseville2023-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram \\(AOB\\), is a sector of a circle of radius \\(r\\) cm that contains an angle \\(\\theta\\) radians at the centre \\(O\\) of the circle. The area of the sector is 9 \\(\\text{cm}^2\\) and its perimeter is 5 times its arc length. By solving simultaneous equations, find the values of \\(r\\) and \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,160.0 253.4,122.4 251.3,117.0 248.9,111.8 246.2,106.7 243.3,101.7 240.1,96.9 236.7,92.3 233.0,87.8 229.1,83.6 225.0,79.6 220.7,75.7 216.2,72.2 211.5,68.8 206.7,65.7 201.6,62.9 196.5,60.3 191.2,58.0 185.8,56.0 180.3,54.3 174.7,52.8 169.1,51.7 163.4,50.8 157.7,50.3 151.9,50.0 146.2,50.1 140.4,50.4 134.7,51.1 129.0,52.0 123.4,53.3 117.8,54.8 112.4,56.6 107.0,58.7 101.8,61.1 96.7,63.8 91.7,66.7 86.9,69.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"172.6,151.8 171.6,149.5 170.4,147.3 168.9,145.2 167.3,143.3 165.4,141.6 163.4,140.1 161.3,138.8 159.0,137.7 156.6,136.9 154.2,136.4 151.7,136.1 149.2,136.0 146.7,136.2 144.2,136.7 141.8,137.4 139.5,138.4 137.3,139.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"74.9\" y=\"69.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"266.4\" y=\"125.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"160.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"205.7\" y=\"159.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+          },
+          "hint": "Write one equation for area and one for perimeter.",
+          "steps": [
+            {
+              "explain": "Area (yellow).",
+              "work": "\\(\\dfrac{1}{2}r^2\\theta=9\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,160.0 253.4,122.4 251.3,117.0 248.9,111.8 246.2,106.7 243.3,101.7 240.1,96.9 236.7,92.3 233.0,87.8 229.1,83.6 225.0,79.6 220.7,75.7 216.2,72.2 211.5,68.8 206.7,65.7 201.6,62.9 196.5,60.3 191.2,58.0 185.8,56.0 180.3,54.3 174.7,52.8 169.1,51.7 163.4,50.8 157.7,50.3 151.9,50.0 146.2,50.1 140.4,50.4 134.7,51.1 129.0,52.0 123.4,53.3 117.8,54.8 112.4,56.6 107.0,58.7 101.8,61.1 96.7,63.8 91.7,66.7 86.9,69.9\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"172.6,151.8 171.6,149.5 170.4,147.3 168.9,145.2 167.3,143.3 165.4,141.6 163.4,140.1 161.3,138.8 159.0,137.7 156.6,136.9 154.2,136.4 151.7,136.1 149.2,136.0 146.7,136.2 144.2,136.7 141.8,137.4 139.5,138.4 137.3,139.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"74.9\" y=\"69.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"266.4\" y=\"125.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"160.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"205.7\" y=\"159.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Perimeter.",
+              "work": "\\(2r+r\\theta=5r\\theta\\)"
+            },
+            {
+              "explain": "Divide by r.",
+              "work": "\\(\\theta=\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(r^2=36\\Rightarrow r=6\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others fail the perimeter condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "Area and perimeter."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(r=6,\\ \\theta=\\dfrac{1}{2}\\)",
+            "\\(r=3,\\ \\theta=2\\)",
+            "\\(r=9,\\ \\theta=\\dfrac{2}{9}\\)",
+            "\\(r=6,\\ \\theta=2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14076,6 +14133,49 @@
             "the same amplitude and double the period"
           ],
           "answer": 3
+        },
+        {
+          "id": "roseville2023-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the range of \\(y=\\dfrac{1}{2}-\\dfrac{3}{2}\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)\\).",
+          "hint": "Sine lies between minus one and one.",
+          "steps": [
+            {
+              "explain": "Centre and amplitude.",
+              "work": "\\(c=\\dfrac{1}{2},\\ A=\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Range.",
+              "work": "\\(\\dfrac{1}{2}\\pm\\dfrac{3}{2}=[-1,\\,2]\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The first ignores the shift up."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Centre plus or minus amplitude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left[-\\dfrac{3}{2},\\dfrac{3}{2}\\right]\\)",
+            "\\([-1,\\,2]\\)",
+            "\\([-1,\\,1]\\)",
+            "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
+          ],
+          "answer": 1
         }
       ]
     }

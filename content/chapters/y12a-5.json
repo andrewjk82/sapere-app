@@ -9330,6 +9330,53 @@
             "\\(\\dfrac{1}{\\log_ex}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "roseville2023-adv-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following with respect to \\(x\\): (a) \\(\\dfrac{\\log_ex}{x^2}\\)",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Parts.",
+              "work": "\\(u=\\ln x,\\ v=x^2\\)"
+            },
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{x-2x\\ln x}{x^4}\\)"
+            },
+            {
+              "explain": "Cancel x.",
+              "work": "\\(\\dfrac{1-2\\ln x}{x^3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The fourth reverses the order."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1-2\\log_ex}{x^3}\\)",
+            "\\(\\dfrac{1-2x\\log_ex}{x^4}\\)",
+            "\\(\\dfrac{1}{2x^2}\\)",
+            "\\(\\dfrac{2\\log_ex-1}{x^3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -21849,6 +21896,49 @@
             "\\(\\ln\\dfrac{8}{3}\\)",
             "\\(2\\ln\\dfrac{8}{3}\\)",
             "\\(\\dfrac{1}{2}\\ln\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "roseville2023-adv-q16b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the integrals. (b) \\(\\displaystyle\\int\\dfrac{3x}{x^2+2}\\,dx\\)",
+          "hint": "The top is a multiple of the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac{3}{2}\\int\\dfrac{2x}{x^2+2}dx\\)"
+            },
+            {
+              "explain": "Log rule.",
+              "work": "\\(\\dfrac{3}{2}\\ln(x^2+2)+C\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the integrals",
+              "note": "Log rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Roseville College 2023 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Roseville College",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3}{2}\\ln(x^2+2)+C\\)",
+            "\\(3\\ln(x^2+2)+C\\)",
+            "\\(\\dfrac{2}{3}\\ln(x^2+2)+C\\)",
+            "\\(\\dfrac{3x^2}{2x^3+4x}+C\\)"
           ],
           "answer": 0
         }
