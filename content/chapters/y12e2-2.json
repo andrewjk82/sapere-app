@@ -6095,6 +6095,52 @@
           },
           "answer": "\\(\\log_57=\\dfrac pq\\) gives \\(7^q=5^p\\), impossible.",
           "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q11d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by contradiction that \\(\\sqrt7\\) is irrational.",
+          "hint": "Assume it is a fraction in lowest terms.",
+          "steps": [
+            {
+              "explain": "Assume",
+              "work": "\\(\\sqrt7=\\dfrac{a}{b},\\ \\gcd(a,b)=1\\)"
+            },
+            {
+              "explain": "Square.",
+              "work": "\\(a^2=7b^2\\)"
+            },
+            {
+              "explain": "So 7 divides \\(a\\).",
+              "work": "\\(a=7c\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(b^2=7c^2\\)"
+            },
+            {
+              "explain": "7 divides \\(b\\) too: contradiction.",
+              "work": "\\(\\sqrt7\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Lowest terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\sqrt7=\\dfrac ab\\) in lowest terms forces 7 to divide both.",
+          "manual": true
         }
       ]
     },
@@ -8793,6 +8839,49 @@
           },
           "answer": "If \\(n=2m\\) then \\(n^2-2n=4(m^2-m)\\) is even.",
           "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the statement: If all walls of this room are green, then this is a green room. Which of the following statements is the contrapositive of this statement?",
+          "hint": "Negate both parts and swap.",
+          "steps": [
+            {
+              "explain": "Contrapositive.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "The negation of “all walls are green” is “at least one wall is not green”.",
+              "work": "\\(\\text{D}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "“Not all” is different from “none”."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Negate “all”."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "If this is a green room, then all walls of this room are green",
+            "If this is not a green room, then all walls of this room are not green",
+            "If this is not a green room, then no walls of this room are green",
+            "If this is a not green room, then there is at least one wall of this room which is not green"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -14146,6 +14235,95 @@
             "number": "14d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2023-ext2-q13d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Inequalities.",
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q13di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove that \\(a^2+b^2\\ge2ab\\)",
+              "hint": "Start from a square.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((a-b)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "\\((a-b)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q13dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, or otherwise, prove that \\((p+2)(q+2)(p+q)\\ge16pq\\), where \\(p\\) and \\(q\\) are positive real numbers.",
+              "hint": "Apply (i) with square roots.",
+              "steps": [
+                {
+                  "explain": "Use (i) with square roots.",
+                  "work": "\\(p+2\\ge2\\sqrt{2p},\\ q+2\\ge2\\sqrt{2q},\\ p+q\\ge2\\sqrt{pq}\\)"
+                },
+                {
+                  "explain": "All positive, so multiply.",
+                  "work": "\\(\\ge8\\sqrt{4p^2q^2}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\((p+2)(q+2)(p+q)\\ge16pq\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Multiply three."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "Each bracket is at least twice a square root.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18571,6 +18749,90 @@
             "origin": "teacher"
           },
           "answer": "Base \\(n=2\\): \\(9>5\\). Then \\(3^{k+1}>3+6k>1+2(k+1)\\).",
+          "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A sequence is defined recursively as \\(u_0=5\\), \\(u_n=2u_{n-1}+1\\) for \\(n\\ge1\\). By induction, prove that \\(u_n=3(2^{n+1})-1\\) for all positive integers \\(n\\).",
+          "hint": "Use the recursion in the step.",
+          "steps": [
+            {
+              "explain": "\\(n=1\\).",
+              "work": "\\(u_1=11=3(4)-1\\)"
+            },
+            {
+              "explain": "Assume",
+              "work": "\\(u_k=3(2^{k+1})-1\\)"
+            },
+            {
+              "explain": "Next term.",
+              "work": "\\(u_{k+1}=2u_k+1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(3(2^{k+2})-1\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By induction",
+              "note": "Recursion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(u_1=11\\); then \\(u_{k+1}=2(3\\cdot2^{k+1}-1)+1\\).",
+          "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q15a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(9^{n+1}-2^{n+1}\\) is divisible by 7 for all \\(n\\ge0\\).",
+          "hint": "Induction from \\(n=0\\).",
+          "steps": [
+            {
+              "explain": "\\(n=0\\).",
+              "work": "\\(9-2=7\\)"
+            },
+            {
+              "explain": "Assume",
+              "work": "\\(9^{k+1}-2^{k+1}=7m\\)"
+            },
+            {
+              "explain": "Next.",
+              "work": "\\(9\\cdot9^{k+1}-2\\cdot2^{k+1}=9(7m+2^{k+1})-2\\cdot2^{k+1}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(63m+7\\cdot2^{k+1}=7(9m+2^{k+1})\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 7",
+              "note": "Start at \\(n=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "answer": "\\(9^{k+2}-2^{k+2}=9(7m)+7\\cdot2^{k+1}\\).",
           "manual": true
         }
       ]

@@ -7446,6 +7446,151 @@
             "number": "16d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2023-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "\\(\\underset{\\sim}{r_1}\\) and \\(\\underset{\\sim}{r_2}\\) are two lines with vector equations: \\(\\underset{\\sim}{r_1}=\\begin{pmatrix}2\\cr 0\\cr 1\\end{pmatrix}+\\lambda\\begin{pmatrix}0\\cr -1\\cr 1\\end{pmatrix}\\), \\(\\underset{\\sim}{r_2}=\\begin{pmatrix}1\\cr 2\\cr 0\\end{pmatrix}+\\mu\\begin{pmatrix}1\\cr 3\\cr -4\\end{pmatrix}\\) where \\(\\lambda,\\mu\\in\\mathbb{R}\\).",
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q14bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that these two lines intersect.",
+              "hint": "Equate components.",
+              "steps": [
+                {
+                  "explain": "\\(x\\).",
+                  "work": "\\(2=1+\\mu\\Rightarrow\\mu=1\\)"
+                },
+                {
+                  "explain": "\\(y\\).",
+                  "work": "\\(-\\lambda=5\\Rightarrow\\lambda=-5\\)"
+                },
+                {
+                  "explain": "Check \\(z\\).",
+                  "work": "\\(1-5=-4\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersect",
+                  "note": "Check the third."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\mu=1\\), \\(\\lambda=-5\\) satisfy all three.",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the angle between the lines.",
+              "hint": "Use the direction vectors.",
+              "steps": [
+                {
+                  "explain": "Cosine.",
+                  "work": "\\(\\cos\\theta=\\dfrac{|-7|}{\\sqrt2\\sqrt{26}}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\theta\\approx13.9^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Take the acute angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle between",
+                  "note": "Directions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "About \\(13.9^\\circ\\)",
+                "About \\(76.1^\\circ\\)",
+                "About \\(30.0^\\circ\\)",
+                "About \\(45.0^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q14biii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Find the shortest distance from the point \\(P(1,2,2)\\) to the line \\(\\underset{\\sim}{r_1}=\\begin{pmatrix}2\\cr 0\\cr 1\\end{pmatrix}+\\lambda\\begin{pmatrix}0\\cr -1\\cr 1\\end{pmatrix}\\)",
+              "hint": "Subtract the projection.",
+              "steps": [
+                {
+                  "explain": "Vector to \\(P\\).",
+                  "work": "\\((-1,2,1)\\)"
+                },
+                {
+                  "explain": "Projection length.",
+                  "work": "\\(\\dfrac{|-2+1|}{\\sqrt2}=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Pythagoras.",
+                  "work": "\\(d^2=6-\\dfrac{1}{2}=\\dfrac{11}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{11}{2}\\) is the square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "shortest distance",
+                  "note": "Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt{22}}{2}\\)",
+                "\\(\\sqrt6\\)",
+                "\\(\\dfrac{\\sqrt2}{2}\\)",
+                "\\(\\dfrac{11}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17577,6 +17722,96 @@
           },
           "answer": "Equality holds exactly when \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) point in the same direction. The school key is C (collinear), but C also allows opposite directions, where equality fails.",
           "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the vector \\(\\underset{\\sim}{u}=3\\underset{\\sim}{i}-\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\). Which of the following vectors is perpendicular to \\(\\underset{\\sim}{u}\\)?",
+          "hint": "Look for a zero dot product.",
+          "steps": [
+            {
+              "explain": "Dot products.",
+              "work": "\\(4,\\ 0,\\ 3,\\ 2\\)"
+            },
+            {
+              "explain": "Only B gives zero.",
+              "work": "\\(9+1-10=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Perpendicular means dot product 0."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\underset{\\sim}{i}+4\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+            "\\(3\\underset{\\sim}{i}-1\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+            "\\(2\\underset{\\sim}{i}-3\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{i}-5\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "huntershill2023-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following represents the vector projection of \\(\\overrightarrow{OA}\\) onto \\(\\overrightarrow{OB}\\) given \\(A(1,3,-2)\\) and \\(B(2,-2,1)\\)?",
+          "hint": "Use \\(\\dfrac{a\\cdot b}{|b|^2}b\\).",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(2-6-2=-6\\)"
+            },
+            {
+              "explain": "Length squared of \\(b\\).",
+              "work": "\\(9\\)"
+            },
+            {
+              "explain": "Projection.",
+              "work": "\\(-\\dfrac{2}{3}(2,-2,1)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Divide by the squared length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "onto",
+              "note": "Project onto OB."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\begin{bmatrix}-\\dfrac{4}{3}\\cr \\dfrac{4}{3}\\cr -\\dfrac{2}{3}\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}\\dfrac{4}{3}\\cr \\dfrac{4}{3}\\cr \\dfrac{2}{3}\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}-\\dfrac{4}{9}\\cr \\dfrac{4}{9}\\cr -\\dfrac{2}{9}\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}\\dfrac{-2}{3}\\cr \\dfrac{-6}{3}\\cr \\dfrac{4}{3}\\end{bmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -21467,6 +21702,212 @@
           },
           "answer": "\\(\\overrightarrow{AC}\\cdot\\overrightarrow{CB}=(c+b)\\cdot(b-c)=|b|^2-|c|^2=0\\).",
           "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q13a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "\\(M\\) is the midpoint of side \\(AB\\) in triangle \\(ABC\\). Using vectors, show that \\(|\\overrightarrow{AC}|^2+|\\overrightarrow{BC}|^2=2\\left(|\\overrightarrow{CM}|^2+|\\overrightarrow{AM}|^2\\right)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,120.0 210.0,20.0 230.0,190.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"120.0\" cy=\"70.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"242.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text></svg>"
+          },
+          "hint": "Go through \\(M\\).",
+          "steps": [
+            {
+              "explain": "Let \\(\\underset{\\sim}{a}=\\overrightarrow{AM}\\) and \\(\\underset{\\sim}{c}=\\overrightarrow{MC}\\).",
+              "work": "\\(\\overrightarrow{AC}=a+c,\\ \\overrightarrow{BC}=c-a\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,120.0 210.0,20.0 230.0,190.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"230.0\" y1=\"190.0\" x2=\"120.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"120.0\" y2=\"70.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"120.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"20.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"70.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"18.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"218.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"242.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"116.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text></svg>"
+              }
+            },
+            {
+              "explain": "Square.",
+              "work": "\\(|a+c|^2+|c-a|^2\\)"
+            },
+            {
+              "explain": "The cross terms cancel.",
+              "work": "\\(2|a|^2+2|c|^2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(|AC|^2+|BC|^2=2\\left(|CM|^2+|AM|^2\\right)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using vectors",
+              "note": "Split at M."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "Write \\(\\overrightarrow{AC}=\\overrightarrow{AM}+\\overrightarrow{MC}\\) and \\(\\overrightarrow{BC}=-\\overrightarrow{AM}+\\overrightarrow{MC}\\).",
+          "manual": true
+        },
+        {
+          "id": "huntershill2023-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "\\(OPQR\\) is a trapezium with \\(\\overrightarrow{OP}=k\\,\\overrightarrow{RQ}\\). Let \\(\\underset{\\sim}{p}=\\overrightarrow{OP}\\) and \\(\\underset{\\sim}{r}=\\overrightarrow{OR}\\). \\(S\\) and \\(T\\) are midpoints of \\(OQ\\) and \\(PR\\) respectively.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,170.0 300.0,85.0 140.0,22.0 52.0,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"159.5,133.4 165.0,127.5 157.1,125.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90.5,41.4 96.0,35.5 88.1,33.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"300.0\" cy=\"85.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"313.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"140.0\" cy=\"22.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"143.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"52.0\" cy=\"49.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"43.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"85.0\" cy=\"96.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"176.0\" cy=\"67.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q15ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find \\(\\overrightarrow{OS}\\) in terms of \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{r}\\).",
+              "hint": "Find \\(\\overrightarrow{OQ}\\) first.",
+              "steps": [
+                {
+                  "explain": "\\(\\overrightarrow{RQ}=\\dfrac{1}{k}p\\).",
+                  "work": "\\(\\overrightarrow{OQ}=r+\\dfrac{1}{k}p\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,170.0 300.0,85.0 140.0,22.0 52.0,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"159.5,133.4 165.0,127.5 157.1,125.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90.5,41.4 96.0,35.5 88.1,33.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"52.0\" y2=\"49.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"300.0\" cy=\"85.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"313.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"140.0\" cy=\"22.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"143.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"52.0\" cy=\"49.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"43.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"85.0\" cy=\"96.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"176.0\" cy=\"67.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(\\overrightarrow{OS}=\\dfrac{1}{2}\\left(r+\\dfrac{1}{k}p\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(k\\) divides, not multiplies."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Go via R."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{2}\\left(\\underset{\\sim}{r}+\\dfrac{1}{k}\\underset{\\sim}{p}\\right)\\)",
+                "\\(\\dfrac{1}{2}(\\underset{\\sim}{r}+k\\underset{\\sim}{p})\\)",
+                "\\(\\dfrac{1}{2}(\\underset{\\sim}{p}+\\underset{\\sim}{r})\\)",
+                "\\(\\underset{\\sim}{r}+\\dfrac{1}{k}\\underset{\\sim}{p}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q15cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find \\(\\overrightarrow{ST}\\) in terms of \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{r}\\).",
+              "hint": "\\(T\\) is the midpoint of \\(PR\\).",
+              "steps": [
+                {
+                  "explain": "\\(\\overrightarrow{OT}\\).",
+                  "work": "\\(\\dfrac{1}{2}(p+r)\\)"
+                },
+                {
+                  "explain": "Subtract \\(\\overrightarrow{OS}\\).",
+                  "work": "\\(\\overrightarrow{ST}=\\dfrac{1}{2}p-\\dfrac{1}{2k}p=\\dfrac{k-1}{2k}p\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,170.0 300.0,85.0 140.0,22.0 52.0,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"159.5,133.4 165.0,127.5 157.1,125.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90.5,41.4 96.0,35.5 88.1,33.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"96.0\" x2=\"176.0\" y2=\"67.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"300.0\" cy=\"85.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"313.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"140.0\" cy=\"22.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"143.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"52.0\" cy=\"49.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"43.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"85.0\" cy=\"96.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"176.0\" cy=\"67.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The \\(r\\) terms cancel."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "T minus S."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{k-1}{2k}\\underset{\\sim}{p}\\)",
+                "\\(\\dfrac{k+1}{2k}\\underset{\\sim}{p}\\)",
+                "\\(\\dfrac{1}{2}(1-k)\\underset{\\sim}{p}\\)",
+                "\\(\\dfrac{k-1}{2k}\\underset{\\sim}{p}+\\underset{\\sim}{r}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q15ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Deduce the value of \\(k\\) required for \\(RSTQ\\) to be a parallelogram.",
+              "hint": "Opposite sides are equal vectors.",
+              "steps": [
+                {
+                  "explain": "Need \\(\\overrightarrow{ST}=\\overrightarrow{RQ}\\).",
+                  "work": "\\(\\dfrac{k-1}{2k}=\\dfrac{1}{k}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 195\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,170.0 300.0,85.0 140.0,22.0 52.0,49.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"159.5,133.4 165.0,127.5 157.1,125.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"90.5,41.4 96.0,35.5 88.1,33.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"96.0\" x2=\"176.0\" y2=\"67.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"49.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"170.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"300.0\" cy=\"85.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"313.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"140.0\" cy=\"22.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"143.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"52.0\" cy=\"49.0\" r=\"2\" fill=\"#1e293b\"/><text x=\"43.0\" y=\"41.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"85.0\" cy=\"96.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"98.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><circle cx=\"176.0\" cy=\"67.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Parallel alone is not enough."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "parallelogram",
+                  "note": "ST = RQ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(k=3\\)",
+                "\\(k=2\\)",
+                "\\(k=\\dfrac{1}{3}\\)",
+                "\\(k=4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },

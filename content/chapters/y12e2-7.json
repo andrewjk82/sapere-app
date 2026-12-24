@@ -3792,6 +3792,53 @@
             "number": "2b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2023-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving along a straight line so that initially its displacement is \\(x=2\\), its velocity is \\(v=2\\) and its acceleration is \\(a=4\\). Which of the following is a possible equation of the motion of the particle?",
+          "hint": "Check \\(v\\) and \\(a=v\\dfrac{dv}{dx}\\) at \\(x=2\\).",
+          "steps": [
+            {
+              "explain": "At \\(x=2\\): A gives \\(v=8\\).",
+              "work": "\\(\\text{not A}\\)"
+            },
+            {
+              "explain": "C: \\(v=2\\) and",
+              "work": "\\(a=v\\dfrac{dv}{dx}=2\\times2\\cos0=4\\)"
+            },
+            {
+              "explain": "B gives \\(a=8\\) and D gives \\(a=8\\).",
+              "work": "\\(\\text{C}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Both values must match."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "possible equation",
+              "note": "Test the conditions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=x^2+2x\\)",
+            "\\(v=2+4\\ln(x-1)\\)",
+            "\\(v=2\\sin(x-2)+2\\)",
+            "\\(v^2=4(x^2-3)\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -6895,6 +6942,53 @@
             "\\(x=2\\sin6t+3\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "huntershill2023-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is describing simple harmonic motion in a straight line with an amplitude of 6m. Its speed is 4m/s when the particle is 3m from the centre of motion. What is the period of the motion?",
+          "hint": "Use \\(v^2=n^2(a^2-x^2)\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(16=n^2(36-9)\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=\\dfrac{4}{3\\sqrt3}\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{3\\sqrt3\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Square the speed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "Find n."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3\\sqrt3\\pi}{2}\\)",
+            "\\(\\dfrac{9\\pi}{2}\\)",
+            "\\(\\dfrac{3\\sqrt3\\pi}{4}\\)",
+            "\\(\\dfrac{9\\pi}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12132,6 +12226,143 @@
             "school": "Girraween",
             "grade": "12",
             "number": "14a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "huntershill2023-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line, experiencing simple harmonic motion. At time \\(t\\) seconds its displacement from a fixed point \\(O\\) in the line is \\(x\\) metres, given by: \\(x=1+\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)\\)",
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\ddot x=-(x-1)\\)",
+              "hint": "Differentiate twice.",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\(\\dot x=-\\sqrt2\\sin\\left(t-\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "Acceleration.",
+                  "work": "\\(\\ddot x=-\\sqrt2\\cos\\left(t-\\dfrac{\\pi}{4}\\right)=-(x-1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Differentiate twice.",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q15bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the time taken for the particle to first pass through the point \\(O\\).",
+              "hint": "Put \\(x=0\\).",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\cos\\left(t-\\dfrac{\\pi}{4}\\right)=-\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "First positive solution.",
+                  "work": "\\(t-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4},\\ t=\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Add the phase back."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first pass",
+                  "note": "\\(x=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pi\\) seconds",
+                "\\(\\dfrac{\\pi}{2}\\) seconds",
+                "\\(\\dfrac{3\\pi}{4}\\) seconds",
+                "\\(2\\pi\\) seconds"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q15biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find in simplest exact form, the average speed of the particle during one complete oscillation of its motion.",
+              "hint": "Distance travelled over the period.",
+              "steps": [
+                {
+                  "explain": "Distance is four amplitudes.",
+                  "work": "\\(4\\sqrt2\\)"
+                },
+                {
+                  "explain": "Divide by \\(2\\pi\\).",
+                  "work": "\\(\\dfrac{2\\sqrt2}{\\pi}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Average velocity is 0, but speed is not."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "average speed",
+                  "note": "Distance over time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2\\sqrt2}{\\pi}\\) m/s",
+                "\\(\\dfrac{\\sqrt2}{\\pi}\\) m/s",
+                "\\(\\sqrt2\\) m/s",
+                "\\(0\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "15b",
             "origin": "teacher"
           }
         }
@@ -18579,6 +18810,180 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2023-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A stone is released on the surface of the ocean, at which point it immediately sinks. Let gravity be \\(10\\ \\mathrm{m\\,s^{-2}}\\) and the resistance due to the water is proportional to the square of the velocity.",
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q14ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Explain why the acceleration of the stone can be given by \\(a=10-\\dfrac{k}{m}v^2\\).",
+              "hint": "Add the forces.",
+              "steps": [
+                {
+                  "explain": "Forces, down positive.",
+                  "work": "\\(ma=10m-kv^2\\)"
+                },
+                {
+                  "explain": "Divide by \\(m\\).",
+                  "work": "\\(a=10-\\dfrac{k}{m}v^2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Newton's law."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "Down positive: \\(ma=10m-kv^2\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q14aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Given \\(\\dfrac{k}{m}=\\dfrac{1}{40}\\), show that \\(v=\\dfrac{20(e^t-1)}{e^t+1}\\).",
+              "hint": "Separate and use partial fractions.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\dfrac{dv}{dt}=\\dfrac{400-v^2}{40}\\)"
+                },
+                {
+                  "explain": "Partial fractions.",
+                  "work": "\\(\\int_0^v\\left(\\dfrac{1}{20-v}+\\dfrac{1}{20+v}\\right)dv=t\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\ln\\dfrac{20+v}{20-v}=t\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(v=\\dfrac{20(e^t-1)}{e^t+1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Partial fractions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(t=\\ln\\dfrac{20+v}{20-v}\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q14aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Using \\(a=v\\dfrac{dv}{dx}\\), show that \\(x=20\\ln\\left(\\dfrac{400}{400-v^2}\\right)\\).",
+              "hint": "Separate \\(x\\) and \\(v\\).",
+              "steps": [
+                {
+                  "explain": "Separate.",
+                  "work": "\\(\\int_0^x dx=\\int_0^v\\dfrac{40v}{400-v^2}\\,dv\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=-20\\ln\\dfrac{400-v^2}{400}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(x=20\\ln\\dfrac{400}{400-v^2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Using",
+                  "note": "v dv/dx."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(dx=\\dfrac{40v}{400-v^2}dv\\).",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-ext2-q14aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) How far does the stone sink in the first 3 seconds?",
+              "hint": "Find \\(v\\) at \\(t=3\\), then use (iii).",
+              "steps": [
+                {
+                  "explain": "Speed.",
+                  "work": "\\(v=\\dfrac{20(e^3-1)}{e^3+1}\\approx18.10\\)"
+                },
+                {
+                  "explain": "Distance.",
+                  "work": "\\(x=20\\ln\\dfrac{400}{400-v^2}\\approx34.2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "18.1 is the speed, not the distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first 3 seconds",
+                  "note": "Speed, then distance."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "14aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "About \\(34.2\\) m",
+                "About \\(18.1\\) m",
+                "About \\(45.0\\) m",
+                "About \\(60.0\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19839,6 +20244,195 @@
             "school": "Fort St",
             "grade": "12",
             "number": "3b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "huntershill2023-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A stranded sailor, armed with a flare stands atop a headland, 40m above sea level. The flare is fired with a velocity of \\(20\\underset{\\sim}{i}-6\\underset{\\sim}{j}+12\\underset{\\sim}{k}\\), where \\(\\underset{\\sim}{i}\\), \\(\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{k}\\) are unit vectors in the east, north and vertically up directions, respectively. The acceleration of the cannonball due to the combined effects of gravity, air resistance and the wind is \\(-6\\underset{\\sim}{i}+10\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\).",
+          "parts": [
+            {
+              "id": "huntershill2023-ext2-q16bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the displacement vector for the flare with respect to \\(t\\).",
+              "hint": "Integrate twice, taking sea level below the launch point as the origin.",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\((20-6t,\\ -6+10t,\\ 12-4t)\\)"
+                },
+                {
+                  "explain": "Position, starting at \\((0,0,40)\\).",
+                  "work": "\\((20t-3t^2,\\ 5t^2-6t,\\ 40+12t-2t^2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Halve the acceleration when integrating."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Include the 40 m."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((20t-3t^2)\\underset{\\sim}{i}+(5t^2-6t)\\underset{\\sim}{j}+(40+12t-2t^2)\\underset{\\sim}{k}\\)",
+                "\\((20t-6t^2)\\underset{\\sim}{i}+(10t^2-6t)\\underset{\\sim}{j}+(40+12t-4t^2)\\underset{\\sim}{k}\\)",
+                "\\((20-6t)\\underset{\\sim}{i}+(10t-6)\\underset{\\sim}{j}+(12-4t)\\underset{\\sim}{k}\\)",
+                "\\((20t+3t^2)\\underset{\\sim}{i}-(5t^2+6t)\\underset{\\sim}{j}+(12t+2t^2)\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the highest point on the trajectory of the flare.",
+              "hint": "Vertical velocity zero.",
+              "steps": [
+                {
+                  "explain": "Time.",
+                  "work": "\\(12-4t=0,\\ t=3\\)"
+                },
+                {
+                  "explain": "Point.",
+                  "work": "\\((33,27,58)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Include the starting height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "highest point",
+                  "note": "\\(t=3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((33,27,58)\\)",
+                "\\((33,27,18)\\)",
+                "\\((60,45,40)\\)",
+                "\\((20,-6,58)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q16biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Find the time taken for the flare to plunge into the ocean.",
+              "hint": "Set the height to 0.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(t^2-6t-20=0\\)"
+                },
+                {
+                  "explain": "Positive root.",
+                  "work": "\\(t=3+\\sqrt{29}\\approx8.39\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "6 s returns to the launch height only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "plunge",
+                  "note": "\\(z=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3+\\sqrt{29}\\) s",
+                "\\(3+\\sqrt{11}\\) s",
+                "\\(6\\) s",
+                "\\(3+\\sqrt{20}\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-ext2-q16biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) At what angle to the horizontal was the flare fired?",
+              "hint": "Use both horizontal components.",
+              "steps": [
+                {
+                  "explain": "Horizontal speed.",
+                  "work": "\\(\\sqrt{400+36}=\\sqrt{436}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\tan\\theta=\\dfrac{12}{\\sqrt{436}},\\ \\theta\\approx29.9^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "31° ignores the north component."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "to the horizontal",
+                  "note": "Vertical over horizontal."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "16biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "About \\(29.9^\\circ\\)",
+                "About \\(31.0^\\circ\\)",
+                "About \\(60.1^\\circ\\)",
+                "About \\(27.1^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Hunters Hill High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "16b",
             "origin": "teacher"
           }
         }
