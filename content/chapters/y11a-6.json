@@ -23108,6 +23108,83 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value(s) of \\(\\tan x\\) when \\(\\tan^2x+\\sec^2x=9\\).",
+          "hint": "Replace sec squared.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(2\\tan^2x+1=9\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\tan x=\\pm2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Keep both signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value(s)",
+              "note": "Two values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pm2\\)",
+            "2",
+            "\\(\\pm4\\)",
+            "\\(\\pm\\sqrt5\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "normanhurst2021-adv-q24",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\sec^2\\theta+\\text{cosec}^2\\theta=\\sec^2\\theta\\,\\text{cosec}^2\\theta\\).",
+          "hint": "Write in sine and cosine.",
+          "steps": [
+            {
+              "explain": "Common denominator.",
+              "work": "\\(\\dfrac{\\sin^2\\theta+\\cos^2\\theta}{\\cos^2\\theta\\sin^2\\theta}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{\\cos^2\\theta\\sin^2\\theta}=\\sec^2\\theta\\,\\text{cosec}^2\\theta\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Left to right."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "answer": "Combine over a common denominator.",
+          "manual": true
         }
       ]
     },

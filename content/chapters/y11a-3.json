@@ -18268,6 +18268,84 @@
             "\\(a=-\\dfrac{23}{630}\\), \\(b=\\dfrac{367}{630}\\), \\(c=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurst2021-adv-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the polynomial \\(P(x)=(x+1)(x-1)(2x-5)\\). State the degree of \\(P(x)\\).",
+          "hint": "Multiply the leading terms.",
+          "steps": [
+            {
+              "explain": "Leading term.",
+              "work": "\\(x\\cdot x\\cdot2x=2x^3\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The degree is the highest power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "degree",
+              "note": "Count factors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "3",
+            "2",
+            "1",
+            "5"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "normanhurst2021-adv-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the polynomial \\(P(x)=(x+1)(x-1)(2x-5)\\). State whether \\(P(x)\\) is one-to-one, one-to-many, many-to-one or many-to-many.",
+          "hint": "Use the horizontal line test.",
+          "steps": [
+            {
+              "explain": "Three zeros.",
+              "work": "\\(P(x)=0\\text{ for }x=-1,\\ 1,\\ \\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "Three inputs share one output."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "one-to-one",
+              "note": "Line tests."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "Many-to-one",
+            "One-to-one",
+            "One-to-many",
+            "Many-to-many"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -30146,6 +30224,98 @@
             "number": "26",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The equation of the semi-circle illustrated below is given by",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 200\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"341.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"348.0,40.0 340.0,43.2 340.0,36.8\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"184.0\" x2=\"180.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"180.0,8.0 183.2,16.0 176.8,16.0\" fill=\"#1e293b\"/><text x=\"356.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"168.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,40.0 60.2,46.3 60.7,52.5 61.5,58.8 62.6,64.9 64.1,71.1 65.9,77.1 68.0,83.0 70.4,88.8 73.1,94.5 76.1,100.0 79.4,105.4 82.9,110.5 86.7,115.5 90.8,120.3 95.1,124.9 99.7,129.2 104.5,133.3 109.5,137.1 114.6,140.6 120.0,143.9 125.5,146.9 131.2,149.6 137.0,152.0 142.9,154.1 148.9,155.9 155.1,157.4 161.2,158.5 167.5,159.3 173.7,159.8 180.0,160.0 186.3,159.8 192.5,159.3 198.8,158.5 204.9,157.4 211.1,155.9 217.1,154.1 223.0,152.0 228.8,149.6 234.5,146.9 240.0,143.9 245.4,140.6 250.5,137.1 255.5,133.3 260.3,129.2 264.9,124.9 269.2,120.3 273.3,115.5 277.1,110.5 280.6,105.4 283.9,100.0 286.9,94.5 289.6,88.8 292.0,83.0 294.1,77.1 295.9,71.1 297.4,64.9 298.5,58.8 299.3,52.5 299.8,46.3 300.0,40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"196.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text></svg>"
+          },
+          "hint": "Find the radius and which half is drawn.",
+          "steps": [
+            {
+              "explain": "Radius (blue).",
+              "work": "\\(r=3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 200\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"341.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"348.0,40.0 340.0,43.2 340.0,36.8\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"184.0\" x2=\"180.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"180.0,8.0 183.2,16.0 176.8,16.0\" fill=\"#1e293b\"/><text x=\"356.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"168.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,40.0 60.2,46.3 60.7,52.5 61.5,58.8 62.6,64.9 64.1,71.1 65.9,77.1 68.0,83.0 70.4,88.8 73.1,94.5 76.1,100.0 79.4,105.4 82.9,110.5 86.7,115.5 90.8,120.3 95.1,124.9 99.7,129.2 104.5,133.3 109.5,137.1 114.6,140.6 120.0,143.9 125.5,146.9 131.2,149.6 137.0,152.0 142.9,154.1 148.9,155.9 155.1,157.4 161.2,158.5 167.5,159.3 173.7,159.8 180.0,160.0 186.3,159.8 192.5,159.3 198.8,158.5 204.9,157.4 211.1,155.9 217.1,154.1 223.0,152.0 228.8,149.6 234.5,146.9 240.0,143.9 245.4,140.6 250.5,137.1 255.5,133.3 260.3,129.2 264.9,124.9 269.2,120.3 273.3,115.5 277.1,110.5 280.6,105.4 283.9,100.0 286.9,94.5 289.6,88.8 292.0,83.0 294.1,77.1 295.9,71.1 297.4,64.9 298.5,58.8 299.3,52.5 299.8,46.3 300.0,40.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"300.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"196.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"180.0\" y1=\"40.0\" x2=\"276.0\" y2=\"112.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"240.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Lower half.",
+              "work": "\\(y=-\\sqrt{9-x^2}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The square root must hold r squared, and the curve is below the axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "semi-circle",
+              "note": "Radius and sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\sqrt{9-x^2}\\)",
+            "\\(y=-\\sqrt{9-x^2}\\)",
+            "\\(y=\\sqrt{3-x^2}\\)",
+            "\\(y=-\\sqrt{3-x^2}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "normanhurst2021-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The circle \\(x^2+y^2-4x-4y+c=0\\) touches both the \\(x\\) and \\(y\\) axes. What is the value of \\(c\\)?",
+          "hint": "The radius equals the distance to each axis.",
+          "steps": [
+            {
+              "explain": "Centre.",
+              "work": "\\((2,2)\\)"
+            },
+            {
+              "explain": "Radius 2.",
+              "work": "\\(8-c=4\\Rightarrow c=4\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "\\(c=8\\) gives a single point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "touches",
+              "note": "Radius 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(c=1\\)",
+            "\\(c=2\\)",
+            "\\(c=4\\)",
+            "\\(c=8\\)"
+          ],
+          "answer": 2
         }
       ]
     },

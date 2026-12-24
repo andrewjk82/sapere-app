@@ -12245,6 +12245,148 @@
             "15.080 units\\(^2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "normanhurst2021-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\triangle ABC\\) is an equilateral triangle with sides of length 6 cm. An arc with centre \\(A\\) and \\(BC\\) as tangent, cuts \\(AB\\) and \\(AC\\) at \\(X\\) and \\(Y\\) respectively.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"100.7,140.0 90.0,160.0 250.0,160.0 239.3,140.0 239.3,140.0 237.2,141.2 235.1,142.3 232.9,143.5 230.7,144.5 228.6,145.6 226.4,146.6 224.1,147.5 221.9,148.5 219.7,149.4 217.4,150.2 215.1,151.0 212.8,151.8 210.5,152.5 208.2,153.2 205.9,153.8 203.5,154.4 201.2,155.0 198.8,155.5 196.4,156.0 194.1,156.5 191.7,156.9 189.3,157.2 186.9,157.5 184.5,157.8 182.1,158.0 179.7,158.2 177.3,158.4 174.8,158.5 172.4,158.5 170.0,158.6 167.6,158.5 165.2,158.5 162.7,158.4 160.3,158.2 157.9,158.0 155.5,157.8 153.1,157.5 150.7,157.2 148.3,156.9 145.9,156.5 143.6,156.0 141.2,155.5 138.8,155.0 136.5,154.4 134.1,153.8 131.8,153.2 129.5,152.5 127.2,151.8 124.9,151.0 122.6,150.2 120.3,149.4 118.1,148.5 115.9,147.5 113.6,146.6 111.4,145.6 109.3,144.5 107.1,143.5 104.9,142.3 102.8,141.2 100.7,140.0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"90.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"160.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"100.7,140.0 102.8,141.2 104.9,142.3 107.1,143.5 109.3,144.5 111.4,145.6 113.6,146.6 115.9,147.5 118.1,148.5 120.3,149.4 122.6,150.2 124.9,151.0 127.2,151.8 129.5,152.5 131.8,153.2 134.1,153.8 136.5,154.4 138.8,155.0 141.2,155.5 143.6,156.0 145.9,156.5 148.3,156.9 150.7,157.2 153.1,157.5 155.5,157.8 157.9,158.0 160.3,158.2 162.7,158.4 165.2,158.5 167.6,158.5 170.0,158.6 172.4,158.5 174.8,158.5 177.3,158.4 179.7,158.2 182.1,158.0 184.5,157.8 186.9,157.5 189.3,157.2 191.7,156.9 194.1,156.5 196.4,156.0 198.8,155.5 201.2,155.0 203.5,154.4 205.9,153.8 208.2,153.2 210.5,152.5 212.8,151.8 215.1,151.0 217.4,150.2 219.7,149.4 221.9,148.5 224.1,147.5 226.4,146.6 228.6,145.6 230.7,144.5 232.9,143.5 235.1,142.3 237.2,141.2 239.3,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"78.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"262.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"86.7\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"253.3\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q22a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Show that the radius of the arc is \\(3\\sqrt3\\) cm.",
+              "hint": "A tangent meets the radius at right angles.",
+              "steps": [
+                {
+                  "explain": "Height (blue).",
+                  "work": "\\(r=\\sqrt{36-9}=3\\sqrt3\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"100.7,140.0 90.0,160.0 250.0,160.0 239.3,140.0 239.3,140.0 237.2,141.2 235.1,142.3 232.9,143.5 230.7,144.5 228.6,145.6 226.4,146.6 224.1,147.5 221.9,148.5 219.7,149.4 217.4,150.2 215.1,151.0 212.8,151.8 210.5,152.5 208.2,153.2 205.9,153.8 203.5,154.4 201.2,155.0 198.8,155.5 196.4,156.0 194.1,156.5 191.7,156.9 189.3,157.2 186.9,157.5 184.5,157.8 182.1,158.0 179.7,158.2 177.3,158.4 174.8,158.5 172.4,158.5 170.0,158.6 167.6,158.5 165.2,158.5 162.7,158.4 160.3,158.2 157.9,158.0 155.5,157.8 153.1,157.5 150.7,157.2 148.3,156.9 145.9,156.5 143.6,156.0 141.2,155.5 138.8,155.0 136.5,154.4 134.1,153.8 131.8,153.2 129.5,152.5 127.2,151.8 124.9,151.0 122.6,150.2 120.3,149.4 118.1,148.5 115.9,147.5 113.6,146.6 111.4,145.6 109.3,144.5 107.1,143.5 104.9,142.3 102.8,141.2 100.7,140.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"90.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"160.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"100.7,140.0 102.8,141.2 104.9,142.3 107.1,143.5 109.3,144.5 111.4,145.6 113.6,146.6 115.9,147.5 118.1,148.5 120.3,149.4 122.6,150.2 124.9,151.0 127.2,151.8 129.5,152.5 131.8,153.2 134.1,153.8 136.5,154.4 138.8,155.0 141.2,155.5 143.6,156.0 145.9,156.5 148.3,156.9 150.7,157.2 153.1,157.5 155.5,157.8 157.9,158.0 160.3,158.2 162.7,158.4 165.2,158.5 167.6,158.5 170.0,158.6 172.4,158.5 174.8,158.5 177.3,158.4 179.7,158.2 182.1,158.0 184.5,157.8 186.9,157.5 189.3,157.2 191.7,156.9 194.1,156.5 196.4,156.0 198.8,155.5 201.2,155.0 203.5,154.4 205.9,153.8 208.2,153.2 210.5,152.5 212.8,151.8 215.1,151.0 217.4,150.2 219.7,149.4 221.9,148.5 224.1,147.5 226.4,146.6 228.6,145.6 230.7,144.5 232.9,143.5 235.1,142.3 237.2,141.2 239.3,140.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"184.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"210.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"178.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"78.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"262.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"86.7\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"253.3\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Height of the triangle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "answer": "The radius is the height: \\(\\sqrt{6^2-3^2}=3\\sqrt3\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurst2021-adv-q22b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Find the exact length of arc \\(XY\\).",
+              "hint": "Angle at A is 60 degrees.",
+              "steps": [
+                {
+                  "explain": "Arc.",
+                  "work": "\\(3\\sqrt3\\times\\dfrac{\\pi}{3}=\\sqrt3\\pi\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use the wrong radius or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "arc",
+                  "note": "r theta."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt3\\pi\\) cm",
+                "\\(3\\sqrt3\\pi\\) cm",
+                "\\(2\\pi\\) cm",
+                "\\(\\dfrac{\\sqrt3\\pi}{2}\\) cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q22c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find in exact form, the area of the shaded region.",
+              "hint": "Triangle minus sector.",
+              "steps": [
+                {
+                  "explain": "Triangle.",
+                  "work": "\\(9\\sqrt3\\)"
+                },
+                {
+                  "explain": "Sector.",
+                  "work": "\\(\\dfrac{1}{2}(27)\\dfrac{\\pi}{3}=\\dfrac{9\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Shaded (yellow).",
+                  "work": "\\(9\\sqrt3-\\dfrac{9\\pi}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"100.7,140.0 90.0,160.0 250.0,160.0 239.3,140.0 239.3,140.0 237.2,141.2 235.1,142.3 232.9,143.5 230.7,144.5 228.6,145.6 226.4,146.6 224.1,147.5 221.9,148.5 219.7,149.4 217.4,150.2 215.1,151.0 212.8,151.8 210.5,152.5 208.2,153.2 205.9,153.8 203.5,154.4 201.2,155.0 198.8,155.5 196.4,156.0 194.1,156.5 191.7,156.9 189.3,157.2 186.9,157.5 184.5,157.8 182.1,158.0 179.7,158.2 177.3,158.4 174.8,158.5 172.4,158.5 170.0,158.6 167.6,158.5 165.2,158.5 162.7,158.4 160.3,158.2 157.9,158.0 155.5,157.8 153.1,157.5 150.7,157.2 148.3,156.9 145.9,156.5 143.6,156.0 141.2,155.5 138.8,155.0 136.5,154.4 134.1,153.8 131.8,153.2 129.5,152.5 127.2,151.8 124.9,151.0 122.6,150.2 120.3,149.4 118.1,148.5 115.9,147.5 113.6,146.6 111.4,145.6 109.3,144.5 107.1,143.5 104.9,142.3 102.8,141.2 100.7,140.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"90.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"160.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"100.7,140.0 102.8,141.2 104.9,142.3 107.1,143.5 109.3,144.5 111.4,145.6 113.6,146.6 115.9,147.5 118.1,148.5 120.3,149.4 122.6,150.2 124.9,151.0 127.2,151.8 129.5,152.5 131.8,153.2 134.1,153.8 136.5,154.4 138.8,155.0 141.2,155.5 143.6,156.0 145.9,156.5 148.3,156.9 150.7,157.2 153.1,157.5 155.5,157.8 157.9,158.0 160.3,158.2 162.7,158.4 165.2,158.5 167.6,158.5 170.0,158.6 172.4,158.5 174.8,158.5 177.3,158.4 179.7,158.2 182.1,158.0 184.5,157.8 186.9,157.5 189.3,157.2 191.7,156.9 194.1,156.5 196.4,156.0 198.8,155.5 201.2,155.0 203.5,154.4 205.9,153.8 208.2,153.2 210.5,152.5 212.8,151.8 215.1,151.0 217.4,150.2 219.7,149.4 221.9,148.5 224.1,147.5 226.4,146.6 228.6,145.6 230.7,144.5 232.9,143.5 235.1,142.3 237.2,141.2 239.3,140.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/><text x=\"184.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"210.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"178.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"78.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"262.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"86.7\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"253.3\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others double or misuse the radius."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "shaded",
+                  "note": "Subtract the sector."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(9\\sqrt3-\\dfrac{9\\pi}{2}\\) cm\\(^2\\)",
+                "\\(18\\sqrt3-9\\pi\\) cm\\(^2\\)",
+                "\\(9\\sqrt3-9\\pi\\) cm\\(^2\\)",
+                "\\(9\\sqrt3-\\dfrac{3\\sqrt3\\pi}{2}\\) cm\\(^2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },

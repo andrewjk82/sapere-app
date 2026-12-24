@@ -51218,6 +51218,144 @@
             "38 m"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurst2021-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "There are 4 red and 3 black discs in a bag. Sophie and Emma are playing a game in which they take turns drawing a disc from the bag and then replacing it. To win the game, Sophie must draw a red disc and for Emma to win she must draw a black disc. They continue taking turns until there is a winner. Sophie goes first.",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q30a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the probability that Sophie wins on her first draw.",
+              "hint": "Red discs over total.",
+              "steps": [
+                {
+                  "explain": "Red.",
+                  "work": "\\(\\dfrac{4}{7}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not the chance of red."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first draw",
+                  "note": "One draw."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{7}\\)",
+                "\\(\\dfrac{3}{7}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{12}{49}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the probability that Sophie wins in three or less of her turns.",
+              "hint": "Both must miss before her next turn.",
+              "steps": [
+                {
+                  "explain": "One failed round.",
+                  "work": "\\(\\dfrac{3}{7}\\cdot\\dfrac{4}{7}=\\dfrac{12}{49}\\)"
+                },
+                {
+                  "explain": "Sum three terms.",
+                  "work": "\\(\\dfrac{4}{7}\\left(1+\\dfrac{12}{49}+\\left(\\dfrac{12}{49}\\right)^2\\right)\\approx0.746\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others use fewer or more terms."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "three or less",
+                  "note": "Three terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\approx0.746\\)",
+                "\\(\\approx0.571\\)",
+                "\\(\\approx0.711\\)",
+                "\\(\\approx0.757\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q30c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the probability that Sophie wins the game.",
+              "hint": "Limiting sum.",
+              "steps": [
+                {
+                  "explain": "Sum.",
+                  "work": "\\(\\dfrac{4}{7}\\div\\left(1-\\dfrac{12}{49}\\right)=\\dfrac{28}{37}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{9}{37}\\) is the chance Emma wins."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "wins the game",
+                  "note": "\\(\\frac{a}{1-r}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{28}{37}\\)",
+                "\\(\\dfrac{4}{7}\\)",
+                "\\(\\dfrac{37}{49}\\)",
+                "\\(\\dfrac{9}{37}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },

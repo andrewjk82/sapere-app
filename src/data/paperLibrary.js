@@ -168,6 +168,7 @@ export const PAPER_LIBRARY = [
   'Knox 2022 Trial Advanced',
   'Manly 2021 Trial Advanced',
   'Moriah 2023 Trial Advanced',
+  'Normanhurst 2021 Trial Advanced',
 ];
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */

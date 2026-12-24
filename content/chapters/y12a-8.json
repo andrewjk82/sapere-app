@@ -17957,6 +17957,135 @@
             "number": "23",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q20",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A university student plans to finish university in two years time. He wishes to travel overseas and thinks he will need \\(\\$15000\\). He decides to invest \\$\\(M\\) at the start of each month in an investment account earning 3% per annum compounded monthly. Let \\(A_n\\) be the amount at the end of \\(n\\) months.",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q20a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find \\(A_2\\) in terms of \\(M\\).",
+              "hint": "Monthly rate is 0.25%.",
+              "steps": [
+                {
+                  "explain": "Two deposits.",
+                  "work": "\\(M(1.0025)^2+M(1.0025)\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "Each deposit earns interest from the start of its month."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Start of month."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(M(1.0025)^2+M(1.0025)\\)",
+                "\\(M(1.0025)^2+M\\)",
+                "\\(M(1.03)^2+M(1.03)\\)",
+                "\\(2M(1.0025)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q20b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that \\(A_n=401M(1.0025^n-1)\\).",
+              "hint": "Sum the series.",
+              "steps": [
+                {
+                  "explain": "Series.",
+                  "work": "\\(M(1.0025+1.0025^2+\\ldots+1.0025^n)\\)"
+                },
+                {
+                  "explain": "Sum.",
+                  "work": "\\(401M(1.0025^n-1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "answer": "Geometric series with \\(a=1.0025\\), \\(r=1.0025\\): \\(A_n=M\\dfrac{1.0025(1.0025^n-1)}{0.0025}\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurst2021-adv-q20c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Find the amount he must invest each month to reach his target of \\(\\$15000\\). Give your answer to the nearest dollar.",
+              "hint": "\\(n=24\\).",
+              "steps": [
+                {
+                  "explain": "Solve.",
+                  "work": "\\(15000=401M(1.0025^{24}-1)\\Rightarrow M\\approx606\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "625 ignores interest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "each month",
+                  "note": "24 months."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$606\\)",
+                "\\(\\$625\\)",
+                "\\(\\$608\\)",
+                "\\(\\$300\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },

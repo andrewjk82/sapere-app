@@ -7515,6 +7515,45 @@
             "\\(\\log_2(2x^2)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "normanhurst2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is \\(e^{2\\log_ex}\\) equal to?",
+          "hint": "Use a log law.",
+          "steps": [
+            {
+              "explain": "Power law.",
+              "work": "\\(e^{\\ln x^2}=x^2\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others misuse the power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "\\(e^{\\ln a}=a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt x\\)",
+            "\\(x^2\\)",
+            "\\(2x\\)",
+            "\\(e^{2x}\\)"
+          ],
+          "answer": 1
         }
       ]
     },

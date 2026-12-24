@@ -10291,6 +10291,201 @@
             "number": "35",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle, initially at rest at the origin, moves in a straight line with velocity \\(v=6-2t\\) m/s. What is the total distance travelled by the particle in the first 6 seconds?",
+          "hint": "The particle turns around when \\(v=0\\).",
+          "steps": [
+            {
+              "explain": "Turns.",
+              "work": "\\(t=3\\)"
+            },
+            {
+              "explain": "Each part.",
+              "work": "\\(9+9=18\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "0 is the displacement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "total distance",
+              "note": "Split at the turn."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "0 m",
+            "6 m",
+            "9 m",
+            "18 m"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "normanhurst2021-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving along the \\(x\\)-axis. The graph shows its velocity \\(v\\) metres per second at time \\(t\\) seconds. Initially, the particle is at the origin. Which of the following describes the position of the particle after 8 seconds?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 175\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"90.0\" x2=\"364.2\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"370.6,90.0 362.6,93.2 362.6,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"162.0\" x2=\"40.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 43.2,26.0 36.8,26.0\" fill=\"#1e293b\"/><text x=\"378.6\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"28.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"78.0\" y1=\"86.0\" x2=\"78.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"116.0\" y1=\"86.0\" x2=\"116.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"154.0\" y1=\"86.0\" x2=\"154.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"154.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"192.0\" y1=\"86.0\" x2=\"192.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"192.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.0\" y1=\"86.0\" x2=\"230.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"268.0\" y1=\"86.0\" x2=\"268.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"306.0\" y1=\"86.0\" x2=\"306.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"344.0\" y1=\"86.0\" x2=\"344.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"344.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><polyline points=\"40.0,54.0 41.5,52.5 43.0,50.9 44.6,49.5 46.1,48.0 47.6,46.6 49.1,45.2 50.6,43.9 52.2,42.7 53.7,41.6 55.2,40.6 56.7,39.7 58.2,38.9 59.8,38.3 61.3,37.7 62.8,37.3 64.3,37.1 65.8,36.9 67.4,36.9 68.9,37.3 70.4,37.9 71.9,38.9 73.4,40.2 75.0,41.8 76.5,43.7 78.0,45.8 79.5,48.3 81.0,51.0 82.6,54.0 84.1,57.1 85.6,60.5 87.1,64.1 88.6,67.8 90.2,71.6 91.7,75.6 93.2,79.6 94.7,83.8 96.2,87.9 97.8,90.3 99.3,91.0 100.8,91.7 102.3,92.6 103.8,93.4 105.4,94.3 106.9,95.2 108.4,96.1 109.9,97.1 111.4,98.0 113.0,99.0 114.5,100.0 116.0,101.0 117.5,102.0 119.0,103.0 120.6,104.0 122.1,105.0 123.6,106.0 125.1,107.1 126.6,108.1 128.2,109.1 129.7,110.2 131.2,111.2 132.7,112.3 134.2,113.3 135.8,114.3 137.3,115.4 138.8,116.4 140.3,117.4 141.8,118.4 143.4,119.4 144.9,120.4 146.4,121.4 147.9,122.4 149.4,123.4 151.0,124.4 152.5,125.4 154.0,126.3 155.5,127.3 157.0,128.2 158.6,129.1 160.1,130.0 161.6,130.9 163.1,131.8 164.6,132.7 166.2,133.6 167.7,134.4 169.2,135.2 170.7,136.0 172.2,136.8 173.8,137.6 175.3,138.3 176.8,139.1 178.3,139.8 179.8,140.5 181.4,141.2 182.9,141.8 184.4,142.4 185.9,143.0 187.4,143.6 189.0,144.2 190.5,144.7 192.0,145.3 193.5,145.7 195.0,146.2 196.6,146.7 198.1,147.1 199.6,147.5 201.1,147.8 202.6,148.2 204.2,148.5 205.7,148.7 207.2,149.0 208.7,149.2 210.2,149.4 211.8,149.6 213.3,149.7 214.8,149.8 216.3,149.9 217.8,150.0 219.4,150.0 220.9,150.0 222.4,150.0 223.9,149.9 225.4,149.8 227.0,149.7 228.5,149.5 230.0,149.3 231.5,149.1 233.0,148.8 234.6,148.5 236.1,148.2 237.6,147.9 239.1,147.5 240.6,147.1 242.2,146.7 243.7,146.2 245.2,145.7 246.7,145.2 248.2,144.6 249.8,144.0 251.3,143.4 252.8,142.8 254.3,142.1 255.8,141.4 257.4,140.6 258.9,139.9 260.4,139.1 261.9,138.3 263.4,137.4 265.0,136.5 266.5,135.6 268.0,134.7 269.5,133.8 271.0,132.8 272.6,131.8 274.1,130.7 275.6,129.7 277.1,128.6 278.6,127.5 280.2,126.4 281.7,125.2 283.2,124.1 284.7,122.9 286.2,121.7 287.8,120.5 289.3,119.2 290.8,118.0 292.3,116.7 293.8,115.4 295.4,114.1 296.9,112.7 298.4,111.4 299.9,110.0 301.4,108.7 303.0,107.3 304.5,105.9 306.0,104.5 307.5,103.1 309.0,101.6 310.6,100.2 312.1,98.8 313.6,97.3 315.1,95.9 316.6,94.4 318.2,92.9 319.7,91.5 321.2,90.0 322.7,87.4 324.2,84.8 325.8,82.2 327.3,79.6 328.8,77.0 330.3,74.4 331.8,71.8 333.4,69.2 334.9,66.6 336.4,64.0 337.9,61.4 339.4,58.8 341.0,56.2 342.5,53.6 344.0,51.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Compare the areas above and below the axis.",
+          "steps": [
+            {
+              "explain": "Positive areas (green).",
+              "work": "\\(\\text{small}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 175\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,90.0 40.0,54.0 41.4,52.6 42.9,51.1 44.3,49.7 45.7,48.4 47.1,47.0 48.5,45.7 50.0,44.5 51.4,43.3 52.8,42.3 54.2,41.2 55.7,40.3 57.1,39.5 58.5,38.8 60.0,38.2 61.4,37.7 62.8,37.3 64.2,37.1 65.7,36.9 67.1,36.9 68.5,37.2 69.9,37.7 71.3,38.5 72.8,39.6 74.2,40.9 75.6,42.6 77.0,44.5 78.5,46.6 79.9,49.0 81.3,51.5 82.8,54.3 84.2,57.3 85.6,60.5 87.0,63.8 88.4,67.3 89.9,70.9 91.3,74.6 92.7,78.4 94.2,82.2 95.6,86.1 97.0,90.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"97.0,90.0 97.0,90.0 99.8,91.2 102.6,92.7 105.4,94.3 108.2,96.0 111.0,97.8 113.8,99.5 116.6,101.4 119.4,103.2 122.2,105.1 125.0,107.0 127.8,108.9 130.6,110.8 133.4,112.7 136.2,114.6 139.0,116.5 141.8,118.4 144.6,120.3 147.4,122.1 150.2,123.9 153.1,125.7 155.9,127.5 158.7,129.2 161.5,130.9 164.3,132.5 167.1,134.1 169.9,135.6 172.7,137.0 175.5,138.4 178.3,139.8 181.1,141.0 183.9,142.2 186.7,143.3 189.5,144.4 192.3,145.3 195.1,146.2 197.9,147.0 200.7,147.7 203.5,148.3 206.3,148.9 209.1,149.3 211.9,149.6 214.7,149.8 217.5,150.0 220.3,150.0 223.1,149.9 225.9,149.7 228.7,149.5 231.5,149.1 234.3,148.6 237.1,148.0 239.9,147.3 242.7,146.5 245.5,145.6 248.3,144.6 251.1,143.5 253.9,142.3 256.7,140.9 259.5,139.5 262.3,138.0 265.1,136.4 268.0,134.7 270.8,133.0 273.6,131.1 276.4,129.2 279.2,127.1 282.0,125.0 284.8,122.9 287.6,120.6 290.4,118.3 293.2,115.9 296.0,113.5 298.8,111.1 301.6,108.5 304.4,106.0 307.2,103.4 310.0,100.7 312.8,98.1 315.6,95.4 318.4,92.7 321.2,90.0\" fill=\"#fecaca\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"321.2,90.0 321.2,90.0 323.5,86.1 325.8,82.2 328.0,78.3 330.3,74.4 332.6,70.5 334.9,66.6 337.2,62.7 339.4,58.8 341.7,54.9 344.0,51.0 344.0,90.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"364.2\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"370.6,90.0 362.6,93.2 362.6,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"162.0\" x2=\"40.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,18.0 43.2,26.0 36.8,26.0\" fill=\"#1e293b\"/><text x=\"378.6\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"28.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"78.0\" y1=\"86.0\" x2=\"78.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"116.0\" y1=\"86.0\" x2=\"116.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"154.0\" y1=\"86.0\" x2=\"154.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"154.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"192.0\" y1=\"86.0\" x2=\"192.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"192.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.0\" y1=\"86.0\" x2=\"230.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"268.0\" y1=\"86.0\" x2=\"268.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"306.0\" y1=\"86.0\" x2=\"306.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"344.0\" y1=\"86.0\" x2=\"344.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"344.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><polyline points=\"40.0,54.0 41.5,52.5 43.0,50.9 44.6,49.5 46.1,48.0 47.6,46.6 49.1,45.2 50.6,43.9 52.2,42.7 53.7,41.6 55.2,40.6 56.7,39.7 58.2,38.9 59.8,38.3 61.3,37.7 62.8,37.3 64.3,37.1 65.8,36.9 67.4,36.9 68.9,37.3 70.4,37.9 71.9,38.9 73.4,40.2 75.0,41.8 76.5,43.7 78.0,45.8 79.5,48.3 81.0,51.0 82.6,54.0 84.1,57.1 85.6,60.5 87.1,64.1 88.6,67.8 90.2,71.6 91.7,75.6 93.2,79.6 94.7,83.8 96.2,87.9 97.8,90.3 99.3,91.0 100.8,91.7 102.3,92.6 103.8,93.4 105.4,94.3 106.9,95.2 108.4,96.1 109.9,97.1 111.4,98.0 113.0,99.0 114.5,100.0 116.0,101.0 117.5,102.0 119.0,103.0 120.6,104.0 122.1,105.0 123.6,106.0 125.1,107.1 126.6,108.1 128.2,109.1 129.7,110.2 131.2,111.2 132.7,112.3 134.2,113.3 135.8,114.3 137.3,115.4 138.8,116.4 140.3,117.4 141.8,118.4 143.4,119.4 144.9,120.4 146.4,121.4 147.9,122.4 149.4,123.4 151.0,124.4 152.5,125.4 154.0,126.3 155.5,127.3 157.0,128.2 158.6,129.1 160.1,130.0 161.6,130.9 163.1,131.8 164.6,132.7 166.2,133.6 167.7,134.4 169.2,135.2 170.7,136.0 172.2,136.8 173.8,137.6 175.3,138.3 176.8,139.1 178.3,139.8 179.8,140.5 181.4,141.2 182.9,141.8 184.4,142.4 185.9,143.0 187.4,143.6 189.0,144.2 190.5,144.7 192.0,145.3 193.5,145.7 195.0,146.2 196.6,146.7 198.1,147.1 199.6,147.5 201.1,147.8 202.6,148.2 204.2,148.5 205.7,148.7 207.2,149.0 208.7,149.2 210.2,149.4 211.8,149.6 213.3,149.7 214.8,149.8 216.3,149.9 217.8,150.0 219.4,150.0 220.9,150.0 222.4,150.0 223.9,149.9 225.4,149.8 227.0,149.7 228.5,149.5 230.0,149.3 231.5,149.1 233.0,148.8 234.6,148.5 236.1,148.2 237.6,147.9 239.1,147.5 240.6,147.1 242.2,146.7 243.7,146.2 245.2,145.7 246.7,145.2 248.2,144.6 249.8,144.0 251.3,143.4 252.8,142.8 254.3,142.1 255.8,141.4 257.4,140.6 258.9,139.9 260.4,139.1 261.9,138.3 263.4,137.4 265.0,136.5 266.5,135.6 268.0,134.7 269.5,133.8 271.0,132.8 272.6,131.8 274.1,130.7 275.6,129.7 277.1,128.6 278.6,127.5 280.2,126.4 281.7,125.2 283.2,124.1 284.7,122.9 286.2,121.7 287.8,120.5 289.3,119.2 290.8,118.0 292.3,116.7 293.8,115.4 295.4,114.1 296.9,112.7 298.4,111.4 299.9,110.0 301.4,108.7 303.0,107.3 304.5,105.9 306.0,104.5 307.5,103.1 309.0,101.6 310.6,100.2 312.1,98.8 313.6,97.3 315.1,95.9 316.6,94.4 318.2,92.9 319.7,91.5 321.2,90.0 322.7,87.4 324.2,84.8 325.8,82.2 327.3,79.6 328.8,77.0 330.3,74.4 331.8,71.8 333.4,69.2 334.9,66.6 336.4,64.0 337.9,61.4 339.4,58.8 341.0,56.2 342.5,53.6 344.0,51.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Negative area (red).",
+              "work": "\\(\\text{much larger}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The signed area is negative, so it is on the left."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "position",
+              "note": "Signed area."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "The particle is to the left of the origin.",
+            "The particle is to the right of the origin.",
+            "The particle is at the origin.",
+            "There is not enough information to determine its position."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "normanhurst2021-adv-q17",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The acceleration of a moving body is given by \\(a=\\sqrt{2t+1}\\) ms\\(^{-2}\\).",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q17a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) If the body starts from rest, find its velocity after 4 seconds.",
+              "hint": "Integrate and use \\(v=0\\) at \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\(v=\\dfrac{(2t+1)^{\\frac{3}{2}}-1}{3}\\)"
+                },
+                {
+                  "explain": "At 4.",
+                  "work": "\\(\\dfrac{27-1}{3}=\\dfrac{26}{3}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "9 forgets the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "starts from rest",
+                  "note": "Find C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{26}{3}\\) m/s",
+                "\\(9\\) m/s",
+                "\\(3\\) m/s",
+                "\\(26\\) m/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q17b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(b) Find, in exact form, the average velocity of the body during the fourth second.",
+              "hint": "The fourth second runs from \\(t=3\\) to \\(t=4\\).",
+              "steps": [
+                {
+                  "explain": "Displacement.",
+                  "work": "\\(x=\\dfrac{(2t+1)^{\\frac{5}{2}}}{15}-\\dfrac{t}{3}\\)"
+                },
+                {
+                  "explain": "Change over one second.",
+                  "work": "\\(x(4)-x(3)=\\dfrac{238-49\\sqrt7}{15}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The second forgets the constant and the third is a change in velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "fourth second",
+                  "note": "From 3 to 4."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{238-49\\sqrt7}{15}\\) m/s",
+                "\\(\\dfrac{243-49\\sqrt7}{15}\\) m/s",
+                "\\(\\dfrac{27-7\\sqrt7}{3}\\) m/s",
+                "\\(\\dfrac{238-7\\sqrt7}{15}\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14065,6 +14260,144 @@
             "school": "NBSC Manly Campus",
             "grade": "12",
             "number": "31",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2021-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The number \\(N\\) of bacteria in a mouldy loaf of bread at time \\(t\\) hours is given by the equation \\(N=21e^{kt}\\). After 7 hours, the number of bacteria present is 30.",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q16a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) Find the exact value of \\(k\\).",
+              "hint": "Substitute \\(t=7\\).",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(30=21e^{7k}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=\\dfrac{1}{7}\\ln\\dfrac{10}{7}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others invert or forget to divide by 21."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{7}\\ln\\dfrac{10}{7}\\)",
+                "\\(\\dfrac{1}{7}\\ln\\dfrac{7}{10}\\)",
+                "\\(7\\ln\\dfrac{10}{7}\\)",
+                "\\(\\dfrac{1}{7}\\ln30\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q16b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Determine the number of bacteria after 24 hours.",
+              "hint": "Substitute.",
+              "steps": [
+                {
+                  "explain": "Value.",
+                  "work": "\\(21e^{24k}\\approx71\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others treat growth as linear or misuse k."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "after 24",
+                  "note": "Use k."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "71",
+                "103",
+                "51",
+                "720"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q16c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) At what rate is the number of bacteria increasing after 24 hours? Give your answer to 1 decimal place.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Rate.",
+                  "work": "\\(\\dfrac{dN}{dt}=kN\\approx0.05095\\times71.34=3.6\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "71.3 is the number, not the rate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "\\(N\\'=kN\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "16c",
+                "origin": "teacher"
+              },
+              "options": [
+                "3.6 per hour",
+                "71.3 per hour",
+                "1.1 per hour",
+                "3.0 per hour"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "16",
             "origin": "teacher"
           }
         }

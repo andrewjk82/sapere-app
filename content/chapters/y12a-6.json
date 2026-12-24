@@ -7138,6 +7138,45 @@
             "number": "32",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The period of the function \\(f(x)=\\sin\\left(3x-\\dfrac{\\pi}{3}\\right)\\), where \\(x\\in\\mathbb{R}\\), is",
+          "hint": "Only the coefficient of x changes the period.",
+          "steps": [
+            {
+              "explain": "Period.",
+              "work": "\\(\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The shift does not change the period."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "\\(\\frac{2\\pi}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{9}\\)",
+            "\\(\\dfrac{2\\pi}{3}\\)",
+            "\\(2\\pi\\)",
+            "\\(\\dfrac{\\pi}{3}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15791,6 +15830,53 @@
             "\\(4\\sec^4x\\tan x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "normanhurst2021-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the normal to \\(y=x\\sin x\\) at the point where \\(x=\\dfrac{\\pi}{2}\\).",
+          "hint": "Tangent gradient first.",
+          "steps": [
+            {
+              "explain": "Derivative.",
+              "work": "\\(\\sin x+x\\cos x\\)"
+            },
+            {
+              "explain": "At the point.",
+              "work": "\\(m=1,\\ m_N=-1\\)"
+            },
+            {
+              "explain": "Line.",
+              "work": "\\(y-\\dfrac{\\pi}{2}=-\\left(x-\\dfrac{\\pi}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The second option is the tangent."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-x+\\pi\\)",
+            "\\(y=x\\)",
+            "\\(y=-x\\)",
+            "\\(y=x+\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },

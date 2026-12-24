@@ -9448,6 +9448,141 @@
             "number": "23",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A game consists of a player tossing a fair coin three times. You lose \\(\\$3\\).00 if three heads appear and lose \\(\\$2\\).00 if two heads appear. You win \\(\\$1\\).00 if one head appears and win \\(\\$3\\).00 if no heads appear. Let \\(X\\) be the amount you win or lose per game.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"116\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><rect x=\"168\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><rect x=\"220\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"246.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"272\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"298.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"40\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"116\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"168\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"220\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"246.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"272\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"298.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+          },
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q25a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(a) Complete the probability distribution table below.",
+              "hint": "Eight equally likely outcomes.",
+              "steps": [
+                {
+                  "explain": "Count heads.",
+                  "work": "\\(1,\\ 3,\\ 3,\\ 1\\text{ out of }8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"116\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><rect x=\"168\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"194.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><rect x=\"220\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"246.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"272\" y=\"6\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"298.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"40\" width=\"110\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"116\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"142.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅛</text><rect x=\"168\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"194.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅜</text><rect x=\"220\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"246.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅜</text><rect x=\"272\" y=\"40\" width=\"52\" height=\"34\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"298.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅛</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Complete",
+                  "note": "Totals 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{1}{8},\\ \\dfrac{3}{8},\\ \\dfrac{3}{8},\\ \\dfrac{1}{8}\\)",
+              "manual": true
+            },
+            {
+              "id": "normanhurst2021-adv-q25b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Calculate \\(E(X)\\) and hence determine the expected profit or loss if you played the game 1000 times.",
+              "hint": "Sum of value times probability.",
+              "steps": [
+                {
+                  "explain": "Mean.",
+                  "work": "\\(E(X)=-\\dfrac{3}{8}\\)"
+                },
+                {
+                  "explain": "1000 games.",
+                  "work": "\\(-375\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The sign shows a loss."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected",
+                  "note": "Times 1000."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Loss of \\(\\$375\\)",
+                "Profit of \\(\\$375\\)",
+                "Loss of \\(\\$125\\)",
+                "Break even"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q25c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Evaluate \\(P(X>-2|X\\ge-2)\\).",
+              "hint": "Restrict to the condition.",
+              "steps": [
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{4}{8}\\div\\dfrac{7}{8}=\\dfrac{4}{7}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "\\(\\dfrac{1}{2}\\) has no condition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Conditional."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "25c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{7}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{7}{8}\\)",
+                "\\(\\dfrac{3}{7}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },

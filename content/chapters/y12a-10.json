@@ -13505,6 +13505,100 @@
             "number": "33",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q26",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A continuous random variable \\(T\\), represents the time taken in days to show symptoms after contracting a virus. It has the following probability density function: \\(f(t)=\\dfrac{k}{2t-1}\\) for \\(1\\le t\\le14\\), and \\(0\\) for \\(0\\le t<1\\) or \\(t>14\\).",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q26a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(k=\\dfrac{2}{\\ln27}\\).",
+              "hint": "Total area 1.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{k}{2}\\left[\\ln(2t-1)\\right]_1^{14}=1\\)"
+                },
+                {
+                  "explain": "So.",
+                  "work": "\\(k=\\dfrac{2}{\\ln27}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Area 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{k}{2}\\ln27=1\\).",
+              "manual": true
+            },
+            {
+              "id": "normanhurst2021-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) After how many days will a person have a 75% chance of showing symptoms after they have contracted the virus?",
+              "hint": "Set the cumulative probability to 0.75.",
+              "steps": [
+                {
+                  "explain": "Equation.",
+                  "work": "\\(\\dfrac{\\ln(2t-1)}{\\ln27}=0.75\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(2t-1=27^{0.75}\\Rightarrow t\\approx6.4\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "10.5 is three quarters of the interval."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "75% chance",
+                  "note": "\\(F(t)=0.75\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "6.4 days",
+                "10.5 days",
+                "11.8 days",
+                "3.0 days"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21657,6 +21751,49 @@
             "number": "33",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The amount of water that Eleanor uses to wash her car is normally distributed with a mean of 50 litres and a standard deviation of 4 litres. On what percentage of occasions would Eleanor expect to use between 42 litres and 46 litres of water to wash her car?",
+          "hint": "Convert both to z-scores.",
+          "steps": [
+            {
+              "explain": "z-scores.",
+              "work": "\\(-2\\text{ and }-1\\)"
+            },
+            {
+              "explain": "Band.",
+              "work": "\\(47.5\\%-34\\%=13.5\\%\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "27% counts both sides."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between",
+              "note": "Empirical rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "13.5%",
+            "27%",
+            "34%",
+            "68%"
+          ],
+          "answer": 0
         }
       ]
     },

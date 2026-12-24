@@ -7922,6 +7922,101 @@
           },
           "answer": "Quotient rule gives \\(\\dfrac{(1+x^2)-x(2x)}{(1+x^2)^2}=\\dfrac{1-x^2}{(1+x^2)^2}\\).",
           "manual": true
+        },
+        {
+          "id": "normanhurst2021-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Use the quotient rule in the parts below.",
+          "parts": [
+            {
+              "id": "normanhurst2021-adv-q14a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) Differentiate \\(\\dfrac{x}{1+\\ln x}\\).",
+              "hint": "Quotient rule.",
+              "steps": [
+                {
+                  "explain": "Rule.",
+                  "work": "\\(\\dfrac{(1+\\ln x)-1}{(1+\\ln x)^2}\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others slip in the numerator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Quotient rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\ln x}{(1+\\ln x)^2}\\)",
+                "\\(\\dfrac{1}{(1+\\ln x)^2}\\)",
+                "\\(x\\)",
+                "\\(\\dfrac{2+\\ln x}{(1+\\ln x)^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurst2021-adv-q14b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(b) Hence, or otherwise, find the primitive of \\(\\dfrac{\\ln x}{(1+\\ln x)^2}\\).",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "Reverse.",
+                  "work": "\\(\\dfrac{x}{1+\\ln x}+C\\)"
+                },
+                {
+                  "explain": "Why not the other options?",
+                  "work": "The others are not the function differentiated in (a)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "primitive",
+                  "note": "Use (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Normanhurst Boys High School",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{x}{1+\\ln x}+C\\)",
+                "\\(\\dfrac{\\ln x}{1+\\ln x}+C\\)",
+                "\\(x\\ln x+C\\)",
+                "\\(-\\dfrac{1}{1+\\ln x}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10024,6 +10119,45 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2021-adv-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate the following: \\(y=(3x^2-x+1)^5\\)",
+          "hint": "Chain rule.",
+          "steps": [
+            {
+              "explain": "Outside then inside.",
+              "work": "\\(5(3x^2-x+1)^4(6x-1)\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others drop a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5(6x-1)(3x^2-x+1)^4\\)",
+            "\\(5(3x^2-x+1)^4\\)",
+            "\\((6x-1)(3x^2-x+1)^4\\)",
+            "\\(5(6x-1)^4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

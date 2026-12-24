@@ -3768,6 +3768,49 @@
             "\\(\\dfrac{1}{3}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "normanhurst2021-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In a class of 30 girls, 13 are dancers and 23 are gymnasts. If 7 girls do both dance and gymnastics, what is the probability that a girl chosen at random does neither dance nor gymnastics?",
+          "hint": "Count the union first.",
+          "steps": [
+            {
+              "explain": "Union.",
+              "work": "\\(13+23-7=29\\)"
+            },
+            {
+              "explain": "Neither.",
+              "work": "\\(\\dfrac{1}{30}\\)"
+            },
+            {
+              "explain": "Why not the other options?",
+              "work": "The others count the overlap twice or use it alone."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "neither",
+              "note": "Complement of the union."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys High School 2021 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Normanhurst Boys High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{5}\\)",
+            "\\(\\dfrac{7}{30}\\)",
+            "\\(\\dfrac{1}{30}\\)",
+            "\\(\\dfrac{8}{15}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
