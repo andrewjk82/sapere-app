@@ -5529,6 +5529,108 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ascham2021-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about a property of definite integrals.",
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove that \\(\\displaystyle\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx\\) using the substitution \\(u=a-x\\).",
+              "hint": "Change variable and limits.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(u=a-x,\\ du=-dx\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(x=0\\to u=a,\\ x=a\\to u=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\int_0^af(a-x)dx=\\int_a^0f(u)(-du)=\\int_0^af(u)du\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Dummy variable."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "Limits swap and the minus sign swaps them back.",
+              "manual": true
+            },
+            {
+              "id": "ascham2021-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence evaluate \\(\\displaystyle\\int_0^2x(2-x)^{10}\\,dx\\).",
+              "hint": "Replace \\(x\\) with \\(2-x\\).",
+              "steps": [
+                {
+                  "explain": "Reflect.",
+                  "work": "\\(\\int_0^2(2-x)x^{10}dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{2x^{11}}{11}-\\dfrac{x^{12}}{12}\\right]_0^2\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(2^{12}\\left(\\dfrac{1}{11}-\\dfrac{1}{12}\\right)=\\dfrac{4096}{132}=\\dfrac{1024}{33}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Arithmetic with the powers of 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence evaluate",
+                  "note": "Use (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1024}{33}\\)",
+                "\\(\\dfrac{512}{33}\\)",
+                "\\(\\dfrac{2048}{11}\\)",
+                "\\(\\dfrac{1024}{11}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8898,6 +9000,57 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ascham2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_1^2\\dfrac{1}{x(x+5)}\\,dx\\).",
+          "hint": "Partial fractions.",
+          "steps": [
+            {
+              "explain": "Decompose.",
+              "work": "\\(\\dfrac{1}{x(x+5)}=\\dfrac{1}{5}\\left(\\dfrac{1}{x}-\\dfrac{1}{x+5}\\right)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{5}\\left[\\ln\\dfrac{x}{x+5}\\right]_1^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{5}\\left(\\ln\\dfrac{2}{7}-\\ln\\dfrac{1}{6}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{5}\\ln\\dfrac{12}{7}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Factor, order or lower limit errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{5}\\ln\\dfrac{12}{7}\\)",
+            "\\(\\ln\\dfrac{12}{7}\\)",
+            "\\(\\dfrac{1}{5}\\ln\\dfrac{7}{12}\\)",
+            "\\(\\dfrac{1}{5}\\ln\\dfrac{2}{7}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15106,6 +15259,57 @@
             "\\(\\sqrt{25x^2-4}-2\\sin^{-1}\\dfrac{5x}{2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2021-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\tan^6x\\,dx\\).",
+          "hint": "Use \\(\\tan^2x=\\sec^2x-1\\) repeatedly.",
+          "steps": [
+            {
+              "explain": "Step 1.",
+              "work": "\\(\\int\\tan^4x(\\sec^2x-1)dx=\\dfrac{\\tan^5x}{5}-\\int\\tan^4x\\,dx\\)"
+            },
+            {
+              "explain": "Step 2.",
+              "work": "\\(\\int\\tan^4x\\,dx=\\dfrac{\\tan^3x}{3}-\\int\\tan^2x\\,dx\\)"
+            },
+            {
+              "explain": "Step 3.",
+              "work": "\\(\\int\\tan^2x\\,dx=\\tan x-x\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{\\tan^5x}{5}-\\dfrac{\\tan^3x}{3}+\\tan x-x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Signs alternate and the last term is \\(-x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reduce the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\tan^5x}{5}-\\dfrac{\\tan^3x}{3}+\\tan x-x+C\\)",
+            "\\(\\dfrac{\\tan^5x}{5}+\\dfrac{\\tan^3x}{3}+\\tan x+x+C\\)",
+            "\\(\\dfrac{\\tan^7x}{7}+C\\)",
+            "\\(\\dfrac{\\tan^5x}{5}-\\dfrac{\\tan^3x}{3}+\\tan x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -20559,6 +20763,155 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ascham2021-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(I_n=\\displaystyle\\int\\dfrac{dx}{(x^2+1)^n}\\).",
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q15ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\displaystyle\\int\\dfrac{dx}{(x^2+1)^n}=\\int\\dfrac{dx}{(x^2+1)^{n-1}}-\\int\\dfrac{x^2\\,dx}{(x^2+1)^n}\\).",
+              "hint": "Use one denominator.",
+              "steps": [
+                {
+                  "explain": "Right side.",
+                  "work": "\\(\\int\\dfrac{(x^2+1)-x^2}{(x^2+1)^n}dx\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\int\\dfrac{dx}{(x^2+1)^n}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Common denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "Combine the right side over \\((x^2+1)^n\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2021-ext2-q15cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Use the identity above to find constants \\(A\\) and \\(B\\) such that \\(I_n=\\dfrac{Ax}{(x^2+1)^{n-1}}+BI_{n-1}\\).",
+              "hint": "Integrate the second integral by parts with \\(u=x\\).",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(u=x,\\ dv=\\dfrac{x\\,dx}{(x^2+1)^n}\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(v=\\dfrac{-1}{2(n-1)(x^2+1)^{n-1}}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\int\\dfrac{x^2dx}{(x^2+1)^n}=\\dfrac{-x}{2(n-1)(x^2+1)^{n-1}}+\\dfrac{I_{n-1}}{2(n-1)}\\)"
+                },
+                {
+                  "explain": "Subtract from \\(I_{n-1}\\).",
+                  "work": "\\(I_n=\\dfrac{x}{(2n-2)(x^2+1)^{n-1}}+\\dfrac{2n-3}{2n-2}I_{n-1}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Sign errors in parts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find constants",
+                  "note": "Integration by parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=\\dfrac{1}{2n-2},\\ B=\\dfrac{2n-3}{2n-2}\\)",
+                "\\(A=\\dfrac{1}{2n-2},\\ B=\\dfrac{2n-1}{2n-2}\\)",
+                "\\(A=\\dfrac{1}{2-2n},\\ B=\\dfrac{2n-3}{2n-2}\\)",
+                "\\(A=\\dfrac{1}{n-1},\\ B=\\dfrac{2n-3}{n-1}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q15ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Hence, or otherwise find \\(\\displaystyle\\lim_{k\\to\\infty}\\int_0^k\\dfrac{dx}{(x^2+1)^2}\\).",
+              "hint": "Use \\(n=2\\).",
+              "steps": [
+                {
+                  "explain": "Formula with \\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac{x}{2(x^2+1)}+\\dfrac{1}{2}\\tan^{-1}x\\)"
+                },
+                {
+                  "explain": "First term tends to 0.",
+                  "work": "\\(\\dfrac{k}{2(k^2+1)}\\to0\\)"
+                },
+                {
+                  "explain": "Second.",
+                  "work": "\\(\\dfrac{1}{2}\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The factor \\(\\dfrac12\\) was lost or doubled."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence, or otherwise",
+                  "note": "Use \\(n=2\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(\\dfrac{1}{2}\\)",
+                "\\(\\dfrac{\\pi}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22992,6 +23345,181 @@
             "\\(\\ln|\\mathrm{cosec}\\,x|+\\cot x+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2021-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x+1}{x^2+4}\\,dx\\).",
+          "hint": "Split the numerator.",
+          "steps": [
+            {
+              "explain": "Split.",
+              "work": "\\(\\int\\dfrac{x}{x^2+4}dx+\\int\\dfrac{1}{x^2+4}dx\\)"
+            },
+            {
+              "explain": "First.",
+              "work": "\\(\\dfrac{1}{2}\\ln(x^2+4)\\)"
+            },
+            {
+              "explain": "Second, \\(a=2\\).",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong constants."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Two standard integrals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln(x^2+4)+\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)",
+            "\\(\\ln(x^2+4)+\\tan^{-1}\\dfrac{x}{2}+C\\)",
+            "\\(\\dfrac{1}{2}\\ln(x^2+4)+\\tan^{-1}\\dfrac{x}{2}+C\\)",
+            "\\(\\dfrac{1}{2}\\ln(x^2+4)+\\dfrac{1}{4}\\tan^{-1}\\dfrac{x}{4}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ascham2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question is about the geometric series and \\(\\ln(1-x)\\).",
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(1+r+r^2+r^3+\\ldots+r^{n-1}=\\dfrac{1-r^n}{1-r}\\) for \\(r\\ne1\\).",
+              "hint": "Multiply the sum by \\(r\\).",
+              "steps": [
+                {
+                  "explain": "Let \\(S\\) be the sum.",
+                  "work": "\\(rS=r+r^2+\\cdots+r^n\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(S(1-r)=1-r^n\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(S=\\dfrac{1-r^n}{1-r}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Subtract rS."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(S-rS=1-r^n\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2021-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) As \\(n\\to\\infty\\), find an expression for \\(1+r+r^2+r^3+\\ldots+r^{n-1}\\) for \\(0<r<1\\).",
+              "hint": "\\(r^n\\to0\\).",
+              "steps": [
+                {
+                  "explain": "Since \\(r^n\\to0\\),",
+                  "work": "\\(S\\to\\dfrac{1}{1-r}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expression",
+                  "note": "\\(r^n\\to0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{1-r}\\)",
+                "\\(\\dfrac{1}{1+r}\\)",
+                "\\(\\dfrac{r}{1-r}\\)",
+                "\\(1-r\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q16biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Prove that for \\(0<x<1\\), \\(x+\\dfrac{x^2}{2}+\\dfrac{x^3}{3}+\\dfrac{x^4}{4}+\\ldots+\\dfrac{x^n}{n}+\\ldots=-\\ln(1-x)\\).",
+              "hint": "Integrate the series in (ii).",
+              "steps": [
+                {
+                  "explain": "From (ii).",
+                  "work": "\\(1+r+r^2+\\cdots=\\dfrac{1}{1-r}\\)"
+                },
+                {
+                  "explain": "Integrate from 0 to \\(x\\).",
+                  "work": "\\(x+\\dfrac{x^2}{2}+\\dfrac{x^3}{3}+\\cdots=\\int_0^x\\dfrac{dr}{1-r}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=-\\ln(1-x)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Integrate term by term."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(1+r+r^2+\\ldots=\\dfrac1{1-r}\\) from 0 to \\(x\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },

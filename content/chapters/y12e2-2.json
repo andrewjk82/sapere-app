@@ -3304,6 +3304,256 @@
             "\\(\\exists m\\in\\mathbb{Z},\\forall n\\in\\mathbb{Z},m=n+5\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "ascham2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is true?",
+          "hint": "Solve for \\(z\\).",
+          "steps": [
+            {
+              "explain": "Multiply by \\(\\sqrt y\\).",
+              "work": "\\(zy=x\\Rightarrow z=\\dfrac{x}{y}\\)"
+            },
+            {
+              "explain": "For natural \\(x,y\\) this is rational.",
+              "work": "\\(z\\in\\mathbb{Q}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(z\\) need not be a natural number or an integer, and \\(y\\) may be zero or negative in D."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is true",
+              "note": "Look for a counter-example."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\forall x,y\\in\\mathbb{N},\\exists z\\in\\mathbb{Q}:z\\sqrt y=\\dfrac{x}{\\sqrt y}\\)",
+            "\\(\\forall x,y\\in\\mathbb{R},\\exists z\\in\\mathbb{N}:z\\sqrt y=\\dfrac{x}{\\sqrt y}\\)",
+            "\\(\\forall x,y\\in\\mathbb{Q},\\exists z\\in\\mathbb{Z}:z\\sqrt y=\\dfrac{x}{\\sqrt y}\\)",
+            "\\(\\forall x,y\\in\\mathbb{Z},\\exists z\\in\\mathbb{R}:z\\sqrt y=\\dfrac{x}{\\sqrt y}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "ascham2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is a counter-example to the following statement? If you are over 60 then you must get the AstraZeneca vaccine.",
+          "hint": "You need the condition true and the conclusion false.",
+          "steps": [
+            {
+              "explain": "A counter-example to \\(P\\Rightarrow Q\\) has",
+              "work": "\\(P\\ \\text{true},\\ Q\\ \\text{false}\\)"
+            },
+            {
+              "explain": "Jo is over 60 without AstraZeneca.",
+              "work": "\\(\\text{B}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and D are other statements; Polly is not over 60."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "counter-example",
+              "note": "P true, Q false."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "If you are under 60 then you must not get the AstraZeneca vaccine.",
+            "Jo is over 60 and got the Pfizer vaccine instead.",
+            "Polly is under 60 and got the AstraZeneca vaccine.",
+            "If you get the AstraZeneca vaccine you must be over 60."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "ascham2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the statement for \\(p\\in\\mathbb{N}\\): If \\(p\\) has an odd number of distinct factors then \\(p\\) is a square number.",
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write the converse.",
+              "hint": "Swap the two parts.",
+              "steps": [
+                {
+                  "explain": "Swap.",
+                  "work": "\\(Q\\Rightarrow P\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "converse",
+                  "note": "Swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(p\\) is a square number then \\(p\\) has an odd number of distinct factors.",
+                "If \\(p\\) is not a square number then \\(p\\) does not have an odd number of distinct factors.",
+                "If \\(p\\) does not have an odd number of distinct factors then \\(p\\) is not a square number.",
+                "\\(p\\) has an odd number of distinct factors and \\(p\\) is not a square number."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Write the contrapositive.",
+              "hint": "Negate both and swap.",
+              "steps": [
+                {
+                  "explain": "Negate and swap.",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Negate and swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(p\\) is not a square number then \\(p\\) does not have an odd number of distinct factors.",
+                "If \\(p\\) is a square number then \\(p\\) has an odd number of distinct factors.",
+                "If \\(p\\) does not have an odd number of distinct factors then \\(p\\) is not a square number.",
+                "\\(p\\) is not a square number and \\(p\\) has an odd number of distinct factors."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q12aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Write the negation.",
+              "hint": "Negate a “for all … if … then”.",
+              "steps": [
+                {
+                  "explain": "The negation is “there exists” with \\(P\\) and not \\(Q\\).",
+                  "work": "\\(\\exists p:\\ P\\wedge\\neg Q\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "negation",
+                  "note": "There exists a counter-example."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "There exists \\(p\\) with an odd number of distinct factors such that \\(p\\) is not a square number.",
+                "For all \\(p\\) with an odd number of distinct factors, \\(p\\) is not a square number.",
+                "There exists \\(p\\) with an even number of distinct factors such that \\(p\\) is a square number.",
+                "If \\(p\\) does not have an odd number of distinct factors then \\(p\\) is not a square number."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q12aiv",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iv) Determine whether or not the statement is an equivalence. Give reasons. Is the statement true?",
+              "hint": "Pair each factor \\(d\\) with \\(\\dfrac{p}{d}\\).",
+              "steps": [
+                {
+                  "explain": "Factors come in pairs.",
+                  "work": "\\(d\\times\\dfrac{p}{d}=p\\)"
+                },
+                {
+                  "explain": "A pair has two different members unless",
+                  "work": "\\(d=\\dfrac{p}{d},\\ p=d^2\\)"
+                },
+                {
+                  "explain": "So the number of factors is odd exactly when \\(p\\) is a square.",
+                  "work": "\\(P\\Leftrightarrow Q\\)"
+                },
+                {
+                  "explain": "For example 36 has nine factors.",
+                  "work": "\\(1,2,3,4,6,9,12,18,36\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equivalence",
+                  "note": "Test both directions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "12aiv",
+                "origin": "teacher"
+              },
+              "answer": "It is an equivalence and it is true: factors pair up as \\(d\\) and \\(\\dfrac pd\\), and only when \\(p=d^2\\) is one factor unpaired.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7736,6 +7986,48 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ascham2021-ext2-q14c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by the contrapositive that if \\(m\\) and \\(n\\) are positive integers such that \\(m+n\\) and \\(m-n\\) have no common factors, then \\(m\\) and \\(n\\) have no common factors.",
+          "hint": "Assume \\(m\\) and \\(n\\) share a factor.",
+          "steps": [
+            {
+              "explain": "Contrapositive: suppose \\(m\\) and \\(n\\) have a common factor \\(k>1\\).",
+              "work": "\\(m=kp,\\ n=kq\\)"
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(m+n=k(p+q)\\)"
+            },
+            {
+              "explain": "Difference.",
+              "work": "\\(m-n=k(p-q)\\)"
+            },
+            {
+              "explain": "So \\(m+n\\) and \\(m-n\\) share \\(k\\). The contrapositive is true, so the statement is true.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Negate both parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "If \\(k>1\\) divides \\(m\\) and \\(n\\), it divides \\(m+n\\) and \\(m-n\\).",
+          "manual": true
         }
       ]
     },
@@ -12157,6 +12449,99 @@
           },
           "answer": "Add 3, then use \\((X+Y+Z)\\left(\\dfrac1X+\\dfrac1Y+\\dfrac1Z\\right)\\ge9\\) with \\(X=b+c\\).",
           "manual": true
+        },
+        {
+          "id": "ascham2021-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "This question is about inequalities with squares.",
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q14ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) If \\(a\\), \\(b\\) are real, show that \\(\\dfrac{a^2+b^2}{2}\\ge ab\\).",
+              "hint": "Start from a square.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((a-b)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(a^2+b^2\\ge2ab\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(\\dfrac{a^2+b^2}{2}\\ge ab\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show",
+                  "note": "A square is never negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\((a-b)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2021-ext2-q14aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, show that if \\(a\\), \\(b\\), \\(c\\), \\(d\\) are real and \\(a,b,c,d\\ge0\\) then \\(\\sqrt{(a^2+c^2)(b^2+d^2)}\\ge ab+cd\\).",
+              "hint": "Square both sides.",
+              "steps": [
+                {
+                  "explain": "Difference.",
+                  "work": "\\((a^2+c^2)(b^2+d^2)-(ab+cd)^2\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(a^2d^2+b^2c^2-2abcd=(ad-bc)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Both sides are non-negative, so take roots.",
+                  "work": "\\(\\sqrt{(a^2+c^2)(b^2+d^2)}\\ge ab+cd\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Compare squares."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "The difference of squares is \\((ad-bc)^2\\ge0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15954,6 +16339,115 @@
             "school": "Blacktown Boys High School",
             "grade": "12",
             "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "ascham2021-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the maximum number \\(N\\) of possible points of intersection of \\(n\\) lines on a plane, as shown in the series of diagrams below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 140\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"30.0\" x2=\"110.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"30.0\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"22.0\" x2=\"240.0\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"55.0\" x2=\"260.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"20.0\" x2=\"205.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"25.0\" x2=\"390.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"42.0\" x2=\"400.0\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"12.0\" x2=\"320.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"368.0\" y1=\"12.0\" x2=\"368.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"65.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 2</text><text x=\"200.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 3</text><text x=\"345.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n = 4</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "ascham2021-ext2-q14di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Copy and complete the table: \\(n=2,3,4,5,6\\) with \\(N=1,3,\\_,\\_,\\_\\).",
+              "hint": "A new line can cross every earlier line once.",
+              "steps": [
+                {
+                  "explain": "Adding the 4th line adds 3.",
+                  "work": "\\(3+3=6\\)"
+                },
+                {
+                  "explain": "Then 4 and 5.",
+                  "work": "\\(10,\\ 15\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The increase grows by one each time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "complete the table",
+                  "note": "Differences 2, 3, 4, 5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(6,\\ 10,\\ 15\\)",
+                "\\(5,\\ 7,\\ 9\\)",
+                "\\(6,\\ 9,\\ 12\\)",
+                "\\(4,\\ 5,\\ 6\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2021-ext2-q14dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Prove by induction that the maximum number \\(N\\) of points of intersection of \\(n\\) lines is \\(N=\\dfrac{n(n-1)}{2}\\) for \\(n\\ge2\\).",
+              "hint": "Count what one more line adds.",
+              "steps": [
+                {
+                  "explain": "\\(n=2\\): two lines meet once.",
+                  "work": "\\(\\dfrac{2\\times1}{2}=1\\)"
+                },
+                {
+                  "explain": "Assume true for \\(n=k\\).",
+                  "work": "\\(N=\\dfrac{k(k-1)}{2}\\)"
+                },
+                {
+                  "explain": "Line \\(k+1\\) can cross all \\(k\\) lines at new points.",
+                  "work": "\\(N=\\dfrac{k(k-1)}{2}+k\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{k(k+1)}{2}\\)"
+                },
+                {
+                  "explain": "True for \\(k+1\\), so true for all \\(n\\ge2\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Add one line."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "A new line adds \\(k\\) points: \\(\\dfrac{k(k-1)}2+k=\\dfrac{k(k+1)}2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2021 Year 12 Trial Mathematics Extension 2",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "14d",
             "origin": "teacher"
           }
         }
