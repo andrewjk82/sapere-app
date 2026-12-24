@@ -11149,6 +11149,61 @@
             "\\(\\dfrac{1}{3}\\log_e3,\\ \\dfrac{1}{3}\\log_e2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sydneygirls2021-adv-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve for \\(x\\): \\(\\log_3(2x+1)+\\log_3x=1\\)",
+          "hint": "Combine the logs, change to index form and check that each solution is allowed.",
+          "steps": [
+            {
+              "explain": "Add the logs by multiplying inside.",
+              "work": "\\(\\log_3\\left(x(2x+1)\\right)=1\\)"
+            },
+            {
+              "explain": "Change to index form.",
+              "work": "\\(x(2x+1)=3\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic.",
+              "work": "\\(2x^2+x-3=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((2x+3)(x-1)=0\\)"
+            },
+            {
+              "explain": "Logs need positive inputs, so reject the negative root.",
+              "work": "\\(x=1\\ \\text{or}\\ x=-\\dfrac{3}{2}\\)\n\\(x>0\\Rightarrow x=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The second keeps an impossible root; the others solve a wrong equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve for",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=1\\)",
+            "\\(x=1\\) or \\(x=-\\dfrac{3}{2}\\)",
+            "\\(x=\\dfrac{2}{3}\\)",
+            "\\(x=\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

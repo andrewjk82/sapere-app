@@ -15102,6 +15102,57 @@
             "\\(8xe^{-2x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following statements is true for the function \\(f(x)=e^{\\frac{2}{x}}-1\\)?",
+          "hint": "Check where the function is defined before testing anything else.",
+          "steps": [
+            {
+              "explain": "The power \\(\\dfrac{2}{x}\\) cannot be worked out at \\(x=0\\).",
+              "work": "\\(f(0)\\ \\text{is undefined}\\)"
+            },
+            {
+              "explain": "A function cannot be continuous where it is not defined, so this statement is true.",
+              "work": "\\(\\text{not continuous at }x=0\\)"
+            },
+            {
+              "explain": "Check \\(x=1\\). The derivative exists there.",
+              "work": "\\(f'(x)=-\\dfrac{2}{x^2}e^{\\frac{2}{x}},\\quad f'(1)=-2e^2\\)"
+            },
+            {
+              "explain": "There is no point at \\(x=0\\), so no stationary point. The horizontal asymptote comes from large x.",
+              "work": "\\(x\\to\\pm\\infty:\\ e^{\\frac{2}{x}}\\to1,\\ f(x)\\to0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "So the asymptote is \\(y=0\\), not \\(y=-1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "true",
+              "note": "Check the domain first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "The function is not differentiable at \\(x=1\\).",
+            "The function is not continuous at \\(x=0\\).",
+            "The function has a stationary point at \\(x=0\\).",
+            "The function has an asymptote at \\(y=-1\\)."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -19976,6 +20027,48 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(e^{\\tan x}\\right)\\) and hence evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{3}}^{\\pi}3\\sec^2x\\cdot e^{\\tan x}\\,dx\\). Leave your answer in the exact form.",
+          "hint": "Use the chain rule first, then notice that the integral is three times that derivative.",
+          "steps": [
+            {
+              "explain": "Differentiate with the chain rule.",
+              "work": "\\(\\dfrac{d}{dx}e^{\\tan x}=\\sec^2x\\,e^{\\tan x}\\)"
+            },
+            {
+              "explain": "So the integrand is three times this derivative.",
+              "work": "\\(\\int3\\sec^2x\\,e^{\\tan x}\\,dx=3e^{\\tan x}\\)"
+            },
+            {
+              "explain": "Substitute the limits, as the question intends.",
+              "work": "\\(3\\left(e^{\\tan\\pi}-e^{\\tan\\frac{\\pi}{3}}\\right)=3\\left(1-e^{\\sqrt3}\\right)\\)"
+            },
+            {
+              "explain": "Warning: the integrand is positive but this value is negative. That happens because the function breaks at the middle of the interval.",
+              "work": "\\(x=\\dfrac{\\pi}{2}:\\ \\tan x\\ \\text{undefined}\\)\n\\(\\text{the integral does not converge}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence",
+              "note": "Use the derivative you just found."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{d}{dx}e^{\\tan x}=\\sec^2x\\,e^{\\tan x}\\). Substituting the limits as the question intends gives \\(3\\left(1-e^{\\sqrt3}\\right)\\). Note: \\(\\tan x\\) is undefined at \\(x=\\dfrac{\\pi}{2}\\), inside the interval, so strictly this integral does not converge.",
+          "manual": true
         }
       ]
     },

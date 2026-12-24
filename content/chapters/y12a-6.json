@@ -17347,6 +17347,53 @@
             "\\(\\dfrac{\\cos x-2\\sin x}{e^{4x}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-adv-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(\\dfrac{\\cos2x}{e^x}\\right)\\) in simplest form.",
+          "hint": "Use the quotient rule, then take the exponential out as a common factor.",
+          "steps": [
+            {
+              "explain": "Name the parts and differentiate each.",
+              "work": "\\(u=\\cos2x,\\ u'=-2\\sin2x\\)\n\\(v=e^x,\\ v'=e^x\\)"
+            },
+            {
+              "explain": "Apply the quotient rule.",
+              "work": "\\(\\dfrac{u'v-uv'}{v^2}=\\dfrac{-2\\sin2x\\,e^x-\\cos2x\\,e^x}{(e^x)^2}\\)"
+            },
+            {
+              "explain": "Take out the common factor and cancel once.",
+              "work": "\\(\\dfrac{e^x(-2\\sin2x-\\cos2x)}{e^{2x}}=\\dfrac{-2\\sin2x-\\cos2x}{e^x}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They drop the factor 2 or a whole term, or get a sign wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simplest form",
+              "note": "Cancel the exponential."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{2\\sin2x+\\cos2x}{e^x}\\)",
+            "\\(\\dfrac{-2\\sin2x+\\cos2x}{e^x}\\)",
+            "\\(-\\dfrac{\\sin2x+\\cos2x}{e^x}\\)",
+            "\\(-\\dfrac{2\\sin2x}{e^x}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

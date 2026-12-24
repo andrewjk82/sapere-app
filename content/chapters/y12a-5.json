@@ -9488,6 +9488,53 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\log_e(x^2+2)\\)",
+          "hint": "Differentiate the inside and put it over the inside.",
+          "steps": [
+            {
+              "explain": "Use the rule for the log of a function.",
+              "work": "\\(\\dfrac{d}{dx}\\log_e f(x)=\\dfrac{f'(x)}{f(x)}\\)"
+            },
+            {
+              "explain": "Identify the inside function and differentiate it. The constant 2 disappears.",
+              "work": "\\(f(x)=x^2+2\\)\n\\(f'(x)=2x\\)"
+            },
+            {
+              "explain": "Substitute into the rule.",
+              "work": "\\(\\dfrac{2x}{x^2+2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They either use the wrong top or differentiate inside the logarithm."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule for logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{x^2+2}\\)",
+            "\\(\\dfrac{2x}{x^2+2}\\)",
+            "\\(\\dfrac{2x+2}{x^2+2}\\)",
+            "\\(\\log_e(2x)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -19165,6 +19212,57 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{5x^2-3x}{x^3}\\,dx\\)",
+          "hint": "Split the fraction into two terms before integrating.",
+          "steps": [
+            {
+              "explain": "Divide each term on top by the bottom.",
+              "work": "\\(\\dfrac{5x^2-3x}{x^3}=\\dfrac{5}{x}-3x^{-2}\\)"
+            },
+            {
+              "explain": "Integrate the first term. It gives a logarithm.",
+              "work": "\\(\\int\\dfrac{5}{x}\\,dx=5\\ln|x|\\)"
+            },
+            {
+              "explain": "Integrate the second term with the power rule.",
+              "work": "\\(\\int-3x^{-2}\\,dx=\\dfrac{-3x^{-1}}{-1}=\\dfrac{3}{x}\\)"
+            },
+            {
+              "explain": "Add the constant.",
+              "work": "\\(5\\ln|x|+\\dfrac{3}{x}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They get a sign or a power wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split the fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5\\ln|x|+\\dfrac{3}{x}+C\\)",
+            "\\(5\\ln|x|-\\dfrac{3}{x}+C\\)",
+            "\\(\\dfrac{5}{x}+\\dfrac{3}{x^2}+C\\)",
+            "\\(5\\ln|x|+\\dfrac{3}{x^3}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

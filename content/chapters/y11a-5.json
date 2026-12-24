@@ -21471,6 +21471,53 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(|3x+4|=5\\).",
+          "hint": "The expression inside can be 5 or −5.",
+          "steps": [
+            {
+              "explain": "Split into two equations.",
+              "work": "\\(3x+4=5\\quad\\text{or}\\quad3x+4=-5\\)"
+            },
+            {
+              "explain": "Solve the first.",
+              "work": "\\(3x=1\\)\n\\(x=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(3x=-9\\)\n\\(x=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose a case or make a sign error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{1}{3}\\) or \\(x=-3\\)",
+            "\\(x=\\dfrac{1}{3}\\) only",
+            "\\(x=-\\dfrac{1}{3}\\) or \\(x=3\\)",
+            "\\(x=3\\) or \\(x=-3\\)"
+          ],
+          "answer": 0
         }
       ]
     },

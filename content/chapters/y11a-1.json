@@ -22968,6 +22968,57 @@
             "\\(\\dfrac{-3x-2}{(x-2)(x+2)}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify: \\(\\dfrac{x^2+x-30}{x^2-19x-150}\\)",
+          "hint": "Factorise the top and the bottom separately, then look for a common factor.",
+          "steps": [
+            {
+              "explain": "Factorise the numerator. We need two numbers that multiply to −30 and add to 1. They are 6 and −5.",
+              "work": "\\(x^2+x-30=(x+6)(x-5)\\)"
+            },
+            {
+              "explain": "Factorise the denominator. We need two numbers that multiply to −150 and add to −19. They are −25 and 6.",
+              "work": "\\(x^2-19x-150=(x-25)(x+6)\\)"
+            },
+            {
+              "explain": "Write the fraction in factorised form.",
+              "work": "\\(\\dfrac{(x+6)(x-5)}{(x-25)(x+6)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor, which is allowed when x is not −6.",
+              "work": "\\(\\dfrac{x-5}{x-25}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They come from wrong factor pairs or from cancelling the wrong bracket."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Factorise before cancelling."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{(x+6)(x-5)}{(x+5)(x-25)}\\)",
+            "\\(\\dfrac{x+6}{x-25}\\)",
+            "\\(\\dfrac{(x-6)(x-5)}{(x+5)(x-25)}\\)",
+            "\\(\\dfrac{x-5}{x-25}\\)"
+          ],
+          "answer": 3
         }
       ]
     },

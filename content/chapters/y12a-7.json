@@ -7221,6 +7221,112 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle starts from the origin and moves in a straight line with a velocity given by \\(v=\\dfrac{3t}{5+t^2}\\) metres per second, where \\(t\\) is in seconds.",
+          "parts": [
+            {
+              "id": "sydneygirls2021-adv-q14ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find an expression for the acceleration. Simplify your answer.",
+              "hint": "Acceleration is the derivative of velocity. Use the quotient rule.",
+              "steps": [
+                {
+                  "explain": "Name the parts.",
+                  "work": "\\(u=3t,\\ u'=3\\)\n\\(w=5+t^2,\\ w'=2t\\)"
+                },
+                {
+                  "explain": "Apply the quotient rule.",
+                  "work": "\\(a=\\dfrac{3(5+t^2)-3t(2t)}{(5+t^2)^2}\\)"
+                },
+                {
+                  "explain": "Expand the top.",
+                  "work": "\\(15+3t^2-6t^2=15-3t^2\\)"
+                },
+                {
+                  "explain": "Write the answer.",
+                  "work": "\\(a=\\dfrac{15-3t^2}{(5+t^2)^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They have a sign error, differentiate top and bottom separately or forget to square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a=\\dfrac{dv}{dt}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=\\dfrac{15-3t^2}{(5+t^2)^2}\\)",
+                "\\(a=\\dfrac{15+9t^2}{(5+t^2)^2}\\)",
+                "\\(a=\\dfrac{3}{2t}\\)",
+                "\\(a=\\dfrac{15-3t^2}{5+t^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2021-adv-q14aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Describe the motion of the particle initially. In your answer, make reference to the velocity and to the acceleration of the particle.",
+              "hint": "Substitute \\(t=0\\) into both formulas.",
+              "steps": [
+                {
+                  "explain": "Velocity at the start.",
+                  "work": "\\(v(0)=\\dfrac{0}{5}=0\\)"
+                },
+                {
+                  "explain": "Acceleration at the start.",
+                  "work": "\\(a(0)=\\dfrac{15}{25}=\\dfrac{3}{5}\\)"
+                },
+                {
+                  "explain": "Describe it: at rest, with positive acceleration, so it starts moving in the positive direction and gets faster.",
+                  "work": "\\(v=0,\\ a>0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "Means \\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "At \\(t=0\\), \\(v=0\\) and \\(a=\\dfrac{3}{5}\\) m/s²: it is at rest at the origin and begins to speed up in the positive direction.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11393,6 +11499,184 @@
             "D"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The velocity of a particle is given by \\(v(t)=-9\\cos3t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac{\\pi}{6}\\) seconds, the particle has a displacement of 5 metres. What is the equation of the displacement of the particle?",
+          "hint": "Integrate the velocity, then use the given time and displacement to find the constant.",
+          "steps": [
+            {
+              "explain": "Displacement is the integral of velocity.",
+              "work": "\\(x(t)=\\int-9\\cos3t\\,dt\\)"
+            },
+            {
+              "explain": "The integral of \\(\\cos3t\\) is one third of \\(\\sin3t\\).",
+              "work": "\\(x(t)=-3\\sin3t+c\\)"
+            },
+            {
+              "explain": "Use the condition: at this time the displacement is 5.",
+              "work": "\\(5=-3\\sin\\dfrac{\\pi}{2}+c\\)"
+            },
+            {
+              "explain": "Since the sine of a right angle is 1, solve for c.",
+              "work": "\\(5=-3+c\\)\n\\(c=8\\)"
+            },
+            {
+              "explain": "Write the answer.",
+              "work": "\\(x(t)=-3\\sin3t+8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One has a positive sine, one uses cosine and one forgets to solve for the constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "displacement of 5 metres",
+              "note": "Initial condition for c."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x(t)=3\\sin3t+5\\)",
+            "\\(x(t)=-3\\cos3t+8\\)",
+            "\\(x(t)=-3\\sin3t+8\\)",
+            "\\(x(t)=-3\\sin3t+5\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sydneygirls2021-adv-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is moving in a straight line and its velocity is given by: \\(v=-\\sin\\left(\\dfrac{\\pi}{4}t\\right)\\) for \\(0\\le t\\le8\\). The graph shows its velocity \\(v\\) metres per second at time \\(t\\) seconds.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.4\" y1=\"150.0\" x2=\"410.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"263.4\" x2=\"50.0\" y2=\"18.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,11.4 53.6,20.4 46.4,20.4\" fill=\"#1e293b\"/><line x1=\"86.0\" y1=\"146.0\" x2=\"86.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"122.0\" y1=\"146.0\" x2=\"122.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"158.0\" y1=\"146.0\" x2=\"158.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"194.0\" y1=\"146.0\" x2=\"194.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.0\" y1=\"146.0\" x2=\"230.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"266.0\" y1=\"146.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"302.0\" y1=\"146.0\" x2=\"302.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"302.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"338.0\" y1=\"146.0\" x2=\"338.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"374.0\" y1=\"146.0\" x2=\"374.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"374.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"410.0\" y1=\"146.0\" x2=\"410.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"41.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"46.0\" y1=\"45.0\" x2=\"54.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"46.0\" y1=\"255.0\" x2=\"54.0\" y2=\"255.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"259.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><polyline points=\"50.0,150.0 51.8,154.1 53.6,158.2 55.4,162.3 57.2,166.4 59.0,170.5 60.8,174.5 62.6,178.5 64.4,182.4 66.2,186.3 68.0,190.2 69.8,194.0 71.6,197.7 73.4,201.3 75.2,204.9 77.0,208.3 78.8,211.7 80.6,215.0 82.4,218.2 84.2,221.3 86.0,224.2 87.8,227.1 89.6,229.8 91.4,232.5 93.2,234.9 95.0,237.3 96.8,239.5 98.6,241.6 100.4,243.6 102.2,245.4 104.0,247.0 105.8,248.5 107.6,249.9 109.4,251.1 111.2,252.1 113.0,253.0 114.8,253.7 116.6,254.3 118.4,254.7 120.2,254.9 122.0,255.0 123.8,254.9 125.6,254.7 127.4,254.3 129.2,253.7 131.0,253.0 132.8,252.1 134.6,251.1 136.4,249.9 138.2,248.5 140.0,247.0 141.8,245.4 143.6,243.6 145.4,241.6 147.2,239.5 149.0,237.3 150.8,234.9 152.6,232.5 154.4,229.8 156.2,227.1 158.0,224.2 159.8,221.3 161.6,218.2 163.4,215.0 165.2,211.7 167.0,208.3 168.8,204.9 170.6,201.3 172.4,197.7 174.2,194.0 176.0,190.2 177.8,186.3 179.6,182.4 181.4,178.5 183.2,174.5 185.0,170.5 186.8,166.4 188.6,162.3 190.4,158.2 192.2,154.1 194.0,150.0 195.8,145.9 197.6,141.8 199.4,137.7 201.2,133.6 203.0,129.5 204.8,125.5 206.6,121.5 208.4,117.6 210.2,113.7 212.0,109.8 213.8,106.0 215.6,102.3 217.4,98.7 219.2,95.1 221.0,91.7 222.8,88.3 224.6,85.0 226.4,81.8 228.2,78.7 230.0,75.8 231.8,72.9 233.6,70.2 235.4,67.5 237.2,65.1 239.0,62.7 240.8,60.5 242.6,58.4 244.4,56.4 246.2,54.6 248.0,53.0 249.8,51.5 251.6,50.1 253.4,48.9 255.2,47.9 257.0,47.0 258.8,46.3 260.6,45.7 262.4,45.3 264.2,45.1 266.0,45.0 267.8,45.1 269.6,45.3 271.4,45.7 273.2,46.3 275.0,47.0 276.8,47.9 278.6,48.9 280.4,50.1 282.2,51.5 284.0,53.0 285.8,54.6 287.6,56.4 289.4,58.4 291.2,60.5 293.0,62.7 294.8,65.1 296.6,67.5 298.4,70.2 300.2,72.9 302.0,75.8 303.8,78.7 305.6,81.8 307.4,85.0 309.2,88.3 311.0,91.7 312.8,95.1 314.6,98.7 316.4,102.3 318.2,106.0 320.0,109.8 321.8,113.7 323.6,117.6 325.4,121.5 327.2,125.5 329.0,129.5 330.8,133.6 332.6,137.7 334.4,141.8 336.2,145.9 338.0,150.0 339.8,154.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"255.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"194.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"266.0\" cy=\"45.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"338.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><text x=\"64.0\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"402.8\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "sydneygirls2021-adv-q13ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find the total distance travelled by the particle in the first 6 seconds.",
+              "hint": "Distance counts area above and below the axis as positive.",
+              "steps": [
+                {
+                  "explain": "The velocity changes sign at \\(t=4\\), so split the 6 seconds there.",
+                  "work": "\\(\\text{distance}=\\left|\\int_0^4v\\,dt\\right|+\\left|\\int_4^6v\\,dt\\right|\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"50.0,150.0 51.8,154.1 53.6,158.2 55.4,162.3 57.2,166.4 59.0,170.5 60.8,174.5 62.6,178.5 64.4,182.4 66.2,186.3 68.0,190.2 69.8,194.0 71.6,197.7 73.4,201.3 75.2,204.9 77.0,208.3 78.8,211.7 80.6,215.0 82.4,218.2 84.2,221.3 86.0,224.2 87.8,227.1 89.6,229.8 91.4,232.5 93.2,234.9 95.0,237.3 96.8,239.5 98.6,241.6 100.4,243.6 102.2,245.4 104.0,247.0 105.8,248.5 107.6,249.9 109.4,251.1 111.2,252.1 113.0,253.0 114.8,253.7 116.6,254.3 118.4,254.7 120.2,254.9 122.0,255.0 123.8,254.9 125.6,254.7 127.4,254.3 129.2,253.7 131.0,253.0 132.8,252.1 134.6,251.1 136.4,249.9 138.2,248.5 140.0,247.0 141.8,245.4 143.6,243.6 145.4,241.6 147.2,239.5 149.0,237.3 150.8,234.9 152.6,232.5 154.4,229.8 156.2,227.1 158.0,224.2 159.8,221.3 161.6,218.2 163.4,215.0 165.2,211.7 167.0,208.3 168.8,204.9 170.6,201.3 172.4,197.7 174.2,194.0 176.0,190.2 177.8,186.3 179.6,182.4 181.4,178.5 183.2,174.5 185.0,170.5 186.8,166.4 188.6,162.3 190.4,158.2 192.2,154.1 194.0,150.0\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"194.0,150.0 195.8,145.9 197.6,141.8 199.4,137.7 201.2,133.6 203.0,129.5 204.8,125.5 206.6,121.5 208.4,117.6 210.2,113.7 212.0,109.8 213.8,106.0 215.6,102.3 217.4,98.7 219.2,95.1 221.0,91.7 222.8,88.3 224.6,85.0 226.4,81.8 228.2,78.7 230.0,75.8 231.8,72.9 233.6,70.2 235.4,67.5 237.2,65.1 239.0,62.7 240.8,60.5 242.6,58.4 244.4,56.4 246.2,54.6 248.0,53.0 249.8,51.5 251.6,50.1 253.4,48.9 255.2,47.9 257.0,47.0 258.8,46.3 260.6,45.7 262.4,45.3 264.2,45.1 266.0,45.0 266.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"28.4\" y1=\"150.0\" x2=\"410.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"263.4\" x2=\"50.0\" y2=\"18.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,11.4 53.6,20.4 46.4,20.4\" fill=\"#1e293b\"/><line x1=\"86.0\" y1=\"146.0\" x2=\"86.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"122.0\" y1=\"146.0\" x2=\"122.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"158.0\" y1=\"146.0\" x2=\"158.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"194.0\" y1=\"146.0\" x2=\"194.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.0\" y1=\"146.0\" x2=\"230.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"266.0\" y1=\"146.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"302.0\" y1=\"146.0\" x2=\"302.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"302.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"338.0\" y1=\"146.0\" x2=\"338.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"374.0\" y1=\"146.0\" x2=\"374.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"374.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"410.0\" y1=\"146.0\" x2=\"410.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"41.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"46.0\" y1=\"45.0\" x2=\"54.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"46.0\" y1=\"255.0\" x2=\"54.0\" y2=\"255.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"259.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><polyline points=\"50.0,150.0 51.8,154.1 53.6,158.2 55.4,162.3 57.2,166.4 59.0,170.5 60.8,174.5 62.6,178.5 64.4,182.4 66.2,186.3 68.0,190.2 69.8,194.0 71.6,197.7 73.4,201.3 75.2,204.9 77.0,208.3 78.8,211.7 80.6,215.0 82.4,218.2 84.2,221.3 86.0,224.2 87.8,227.1 89.6,229.8 91.4,232.5 93.2,234.9 95.0,237.3 96.8,239.5 98.6,241.6 100.4,243.6 102.2,245.4 104.0,247.0 105.8,248.5 107.6,249.9 109.4,251.1 111.2,252.1 113.0,253.0 114.8,253.7 116.6,254.3 118.4,254.7 120.2,254.9 122.0,255.0 123.8,254.9 125.6,254.7 127.4,254.3 129.2,253.7 131.0,253.0 132.8,252.1 134.6,251.1 136.4,249.9 138.2,248.5 140.0,247.0 141.8,245.4 143.6,243.6 145.4,241.6 147.2,239.5 149.0,237.3 150.8,234.9 152.6,232.5 154.4,229.8 156.2,227.1 158.0,224.2 159.8,221.3 161.6,218.2 163.4,215.0 165.2,211.7 167.0,208.3 168.8,204.9 170.6,201.3 172.4,197.7 174.2,194.0 176.0,190.2 177.8,186.3 179.6,182.4 181.4,178.5 183.2,174.5 185.0,170.5 186.8,166.4 188.6,162.3 190.4,158.2 192.2,154.1 194.0,150.0 195.8,145.9 197.6,141.8 199.4,137.7 201.2,133.6 203.0,129.5 204.8,125.5 206.6,121.5 208.4,117.6 210.2,113.7 212.0,109.8 213.8,106.0 215.6,102.3 217.4,98.7 219.2,95.1 221.0,91.7 222.8,88.3 224.6,85.0 226.4,81.8 228.2,78.7 230.0,75.8 231.8,72.9 233.6,70.2 235.4,67.5 237.2,65.1 239.0,62.7 240.8,60.5 242.6,58.4 244.4,56.4 246.2,54.6 248.0,53.0 249.8,51.5 251.6,50.1 253.4,48.9 255.2,47.9 257.0,47.0 258.8,46.3 260.6,45.7 262.4,45.3 264.2,45.1 266.0,45.0 267.8,45.1 269.6,45.3 271.4,45.7 273.2,46.3 275.0,47.0 276.8,47.9 278.6,48.9 280.4,50.1 282.2,51.5 284.0,53.0 285.8,54.6 287.6,56.4 289.4,58.4 291.2,60.5 293.0,62.7 294.8,65.1 296.6,67.5 298.4,70.2 300.2,72.9 302.0,75.8 303.8,78.7 305.6,81.8 307.4,85.0 309.2,88.3 311.0,91.7 312.8,95.1 314.6,98.7 316.4,102.3 318.2,106.0 320.0,109.8 321.8,113.7 323.6,117.6 325.4,121.5 327.2,125.5 329.0,129.5 330.8,133.6 332.6,137.7 334.4,141.8 336.2,145.9 338.0,150.0 339.8,154.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"255.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"194.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"266.0\" cy=\"45.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"338.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><text x=\"64.0\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"402.8\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find a primitive of the velocity.",
+                  "work": "\\(\\int-\\sin\\dfrac{\\pi t}{4}\\,dt=\\dfrac{4}{\\pi}\\cos\\dfrac{\\pi t}{4}\\)"
+                },
+                {
+                  "explain": "First part, from 0 to 4 (blue).",
+                  "work": "\\(\\dfrac{4}{\\pi}(\\cos\\pi-\\cos0)=-\\dfrac{8}{\\pi}\\)"
+                },
+                {
+                  "explain": "Second part, from 4 to 6 (yellow).",
+                  "work": "\\(\\dfrac{4}{\\pi}\\left(\\cos\\dfrac{3\\pi}{2}-\\cos\\pi\\right)=\\dfrac{4}{\\pi}\\)"
+                },
+                {
+                  "explain": "Add the sizes.",
+                  "work": "\\(\\dfrac{8}{\\pi}+\\dfrac{4}{\\pi}=\\dfrac{12}{\\pi}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "One is the displacement size only and the others miss a part."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Add the sizes of the areas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{12}{\\pi}\\) m",
+                "\\(\\dfrac{4}{\\pi}\\) m",
+                "\\(\\dfrac{8}{\\pi}\\) m",
+                "\\(\\dfrac{16}{\\pi}\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2021-adv-q13aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) At what time does the particle reach its maximum displacement? Justify your answer.",
+              "hint": "Integrate to get the displacement and look for where the cosine is largest.",
+              "steps": [
+                {
+                  "explain": "Integrate the velocity, taking the start as the origin.",
+                  "work": "\\(x=\\dfrac{4}{\\pi}\\left(\\cos\\dfrac{\\pi t}{4}-1\\right)\\)"
+                },
+                {
+                  "explain": "Displacement is largest when the cosine is largest, which is 1.",
+                  "work": "\\(\\cos\\dfrac{\\pi t}{4}=1\\)"
+                },
+                {
+                  "explain": "In the given time this happens at both ends.",
+                  "work": "\\(t=0,\\ 8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 280\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.4\" y1=\"150.0\" x2=\"410.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"263.4\" x2=\"50.0\" y2=\"18.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,11.4 53.6,20.4 46.4,20.4\" fill=\"#1e293b\"/><line x1=\"86.0\" y1=\"146.0\" x2=\"86.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"122.0\" y1=\"146.0\" x2=\"122.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"158.0\" y1=\"146.0\" x2=\"158.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"194.0\" y1=\"146.0\" x2=\"194.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.0\" y1=\"146.0\" x2=\"230.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"266.0\" y1=\"146.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"302.0\" y1=\"146.0\" x2=\"302.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"302.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><line x1=\"338.0\" y1=\"146.0\" x2=\"338.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"374.0\" y1=\"146.0\" x2=\"374.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"374.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"410.0\" y1=\"146.0\" x2=\"410.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"41.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"46.0\" y1=\"45.0\" x2=\"54.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"46.0\" y1=\"255.0\" x2=\"54.0\" y2=\"255.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"33.0\" y=\"259.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><polyline points=\"50.0,150.0 51.8,154.1 53.6,158.2 55.4,162.3 57.2,166.4 59.0,170.5 60.8,174.5 62.6,178.5 64.4,182.4 66.2,186.3 68.0,190.2 69.8,194.0 71.6,197.7 73.4,201.3 75.2,204.9 77.0,208.3 78.8,211.7 80.6,215.0 82.4,218.2 84.2,221.3 86.0,224.2 87.8,227.1 89.6,229.8 91.4,232.5 93.2,234.9 95.0,237.3 96.8,239.5 98.6,241.6 100.4,243.6 102.2,245.4 104.0,247.0 105.8,248.5 107.6,249.9 109.4,251.1 111.2,252.1 113.0,253.0 114.8,253.7 116.6,254.3 118.4,254.7 120.2,254.9 122.0,255.0 123.8,254.9 125.6,254.7 127.4,254.3 129.2,253.7 131.0,253.0 132.8,252.1 134.6,251.1 136.4,249.9 138.2,248.5 140.0,247.0 141.8,245.4 143.6,243.6 145.4,241.6 147.2,239.5 149.0,237.3 150.8,234.9 152.6,232.5 154.4,229.8 156.2,227.1 158.0,224.2 159.8,221.3 161.6,218.2 163.4,215.0 165.2,211.7 167.0,208.3 168.8,204.9 170.6,201.3 172.4,197.7 174.2,194.0 176.0,190.2 177.8,186.3 179.6,182.4 181.4,178.5 183.2,174.5 185.0,170.5 186.8,166.4 188.6,162.3 190.4,158.2 192.2,154.1 194.0,150.0 195.8,145.9 197.6,141.8 199.4,137.7 201.2,133.6 203.0,129.5 204.8,125.5 206.6,121.5 208.4,117.6 210.2,113.7 212.0,109.8 213.8,106.0 215.6,102.3 217.4,98.7 219.2,95.1 221.0,91.7 222.8,88.3 224.6,85.0 226.4,81.8 228.2,78.7 230.0,75.8 231.8,72.9 233.6,70.2 235.4,67.5 237.2,65.1 239.0,62.7 240.8,60.5 242.6,58.4 244.4,56.4 246.2,54.6 248.0,53.0 249.8,51.5 251.6,50.1 253.4,48.9 255.2,47.9 257.0,47.0 258.8,46.3 260.6,45.7 262.4,45.3 264.2,45.1 266.0,45.0 267.8,45.1 269.6,45.3 271.4,45.7 273.2,46.3 275.0,47.0 276.8,47.9 278.6,48.9 280.4,50.1 282.2,51.5 284.0,53.0 285.8,54.6 287.6,56.4 289.4,58.4 291.2,60.5 293.0,62.7 294.8,65.1 296.6,67.5 298.4,70.2 300.2,72.9 302.0,75.8 303.8,78.7 305.6,81.8 307.4,85.0 309.2,88.3 311.0,91.7 312.8,95.1 314.6,98.7 316.4,102.3 318.2,106.0 320.0,109.8 321.8,113.7 323.6,117.6 325.4,121.5 327.2,125.5 329.0,129.5 330.8,133.6 332.6,137.7 334.4,141.8 336.2,145.9 338.0,150.0 339.8,154.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"255.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"194.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"266.0\" cy=\"45.0\" r=\"3.6\" fill=\"#94a3b8\"/><circle cx=\"338.0\" cy=\"150.0\" r=\"3.6\" fill=\"#94a3b8\"/><text x=\"64.0\" y=\"15.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"402.8\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><circle cx=\"50.0\" cy=\"150.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"338.0\" cy=\"150.0\" r=\"5\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Note the difference between displacement and distance from the start.",
+                  "work": "\\(t=4:\\ x=-\\dfrac{8}{\\pi}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum displacement",
+                  "note": "Displacement has a sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "Taking the start as \\(x=0\\): \\(x=\\dfrac{4}{\\pi}\\left(\\cos\\dfrac{\\pi t}{4}-1\\right)\\le0\\), so the greatest displacement is \\(0\\), at \\(t=0\\) and \\(t=8\\). (The particle is furthest from its start at \\(t=4\\), where \\(x=-\\dfrac{8}{\\pi}\\).)",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15850,6 +16134,57 @@
             "number": "23",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The mass \\(Q\\), in grams, of a certain radioactive isotope is given by \\(Q=Q_0e^{-kt}\\), where \\(Q_0\\) and \\(k\\) are positive constants. If the mass of the isotope halves every 20 years, approximately how many years would it take for this isotope to decay 85% of its initial mass?",
+          "hint": "Use the half-life to find k. Decaying 85% means 15% is left.",
+          "steps": [
+            {
+              "explain": "Half the mass remains after 20 years.",
+              "work": "\\(\\dfrac{1}{2}Q_0=Q_0e^{-20k}\\)"
+            },
+            {
+              "explain": "Divide by the starting mass and take natural logs.",
+              "work": "\\(\\ln\\dfrac{1}{2}=-20k\\)\n\\(k=\\dfrac{\\ln2}{20}\\approx0.034657\\)"
+            },
+            {
+              "explain": "If 85% has decayed then 15% is still there.",
+              "work": "\\(0.15Q_0=Q_0e^{-kt}\\)"
+            },
+            {
+              "explain": "Solve for t.",
+              "work": "\\(\\ln0.15=-kt\\)\n\\(t=\\dfrac{-\\ln0.15}{k}\\approx54.74\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They use 85 per cent as the amount left, or round wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "decay 85%",
+              "note": "15% remains."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "74.74",
+            "34.74",
+            "63.74",
+            "54.74"
+          ],
+          "answer": 3
         }
       ]
     }

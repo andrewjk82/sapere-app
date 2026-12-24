@@ -18825,6 +18825,53 @@
             "3"
           ],
           "answer": 1
+        },
+        {
+          "id": "sydneygirls2021-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The inequality which defines the domain of the function \\(f(x)=\\dfrac{-4}{\\sqrt{9-x^2}}\\) is:",
+          "hint": "The expression under the root is in the denominator, so it must be strictly positive.",
+          "steps": [
+            {
+              "explain": "A square root needs a value that is not negative, and the denominator cannot be zero. So the inside must be positive.",
+              "work": "\\(9-x^2>0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((3-x)(3+x)>0\\)"
+            },
+            {
+              "explain": "The parabola opens downwards, so it is positive between its roots.",
+              "work": "\\(-3<x<3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They include an end point, where we would divide by zero, or take the outside region."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Denominator cannot be zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le3\\)",
+            "\\(-3<x<3\\)",
+            "\\(-3\\le x<3\\)",
+            "\\(x<-3\\), \\(x>3\\)"
+          ],
+          "answer": 1
         }
       ]
     },

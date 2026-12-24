@@ -7444,6 +7444,57 @@
             "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{7\\pi}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-adv-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\sqrt3\\sin\\theta+\\cos\\theta=0\\) where \\(0\\le\\theta\\le2\\pi\\).",
+          "hint": "Turn the equation into one about tangent.",
+          "steps": [
+            {
+              "explain": "Move the cosine to the other side.",
+              "work": "\\(\\sqrt3\\sin\\theta=-\\cos\\theta\\)"
+            },
+            {
+              "explain": "Divide both sides by the cosine. It cannot be zero here, because then the sine would be zero too.",
+              "work": "\\(\\tan\\theta=-\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Find the related acute angle.",
+              "work": "\\(\\alpha=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Tangent is negative in the second and fourth quadrants.",
+              "work": "\\(\\theta=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}\\)\n\\(\\theta=2\\pi-\\dfrac{\\pi}{6}=\\dfrac{11\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They use the wrong related angle or the wrong quadrants."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "where",
+              "note": "Stay in the given range."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta=\\dfrac{5\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{2\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

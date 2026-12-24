@@ -4690,6 +4690,57 @@
             "origin": "teacher",
             "part": "d"
           }
+        },
+        {
+          "id": "sydneygirls2021-adv-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value of \\(p\\) and \\(q\\) such that \\((1-\\sqrt3)^2=2p-\\sqrt{3q}\\)",
+          "hint": "Expand the left side and match it with the form on the right.",
+          "steps": [
+            {
+              "explain": "Expand the square.",
+              "work": "\\((1-\\sqrt3)^2=1-2\\sqrt3+3\\)"
+            },
+            {
+              "explain": "Collect the whole numbers.",
+              "work": "\\(=4-2\\sqrt3\\)"
+            },
+            {
+              "explain": "Write the surd as a single square root so it has the same shape as the right side.",
+              "work": "\\(2\\sqrt3=\\sqrt{4}\\sqrt{3}=\\sqrt{12}\\)"
+            },
+            {
+              "explain": "Match the parts.",
+              "work": "\\(2p=4\\Rightarrow p=2\\)\n\\(\\sqrt{3q}=\\sqrt{12}\\Rightarrow q=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not match both the rational and the surd part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "such that",
+              "note": "Match rational and surd parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2021 Year 12 Task 4 Mathematics Advanced",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=2\\), \\(q=4\\)",
+            "\\(p=4\\), \\(q=2\\)",
+            "\\(p=2\\), \\(q=2\\)",
+            "\\(p=-1\\), \\(q=4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
