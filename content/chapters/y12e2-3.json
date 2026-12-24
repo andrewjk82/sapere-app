@@ -4203,6 +4203,219 @@
           },
           "answer": "\\(x=\\dfrac{1\\pm\\sqrt3i}2\\), \\(\\dfrac{4\\pm\\sqrt7}3\\); \\(P(x)=(x^2-x+1)(3x^2-8x+3)\\).",
           "manual": true
+        },
+        {
+          "id": "hurlstone2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "In the Argand diagram below, point \\(P\\) lies in the first quadrant on the unit circle. \\(P\\) represents the complex number \\(\\omega\\) and \\(z=\\omega\\) is a root of \\(z^5-1=0\\). \\(\\angle POx=\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"315.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"214.7\" y2=\"61.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polyline points=\"188.0,150.0 188.0,148.2 187.8,146.4 187.6,144.6 187.3,142.9 187.0,141.1 186.5,139.4 186.0,137.7 185.3,136.0 184.6,134.4 183.9,132.7 183.0,131.2 182.1,129.6 181.1,128.1 180.0,126.7 178.9,125.3 177.7,124.0 176.4,122.7 175.1,121.5 173.8,120.3 172.3,119.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"214.7\" cy=\"61.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"40.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.7\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"196.3\" y=\"126.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"160.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"270.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"318.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "hurlstone2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\theta=72^\\circ\\).",
+              "hint": "Use De Moivre.",
+              "steps": [
+                {
+                  "explain": "\\(\\omega=\\mathrm{cis}\\,\\theta\\), \\(\\omega^5=1\\).",
+                  "work": "\\(\\mathrm{cis}\\,5\\theta=\\mathrm{cis}\\,360^\\circ k\\)"
+                },
+                {
+                  "explain": "First quadrant.",
+                  "work": "\\(\\theta=72^\\circ\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"315.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"260.0,150.0 184.0,45.4 61.0,85.3 61.0,214.7 184.0,254.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"278.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"150.0\" x2=\"184.0\" y2=\"45.4\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"45.4\" r=\"4\" fill=\"#dc2626\"/><text x=\"189.6\" y=\"28.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"150.0\" y1=\"150.0\" x2=\"61.0\" y2=\"85.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"61.0\" cy=\"85.3\" r=\"4\" fill=\"#2563eb\"/><text x=\"46.4\" y=\"74.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"150.0\" y1=\"150.0\" x2=\"61.0\" y2=\"214.7\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"61.0\" cy=\"214.7\" r=\"4\" fill=\"#2563eb\"/><text x=\"46.4\" y=\"225.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"150.0\" y1=\"150.0\" x2=\"184.0\" y2=\"254.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"254.6\" r=\"4\" fill=\"#dc2626\"/><text x=\"189.6\" y=\"271.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Five equal turns."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(5\\theta=360^\\circ k\\), and the first-quadrant root has \\(k=1\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-ext2-q15bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that \\(1+\\omega+\\omega^2+\\omega^3+\\omega^4=0\\).",
+              "hint": "Factorise \\(z^5-1\\).",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\omega^5-1=(\\omega-1)(1+\\omega+\\omega^2+\\omega^3+\\omega^4)\\)"
+                },
+                {
+                  "explain": "\\(\\omega\\ne1\\).",
+                  "work": "\\(1+\\omega+\\omega^2+\\omega^3+\\omega^4=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "\\((\\omega-1)(1+\\omega+\\omega^2+\\omega^3+\\omega^4)=\\omega^5-1=0\\) and \\(\\omega\\ne1\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-ext2-q15biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) If \\(a=\\omega+\\omega^4\\) and \\(b=\\omega^2+\\omega^3\\) show that \\(a+b=-1\\) and \\(ab=-1\\).",
+              "hint": "Expand \\(ab\\).",
+              "steps": [
+                {
+                  "explain": "Sum, from (ii).",
+                  "work": "\\(a+b=-1\\)"
+                },
+                {
+                  "explain": "Product.",
+                  "work": "\\(ab=\\omega^3+\\omega^4+\\omega^6+\\omega^7\\)"
+                },
+                {
+                  "explain": "Reduce with \\(\\omega^5=1\\).",
+                  "work": "\\(ab=\\omega^3+\\omega^4+\\omega+\\omega^2=-1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "ω⁵ = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "Use (ii) and \\(\\omega^5=1\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-ext2-q15biv",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(iv) Show that \\((a-b)^2=5\\).",
+              "hint": "Link to sum and product.",
+              "steps": [
+                {
+                  "explain": "Identity.",
+                  "work": "\\((a-b)^2=(a+b)^2-4ab\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(=1+4=5\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Sum and product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "answer": "\\((a+b)^2-4ab\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-ext2-q15bv",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(v) Given \\((a-b)>0\\), find the exact value of \\(\\cos72^\\circ\\).",
+              "hint": "\\(\\omega^4\\) is the conjugate of \\(\\omega\\).",
+              "steps": [
+                {
+                  "explain": "\\(a=2\\cos72^\\circ\\).",
+                  "work": "\\(a=\\omega+\\overline\\omega\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"150.0\" x2=\"315.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"260.0,150.0 184.0,45.4 61.0,85.3 61.0,214.7 184.0,254.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"278.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"150.0\" x2=\"184.0\" y2=\"45.4\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"45.4\" r=\"4\" fill=\"#dc2626\"/><text x=\"189.6\" y=\"28.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"150.0\" y1=\"150.0\" x2=\"61.0\" y2=\"85.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"61.0\" cy=\"85.3\" r=\"4\" fill=\"#2563eb\"/><text x=\"46.4\" y=\"74.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"150.0\" y1=\"150.0\" x2=\"61.0\" y2=\"214.7\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"61.0\" cy=\"214.7\" r=\"4\" fill=\"#2563eb\"/><text x=\"46.4\" y=\"225.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"150.0\" y1=\"150.0\" x2=\"184.0\" y2=\"254.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"254.6\" r=\"4\" fill=\"#dc2626\"/><text x=\"189.6\" y=\"271.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve \\(a+b=-1\\), \\(a-b=\\sqrt5\\).",
+                  "work": "\\(a=\\dfrac{-1+\\sqrt5}{2}\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(\\cos72^\\circ=\\dfrac{\\sqrt5-1}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The option over 2 is \\(a\\), not the cosine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "\\(a=2\\cos72^\\circ\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15bv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt5-1}{4}\\)",
+                "\\(\\dfrac{\\sqrt5+1}{4}\\)",
+                "\\(\\dfrac{\\sqrt5-1}{2}\\)",
+                "\\(\\dfrac{\\sqrt5-2}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },

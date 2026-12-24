@@ -1855,6 +1855,49 @@
             "\\(\\dfrac{1}{2}\\ln\\left|\\dfrac{\\tan\\dfrac{x}{2}+2}{\\tan\\dfrac{x}{2}}\\right|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hurlstone2021-ext2-q14e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{dx}{1+\\cos x}\\)",
+          "hint": "\\(1+\\cos x=2\\cos^2\\dfrac{x}{2}\\).",
+          "steps": [
+            {
+              "explain": "Double angle.",
+              "work": "\\(\\int\\dfrac12\\sec^2\\dfrac{x}{2}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\tan\\dfrac{x}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The factor one half cancels with the chain rule 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Half angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "14e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan\\dfrac{x}{2}+C\\)",
+            "\\(\\dfrac12\\tan\\dfrac{x}{2}+C\\)",
+            "\\(\\ln|1+\\cos x|+C\\)",
+            "\\(2\\tan\\dfrac{x}{2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },

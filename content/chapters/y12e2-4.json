@@ -4108,6 +4108,380 @@
             "\\(\\underset{\\sim}{c}=2\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hurlstone2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "\\(P\\) is the point \\(\\left(4,-6,3\\right)\\). Calculate the distance of \\(P\\) from:",
+          "parts": [
+            {
+              "id": "hurlstone2021-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) the origin",
+              "hint": "Square, add, square root.",
+              "steps": [
+                {
+                  "explain": "Distance.",
+                  "work": "\\(\\sqrt{16+36+9}=\\sqrt{61}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Square the negative value too."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "origin",
+                  "note": "3D Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{61}\\)",
+                "\\(\\sqrt{13}\\)",
+                "\\(\\sqrt{45}\\)",
+                "\\(13\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hurlstone2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) the \\(x\\)-axis",
+              "hint": "Drop the \\(x\\) coordinate.",
+              "steps": [
+                {
+                  "explain": "Nearest point on the axis is \\((4,0,0)\\).",
+                  "work": "\\(\\sqrt{36+9}=\\sqrt{45}=3\\sqrt5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4 is the distance from the \\(yz\\)-plane."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "axis",
+                  "note": "Ignore x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\sqrt5\\)",
+                "\\(4\\)",
+                "\\(5\\)",
+                "\\(\\sqrt{61}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2021-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The co-ordinates of 3 points are \\(A=(1,0,5)\\) \\(B=(-1,2,4)\\) \\(C=(3,5,2)\\).",
+          "parts": [
+            {
+              "id": "hurlstone2021-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Express the vector \\(\\overrightarrow{AB}\\) in the form \\(x\\underset{\\sim}{i}+y\\underset{\\sim}{j}+z\\underset{\\sim}{k}\\)",
+              "hint": "End minus start.",
+              "steps": [
+                {
+                  "explain": "\\(B-A\\).",
+                  "work": "\\((-2,2,-1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(A-B\\) is the opposite vector."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\overrightarrow{AB}",
+                  "note": "B minus A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)",
+                "\\(2\\underset{\\sim}{i}-2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+                "\\(2\\underset{\\sim}{j}+9\\underset{\\sim}{k}\\)",
+                "\\(-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hurlstone2021-ext2-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the co-ordinates of the point \\(D\\) such that \\(ABCD\\) is a parallelogram.",
+              "hint": "\\(\\overrightarrow{DC}=\\overrightarrow{AB}\\).",
+              "steps": [
+                {
+                  "explain": "So \\(D=C-\\overrightarrow{AB}\\).",
+                  "work": "\\((3,5,2)-(-2,2,-1)=(5,3,3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The vertex order \\(ABCD\\) fixes which side is which."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "parallelogram",
+                  "note": "DC = AB."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((5,3,3)\\)",
+                "\\((1,7,1)\\)",
+                "\\((-3,-3,7)\\)",
+                "\\((5,3,-3)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hurlstone2021-ext2-q12diii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Prove that \\(ABCD\\) is a rectangle.",
+              "hint": "Test one angle of the parallelogram.",
+              "steps": [
+                {
+                  "explain": "Adjacent sides.",
+                  "work": "\\(\\overrightarrow{AB}=(-2,2,-1),\\ \\overrightarrow{AD}=(4,3,-2)\\)"
+                },
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(-8+6+2=0\\)"
+                },
+                {
+                  "explain": "A parallelogram with a right angle is a rectangle.",
+                  "work": "\\(ABCD\\ \\text{is a rectangle}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "One right angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=0\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The straight line \\(L\\) has the vector equation \\(\\underset{\\sim}{r}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}+\\lambda\\left(-\\underset{\\sim}{i}+3\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)\\). The point \\(O\\) is at the origin.",
+          "parts": [
+            {
+              "id": "hurlstone2021-ext2-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) The point \\(P(0,y,z)\\) lies on \\(L\\). Find the values of \\(y\\) and \\(z\\).",
+              "hint": "Use the \\(x\\) component to find \\(\\lambda\\).",
+              "steps": [
+                {
+                  "explain": "\\(x=0\\).",
+                  "work": "\\(2-\\lambda=0,\\ \\lambda=2\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(y=7,\\ z=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\lambda=2\\), not \\(-2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "lies on",
+                  "note": "Find λ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=7,\\ z=1\\)",
+                "\\(y=-5,\\ z=-3\\)",
+                "\\(y=4,\\ z=0\\)",
+                "\\(y=1,\\ z=-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hurlstone2021-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) The point \\(Q\\) lies on \\(L\\) such that \\(OQ\\) is perpendicular to \\(L\\). Find the coordinates of \\(Q\\).",
+              "hint": "\\(\\overrightarrow{OQ}\\cdot d=0\\).",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(-(2-\\lambda)+3(1+3\\lambda)+(-1+\\lambda)=11\\lambda=0\\)"
+                },
+                {
+                  "explain": "So \\(\\lambda=0\\).",
+                  "work": "\\(Q=(2,1,-1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Test with the direction vector."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Dot with direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((2,1,-1)\\)",
+                "\\((1,4,0)\\)",
+                "\\((0,7,1)\\)",
+                "\\((3,-2,-2)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hurlstone2021-ext2-q15aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the area of \\(\\triangle OPQ\\).",
+              "hint": "The right angle is at \\(Q\\).",
+              "steps": [
+                {
+                  "explain": "Sides.",
+                  "work": "\\(|OQ|=\\sqrt6,\\ |PQ|=\\sqrt{4+36+4}=\\sqrt{44}\\)"
+                },
+                {
+                  "explain": "Area.",
+                  "work": "\\(\\dfrac12\\sqrt6\\sqrt{44}=\\sqrt{66}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Halve the product."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "area",
+                  "note": "Right angle at Q."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{66}\\)",
+                "\\(2\\sqrt{66}\\)",
+                "\\(\\sqrt{33}\\)",
+                "\\(\\sqrt{264}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7589,6 +7963,104 @@
             "school": "Hunters Hill",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The equations of two lines are: \\(\\underset{\\sim}{r_1}=\\begin{pmatrix}2\\cr -3\\cr 1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr 4\\cr 1\\end{pmatrix}\\) and \\(\\underset{\\sim}{r_2}=\\begin{pmatrix}-4\\cr 6\\cr 2\\end{pmatrix}+\\mu\\begin{pmatrix}4\\cr -11\\cr 3\\end{pmatrix}\\)",
+          "parts": [
+            {
+              "id": "hurlstone2021-ext2-q12ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Explain why these lines are not parallel.",
+              "hint": "Compare the direction vectors.",
+              "steps": [
+                {
+                  "explain": "Suppose \\((4,-11,3)=k(1,4,1)\\). The first entry gives \\(k=4\\), but then the second would be 16.",
+                  "work": "\\(4\\ne k\\ \\text{consistently}\\)"
+                },
+                {
+                  "explain": "So not parallel.",
+                  "work": "\\(r_1\\nparallel r_2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Directions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "The direction vectors are not scalar multiples of each other.",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Determine whether these lines intersect or not.",
+              "hint": "Solve two equations and test the third.",
+              "steps": [
+                {
+                  "explain": "Components.",
+                  "work": "\\(2+\\lambda=-4+4\\mu,\\ 1+\\lambda=2+3\\mu\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\mu=7,\\ \\lambda=22\\)"
+                },
+                {
+                  "explain": "Second equation.",
+                  "work": "\\(-3+88=85,\\ 6-77=-71\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The third equation fails, so the lines are skew."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersect",
+                  "note": "Test third equation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+                "school": "Hurlstone",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "They do not intersect: \\(\\lambda=22\\), \\(\\mu=7\\) fails the second equation",
+                "They intersect at \\((24,85,23)\\)",
+                "They intersect at \\((24,-71,23)\\)",
+                "They do not intersect because they are parallel"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "12c",
             "origin": "teacher"
           }
         }
@@ -11854,6 +12326,44 @@
             "number": "13e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2021-ext2-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Describe the behaviour of the following curve as t increases, given that \\(t\\ge0\\) \\(\\underset{\\sim}{r}(t)=\\cos(t)\\underset{\\sim}{i}+\\sin(t)\\underset{\\sim}{j}+(t)\\underset{\\sim}{k}\\)",
+          "hint": "Look at \\(x\\) and \\(y\\) together, then \\(z\\).",
+          "steps": [
+            {
+              "explain": "\\(x^2+y^2=\\cos^2t+\\sin^2t\\).",
+              "work": "\\(x^2+y^2=1\\)"
+            },
+            {
+              "explain": "Start point.",
+              "work": "\\(t=0:\\ (1,0,0)\\)"
+            },
+            {
+              "explain": "\\(z=t\\) increases steadily; one turn takes \\(t=2\\pi\\).",
+              "work": "\\(\\text{rises }2\\pi\\ \\text{per turn}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe",
+              "note": "Helix."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "A circular helix of radius 1 about the \\(z\\)-axis, starting at \\((1,0,0)\\), turning anticlockwise (seen from above) and rising \\(2\\pi\\) units each revolution.",
+          "manual": true
         }
       ]
     },
@@ -17810,6 +18320,147 @@
             "\\(\\begin{bmatrix}\\dfrac{4}{3}\\cr \\dfrac{4}{3}\\cr \\dfrac{2}{3}\\end{bmatrix}\\)",
             "\\(\\begin{bmatrix}-\\dfrac{4}{9}\\cr \\dfrac{4}{9}\\cr -\\dfrac{2}{9}\\end{bmatrix}\\)",
             "\\(\\begin{bmatrix}\\dfrac{-2}{3}\\cr \\dfrac{-6}{3}\\cr \\dfrac{4}{3}\\end{bmatrix}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the approximate size of the angle between the vectors \\(\\begin{bmatrix}2\\cr -3\\cr 1\\end{bmatrix}\\) and \\(\\begin{bmatrix}1\\cr 2\\cr -1\\end{bmatrix}\\)?",
+          "hint": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\) and keep the sign.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(2-6-1=-5\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(\\sqrt{14},\\ \\sqrt6\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(\\cos\\theta=-\\dfrac{5}{\\sqrt{84}},\\ \\theta\\approx123^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(57^\\circ\\) loses the minus sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "approximate size",
+              "note": "Negative dot, obtuse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(57^\\circ\\)",
+            "\\(93^\\circ\\)",
+            "\\(123^\\circ\\)",
+            "\\(158^\\circ\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "hurlstone2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given the vectors \\(\\underset{\\sim}{p}=3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+12\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{q}=2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\), which of the following shows the projection of \\(\\underset{\\sim}{p}\\) on \\(\\underset{\\sim}{q}\\)?",
+          "hint": "Projecting ON \\(q\\) gives a multiple of \\(q\\).",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(6-8-12=-14\\)"
+            },
+            {
+              "explain": "Length squared of \\(q\\).",
+              "work": "\\(4+4+1=9\\)"
+            },
+            {
+              "explain": "Projection.",
+              "work": "\\(-\\dfrac{14}{9}\\left(2i+2j-k\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Divide by \\(|q|^2\\), not \\(|q|\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projection",
+              "note": "Onto q."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{14}{3}\\left(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)",
+            "\\(-\\dfrac{14}{9}\\left(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)",
+            "\\(-\\dfrac{14}{13}\\left(3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+12\\underset{\\sim}{k}\\right)\\)",
+            "\\(-\\dfrac{14}{169}\\left(3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+12\\underset{\\sim}{k}\\right)\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "hurlstone2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "2 vectors are of the form: \\(\\underset{\\sim}{a}=\\begin{pmatrix}\\lambda\\cr 1\\cr 2\\end{pmatrix}\\) \\(\\underset{\\sim}{b}=\\begin{pmatrix}\\lambda-1\\cr 2\\cr -4\\end{pmatrix}\\). Find all possible vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) that are perpendicular to each other.",
+          "hint": "Set the dot product to zero.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(\\lambda(\\lambda-1)+2-8=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((\\lambda-3)(\\lambda+2)=0\\)"
+            },
+            {
+              "explain": "Substitute both values.",
+              "work": "\\(\\lambda=3,\\ -2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A quadratic gives two pairs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Trial Examination Mathematics Extension 2",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\lambda=3\\): \\((3,1,2),(2,2,-4)\\); \\(\\lambda=-2\\): \\((-2,1,2),(-3,2,-4)\\)",
+            "\\(\\lambda=-3\\): \\((-3,1,2),(-4,2,-4)\\); \\(\\lambda=2\\): \\((2,1,2),(1,2,-4)\\)",
+            "\\(\\lambda=3\\) only: \\((3,1,2),(2,2,-4)\\)",
+            "\\(\\lambda=6\\): \\((6,1,2),(5,2,-4)\\); \\(\\lambda=-1\\): \\((-1,1,2),(-2,2,-4)\\)"
           ],
           "answer": 0
         }
