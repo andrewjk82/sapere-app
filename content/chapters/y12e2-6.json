@@ -10393,6 +10393,53 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q11cii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Compute the following integral: \\(\\displaystyle\\int\\dfrac{x+7}{1-x^2}\\,dx\\)",
+          "hint": "Use partial fractions.",
+          "steps": [
+            {
+              "explain": "Set up.",
+              "work": "\\(x+7=A(1+x)+B(1-x)\\)"
+            },
+            {
+              "explain": "\\(x=1\\), \\(x=-1\\).",
+              "work": "\\(A=4,\\ B=3\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-4\\ln|1-x|+3\\ln|1+x|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{1-x}\\) has a minus sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Compute",
+              "note": "Partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11cii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\ln|1+x|-4\\ln|1-x|+C\\)",
+            "\\(3\\ln|1+x|+4\\ln|1-x|+C\\)",
+            "\\(4\\ln|1+x|-3\\ln|1-x|+C\\)",
+            "\\(\\ln|1-x^2|+7\\ln|1+x|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12863,6 +12910,49 @@
             "\\(\\sin^{-1}\\dfrac{x-1}{3}+C\\)",
             "\\(\\dfrac13\\sin^{-1}\\dfrac{x+1}{3}+C\\)",
             "\\(\\sin^{-1}\\dfrac{x+1}{9}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-ext2-q11ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Compute the following integral: \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{3+2x-x^2}}\\,dx\\)",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(4-(x-1)^2\\)"
+            },
+            {
+              "explain": "Standard form.",
+              "work": "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(a=2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Compute",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11ci",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x+1}{2}+C\\)",
+            "\\(\\dfrac12\\sin^{-1}\\dfrac{x-1}{2}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x-1}{4}+C\\)"
           ],
           "answer": 0
         }
@@ -15939,6 +16029,49 @@
             "\\(\\dfrac{e^x}{2}(\\cos x-\\sin x)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int x^2\\sin x\\,dx\\)?",
+          "hint": "Integrate by parts with \\(u=x^2\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=x^2\\), \\(v'=\\sin x\\), so \\(v=-\\cos x\\).",
+              "work": "\\(\\int uv'=uv-\\int u'v\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has the wrong sign after the two minuses."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "One step of parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-x^2\\cos x-\\displaystyle\\int 2x\\cos x\\,dx\\)",
+            "\\(-2x\\cos x+\\displaystyle\\int x^2\\cos x\\,dx\\)",
+            "\\(-x^2\\cos x+\\displaystyle\\int 2x\\cos x\\,dx\\)",
+            "\\(-2x\\cos x-\\displaystyle\\int x^2\\cos x\\,dx\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -24133,6 +24266,171 @@
             "school": "Hurlstone",
             "grade": "12",
             "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "For \\(n=0,1,2,\\ldots\\) define \\(I_n=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^n\\theta\\,d\\theta\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(I_1=\\dfrac12\\ln2\\).",
+              "hint": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\).",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(I_1=\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}=\\dfrac12\\ln2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "ln of cos."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q14bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that for \\(n\\ge2\\), \\(I_n+I_{n-2}=\\dfrac{1}{n-1}\\).",
+              "hint": "Use \\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
+              "steps": [
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta(1+\\tan^2\\theta)\\,d\\theta\\)"
+                },
+                {
+                  "explain": "\\(u=\\tan\\theta\\).",
+                  "work": "\\(\\int_0^1u^{n-2}\\,du=\\dfrac{1}{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "sec² appears."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "Factor \\(\\tan^{n-2}\\theta\\,\\sec^2\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q14biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) For \\(n\\ge2\\), explain why \\(I_n<I_{n-2}\\), and deduce that \\(\\dfrac{1}{2(n+1)}<I_n<\\dfrac{1}{2(n-1)}\\).",
+              "hint": "Compare the integrands.",
+              "steps": [
+                {
+                  "explain": "\\(0<\\tan\\theta<1\\), so higher powers are smaller.",
+                  "work": "\\(I_n<I_{n-2}\\)"
+                },
+                {
+                  "explain": "Upper bound.",
+                  "work": "\\(2I_n<I_n+I_{n-2}=\\dfrac{1}{n-1}\\)"
+                },
+                {
+                  "explain": "Lower bound: \\(I_{n+2}<I_n\\).",
+                  "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Use both neighbours."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(0<\\tan\\theta<1\\) inside the interval.",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q14biv",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iv) By using the recurrence relation in part (ii), find \\(I_5\\) and deduce that \\(\\dfrac23<\\ln2<\\dfrac34\\).",
+              "hint": "Climb from \\(I_1\\).",
+              "steps": [
+                {
+                  "explain": "\\(I_3\\).",
+                  "work": "\\(I_3=\\dfrac12-\\dfrac12\\ln2\\)"
+                },
+                {
+                  "explain": "\\(I_5\\).",
+                  "work": "\\(I_5=\\dfrac14-I_3=\\dfrac12\\ln2-\\dfrac14\\)"
+                },
+                {
+                  "explain": "Apply (iii).",
+                  "work": "\\(\\dfrac1{12}<\\dfrac12\\ln2-\\dfrac14<\\dfrac18\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\dfrac23<\\ln2<\\dfrac34\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find",
+                  "note": "I₅ then bounds."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "14biv",
+                "origin": "teacher"
+              },
+              "answer": "\\(I_5=\\dfrac12\\ln2-\\dfrac14\\) and \\(\\dfrac1{12}<I_5<\\dfrac18\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "14b",
             "origin": "teacher"
           }
         }

@@ -4051,6 +4051,96 @@
           },
           "answer": "False: for \\(x=2\\), \\(y^2=-2\\) has no real solution.",
           "manual": true
+        },
+        {
+          "id": "jamesruse2022-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "\\(P:\\quad\\forall x\\in\\mathbb{Z}^+,\\ \\exists y\\in\\mathbb{Z}^+,\\ y=x-1.\\)",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write the negation of the statement \\(P\\) below using logic symbols.",
+              "hint": "Swap each quantifier and negate the end.",
+              "steps": [
+                {
+                  "explain": "\\(\\forall\\to\\exists\\), \\(\\exists\\to\\forall\\), \\(=\\to\\ne\\).",
+                  "work": "\\(\\exists x\\,\\forall y,\\ y\\ne x-1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Both quantifiers change."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "negation",
+                  "note": "Swap quantifiers."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\exists x\\in\\mathbb{Z}^+,\\ \\forall y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)",
+                "\\(\\forall x\\in\\mathbb{Z}^+,\\ \\exists y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)",
+                "\\(\\exists x\\in\\mathbb{Z}^+,\\ \\exists y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)",
+                "\\(\\forall x\\in\\mathbb{Z}^+,\\ \\forall y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-ext2-q11aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Prove that the original statement \\(P\\) is false by providing a counterexample.",
+              "hint": "Try the smallest positive integer.",
+              "steps": [
+                {
+                  "explain": "Take \\(x=1\\).",
+                  "work": "\\(y=0\\)"
+                },
+                {
+                  "explain": "\\(0\\notin\\mathbb{Z}^+\\), so \\(P\\) is false.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "counterexample",
+                  "note": "Smallest x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=1\\) needs \\(y=0\\), which is not a positive integer.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9136,6 +9226,147 @@
             "school": "Hurlstone",
             "grade": "12",
             "number": "13b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following options is the contrapositive of the statement: “You win the game if you know the rules but are not overconfident.”",
+          "hint": "Write it as “If \\(P\\), then \\(Q\\)” first.",
+          "steps": [
+            {
+              "explain": "\\(P\\): know the rules and not overconfident. \\(Q\\): win.",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "Contrapositive.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "De Morgan.",
+              "work": "\\(\\neg P:\\ \\text{don't know or overconfident}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the inverse."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Negate and swap."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "If you lose the game, then you don’t know the rules or you are overconfident.",
+            "If you don’t know the rules or are overconfident, you lose the game.",
+            "If you know the rules of are overconfident, then you win the game.",
+            "A necessary condition that you know the rules or you are not overconfident is that you win the game."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A function \\(f(x)\\) with domain \\(\\mathcal{D}\\) is called injective if \\(\\forall x_1,x_2\\in\\mathcal{D}\\quad x_1\\ne x_2\\implies f(x_1)\\ne f(x_2)\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q13ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Write down an equivalent statement for \\(f(x)\\) to be injective.",
+              "hint": "Use the contrapositive.",
+              "steps": [
+                {
+                  "explain": "Negate both parts and swap.",
+                  "work": "\\(f(x_1)=f(x_2)\\implies x_1=x_2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The second option is the converse; the third is true for every function."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equivalent statement",
+                  "note": "Contrapositive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\forall x_1,x_2\\in\\mathcal{D},\\ f(x_1)=f(x_2)\\implies x_1=x_2\\)",
+                "\\(\\forall x_1,x_2\\in\\mathcal{D},\\ f(x_1)\\ne f(x_2)\\implies x_1\\ne x_2\\)",
+                "\\(\\forall x_1,x_2\\in\\mathcal{D},\\ x_1=x_2\\implies f(x_1)=f(x_2)\\)",
+                "\\(\\exists x_1,x_2\\in\\mathcal{D},\\ f(x_1)=f(x_2)\\implies x_1=x_2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-ext2-q13cii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(ii) Hence, prove that \\(f(x)=3x+4\\) is an injective function across its natural domain.",
+              "hint": "Start from equal outputs.",
+              "steps": [
+                {
+                  "explain": "Suppose",
+                  "work": "\\(3x_1+4=3x_2+4\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(x_1=x_2\\)"
+                },
+                {
+                  "explain": "So \\(f\\) is injective on \\(\\mathbb{R}\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Equal outputs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(3x_1+4=3x_2+4\\) gives \\(x_1=x_2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "13c",
             "origin": "teacher"
           }
         }
@@ -14665,6 +14896,104 @@
           },
           "answer": "The second bracket is half a sum of squares, then replace \\(x,y,z\\) by their cube roots.",
           "manual": true
+        },
+        {
+          "id": "jamesruse2022-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An inequality for positive numbers.",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q11bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Prove that \\(x+y\\ge2\\sqrt{xy}\\) for positive real numbers \\(x\\) and \\(y\\).",
+              "hint": "Start from a square.",
+              "steps": [
+                {
+                  "explain": "Square.",
+                  "work": "\\((\\sqrt x-\\sqrt y)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(x+y\\ge2\\sqrt{xy}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "answer": "\\((\\sqrt x-\\sqrt y)^2\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q11bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, find the minimum value of the function \\(f(x)=\\dfrac{9x^2\\sin^2x+4}{x\\sin x}\\) in the domain \\(0<x<\\pi\\).",
+              "hint": "Split into two positive terms.",
+              "steps": [
+                {
+                  "explain": "Split.",
+                  "work": "\\(f=9x\\sin x+\\dfrac{4}{x\\sin x}\\)"
+                },
+                {
+                  "explain": "Use (i).",
+                  "work": "\\(f\\ge2\\sqrt{36}=12\\)"
+                },
+                {
+                  "explain": "Equality when \\(x\\sin x=\\dfrac23\\), which happens in the domain.",
+                  "work": "\\(\\min=12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "6 is only \\(\\sqrt{36}\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum value",
+                  "note": "AM–GM."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(12\\)",
+                "\\(6\\)",
+                "\\(13\\)",
+                "\\(4\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19272,6 +19601,48 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q13b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use mathematical induction to prove that the number of diagonals of a convex polygon with \\(n\\) vertices is \\(\\dfrac12n(n-3)\\) for \\(n\\ge4\\).",
+          "hint": "Count what one extra vertex adds.",
+          "steps": [
+            {
+              "explain": "\\(n=4\\): a quadrilateral has 2 diagonals.",
+              "work": "\\(\\dfrac12(4)(1)=2\\)"
+            },
+            {
+              "explain": "Assume",
+              "work": "\\(D_k=\\dfrac12k(k-3)\\)"
+            },
+            {
+              "explain": "Add a vertex: it joins to \\(k-2\\) non-neighbours, and one old side becomes a diagonal.",
+              "work": "\\(D_{k+1}=D_k+k-1\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{k^2-k-2}{2}=\\dfrac12(k+1)(k-2)\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "diagonals",
+              "note": "Add k − 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "A new vertex adds \\(k-2\\) diagonals plus the old side that becomes a diagonal: \\(k-1\\).",
+          "manual": true
         }
       ]
     },
@@ -21571,6 +21942,49 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statements below. I. \\(f(x)\\le g(x)\\iff f'(x)\\le g'(x)\\) II. \\(f(x)\\le g(x)\\) for all \\(x\\in[a,b]\\iff\\displaystyle\\int_a^bf(x)\\,dx\\le\\int_a^bg(x)\\,dx\\). Which of the following options are true?",
+          "hint": "Look for counterexamples to each direction.",
+          "steps": [
+            {
+              "explain": "I: \\(f=1\\), \\(g=0\\) have equal derivatives but \\(f>g\\).",
+              "work": "\\(\\text{I false}\\)"
+            },
+            {
+              "explain": "II: on \\([0,1]\\), \\(f=x\\), \\(g=0.6\\) has \\(\\int f<\\int g\\) yet \\(f(1)>g(1)\\).",
+              "work": "\\(\\text{II false}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The integral inequality only goes one way."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "statements",
+              "note": "Test both directions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "I and II are both false.",
+            "I is false but II is true.",
+            "I is true but II is false.",
+            "I and II are both true."
+          ],
+          "answer": 0
         }
       ]
     },

@@ -4482,6 +4482,83 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A line in 3D space has equation given by \\(\\underset{\\sim}{r}=\\begin{bmatrix}4\\cr -3\\cr 1\\end{bmatrix}+\\lambda\\begin{bmatrix}-2\\cr 5\\cr 1\\end{bmatrix}\\), where \\(\\lambda\\) is a real constant. Which of the following statements is true?",
+          "hint": "A point is on the line when one value of \\(\\lambda\\) fits all three components.",
+          "steps": [
+            {
+              "explain": "Try \\(\\lambda=1\\).",
+              "work": "\\((4-2,\\,-3+5,\\,1+1)=(2,2,2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\((-2,5,1)\\) is the direction, and \\((4,-3,1)\\) is a point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is true",
+              "note": "Test one λ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "The line passes through the origin.",
+            "The point \\((-2,5,1)\\) lies on the line.",
+            "The point \\((2,2,2)\\) lies on the line.",
+            "The vector \\(4\\underset{\\sim}{i}-3\\underset{\\sim}{j}+\\underset{\\sim}{k}\\) points in the direction of the line."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "jamesruse2022-ext2-q13d",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Three points \\(A\\), \\(B\\) and \\(C\\) have position vectors \\(-2\\underset{\\sim}{a}+3\\underset{\\sim}{b}+5\\underset{\\sim}{c}\\), \\(\\underset{\\sim}{a}+2\\underset{\\sim}{b}+3\\underset{\\sim}{c}\\) and \\(7\\underset{\\sim}{a}-\\underset{\\sim}{c}\\) respectively. The point \\(B\\) lies between \\(A\\) and \\(C\\). Show that \\(A\\), \\(B\\) and \\(C\\) are collinear.",
+          "hint": "Compare \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{BC}\\).",
+          "steps": [
+            {
+              "explain": "First vector.",
+              "work": "\\(\\overrightarrow{AB}=3a-b-2c\\)"
+            },
+            {
+              "explain": "Second vector.",
+              "work": "\\(\\overrightarrow{BC}=6a-2b-4c=2\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Parallel with common point \\(B\\).",
+              "work": "\\(\\text{collinear}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "Parallel vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\overrightarrow{BC}=2\\overrightarrow{AB}\\) with \\(B\\) in common.",
+          "manual": true
         }
       ]
     },
@@ -8063,6 +8140,53 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q11d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Determine whether the line through the points \\((2,0,9)\\) and \\((-4,1,5)\\) and the line given by \\(\\underset{\\sim}{r}=\\begin{bmatrix}5\\cr 2\\cr -8\\end{bmatrix}+\\lambda\\begin{bmatrix}0\\cr -9\\cr -3\\end{bmatrix}\\) are parallel, perpendicular or neither. You must show all your working.",
+          "hint": "Compare the direction vectors and take their dot product.",
+          "steps": [
+            {
+              "explain": "Direction of the first line.",
+              "work": "\\((-6,1,-4)\\)"
+            },
+            {
+              "explain": "Not a multiple of \\((0,-9,-3)\\): not parallel.",
+              "work": "\\(-6\\ne0\\)"
+            },
+            {
+              "explain": "Dot product.",
+              "work": "\\(0-9+12=3\\ne0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "So not perpendicular either."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallel, perpendicular",
+              "note": "Two tests."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "Neither",
+            "Parallel",
+            "Perpendicular",
+            "Both parallel and perpendicular"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12364,6 +12488,432 @@
           },
           "answer": "A circular helix of radius 1 about the \\(z\\)-axis, starting at \\((1,0,0)\\), turning anticlockwise (seen from above) and rising \\(2\\pi\\) units each revolution.",
           "manual": true
+        },
+        {
+          "id": "jamesruse2022-ext2-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Let \\(\\underset{\\sim}{r}(t)\\) be a curve in 3D space. The following diagrams show projections of \\(\\underset{\\sim}{r}(t)\\) onto the \\(xy\\), \\(xz\\) and \\(yz\\) planes. The diagrams are NOT to scale. Which of the following is the correct vector representation of \\(\\underset{\\sim}{r}(t)\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 440\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"125.0\" x2=\"179.4\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"185.0,125.0 178.0,127.8 178.0,122.2\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"215.0\" x2=\"100.0\" y2=\"40.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 102.8,42.0 97.2,42.0\" fill=\"#1e293b\"/><text x=\"195.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"73.0,72.0 74.3,82.3 75.7,92.1 77.0,101.4 78.4,110.2 79.8,118.4 81.1,126.1 82.5,133.2 83.8,139.8 85.2,145.9 86.5,151.5 87.8,156.5 89.2,161.0 90.5,165.0 91.9,168.5 93.2,171.4 94.6,173.8 96.0,175.6 97.3,176.9 98.7,177.7 100.0,178.0 101.3,177.7 102.7,176.9 104.0,175.6 105.4,173.8 106.8,171.4 108.1,168.5 109.5,165.0 110.8,161.0 112.2,156.5 113.5,151.5 114.8,145.9 116.2,139.8 117.5,133.2 118.9,126.1 120.2,118.4 121.6,110.2 123.0,101.4 124.3,92.1 125.7,82.3 127.0,72.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"73.0\" cy=\"72.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"127.0\" cy=\"72.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"255.0\" y1=\"125.0\" x2=\"419.4\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"425.0,125.0 418.0,127.8 418.0,122.2\" fill=\"#1e293b\"/><line x1=\"340.0\" y1=\"215.0\" x2=\"340.0\" y2=\"40.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,35.0 342.8,42.0 337.2,42.0\" fill=\"#1e293b\"/><text x=\"435.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"340.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><polyline points=\"345.0,193.6 342.4,192.2 339.7,190.8 337.0,189.4 334.3,188.0 331.7,186.6 329.2,185.2 326.8,183.8 324.5,182.4 322.4,181.0 320.4,179.6 318.6,178.2 317.1,176.8 315.8,175.4 314.7,174.0 313.9,172.6 313.3,171.2 313.0,169.8 313.0,168.4 313.3,167.0 313.8,165.6 314.6,164.2 315.6,162.8 316.9,161.4 318.4,160.0 320.1,158.6 322.0,157.2 324.1,155.8 326.4,154.4 328.8,153.0 331.3,151.6 333.9,150.2 336.5,148.8 339.2,147.4 341.9,146.0 344.6,144.6 347.2,143.2 349.8,141.8 352.2,140.4 354.6,139.0 356.8,137.6 358.8,136.2 360.7,134.8 362.3,133.4 363.7,132.0 364.9,130.6 365.8,129.2 366.5,127.8 366.9,126.4 367.0,125.0 366.9,123.6 366.5,122.2 365.8,120.8 364.9,119.4 363.7,118.0 362.3,116.6 360.7,115.2 358.8,113.8 356.8,112.4 354.6,111.0 352.2,109.6 349.8,108.2 347.2,106.8 344.6,105.4 341.9,104.0 339.2,102.6 336.5,101.2 333.9,99.8 331.3,98.4 328.8,97.0 326.4,95.6 324.1,94.2 322.0,92.8 320.1,91.4 318.4,90.0 316.9,88.6 315.6,87.2 314.6,85.8 313.8,84.4 313.3,83.0 313.0,81.6 313.0,80.2 313.3,78.8 313.9,77.4 314.7,76.0 315.8,74.6 317.1,73.2 318.6,71.8 320.4,70.4 322.4,69.0 324.5,67.6 326.8,66.2 329.2,64.8 331.7,63.4 334.3,62.0 337.0,60.6 339.7,59.2 342.4,57.8 345.0,56.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"339.7\" y1=\"59.2\" x2=\"339.4\" y2=\"59.4\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"345.0,56.4 339.4,62.9 336.5,57.3\" fill=\"#1e293b\"/><line x1=\"339.7\" y1=\"190.8\" x2=\"339.4\" y2=\"190.6\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"345.0,193.6 336.5,192.7 339.4,187.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"340.0\" x2=\"304.4\" y2=\"340.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"310.0,340.0 303.0,342.8 303.0,337.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"430.0\" x2=\"220.0\" y2=\"255.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,250.0 222.8,257.0 217.2,257.0\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"340.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><polyline points=\"196.0,409.3 194.9,408.6 194.0,407.9 193.4,407.2 193.1,406.5 193.0,405.8 193.2,405.1 193.7,404.4 194.4,403.7 195.4,403.0 196.6,402.3 198.1,401.6 199.8,400.9 201.7,400.2 203.7,399.5 206.0,398.8 208.4,398.1 210.8,397.4 213.4,396.7 216.1,396.0 218.8,395.3 221.5,394.6 224.1,393.9 226.8,393.2 229.4,392.5 231.8,391.8 234.2,391.1 236.4,390.4 238.5,389.7 240.4,389.0 242.0,388.3 243.5,387.6 244.7,386.9 245.7,386.2 246.4,385.5 246.8,384.8 247.0,384.1 246.9,383.4 246.5,382.7 245.9,382.0 245.0,381.3 243.9,380.6 242.5,379.9 240.9,379.2 239.1,378.5 237.1,377.8 235.0,377.1 232.6,376.4 230.2,375.7 227.7,375.0 225.0,374.3 222.4,373.6 219.7,372.9 217.0,372.2 214.3,371.5 211.7,370.8 209.2,370.1 206.8,369.4 204.5,368.7 202.4,368.0 200.4,367.3 198.6,366.6 197.1,365.9 195.8,365.2 194.7,364.5 193.9,363.8 193.3,363.1 193.0,362.4 193.0,361.7 193.3,361.0 193.8,360.3 194.6,359.6 195.6,358.9 196.9,358.2 198.4,357.5 200.1,356.8 202.0,356.1 204.1,355.4 206.4,354.7 208.8,354.0 211.3,353.3 213.9,352.6 216.5,351.9 219.2,351.2 221.9,350.5 224.6,349.8 227.2,349.1 229.8,348.4 232.2,347.7 234.6,347.0 236.8,346.3 238.8,345.6 240.7,344.9 242.3,344.2 243.7,343.5 244.9,342.8 245.8,342.1 246.5,341.4 246.9,340.7 247.0,340.0 246.9,339.3 246.5,338.6 245.8,337.9 244.9,337.2 243.7,336.5 242.3,335.8 240.7,335.1 238.8,334.4 236.8,333.7 234.6,333.0 232.2,332.3 229.8,331.6 227.2,330.9 224.6,330.2 221.9,329.5 219.2,328.8 216.5,328.1 213.9,327.4 211.3,326.7 208.8,326.0 206.4,325.3 204.1,324.6 202.0,323.9 200.1,323.2 198.4,322.5 196.9,321.8 195.6,321.1 194.6,320.4 193.8,319.7 193.3,319.0 193.0,318.3 193.0,317.6 193.3,316.9 193.9,316.2 194.7,315.5 195.8,314.8 197.1,314.1 198.6,313.4 200.4,312.7 202.4,312.0 204.5,311.3 206.8,310.6 209.2,309.9 211.7,309.2 214.3,308.5 217.0,307.8 219.7,307.1 222.4,306.4 225.0,305.7 227.7,305.0 230.2,304.3 232.6,303.6 235.0,302.9 237.1,302.2 239.1,301.5 240.9,300.8 242.5,300.1 243.9,299.4 245.0,298.7 245.9,298.0 246.5,297.3 246.9,296.6 247.0,295.9 246.8,295.2 246.4,294.5 245.7,293.8 244.7,293.1 243.5,292.4 242.0,291.7 240.4,291.0 238.5,290.3 236.4,289.6 234.2,288.9 231.8,288.2 229.4,287.5 226.8,286.8 224.1,286.1 221.5,285.4 218.8,284.7 216.1,284.0 213.4,283.3 210.8,282.6 208.4,281.9 206.0,281.2 203.7,280.5 201.7,279.8 199.8,279.1 198.1,278.4 196.6,277.7 195.4,277.0 194.4,276.3 193.7,275.6 193.2,274.9 193.0,274.2 193.1,273.5 193.4,272.8 194.0,272.1 194.9,271.4 196.0,270.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"193.4\" y1=\"272.8\" x2=\"191.0\" y2=\"274.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"196.0,270.7 191.8,278.2 187.8,273.3\" fill=\"#1e293b\"/><line x1=\"193.4\" y1=\"407.2\" x2=\"191.0\" y2=\"405.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"196.0,409.3 187.8,406.7 191.8,401.8\" fill=\"#1e293b\"/></svg>"
+          },
+          "hint": "Use the \\(xy\\) projection: it is a parabola opening upwards.",
+          "steps": [
+            {
+              "explain": "\\(xy\\) is a parabola opening up, so \\(y\\) is a quadratic in \\(x\\). For C:",
+              "work": "\\(y=4\\cos2t=2x^2-4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 440\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"125.0\" x2=\"179.4\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"185.0,125.0 178.0,127.8 178.0,122.2\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"215.0\" x2=\"100.0\" y2=\"40.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 102.8,42.0 97.2,42.0\" fill=\"#1e293b\"/><text x=\"195.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"73.0,72.0 74.3,82.3 75.7,92.1 77.0,101.4 78.4,110.2 79.8,118.4 81.1,126.1 82.5,133.2 83.8,139.8 85.2,145.9 86.5,151.5 87.8,156.5 89.2,161.0 90.5,165.0 91.9,168.5 93.2,171.4 94.6,173.8 96.0,175.6 97.3,176.9 98.7,177.7 100.0,178.0 101.3,177.7 102.7,176.9 104.0,175.6 105.4,173.8 106.8,171.4 108.1,168.5 109.5,165.0 110.8,161.0 112.2,156.5 113.5,151.5 114.8,145.9 116.2,139.8 117.5,133.2 118.9,126.1 120.2,118.4 121.6,110.2 123.0,101.4 124.3,92.1 125.7,82.3 127.0,72.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"73.0\" cy=\"72.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"127.0\" cy=\"72.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"255.0\" y1=\"125.0\" x2=\"419.4\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"425.0,125.0 418.0,127.8 418.0,122.2\" fill=\"#1e293b\"/><line x1=\"340.0\" y1=\"215.0\" x2=\"340.0\" y2=\"40.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,35.0 342.8,42.0 337.2,42.0\" fill=\"#1e293b\"/><text x=\"435.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"340.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><polyline points=\"345.0,193.6 342.4,192.2 339.7,190.8 337.0,189.4 334.3,188.0 331.7,186.6 329.2,185.2 326.8,183.8 324.5,182.4 322.4,181.0 320.4,179.6 318.6,178.2 317.1,176.8 315.8,175.4 314.7,174.0 313.9,172.6 313.3,171.2 313.0,169.8 313.0,168.4 313.3,167.0 313.8,165.6 314.6,164.2 315.6,162.8 316.9,161.4 318.4,160.0 320.1,158.6 322.0,157.2 324.1,155.8 326.4,154.4 328.8,153.0 331.3,151.6 333.9,150.2 336.5,148.8 339.2,147.4 341.9,146.0 344.6,144.6 347.2,143.2 349.8,141.8 352.2,140.4 354.6,139.0 356.8,137.6 358.8,136.2 360.7,134.8 362.3,133.4 363.7,132.0 364.9,130.6 365.8,129.2 366.5,127.8 366.9,126.4 367.0,125.0 366.9,123.6 366.5,122.2 365.8,120.8 364.9,119.4 363.7,118.0 362.3,116.6 360.7,115.2 358.8,113.8 356.8,112.4 354.6,111.0 352.2,109.6 349.8,108.2 347.2,106.8 344.6,105.4 341.9,104.0 339.2,102.6 336.5,101.2 333.9,99.8 331.3,98.4 328.8,97.0 326.4,95.6 324.1,94.2 322.0,92.8 320.1,91.4 318.4,90.0 316.9,88.6 315.6,87.2 314.6,85.8 313.8,84.4 313.3,83.0 313.0,81.6 313.0,80.2 313.3,78.8 313.9,77.4 314.7,76.0 315.8,74.6 317.1,73.2 318.6,71.8 320.4,70.4 322.4,69.0 324.5,67.6 326.8,66.2 329.2,64.8 331.7,63.4 334.3,62.0 337.0,60.6 339.7,59.2 342.4,57.8 345.0,56.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"339.7\" y1=\"59.2\" x2=\"339.4\" y2=\"59.4\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"345.0,56.4 339.4,62.9 336.5,57.3\" fill=\"#1e293b\"/><line x1=\"339.7\" y1=\"190.8\" x2=\"339.4\" y2=\"190.6\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"345.0,193.6 336.5,192.7 339.4,187.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"340.0\" x2=\"304.4\" y2=\"340.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"310.0,340.0 303.0,342.8 303.0,337.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"430.0\" x2=\"220.0\" y2=\"255.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,250.0 222.8,257.0 217.2,257.0\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"340.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><polyline points=\"196.0,409.3 194.9,408.6 194.0,407.9 193.4,407.2 193.1,406.5 193.0,405.8 193.2,405.1 193.7,404.4 194.4,403.7 195.4,403.0 196.6,402.3 198.1,401.6 199.8,400.9 201.7,400.2 203.7,399.5 206.0,398.8 208.4,398.1 210.8,397.4 213.4,396.7 216.1,396.0 218.8,395.3 221.5,394.6 224.1,393.9 226.8,393.2 229.4,392.5 231.8,391.8 234.2,391.1 236.4,390.4 238.5,389.7 240.4,389.0 242.0,388.3 243.5,387.6 244.7,386.9 245.7,386.2 246.4,385.5 246.8,384.8 247.0,384.1 246.9,383.4 246.5,382.7 245.9,382.0 245.0,381.3 243.9,380.6 242.5,379.9 240.9,379.2 239.1,378.5 237.1,377.8 235.0,377.1 232.6,376.4 230.2,375.7 227.7,375.0 225.0,374.3 222.4,373.6 219.7,372.9 217.0,372.2 214.3,371.5 211.7,370.8 209.2,370.1 206.8,369.4 204.5,368.7 202.4,368.0 200.4,367.3 198.6,366.6 197.1,365.9 195.8,365.2 194.7,364.5 193.9,363.8 193.3,363.1 193.0,362.4 193.0,361.7 193.3,361.0 193.8,360.3 194.6,359.6 195.6,358.9 196.9,358.2 198.4,357.5 200.1,356.8 202.0,356.1 204.1,355.4 206.4,354.7 208.8,354.0 211.3,353.3 213.9,352.6 216.5,351.9 219.2,351.2 221.9,350.5 224.6,349.8 227.2,349.1 229.8,348.4 232.2,347.7 234.6,347.0 236.8,346.3 238.8,345.6 240.7,344.9 242.3,344.2 243.7,343.5 244.9,342.8 245.8,342.1 246.5,341.4 246.9,340.7 247.0,340.0 246.9,339.3 246.5,338.6 245.8,337.9 244.9,337.2 243.7,336.5 242.3,335.8 240.7,335.1 238.8,334.4 236.8,333.7 234.6,333.0 232.2,332.3 229.8,331.6 227.2,330.9 224.6,330.2 221.9,329.5 219.2,328.8 216.5,328.1 213.9,327.4 211.3,326.7 208.8,326.0 206.4,325.3 204.1,324.6 202.0,323.9 200.1,323.2 198.4,322.5 196.9,321.8 195.6,321.1 194.6,320.4 193.8,319.7 193.3,319.0 193.0,318.3 193.0,317.6 193.3,316.9 193.9,316.2 194.7,315.5 195.8,314.8 197.1,314.1 198.6,313.4 200.4,312.7 202.4,312.0 204.5,311.3 206.8,310.6 209.2,309.9 211.7,309.2 214.3,308.5 217.0,307.8 219.7,307.1 222.4,306.4 225.0,305.7 227.7,305.0 230.2,304.3 232.6,303.6 235.0,302.9 237.1,302.2 239.1,301.5 240.9,300.8 242.5,300.1 243.9,299.4 245.0,298.7 245.9,298.0 246.5,297.3 246.9,296.6 247.0,295.9 246.8,295.2 246.4,294.5 245.7,293.8 244.7,293.1 243.5,292.4 242.0,291.7 240.4,291.0 238.5,290.3 236.4,289.6 234.2,288.9 231.8,288.2 229.4,287.5 226.8,286.8 224.1,286.1 221.5,285.4 218.8,284.7 216.1,284.0 213.4,283.3 210.8,282.6 208.4,281.9 206.0,281.2 203.7,280.5 201.7,279.8 199.8,279.1 198.1,278.4 196.6,277.7 195.4,277.0 194.4,276.3 193.7,275.6 193.2,274.9 193.0,274.2 193.1,273.5 193.4,272.8 194.0,272.1 194.9,271.4 196.0,270.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"193.4\" y1=\"272.8\" x2=\"191.0\" y2=\"274.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"196.0,270.7 191.8,278.2 187.8,273.3\" fill=\"#1e293b\"/><line x1=\"193.4\" y1=\"407.2\" x2=\"191.0\" y2=\"405.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"196.0,409.3 187.8,406.7 191.8,401.8\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "\\(xz\\): at \\(z=0\\), \\(x\\) is at its maximum, so \\(x=2\\cos t\\) with \\(z=t\\).",
+              "work": "\\(x=2\\cos z\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A opens downwards, B and D do not give a parabola."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projections",
+              "note": "Eliminate t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{r}(t)=(2\\sin t)\\underset{\\sim}{i}+(4\\cos2t)\\underset{\\sim}{j}+(t)\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{r}(t)=(2\\sin t)\\underset{\\sim}{i}+(4\\sin2t)\\underset{\\sim}{j}+(t)\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{r}(t)=(2\\cos t)\\underset{\\sim}{i}+(4\\cos2t)\\underset{\\sim}{j}+(t)\\underset{\\sim}{k}\\)",
+            "\\(\\underset{\\sim}{r}(t)=(2\\cos t)\\underset{\\sim}{i}+(4\\sin2t)\\underset{\\sim}{j}+(\\sqrt{t})\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "jamesruse2022-ext2-q11e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Let \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) be non-zero vectors and \\(\\underset{\\sim}{F}(t)=e^{2t}\\underset{\\sim}{a}+e^{-2t}\\underset{\\sim}{b}\\). Prove that \\(\\underset{\\sim}{F}''(t)\\) has the same direction as \\(\\underset{\\sim}{F}(t)\\).",
+          "hint": "Differentiate twice.",
+          "steps": [
+            {
+              "explain": "First derivative.",
+              "work": "\\(F'=2e^{2t}a-2e^{-2t}b\\)"
+            },
+            {
+              "explain": "Second derivative.",
+              "work": "\\(F''=4e^{2t}a+4e^{-2t}b=4F\\)"
+            },
+            {
+              "explain": "A positive multiple has the same direction.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "same direction",
+              "note": "F″ = 4F."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "\\(F''(t)=4F(t)\\), a positive multiple.",
+          "manual": true
+        },
+        {
+          "id": "jamesruse2022-ext2-q12a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the cartesian equation of the vector function \\(\\underset{\\sim}{r}(t)=\\begin{bmatrix}\\dfrac12(\\cos t-\\sin t)\\cr \\cos^3t-\\sin^3t\\end{bmatrix}\\).",
+          "hint": "Factorise the difference of cubes and express \\(\\cos t\\sin t\\) using \\(x^2\\).",
+          "steps": [
+            {
+              "explain": "Difference of cubes.",
+              "work": "\\(y=(\\cos t-\\sin t)(1+\\cos t\\sin t)\\)"
+            },
+            {
+              "explain": "Square \\(x\\).",
+              "work": "\\(4x^2=1-2\\cos t\\sin t\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(y=2x\\left(1+\\dfrac{1-4x^2}{2}\\right)=3x-4x^3\\)"
+            },
+            {
+              "explain": "Range of \\(x\\).",
+              "work": "\\(|\\cos t-\\sin t|\\le\\sqrt2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The restriction on \\(x\\) is part of the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cartesian equation",
+              "note": "Eliminate t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=3x-4x^3\\), \\(-\\dfrac{\\sqrt2}{2}\\le x\\le\\dfrac{\\sqrt2}{2}\\)",
+            "\\(y=3x+4x^3\\), \\(-\\dfrac{\\sqrt2}{2}\\le x\\le\\dfrac{\\sqrt2}{2}\\)",
+            "\\(y=8x^3\\), \\(-\\dfrac{\\sqrt2}{2}\\le x\\le\\dfrac{\\sqrt2}{2}\\)",
+            "\\(y=3x-4x^3\\) for all real \\(x\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-ext2-q13e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The stairs of a cylindrical shaped tower spiral upwards from the ground to an observation deck at point \\(B\\), as shown below. The path begins at point \\(A\\) on the ground along the \\(x\\)-axis and finishes at \\(B\\). The time taken in seconds for Hannah to walk along the spiral path starting at \\(A\\) is presented by \\(t\\). It takes Hannah \\(70\\pi\\) seconds to reach point \\(B\\). Her position on this path can be represented by \\(\\underset{\\sim}{r}(t)=\\begin{bmatrix}15\\cos(0.5t)\\cr 15\\sin(0.5t)\\cr 0.3t\\end{bmatrix}\\) metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M108,62 L116,272 A54,16 0 0 0 224,272 L232,62\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"62\" rx=\"62\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"116.0,272.0 116.2,271.9 116.7,271.9 117.5,271.8 118.6,271.6 120.1,271.5 121.9,271.3 124.0,271.1 126.3,270.9 128.9,270.6 131.8,270.2 134.9,269.8 138.3,269.3 141.8,268.7 145.5,268.1 149.3,267.4 153.3,266.6 157.4,265.7 161.6,264.8 165.8,263.7 170.0,262.6 174.2,261.4 178.4,260.1 182.6,258.7 186.7,257.2 190.7,255.7 194.5,254.1 198.2,252.3 201.7,250.6 205.1,248.7 208.2,246.8 211.1,244.8 213.7,242.8 216.0,240.7 218.1,238.6 219.9,236.4 221.4,234.2 222.5,232.0 223.3,229.7 223.8,227.5 224.0,225.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"114.0,220.0 114.2,219.9 114.7,219.9 115.6,219.8 116.8,219.6 118.3,219.5 120.1,219.3 122.3,219.1 124.7,218.9 127.4,218.6 130.4,218.2 133.6,217.8 137.1,217.3 140.8,216.7 144.6,216.1 148.6,215.4 152.7,214.6 156.9,213.7 161.2,212.8 165.6,211.7 170.0,210.6 174.4,209.4 178.8,208.1 183.1,206.7 187.3,205.2 191.4,203.7 195.4,202.1 199.2,200.3 202.9,198.6 206.4,196.7 209.6,194.8 212.6,192.8 215.3,190.8 217.7,188.7 219.9,186.6 221.7,184.4 223.2,182.2 224.4,180.0 225.3,177.7 225.8,175.5 226.0,173.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"112.0,168.0 112.2,167.9 112.8,167.9 113.6,167.8 114.9,167.6 116.5,167.5 118.4,167.3 120.6,167.1 123.1,166.9 125.9,166.6 129.0,166.2 132.4,165.8 135.9,165.3 139.7,164.7 143.7,164.1 147.8,163.4 152.1,162.6 156.5,161.7 160.9,160.8 165.5,159.7 170.0,158.6 174.5,157.4 179.1,156.1 183.5,154.7 187.9,153.2 192.2,151.7 196.3,150.1 200.3,148.3 204.1,146.6 207.6,144.7 211.0,142.8 214.1,140.8 216.9,138.8 219.4,136.7 221.6,134.6 223.5,132.4 225.1,130.2 226.4,128.0 227.2,125.7 227.8,123.5 228.0,121.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110.1,116.0 110.2,115.9 110.8,115.9 111.7,115.8 113.0,115.6 114.6,115.5 116.6,115.3 118.9,115.1 121.5,114.9 124.4,114.6 127.6,114.2 131.1,113.8 134.8,113.3 138.7,112.7 142.8,112.1 147.1,111.4 151.5,110.6 156.0,109.7 160.6,108.8 165.3,107.7 170.0,106.6 174.7,105.4 179.4,104.1 184.0,102.7 188.5,101.2 192.9,99.7 197.2,98.1 201.3,96.3 205.2,94.6 208.9,92.7 212.4,90.8 215.6,88.8 218.5,86.8 221.1,84.7 223.4,82.6 225.4,80.4 227.0,78.2 228.3,76.0 229.2,73.7 229.8,71.5 229.9,69.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"62.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"287.0\" x2=\"95.5\" y2=\"315.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,319.0 95.1,312.1 98.5,317.5\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"327.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"210.0\" y1=\"285.0\" x2=\"276.1\" y2=\"312.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"282.0,315.0 273.4,314.9 275.8,309.0\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"142.0\" cy=\"287.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"146.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"220.0\" cy=\"66.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"224.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q13ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Determine the height of the observation deck above the ground correct to 2 decimal places.",
+              "hint": "Height is the \\(z\\) component.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t=70\\pi\\).",
+                  "work": "\\(z=0.3\\times70\\pi=21\\pi\\approx65.97\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M108,62 L116,272 A54,16 0 0 0 224,272 L232,62\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"62\" rx=\"62\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"116.0,272.0 116.2,271.9 116.7,271.9 117.5,271.8 118.6,271.6 120.1,271.5 121.9,271.3 124.0,271.1 126.3,270.9 128.9,270.6 131.8,270.2 134.9,269.8 138.3,269.3 141.8,268.7 145.5,268.1 149.3,267.4 153.3,266.6 157.4,265.7 161.6,264.8 165.8,263.7 170.0,262.6 174.2,261.4 178.4,260.1 182.6,258.7 186.7,257.2 190.7,255.7 194.5,254.1 198.2,252.3 201.7,250.6 205.1,248.7 208.2,246.8 211.1,244.8 213.7,242.8 216.0,240.7 218.1,238.6 219.9,236.4 221.4,234.2 222.5,232.0 223.3,229.7 223.8,227.5 224.0,225.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"114.0,220.0 114.2,219.9 114.7,219.9 115.6,219.8 116.8,219.6 118.3,219.5 120.1,219.3 122.3,219.1 124.7,218.9 127.4,218.6 130.4,218.2 133.6,217.8 137.1,217.3 140.8,216.7 144.6,216.1 148.6,215.4 152.7,214.6 156.9,213.7 161.2,212.8 165.6,211.7 170.0,210.6 174.4,209.4 178.8,208.1 183.1,206.7 187.3,205.2 191.4,203.7 195.4,202.1 199.2,200.3 202.9,198.6 206.4,196.7 209.6,194.8 212.6,192.8 215.3,190.8 217.7,188.7 219.9,186.6 221.7,184.4 223.2,182.2 224.4,180.0 225.3,177.7 225.8,175.5 226.0,173.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"112.0,168.0 112.2,167.9 112.8,167.9 113.6,167.8 114.9,167.6 116.5,167.5 118.4,167.3 120.6,167.1 123.1,166.9 125.9,166.6 129.0,166.2 132.4,165.8 135.9,165.3 139.7,164.7 143.7,164.1 147.8,163.4 152.1,162.6 156.5,161.7 160.9,160.8 165.5,159.7 170.0,158.6 174.5,157.4 179.1,156.1 183.5,154.7 187.9,153.2 192.2,151.7 196.3,150.1 200.3,148.3 204.1,146.6 207.6,144.7 211.0,142.8 214.1,140.8 216.9,138.8 219.4,136.7 221.6,134.6 223.5,132.4 225.1,130.2 226.4,128.0 227.2,125.7 227.8,123.5 228.0,121.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110.1,116.0 110.2,115.9 110.8,115.9 111.7,115.8 113.0,115.6 114.6,115.5 116.6,115.3 118.9,115.1 121.5,114.9 124.4,114.6 127.6,114.2 131.1,113.8 134.8,113.3 138.7,112.7 142.8,112.1 147.1,111.4 151.5,110.6 156.0,109.7 160.6,108.8 165.3,107.7 170.0,106.6 174.7,105.4 179.4,104.1 184.0,102.7 188.5,101.2 192.9,99.7 197.2,98.1 201.3,96.3 205.2,94.6 208.9,92.7 212.4,90.8 215.6,88.8 218.5,86.8 221.1,84.7 223.4,82.6 225.4,80.4 227.0,78.2 228.3,76.0 229.2,73.7 229.8,71.5 229.9,69.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"62.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"287.0\" x2=\"95.5\" y2=\"315.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,319.0 95.1,312.1 98.5,317.5\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"327.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"210.0\" y1=\"285.0\" x2=\"276.1\" y2=\"312.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"282.0,315.0 273.4,314.9 275.8,309.0\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"142.0\" cy=\"287.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"146.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"220.0\" cy=\"66.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"224.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(219.91\\) is \\(t\\), not the height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "height",
+                  "note": "z component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "13ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(65.97\\) m",
+                "\\(21.00\\) m",
+                "\\(32.99\\) m",
+                "\\(219.91\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-ext2-q13eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Hannah walks one loop around the tower and ends up directly above point \\(A\\). At what time and height does this occur?",
+              "hint": "One loop means \\(0.5t=2\\pi\\).",
+              "steps": [
+                {
+                  "explain": "One revolution.",
+                  "work": "\\(0.5t=2\\pi,\\ t=4\\pi\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(0.3\\times4\\pi=1.2\\pi\\approx3.77\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M108,62 L116,272 A54,16 0 0 0 224,272 L232,62\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"62\" rx=\"62\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polyline points=\"116.0,272.0 116.2,271.9 116.7,271.9 117.5,271.8 118.6,271.6 120.1,271.5 121.9,271.3 124.0,271.1 126.3,270.9 128.9,270.6 131.8,270.2 134.9,269.8 138.3,269.3 141.8,268.7 145.5,268.1 149.3,267.4 153.3,266.6 157.4,265.7 161.6,264.8 165.8,263.7 170.0,262.6 174.2,261.4 178.4,260.1 182.6,258.7 186.7,257.2 190.7,255.7 194.5,254.1 198.2,252.3 201.7,250.6 205.1,248.7 208.2,246.8 211.1,244.8 213.7,242.8 216.0,240.7 218.1,238.6 219.9,236.4 221.4,234.2 222.5,232.0 223.3,229.7 223.8,227.5 224.0,225.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"114.0,220.0 114.2,219.9 114.7,219.9 115.6,219.8 116.8,219.6 118.3,219.5 120.1,219.3 122.3,219.1 124.7,218.9 127.4,218.6 130.4,218.2 133.6,217.8 137.1,217.3 140.8,216.7 144.6,216.1 148.6,215.4 152.7,214.6 156.9,213.7 161.2,212.8 165.6,211.7 170.0,210.6 174.4,209.4 178.8,208.1 183.1,206.7 187.3,205.2 191.4,203.7 195.4,202.1 199.2,200.3 202.9,198.6 206.4,196.7 209.6,194.8 212.6,192.8 215.3,190.8 217.7,188.7 219.9,186.6 221.7,184.4 223.2,182.2 224.4,180.0 225.3,177.7 225.8,175.5 226.0,173.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"112.0,168.0 112.2,167.9 112.8,167.9 113.6,167.8 114.9,167.6 116.5,167.5 118.4,167.3 120.6,167.1 123.1,166.9 125.9,166.6 129.0,166.2 132.4,165.8 135.9,165.3 139.7,164.7 143.7,164.1 147.8,163.4 152.1,162.6 156.5,161.7 160.9,160.8 165.5,159.7 170.0,158.6 174.5,157.4 179.1,156.1 183.5,154.7 187.9,153.2 192.2,151.7 196.3,150.1 200.3,148.3 204.1,146.6 207.6,144.7 211.0,142.8 214.1,140.8 216.9,138.8 219.4,136.7 221.6,134.6 223.5,132.4 225.1,130.2 226.4,128.0 227.2,125.7 227.8,123.5 228.0,121.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110.1,116.0 110.2,115.9 110.8,115.9 111.7,115.8 113.0,115.6 114.6,115.5 116.6,115.3 118.9,115.1 121.5,114.9 124.4,114.6 127.6,114.2 131.1,113.8 134.8,113.3 138.7,112.7 142.8,112.1 147.1,111.4 151.5,110.6 156.0,109.7 160.6,108.8 165.3,107.7 170.0,106.6 174.7,105.4 179.4,104.1 184.0,102.7 188.5,101.2 192.9,99.7 197.2,98.1 201.3,96.3 205.2,94.6 208.9,92.7 212.4,90.8 215.6,88.8 218.5,86.8 221.1,84.7 223.4,82.6 225.4,80.4 227.0,78.2 228.3,76.0 229.2,73.7 229.8,71.5 229.9,69.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"62.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"287.0\" x2=\"95.5\" y2=\"315.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,319.0 95.1,312.1 98.5,317.5\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"327.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"210.0\" y1=\"285.0\" x2=\"276.1\" y2=\"312.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"282.0,315.0 273.4,314.9 275.8,309.0\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"320.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"142.0\" cy=\"287.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"146.0\" y=\"304.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"220.0\" cy=\"66.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"224.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The angle is \\(0.5t\\), not \\(t\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "one loop",
+                  "note": "Angle \\(2\\pi\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "13eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=4\\pi\\) s, height \\(1.2\\pi\\) m",
+                "\\(t=2\\pi\\) s, height \\(0.6\\pi\\) m",
+                "\\(t=\\pi\\) s, height \\(0.3\\pi\\) m",
+                "\\(t=4\\pi\\) s, height \\(4\\pi\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-ext2-q13eiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find Hannah’s speed at this point.",
+              "hint": "Differentiate and take the magnitude.",
+              "steps": [
+                {
+                  "explain": "Velocity.",
+                  "work": "\\((-7.5\\sin0.5t,\\ 7.5\\cos0.5t,\\ 0.3)\\)"
+                },
+                {
+                  "explain": "Speed.",
+                  "work": "\\(\\sqrt{56.25+0.09}\\approx7.51\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Include the vertical 0.3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "speed",
+                  "note": "Magnitude of velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "13eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{56.34}\\approx7.51\\) \\(\\mathrm{m\\,s^{-1}}\\)",
+                "\\(7.50\\) \\(\\mathrm{m\\,s^{-1}}\\)",
+                "\\(15.00\\) \\(\\mathrm{m\\,s^{-1}}\\)",
+                "\\(7.80\\) \\(\\mathrm{m\\,s^{-1}}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(\\mathcal{S}_1\\) be a sphere with equation \\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}0\\cr -1\\cr 6\\end{bmatrix}\\right|=15\\).",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q15ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that the point \\(P(4.2,-1,0.4)\\) lies inside the sphere \\(\\mathcal{S}_1\\).",
+              "hint": "Compare the distance from the centre with 15.",
+              "steps": [
+                {
+                  "explain": "Difference.",
+                  "work": "\\((4.2,0,-5.6)\\)"
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{17.64+31.36}=7<15\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inside",
+                  "note": "Distance < radius."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "Distance from the centre is \\(7<15\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the equation of the line \\(\\ell\\) passing through the centre of the sphere \\(\\mathcal{S}_1\\) and the point \\(P\\). Express the direction vector of your line as a unit vector.",
+              "hint": "Divide the direction by its length 7.",
+              "steps": [
+                {
+                  "explain": "Direction.",
+                  "work": "\\(\\dfrac17(4.2,0,-5.6)=(0.6,0,-0.8)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The second option is not a unit vector."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "unit vector",
+                  "note": "Divide by 7."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}0\\cr -1\\cr 6\\end{bmatrix}+\\lambda\\begin{bmatrix}0.6\\cr 0\\cr -0.8\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}0\\cr -1\\cr 6\\end{bmatrix}+\\lambda\\begin{bmatrix}4.2\\cr 0\\cr -5.6\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}0.6\\cr 0\\cr -0.8\\end{bmatrix}+\\lambda\\begin{bmatrix}0\\cr -1\\cr 6\\end{bmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{bmatrix}0\\cr -1\\cr 6\\end{bmatrix}+\\lambda\\begin{bmatrix}0.8\\cr 0\\cr -0.6\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-ext2-q15aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Another sphere \\(\\mathcal{S}_2\\) has radius 10 and centre at the point \\(P\\). The intersection between \\(\\mathcal{S}_1\\) and \\(\\mathcal{S}_2\\) is a circle \\(C\\). You are given that the line \\(\\ell\\) is perpendicular to the plane which the circle \\(C\\) lies in. The radius of sphere \\(\\mathcal{S}_2\\) remains fixed at 10 but its centre is now free to move along the line \\(\\ell\\). Find all possible vector equations of sphere \\(\\mathcal{S}_2\\) such that it is internally tangent to \\(\\mathcal{S}_1\\).",
+              "hint": "Internal tangency: distance between centres is \\(15-10\\).",
+              "steps": [
+                {
+                  "explain": "Distance between centres.",
+                  "work": "\\(15-10=5\\)"
+                },
+                {
+                  "explain": "Move 5 units each way.",
+                  "work": "\\((0,-1,6)\\pm5(0.6,0,-0.8)\\)"
+                },
+                {
+                  "explain": "Centres.",
+                  "work": "\\((3,-1,2),\\ (-3,-1,10)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Distance 25 would be external tangency."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "internally tangent",
+                  "note": "Centres 5 apart."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}3\\cr -1\\cr 2\\end{bmatrix}\\right|=10\\) or \\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}-3\\cr -1\\cr 10\\end{bmatrix}\\right|=10\\)",
+                "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}3\\cr -1\\cr 2\\end{bmatrix}\\right|=10\\) only",
+                "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}15\\cr -1\\cr -14\\end{bmatrix}\\right|=10\\) or \\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}-15\\cr -1\\cr 26\\end{bmatrix}\\right|=10\\)",
+                "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}3\\cr -1\\cr 2\\end{bmatrix}\\right|=5\\) or \\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}-3\\cr -1\\cr 10\\end{bmatrix}\\right|=5\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18463,6 +19013,108 @@
             "\\(\\lambda=6\\): \\((6,1,2),(5,2,-4)\\); \\(\\lambda=-1\\): \\((-1,1,2),(-2,2,-4)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Projections of vectors.",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that, for non-zero vectors \\(\\mathbf{u}\\) and \\(\\mathbf{v}\\), and real scalars \\(\\alpha\\) and \\(\\beta\\), \\(\\mathrm{proj}_{\\beta\\mathbf{v}}(\\alpha\\mathbf{u})=\\alpha\\,\\mathrm{proj}_{\\mathbf{v}}(\\mathbf{u})\\).",
+              "hint": "Write the projection formula.",
+              "steps": [
+                {
+                  "explain": "Formula, \\(\\beta\\ne0\\).",
+                  "work": "\\(\\dfrac{\\alpha\\mathbf{u}\\cdot\\beta\\mathbf{v}}{|\\beta\\mathbf{v}|^2}\\beta\\mathbf{v}\\)"
+                },
+                {
+                  "explain": "Cancel \\(\\beta^2\\).",
+                  "work": "\\(\\alpha\\dfrac{\\mathbf{u}\\cdot\\mathbf{v}}{|\\mathbf{v}|^2}\\mathbf{v}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "β cancels."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "The \\(\\beta^2\\) cancels (with \\(\\beta\\ne0\\)).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Consider the sequences of vectors \\(\\{\\mathbf{a_n}\\}\\) and \\(\\{\\mathbf{b_n}\\}\\) defined by \\(\\mathbf{a_n}=\\dfrac{1}{5^n}\\begin{bmatrix}(-1)^{n+1}\\times2\\cr 3\\cr (-1)^n\\end{bmatrix}\\) and \\(\\mathbf{b_n}=\\dfrac{1}{2^n}\\begin{bmatrix}1\\cr -8\\cr 7\\end{bmatrix}\\) for all integers \\(n\\ge0\\). A sequence of projection vectors \\(\\{\\mathbf{c_n}\\}\\) is defined by \\(\\mathbf{c_n}=\\mathrm{proj}_{\\mathbf{a_n}}(\\mathbf{b_n})\\) for all integers \\(n\\ge0\\). Find \\(\\displaystyle\\sum_{n=0}^{\\infty}\\mathbf{c_n}\\).",
+              "hint": "Use (i) to remove \\(5^{-n}\\), then treat even and odd \\(n\\) separately.",
+              "steps": [
+                {
+                  "explain": "By (i).",
+                  "work": "\\(c_n=2^{-n}\\,\\mathrm{proj}_{u_n}b\\)"
+                },
+                {
+                  "explain": "Even \\(n\\): \\(u=(-2,3,1)\\), dot \\(-19\\). Odd \\(n\\): \\(u=(2,3,-1)\\), dot \\(-29\\); \\(|u|^2=14\\).",
+                  "work": "\\(c_n=\\dfrac{u_n\\cdot b}{14}2^{-n}u_n\\)"
+                },
+                {
+                  "explain": "Geometric sums.",
+                  "work": "\\(\\sum_{\\text{even}}2^{-n}=\\dfrac43,\\ \\sum_{\\text{odd}}2^{-n}=\\dfrac23\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{1}{42}\\left[-76(-2,3,1)-58(2,3,-1)\\right]=\\dfrac17(6,-67,-3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The sign of \\(u_n\\) alternates, so one series is not enough."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Even and odd."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac17\\begin{bmatrix}6\\cr -67\\cr -3\\end{bmatrix}\\)",
+                "\\(\\dfrac17\\begin{bmatrix}6\\cr 67\\cr -3\\end{bmatrix}\\)",
+                "\\(\\dfrac{1}{14}\\begin{bmatrix}6\\cr -67\\cr -3\\end{bmatrix}\\)",
+                "\\(\\dfrac17\\begin{bmatrix}-6\\cr 67\\cr 3\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -4416,6 +4416,209 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(w\\) be the fifth root of unity with smallest positive argument.",
+          "parts": [
+            {
+              "id": "jamesruse2022-ext2-q16ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(1+w+w^2+w^3+w^4=0\\).",
+              "hint": "Factorise.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(w^5-1=(w-1)(1+w+w^2+w^3+w^4)=0\\)"
+                },
+                {
+                  "explain": "\\(w\\ne1\\).",
+                  "work": "\\(1+w+w^2+w^3+w^4=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(w^5-1=(w-1)(1+\\cdots+w^4)\\) and \\(w\\ne1\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q16aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence, or otherwise, show that \\(1+2w+3w^2+4w^3+5w^4=\\dfrac{5}{w-1}\\).",
+              "hint": "Multiply by \\(w-1\\) and collect.",
+              "steps": [
+                {
+                  "explain": "Multiply.",
+                  "work": "\\((w-1)S=5w^5-(1+w+w^2+w^3+w^4)\\)"
+                },
+                {
+                  "explain": "Use (i) and \\(w^5=1\\).",
+                  "work": "\\((w-1)S=5\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(S=\\dfrac{5}{w-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Telescoping."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "Multiply the left side by \\(w-1\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q16aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) By expressing \\(z^5-1\\) as a product of its factors, deduce that \\((1-w)(1-w^2)(1-w^3)(1-w^4)=5\\).",
+              "hint": "The roots are \\(1,w,\\ldots,w^4\\).",
+              "steps": [
+                {
+                  "explain": "Factors.",
+                  "work": "\\(z^5-1=(z-1)(z-w)(z-w^2)(z-w^3)(z-w^4)\\)"
+                },
+                {
+                  "explain": "Divide by \\(z-1\\).",
+                  "work": "\\(z^4+z^3+z^2+z+1=(z-w)\\cdots(z-w^4)\\)"
+                },
+                {
+                  "explain": "Put \\(z=1\\).",
+                  "work": "\\(5=(1-w)(1-w^2)(1-w^3)(1-w^4)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Set \\(z=1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "Cancel \\(z-1\\) and set \\(z=1\\).",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q16aiv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iv) If \\(k\\) is a positive integer, show that \\(1+w^k+w^{2k}+w^{3k}+w^{4k}\\) equals 5 if \\(k\\) is divisible by 5, and 0 otherwise.",
+              "hint": "Split into two cases.",
+              "steps": [
+                {
+                  "explain": "\\(5\\mid k\\): \\(w^k=1\\).",
+                  "work": "\\(\\text{sum}=5\\)"
+                },
+                {
+                  "explain": "Otherwise \\(w^k\\ne1\\).",
+                  "work": "\\(\\text{sum}=\\dfrac{w^{5k}-1}{w^k-1}=0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "divisible by 5",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16aiv",
+                "origin": "teacher"
+              },
+              "answer": "If \\(w^k=1\\) each term is 1; otherwise sum the geometric series.",
+              "manual": true
+            },
+            {
+              "id": "jamesruse2022-ext2-q16av",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(v) Let \\(\\ell\\) be the largest integer such that \\(5\\ell\\le n\\). Use the binomial theorem to show that for \\(n\\in\\mathbb{Z}^+\\) \\(\\dfrac15\\left[2^n+(1+w)^n+(1+w^2)^n+(1+w^3)^n+(1+w^4)^n\\right]=\\dbinom n0+\\dbinom n5+\\dbinom n{10}+\\cdots+\\dbinom n{5\\ell}\\).",
+              "hint": "\\(2^n\\) is \\((1+1)^n\\).",
+              "steps": [
+                {
+                  "explain": "Expand each term.",
+                  "work": "\\((1+w^j)^n=\\sum_{k=0}^{n}\\dbinom nk w^{jk}\\)"
+                },
+                {
+                  "explain": "Add for \\(j=0\\) to 4.",
+                  "work": "\\(\\sum_{k=0}^{n}\\dbinom nk(1+w^k+w^{2k}+w^{3k}+w^{4k})\\)"
+                },
+                {
+                  "explain": "By (iv) only multiples of 5 survive, each with 5.",
+                  "work": "\\(5\\left[\\dbinom n0+\\dbinom n5+\\cdots+\\dbinom n{5\\ell}\\right]\\)"
+                },
+                {
+                  "explain": "Divide by 5.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "binomial theorem",
+                  "note": "Filter by (iv)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "James Ruse",
+                "grade": "12",
+                "number": "16av",
+                "origin": "teacher"
+              },
+              "answer": "Add the five expansions and use (iv).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "James Ruse",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
