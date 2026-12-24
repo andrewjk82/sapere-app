@@ -10480,6 +10480,49 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the derivative of \\(e^{x\\sin3x}\\)?",
+          "hint": "Chain rule, with the product rule for the power.",
+          "steps": [
+            {
+              "explain": "Derivative of the power.",
+              "work": "\\(\\sin3x+3x\\cos3x\\)"
+            },
+            {
+              "explain": "Multiply by the same exponential.",
+              "work": "\\(e^{x\\sin3x}(\\sin3x+3x\\cos3x)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They skip the chain or product rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain then product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{3x\\cos3x}\\)",
+            "\\(e^{x\\sin3x}(\\sin3x+3x\\cos3x)\\)",
+            "\\(e^{x\\sin3x}\\)",
+            "\\(e^{x\\sin3x}(\\sin3x-3x\\cos3x)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15303,6 +15346,57 @@
             "The function has an asymptote at \\(y=-1\\)."
           ],
           "answer": 1
+        },
+        {
+          "id": "trinity2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the tangent to the curve \\(y=e^{2x}\\) at the point \\((1,e^2)\\).",
+          "hint": "The gradient is \\(y'\\) at \\(x=1\\).",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=2e^{2x}\\)"
+            },
+            {
+              "explain": "Gradient at 1.",
+              "work": "\\(2e^2\\)"
+            },
+            {
+              "explain": "Point-gradient form.",
+              "work": "\\(y-e^2=2e^2(x-1)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=2e^2x-e^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not pass through the point with that gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Use a numeric gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2e^2x-e^2\\)",
+            "\\(y=2e^2x-e\\)",
+            "\\(y=e^2x\\)",
+            "\\(y=2e^{2x}x-e^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

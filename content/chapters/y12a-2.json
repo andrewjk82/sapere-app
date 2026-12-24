@@ -17275,6 +17275,112 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the curve \\(y=3x^3-9x\\).",
+          "parts": [
+            {
+              "id": "trinity2022-adv-q18a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(a) For the curve \\(y=3x^3-9x\\) find the coordinates of the two stationary points and determine their nature.",
+              "hint": "Solve \\(y'=0\\), then use \\(y''\\).",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(y'=9x^2-9=0\\Rightarrow x=\\pm1\\)"
+                },
+                {
+                  "explain": "Values.",
+                  "work": "\\((-1,6),\\ (1,-6)\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(y''=18x\\)"
+                },
+                {
+                  "explain": "Nature.",
+                  "work": "\\(y''(-1)<0\\ \\text{max},\\ y''(1)>0\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They swap the nature or miscalculate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Sign of second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Maximum \\((-1,6)\\), minimum \\((1,-6)\\)",
+                "Minimum \\((-1,6)\\), maximum \\((1,-6)\\)",
+                "Maximum \\((1,6)\\), minimum \\((-1,-6)\\)",
+                "Maximum \\((-1,12)\\), minimum \\((1,-12)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2022-adv-q18b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Show that the inflection point is the midpoint of the stationary points.",
+              "hint": "Find both points and compare.",
+              "steps": [
+                {
+                  "explain": "Inflection.",
+                  "work": "\\(18x=0\\Rightarrow(0,0)\\)"
+                },
+                {
+                  "explain": "Concavity changes.",
+                  "work": "\\(y''(-0.5)<0<y''(0.5)\\)"
+                },
+                {
+                  "explain": "Midpoint.",
+                  "work": "\\(\\left(\\dfrac{-1+1}{2},\\dfrac{6-6}{2}\\right)=(0,0)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "midpoint",
+                  "note": "Average the coordinates."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "answer": "\\(y''=18x=0\\) gives \\((0,0)\\), with a change of concavity. Midpoint of \\((-1,6)\\) and \\((1,-6)\\) is \\((0,0)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20820,6 +20926,55 @@
             "\\(f''(x)<0\\) and \\(f'(x)<0\\)",
             "\\(f''(x)>0\\) and \\(f'(x)>0\\)",
             "\\(f''(x)>0\\) and \\(f'(x)<0\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "trinity2022-adv-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=f(x)\\) is shown below. At the point where \\(x=A\\) and \\(x=C\\) there is a stationary point. When \\(x=B\\) there is a point of inflection. Which of the domains listed below is \\(f'(x)>0\\) and \\(f''(x)>0\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"108.0\" x2=\"408.6\" y2=\"108.0\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"415.0,108.0 407.0,111.2 407.0,104.8\" fill=\"#64748b\"/><line x1=\"205.0\" y1=\"200.0\" x2=\"205.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"205.0,12.0 208.2,20.0 201.8,20.0\" fill=\"#1e293b\"/><polyline points=\"48.0,200.0 50.5,185.7 52.9,172.2 55.4,159.7 57.9,148.0 60.3,137.1 62.8,127.0 65.3,117.7 67.7,109.1 70.2,101.3 72.7,94.0 75.1,87.5 77.6,81.5 80.1,76.1 82.5,71.3 85.0,67.0 87.5,63.2 89.9,59.8 92.4,56.9 94.9,54.4 97.3,52.3 99.8,50.5 102.3,49.0 104.7,47.8 107.2,46.9 109.7,46.2 112.1,45.7 114.6,45.3 117.1,45.1 119.5,45.0 122.0,45.0 122.0,45.0 124.1,45.1 126.2,45.2 128.3,45.6 130.4,46.0 132.5,46.5 134.6,47.1 136.7,47.9 138.8,48.7 140.9,49.7 143.0,50.7 145.1,51.8 147.2,53.0 149.3,54.3 151.4,55.7 153.5,57.1 155.6,58.6 157.7,60.2 159.8,61.8 161.9,63.5 164.0,65.3 166.1,67.1 168.2,68.9 170.3,70.8 172.4,72.8 174.5,74.7 176.6,76.7 178.7,78.8 180.8,80.8 182.9,82.9 185.0,85.0 185.0,85.0 186.8,86.9 188.7,88.8 190.5,90.7 192.3,92.7 194.2,94.7 196.0,96.7 197.8,98.7 199.7,100.8 201.5,102.8 203.3,104.8 205.2,106.8 207.0,108.8 208.8,110.7 210.7,112.6 212.5,114.4 214.3,116.1 216.2,117.8 218.0,119.4 219.8,121.0 221.7,122.4 223.5,123.7 225.3,125.0 227.2,126.1 229.0,127.1 230.8,127.9 232.7,128.7 234.5,129.2 236.3,129.7 238.2,129.9 240.0,130.0 240.0,130.0 242.9,129.9 245.9,129.5 248.8,129.0 251.7,128.2 254.7,127.1 257.6,125.9 260.5,124.4 263.5,122.6 266.4,120.7 269.3,118.4 272.3,116.0 275.2,113.2 278.1,110.3 281.1,107.1 284.0,103.6 286.9,99.9 289.9,95.9 292.8,91.7 295.7,87.2 298.7,82.4 301.6,77.4 304.5,72.1 307.5,66.6 310.4,60.7 313.3,54.6 316.3,48.3 319.2,41.6 322.1,34.7 325.1,27.5 328.0,20.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"55.4\" y1=\"159.7\" x2=\"49.3\" y2=\"192.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.0,200.0 46.1,190.5 53.2,191.8\" fill=\"#1e293b\"/><line x1=\"319.2\" y1=\"41.6\" x2=\"325.3\" y2=\"26.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,20.0 327.9,29.7 321.3,27.0\" fill=\"#1e293b\"/><circle cx=\"122.0\" cy=\"45.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"185.0\" cy=\"85.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"240.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"122.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"183.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"240.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"369.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text><text x=\"426.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"205.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Look for where the curve rises and is concave up.",
+          "steps": [
+            {
+              "explain": "Concave up is to the right of B.",
+              "work": "\\(x>B\\)"
+            },
+            {
+              "explain": "Rising and concave up (red).",
+              "work": "\\(x>C\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"108.0\" x2=\"408.6\" y2=\"108.0\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"415.0,108.0 407.0,111.2 407.0,104.8\" fill=\"#64748b\"/><line x1=\"205.0\" y1=\"200.0\" x2=\"205.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"205.0,12.0 208.2,20.0 201.8,20.0\" fill=\"#1e293b\"/><polyline points=\"48.0,200.0 50.5,185.7 52.9,172.2 55.4,159.7 57.9,148.0 60.3,137.1 62.8,127.0 65.3,117.7 67.7,109.1 70.2,101.3 72.7,94.0 75.1,87.5 77.6,81.5 80.1,76.1 82.5,71.3 85.0,67.0 87.5,63.2 89.9,59.8 92.4,56.9 94.9,54.4 97.3,52.3 99.8,50.5 102.3,49.0 104.7,47.8 107.2,46.9 109.7,46.2 112.1,45.7 114.6,45.3 117.1,45.1 119.5,45.0 122.0,45.0 122.0,45.0 124.1,45.1 126.2,45.2 128.3,45.6 130.4,46.0 132.5,46.5 134.6,47.1 136.7,47.9 138.8,48.7 140.9,49.7 143.0,50.7 145.1,51.8 147.2,53.0 149.3,54.3 151.4,55.7 153.5,57.1 155.6,58.6 157.7,60.2 159.8,61.8 161.9,63.5 164.0,65.3 166.1,67.1 168.2,68.9 170.3,70.8 172.4,72.8 174.5,74.7 176.6,76.7 178.7,78.8 180.8,80.8 182.9,82.9 185.0,85.0 185.0,85.0 186.8,86.9 188.7,88.8 190.5,90.7 192.3,92.7 194.2,94.7 196.0,96.7 197.8,98.7 199.7,100.8 201.5,102.8 203.3,104.8 205.2,106.8 207.0,108.8 208.8,110.7 210.7,112.6 212.5,114.4 214.3,116.1 216.2,117.8 218.0,119.4 219.8,121.0 221.7,122.4 223.5,123.7 225.3,125.0 227.2,126.1 229.0,127.1 230.8,127.9 232.7,128.7 234.5,129.2 236.3,129.7 238.2,129.9 240.0,130.0 240.0,130.0 242.9,129.9 245.9,129.5 248.8,129.0 251.7,128.2 254.7,127.1 257.6,125.9 260.5,124.4 263.5,122.6 266.4,120.7 269.3,118.4 272.3,116.0 275.2,113.2 278.1,110.3 281.1,107.1 284.0,103.6 286.9,99.9 289.9,95.9 292.8,91.7 295.7,87.2 298.7,82.4 301.6,77.4 304.5,72.1 307.5,66.6 310.4,60.7 313.3,54.6 316.3,48.3 319.2,41.6 322.1,34.7 325.1,27.5 328.0,20.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"55.4\" y1=\"159.7\" x2=\"49.3\" y2=\"192.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.0,200.0 46.1,190.5 53.2,191.8\" fill=\"#1e293b\"/><line x1=\"319.2\" y1=\"41.6\" x2=\"325.3\" y2=\"26.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,20.0 327.9,29.7 321.3,27.0\" fill=\"#1e293b\"/><polyline points=\"240.0,130.0 240.0,130.0 242.9,129.9 245.9,129.5 248.8,129.0 251.7,128.2 254.7,127.1 257.6,125.9 260.5,124.4 263.5,122.6 266.4,120.7 269.3,118.4 272.3,116.0 275.2,113.2 278.1,110.3 281.1,107.1 284.0,103.6 286.9,99.9 289.9,95.9 292.8,91.7 295.7,87.2 298.7,82.4 301.6,77.4 304.5,72.1 307.5,66.6 310.4,60.7 313.3,54.6 316.3,48.3 319.2,41.6 322.1,34.7 325.1,27.5 328.0,20.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"122.0\" cy=\"45.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"185.0\" cy=\"85.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"240.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"122.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"183.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"240.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"369.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = f(x)</text><text x=\"426.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"205.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "On the other parts one of the two signs is negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "point of inflection",
+              "note": "Concavity changes there."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\infty,A)\\)",
+            "\\((A,B)\\)",
+            "\\((B,\\infty)\\)",
+            "\\((C,\\infty)\\)"
           ],
           "answer": 3
         }
@@ -41169,6 +41324,118 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "38",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A cylinder of radius \\(r\\) cm and height \\(h\\) cm is inscribed in a cone with base radius 12 cm and height 40 cm as shown in the above diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 262\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"150.0\" y1=\"20.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"230.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"200\" rx=\"80\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><ellipse cx=\"150\" cy=\"107\" rx=\"38\" ry=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><ellipse cx=\"150\" cy=\"196\" rx=\"38\" ry=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><line x1=\"112.0\" y1=\"107.0\" x2=\"112.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"188.0\" y1=\"107.0\" x2=\"188.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"150.0\" y1=\"196.0\" x2=\"182.4\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"188.0,196.0 181.0,198.8 181.0,193.2\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cm</text><line x1=\"55.0\" y1=\"155.0\" x2=\"55.0\" y2=\"112.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,107.0 57.8,114.0 52.2,114.0\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"155.0\" x2=\"55.0\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,200.0 52.2,193.0 57.8,193.0\" fill=\"#1e293b\"/><text x=\"34.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h cm</text><line x1=\"255.0\" y1=\"110.0\" x2=\"255.0\" y2=\"25.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"255.0,20.0 257.8,27.0 252.2,27.0\" fill=\"#1e293b\"/><line x1=\"255.0\" y1=\"110.0\" x2=\"255.0\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"255.0,200.0 252.2,193.0 257.8,193.0\" fill=\"#1e293b\"/><text x=\"283.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 cm</text><line x1=\"150.0\" y1=\"235.0\" x2=\"224.4\" y2=\"235.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"230.0,235.0 223.0,237.8 223.0,232.2\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"50.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"50.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "trinity2022-adv-q32a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that \\(h=40-\\dfrac{10r}{3}\\).",
+              "hint": "Use similar triangles.",
+              "steps": [
+                {
+                  "explain": "Small triangle (blue) is similar to the large one (yellow).",
+                  "work": "\\(\\dfrac{40-h}{40}=\\dfrac{r}{12}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 262\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"150.0,20.0 150.0,200.0 230.0,200.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"150.0,20.0 150.0,107.0 188.0,107.0\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"230.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"200\" rx=\"80\" ry=\"20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><ellipse cx=\"150\" cy=\"107\" rx=\"38\" ry=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><ellipse cx=\"150\" cy=\"196\" rx=\"38\" ry=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><line x1=\"112.0\" y1=\"107.0\" x2=\"112.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"188.0\" y1=\"107.0\" x2=\"188.0\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"150.0\" y1=\"196.0\" x2=\"182.4\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"188.0,196.0 181.0,198.8 181.0,193.2\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cm</text><line x1=\"55.0\" y1=\"155.0\" x2=\"55.0\" y2=\"112.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,107.0 57.8,114.0 52.2,114.0\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"155.0\" x2=\"55.0\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,200.0 52.2,193.0 57.8,193.0\" fill=\"#1e293b\"/><text x=\"34.0\" y=\"158.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h cm</text><line x1=\"255.0\" y1=\"110.0\" x2=\"255.0\" y2=\"25.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"255.0,20.0 257.8,27.0 252.2,27.0\" fill=\"#1e293b\"/><line x1=\"255.0\" y1=\"110.0\" x2=\"255.0\" y2=\"194.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"255.0,200.0 252.2,193.0 257.8,193.0\" fill=\"#1e293b\"/><text x=\"283.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 cm</text><line x1=\"150.0\" y1=\"235.0\" x2=\"224.4\" y2=\"235.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"230.0,235.0 223.0,237.8 223.0,232.2\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"252.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12 cm</text><text x=\"50.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"50.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><line x1=\"150.0\" y1=\"20.0\" x2=\"150.0\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(h=40-\\dfrac{10r}{3}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Similar triangles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "answer": "Similar triangles: \\(\\dfrac{40-h}{40}=\\dfrac{r}{12}\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-adv-q32b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Hence determine the values of \\(r\\) and \\(h\\) for the cylinder to have maximum volume.",
+              "hint": "Write \\(V\\) in terms of \\(r\\) only.",
+              "steps": [
+                {
+                  "explain": "Volume.",
+                  "work": "\\(V=\\pi r^2\\left(40-\\dfrac{10r}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(V'=80\\pi r-10\\pi r^2=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(r=8\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\(V''=80\\pi-20\\pi r<0\\)"
+                },
+                {
+                  "explain": "Height.",
+                  "work": "\\(h=\\dfrac{40}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Those give a smaller volume."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum volume",
+                  "note": "Check the second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(r=8,\\ h=\\dfrac{40}{3}\\)",
+                "\\(r=12,\\ h=0\\)",
+                "\\(r=6,\\ h=20\\)",
+                "\\(r=9,\\ h=10\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "32",
             "origin": "teacher"
           }
         }

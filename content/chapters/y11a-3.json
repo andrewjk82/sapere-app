@@ -24981,6 +24981,53 @@
             "number": "18",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A quadratic function is given by the expression \\(f(x)=3x^2+4x+c\\). Determine the values of \\(c\\) if \\(f(x)\\) has two distinct real zeroes.",
+          "hint": "Use the discriminant.",
+          "steps": [
+            {
+              "explain": "Two distinct zeros.",
+              "work": "\\(\\Delta>0\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(16-12c>0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(c<\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Equality gives only one zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two distinct real zeroes",
+              "note": "Strict inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(c<\\dfrac{4}{3}\\)",
+            "\\(c>\\dfrac{4}{3}\\)",
+            "\\(c\\le\\dfrac{4}{3}\\)",
+            "\\(c<\\dfrac{3}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -31656,6 +31703,53 @@
             "\\(x^2-6x+y^2-2y-1=0\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2022-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The circle with equation \\(x^2-4x+y^2-6y-3=0\\) is reflected in the \\(y\\)-axis and then reflected in the \\(x\\)-axis. Find the coordinates of the centre and radius of the new circle.",
+          "hint": "Complete the square first.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\((x-2)^2+(y-3)^2=16\\)"
+            },
+            {
+              "explain": "Reflect in the y-axis.",
+              "work": "\\((-2,3)\\)"
+            },
+            {
+              "explain": "Reflect in the x-axis.",
+              "work": "\\((-2,-3),\\ r=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They stop early or give \\(r^2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reflected",
+              "note": "Radius does not change."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "Centre \\((-2,-3)\\), radius 4",
+            "Centre \\((2,3)\\), radius 4",
+            "Centre \\((-2,3)\\), radius 4",
+            "Centre \\((-2,-3)\\), radius 16"
+          ],
+          "answer": 0
         }
       ]
     },

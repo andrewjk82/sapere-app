@@ -14247,6 +14247,49 @@
             "−35.00"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2022-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The 7th term of an arithmetic sequence is 45 and the 11th term is 77. What is the first term \\((a)\\) and the common difference \\((d)\\)?",
+          "hint": "The 11th term is four differences after the 7th.",
+          "steps": [
+            {
+              "explain": "Difference.",
+              "work": "\\(4d=77-45=32\\Rightarrow d=8\\)"
+            },
+            {
+              "explain": "First term.",
+              "work": "\\(a=45-6\\times8=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They mix up the values."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "common difference",
+              "note": "\\(T_n=a+(n-1)d\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-3\\) and \\(d=8\\)",
+            "\\(a=3\\) and \\(d=-8\\)",
+            "\\(a=8\\) and \\(d=-3\\)",
+            "\\(a=8\\) and \\(d=3\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -36154,6 +36197,56 @@
             "16"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2022-adv-q23",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The sum of the first two terms of an infinite geometric series is 45. The third term in the series is 12. Show that there are two possible geometric series and find the first term of each series.",
+          "hint": "Write two equations in \\(a\\) and \\(r\\).",
+          "steps": [
+            {
+              "explain": "Equations.",
+              "work": "\\(a(1+r)=45,\\ ar^2=12\\)"
+            },
+            {
+              "explain": "Eliminate a.",
+              "work": "\\(45r^2=12(1+r)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(15r^2-4r-4=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\((3r-2)(5r+2)=0\\Rightarrow r=\\dfrac{2}{3},-\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "First terms.",
+              "work": "\\(a=27,\\ a=75\\)"
+            },
+            {
+              "explain": "Both have |r| < 1.",
+              "work": "\\(\\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "infinite geometric series",
+              "note": "Needs \\(|r|<1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "answer": "\\(r=\\dfrac{2}{3}\\), \\(a=27\\) or \\(r=-\\dfrac{2}{5}\\), \\(a=75\\).",
+          "manual": true
         }
       ]
     },

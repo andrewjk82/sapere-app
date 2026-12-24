@@ -9419,6 +9419,143 @@
             "\\(k<-6,\\ k>2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2022-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let two functions be defined as, \\(f(x)=\\sqrt{4-x}\\) and \\(g(x)=x^2\\).",
+          "parts": [
+            {
+              "id": "trinity2022-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) State, using interval notation, the domain and range of \\(f(x)\\).",
+              "hint": "The inside of the root cannot be negative.",
+              "steps": [
+                {
+                  "explain": "Domain.",
+                  "work": "\\(4-x\\ge0\\Rightarrow x\\le4\\)"
+                },
+                {
+                  "explain": "Range.",
+                  "work": "\\(y\\ge0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They reverse the inequality or drop the endpoint."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "interval notation",
+                  "note": "Square bracket includes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "Domain \\((-\\infty,4]\\), range \\([0,\\infty)\\)",
+                "Domain \\([4,\\infty)\\), range \\([0,\\infty)\\)",
+                "Domain \\((-\\infty,4)\\), range \\((0,\\infty)\\)",
+                "Domain \\([0,\\infty)\\), range \\((-\\infty,4]\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2022-adv-q22b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(b) Sketch the graph of \\(f(g(x))\\).",
+              "hint": "Put \\(x^2\\) into \\(f\\).",
+              "steps": [
+                {
+                  "explain": "Compose.",
+                  "work": "\\(f(g(x))=\\sqrt{4-x^2}\\)"
+                },
+                {
+                  "explain": "Shape.",
+                  "work": "\\(\\text{upper semicircle from }(-2,0)\\text{ to }(2,0),\\ \\text{top }(0,2)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Name the shape."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "answer": "\\(y=\\sqrt{4-x^2}\\): the top semicircle of radius 2.",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-adv-q22c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(c) Hence, state, using interval notation, the domain and range of \\(f(g(x))\\).",
+              "hint": "Read them from the semicircle.",
+              "steps": [
+                {
+                  "explain": "Domain.",
+                  "work": "\\(-2\\le x\\le2\\)"
+                },
+                {
+                  "explain": "Range.",
+                  "work": "\\(0\\le y\\le2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A semicircle above the axis has no negative values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (b)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "options": [
+                "Domain \\([-2,2]\\), range \\([0,2]\\)",
+                "Domain \\([-2,2]\\), range \\([-2,2]\\)",
+                "Domain \\([0,2]\\), range \\([0,4]\\)",
+                "Domain \\((-\\infty,4]\\), range \\([0,2]\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },

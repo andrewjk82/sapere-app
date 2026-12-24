@@ -19185,6 +19185,53 @@
             "0.8"
           ],
           "answer": 3
+        },
+        {
+          "id": "trinity2022-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A bag contains 5 red, 6 green, 4 white and 5 yellow jellybeans. Two jellybeans are chosen, one after the other in succession at random, without replacement. What is the probability of selecting at least 1 red jellybean?",
+          "hint": "Use one minus the chance of no red.",
+          "steps": [
+            {
+              "explain": "Total.",
+              "work": "\\(5+6+4+5=20\\)"
+            },
+            {
+              "explain": "No red.",
+              "work": "\\(\\dfrac{15}{20}\\times\\dfrac{14}{19}=\\dfrac{21}{38}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(1-\\dfrac{21}{38}=\\dfrac{17}{38}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They replace the first one or count only one red."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "without replacement",
+              "note": "Second draw has 19."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{15}{38}\\)",
+            "\\(\\dfrac{17}{38}\\)",
+            "\\(\\dfrac{20}{38}\\)",
+            "\\(\\dfrac{31}{38}\\)"
+          ],
+          "answer": 1
         }
       ]
     }

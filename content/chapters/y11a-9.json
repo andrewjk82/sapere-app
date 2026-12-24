@@ -4089,6 +4089,44 @@
             "\\(-\\dfrac{1}{2\\sqrt{x}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2022-adv-q16",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The formula for differentiation by First Principles is, \\(f'(x)=\\lim\\limits_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\). Use this formula to find the derivative of \\(f(x)=2x^2\\).",
+          "hint": "Expand \\(2(x+h)^2\\) first.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(f(x+h)=2x^2+4xh+2h^2\\)"
+            },
+            {
+              "explain": "Subtract and divide.",
+              "work": "\\(\\dfrac{4xh+2h^2}{h}=4x+2h\\)"
+            },
+            {
+              "explain": "Take the limit.",
+              "work": "\\(f'(x)=4x\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "First Principles",
+              "note": "Show the limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\lim\\limits_{h\\to0}(4x+2h)=4x\\).",
+          "manual": true
         }
       ]
     },
@@ -8579,6 +8617,53 @@
             "\\(\\dfrac{2e^{2-x}-xe^{2-x}}{x^3}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "trinity2022-adv-q12",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(y=\\dfrac{x^2}{1-3x}\\), solve \\(\\dfrac{dy}{dx}=0\\).",
+          "hint": "Use the quotient rule and set the top to zero.",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{2x(1-3x)+3x^2}{(1-3x)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{2x-3x^2}{(1-3x)^2}\\)"
+            },
+            {
+              "explain": "Top is zero.",
+              "work": "\\(x(2-3x)=0\\Rightarrow x=0,\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They lose a root or a sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{dy}{dx}=0",
+              "note": "Numerator is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\dfrac{2}{3}\\)",
+            "\\(x=0\\) only",
+            "\\(x=0,-\\dfrac{2}{3}\\)",
+            "\\(x=\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

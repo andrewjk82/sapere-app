@@ -12416,6 +12416,156 @@
             "number": "37",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving in a straight line with velocity \\(v=3e^t+6e^{-t}\\) with \\(t\\) measured in seconds and \\(v\\) in m/s. The particle begins its motion at the origin.",
+          "parts": [
+            {
+              "id": "trinity2022-adv-q31a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(a) What is the particle’s initial velocity?",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(3+6=9\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They drop a term or confuse with position."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "9 m/s",
+                "3 m/s",
+                "6 m/s",
+                "0 m/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Find the equation for \\(x\\), the displacement of the particle in terms of time \\(t\\).",
+              "hint": "Integrate and use \\(x(0)=0\\).",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=3e^t-6e^{-t}+c\\)"
+                },
+                {
+                  "explain": "At the origin.",
+                  "work": "\\(0=3-6+c\\Rightarrow c=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Their value at 0 is not 0 or the sign is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "\\(x=0\\) at \\(t=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=3e^t-6e^{-t}+3\\)",
+                "\\(x=3e^t+6e^{-t}-9\\)",
+                "\\(x=3e^t-6e^{-t}\\)",
+                "\\(x=3e^t-6e^{-t}-3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2022-adv-q31c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(c) Find the exact value of \\(t\\) when \\(x=10\\).",
+              "hint": "Let \\(u=e^t\\).",
+              "steps": [
+                {
+                  "explain": "Set x.",
+                  "work": "\\(3e^t-6e^{-t}=7\\)"
+                },
+                {
+                  "explain": "Let u.",
+                  "work": "\\(3u^2-7u-6=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((3u+2)(u-3)=0\\)"
+                },
+                {
+                  "explain": "u is positive.",
+                  "work": "\\(e^t=3\\Rightarrow t=\\ln3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They do not satisfy the equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact",
+                  "note": "Use \\(\\ln\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln3\\)",
+                "\\(\\ln\\dfrac{2}{3}\\)",
+                "\\(\\ln7\\)",
+                "\\(3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },

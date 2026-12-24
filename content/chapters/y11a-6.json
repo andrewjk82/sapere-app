@@ -23750,6 +23750,53 @@
           },
           "answer": "Expand: \\(\\tan x-1+1-\\cot x\\).",
           "manual": true
+        },
+        {
+          "id": "trinity2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt3\\sin\\theta=\\cos\\theta\\) for \\(-\\pi\\le\\theta\\le\\pi\\).",
+          "hint": "Divide by \\(\\cos\theta\\).",
+          "steps": [
+            {
+              "explain": "Make tan.",
+              "work": "\\(\\tan\\theta=\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Reference angle.",
+              "work": "\\(\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Tan is positive in quadrants 1 and 3.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{6},\\ -\\dfrac{5\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They use the wrong ratio or quadrant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Check the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta=\\dfrac{\\pi}{6},-\\dfrac{5\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3},-\\dfrac{2\\pi}{3}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{6}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -32808,6 +32855,55 @@
             "6.2"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2022-adv-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows a triangle with sides of length \\(x\\) m and 5 m, and angles \\(102^\\circ\\) and \\(32^\\circ\\). Use the sine rule to calculate the value of \\(x\\), correct to two decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,95.0 180.0,15.0 88.0,215.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"53.9,87.1 54.5,88.3 55.0,89.5 55.5,90.8 55.7,92.2 55.9,93.5 56.0,94.9 55.9,96.3 55.8,97.6 55.5,99.0 55.1,100.3 54.6,101.5 54.0,102.8 53.3,103.9 52.5,105.0 51.6,106.1 50.6,107.0 49.5,107.9 48.4,108.6 47.2,109.3 45.9,109.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154.0,29.9 154.4,30.7 154.9,31.5 155.4,32.2 156.0,33.0 156.6,33.7 157.2,34.4 157.8,35.1 158.4,35.8 159.1,36.5 159.7,37.1 160.4,37.7 161.2,38.3 161.9,38.9 162.6,39.5 163.4,40.0 164.2,40.5 165.0,41.0 165.8,41.4 166.6,41.9 167.5,42.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"71.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">102°</text><text x=\"147.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><text x=\"42.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 m</text><text x=\"158.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x m</text></svg>"
+          },
+          "hint": "Pair each side with the opposite angle.",
+          "steps": [
+            {
+              "explain": "Opposite pairs (shaded).",
+              "work": "\\(\\dfrac{x}{\\sin102^\\circ}=\\dfrac{5}{\\sin32^\\circ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,95.0 180.0,15.0 88.0,215.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"53.9,87.1 54.5,88.3 55.0,89.5 55.5,90.8 55.7,92.2 55.9,93.5 56.0,94.9 55.9,96.3 55.8,97.6 55.5,99.0 55.1,100.3 54.6,101.5 54.0,102.8 53.3,103.9 52.5,105.0 51.6,106.1 50.6,107.0 49.5,107.9 48.4,108.6 47.2,109.3 45.9,109.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"154.0,29.9 154.4,30.7 154.9,31.5 155.4,32.2 156.0,33.0 156.6,33.7 157.2,34.4 157.8,35.1 158.4,35.8 159.1,36.5 159.7,37.1 160.4,37.7 161.2,38.3 161.9,38.9 162.6,39.5 163.4,40.0 164.2,40.5 165.0,41.0 165.8,41.4 166.6,41.9 167.5,42.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"71.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">102°</text><text x=\"147.0\" y=\"54.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">32°</text><text x=\"42.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 m</text><text x=\"158.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x m</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=\\dfrac{5\\sin102^\\circ}{\\sin32^\\circ}\\approx9.23\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They swap the angles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sine rule",
+              "note": "Opposite pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "9.23",
+            "2.71",
+            "8.15",
+            "4.51"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -37111,6 +37207,172 @@
             "school": "Sydney Boys High School",
             "grade": "12",
             "number": "19",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "trinity2022-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Carol bought a triangular block of land with sides of length 9, 5 and 10 metres respectively. Which of the following gives the area of the block of land in square metres?",
+          "hint": "Find one angle with the cosine rule, then use half ab sin C.",
+          "steps": [
+            {
+              "explain": "Angle between sides 9 and 5.",
+              "work": "\\(\\cos C=\\dfrac{9^2+5^2-10^2}{2\\times9\\times5}=\\dfrac{1}{15}\\)"
+            },
+            {
+              "explain": "Angle.",
+              "work": "\\(C\\approx86^\\circ11'\\)"
+            },
+            {
+              "explain": "Area.",
+              "work": "\\(\\dfrac{1}{2}\\times9\\times5\\sin C=22.5\\sin86^\\circ11'\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not match the two sides with their included angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Included angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(22.5\\sin86^\\circ11'\\)",
+            "\\(20\\sin106^\\circ36'\\)",
+            "\\(14\\sin86^\\circ11'\\)",
+            "\\(45\\sin106^\\circ36'\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A fishing boat leaves a port at midday on a bearing of \\(150^\\circ\\) at a speed of 10 km/h. At the same time that the fishing boat leaves the port, a sailing boat 100 km due east of the port starts travelling towards the port at 20 km/h.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 190\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"100.0\" x2=\"190.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"100.0\" x2=\"198.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"190.0,100.0 200.0,96.0 200.0,104.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"70.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 73.2,22.0 66.8,22.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"127.7\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"133.0,171.0 123.4,166.2 129.4,160.9\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"100.0\" x2=\"133.0\" y2=\"171.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"70.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"48.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Port</text><text x=\"178.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"320.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "trinity2022-adv-q30a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(a) Show that the distance between the two boats at \\(t\\) hours after midday is given by: \\(d=\\sqrt{700t^2-5000t+10000}\\)",
+              "hint": "Find the angle at the port.",
+              "steps": [
+                {
+                  "explain": "Angle at the port (red).",
+                  "work": "\\(150^\\circ-90^\\circ=60^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 190\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"70.0,100.0 190.0,100.0 133.0,171.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"190.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"100.0\" x2=\"198.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"190.0,100.0 200.0,96.0 200.0,104.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"70.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 73.2,22.0 66.8,22.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"127.7\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"133.0,171.0 123.4,166.2 129.4,160.9\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"100.0\" x2=\"133.0\" y2=\"171.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"70.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"48.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Port</text><text x=\"178.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"320.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><polyline points=\"92.0,100.0 91.9,101.5 91.8,103.1 91.5,104.6 91.1,106.1 90.7,107.5 90.1,108.9 89.4,110.3 88.7,111.7 87.8,112.9 86.9,114.1 85.8,115.3 84.7,116.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"103.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"130.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 − 20t</text><text x=\"78.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10t</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Cosine rule.",
+                  "work": "\\(d^2=(10t)^2+(100-20t)^2-2(10t)(100-20t)\\cos60^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 190\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"70.0,100.0 190.0,100.0 133.0,171.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"190.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"100.0\" x2=\"198.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"190.0,100.0 200.0,96.0 200.0,104.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"70.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 73.2,22.0 66.8,22.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"100.0\" x2=\"127.7\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"133.0,171.0 123.4,166.2 129.4,160.9\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"100.0\" x2=\"133.0\" y2=\"171.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"70.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"48.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Port</text><text x=\"178.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"320.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><polyline points=\"92.0,100.0 91.9,101.5 91.8,103.1 91.5,104.6 91.1,106.1 90.7,107.5 90.1,108.9 89.4,110.3 88.7,111.7 87.8,112.9 86.9,114.1 85.8,115.3 84.7,116.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"103.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"130.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 − 20t</text><text x=\"78.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10t</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(100t^2+10000-4000t+400t^2-1000t+200t^2\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(d=\\sqrt{700t^2-5000t+10000}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Cosine rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "answer": "Cosine rule with sides \\(10t\\), \\(100-20t\\) and included angle \\(60^\\circ\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(b) Determine the time, to the nearest minute, when the distance between the two boats is a minimum.",
+              "hint": "Minimise the expression under the square root.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(1400t-5000=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{25}{7}\\ \\text{h}\\)"
+                },
+                {
+                  "explain": "Convert.",
+                  "work": "\\(3\\ \\text{h}\\ 34\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "Clock time.",
+                  "work": "\\(3{:}34\\ \\text{pm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They treat the decimal hours as minutes or guess."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum",
+                  "note": "Derivative is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "3:34 pm",
+                "3:57 pm",
+                "2:30 pm",
+                "4:00 pm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "30",
             "origin": "teacher"
           }
         }
