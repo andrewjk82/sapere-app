@@ -1770,20 +1770,28 @@
           "hint": "Complete the square after substituting.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\ dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Use the \\(t\\) substitutions.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the denominator.",
+              "work": "\\(2+\\sin x=\\dfrac{2(t^2+t+1)}{1+t^2}\\)"
+            },
+            {
+              "explain": "The factors \\(1+t^2\\) and 2 cancel.",
               "work": "\\(\\int\\dfrac{dt}{t^2+t+1}\\)"
             },
             {
               "explain": "Complete the square.",
-              "work": "\\(\\int\\dfrac{dt}{\\left(t+\\dfrac{1}{2}\\right)^2+\\dfrac{3}{4}}\\)"
+              "work": "\\(\\int\\dfrac{dt}{\\left(t+\\dfrac12\\right)^2+\\dfrac34}\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Use the inverse tangent result with \\(a=\\dfrac{\\sqrt3}{2}\\).",
               "work": "\\(\\dfrac{2}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2t+1}{\\sqrt3}\\right)+C\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{2}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2\\tan\\dfrac x2+1}{\\sqrt3}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",

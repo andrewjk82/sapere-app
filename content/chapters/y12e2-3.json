@@ -4006,16 +4006,28 @@
           "hint": "The conjugate is also a zero.",
           "steps": [
             {
-              "explain": "Factor from \\(3\\pm i\\).",
+              "explain": "The coefficients are real, so the conjugate is also a zero.",
+              "work": "\\(3+i,\\quad3-i\\)"
+            },
+            {
+              "explain": "Form their quadratic factor.",
               "work": "\\(z^2-6z+10\\)"
             },
             {
-              "explain": "Constant term.",
-              "work": "\\(20\\div10=2\\)"
+              "explain": "Write the other factor as follows.",
+              "work": "\\((z^2-6z+10)(z^2+pz+q)\\)"
             },
             {
-              "explain": "\\(z^3\\) term.",
-              "work": "\\(-6+p=-4\\Rightarrow p=2\\)"
+              "explain": "Compare the constants.",
+              "work": "\\(10q=20\\ \\Rightarrow\\ q=2\\)"
+            },
+            {
+              "explain": "Compare the coefficients of \\(z^3\\).",
+              "work": "\\(p-6=-4\\ \\Rightarrow\\ p=2\\)"
+            },
+            {
+              "explain": "So the other factor is",
+              "work": "\\(z^2+2z+2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4059,12 +4071,28 @@
               "hint": "Write the right side in exponential form.",
               "steps": [
                 {
-                  "explain": "Modulus and argument.",
-                  "work": "\\(-4+4\\sqrt3i=8e^{\\frac{2\\pi}{3}i}\\)"
+                  "explain": "Find the modulus of the right side.",
+                  "work": "\\(|-4+4\\sqrt3i|=\\sqrt{16+48}=8\\)"
                 },
                 {
-                  "explain": "Cube roots.",
-                  "work": "\\(z=2e^{\\frac{2\\pi+6k\\pi}{9}i},\\ k=0,1,-1\\)"
+                  "explain": "It is in the second quadrant.",
+                  "work": "\\(\\arg=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Add all the turns, then take the cube root.",
+                  "work": "\\(z=2e^{i\\frac{2\\pi+6k\\pi}{9}}\\)"
+                },
+                {
+                  "explain": "Put \\(k=0\\).",
+                  "work": "\\(2e^{\\frac{2\\pi}{9}i}\\)"
+                },
+                {
+                  "explain": "Put \\(k=1\\).",
+                  "work": "\\(2e^{\\frac{8\\pi}{9}i}\\)"
+                },
+                {
+                  "explain": "Put \\(k=-1\\), which keeps the argument in range.",
+                  "work": "\\(2e^{-\\frac{4\\pi}{9}i}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4102,15 +4130,19 @@
               "hint": "What is the sum of the roots?",
               "steps": [
                 {
-                  "explain": "No \\(z^2\\) term.",
+                  "explain": "The equation \\(z^3+4-4\\sqrt3i=0\\) has no \\(z^2\\) term.",
                   "work": "\\(z_1+z_2+z_3=0\\)"
                 },
                 {
-                  "explain": "Real parts.",
+                  "explain": "The real part of the sum must also be zero.",
                   "work": "\\(2\\cos\\dfrac{2\\pi}{9}+2\\cos\\dfrac{8\\pi}{9}+2\\cos\\left(-\\dfrac{4\\pi}{9}\\right)=0\\)"
                 },
                 {
-                  "explain": "Cosine is even; divide by 2.",
+                  "explain": "Cosine is even.",
+                  "work": "\\(\\cos\\left(-\\dfrac{4\\pi}{9}\\right)=\\cos\\dfrac{4\\pi}{9}\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
                   "work": "\\(\\cos\\dfrac{2\\pi}{9}+\\cos\\dfrac{4\\pi}{9}+\\cos\\dfrac{8\\pi}{9}=0\\ \\blacksquare\\)"
                 }
               ],
