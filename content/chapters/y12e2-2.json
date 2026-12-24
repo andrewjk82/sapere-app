@@ -7048,6 +7048,61 @@
           },
           "answer": "Equality would give \\((p-2q)^2=-2pq\\), impossible since the right side is negative.",
           "manual": true
+        },
+        {
+          "id": "bbhs2022-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(x\\in\\mathbb{Z}\\). The contrapositive of the statement “If \\(x\\) is even, then \\(5x-11\\) is odd.” is",
+          "hint": "The contrapositive swaps the two parts and negates both.",
+          "steps": [
+            {
+              "explain": "Name the two statements.",
+              "work": "\\(P\\): \\(x\\) is even.\n\\(Q\\): \\(5x-11\\) is odd."
+            },
+            {
+              "explain": "The contrapositive of “If \\(P\\) then \\(Q\\)” is “If not \\(Q\\) then not \\(P\\)”.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negate \\(Q\\). For integers, not odd means even.",
+              "work": "\\(5x-11\\) is even."
+            },
+            {
+              "explain": "Negate \\(P\\).",
+              "work": "\\(x\\) is odd."
+            },
+            {
+              "explain": "Put them together.",
+              "work": "If \\(5x-11\\) is even, then \\(x\\) is odd."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They are the inverse or the converse, not the contrapositive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate both."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "If \\(x\\) is odd, then \\(5x-11\\) is even.",
+            "If \\(5x-11\\) is even, then \\(x\\) is odd.",
+            "If \\(x\\) is odd, then \\(5x-11\\) is odd.",
+            "If \\(5x-11\\) is odd, then \\(x\\) is even."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -11036,6 +11091,204 @@
           },
           "answer": "LHS\\(-\\)RHS\\(=(a+b)(a-b)^2>0\\).",
           "manual": true
+        },
+        {
+          "id": "bbhs2022-ext2-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "It is given that \\(a,b\\) are real, and \\(c,d\\) are purely imaginary. Which pair of inequalities must always be true?",
+          "hint": "Look at squares such as \\((ac-bd)^2\\). Is the bracket real or purely imaginary?",
+          "steps": [
+            {
+              "explain": "A real number times a purely imaginary number is purely imaginary.",
+              "work": "\\(ac\\) and \\(bd\\) are purely imaginary, so \\(ac-bd\\) is purely imaginary."
+            },
+            {
+              "explain": "The square of a purely imaginary number is never positive.",
+              "work": "\\((ac-bd)^2\\le0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(a^2c^2-2abcd+b^2d^2\\le0\\)\n\\(a^2c^2+b^2d^2\\le2abcd\\)"
+            },
+            {
+              "explain": "Now pair \\(a\\) with \\(b\\) and \\(c\\) with \\(d\\). \\(ab\\) is real and \\(cd\\) is (imaginary)×(imaginary), which is real.",
+              "work": "\\((ab-cd)^2\\ge0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(a^2b^2+c^2d^2\\ge2abcd\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They assume every square is positive, which is false for imaginary numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "purely imaginary",
+              "note": "Squares of imaginaries are not positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a^2c^2+b^2d^2\\ge2abcd,\\ \\ a^2b^2+c^2d^2\\le2abcd\\)",
+            "\\(a^2c^2+b^2d^2\\ge2abcd,\\ \\ a^2b^2+c^2d^2\\ge2abcd\\)",
+            "\\(a^2c^2+b^2d^2\\le2abcd,\\ \\ a^2b^2+c^2d^2\\le2abcd\\)",
+            "\\(a^2c^2+b^2d^2\\le2abcd,\\ \\ a^2b^2+c^2d^2\\ge2abcd\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "bbhs2022-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider inequalities involving products of sines.",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q16bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Show that for all values of \\(a\\) and \\(b\\), \\(\\sin a\\sin b\\le\\left[\\sin\\left(\\dfrac{a+b}{2}\\right)\\right]^2\\)",
+              "hint": "Rewrite both sides with cosines of \\(a+b\\) and \\(a-b\\).",
+              "steps": [
+                {
+                  "explain": "Half-angle form of the right side.",
+                  "work": "\\(\\sin^2\\dfrac{a+b}{2}=\\dfrac{1-\\cos(a+b)}{2}\\)"
+                },
+                {
+                  "explain": "Product-to-sum on the left.",
+                  "work": "\\(\\sin a\\sin b=\\dfrac{\\cos(a-b)-\\cos(a+b)}{2}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\sin^2\\dfrac{a+b}{2}-\\sin a\\sin b=\\dfrac{1-\\cos(a-b)}{2}\\)"
+                },
+                {
+                  "explain": "This is a square.",
+                  "work": "\\(=\\sin^2\\dfrac{a-b}{2}\\ge0\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Difference is a square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin^2\\dfrac{a+b}{2}-\\sin a\\sin b=\\sin^2\\dfrac{a-b}{2}\\ge0\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence show that if \\(\\sin a>0,\\ \\sin b>0,\\ \\sin c>0,\\ \\sin d>0\\), then \\(\\sin a\\sin b\\sin c\\sin d\\le\\left[\\sin\\left(\\dfrac{a+b+c+d}{4}\\right)\\right]^4\\)",
+              "hint": "Apply part (i) twice.",
+              "steps": [
+                {
+                  "explain": "Apply (i) to each pair.",
+                  "work": "\\(\\sin a\\sin b\\le\\sin^2\\dfrac{a+b}{2},\\quad\\sin c\\sin d\\le\\sin^2\\dfrac{c+d}{2}\\)"
+                },
+                {
+                  "explain": "All terms are positive, so multiply.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\left[\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\right]^2\\)"
+                },
+                {
+                  "explain": "Apply (i) again to the two averages.",
+                  "work": "\\(\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\le\\sin^2\\dfrac{a+b+c+d}{4}\\)"
+                },
+                {
+                  "explain": "Square.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^4\\dfrac{a+b+c+d}{4}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i) twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "Apply (i) to the pairs, then to the two averages.",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) By choosing a suitable expression for \\(d\\), show that \\(\\sin a\\sin b\\sin c\\le\\left[\\sin\\left(\\dfrac{a+b+c}{3}\\right)\\right]^3\\)",
+              "hint": "Choose \\(d\\) so that the four-term average is the three-term average.",
+              "steps": [
+                {
+                  "explain": "Choose",
+                  "work": "\\(d=\\dfrac{a+b+c}{3}\\)"
+                },
+                {
+                  "explain": "Then the average of four is \\(d\\).",
+                  "work": "\\(\\dfrac{a+b+c+d}{4}=d\\)"
+                },
+                {
+                  "explain": "Part (ii) becomes",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^4d\\)"
+                },
+                {
+                  "explain": "Since \\(\\sin d>0\\), divide by it.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\le\\sin^3\\dfrac{a+b+c}{3}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "suitable expression",
+                  "note": "\\(d\\) is the mean of \\(a,b,c\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "Take \\(d=\\dfrac{a+b+c}{3}\\), then divide by \\(\\sin d\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14722,6 +14975,119 @@
           },
           "answer": "\\(|z_2|=\\sqrt2\\); if \\(|z_k|=\\sqrt k\\) then \\(|z_{k+1}|=\\sqrt k\\sqrt{1+\\dfrac{1}{k}}=\\sqrt{k+1}\\).",
           "manual": true
+        },
+        {
+          "id": "bbhs2022-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the inequality \\(3^n>n^3\\) for integers \\(n\\ge4\\).",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q14ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(i) Use mathematical induction to prove \\(3^n>n^3\\) for all integers \\(n\\ge4\\).",
+              "hint": "For the step, show \\(3k^3>(k+1)^3\\) when \\(k\\ge4\\).",
+              "steps": [
+                {
+                  "explain": "Base case \\(n=4\\).",
+                  "work": "\\(3^4=81>64=4^3\\)"
+                },
+                {
+                  "explain": "Assume the result for \\(n=k\\ge4\\).",
+                  "work": "\\(3^k>k^3\\)"
+                },
+                {
+                  "explain": "Multiply by 3.",
+                  "work": "\\(3^{k+1}>3k^3\\)"
+                },
+                {
+                  "explain": "Compare \\(3k^3\\) with \\((k+1)^3\\).",
+                  "work": "\\(3k^3-(k+1)^3=2k^3-3k^2-3k-1\\)"
+                },
+                {
+                  "explain": "Group to see it is positive for \\(k\\ge4\\).",
+                  "work": "\\(=(k-1)^3+k(k^2-6)\\)\nBoth terms are positive when \\(k\\ge4\\)."
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(3^{k+1}>(k+1)^3\\)"
+                },
+                {
+                  "explain": "By induction the result is true for all integers \\(n\\ge4\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mathematical induction",
+                  "note": "Base, assumption, step."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "Base \\(81>64\\); step \\(3^{k+1}=3\\cdot3^k>3k^3\\ge(k+1)^3\\) for \\(k\\ge4\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q14cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Hence or otherwise, show that \\(\\sqrt[3]{3}>\\sqrt[n]{n}\\) for all integers \\(n\\ge4\\).",
+              "hint": "Which root of both sides turns \\(3^n\\) into the cube root of 3?",
+              "steps": [
+                {
+                  "explain": "Start from part (i).",
+                  "work": "\\(3^n>n^3\\)"
+                },
+                {
+                  "explain": "Both sides are positive, so raise them to the power \\(\\dfrac{1}{3n}\\).",
+                  "work": "\\(\\left(3^n\\right)^{\\frac{1}{3n}}>\\left(n^3\\right)^{\\frac{1}{3n}}\\)"
+                },
+                {
+                  "explain": "Simplify the powers.",
+                  "work": "\\(3^{\\frac{1}{3}}>n^{\\frac{1}{n}}\\)"
+                },
+                {
+                  "explain": "Write as roots.",
+                  "work": "\\(\\sqrt[3]{3}>\\sqrt[n]{n}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Take a suitable root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "Raise \\(3^n>n^3\\) to the power \\(\\dfrac{1}{3n}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16263,6 +16629,111 @@
             "source": "Saint Ignatius College Riverview 2024 Year 12 Mathematics Extension 2 Trial HSC Examination",
             "school": "Saint Ignatius College Riverview",
             "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bbhs2022-ext2-q13e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Suppose \\(f(x)=\\sqrt{1+x}\\).",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q13ei",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Suppose \\(f(x)=\\sqrt{1+x}\\), show that \\(f'(x)<\\dfrac{1}{6}\\) for \\(x>8\\).",
+              "hint": "Differentiate, then use \\(x>8\\) on the denominator.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(f'(x)=\\dfrac{1}{2\\sqrt{1+x}}\\)"
+                },
+                {
+                  "explain": "Use \\(x>8\\).",
+                  "work": "\\(1+x>9\\Rightarrow\\sqrt{1+x}>3\\)"
+                },
+                {
+                  "explain": "Double.",
+                  "work": "\\(2\\sqrt{1+x}>6\\)"
+                },
+                {
+                  "explain": "A larger positive denominator gives a smaller fraction.",
+                  "work": "\\(f'(x)<\\dfrac{1}{6}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Bound the denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "13ei",
+                "origin": "teacher"
+              },
+              "answer": "\\(f'(x)=\\dfrac{1}{2\\sqrt{1+x}}<\\dfrac{1}{2\\cdot3}\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q13eii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Hence, show that \\(\\sqrt{1+x}\\le3+\\dfrac{x-8}{6}\\) when \\(x\\ge8\\).",
+              "hint": "Compare the two functions at \\(x=8\\) and their gradients.",
+              "steps": [
+                {
+                  "explain": "Define the right side.",
+                  "work": "\\(g(x)=3+\\dfrac{x-8}{6}\\)"
+                },
+                {
+                  "explain": "Both start at the same value.",
+                  "work": "\\(f(8)=3,\\qquad g(8)=3\\)"
+                },
+                {
+                  "explain": "Gradient of \\(g\\).",
+                  "work": "\\(g'(x)=\\dfrac{1}{6}\\)"
+                },
+                {
+                  "explain": "From part (i), \\(f\\) rises more slowly.",
+                  "work": "\\(f'(x)<g'(x)\\ \\text{for}\\ x>8\\)"
+                },
+                {
+                  "explain": "So \\(f\\) can never overtake \\(g\\).",
+                  "work": "\\(\\sqrt{1+x}\\le3+\\dfrac{x-8}{6}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the gradient comparison."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "13eii",
+                "origin": "teacher"
+              },
+              "answer": "Both sides equal 3 at \\(x=8\\) and \\(f'(x)<\\dfrac16=g'(x)\\) for \\(x>8\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "13e",
             "origin": "teacher"
           }
         }

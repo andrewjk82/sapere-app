@@ -2636,6 +2636,128 @@
             "\\(v=-3x+10\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "bbhs2022-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A body is moving in a straight line and, after \\(t\\) seconds, it is \\(x\\) metres from the origin and travelling at \\(v\\) ms⁻¹. Given that \\(v=x\\), and that \\(t=5\\) where \\(x=-1\\), the equation for \\(x\\) in terms of \\(t\\) is",
+          "hint": "Write \\(v\\) as \\(\\dfrac{dx}{dt}\\) and separate the variables.",
+          "steps": [
+            {
+              "explain": "Velocity is the rate of change of displacement.",
+              "work": "\\(\\dfrac{dx}{dt}=x\\)"
+            },
+            {
+              "explain": "Separate the variables.",
+              "work": "\\(\\int\\dfrac{dx}{x}=\\int dt\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\ln|x|=t+C\\)"
+            },
+            {
+              "explain": "Write in exponential form.",
+              "work": "\\(x=Ae^t\\)"
+            },
+            {
+              "explain": "Use \\(x=-1\\) when \\(t=5\\).",
+              "work": "\\(-1=Ae^5\\Rightarrow A=-e^{-5}\\)"
+            },
+            {
+              "explain": "Substitute back.",
+              "work": "\\(x=-e^{-5}e^t=-e^{t-5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not satisfy \\(v=x\\) or the starting condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of \\(t\\)",
+              "note": "Separate variables."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\sqrt{2t-9}\\)",
+            "\\(x=-\\sqrt{2t-9}\\)",
+            "\\(x=e^{5-t}\\)",
+            "\\(x=-e^{t-5}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "bbhs2022-ext2-q13c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) is moving in a straight line under the action of a force \\(F=\\dfrac{m}{x^3}(4-7x)\\). Find the particle’s velocity \\(v\\) ms⁻¹ in terms of its displacement \\(x\\), if the particle has a velocity of \\(-1\\) ms⁻¹ when the particle is 1 metre to the right of the origin.",
+          "hint": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\) because the force depends on \\(x\\).",
+          "steps": [
+            {
+              "explain": "Newton’s second law, then cancel \\(m\\).",
+              "work": "\\(m\\ddot x=\\dfrac{m}{x^3}(4-7x)\\Rightarrow\\ddot x=\\dfrac{4}{x^3}-\\dfrac{7}{x^2}\\)"
+            },
+            {
+              "explain": "Write acceleration in terms of \\(x\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=4x^{-3}-7x^{-2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2}v^2=-\\dfrac{2}{x^2}+\\dfrac{7}{x}+C_1\\)"
+            },
+            {
+              "explain": "Double.",
+              "work": "\\(v^2=-\\dfrac{4}{x^2}+\\dfrac{14}{x}+C\\)"
+            },
+            {
+              "explain": "Use \\(v=-1\\) at \\(x=1\\).",
+              "work": "\\(1=-4+14+C\\Rightarrow C=-9\\)"
+            },
+            {
+              "explain": "Put over \\(x^2\\).",
+              "work": "\\(v^2=\\dfrac{-9x^2+14x-4}{x^2}\\)"
+            },
+            {
+              "explain": "The particle starts with negative velocity, and here \\(x>0\\), so take the negative root.",
+              "work": "\\(v=-\\dfrac{1}{x}\\sqrt{-9x^2+14x-4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong sign of the root, a missing constant, or a wrong power of \\(x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "velocity of \\(-1\\)",
+              "note": "It fixes the sign of the root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=-\\dfrac{1}{x}\\sqrt{-9x^2+14x-4}\\)",
+            "\\(v=\\dfrac{1}{x}\\sqrt{-9x^2+14x-4}\\)",
+            "\\(v=-\\dfrac{1}{x}\\sqrt{14x-4}\\)",
+            "\\(v=-\\dfrac{1}{x^2}\\sqrt{-9x^2+14x-4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9307,6 +9429,216 @@
             "number": "12e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity, \\(v\\) ms⁻¹, of a particle moving in Simple Harmonic Motion along the \\(x\\)-axis is given by the expression \\(v^2=72+18x-9x^2\\)",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q14bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Between which two points is the particle oscillating?",
+              "hint": "The particle stops at the ends.",
+              "steps": [
+                {
+                  "explain": "At the ends \\(v=0\\).",
+                  "work": "\\(72+18x-9x^2=0\\)"
+                },
+                {
+                  "explain": "Divide by \\(-9\\).",
+                  "work": "\\(x^2-2x-8=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x-4)(x+2)=0\\)"
+                },
+                {
+                  "explain": "The ends.",
+                  "work": "\\(x=-2,\\ x=4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Signs of the roots are swapped or the factorisation is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "oscillating",
+                  "note": "Set \\(v=0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=-2\\) and \\(x=4\\)",
+                "\\(x=-4\\) and \\(x=2\\)",
+                "\\(x=-8\\) and \\(x=9\\)",
+                "\\(x=-1\\) and \\(x=3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) What is the amplitude of the motion?",
+              "hint": "Amplitude is half the distance between the ends.",
+              "steps": [
+                {
+                  "explain": "Distance between the ends.",
+                  "work": "\\(4-(-2)=6\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Half of it.",
+                  "work": "\\(a=3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"175.0\" cy=\"60.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"175.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre</text><line x1=\"175.0\" y1=\"24.0\" x2=\"288.6\" y2=\"24.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"295.0,24.0 287.0,27.2 287.0,20.8\" fill=\"#16a34a\"/><line x1=\"295.0\" y1=\"24.0\" x2=\"181.4\" y2=\"24.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"175.0,24.0 183.0,20.8 183.0,27.2\" fill=\"#16a34a\"/><text x=\"235.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">amplitude 3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They give the whole width or an end point."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amplitude",
+                  "note": "Half the width."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\)",
+                "\\(6\\)",
+                "\\(2\\)",
+                "\\(4\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q14biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Find the acceleration of the particle in terms of \\(x\\).",
+              "hint": "Differentiate \\(\\dfrac12v^2\\) with respect to \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Halve.",
+                  "work": "\\(\\dfrac{1}{2}v^2=36+9x-\\dfrac{9}{2}x^2\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\ddot x=9-9x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The half was forgotten or a sign is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ddot x=9-9x\\)",
+                "\\(\\ddot x=18-18x\\)",
+                "\\(\\ddot x=-9x\\)",
+                "\\(\\ddot x=9x-9\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q14biv",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iv) Find the period of the oscillation.",
+              "hint": "Write the acceleration as \\(-n^2(x-c)\\).",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\ddot x=-3^2(x-1)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(n=3\\)"
+                },
+                {
+                  "explain": "Period.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use \\(n^2\\) in place of \\(n\\) or invert."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "\\(T=\\dfrac{2\\pi}{n}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2\\pi}{3}\\)",
+                "\\(\\dfrac{2\\pi}{9}\\)",
+                "\\(3\\pi\\)",
+                "\\(\\dfrac{\\pi}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11073,6 +11405,196 @@
           "answer": "\\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\) (shown, with top speed \\(100\\) m/s).",
           "solution": "\\(x=100\\ln\\left(\\dfrac{80+100^2}{80+v^2}\\right)\\) (shown, with top speed \\(100\\) m/s).",
           "manual": true
+        },
+        {
+          "id": "bbhs2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle of unit mass moves in a straight line with variable acceleration \\(\\left(\\dfrac{16}{v}-v\\right)\\) ms⁻² where \\(v\\) ms⁻¹ is the velocity at time \\(t\\) seconds and \\(v>0\\), and \\(x\\) is the displacement. If initially, the particle is at the origin with a velocity of \\(v=2\\) ms⁻¹.",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q15ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(i) Find an expression for the velocity \\(v\\) of the particle at time \\(t\\) seconds.",
+              "hint": "Use \\(\\dfrac{dv}{dt}\\) and separate the variables.",
+              "steps": [
+                {
+                  "explain": "Acceleration as \\(\\dfrac{dv}{dt}\\).",
+                  "work": "\\(\\dfrac{dv}{dt}=\\dfrac{16-v^2}{v}\\)"
+                },
+                {
+                  "explain": "Separate.",
+                  "work": "\\(dt=\\dfrac{v\\,dv}{16-v^2}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(t=-\\dfrac{1}{2}\\ln|16-v^2|+C\\)"
+                },
+                {
+                  "explain": "At \\(t=0\\), \\(v=2\\).",
+                  "work": "\\(C=\\dfrac{1}{2}\\ln12\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(-2t=\\ln\\dfrac{16-v^2}{12}\\)"
+                },
+                {
+                  "explain": "Exponentiate.",
+                  "work": "\\(v^2=16-12e^{-2t}\\)"
+                },
+                {
+                  "explain": "\\(v>0\\).",
+                  "work": "\\(v=\\sqrt{16-12e^{-2t}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check \\(t=0\\) or the sign in the exponent."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "velocity",
+                  "note": "Separate variables."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(v=\\sqrt{16-12e^{-2t}}\\)",
+                "\\(v=\\sqrt{16+12e^{-2t}}\\)",
+                "\\(v=\\sqrt{16-12e^{-t}}\\)",
+                "\\(v=4-2e^{-2t}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(ii) Find the limiting velocity of the particle.",
+              "hint": "Let \\(t\\) become very large.",
+              "steps": [
+                {
+                  "explain": "The exponential dies away.",
+                  "work": "\\(e^{-2t}\\to0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(v\\to\\sqrt{16}=4\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "They use the start speed or forget the root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting",
+                  "note": "\\(t\\to\\infty\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4\\) ms⁻¹",
+                "\\(2\\) ms⁻¹",
+                "\\(16\\) ms⁻¹",
+                "\\(\\sqrt{12}\\) ms⁻¹"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q15aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(iii) Find the displacement of the particle when \\(v=3\\) ms⁻¹.",
+              "hint": "Use \\(v\\dfrac{dv}{dx}\\).",
+              "steps": [
+                {
+                  "explain": "Acceleration as \\(v\\dfrac{dv}{dx}\\).",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{16-v^2}{v}\\)"
+                },
+                {
+                  "explain": "Make \\(dx\\) the subject.",
+                  "work": "\\(\\dfrac{dx}{dv}=\\dfrac{v^2}{16-v^2}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(=-1+\\dfrac{16}{16-v^2}\\)"
+                },
+                {
+                  "explain": "Partial fractions.",
+                  "work": "\\(\\dfrac{16}{16-v^2}=\\dfrac{2}{4-v}+\\dfrac{2}{4+v}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=-v+2\\ln\\left|\\dfrac{4+v}{4-v}\\right|+C\\)"
+                },
+                {
+                  "explain": "At \\(x=0\\), \\(v=2\\).",
+                  "work": "\\(0=-2+2\\ln3+C\\Rightarrow C=2-2\\ln3\\)"
+                },
+                {
+                  "explain": "Put \\(v=3\\).",
+                  "work": "\\(x=-3+2\\ln7+2-2\\ln3\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(x=2\\ln\\dfrac{7}{3}-1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The constant or a sign is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Use \\(v\\,\\dfrac{dv}{dx}\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\ln\\dfrac{7}{3}-1\\)",
+                "\\(2\\ln\\dfrac{7}{3}+1\\)",
+                "\\(\\ln\\dfrac{7}{3}-1\\)",
+                "\\(2\\ln7-1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },

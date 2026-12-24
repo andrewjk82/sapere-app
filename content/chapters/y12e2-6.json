@@ -578,6 +578,57 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-ext2-q12aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{2+x}+\\sqrt{x}}\\,dx\\)",
+          "hint": "Rationalise the denominator first.",
+          "steps": [
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\dfrac{1}{\\sqrt{2+x}+\\sqrt x}\\times\\dfrac{\\sqrt{2+x}-\\sqrt x}{\\sqrt{2+x}-\\sqrt x}\\)"
+            },
+            {
+              "explain": "The denominator becomes a difference of squares.",
+              "work": "\\(=\\dfrac{\\sqrt{2+x}-\\sqrt x}{(2+x)-x}=\\dfrac{1}{2}\\left(\\sqrt{2+x}-\\sqrt x\\right)\\)"
+            },
+            {
+              "explain": "Integrate each root as a power.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\dfrac{2}{3}(2+x)^{\\frac{3}{2}}-\\dfrac{2}{3}x^{\\frac{3}{2}}\\right]+C\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\dfrac{1}{3}\\left[(2+x)^{\\frac{3}{2}}-x^{\\frac{3}{2}}\\right]+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong sign, a lost factor of \\(\\dfrac{1}{2}\\), or the roots were not integrated."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Rationalise first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12aii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\left[(2+x)^{\\frac{3}{2}}-x^{\\frac{3}{2}}\\right]+C\\)",
+            "\\(\\dfrac{1}{3}\\left[(2+x)^{\\frac{3}{2}}+x^{\\frac{3}{2}}\\right]+C\\)",
+            "\\(\\dfrac{2}{3}\\left[(2+x)^{\\frac{3}{2}}-x^{\\frac{3}{2}}\\right]+C\\)",
+            "\\(2\\sqrt{2+x}-2\\sqrt{x}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5051,6 +5102,116 @@
             "\\(\\dfrac{2}{5}(1+x)^{\\frac52}-\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "bbhs2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using a suitable substitution \\(\\displaystyle\\int_1^{e^5}\\dfrac{(\\log_ex)^5}{x}\\,dx\\) may be expressed in terms of \\(u\\) as",
+          "hint": "Which part of the integrand has a derivative that also appears? Change the limits too.",
+          "steps": [
+            {
+              "explain": "Let \\(u\\) be the logarithm, because its derivative \\(\\dfrac{1}{x}\\) is in the integrand.",
+              "work": "\\(u=\\log_ex\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=1\\Rightarrow u=\\log_e1=0\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=e^5\\Rightarrow u=\\log_ee^5=5\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral.",
+              "work": "\\(\\int_1^{e^5}(\\log_ex)^5\\cdot\\dfrac{dx}{x}=\\int_0^5u^5\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They keep the old limits, or leave a factor that should have been absorbed into \\(du\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change limits with the variable."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_1^5\\dfrac{(\\log_eu)^5}{u}\\,du\\)",
+            "\\(\\displaystyle\\int_0^5\\dfrac{u^5}{e^u}\\,du\\)",
+            "\\(\\displaystyle\\int_1^{\\log_e5}u^5\\,du\\)",
+            "\\(\\displaystyle\\int_0^5u^5\\,du\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "bbhs2022-ext2-q12ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{x}(1+\\log_ex)^6\\,dx\\)",
+          "hint": "Substitute for the bracket.",
+          "steps": [
+            {
+              "explain": "Let \\(u\\) be the bracket.",
+              "work": "\\(u=1+\\log_ex\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int u^6\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\dfrac{u^7}{7}+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(=\\dfrac{(1+\\log_ex)^7}{7}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They keep an extra \\(\\dfrac{1}{x}\\), differentiate, or lose the 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12ai",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{(1+\\log_ex)^7}{7}+C\\)",
+            "\\(\\dfrac{(1+\\log_ex)^7}{7x}+C\\)",
+            "\\(6(1+\\log_ex)^5+C\\)",
+            "\\(\\dfrac{(\\log_ex)^7}{7}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8018,6 +8179,64 @@
           },
           "answer": "\\(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\), giving \\(-3\\ln2-2\\ln2=-5\\ln2\\).",
           "manual": true
+        },
+        {
+          "id": "bbhs2022-ext2-q11c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that \\(\\displaystyle\\int_0^1\\dfrac{2-x}{(1+5x^2)(1+10x)}\\,dx=\\dfrac{1}{10}\\log_e\\dfrac{121}{6}\\)",
+          "hint": "Split into partial fractions with a linear numerator over the quadratic.",
+          "steps": [
+            {
+              "explain": "Set up partial fractions.",
+              "work": "\\(\\dfrac{2-x}{(1+5x^2)(1+10x)}=\\dfrac{Ax+B}{1+5x^2}+\\dfrac{C}{1+10x}\\)"
+            },
+            {
+              "explain": "Multiply through by the denominator.",
+              "work": "\\(2-x=(Ax+B)(1+10x)+C(1+5x^2)\\)"
+            },
+            {
+              "explain": "Put \\(x=-\\dfrac{1}{10}\\) to remove \\(A\\) and \\(B\\).",
+              "work": "\\(2+\\dfrac{1}{10}=C\\left(1+\\dfrac{5}{100}\\right)\\)\n\\(\\dfrac{21}{10}=\\dfrac{21}{20}C\\Rightarrow C=2\\)"
+            },
+            {
+              "explain": "Put \\(x=0\\).",
+              "work": "\\(2=B+C\\Rightarrow B=0\\)"
+            },
+            {
+              "explain": "Compare the \\(x^2\\) coefficients.",
+              "work": "\\(0=10A+5C\\Rightarrow A=-1\\)"
+            },
+            {
+              "explain": "Integrate each fraction.",
+              "work": "\\(\\int_0^1\\left(\\dfrac{-x}{1+5x^2}+\\dfrac{2}{1+10x}\\right)dx\\)\n\\(=\\left[-\\dfrac{1}{10}\\ln(1+5x^2)+\\dfrac{1}{5}\\ln(1+10x)\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=-\\dfrac{1}{10}\\ln6+\\dfrac{1}{5}\\ln11\\)"
+            },
+            {
+              "explain": "Write both with coefficient \\(\\dfrac{1}{10}\\).",
+              "work": "\\(=\\dfrac{1}{10}\\left(\\ln121-\\ln6\\right)=\\dfrac{1}{10}\\ln\\dfrac{121}{6}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Partial fractions first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{2-x}{(1+5x^2)(1+10x)}=\\dfrac{-x}{1+5x^2}+\\dfrac{2}{1+10x}\\); integrate to get \\(\\dfrac{1}{5}\\ln11-\\dfrac{1}{10}\\ln6\\).",
+          "manual": true
         }
       ]
     },
@@ -9940,6 +10159,65 @@
             "\\(\\dfrac{1}{2}\\ln\\dfrac{5}{4}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)",
             "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{5}-\\dfrac{1}{2}\\tan^{-1}\\dfrac{1}{2}\\)",
             "\\(\\ln\\dfrac{4}{5}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bbhs2022-ext2-q12aiv",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{2x+7}{x^2+10x+29}\\,dx\\)",
+          "hint": "Make the derivative of the denominator appear in the numerator, then complete the square.",
+          "steps": [
+            {
+              "explain": "The derivative of the denominator is \\(2x+10\\).",
+              "work": "\\(2x+7=(2x+10)-3\\)"
+            },
+            {
+              "explain": "Split the integral.",
+              "work": "\\(\\int\\dfrac{2x+10}{x^2+10x+29}\\,dx-\\int\\dfrac{3}{x^2+10x+29}\\,dx\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(x^2+10x+29=(x+5)^2+2^2\\)"
+            },
+            {
+              "explain": "First integral is a logarithm.",
+              "work": "\\(\\ln(x^2+10x+29)\\)"
+            },
+            {
+              "explain": "Second uses the inverse tan formula.",
+              "work": "\\(3\\cdot\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+5}{2}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\ln(x^2+10x+29)-\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Wrong sign or a lost factor in the inverse tan."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split, then complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12aiv",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln(x^2+10x+29)-\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)",
+            "\\(\\ln(x^2+10x+29)+\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)",
+            "\\(\\ln(x^2+10x+29)-3\\tan^{-1}\\dfrac{x+5}{2}+C\\)",
+            "\\(2\\ln(x^2+10x+29)-\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)"
           ],
           "answer": 0
         }
@@ -12373,6 +12651,65 @@
             "\\(x^2e^x-2xe^x-2e^x+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bbhs2022-ext2-q13d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use integration by parts to find \\(\\displaystyle\\int e^x\\cos10x\\,dx\\)",
+          "hint": "Apply parts twice; the original integral comes back.",
+          "steps": [
+            {
+              "explain": "Name the integral.",
+              "work": "\\(I=\\int e^x\\cos10x\\,dx\\)"
+            },
+            {
+              "explain": "Parts with \\(u=\\cos10x\\), \\(dv=e^x\\,dx\\).",
+              "work": "\\(I=e^x\\cos10x+10\\int e^x\\sin10x\\,dx\\)"
+            },
+            {
+              "explain": "Parts again with \\(u=\\sin10x\\).",
+              "work": "\\(\\int e^x\\sin10x\\,dx=e^x\\sin10x-10\\int e^x\\cos10x\\,dx\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(I=e^x\\cos10x+10e^x\\sin10x-100I\\)"
+            },
+            {
+              "explain": "Collect \\(I\\).",
+              "work": "\\(101I=e^x\\cos10x+10e^x\\sin10x\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(I=\\dfrac{e^x(\\cos10x+10\\sin10x)}{101}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A sign error on the second use of parts, or \\(1-100\\) used instead of \\(1+100\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "by parts",
+              "note": "The integral reappears."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{e^x(\\cos10x+10\\sin10x)}{101}+C\\)",
+            "\\(\\dfrac{e^x(\\cos10x-10\\sin10x)}{101}+C\\)",
+            "\\(\\dfrac{e^x(\\cos10x+10\\sin10x)}{99}+C\\)",
+            "\\(\\dfrac{e^x(10\\cos10x+\\sin10x)}{101}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13488,6 +13825,124 @@
             "\\(\\dfrac{1}{10}\\tan^5 2x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "bbhs2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the expression for \\(\\displaystyle\\int\\sin^3x\\,dx\\)?",
+          "hint": "For an odd power of sine, keep one \\(\\sin x\\) and change the rest into cosines.",
+          "steps": [
+            {
+              "explain": "Split off one factor of \\(\\sin x\\).",
+              "work": "\\(\\int\\sin^3x\\,dx=\\int\\sin^2x\\cdot\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(=\\int(1-\\cos^2x)\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Substitute \\(u=\\cos x\\).",
+              "work": "\\(du=-\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite in \\(u\\).",
+              "work": "\\(=-\\int(1-u^2)\\,du=\\int(u^2-1)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\dfrac{u^3}{3}-u+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(=\\dfrac{1}{3}\\cos^3x-\\cos x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating them does not give \\(\\sin^3x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Odd power: peel one factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\cos^3x-\\cos x+C\\)",
+            "\\(\\dfrac{1}{3}\\cos^3x+\\cos x+C\\)",
+            "\\(\\dfrac{1}{3}\\sin^3x-\\sin x+C\\)",
+            "\\(\\dfrac{1}{3}\\sin^3x+\\sin x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "bbhs2022-ext2-q12aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\sin^3x\\cos^2x\\,dx\\)",
+          "hint": "Sine has an odd power, so save one \\(\\sin x\\).",
+          "steps": [
+            {
+              "explain": "Save one \\(\\sin x\\).",
+              "work": "\\(\\int\\sin^2x\\cos^2x\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Change the rest to cosines.",
+              "work": "\\(\\int(1-\\cos^2x)\\cos^2x\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Let \\(u=\\cos x\\).",
+              "work": "\\(du=-\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(-\\int(u^2-u^4)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=-\\dfrac{u^3}{3}+\\dfrac{u^5}{5}+C\\)"
+            },
+            {
+              "explain": "Replace \\(u\\).",
+              "work": "\\(=\\dfrac{\\cos^5x}{5}-\\dfrac{\\cos^3x}{3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The sign from \\(du\\) was lost, or the wrong function was substituted."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Odd power of sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12aiii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\cos^5x}{5}-\\dfrac{\\cos^3x}{3}+C\\)",
+            "\\(\\dfrac{\\cos^3x}{3}-\\dfrac{\\cos^5x}{5}+C\\)",
+            "\\(\\dfrac{\\sin^4x}{4}\\cdot\\dfrac{\\cos^3x}{3}+C\\)",
+            "\\(\\dfrac{\\sin^5x}{5}-\\dfrac{\\sin^3x}{3}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18034,6 +18489,301 @@
             "number": "15c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(I_n=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^n\\theta\\,d\\theta,\\quad n=0,1,2,\\ldots\\)",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Explain why \\(I_n<I_{n-1}<I_{n-2}\\).",
+              "hint": "What happens to a number between 0 and 1 when you raise its power?",
+              "steps": [
+                {
+                  "explain": "On the open interval",
+                  "work": "\\(0<\\cos\\theta<1\\)"
+                },
+                {
+                  "explain": "Each extra factor of \\(\\cos\\theta\\) makes the value smaller.",
+                  "work": "\\(\\cos^n\\theta<\\cos^{n-1}\\theta<\\cos^{n-2}\\theta\\)"
+                },
+                {
+                  "explain": "Integrate over the same interval.",
+                  "work": "\\(I_n<I_{n-1}<I_{n-2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Compare the integrands."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "On \\((0,\\dfrac{\\pi}{2})\\), \\(0<\\cos\\theta<1\\), so higher powers are smaller.",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(ii) Prove that \\(I_n=\\dfrac{n-1}{n}I_{n-2},\\quad n=2,3,4,\\ldots\\)",
+              "hint": "Split off one \\(\\cos\\theta\\) and integrate by parts.",
+              "steps": [
+                {
+                  "explain": "Split the power.",
+                  "work": "\\(I_n=\\int_0^{\\frac{\\pi}{2}}\\cos^{n-1}\\theta\\cdot\\cos\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Parts.",
+                  "work": "\\(u=\\cos^{n-1}\\theta,\\ dv=\\cos\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\left[\\cos^{n-1}\\theta\\sin\\theta\\right]_0^{\\frac{\\pi}{2}}+(n-1)\\int_0^{\\frac{\\pi}{2}}\\cos^{n-2}\\theta\\sin^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "The bracket is zero. Use \\(\\sin^2\\theta=1-\\cos^2\\theta\\).",
+                  "work": "\\(I_n=(n-1)(I_{n-2}-I_n)\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(nI_n=(n-1)I_{n-2}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(I_n=\\dfrac{n-1}{n}I_{n-2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Integration by parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate by parts with \\(u=\\cos^{n-1}\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(iii) Deduce that \\(\\lim\\limits_{n\\to\\infty}I_n=\\lim\\limits_{n\\to\\infty}I_{n-1}\\).",
+              "hint": "Use (i) and (ii) together.",
+              "steps": [
+                {
+                  "explain": "From (ii).",
+                  "work": "\\(\\dfrac{I_n}{I_{n-2}}=1-\\dfrac{1}{n}\\to1\\)"
+                },
+                {
+                  "explain": "From (i).",
+                  "work": "\\(\\dfrac{I_n}{I_{n-2}}<\\dfrac{I_n}{I_{n-1}}<1\\)"
+                },
+                {
+                  "explain": "Squeeze.",
+                  "work": "\\(\\dfrac{I_n}{I_{n-1}}\\to1\\)"
+                },
+                {
+                  "explain": "The sequence is decreasing and positive, so it has a limit.",
+                  "work": "\\(\\lim I_n=\\lim I_{n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Squeeze with part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{I_n}{I_{n-2}}\\to1\\) and \\(I_{n-1}\\) is squeezed between.",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16aiv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iv) Use part ii) to show that \\(n\\times I_n\\times I_{n-1}=\\dfrac{\\pi}{2},\\quad n=1,2,3,\\ldots\\)",
+              "hint": "Show that the product stays the same when \\(n\\) goes down by 1.",
+              "steps": [
+                {
+                  "explain": "Substitute part (ii) for \\(I_n\\).",
+                  "work": "\\(nI_nI_{n-1}=(n-1)I_{n-2}I_{n-1}\\)"
+                },
+                {
+                  "explain": "The product has the same form with \\(n-1\\).",
+                  "work": "\\(nI_nI_{n-1}=(n-1)I_{n-1}I_{n-2}\\)"
+                },
+                {
+                  "explain": "Repeat down to \\(n=1\\).",
+                  "work": "\\(=1\\times I_1\\times I_0\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(I_0=\\dfrac{\\pi}{2},\\qquad I_1=\\int_0^{\\frac{\\pi}{2}}\\cos\\theta\\,d\\theta=1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(nI_nI_{n-1}=\\dfrac{\\pi}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "The product is invariant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16aiv",
+                "origin": "teacher"
+              },
+              "answer": "\\(nI_nI_{n-1}=(n-1)I_{n-1}I_{n-2}=\\cdots=1\\cdot I_1I_0=\\dfrac{\\pi}{2}\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q16av",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(v) Given that \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^{11}\\theta\\,d\\theta=\\dfrac{256}{693}\\), evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^{10}\\theta\\,d\\theta\\).",
+              "hint": "Use part (iv) with \\(n=11\\).",
+              "steps": [
+                {
+                  "explain": "Part (iv).",
+                  "work": "\\(11\\times I_{11}\\times I_{10}=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve for \\(I_{10}\\).",
+                  "work": "\\(I_{10}=\\dfrac{\\pi}{22I_{11}}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(I_{10}=\\dfrac{693\\pi}{22\\times256}\\)"
+                },
+                {
+                  "explain": "Cancel 11.",
+                  "work": "\\(=\\dfrac{63\\pi}{512}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A factor of 11 or 2 was lost."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "evaluate",
+                  "note": "Use \\(n=11\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16av",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{63\\pi}{512}\\)",
+                "\\(\\dfrac{693\\pi}{512}\\)",
+                "\\(\\dfrac{63\\pi}{256}\\)",
+                "\\(\\dfrac{512}{63\\pi}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q16avi",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(vi) Find an approximate value of \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^{2021}\\theta\\,d\\theta\\), to 4 significant figures.",
+              "hint": "For large \\(n\\), \\(I_n\\) and \\(I_{n-1}\\) are nearly equal.",
+              "steps": [
+                {
+                  "explain": "Use (iii): the neighbours are almost equal.",
+                  "work": "\\(I_{2020}\\approx I_{2021}\\)"
+                },
+                {
+                  "explain": "Use (iv).",
+                  "work": "\\(2021\\,I_{2021}^2\\approx\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(I_{2021}\\approx\\sqrt{\\dfrac{\\pi}{4042}}\\)"
+                },
+                {
+                  "explain": "Calculate.",
+                  "work": "\\(I_{2021}\\approx0.02788\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A factor of 2 or the square root was missed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "approximate",
+                  "note": "Use the limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "16avi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.02788\\)",
+                "\\(0.03944\\)",
+                "\\(0.001554\\)",
+                "\\(0.02225\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 360,
+          "xp": 6,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20111,6 +20861,65 @@
           ],
           "answer": 2,
           "solution": "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\dfrac{\\tan^3x}{x^5}\\,dx\\)"
+        },
+        {
+          "id": "bbhs2022-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Without evaluating the integrals, which one of the following integrals is greater than zero?",
+          "hint": "The limits are symmetric, so test each integrand for being odd or even, and check its sign.",
+          "steps": [
+            {
+              "explain": "An odd function integrates to zero over symmetric limits.",
+              "work": "\\(f(-x)=-f(x)\\Rightarrow\\int_{-a}^{a}f(x)\\,dx=0\\)"
+            },
+            {
+              "explain": "Option C: \\(x^3\\) is odd and \\(5+\\cos x\\) is even, so the integrand is odd.",
+              "work": "\\(\\text{integral}=0\\)"
+            },
+            {
+              "explain": "Option D: \\(\\tan^{-1}(x^3)\\) is odd.",
+              "work": "\\(\\text{integral}=0\\)"
+            },
+            {
+              "explain": "Option A: \\(e^{-x^2}\\le1\\), so the integrand is always negative.",
+              "work": "\\(e^{-x^2}-2\\le-1<0\\)"
+            },
+            {
+              "explain": "Option B: odd times odd is even, and both factors have the same sign, so it is never negative.",
+              "work": "\\(x^5\\sin x\\ge0\\ \\text{on}\\ \\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\)"
+            },
+            {
+              "explain": "So only B is positive.",
+              "work": "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x^5\\sin x\\,dx>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They are zero or negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greater than zero",
+              "note": "Use odd and even symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_{-1}^{1}\\left(e^{-x^2}-2\\right)dx\\)",
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x^5\\sin x\\,dx\\)",
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{x^3}{5+\\cos x}\\,dx\\)",
+            "\\(\\displaystyle\\int_{-2}^{2}\\tan^{-1}(x^3)\\,dx\\)"
+          ],
+          "answer": 1
         }
       ]
     },

@@ -2962,6 +2962,65 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the Cartesian equation of the line \\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr5\\end{pmatrix}+\\lambda\\begin{pmatrix}-3\\cr2\\end{pmatrix}\\)?",
+          "hint": "Write \\(x\\) and \\(y\\) separately in terms of \\(\\lambda\\), then remove \\(\\lambda\\).",
+          "steps": [
+            {
+              "explain": "Read the two components of the vector equation.",
+              "work": "\\(x=1-3\\lambda\\)\n\\(y=5+2\\lambda\\)"
+            },
+            {
+              "explain": "Make \\(\\lambda\\) the subject of the first equation.",
+              "work": "\\(\\lambda=\\dfrac{1-x}{3}\\)"
+            },
+            {
+              "explain": "Substitute into the second equation.",
+              "work": "\\(y=5+2\\left(\\dfrac{1-x}{3}\\right)\\)"
+            },
+            {
+              "explain": "Multiply every term by 3 to clear the fraction.",
+              "work": "\\(3y=15+2-2x\\)\n\\(3y=17-2x\\)"
+            },
+            {
+              "explain": "Collect all terms on one side.",
+              "work": "\\(2x+3y-17=0\\)"
+            },
+            {
+              "explain": "Check with the point (1, 5).",
+              "work": "\\(2(1)+3(5)-17=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They do not contain the point (1, 5) with the correct direction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Cartesian equation",
+              "note": "Eliminate the parameter."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x+3y-17=0\\)",
+            "\\(3x+2y+13=0\\)",
+            "\\(2x-3y-13=0\\)",
+            "\\(3x-2y+17=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4855,6 +4914,217 @@
             "\\(k=10\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "bbhs2022-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "With respect to a fixed origin \\(O\\), the straight lines \\(L_1\\) and \\(L_2\\) have respective vector equations \\(\\underset{\\sim}{r_1}=\\begin{bmatrix}-1\\cr5\\cr-1\\end{bmatrix}+\\lambda\\begin{bmatrix}1\\cr-2\\cr1\\end{bmatrix}\\) and \\(\\underset{\\sim}{r_2}=\\begin{bmatrix}-3\\cr1\\cr5\\end{bmatrix}+\\mu\\begin{bmatrix}1\\cr0\\cr-1\\end{bmatrix}\\) where \\(\\lambda\\) and \\(\\mu\\) are scalar parameters. The points \\(A\\) and \\(C\\) lie on \\(L_1\\) and \\(L_2\\), where \\(\\lambda=0\\) and \\(\\mu=0\\), respectively.",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q14ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(i) Find \\(|\\overrightarrow{AC}|\\), in exact surd form.",
+              "hint": "Find \\(A\\) and \\(C\\) first.",
+              "steps": [
+                {
+                  "explain": "The points.",
+                  "work": "\\(A=(-1,5,-1),\\qquad C=(-3,1,5)\\)"
+                },
+                {
+                  "explain": "The vector.",
+                  "work": "\\(\\overrightarrow{AC}=C-A=(-2,-4,6)\\)"
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\sqrt{4+16+36}=\\sqrt{56}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=2\\sqrt{14}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A component or the surd was simplified wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact surd form",
+                  "note": "Simplify the root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\sqrt{14}\\)",
+                "\\(\\sqrt{14}\\)",
+                "\\(2\\sqrt{10}\\)",
+                "\\(4\\sqrt{14}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q14aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that \\(L_1\\) and \\(L_2\\) intersect at some point \\(B\\) and find its coordinates.",
+              "hint": "Equate the components and check all three.",
+              "steps": [
+                {
+                  "explain": "The \\(j\\) components give \\(\\lambda\\) at once.",
+                  "work": "\\(5-2\\lambda=1\\Rightarrow\\lambda=2\\)"
+                },
+                {
+                  "explain": "The \\(i\\) components.",
+                  "work": "\\(-1+\\lambda=-3+\\mu\\Rightarrow\\mu=4\\)"
+                },
+                {
+                  "explain": "Check the \\(k\\) components.",
+                  "work": "\\(-1+2=1,\\qquad5-4=1\\)"
+                },
+                {
+                  "explain": "They agree, so the lines meet.",
+                  "work": "\\(B=(1,1,1)\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersect",
+                  "note": "Check the third equation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\lambda=2,\\ \\mu=4\\), so \\(B=(1,1,1)\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q14aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "(iii) Find the size of the angle \\(\\theta\\), between \\(L_1\\) and \\(L_2\\).",
+              "hint": "Use the direction vectors.",
+              "steps": [
+                {
+                  "explain": "Dot the direction vectors.",
+                  "work": "\\((1,-2,1)\\cdot(1,0,-1)=1+0-1=0\\)"
+                },
+                {
+                  "explain": "A zero dot product means a right angle.",
+                  "work": "\\(\\theta=90^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The dot product is zero, so no other angle is possible."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle",
+                  "note": "Direction vectors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(90^\\circ\\)",
+                "\\(60^\\circ\\)",
+                "\\(45^\\circ\\)",
+                "\\(30^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "bbhs2022-ext2-q14aiv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iv) The point \\(D\\) is such so that \\(ABCD\\) is a kite. Show that the area of the kite is \\(16\\sqrt3\\) square units.",
+              "hint": "The angle at \\(B\\) is a right angle and the kite splits into two equal triangles.",
+              "steps": [
+                {
+                  "explain": "Because \\(|AB|\\ne|BC|\\), the equal pairs of sides are \\(AB=AD\\) and \\(CB=CD\\). The diagonal \\(BD\\) splits it into two congruent triangles \\(ABC\\) and \\(ADC\\).",
+                  "work": "\\(\\text{Area}=2\\times\\text{Area of }\\triangle ABC\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find \\(AB\\).",
+                  "work": "\\(\\overrightarrow{AB}=(2,-4,2),\\qquad|AB|=\\sqrt{24}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find \\(BC\\).",
+                  "work": "\\(\\overrightarrow{BC}=(-4,0,4),\\qquad|BC|=\\sqrt{32}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The angle at \\(B\\) is \\(90^\\circ\\) from part (iii).",
+                  "work": "\\(\\text{Area}=2\\times\\dfrac{1}{2}\\times\\sqrt{24}\\times\\sqrt{32}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=\\sqrt{768}=\\sqrt{256\\times3}=16\\sqrt3\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "kite",
+                  "note": "Two congruent right triangles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "14aiv",
+                "origin": "teacher"
+              },
+              "answer": "\\(|AB|=\\sqrt{24}\\), \\(|BC|=\\sqrt{32}\\), right angle at \\(B\\), so area \\(=2\\times\\dfrac12\\sqrt{24}\\sqrt{32}=16\\sqrt3\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12743,6 +13013,251 @@
             "number": "15c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bbhs2022-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(\\underset{\\sim}{p}=\\dfrac{2}{3}\\underset{\\sim}{i}+\\dfrac{1}{3}\\underset{\\sim}{j}+\\dfrac{2}{3}\\underset{\\sim}{k}\\), \\(\\underset{\\sim}{q}=-\\dfrac{1}{3}\\underset{\\sim}{i}-\\dfrac{2}{3}\\underset{\\sim}{j}+\\dfrac{2}{3}\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{r}=\\dfrac{2}{3}\\underset{\\sim}{i}-\\dfrac{2}{3}\\underset{\\sim}{j}-\\dfrac{1}{3}\\underset{\\sim}{k}\\) be vectors in 3-dimensional space defined by perpendicular unit vectors \\(\\underset{\\sim}{i},\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{k}\\).",
+          "parts": [
+            {
+              "id": "bbhs2022-ext2-q11bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Show that \\(\\underset{\\sim}{p}\\) is a unit vector.",
+              "hint": "A unit vector has length 1.",
+              "steps": [
+                {
+                  "explain": "Use the length formula.",
+                  "work": "\\(|\\underset{\\sim}{p}|=\\sqrt{\\left(\\dfrac{2}{3}\\right)^2+\\left(\\dfrac{1}{3}\\right)^2+\\left(\\dfrac{2}{3}\\right)^2}\\)"
+                },
+                {
+                  "explain": "Square each component.",
+                  "work": "\\(=\\sqrt{\\dfrac{4}{9}+\\dfrac{1}{9}+\\dfrac{4}{9}}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(=\\sqrt{\\dfrac{9}{9}}=1\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "unit vector",
+                  "note": "Length equals 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(|\\underset{\\sim}{p}|=\\sqrt{\\dfrac{4}{9}+\\dfrac{1}{9}+\\dfrac{4}{9}}=1\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q11bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Show that \\(\\underset{\\sim}{p},\\underset{\\sim}{q}\\) and \\(\\underset{\\sim}{r}\\) are perpendicular to each other.",
+              "hint": "Perpendicular vectors have a dot product of zero. Check all three pairs.",
+              "steps": [
+                {
+                  "explain": "First pair.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=\\dfrac{-2-2+4}{9}=0\\)"
+                },
+                {
+                  "explain": "Second pair.",
+                  "work": "\\(\\underset{\\sim}{q}\\cdot\\underset{\\sim}{r}=\\dfrac{-2+4-2}{9}=0\\)"
+                },
+                {
+                  "explain": "Third pair.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{r}=\\dfrac{4-2-2}{9}=0\\)"
+                },
+                {
+                  "explain": "All three are zero.",
+                  "work": "So the vectors are mutually perpendicular. \\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Dot product zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "answer": "All three dot products are zero.",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q11biii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(iii) Given that \\(\\underset{\\sim}{s}=\\underset{\\sim}{p}+\\underset{\\sim}{q}+\\underset{\\sim}{r}\\), show that \\(\\underset{\\sim}{s}=\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\).",
+              "hint": "Add matching components.",
+              "steps": [
+                {
+                  "explain": "The \\(\\underset{\\sim}{i}\\) components.",
+                  "work": "\\(\\dfrac{2}{3}-\\dfrac{1}{3}+\\dfrac{2}{3}=1\\)"
+                },
+                {
+                  "explain": "The \\(\\underset{\\sim}{j}\\) components.",
+                  "work": "\\(\\dfrac{1}{3}-\\dfrac{2}{3}-\\dfrac{2}{3}=-1\\)"
+                },
+                {
+                  "explain": "The \\(\\underset{\\sim}{k}\\) components.",
+                  "work": "\\(\\dfrac{2}{3}+\\dfrac{2}{3}-\\dfrac{1}{3}=1\\)"
+                },
+                {
+                  "explain": "Write the sum.",
+                  "work": "\\(\\underset{\\sim}{s}=\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Component by component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "11biii",
+                "origin": "teacher"
+              },
+              "answer": "Add the components: \\(\\left(1,-1,1\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "bbhs2022-ext2-q11biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iv) Given that \\(\\underset{\\sim}{t}=\\dfrac{2}{\\sqrt3}\\underset{\\sim}{p}-\\sqrt3\\underset{\\sim}{q}+\\dfrac{1}{\\sqrt3}\\underset{\\sim}{r}\\), find \\(\\underset{\\sim}{s}\\cdot\\underset{\\sim}{t}\\).",
+              "hint": "Use that \\(p\\), \\(q\\), \\(r\\) are perpendicular unit vectors.",
+              "steps": [
+                {
+                  "explain": "Write both vectors in terms of \\(p,q,r\\).",
+                  "work": "\\(\\underset{\\sim}{s}\\cdot\\underset{\\sim}{t}=(\\underset{\\sim}{p}+\\underset{\\sim}{q}+\\underset{\\sim}{r})\\cdot\\left(\\dfrac{2}{\\sqrt3}\\underset{\\sim}{p}-\\sqrt3\\underset{\\sim}{q}+\\dfrac{1}{\\sqrt3}\\underset{\\sim}{r}\\right)\\)"
+                },
+                {
+                  "explain": "Cross terms are zero, and each vector dotted with itself is 1.",
+                  "work": "\\(=\\dfrac{2}{\\sqrt3}-\\sqrt3+\\dfrac{1}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(=\\dfrac{3}{\\sqrt3}-\\sqrt3=\\sqrt3-\\sqrt3=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A sign or a term was lost."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find",
+                  "note": "Orthonormal expansion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "11biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\)",
+                "\\(\\dfrac{3}{\\sqrt3}\\)",
+                "\\(2\\sqrt3\\)",
+                "\\(1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bbhs2022-ext2-q13b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the following two vectors, where \\(p\\) is a scalar constant, \\(\\underset{\\sim}{a}=6\\underset{\\sim}{i}+p\\underset{\\sim}{j}-13\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{b}=(1-4p)\\underset{\\sim}{i}+(p+3)\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\). Find the values of \\(p\\) if \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) are perpendicular.",
+          "hint": "Set the dot product equal to zero.",
+          "steps": [
+            {
+              "explain": "Perpendicular vectors have zero dot product.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
+            },
+            {
+              "explain": "Multiply matching components.",
+              "work": "\\(6(1-4p)+p(p+3)+(-13)(6)=0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(6-24p+p^2+3p-78=0\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(p^2-21p-72=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((p-24)(p+3)=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p=24\\ \\text{or}\\ p=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A sign slip, or one root was dropped."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2022 Year 12 Trial Examination Mathematics Extension 2",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=-3\\) or \\(24\\)",
+            "\\(p=3\\) or \\(-24\\)",
+            "\\(p=-3\\) only",
+            "\\(p=24\\) only"
+          ],
+          "answer": 0
         }
       ]
     },

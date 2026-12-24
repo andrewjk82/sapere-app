@@ -29,6 +29,7 @@ export const PAPERS = [
   // Year 12
   ['abb2020', 'Abbotsleigh', 2020, 12, 'Trial', A],
   ['abbotsleigh2020-ext1', 'Abbotsleigh', 2020, 12, 'Trial', E1],
+  ['bbhs2022-ext2', 'Blacktown Boys High School', 2022, 12, 'Trial', E2],
   ['abbotsleigh2021-ext2', 'Abbotsleigh', 2021, 12, 'Trial', E2],
   ['abbotsleigh2021-adv', 'Abbotsleigh', 2021, 12, 'Trial', A],
   ['abbotsleigh2025-ext2', 'Abbotsleigh', 2025, 12, 'Trial', E2],
