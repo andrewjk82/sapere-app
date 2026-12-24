@@ -5024,12 +5024,16 @@
               }
             },
             {
-              "explain": "\\(KM\\) equals \\(LN\\) (top and bottom of a small cylinder).",
+              "explain": "\\(KM\\) is the same displacement as \\(LN\\) on the small cylinders.",
               "work": "\\(\\overrightarrow{KM}=\\overrightarrow{LN}\\)"
             },
             {
-              "explain": "\\(MS\\) equals \\(TX\\) (same diagonal of an identical large cylinder).",
+              "explain": "\\(MS\\) matches the diagonal \\(TX\\) on the identical large cylinder.",
               "work": "\\(\\overrightarrow{MS}=\\overrightarrow{TX}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\overrightarrow{KS}=\\overrightarrow{LN}+\\overrightarrow{TX}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5067,8 +5071,16 @@
           "hint": "\\(Q\\) must use the same \\(\\lambda\\) in all three components.",
           "steps": [
             {
-              "explain": "Put \\(\\lambda=1\\).",
-              "work": "\\((1+3,\\ 5+7,\\ 3+5)=(4,12,8)\\)"
+              "explain": "A point is on the line for some \\(\\lambda\\).",
+              "work": "\\((1+3\\lambda,\\ 5+7\\lambda,\\ 3+5\\lambda)\\)"
+            },
+            {
+              "explain": "Try \\(\\lambda=1\\).",
+              "work": "\\((4,12,8)\\)"
+            },
+            {
+              "explain": "This matches one option.",
+              "work": "\\(Q(4,12,8)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5109,19 +5121,27 @@
           "hint": "Go through \\(O\\).",
           "steps": [
             {
-              "explain": "Write each through \\(O\\).",
-              "work": "\\(\\overrightarrow{PA}=\\overrightarrow{PO}+\\overrightarrow{OA},\\quad\\overrightarrow{PD}=\\overrightarrow{PO}+\\overrightarrow{OD}\\)",
+              "explain": "Go through the centre \\(O\\).",
+              "work": "\\(\\overrightarrow{PA}=\\overrightarrow{PO}+\\overrightarrow{OA}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"80.0,172.0 80.2,174.1 80.8,176.2 81.7,178.2 83.1,180.3 84.8,182.3 86.9,184.2 89.4,186.1 92.2,187.9 95.3,189.6 98.7,191.3 102.5,192.8 106.5,194.3 110.7,195.6 115.3,196.9 120.0,198.0 124.9,199.0 130.0,199.8 135.3,200.5 140.6,201.1 146.1,201.5 151.6,201.8 157.2,202.0 162.8,202.0 168.4,201.8 173.9,201.5 179.4,201.1 184.7,200.5 190.0,199.8 195.1,199.0 200.0,198.0 204.7,196.9 209.3,195.6 213.5,194.3 217.5,192.8 221.3,191.3 224.7,189.6 227.8,187.9 230.6,186.1 233.1,184.2 235.2,182.3 236.9,180.3 238.3,178.2 239.2,176.2 239.8,174.1 240.0,172.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"240.0,172.0 239.8,169.9 239.2,167.8 238.3,165.8 236.9,163.7 235.2,161.7 233.1,159.8 230.6,157.9 227.8,156.1 224.7,154.4 221.3,152.7 217.5,151.2 213.5,149.7 209.3,148.4 204.7,147.1 200.0,146.0 195.1,145.0 190.0,144.2 184.7,143.5 179.4,142.9 173.9,142.5 168.4,142.2 162.8,142.0 157.2,142.0 151.6,142.2 146.1,142.5 140.6,142.9 135.3,143.5 130.0,144.2 124.9,145.0 120.0,146.0 115.3,147.1 110.7,148.4 106.5,149.7 102.5,151.2 98.7,152.7 95.3,154.4 92.2,156.1 89.4,157.9 86.9,159.8 84.8,161.7 83.1,163.7 81.7,165.8 80.8,167.8 80.2,169.9 80.0,172.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"172.0\" x2=\"80.0\" y2=\"172.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"197.6\" y1=\"145.5\" x2=\"122.4\" y2=\"198.5\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"122.4\" y1=\"145.5\" x2=\"197.6\" y2=\"198.5\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"240.0\" y2=\"172.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"197.6\" y2=\"145.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"122.4\" y2=\"145.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"80.0\" y2=\"172.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"122.4\" y2=\"198.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"197.6\" y2=\"198.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"22.0\" x2=\"160.0\" y2=\"172.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"153.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"160.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"252.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"208.6\" y=\"139.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"111.4\" y=\"139.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"68.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"117.4\" y=\"213.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"202.6\" y=\"213.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
               }
             },
             {
-              "explain": "\\(OD=-OA\\).",
+              "explain": "\\(D\\) is the other end of the diameter.",
+              "work": "\\(\\overrightarrow{OD}=-\\overrightarrow{OA}\\)"
+            },
+            {
+              "explain": "Add the pair.",
               "work": "\\(\\overrightarrow{PA}+\\overrightarrow{PD}=2\\overrightarrow{PO}\\)"
             },
             {
-              "explain": "Same for the other two diameters and add.",
-              "work": "\\(\\text{sum}=6\\overrightarrow{PO}\\ \\blacksquare\\)"
+              "explain": "The same for the other diameters.",
+              "work": "\\(\\overrightarrow{PB}+\\overrightarrow{PE}=\\overrightarrow{PC}+\\overrightarrow{PF}=2\\overrightarrow{PO}\\)"
+            },
+            {
+              "explain": "Add all three.",
+              "work": "\\(6\\overrightarrow{PO}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9672,16 +9692,24 @@
               "hint": "\\(A\\) lies on \\(L_2\\).",
               "steps": [
                 {
-                  "explain": "Components on \\(L_2\\).",
+                  "explain": "\\(A\\) is on \\(L_2\\). Equate components.",
                   "work": "\\(-1+2\\lambda_2=-a,\\quad2-\\lambda_2=a\\)"
                 },
                 {
-                  "explain": "Add.",
-                  "work": "\\(\\lambda_2=-1,\\ a=3\\)"
+                  "explain": "Add twice the second to the first.",
+                  "work": "\\(3=a\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(\\lambda_2=-1\\)"
                 },
                 {
                   "explain": "Check the third.",
-                  "work": "\\(-2-7=-9=-3a\\)"
+                  "work": "\\(-2+7(-1)=-9=-3a\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(A(-3,3,-9)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9719,16 +9747,20 @@
               "hint": "Now put \\(A\\) on \\(L_1\\).",
               "steps": [
                 {
-                  "explain": "First component.",
-                  "work": "\\(6+3\\lambda_1=-3,\\ \\lambda_1=-3\\)"
+                  "explain": "Now \\(A\\) is on \\(L_1\\).",
+                  "work": "\\(6+a\\lambda_1=-3\\)"
                 },
                 {
-                  "explain": "Others.",
-                  "work": "\\(-3b=3,\\quad-3-3c=-9\\)"
+                  "explain": "With \\(a=3\\).",
+                  "work": "\\(\\lambda_1=-3\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(b=-1,\\ c=2\\)"
+                  "explain": "Second component.",
+                  "work": "\\(-3b=3\\ \\Rightarrow\\ b=-1\\)"
+                },
+                {
+                  "explain": "Third component.",
+                  "work": "\\(-3-3c=-9\\ \\Rightarrow\\ c=2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21382,12 +21414,24 @@
           "hint": "Dot product zero and length 5.",
           "steps": [
             {
-              "explain": "Perpendicular.",
-              "work": "\\(8\\alpha-6\\beta=0\\Rightarrow\\beta=\\dfrac{4\\alpha}{3}\\)"
+              "explain": "Perpendicular means zero dot product.",
+              "work": "\\(8\\alpha-6\\beta=0\\)"
             },
             {
-              "explain": "Length.",
-              "work": "\\(\\alpha^2+\\dfrac{16\\alpha^2}{9}=25,\\ \\alpha=\\pm3\\)"
+              "explain": "So",
+              "work": "\\(\\beta=\\dfrac{4\\alpha}{3}\\)"
+            },
+            {
+              "explain": "Use the length.",
+              "work": "\\(\\alpha^2+\\beta^2=25\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{25\\alpha^2}{9}=25\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\alpha=\\pm3\\)"
             },
             {
               "explain": "Pairs.",

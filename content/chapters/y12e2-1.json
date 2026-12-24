@@ -4730,15 +4730,27 @@
           "hint": "Split into two geometric series.",
           "steps": [
             {
-              "explain": "Sum.",
+              "explain": "Each line \\(x=p\\) meets the curve once, so add the \\(y\\) values.",
+              "work": "\\(\\sum_{p=1}^{\\infty}\\left(e^{-p}-e^{-2p}\\right)\\)"
+            },
+            {
+              "explain": "Split into two geometric series.",
               "work": "\\(\\sum e^{-p}-\\sum e^{-2p}\\)"
             },
             {
-              "explain": "Each limiting sum.",
-              "work": "\\(\\dfrac{1}{e-1}-\\dfrac{1}{e^2-1}\\)"
+              "explain": "First limiting sum, ratio \\(e^{-1}\\).",
+              "work": "\\(\\dfrac{e^{-1}}{1-e^{-1}}=\\dfrac{1}{e-1}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Second, ratio \\(e^{-2}\\).",
+              "work": "\\(\\dfrac{1}{e^2-1}\\)"
+            },
+            {
+              "explain": "Subtract over a common denominator.",
+              "work": "\\(\\dfrac{(e+1)-1}{e^2-1}\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\dfrac{e}{e^2-1}\\)"
             },
             {
@@ -4777,12 +4789,24 @@
           "hint": "Find \\(\\alpha\\beta\\) first.",
           "steps": [
             {
-              "explain": "Product.",
-              "work": "\\((1-i)(-1-i)=-2\\)"
+              "explain": "Multiply \\(\\alpha\\beta\\).",
+              "work": "\\((1-i)(-1-i)=-1-i+i+i^2\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(1-i-\\dfrac12=\\dfrac12-i\\)"
+              "explain": "Simplify.",
+              "work": "\\(\\alpha\\beta=-2\\)"
+            },
+            {
+              "explain": "Take the reciprocal.",
+              "work": "\\(\\dfrac{1}{\\alpha\\beta}=-\\dfrac12\\)"
+            },
+            {
+              "explain": "Add \\(\\alpha\\).",
+              "work": "\\(1-i-\\dfrac12\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\dfrac12-i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7469,16 +7493,28 @@
           "hint": "Use the formula, then find the square root of the discriminant.",
           "steps": [
             {
-              "explain": "Formula.",
-              "work": "\\(z=\\dfrac{1\\pm\\sqrt{-3+4i}}{2}\\)"
+              "explain": "Use the quadratic formula.",
+              "work": "\\(z=\\dfrac{1\\pm\\sqrt{1-4(1-i)}}{2}\\)"
             },
             {
-              "explain": "Square root.",
-              "work": "\\((1+2i)^2=-3+4i\\)"
+              "explain": "Simplify the discriminant.",
+              "work": "\\(\\Delta=-3+4i\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(z=1+i\\ \\text{or}\\ -i\\)"
+              "explain": "Find the square root: let \\((p+qi)^2=-3+4i\\).",
+              "work": "\\(p^2-q^2=-3,\\ pq=2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\sqrt{\\Delta}=\\pm(1+2i)\\)"
+            },
+            {
+              "explain": "Plus sign.",
+              "work": "\\(z=\\dfrac{2+2i}{2}=1+i\\)"
+            },
+            {
+              "explain": "Minus sign.",
+              "work": "\\(z=\\dfrac{-2i}{2}=-i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14569,15 +14605,23 @@
           "hint": "Simplify the multiplier first.",
           "steps": [
             {
-              "explain": "Powers.",
-              "work": "\\((1+i)^4=-4,\\quad(1-i)^2=-2i\\)"
+              "explain": "Simplify the numerator.",
+              "work": "\\((1+i)^4=(2i)^2=-4\\)"
+            },
+            {
+              "explain": "Simplify the denominator.",
+              "work": "\\((1-i)^2=-2i\\)"
             },
             {
               "explain": "Divide.",
               "work": "\\(\\dfrac{-4}{-2i}=-2i\\)"
             },
             {
-              "explain": "Multiplying by \\(-2i\\) turns \\(90°\\) clockwise and doubles the length.",
+              "explain": "Multiplying by \\(-2i\\) turns by \\(90^\\circ\\) clockwise and doubles the modulus.",
+              "work": "\\(-2i=2\\,\\mathrm{cis}(-90^\\circ)\\)"
+            },
+            {
+              "explain": "The point matching that move from \\(P\\) is \\(N\\).",
               "work": "\\(P\\to N\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"130.0\" x2=\"278.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,130.0 277.0,133.2 277.0,126.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"220.0\" x2=\"160.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"160.0,18.0 163.2,26.0 156.8,26.0\" fill=\"#1e293b\"/><text x=\"295.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"147.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"149.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><circle cx=\"123.0\" cy=\"95.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"113.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"193.0\" cy=\"97.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"183.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"228.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"51.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"91.0\" cy=\"198.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"78.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">K</text><circle cx=\"228.0\" cy=\"198.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"241.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"160.0\" y1=\"130.0\" x2=\"123.0\" y2=\"95.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"228.0\" y2=\"62.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
@@ -14619,16 +14663,28 @@
           "hint": "\\(\\overline{\\omega}=\\omega^2\\).",
           "steps": [
             {
-              "explain": "Replace the conjugate.",
-              "work": "\\(\\overline{\\omega}=\\omega^2,\\quad\\dfrac{4}{\\overline{\\omega}}=4\\omega\\)"
+              "explain": "For this cube root the conjugate is the square.",
+              "work": "\\(\\overline\\omega=\\omega^2\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac{\\omega^2+4\\omega-\\omega^2}{2\\omega^2}=\\dfrac{2}{\\omega}\\)"
+              "explain": "And the reciprocal of the conjugate is \\(\\omega^2\\)'s reciprocal.",
+              "work": "\\(\\dfrac{4}{\\overline\\omega}=4\\omega\\)"
+            },
+            {
+              "explain": "Substitute in the top.",
+              "work": "\\(\\omega^2+4\\omega-\\omega^2=4\\omega\\)"
+            },
+            {
+              "explain": "The bottom.",
+              "work": "\\(\\omega^2+\\omega^2=2\\omega^2\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{4\\omega}{2\\omega^2}=\\dfrac{2}{\\omega}\\)"
             },
             {
               "explain": "Since \\(|\\omega|=1\\).",
-              "work": "\\(2\\overline{\\omega}\\)"
+              "work": "\\(2\\overline\\omega\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14666,16 +14722,28 @@
           "hint": "Use de Moivre on each power.",
           "steps": [
             {
-              "explain": "Numerator.",
-              "work": "\\(i^5=i,\\ \\alpha^3=512i,\\ i^5\\alpha^3=-512\\)"
+              "explain": "Raise \\(\\alpha\\) to the third power.",
+              "work": "\\(\\alpha^3=512\\,\\mathrm{cis}\\dfrac{5\\pi}{2}=512i\\)"
             },
             {
-              "explain": "Denominator.",
+              "explain": "Simplify \\(i^5\\).",
+              "work": "\\(i^5=i\\)"
+            },
+            {
+              "explain": "Numerator.",
+              "work": "\\(i\\times512i=-512\\)"
+            },
+            {
+              "explain": "Square \\(\\beta\\) and double.",
               "work": "\\(2\\beta^2=32\\,\\mathrm{cis}\\dfrac{\\pi}{3}\\)"
             },
             {
               "explain": "Divide.",
-              "work": "\\(-16\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{3}\\right)=-8+8\\sqrt3\\,i\\)"
+              "work": "\\(-16\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Cartesian form.",
+              "work": "\\(-8+8\\sqrt3\\,i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14713,19 +14781,23 @@
           "hint": "It is a geometric series.",
           "steps": [
             {
-              "explain": "Ratio.",
-              "work": "\\(r=\\dfrac{\\alpha^3}{2}=\\dfrac{1}{16}e^{3i\\theta},\\ |r|<1\\)"
+              "explain": "Find the common ratio.",
+              "work": "\\(r=\\dfrac{\\alpha^3}{2}=\\dfrac{1}{16}e^{3i\\theta}\\)"
             },
             {
-              "explain": "Sum.",
-              "work": "\\(\\dfrac{1}{1-r}=\\dfrac{16}{16-e^{3i\\theta}}\\)"
+              "explain": "Its modulus is less than 1, so sum.",
+              "work": "\\(S=\\dfrac{1}{1-r}\\)"
             },
             {
-              "explain": "Multiply by the conjugate.",
+              "explain": "Simplify.",
+              "work": "\\(S=\\dfrac{16}{16-e^{3i\\theta}}\\)"
+            },
+            {
+              "explain": "Multiply by the conjugate of the bottom.",
               "work": "\\(\\dfrac{16(16-e^{-3i\\theta})}{257-32\\cos3\\theta}\\)"
             },
             {
-              "explain": "Real part.",
+              "explain": "Take the real part.",
               "work": "\\(\\dfrac{256-16\\cos3\\theta}{257-32\\cos3\\theta}\\ \\blacksquare\\)"
             }
           ],
@@ -19379,14 +19451,14 @@
           "steps": [
             {
               "explain": "\\(AC\\) is \\(AB\\) turned anticlockwise by \\(\\dfrac{\\pi}{3}\\) and doubled.",
-              "work": "\\(\\gamma-\\alpha=2\\,\\mathrm{cis}\\dfrac{\\pi}{3}(\\beta-\\alpha)\\)",
+              "work": "\\(\\gamma-\\alpha=2\\,\\mathrm{cis}\\dfrac{\\pi}{3}\\,(\\beta-\\alpha)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"215.0\" x2=\"263.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"270.0,215.0 262.0,218.2 262.0,211.8\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"228.0\" x2=\"55.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"55.0,18.0 58.2,26.0 51.8,26.0\" fill=\"#1e293b\"/><text x=\"280.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"42.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"42.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><polygon points=\"130.0,170.0 184.0,126.0 100.0,52.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"184.0\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"100.0\" y2=\"52.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"148.4,154.6 147.3,153.3 146.1,152.2 144.8,151.1 143.4,150.1 142.0,149.2 140.5,148.4 139.0,147.7 137.4,147.2 135.8,146.7 134.2,146.4 132.5,146.1 130.8,146.0 129.2,146.0 127.5,146.1 125.8,146.4 124.2,146.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"125.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(α)</text><text x=\"211.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(β)</text><text x=\"112.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(γ)</text></svg>"
               }
             },
             {
               "explain": "Expand the multiplier.",
-              "work": "\\(2\\,\\mathrm{cis}\\dfrac{\\pi}{3}=1+i\\sqrt3\\)"
+              "work": "\\(2\\left(\\dfrac12+\\dfrac{\\sqrt3}{2}i\\right)=1+i\\sqrt3\\)"
             },
             {
               "explain": "So",

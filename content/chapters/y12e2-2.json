@@ -4297,12 +4297,24 @@
           "hint": "Negating “for every” gives “there exists”.",
           "steps": [
             {
-              "explain": "Negate the implication.",
-              "work": "\\(\\neg(P\\Rightarrow(Q\\wedge R))\\equiv P\\wedge(\\neg Q\\vee\\neg R)\\)"
+              "explain": "Name the parts.",
+              "work": "\\(P\\Rightarrow(Q\\wedge R)\\)"
             },
             {
-              "explain": "Change the quantifier.",
-              "work": "\\(\\forall\\to\\exists\\)"
+              "explain": "The negation of an implication is this.",
+              "work": "\\(P\\wedge\\neg(Q\\wedge R)\\)"
+            },
+            {
+              "explain": "Use De Morgan.",
+              "work": "\\(P\\wedge(\\neg Q\\vee\\neg R)\\)"
+            },
+            {
+              "explain": "Negate the quantifier.",
+              "work": "\\(\\forall\\ \\to\\ \\exists\\)"
+            },
+            {
+              "explain": "In words.",
+              "work": "\\(\\text{There is such a polynomial whose degree is not three or whose coefficients are not real.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6829,16 +6841,24 @@
           "hint": "Write the converse, then put \\(n=2p+1\\).",
           "steps": [
             {
-              "explain": "Converse.",
+              "explain": "The converse swaps the two parts.",
               "work": "\\(n\\ \\text{odd}\\Rightarrow n^3+n\\ \\text{even}\\)"
             },
             {
-              "explain": "Let \\(n=2p+1\\).",
+              "explain": "Write \\(n\\) as odd.",
+              "work": "\\(n=2p+1\\)"
+            },
+            {
+              "explain": "Expand.",
               "work": "\\((2p+1)^3+(2p+1)=8p^3+12p^2+8p+2\\)"
             },
             {
-              "explain": "Factor 2.",
-              "work": "\\(2(4p^3+6p^2+4p+1)\\ \\text{is even}\\ \\blacksquare\\)"
+              "explain": "Factor out 2.",
+              "work": "\\(2(4p^3+6p^2+4p+1)\\)"
+            },
+            {
+              "explain": "This is even, so the converse is true.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6867,16 +6887,24 @@
           "hint": "Assume it is a fraction.",
           "steps": [
             {
-              "explain": "Assume \\(\\log_75=\\dfrac pq\\) with positive integers \\(p,q\\).",
+              "explain": "Assume the number is rational.",
+              "work": "\\(\\log_75=\\dfrac pq,\\quad p,q\\ \\text{positive integers}\\)"
+            },
+            {
+              "explain": "In index form.",
               "work": "\\(7^{\\frac pq}=5\\)"
             },
             {
-              "explain": "Raise to power \\(q\\).",
+              "explain": "Raise to the power \\(q\\).",
               "work": "\\(7^p=5^q\\)"
             },
             {
-              "explain": "Left side has only the prime 7, right side only the prime 5. This contradicts uniqueness.",
-              "work": "\\(\\log_75\\ \\text{is irrational}\\ \\blacksquare\\)"
+              "explain": "The left side has only the prime 7, the right only 5.",
+              "work": "\\(\\text{two factorisations of one number}\\)"
+            },
+            {
+              "explain": "This contradicts uniqueness.",
+              "work": "\\(\\log_75\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6911,11 +6939,19 @@
               "hint": "A geometric series with ratio \\(-\\dfrac yx\\).",
               "steps": [
                 {
-                  "explain": "Sum \\(n\\) terms.",
-                  "work": "\\(\\dfrac{x^{n-1}\\left(1-\\left(-\\dfrac yx\\right)^n\\right)}{1+\\dfrac yx}\\)"
+                  "explain": "The terms form a geometric series with ratio \\(-\\dfrac yx\\) and \\(n\\) terms.",
+                  "work": "\\(r=-\\dfrac yx\\)"
                 },
                 {
-                  "explain": "\\(n\\) odd.",
+                  "explain": "Sum formula.",
+                  "work": "\\(\\dfrac{x^{n-1}\\left(1-r^n\\right)}{1-r}\\)"
+                },
+                {
+                  "explain": "For odd \\(n\\), \\(r^n=-\\left(\\dfrac yx\\right)^n\\).",
+                  "work": "\\(1+\\dfrac{y^n}{x^n}\\)"
+                },
+                {
+                  "explain": "Simplify.",
                   "work": "\\(\\dfrac{x^n+y^n}{x+y}\\)"
                 },
                 {
@@ -6954,12 +6990,20 @@
               "hint": "Put \\(x=4\\), \\(y=2\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(\\dfrac{4^n+2^n}{6}=4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}\\)"
+                  "explain": "Put \\(x=4\\), \\(y=2\\) in (i).",
+                  "work": "\\(\\dfrac{4^n+2^n}{4+2}=4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}\\)"
                 },
                 {
-                  "explain": "The right side is an integer.",
-                  "work": "\\(6\\mid4^n+2^n\\ \\blacksquare\\)"
+                  "explain": "The right side is a sum of integers.",
+                  "work": "\\(\\text{integer}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(4^n+2^n=6k\\)"
+                },
+                {
+                  "explain": "Hence divisible by 6.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6999,15 +7043,23 @@
           "hint": "Use place value.",
           "steps": [
             {
-              "explain": "Place value.",
+              "explain": "Write the number with place values.",
               "work": "\\(N=100\\alpha+10\\beta+\\delta\\)"
             },
             {
-              "explain": "Regroup.",
-              "work": "\\(N=3(33\\alpha+3\\beta)+(\\alpha+\\beta+\\delta)\\)"
+              "explain": "Split off the digit sum.",
+              "work": "\\(N=99\\alpha+9\\beta+(\\alpha+\\beta+\\delta)\\)"
             },
             {
-              "explain": "Both parts divide by 3.",
+              "explain": "The first part is a multiple of 3.",
+              "work": "\\(3(33\\alpha+3\\beta)\\)"
+            },
+            {
+              "explain": "The second is given divisible by 3.",
+              "work": "\\(\\alpha+\\beta+\\delta=3m\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(3\\mid N\\ \\blacksquare\\)"
             }
           ],
@@ -7037,15 +7089,23 @@
           "hint": "Subtract the two expressions.",
           "steps": [
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the given expression from the target.",
               "work": "\\((abcd+efgh)-(abef+cdgh)\\)"
             },
             {
               "explain": "Group.",
-              "work": "\\(ab(cd-ef)-gh(cd-ef)=(ab-gh)(cd-ef)\\)"
+              "work": "\\(ab(cd-ef)-gh(cd-ef)\\)"
             },
             {
-              "explain": "Both terms on the right of \\(abcd+efgh=(abef+cdgh)+(ab-gh)(cd-ef)\\) divide by \\(ab-gh\\).",
+              "explain": "Factorise.",
+              "work": "\\((ab-gh)(cd-ef)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(abcd+efgh=(abef+cdgh)+(ab-gh)(cd-ef)\\)"
+            },
+            {
+              "explain": "Both terms on the right are divisible by \\(ab-gh\\).",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -10495,8 +10555,20 @@
           "hint": "Negate both parts and swap them.",
           "steps": [
             {
-              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) is not \\(Q\\Rightarrow\\) not \\(P\\).",
+              "explain": "Name the parts.",
+              "work": "\\(P:\\ \\text{four equal sides},\\quad Q:\\ \\text{rhombus}\\)"
+            },
+            {
+              "explain": "The contrapositive is this.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "The quantifier stays.",
+              "work": "\\(\\forall\\ \\text{quadrilaterals}\\)"
+            },
+            {
+              "explain": "In words.",
+              "work": "\\(\\text{If it is not a rhombus, then the four sides are not equal.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16797,7 +16869,11 @@
           "hint": "Regroup in pairs.",
           "steps": [
             {
-              "explain": "Regroup.",
+              "explain": "Split each fraction.",
+              "work": "\\(\\dfrac ba+\\dfrac ca+\\dfrac cb+\\dfrac ab+\\dfrac ac+\\dfrac bc\\)"
+            },
+            {
+              "explain": "Pair reciprocals.",
               "work": "\\(\\left(\\dfrac ab+\\dfrac ba\\right)+\\left(\\dfrac bc+\\dfrac cb\\right)+\\left(\\dfrac ca+\\dfrac ac\\right)\\)"
             },
             {
@@ -16805,7 +16881,11 @@
               "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
             },
             {
-              "explain": "Add three.",
+              "explain": "The same for the other pairs.",
+              "work": "\\(\\ge2+2+2\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\ge6\\ \\blacksquare\\)"
             }
           ],
@@ -21929,15 +22009,23 @@
           "hint": "Prove \\(n=1\\), then multiply by 3.",
           "steps": [
             {
-              "explain": "\\(n=1\\).",
-              "work": "\\(3\\ge3\\)"
+              "explain": "Check \\(n=1\\).",
+              "work": "\\(3\\ge1+3-1=3\\)"
             },
             {
-              "explain": "Assume for \\(n=k\\), then multiply by 3.",
+              "explain": "Assume it for \\(n=k\\).",
+              "work": "\\(3^k\\ge k^2+3k-1\\)"
+            },
+            {
+              "explain": "Multiply by 3.",
               "work": "\\(3^{k+1}\\ge3k^2+9k-3\\)"
             },
             {
-              "explain": "Compare with the target \\((k+1)^2+3(k+1)-1=k^2+5k+3\\).",
+              "explain": "The target is this.",
+              "work": "\\((k+1)^2+3(k+1)-1=k^2+5k+3\\)"
+            },
+            {
+              "explain": "The difference is not negative for \\(k\\ge1\\).",
               "work": "\\(2k^2+4k-6=2(k+3)(k-1)\\ge0\\)"
             },
             {

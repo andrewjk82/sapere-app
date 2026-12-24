@@ -4952,16 +4952,20 @@
           "hint": "Let \\(y=1+\\dfrac{1}{x}\\) and make \\(x\\) the subject.",
           "steps": [
             {
-              "explain": "New root.",
-              "work": "\\(y=1+\\dfrac1x\\)"
+              "explain": "Write the new root.",
+              "work": "\\(y=\\dfrac{x+1}{x}=1+\\dfrac1x\\)"
             },
             {
               "explain": "Make \\(x\\) the subject.",
               "work": "\\(x=\\dfrac{1}{y-1}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "\\(x\\) satisfies \\(P\\).",
               "work": "\\(P\\left(\\dfrac{1}{y-1}\\right)=0\\)"
+            },
+            {
+              "explain": "Rename the variable.",
+              "work": "\\(P\\left(\\dfrac{1}{x-1}\\right)=0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5005,8 +5009,16 @@
               "hint": "Replace \\(x\\) by \\(x-1\\).",
               "steps": [
                 {
-                  "explain": "\\(x-1\\) is a root of the first equation.",
-                  "work": "\\(x=1+i,\\ 1+x_k\\)"
+                  "explain": "The equation is the original one with \\(x-1\\) in place of \\(x\\).",
+                  "work": "\\((x-1)^{4n-1}+i=0\\)"
+                },
+                {
+                  "explain": "So \\(x-1\\) takes each old root.",
+                  "work": "\\(x-1=i,x_1,\\ldots,x_{4n-2}\\)"
+                },
+                {
+                  "explain": "Add 1.",
+                  "work": "\\(x=1+i,\\ 1+x_1,\\ \\ldots,\\ 1+x_{4n-2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -5044,15 +5056,19 @@
               "hint": "Use the product of roots.",
               "steps": [
                 {
-                  "explain": "Constant term of \\((x-1)^{4n-1}+i\\).",
+                  "explain": "Find the constant term of \\((x-1)^{4n-1}+i\\).",
                   "work": "\\((-1)^{4n-1}+i=-1+i\\)"
                 },
                 {
-                  "explain": "Odd degree: product is minus the constant.",
+                  "explain": "The degree is odd, so the product of roots is minus the constant.",
+                  "work": "\\(1-i\\)"
+                },
+                {
+                  "explain": "So",
                   "work": "\\((1+i)(1+x_1)\\cdots(1+x_{4n-2})=1-i\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by \\(1+i\\).",
                   "work": "\\(\\dfrac{1-i}{1+i}=-i\\ \\blacksquare\\)"
                 }
               ],
@@ -12169,11 +12185,15 @@
               "hint": "Use the compound angle formulas.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\((\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta)+(\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta)\\)"
+                  "explain": "Expand the first.",
+                  "work": "\\(\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Expand the second.",
+                  "work": "\\(\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta\\)"
+                },
+                {
+                  "explain": "Add; the cosine terms cancel.",
                   "work": "\\(2\\sin\\alpha\\cos\\beta\\ \\blacksquare\\)"
                 }
               ],
@@ -12203,16 +12223,24 @@
               "hint": "Turn the middle term into a sum.",
               "steps": [
                 {
-                  "explain": "Use (i).",
+                  "explain": "Choose \\(\\alpha=\\dfrac{3x}{2}\\), \\(\\beta=\\dfrac x2\\) in (i).",
                   "work": "\\(2\\sin\\dfrac{3x}{2}\\cos\\dfrac x2=\\sin2x+\\sin x\\)"
                 },
                 {
-                  "explain": "Equation.",
+                  "explain": "Substitute in the equation.",
+                  "work": "\\(2\\sin2x+2\\sin x=0\\)"
+                },
+                {
+                  "explain": "Use the double angle.",
                   "work": "\\(2\\sin x(2\\cos x+1)=0\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(x=0,\\ \\pm\\pi,\\ \\pm\\dfrac{2\\pi}{3}\\)"
+                  "explain": "First factor.",
+                  "work": "\\(x=0,\\ \\pm\\pi\\)"
+                },
+                {
+                  "explain": "Second factor.",
+                  "work": "\\(\\cos x=-\\dfrac12\\ \\Rightarrow\\ x=\\pm\\dfrac{2\\pi}{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12261,7 +12289,7 @@
           "hint": "\\(\\beta=\\dfrac{\\pi}{2}-\\alpha\\).",
           "steps": [
             {
-              "explain": "Complementary.",
+              "explain": "Complementary angles add to a right angle.",
               "work": "\\(\\beta=\\dfrac{\\pi}{2}-\\alpha\\)"
             },
             {
@@ -12270,6 +12298,10 @@
             },
             {
               "explain": "Multiply.",
+              "work": "\\(\\tan\\alpha\\cot\\alpha=1\\)"
+            },
+            {
+              "explain": "So",
               "work": "\\(\\tan\\alpha\\tan\\beta=1\\ \\blacksquare\\)"
             }
           ],

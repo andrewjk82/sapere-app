@@ -2045,16 +2045,28 @@
           "hint": "Replace \\(\\sin x\\) and \\(dx\\), then use partial fractions.",
           "steps": [
             {
-              "explain": "Substitute.",
+              "explain": "Use the \\(t\\) formulas and limits 0 to 1.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(\\int_0^1\\dfrac{6\\,dt}{2t^2+5t+2}\\)"
             },
             {
+              "explain": "Factorise.",
+              "work": "\\(2t^2+5t+2=(2t+1)(t+2)\\)"
+            },
+            {
               "explain": "Partial fractions.",
-              "work": "\\(\\int_0^1\\left(\\dfrac{4}{2t+1}-\\dfrac{2}{t+2}\\right)dt\\)"
+              "work": "\\(\\dfrac{4}{2t+1}-\\dfrac{2}{t+2}\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\left[2\\ln(2t+1)-2\\ln(t+2)\\right]_0^1=2\\ln2\\)"
+              "work": "\\(\\left[2\\ln(2t+1)-2\\ln(t+2)\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(2\\ln2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
