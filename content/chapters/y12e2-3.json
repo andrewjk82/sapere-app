@@ -5265,6 +5265,65 @@
             "\\((z^2-4z+5)(z^2-2z+3)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many distinct roots does the equation \\((z^4-1)(z^2+3iz-2)=0\\) have in \\(\\mathbb{C}\\) ?",
+          "hint": "Find the roots of each bracket, then check for repeats.",
+          "steps": [
+            {
+              "explain": "A product is zero when one of the factors is zero, so solve each bracket separately.",
+              "work": "\\(z^4-1=0\\quad\\text{or}\\quad z^2+3iz-2=0\\)"
+            },
+            {
+              "explain": "Factorise the first bracket as a difference of squares, twice.",
+              "work": "\\(z^4-1=(z^2-1)(z^2+1)\\)\n\\(=(z-1)(z+1)(z-i)(z+i)\\)"
+            },
+            {
+              "explain": "So the first bracket gives four roots.",
+              "work": "\\(z=1,\\ -1,\\ i,\\ -i\\)"
+            },
+            {
+              "explain": "Factorise the second bracket. We need two numbers with sum \\(3i\\) and product \\(-2\\): these are \\(i\\) and \\(2i\\), since \\(i\\times2i=-2\\).",
+              "work": "\\(z^2+3iz-2=(z+i)(z+2i)\\)"
+            },
+            {
+              "explain": "So the second bracket gives",
+              "work": "\\(z=-i,\\ -2i\\)"
+            },
+            {
+              "explain": "The root \\(-i\\) appears in both lists, so count it once.",
+              "work": "\\(\\{1,\\ -1,\\ i,\\ -i,\\ -2i\\}\\)\n\\(\\text{5 distinct roots}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "6 counts \\(-i\\) twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distinct roots",
+              "note": "Do not count a repeated root twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -17041,6 +17100,174 @@
             "school": "Baulkham Hills High School",
             "grade": "12",
             "number": "13b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Complex numbers and roots of unity.",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-ext2-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove that: \\(\\dfrac{\\cos\\theta+i\\sin\\theta-1}{\\cos\\theta+i\\sin\\theta+1}=i\\tan\\dfrac{\\theta}{2}\\).",
+              "hint": "Use half angles.",
+              "steps": [
+                {
+                  "explain": "Write the half-angle identities.",
+                  "work": "\\(\\cos\\theta-1=-2\\sin^2\\dfrac{\\theta}{2},\\quad\\cos\\theta+1=2\\cos^2\\dfrac{\\theta}{2}\\)\n\\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Rewrite the top.",
+                  "work": "\\(-2\\sin^2\\dfrac{\\theta}{2}+2i\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Take out \\(2i\\sin\\dfrac{\\theta}{2}\\), using \\(i^2=-1\\).",
+                  "work": "\\(2i\\sin\\dfrac{\\theta}{2}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Rewrite the bottom and take out \\(2\\cos\\dfrac{\\theta}{2}\\).",
+                  "work": "\\(2\\cos\\dfrac{\\theta}{2}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Cancel the common bracket.",
+                  "work": "\\(\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}=i\\tan\\dfrac{\\theta}{2}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Half-angle formulas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "Use the half-angle identities and factor \\(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Find the roots of the equation \\(w^5=1\\). Leave your answers in polar form with principal arguments.",
+              "hint": "Write 1 in polar form with all its arguments.",
+              "steps": [
+                {
+                  "explain": "Let \\(w=r(\\cos\\phi+i\\sin\\phi)\\) and write 1 with every possible argument.",
+                  "work": "\\(1=\\cos2k\\pi+i\\sin2k\\pi\\)"
+                },
+                {
+                  "explain": "Apply De Moivre to the left side.",
+                  "work": "\\(r^5(\\cos5\\phi+i\\sin5\\phi)=\\cos2k\\pi+i\\sin2k\\pi\\)"
+                },
+                {
+                  "explain": "Compare moduli and arguments.",
+                  "work": "\\(r=1,\\quad5\\phi=2k\\pi\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\phi=\\dfrac{2k\\pi}{5}\\)"
+                },
+                {
+                  "explain": "Principal arguments lie in \\((-\\pi,\\pi]\\), so use \\(k=0,\\pm1,\\pm2\\).",
+                  "work": "\\(w=\\cos\\dfrac{2k\\pi}{5}+i\\sin\\dfrac{2k\\pi}{5}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C gives arguments greater than \\(\\pi\\), which are not principal."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "principal arguments",
+                  "note": "k = 0, ±1, ±2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(w=\\cos\\dfrac{2k\\pi}{5}+i\\sin\\dfrac{2k\\pi}{5}\\) for \\(k=0,\\pm1,\\pm2\\)",
+                "\\(w=\\cos\\dfrac{k\\pi}{5}+i\\sin\\dfrac{k\\pi}{5}\\) for \\(k=0,\\pm1,\\pm2\\)",
+                "\\(w=\\cos\\dfrac{2k\\pi}{5}+i\\sin\\dfrac{2k\\pi}{5}\\) for \\(k=0,1,2,3,4\\)",
+                "\\(w=\\cos\\dfrac{(2k+1)\\pi}{5}+i\\sin\\dfrac{(2k+1)\\pi}{5}\\) for \\(k=0,\\pm1,\\pm2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q16aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "(iii) Hence show that the roots of the equation \\(\\left(\\dfrac{2+z}{2-z}\\right)^5=1\\) are \\(z=2i\\tan\\left(\\dfrac{k\\pi}{5}\\right)\\) where \\(k=0,\\pm1,\\pm2\\).",
+              "hint": "Let w be the bracket and make z the subject.",
+              "steps": [
+                {
+                  "explain": "Let the bracket be \\(w\\). Then \\(w\\) is a fifth root of 1.",
+                  "work": "\\(w=\\dfrac{2+z}{2-z},\\quad w^5=1\\)"
+                },
+                {
+                  "explain": "Multiply out to make \\(z\\) the subject.",
+                  "work": "\\(w(2-z)=2+z\\)"
+                },
+                {
+                  "explain": "Collect the \\(z\\) terms.",
+                  "work": "\\(2w-2=z+wz=z(w+1)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(z=2\\left(\\dfrac{w-1}{w+1}\\right)\\)"
+                },
+                {
+                  "explain": "Substitute \\(w=\\cos\\theta+i\\sin\\theta\\) with \\(\\theta=\\dfrac{2k\\pi}{5}\\) and use (i).",
+                  "work": "\\(z=2i\\tan\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Halve the angle.",
+                  "work": "\\(z=2i\\tan\\dfrac{k\\pi}{5},\\quad k=0,\\pm1,\\pm2\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence show",
+                  "note": "Use (i) and (ii)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(w=\\dfrac{2+z}{2-z}\\), so \\(z=\\dfrac{2(w-1)}{w+1}\\), then use (i) with \\(\\theta=\\dfrac{2k\\pi}{5}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "16a",
             "origin": "teacher"
           }
         }

@@ -8576,6 +8576,136 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q13d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line. Its displacement \\(x\\) metres from the origin \\(O\\) after \\(t\\) seconds is given by \\(x=\\cos2t+\\sin2t+1\\).",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-ext2-q13di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Prove that the particle is moving in simple harmonic motion centred at \\(x=1\\).",
+              "hint": "Differentiate twice and compare with \\(-n^2(x-c)\\).",
+              "steps": [
+                {
+                  "explain": "SHM about \\(x=c\\) means the acceleration has the form \\(-n^2(x-c)\\). So find the acceleration.",
+                  "work": "\\(\\ddot x=-n^2(x-c)\\)"
+                },
+                {
+                  "explain": "Differentiate once.",
+                  "work": "\\(\\dot x=-2\\sin2t+2\\cos2t\\)"
+                },
+                {
+                  "explain": "Differentiate again.",
+                  "work": "\\(\\ddot x=-4\\cos2t-4\\sin2t\\)"
+                },
+                {
+                  "explain": "Take out \\(-4\\).",
+                  "work": "\\(\\ddot x=-4(\\cos2t+\\sin2t)\\)"
+                },
+                {
+                  "explain": "From the displacement, \\(\\cos2t+\\sin2t=x-1\\).",
+                  "work": "\\(\\ddot x=-4(x-1)\\)"
+                },
+                {
+                  "explain": "This is SHM with \\(n=2\\) and centre \\(x=1\\).",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simple harmonic motion",
+                  "note": "SHM form of acceleration."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\ddot x=-4(x-1)\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q13dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) Find the first three times after \\(t=0\\) the particle is moving at a speed of \\(2\\) m/s.",
+              "hint": "Speed is \\(|v|\\), so solve \\(v=2\\) and \\(v=-2\\).",
+              "steps": [
+                {
+                  "explain": "Speed is the size of the velocity, so both signs count.",
+                  "work": "\\(|\\dot x|=|2\\cos2t-2\\sin2t|=2\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
+                  "work": "\\(|\\cos2t-\\sin2t|=1\\)"
+                },
+                {
+                  "explain": "Use the auxiliary angle method.",
+                  "work": "\\(\\cos2t-\\sin2t=\\sqrt2\\cos\\left(2t+\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos\\left(2t+\\dfrac{\\pi}{4}\\right)=\\pm\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "These are all the odd multiples of \\(\\dfrac{\\pi}{4}\\).",
+                  "work": "\\(2t+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\ldots\\)"
+                },
+                {
+                  "explain": "Solve for \\(t\\).",
+                  "work": "\\(t=0,\\ \\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{4},\\ \\ldots\\)"
+                },
+                {
+                  "explain": "The question asks for times after \\(t=0\\).",
+                  "work": "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C keeps only one sign of the velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first three times",
+                  "note": "Both signs of velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{4}\\)",
+                "\\(t=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8}\\)",
+                "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4}\\)",
+                "\\(t=\\dfrac{\\pi}{2},\\ \\pi,\\ \\dfrac{3\\pi}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14453,6 +14583,284 @@
             "school": "Manly",
             "grade": "12",
             "number": "11e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is undergoing simple harmonic motion centred at the origin. Its velocity, \\(v\\) metres per second, in terms of its displacement \\(x\\) metres, is given by the equation: \\(v^2=2(1-x^2)\\). Initially the particle is at the origin moving in the positive direction. How long does it take to first reach its maximum displacement?",
+          "hint": "Compare with \\(v^2=n^2(a^2-x^2)\\), then think about what fraction of a period is needed.",
+          "steps": [
+            {
+              "explain": "The standard SHM velocity equation about the origin is this, where \\(a\\) is the amplitude and \\(n\\) the angular frequency.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
+            },
+            {
+              "explain": "Compare it with the given equation \\(v^2=2(1-x^2)\\).",
+              "work": "\\(n^2=2,\\quad a^2=1\\)\n\\(n=\\sqrt2,\\quad a=1\\)"
+            },
+            {
+              "explain": "Find the period.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{\\sqrt2}\\)\n\\(T=\\sqrt2\\,\\pi\\)"
+            },
+            {
+              "explain": "Starting at the centre and moving out to the extreme is one quarter of a full oscillation.",
+              "work": "\\(t=\\dfrac T4\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(t=\\dfrac{\\sqrt2\\,\\pi}{4}\\ \\text{seconds}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\sqrt2\\,\\pi\\) is a whole period and \\(\\dfrac{\\sqrt2\\,\\pi}{2}\\) is half of one."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum displacement",
+              "note": "Centre to extreme is a quarter period."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt2\\,\\pi\\) seconds",
+            "\\(\\dfrac{\\sqrt2\\,\\pi}{2}\\) seconds",
+            "\\(\\dfrac{\\sqrt2\\,\\pi}{4}\\) seconds",
+            "\\(\\dfrac{\\pi}{4\\sqrt2}\\) seconds"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving in a straight line in simple harmonic motion. Its maximum speed is 4 m/s and its maximum acceleration is 12 m/s/s. Find the amplitude and the period of the motion.",
+          "hint": "Maximum speed is \\(na\\) and maximum acceleration is \\(n^2a\\).",
+          "steps": [
+            {
+              "explain": "For SHM with amplitude \\(a\\) and angular frequency \\(n\\), the velocity is largest at the centre and the acceleration is largest at the ends.",
+              "work": "\\(v_{\\max}=na,\\quad\\ddot x_{\\max}=n^2a\\)"
+            },
+            {
+              "explain": "Substitute the two given values.",
+              "work": "\\(na=4\\quad(1)\\)\n\\(n^2a=12\\quad(2)\\)"
+            },
+            {
+              "explain": "Divide equation (2) by equation (1) to cancel \\(a\\).",
+              "work": "\\(\\dfrac{n^2a}{na}=\\dfrac{12}{4}\\ \\Rightarrow\\ n=3\\)"
+            },
+            {
+              "explain": "Substitute back into (1).",
+              "work": "\\(3a=4\\ \\Rightarrow\\ a=\\dfrac43\\)"
+            },
+            {
+              "explain": "Find the period.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Swapping the two formulas gives the other values."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude",
+              "note": "Know both maximum formulas."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "Amplitude \\(\\dfrac43\\) m, period \\(\\dfrac{2\\pi}{3}\\) s",
+            "Amplitude \\(3\\) m, period \\(\\dfrac{\\pi}{2}\\) s",
+            "Amplitude \\(\\dfrac34\\) m, period \\(\\dfrac{2\\pi}{3}\\) s",
+            "Amplitude \\(\\dfrac43\\) m, period \\(6\\pi\\) s"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving along the \\(x\\) axis. Its acceleration is given by \\(a=\\dfrac{7-3x}{x^3}\\), and the particle starts from rest at the point \\(x=1\\).",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-ext2-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Explain why the particle starts moving in the positive \\(x\\) direction.",
+              "hint": "Look at the sign of the acceleration at the start.",
+              "steps": [
+                {
+                  "explain": "The particle is at rest at the start.",
+                  "work": "\\(x=1,\\quad v=0\\)"
+                },
+                {
+                  "explain": "Find the acceleration there.",
+                  "work": "\\(a=\\dfrac{7-3(1)}{1^3}=4\\)"
+                },
+                {
+                  "explain": "The acceleration is positive, so the velocity increases from zero and becomes positive.",
+                  "work": "\\(a>0\\ \\Rightarrow\\ v>0\\)"
+                },
+                {
+                  "explain": "So the particle moves in the positive direction.",
+                  "work": "\\(\\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "positive",
+                  "note": "Sign of a at rest."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "At \\(x=1\\), \\(v=0\\) and \\(a=4>0\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q14bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(ii) Let \\(v\\) be the velocity of the particle. Show that \\(v=\\dfrac{\\sqrt{x^2+6x-7}}{x}\\).",
+              "hint": "Write acceleration as \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
+              "steps": [
+                {
+                  "explain": "Because \\(a\\) is given in terms of \\(x\\), write acceleration as a derivative with respect to \\(x\\).",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=\\dfrac{7-3x}{x^3}\\)"
+                },
+                {
+                  "explain": "Split into two powers of \\(x\\).",
+                  "work": "\\(=7x^{-3}-3x^{-2}\\)"
+                },
+                {
+                  "explain": "Integrate with respect to \\(x\\).",
+                  "work": "\\(\\dfrac12v^2=-\\dfrac{7}{2x^2}+\\dfrac{3}{x}+C\\)"
+                },
+                {
+                  "explain": "Use \\(v=0\\) when \\(x=1\\).",
+                  "work": "\\(0=-\\dfrac72+3+C\\ \\Rightarrow\\ C=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Multiply everything by 2.",
+                  "work": "\\(v^2=-\\dfrac{7}{x^2}+\\dfrac6x+1\\)"
+                },
+                {
+                  "explain": "Write as one fraction.",
+                  "work": "\\(v^2=\\dfrac{x^2+6x-7}{x^2}\\)"
+                },
+                {
+                  "explain": "The particle starts moving in the positive direction, and \\(v=0\\) only at \\(x=1\\) for \\(x>0\\), so take the positive root.",
+                  "work": "\\(v=\\dfrac{\\sqrt{x^2+6x-7}}{x}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Integrate, then use the initial condition."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=7x^{-3}-3x^{-2}\\) and use \\(v=0\\) at \\(x=1\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q14biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(iii) Describe the motion of the particle after it passes \\(x=\\dfrac73\\).",
+              "hint": "Check the sign of \\(a\\), and the limit of \\(v\\) as \\(x\\) grows.",
+              "steps": [
+                {
+                  "explain": "Look at the sign of the acceleration past \\(x=\\dfrac73\\).",
+                  "work": "\\(x>\\dfrac73\\ \\Rightarrow\\ 7-3x<0\\ \\Rightarrow\\ a<0\\)"
+                },
+                {
+                  "explain": "The velocity is still positive there.",
+                  "work": "\\(v>0\\ \\text{for all }x>1\\)"
+                },
+                {
+                  "explain": "Positive velocity with negative acceleration means the particle is slowing down.",
+                  "work": "\\(\\text{speed decreasing}\\)"
+                },
+                {
+                  "explain": "Find what the velocity tends to as \\(x\\) becomes very large.",
+                  "work": "\\(v^2=1+\\dfrac6x-\\dfrac{7}{x^2}\\to1\\)"
+                },
+                {
+                  "explain": "So the speed approaches 1 and the particle never stops.",
+                  "work": "\\(v\\to1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "It cannot stop, because \\(v^2\\) stays above 1 for \\(x>\\dfrac76\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Describe",
+                  "note": "Signs and limits."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "It keeps moving in the positive direction, slowing down, with its speed approaching 1.",
+                "It keeps moving in the positive direction, speeding up without limit.",
+                "It slows down, stops, and then moves in the negative direction.",
+                "It moves with constant velocity."
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "14b",
             "origin": "teacher"
           }
         }

@@ -316,6 +316,52 @@
             "\\(\\displaystyle\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}}\\left(\\sin^{-1}x\\right)^3dx\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q7",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Which of the following definite integrals has a positive value? (A) \\(\\displaystyle\\int_{-\\sqrt3}^{\\sqrt3}x^3(1+\\cos x)\\,dx\\) (B) \\(\\displaystyle\\int_{-\\sqrt3}^{\\sqrt3}\\left(\\dfrac{\\sin^{-1}x}{1+x^4}\\right)dx\\) (C) \\(\\displaystyle\\int_{-\\sqrt3}^{\\sqrt3}\\left(\\dfrac{\\cos^{-1}x}{e^{-x^2}}\\right)dx\\) (D) \\(\\displaystyle\\int_{-\\sqrt3}^{\\sqrt3}\\left(\\dfrac{\\tan^{-1}x}{e^x+e^{-x}}\\right)dx\\)",
+          "hint": "Check which integrands are odd, and check the domain of the inverse trig functions.",
+          "steps": [
+            {
+              "explain": "Test A for symmetry: replace \\(x\\) with \\(-x\\). The cube changes sign and cosine does not, so the integrand is odd.",
+              "work": "\\((-x)^3(1+\\cos(-x))=-x^3(1+\\cos x)\\)"
+            },
+            {
+              "explain": "An odd function integrated over limits symmetric about 0 gives zero.",
+              "work": "\\(A=0\\)"
+            },
+            {
+              "explain": "Test D the same way: \\(\\tan^{-1}x\\) is odd and \\(e^x+e^{-x}\\) is even, so D is also odd.",
+              "work": "\\(D=0\\)"
+            },
+            {
+              "explain": "Look at the domains in B and C. Inverse sine and inverse cosine are only defined between \\(-1\\) and \\(1\\), but the limits are \\(\\pm\\sqrt3\\approx\\pm1.73\\).",
+              "work": "\\(\\sqrt3>1\\)"
+            },
+            {
+              "explain": "So as printed B and C are not defined. The question intends C, whose integrand is positive wherever it exists, because \\(\\cos^{-1}x\\ge0\\) and \\(e^{-x^2}>0\\).",
+              "work": "\\(\\dfrac{\\cos^{-1}x}{e^{-x^2}}\\ge0\\quad(-1\\le x\\le1)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "positive value",
+              "note": "Odd integrands give zero over symmetric limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "answer": "As printed no option is positive: A and D are zero (odd integrands), and B and C are undefined because \\(\\sin^{-1}x\\) and \\(\\cos^{-1}x\\) only exist for \\(-1\\le x\\le1\\). The intended answer (school key) is C, which is positive when the limits lie inside \\([-1,1]\\).",
+          "manual": true
         }
       ]
     },
@@ -7611,6 +7657,77 @@
             "number": "16d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac x2\\) or otherwise evaluate: \\(\\displaystyle\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\dfrac{1}{3\\sin x-4\\cos x+5}\\,dx\\).",
+          "hint": "The denominator becomes a perfect square in t.",
+          "steps": [
+            {
+              "explain": "Write each part using \\(t=\\tan\\dfrac x2\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=\\dfrac{\\pi}{3}\\Rightarrow t=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\)\n\\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
+            },
+            {
+              "explain": "Put the denominator over \\(1+t^2\\).",
+              "work": "\\(3\\sin x-4\\cos x+5=\\dfrac{6t-4(1-t^2)+5(1+t^2)}{1+t^2}\\)"
+            },
+            {
+              "explain": "Simplify the top: it is a perfect square.",
+              "work": "\\(6t-4+4t^2+5+5t^2=9t^2+6t+1=(3t+1)^2\\)"
+            },
+            {
+              "explain": "The factors \\(1+t^2\\) cancel.",
+              "work": "\\(\\int_{\\frac{1}{\\sqrt3}}^1\\dfrac{2\\,dt}{(3t+1)^2}\\)"
+            },
+            {
+              "explain": "Integrate, remembering to divide by the coefficient 3.",
+              "work": "\\(\\left[-\\dfrac{2}{3(3t+1)}\\right]_{\\frac{1}{\\sqrt3}}^1\\)"
+            },
+            {
+              "explain": "At the upper limit the value is \\(-\\dfrac16\\). At the lower limit \\(3t+1=\\sqrt3+1\\).",
+              "work": "\\(-\\dfrac{1}{6}+\\dfrac{2}{3(\\sqrt3+1)}\\)"
+            },
+            {
+              "explain": "Rationalise.",
+              "work": "\\(\\dfrac{2}{3(\\sqrt3+1)}=\\dfrac{\\sqrt3-1}{3}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{\\sqrt3-1}{3}-\\dfrac16=\\dfrac{2\\sqrt3-3}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options come from a sign slip at a limit or a missing factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2\\sqrt3-3}{6}\\)",
+            "\\(\\dfrac{2\\sqrt3+3}{6}\\)",
+            "\\(\\dfrac{\\sqrt3-1}{6}\\)",
+            "\\(\\dfrac{2\\sqrt3-3}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15055,6 +15172,61 @@
             "\\(\\dfrac16\\tan^{-1}(3x+1)+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^2-2x}{x^2-2x+10}\\,dx\\).",
+          "hint": "Write the top as the bottom minus a constant.",
+          "steps": [
+            {
+              "explain": "The top and bottom have the same degree, so rewrite the top as the bottom minus what is extra.",
+              "work": "\\(x^2-2x=(x^2-2x+10)-10\\)"
+            },
+            {
+              "explain": "Split the fraction. The sign of the second term is negative.",
+              "work": "\\(\\dfrac{x^2-2x}{x^2-2x+10}=1-\\dfrac{10}{x^2-2x+10}\\)"
+            },
+            {
+              "explain": "Complete the square in the denominator.",
+              "work": "\\(x^2-2x+10=(x-1)^2+9\\)"
+            },
+            {
+              "explain": "Use the standard inverse tangent integral with \\(a=3\\).",
+              "work": "\\(\\int\\dfrac{dx}{(x-1)^2+3^2}=\\dfrac13\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)\\)"
+            },
+            {
+              "explain": "Put the pieces together.",
+              "work": "\\(x-\\dfrac{10}{3}\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign (the school key prints a plus sign, which is an error). C and D forget the factor \\(\\dfrac13\\) or the 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Divide first, then complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x-\\dfrac{10}{3}\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)",
+            "\\(x+\\dfrac{10}{3}\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)",
+            "\\(x-10\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)",
+            "\\(x-\\dfrac{10}{3}\\tan^{-1}(x-1)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18629,6 +18801,175 @@
           },
           "answer": "The printed right side is a misprint. The integral equals \\(\\dfrac{2\\pi}{3}-\\ln(2+\\sqrt3)\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int x^2\\ln x\\,dx\\).",
+          "hint": "Use integration by parts and differentiate ln x.",
+          "steps": [
+            {
+              "explain": "Use parts. Choose \\(u=\\ln x\\) because its derivative is simpler.",
+              "work": "\\(u=\\ln x,\\quad dv=x^2\\,dx\\)"
+            },
+            {
+              "explain": "Differentiate \\(u\\) and integrate \\(dv\\).",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx,\\quad v=\\dfrac{x^3}{3}\\)"
+            },
+            {
+              "explain": "Apply the formula \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(\\dfrac{x^3}{3}\\ln x-\\int\\dfrac{x^3}{3}\\cdot\\dfrac1x\\,dx\\)"
+            },
+            {
+              "explain": "Simplify the new integrand.",
+              "work": "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac13\\int x^2\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac{x^3}{9}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to integrate \\(x^2\\); C has the wrong sign; D differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Integration by parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac{x^3}{9}+C\\)",
+            "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac{x^3}{3}+C\\)",
+            "\\(\\dfrac{x^3}{3}\\ln x+\\dfrac{x^3}{9}+C\\)",
+            "\\(2x\\ln x+x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Using the product rule in reverse.",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-ext2-q16ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "(i) Explain why \\(\\displaystyle\\int\\left[f'(x)g(x)+g'(x)f(x)\\right]dx=f(x)g(x)+C\\).",
+              "hint": "Differentiate f(x)g(x).",
+              "steps": [
+                {
+                  "explain": "The product rule gives the derivative of \\(f(x)g(x)\\).",
+                  "work": "\\(\\dfrac{d}{dx}\\left[f(x)g(x)\\right]=f'(x)g(x)+g'(x)f(x)\\)"
+                },
+                {
+                  "explain": "That is exactly the integrand. Integration reverses differentiation.",
+                  "work": "\\(\\int\\left[f'g+g'f\\right]dx=f(x)g(x)+C\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Reverse product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "The integrand is the derivative of \\(f(x)g(x)\\) by the product rule.",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q16cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "(ii) A function \\(f(x)\\) satisfies the equation \\(f'(x)-\\dfrac1x f(x)=x^2\\cos2x\\). By first multiplying both sides of the equation by \\(\\dfrac1x\\), use the result in (i) to find \\(f(x)\\) given that \\(f(\\pi)=2\\pi\\).",
+              "hint": "The left side becomes the derivative of f(x)/x.",
+              "steps": [
+                {
+                  "explain": "Multiply both sides by \\(\\dfrac1x\\).",
+                  "work": "\\(\\dfrac1x f'(x)-\\dfrac{1}{x^2}f(x)=x\\cos2x\\)"
+                },
+                {
+                  "explain": "The left side has the form in (i) with \\(g(x)=\\dfrac1x\\), because \\(g'(x)=-\\dfrac{1}{x^2}\\).",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{f(x)}{x}\\right)=x\\cos2x\\)"
+                },
+                {
+                  "explain": "Integrate both sides.",
+                  "work": "\\(\\dfrac{f(x)}{x}=\\int x\\cos2x\\,dx\\)"
+                },
+                {
+                  "explain": "Use parts with \\(u=x\\) and \\(dv=\\cos2x\\,dx\\).",
+                  "work": "\\(du=dx,\\quad v=\\dfrac12\\sin2x\\)\n\\(\\dfrac x2\\sin2x-\\dfrac12\\int\\sin2x\\,dx\\)"
+                },
+                {
+                  "explain": "Finish the integral.",
+                  "work": "\\(\\dfrac{f(x)}{x}=\\dfrac x2\\sin2x+\\dfrac14\\cos2x+C\\)"
+                },
+                {
+                  "explain": "Use \\(f(\\pi)=2\\pi\\), so \\(\\dfrac{f(\\pi)}{\\pi}=2\\). Note \\(\\sin2\\pi=0\\) and \\(\\cos2\\pi=1\\).",
+                  "work": "\\(2=0+\\dfrac14+C\\ \\Rightarrow\\ C=\\dfrac74\\)"
+                },
+                {
+                  "explain": "Multiply by \\(x\\).",
+                  "work": "\\(f(x)=\\dfrac{x^2}{2}\\sin2x+\\dfrac x4\\cos2x+\\dfrac{7x}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the \\(\\dfrac14\\); C forgets to multiply by \\(x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find",
+                  "note": "Spot a quotient derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(f(x)=\\dfrac{x^2}{2}\\sin2x+\\dfrac x4\\cos2x+\\dfrac{7x}{4}\\)",
+                "\\(f(x)=\\dfrac{x^2}{2}\\sin2x+\\dfrac x4\\cos2x+2x\\)",
+                "\\(f(x)=\\dfrac{x}{2}\\sin2x+\\dfrac14\\cos2x+\\dfrac74\\)",
+                "\\(f(x)=\\dfrac{x^2}{2}\\sin2x-\\dfrac x4\\cos2x+\\dfrac{9x}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20829,6 +21170,73 @@
             "\\(\\dfrac{p+q}{2(p-q)}\\sin\\dfrac{\\pi(p-q)}{2(p+q)}-\\dfrac12\\), \\(p\\ne q\\)",
             "\\(\\dfrac12-\\dfrac{p+q}{2(p-q)}\\left(1-\\cos\\dfrac{\\pi(p-q)}{2(p+q)}\\right)\\), \\(p\\ne q\\)",
             "\\(\\dfrac12\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\sec^4x\\tan^2x\\,dx\\).",
+          "hint": "Keep sec²x for du and let u = tan x.",
+          "steps": [
+            {
+              "explain": "Split \\(\\sec^4x\\) so that one \\(\\sec^2x\\) is left to be the derivative of \\(\\tan x\\).",
+              "work": "\\(\\sec^4x\\tan^2x=\\sec^2x\\,\\tan^2x\\,\\sec^2x\\)"
+            },
+            {
+              "explain": "Change the other \\(\\sec^2x\\) with the identity \\(\\sec^2x=1+\\tan^2x\\).",
+              "work": "\\(=(1+\\tan^2x)\\tan^2x\\,\\sec^2x\\)"
+            },
+            {
+              "explain": "Let \\(u=\\tan x\\).",
+              "work": "\\(du=\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=\\dfrac{\\pi}{4}\\Rightarrow u=1,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow u=\\sqrt3\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int_1^{\\sqrt3}(u^2+u^4)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac{u^3}{3}+\\dfrac{u^5}{5}\\right]_1^{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit: \\((\\sqrt3)^3=3\\sqrt3\\) and \\((\\sqrt3)^5=9\\sqrt3\\).",
+              "work": "\\(\\dfrac{3\\sqrt3}{3}+\\dfrac{9\\sqrt3}{5}=\\sqrt3+\\dfrac{9\\sqrt3}{5}=\\dfrac{14\\sqrt3}{5}\\)"
+            },
+            {
+              "explain": "Subtract the lower limit.",
+              "work": "\\(\\dfrac13+\\dfrac15=\\dfrac{8}{15}\\)\n\\(\\dfrac{14\\sqrt3}{5}-\\dfrac{8}{15}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B adds the lower limit; C leaves out the \\(u^3\\) term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "u = tan x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{14\\sqrt3}{5}-\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{14\\sqrt3}{5}+\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{9\\sqrt3}{5}-\\dfrac15\\)",
+            "\\(2\\sqrt3-\\dfrac{2}{3}\\)"
           ],
           "answer": 0
         }
@@ -28173,6 +28581,124 @@
           },
           "answer": "Parts with \\(dv=x^2(1+x^3)^7dx\\), \\(v=\\dfrac{(1+x^3)^8}{24}\\).",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2022-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(I_n=\\displaystyle\\int_0^1\\dfrac{x^{2n}}{1+x^2}\\,dx\\), where \\(n\\) is an integer and \\(n\\ge0\\).",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-ext2-q14ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "(i) Show that \\(I_n+I_{n-1}=\\dfrac{1}{2n-1}\\).",
+              "hint": "Add the two integrals before evaluating.",
+              "steps": [
+                {
+                  "explain": "Write the two integrals together, for \\(n\\ge1\\).",
+                  "work": "\\(I_n+I_{n-1}=\\int_0^1\\dfrac{x^{2n}+x^{2n-2}}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "Take out the common factor \\(x^{2n-2}\\).",
+                  "work": "\\(=\\int_0^1\\dfrac{x^{2n-2}(x^2+1)}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(=\\int_0^1x^{2n-2}\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(=\\left[\\dfrac{x^{2n-1}}{2n-1}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(=\\dfrac{1}{2n-1}\\ \\blacksquare\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Add, then cancel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "The two integrands add to \\(x^{2n-2}\\).",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "(ii) Hence evaluate \\(\\displaystyle\\int_0^1\\dfrac{x^4}{1+x^2}\\,dx\\).",
+              "hint": "Start with I₀ and apply (i) twice.",
+              "steps": [
+                {
+                  "explain": "The integral wanted is \\(I_2\\), since \\(2n=4\\).",
+                  "work": "\\(I_2\\)"
+                },
+                {
+                  "explain": "Find the starting value.",
+                  "work": "\\(I_0=\\int_0^1\\dfrac{dx}{1+x^2}=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Use (i) with \\(n=1\\).",
+                  "work": "\\(I_1=1-I_0=1-\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Use (i) with \\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac13-I_1\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(I_2=\\dfrac13-1+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4}-\\dfrac23\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C is \\(I_1\\); B has the wrong sign (the integral is positive)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the recurrence from I₀."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}-\\dfrac23\\)",
+                "\\(\\dfrac23-\\dfrac{\\pi}{4}\\)",
+                "\\(1-\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{4}+\\dfrac23\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
