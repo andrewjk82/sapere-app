@@ -6211,19 +6211,27 @@
           "hint": "Count the opposite case.",
           "steps": [
             {
-              "explain": "Around a round table ten people can be arranged in 9! ways.",
-              "work": "\\(9!=362880\\)"
+              "explain": "It is easier to count the opposite case and subtract. First count all seatings around a round table.",
+              "work": "\\((10-1)!=9!=362880\\)"
             },
             {
-              "explain": "The opposite case is that no two students sit together, so students and parents alternate. Seat the parents first.",
-              "work": "\\(4!=24\\)"
+              "explain": "The opposite of at least two students together is that no two students are together, so they alternate with parents.",
+              "work": "\\(\\text{S P S P}\\ldots\\)"
             },
             {
-              "explain": "Place the students in the five gaps.",
+              "explain": "Seat the five parents around the table first.",
+              "work": "\\((5-1)!=4!=24\\)"
+            },
+            {
+              "explain": "This leaves five gaps between the parents. Put the students in them.",
               "work": "\\(5!=120\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Multiply for the alternating arrangements.",
+              "work": "\\(24\\times120=2880\\)"
+            },
+            {
+              "explain": "Subtract from the total.",
               "work": "\\(362880-2880=360000\\)"
             },
             {

@@ -1389,27 +1389,31 @@
           "hint": "Add the next term to the assumed sum.",
           "steps": [
             {
-              "explain": "Check n = 1. Both sides equal 1.",
+              "explain": "Check \\(n = 1\\). The left side is one term.",
               "work": "\\(1^2=1,\\quad\\dfrac{(-1)^0\\times1\\times2}{2}=1\\)"
             },
             {
-              "explain": "Assume the result for n = k.",
+              "explain": "Assume the result for \\(n = k\\).",
               "work": "\\(S_k=\\dfrac{(-1)^{k-1}k(k+1)}{2}\\)"
             },
             {
-              "explain": "Add the next term.",
-              "work": "\\(S_{k+1}=S_k+(-1)^k(k+1)^2\\)"
+              "explain": "The next term has \\(n = k + 1\\).",
+              "work": "\\((-1)^k(k+1)^2\\)"
             },
             {
-              "explain": "Take out the common factor.",
-              "work": "\\(\\dfrac{(-1)^k(k+1)}{2}\\left(-k+2k+2\\right)\\)"
+              "explain": "Add it to the assumed sum.",
+              "work": "\\(S_{k+1}=\\dfrac{(-1)^{k-1}k(k+1)}{2}+(-1)^k(k+1)^2\\)"
             },
             {
-              "explain": "Simplify. This is the formula with n = k + 1.",
+              "explain": "Take out the common factor. Note that the sign of the first term flips.",
+              "work": "\\(\\dfrac{(-1)^k(k+1)}{2}\\left(-k+2(k+1)\\right)\\)"
+            },
+            {
+              "explain": "Simplify the bracket.",
               "work": "\\(\\dfrac{(-1)^k(k+1)(k+2)}{2}\\)"
             },
             {
-              "explain": "So by mathematical induction it is true for all positive integers n.",
+              "explain": "This is the formula with \\(n = k + 1\\), so by induction it holds for all positive integers n.",
               "work": "\\(\\text{proved}\\)"
             }
           ],
@@ -2918,15 +2922,23 @@
           "hint": "Rearrange the assumption for 2 to the k.",
           "steps": [
             {
-              "explain": "Rearrange the assumption from Line 2.",
+              "explain": "Check the assumption on Line 2 and make the power the subject.",
               "work": "\\(2^k=3m-(-1)^{k+1}\\)"
             },
             {
-              "explain": "So the substitution in Line 4 should have a minus sign.",
+              "explain": "Line 3 splits the power correctly.",
+              "work": "\\(2^{k+1}=2\\times2^k\\)"
+            },
+            {
+              "explain": "So the substitution in Line 4 must have a minus sign.",
               "work": "\\(2\\left[3m-(-1)^{k+1}\\right]+(-1)^{k+2}\\)"
             },
             {
-              "explain": "Line 4 has a plus sign, so it is the wrong line.",
+              "explain": "Beryl wrote a plus sign.",
+              "work": "\\(2\\left[3m+(-1)^{k+1}\\right]+(-1)^{k+2}\\)"
+            },
+            {
+              "explain": "Therefore the first error is in Line 4.",
               "work": "\\(\\text{Line 4}\\)"
             },
             {

@@ -1564,19 +1564,23 @@
           "hint": "Write the other factor as a quadratic.",
           "steps": [
             {
-              "explain": "The other factor must be a quadratic with leading term x².",
-              "work": "\\((x^2+x+2)(x^2+bx+c)\\)"
+              "explain": "If one quadratic is a factor of the quartic, the other factor is also a quadratic. Its leading term must be \\(x^2\\).",
+              "work": "\\((x^2+x+2)(x^2+bx+c)=x^4+4x^2+x+a\\)"
             },
             {
-              "explain": "The x³ coefficient is zero.",
+              "explain": "The quartic has no \\(x^3\\) term. Collect the \\(x^3\\) terms of the product.",
               "work": "\\(b+1=0\\Rightarrow b=-1\\)"
             },
             {
-              "explain": "Match the x² coefficient.",
+              "explain": "Collect the \\(x^2\\) terms and match them with 4.",
               "work": "\\(c+b+2=4\\Rightarrow c=3\\)"
             },
             {
-              "explain": "The constant is twice c.",
+              "explain": "Check the x term with these values.",
+              "work": "\\(2b+c=2(-1)+3=1\\)"
+            },
+            {
+              "explain": "The constant term is 2 times c.",
               "work": "\\(a=2c=6\\)"
             },
             {

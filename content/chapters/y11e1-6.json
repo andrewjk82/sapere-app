@@ -7017,23 +7017,31 @@
           "hint": "Treat 3 to the x as a positive number u.",
           "steps": [
             {
-              "explain": "Let u = 3^x.",
-              "work": "\\(u<4|1-u|\\)"
+              "explain": "Both sides involve the same exponential, so substitute for it. It is always positive.",
+              "work": "\\(u=3^x>0:\\quad u<4|1-u|\\)"
             },
             {
-              "explain": "First case: u < 1.",
-              "work": "\\(u<4-4u\\Rightarrow u<\\dfrac45\\)"
+              "explain": "Remove the absolute value by cases. First take u less than 1.",
+              "work": "\\(u<1:\\ u<4-4u\\)"
             },
             {
-              "explain": "Second case: u ≥ 1.",
-              "work": "\\(u<4u-4\\Rightarrow u>\\dfrac43\\)"
+              "explain": "Solve.",
+              "work": "\\(u<\\dfrac45\\)"
             },
             {
-              "explain": "Take logarithms.",
-              "work": "\\(x<\\log_3\\dfrac45,\\quad x>\\log_3\\dfrac43\\)"
+              "explain": "Now take u at least 1.",
+              "work": "\\(u\\ge1:\\ u<4u-4\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Solve.",
+              "work": "\\(u>\\dfrac43\\)"
+            },
+            {
+              "explain": "Return to x with logarithms. The base 3 is bigger than 1, so the direction stays.",
+              "work": "\\(x<\\log_3\\dfrac45\\ \\text{or}\\ x>\\log_3\\dfrac43\\)"
+            },
+            {
+              "explain": "Evaluate to three decimal places.",
               "work": "\\(x<-0.203\\ \\text{or}\\ x>0.262\\)"
             },
             {
@@ -9485,16 +9493,28 @@
           "hint": "First find g(3).",
           "steps": [
             {
-              "explain": "Find the input of f that gives 3.",
-              "work": "\\(f(0)=3\\Rightarrow g(3)=0\\)"
+              "explain": "The function g is the inverse of f, so find the input of f that gives 3.",
+              "work": "\\(f(0)=0+e^0+2=3\\)"
             },
             {
-              "explain": "Differentiate f(g(x)) = x.",
+              "explain": "So g sends 3 back to 0.",
+              "work": "\\(g(3)=0\\)"
+            },
+            {
+              "explain": "An inverse satisfies this identity.",
+              "work": "\\(f(g(x))=x\\)"
+            },
+            {
+              "explain": "Differentiate both sides with the chain rule.",
               "work": "\\(f'(g(x))\\,g'(x)=1\\)"
             },
             {
-              "explain": "Find the derivative of f at 0.",
-              "work": "\\(f'(x)=1+5e^{5x},\\quad f'(0)=6\\)"
+              "explain": "Differentiate f.",
+              "work": "\\(f'(x)=1+5e^{5x}\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\), so \\(g(3) = 0\\).",
+              "work": "\\(f'(0)=6\\)"
             },
             {
               "explain": "Solve for the gradient.",
@@ -9508,7 +9528,7 @@
           "keyPoints": [
             {
               "text": "gradient",
-              "note": "g'(3) = 1/f'(0)."
+              "note": "g'(3) \\(=\\) 1/f'(0)."
             }
           ],
           "timeLimit": 60,
@@ -13388,18 +13408,26 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Find the Cartesian equation of the curve with the parametric equations: \\(x=4\\cos\\theta-\\sin\\theta,\\ y=5\\cos\\theta+\\sin\\theta\\).",
-          "hint": "Solve for cos θ and sin θ.",
+          "hint": "Solve for \\(\\cos \\theta\\) and \\(\\sin \\theta\\).",
           "steps": [
             {
-              "explain": "Add the two equations.",
+              "explain": "Add the two equations so that \\(\\sin \\theta\\) cancels.",
               "work": "\\(x+y=9\\cos\\theta\\)"
             },
             {
-              "explain": "Combine them to remove the cosine.",
+              "explain": "Choose another combination that removes \\(\\cos \\theta\\).",
+              "work": "\\(4y-5x=4(5\\cos\\theta+\\sin\\theta)-5(4\\cos\\theta-\\sin\\theta)\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(4y-5x=9\\sin\\theta\\)"
             },
             {
-              "explain": "Square and add.",
+              "explain": "Square both results.",
+              "work": "\\((x+y)^2=81\\cos^2\\theta,\\quad(4y-5x)^2=81\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "Add them and use the Pythagorean identity.",
               "work": "\\((x+y)^2+(4y-5x)^2=81\\)"
             },
             {
@@ -13410,7 +13438,7 @@
           "keyPoints": [
             {
               "text": "Cartesian equation",
-              "note": "sin² + cos² = 1."
+              "note": "\\(\\sin ^2 + \\cos ^2 = 1\\)."
             }
           ],
           "timeLimit": 60,

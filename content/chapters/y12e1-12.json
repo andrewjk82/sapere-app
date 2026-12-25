@@ -3179,16 +3179,28 @@
           "hint": "Use the chain rule, or recognise the function.",
           "steps": [
             {
-              "explain": "Let u be the square root and differentiate it.",
-              "work": "\\(u=\\sqrt{1-x^2},\\quad u'=\\dfrac{-x}{\\sqrt{1-x^2}}\\)"
+              "explain": "This is a function inside an inverse sine. Name the inside.",
+              "work": "\\(u=\\sqrt{1-x^2}\\)"
             },
             {
-              "explain": "Simplify what sits under the root in the inverse sine derivative.",
+              "explain": "Differentiate u with the chain rule.",
+              "work": "\\(u'=\\dfrac{-x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "State the derivative of inverse sine with the chain rule.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Simplify the bottom. Since x is positive the root is x.",
               "work": "\\(\\sqrt{1-u^2}=\\sqrt{x^2}=x\\)"
             },
             {
-              "explain": "Apply the chain rule.",
-              "work": "\\(\\dfrac{u'}{x}=\\dfrac{-1}{\\sqrt{1-x^2}}\\)"
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{-x}{x\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Cancel x.",
+              "work": "\\(-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3226,11 +3238,23 @@
           "hint": "Product rule with the chain rule.",
           "steps": [
             {
-              "explain": "Differentiate each factor.",
-              "work": "\\((x^3)'=3x^2,\\quad(\\tan^{-1}2x)'=\\dfrac{2}{1+4x^2}\\)"
+              "explain": "The function is a product, so name the two factors.",
+              "work": "\\(u=x^3,\\quad v=\\tan^{-1}(2x)\\)"
+            },
+            {
+              "explain": "Differentiate the power.",
+              "work": "\\(u'=3x^2\\)"
+            },
+            {
+              "explain": "Differentiate the inverse tangent with the chain rule.",
+              "work": "\\(v'=\\dfrac{2}{1+(2x)^2}=\\dfrac{2}{1+4x^2}\\)"
             },
             {
               "explain": "Apply the product rule.",
+              "work": "\\(y'=u'v+uv'\\)"
+            },
+            {
+              "explain": "Substitute and tidy.",
               "work": "\\(y'=3x^2\\tan^{-1}(2x)+\\dfrac{2x^3}{1+4x^2}\\)"
             },
             {
@@ -6690,20 +6714,28 @@
           "hint": "Take the 4 out of the square root.",
           "steps": [
             {
-              "explain": "Take 4 out of the root.",
-              "work": "\\(\\sqrt{12-4x^2}=2\\sqrt{3-x^2}\\)"
+              "explain": "Take 4 out of the expression under the root.",
+              "work": "\\(\\sqrt{12-4x^2}=\\sqrt{4(3-x^2)}=2\\sqrt{3-x^2}\\)"
             },
             {
-              "explain": "Put the constant in front.",
+              "explain": "Move the constant in front of the integral.",
               "work": "\\(\\dfrac12\\int\\dfrac{dx}{\\sqrt{3-x^2}}\\)"
             },
             {
-              "explain": "Use the standard integral with a = √3.",
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac{x}{a}+C\\)"
+            },
+            {
+              "explain": "Here \\(a^2\\) is 3.",
+              "work": "\\(a=\\sqrt3\\)"
+            },
+            {
+              "explain": "Write the result.",
               "work": "\\(\\dfrac12\\sin^{-1}\\dfrac{x}{\\sqrt3}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "The others forget the half or use 3 instead of √3."
+              "work": "The others forget the half or use 3 instead of \\(\\sqrt{3}\\)."
             }
           ],
           "keyPoints": [
@@ -6734,26 +6766,30 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Use the substitution \\(x=\\cos\\theta\\) (where \\(0<\\theta<\\dfrac\\pi2\\)) to determine: \\(\\displaystyle\\int\\sqrt{\\dfrac{x^2}{1-x^2}}\\,dx\\).",
-          "hint": "Simplify the root using sin² + cos² = 1.",
+          "hint": "Simplify the root using \\(\\sin ^2 + \\cos ^2 = 1\\).",
           "steps": [
             {
-              "explain": "Differentiate the substitution.",
-              "work": "\\(dx=-\\sin\\theta\\,d\\theta\\)"
+              "explain": "Differentiate the substitution to replace dx.",
+              "work": "\\(x=\\cos\\theta\\Rightarrow dx=-\\sin\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Simplify the root. Both ratios are positive here.",
-              "work": "\\(\\sqrt{\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+              "explain": "Substitute inside the root.",
+              "work": "\\(\\sqrt{\\dfrac{\\cos^2\\theta}{1-\\cos^2\\theta}}=\\sqrt{\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}}\\)"
             },
             {
-              "explain": "Multiply and cancel.",
-              "work": "\\(-\\int\\cos\\theta\\,d\\theta\\)"
+              "explain": "\\(\\theta\\) is acute, so both ratios are positive.",
+              "work": "\\(\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Multiply by dx. The sines cancel.",
+              "work": "\\(\\int-\\cos\\theta\\,d\\theta\\)"
             },
             {
               "explain": "Integrate.",
               "work": "\\(-\\sin\\theta+C\\)"
             },
             {
-              "explain": "Return to x.",
+              "explain": "Write \\(\\sin \\theta\\) in terms of x.",
               "work": "\\(-\\sqrt{1-x^2}+C\\)"
             },
             {
@@ -6764,7 +6800,7 @@
           "keyPoints": [
             {
               "text": "substitution",
-              "note": "x = cos θ."
+              "note": "\\(x = \\cos \\theta\\)."
             }
           ],
           "timeLimit": 60,
@@ -6792,24 +6828,32 @@
           "hint": "The integral becomes an inverse tangent.",
           "steps": [
             {
-              "explain": "Differentiate and change the limits.",
-              "work": "\\(du=e^x\\,dx,\\quad u:3\\to5\\)"
+              "explain": "Differentiate the substitution.",
+              "work": "\\(u=e^x\\Rightarrow du=e^x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral.",
-              "work": "\\(2\\int_3^5\\dfrac{du}{2+u^2}\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=\\ln3\\Rightarrow u=3,\\quad x=\\ln5\\Rightarrow u=5\\)"
             },
             {
-              "explain": "Integrate with a = √2.",
-              "work": "\\(\\sqrt2\\left[\\tan^{-1}\\dfrac{u}{\\sqrt2}\\right]_3^5\\)"
+              "explain": "Note that e to the 2x is \\(u^2\\).",
+              "work": "\\(\\int_3^5\\dfrac{2\\,du}{2+u^2}\\)"
             },
             {
-              "explain": "Evaluate in radians.",
+              "explain": "Use the inverse tangent integral with \\(a = \\sqrt{2}\\).",
+              "work": "\\(2\\times\\dfrac{1}{\\sqrt2}\\left[\\tan^{-1}\\dfrac{u}{\\sqrt2}\\right]_3^5\\)"
+            },
+            {
+              "explain": "Simplify the constant.",
+              "work": "\\(\\sqrt2\\left(\\tan^{-1}\\dfrac{5}{\\sqrt2}-\\tan^{-1}\\dfrac{3}{\\sqrt2}\\right)\\)"
+            },
+            {
+              "explain": "Evaluate with the calculator in radians.",
               "work": "\\(\\approx0.233\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "The last choice uses degrees. 0.165 forgets the factor √2."
+              "work": "The last choice uses degrees. 0.165 forgets the factor \\(\\sqrt{2}\\)."
             }
           ],
           "keyPoints": [
