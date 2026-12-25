@@ -14299,15 +14299,15 @@
           "hint": "Use \\(T_n=a+(n-1)d\\) with \\(n=15\\).",
           "steps": [
             {
-              "explain": "Write the formula for the nth term of an arithmetic sequence.",
+              "explain": "The terms go up by the same amount, so use the general term of an arithmetic sequence.",
               "work": "\\(T_n=a+(n-1)d\\)"
             },
             {
-              "explain": "The first term is a and the fifteenth term has \\(n = 15\\).",
+              "explain": "List what is known: the first term and the 15th term.",
               "work": "\\(a=12,\\quad T_{15}=67\\)"
             },
             {
-              "explain": "Substitute. There are 14 steps from the first term to the fifteenth.",
+              "explain": "Substitute \\(n=15\\). There are 14 steps from the first term to the 15th.",
               "work": "\\(67=12+14d\\)"
             },
             {
@@ -14315,7 +14315,7 @@
               "work": "\\(14d=55\\)"
             },
             {
-              "explain": "Divide by 14.",
+              "explain": "Divide by 14 to find the common difference.",
               "work": "\\(d=\\dfrac{55}{14}\\)"
             },
             {
@@ -26139,15 +26139,15 @@
                   "work": "\\(F_n=a+(n-1)d\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the first distance and the gap.",
                   "work": "\\(F_n=800+(n-1)\\times500\\)"
                 },
                 {
-                  "explain": "Expand and simplify.",
+                  "explain": "Simplify.",
                   "work": "\\(F_n=500n+300\\)"
                 },
                 {
-                  "explain": "Check with flag 1.",
+                  "explain": "Check that the rule gives the first flag.",
                   "work": "\\(500+300=800\\)"
                 }
               ],
@@ -26177,7 +26177,7 @@
               "hint": "The last flag cannot be past the finish.",
               "steps": [
                 {
-                  "explain": "Every flag must be on the course.",
+                  "explain": "No flag can be past the end of the course.",
                   "work": "\\(500n+300\\le10\\,000\\)"
                 },
                 {
@@ -26189,11 +26189,11 @@
                   "work": "\\(n\\le19.4\\)"
                 },
                 {
-                  "explain": "The number of flags is a whole number, so round down.",
+                  "explain": "The flag number must be a whole number, so round down.",
                   "work": "\\(n=19\\)"
                 },
                 {
-                  "explain": "Check: flag 19 is at 9800 m and flag 20 would be at 10 300 m.",
+                  "explain": "Check the position of this last flag.",
                   "work": "\\(500\\times19+300=9800\\)"
                 },
                 {
@@ -26232,23 +26232,23 @@
               "hint": "Solve \\(500n+300=6000\\).",
               "steps": [
                 {
-                  "explain": "Find where 6000 m falls in the sequence.",
+                  "explain": "Find which flag position is closest by setting the term equal to the position.",
                   "work": "\\(500n+300=6000\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(n\\). It is not a whole number, so the point is between two flags.",
                   "work": "\\(500n=5700\\)\n\\(n=11.4\\)"
                 },
                 {
-                  "explain": "So the runner is between flags 11 and 12, closer to 11.",
+                  "explain": "Find the positions of the flags on either side.",
                   "work": "\\(F_{11}=5800,\\quad F_{12}=6300\\)"
                 },
                 {
-                  "explain": "Find the distance to each.",
+                  "explain": "Compare the two distances.",
                   "work": "\\(6000-5800=200,\\quad 6300-6000=300\\)"
                 },
                 {
-                  "explain": "The nearest is flag 11, which is 200 m behind the runner.",
+                  "explain": "Choose the nearer one and state the distance.",
                   "work": "Flag 11, 200 m"
                 },
                 {
@@ -54757,11 +54757,11 @@
               "hint": "Find the common ratio.",
               "steps": [
                 {
-                  "explain": "Each term is the one before multiplied by the same number, so the series is geometric.",
+                  "explain": "Find the common ratio by dividing the second term by the first.",
                   "work": "\\(r=\\sin^2x\\)"
                 },
                 {
-                  "explain": "In the first quadrant sine lies strictly between 0 and 1.",
+                  "explain": "The question restricts \\(x\\) to an acute angle, where sine is strictly between 0 and 1.",
                   "work": "\\(0<\\sin x<1\\)"
                 },
                 {
@@ -54769,11 +54769,11 @@
                   "work": "\\(0<\\sin^2x<1\\)"
                 },
                 {
-                  "explain": "A geometric series has a limiting sum when the ratio has size less than 1.",
+                  "explain": "This is the condition for a limiting sum.",
                   "work": "\\(|r|<1\\)"
                 },
                 {
-                  "explain": "So the limiting sum exists.",
+                  "explain": "So the series has a limiting sum.",
                   "work": "The condition is satisfied."
                 }
               ],
@@ -54803,23 +54803,23 @@
               "hint": "Use \\(\\dfrac{a}{1-r}\\).",
               "steps": [
                 {
-                  "explain": "Write the limiting sum formula.",
+                  "explain": "Use the limiting sum formula.",
                   "work": "\\(S=\\dfrac{a}{1-r}\\)"
                 },
                 {
-                  "explain": "The first term is 1 and the ratio is sine squared.",
+                  "explain": "The first term is 1 and the ratio is from the previous part.",
                   "work": "\\(S=\\dfrac{1}{1-\\sin^2x}\\)"
                 },
                 {
-                  "explain": "Use the Pythagorean identity on the denominator.",
+                  "explain": "Use the Pythagorean identity on the bottom.",
                   "work": "\\(1-\\sin^2x=\\cos^2x\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute it.",
                   "work": "\\(S=\\dfrac{1}{\\cos^2x}\\)"
                 },
                 {
-                  "explain": "Write in simplest form.",
+                  "explain": "Secant is one over cosine.",
                   "work": "\\(S=\\sec^2x\\)"
                 },
                 {

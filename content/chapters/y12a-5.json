@@ -19990,23 +19990,23 @@
           "hint": "Make the numerator the derivative of the denominator.",
           "steps": [
             {
-              "explain": "Integrate the derivative to find the function.",
+              "explain": "To get \\(y\\) back, integrate the derivative.",
               "work": "\\(y=\\int\\dfrac{8x}{2x^2+1}\\,dx\\)"
             },
             {
-              "explain": "The derivative of the denominator is \\(4x\\), and \\(8x\\) is twice that.",
+              "explain": "The top should be the derivative of the bottom, which is \\(4x\\). Take out a factor of 2.",
               "work": "\\(y=2\\int\\dfrac{4x}{2x^2+1}\\,dx\\)"
             },
             {
-              "explain": "Use the logarithm rule.",
+              "explain": "Apply the logarithm rule. The bottom is always positive so no absolute value is needed.",
               "work": "\\(y=2\\ln(2x^2+1)+C\\)"
             },
             {
-              "explain": "Substitute the point (0, 1).",
+              "explain": "Use the given point to find the constant.",
               "work": "\\(1=2\\ln1+C\\)"
             },
             {
-              "explain": "Since \\(\\ln 1\\) is zero, solve for C.",
+              "explain": "\\(\\ln 1\\) is zero, which leaves the constant.",
               "work": "\\(C=1\\)"
             },
             {

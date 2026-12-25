@@ -11522,19 +11522,19 @@
               "hint": "Enter the data in the calculator's statistics mode.",
               "steps": [
                 {
-                  "explain": "Use statistics mode with x as absent days and y as exam score, entering all twelve pairs.",
+                  "explain": "Count the number of data pairs.",
                   "work": "\\(n=12\\)"
                 },
                 {
-                  "explain": "Find the two means.",
+                  "explain": "Find the mean of each variable.",
                   "work": "\\(\\bar x=\\dfrac{38}{12}=3.1667,\\quad \\bar y=\\dfrac{921}{12}=76.75\\)"
                 },
                 {
-                  "explain": "The gradient compares how x and y vary together with how x varies.",
+                  "explain": "The gradient of the least squares line uses these totals. A calculator in statistics mode gives the same value.",
                   "work": "\\(m=\\dfrac{\\sum xy-n\\bar x\\bar y}{\\sum x^2-n\\bar x^2}=\\dfrac{-216.5}{55.667}=-3.889\\)"
                 },
                 {
-                  "explain": "The line passes through the point of means, which gives b.",
+                  "explain": "The line passes through the mean point, which gives the intercept.",
                   "work": "\\(b=\\bar y-m\\bar x=89.066\\)"
                 },
                 {
@@ -11577,19 +11577,19 @@
               "hint": "The gradient is the change in \\(y\\) for each extra unit of \\(x\\).",
               "steps": [
                 {
-                  "explain": "The gradient is the coefficient of x in the line.",
+                  "explain": "The meaning of a regression line is found in its gradient.",
                   "work": "\\(m=-3.889\\)"
                 },
                 {
-                  "explain": "It measures the change in y when x goes up by 1.",
+                  "explain": "The gradient is the change in predicted score for one extra day absent.",
                   "work": "\\(\\Delta y=m\\times1\\)"
                 },
                 {
-                  "explain": "Here x counts days absent and y is the exam score.",
+                  "explain": "Say this in words with the sign.",
                   "work": "One more day absent changes the score by −3.889."
                 },
                 {
-                  "explain": "The negative sign means the score goes down.",
+                  "explain": "Explain the direction of the relationship.",
                   "work": "More absences, lower predicted score."
                 },
                 {
@@ -11628,11 +11628,11 @@
               "hint": "Substitute \\(x=10\\).",
               "steps": [
                 {
-                  "explain": "Use the regression line with the number of days as x.",
+                  "explain": "Substitute the number of days absent into the line.",
                   "work": "\\(x=10\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Put in the value of \\(x\\).",
                   "work": "\\(y=-3.889\\times10+89.066\\)"
                 },
                 {
@@ -11644,7 +11644,7 @@
                   "work": "\\(y=50.176\\)"
                 },
                 {
-                  "explain": "Round to the nearest whole number.",
+                  "explain": "A score is a whole number, so round.",
                   "work": "\\(y\\approx50\\)"
                 },
                 {

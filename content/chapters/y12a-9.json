@@ -10472,31 +10472,31 @@
               "hint": "Probabilities add to 1, and each must be between 0 and 1.",
               "steps": [
                 {
-                  "explain": "All probabilities of the distribution add to 1.",
+                  "explain": "All probabilities must add to 1.",
                   "work": "\\(a^2+\\dfrac{3a^2}{2}+\\dfrac{7-32a}{6}+4a=1\\)"
                 },
                 {
-                  "explain": "Multiply every term by 6.",
+                  "explain": "Multiply every term by 6 to remove fractions.",
                   "work": "\\(6a^2+9a^2+7-32a+24a=6\\)"
                 },
                 {
-                  "explain": "Collect terms.",
+                  "explain": "Collect into a quadratic.",
                   "work": "\\(15a^2-8a+1=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise to get two candidate values.",
                   "work": "\\((3a-1)(5a-1)=0\\)\n\\(a=\\dfrac13\\ \\text{or}\\ \\dfrac15\\)"
                 },
                 {
-                  "explain": "Test \\(a =\\) one third: one probability is negative and another is above 1.",
+                  "explain": "Test one value: a probability cannot be negative or more than 1.",
                   "work": "\\(P(X=2)=\\dfrac{7-\\dfrac{32}{3}}{6}<0\\)\n\\(P(X=3)=\\dfrac43>1\\)"
                 },
                 {
-                  "explain": "Test \\(a =\\) one fifth: all four values are valid.",
+                  "explain": "Test the other value: every probability is now between 0 and 1.",
                   "work": "\\(\\dfrac{1}{25},\\ \\dfrac{3}{50},\\ \\dfrac{1}{10},\\ \\dfrac45\\)"
                 },
                 {
-                  "explain": "So only one value works.",
+                  "explain": "So only this value is valid.",
                   "work": "\\(a=\\dfrac15\\)"
                 }
               ],
@@ -10526,23 +10526,23 @@
               "hint": "Find \\(\\mu\\) first.",
               "steps": [
                 {
-                  "explain": "Use the value of a to list the probabilities.",
+                  "explain": "Use the probabilities found in the previous part.",
                   "work": "\\(0.04,\\ 0.06,\\ 0.1,\\ 0.8\\)"
                 },
                 {
-                  "explain": "The expected value multiplies each x by its probability.",
+                  "explain": "The mean is the sum of each value times its probability.",
                   "work": "\\(\\mu=0\\times0.04+1\\times0.06+2\\times0.1+3\\times0.8\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Evaluate.",
                   "work": "\\(\\mu=2.66\\)"
                 },
                 {
-                  "explain": "Values of X less than 2.66 are 0, 1 and 2.",
+                  "explain": "Values less than the mean are 0, 1 and 2.",
                   "work": "\\(P(X<\\mu)=P(0)+P(1)+P(2)\\)"
                 },
                 {
-                  "explain": "Add, or use the complement of \\(X = 3\\).",
+                  "explain": "It is quicker to subtract the probability of 3 from 1.",
                   "work": "\\(1-0.8=\\dfrac15\\)"
                 },
                 {

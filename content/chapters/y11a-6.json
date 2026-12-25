@@ -23806,23 +23806,23 @@
           "hint": "Group \\(\\sin^2x+\\cos^2x\\).",
           "steps": [
             {
-              "explain": "The last two terms share a minus sign, so group them.",
+              "explain": "Group the last two terms in a bracket with a minus sign in front.",
               "work": "\\(\\sec^2x-(\\sin^2x+\\cos^2x)\\)"
             },
             {
-              "explain": "Use the Pythagorean identity.",
+              "explain": "The bracket is the Pythagorean identity.",
               "work": "\\(\\sin^2x+\\cos^2x=1\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Replace it with 1.",
               "work": "\\(\\sec^2x-1\\)"
             },
             {
-              "explain": "Another identity links secant and tangent.",
+              "explain": "Now use the identity linking secant and tangent.",
               "work": "\\(\\sec^2x=1+\\tan^2x\\)"
             },
             {
-              "explain": "Substitute and simplify.",
+              "explain": "Substitute and cancel the ones.",
               "work": "\\(1+\\tan^2x-1=\\tan^2x\\)"
             },
             {

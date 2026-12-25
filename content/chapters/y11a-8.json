@@ -7934,23 +7934,23 @@
           "hint": "Simplify the denominator of the index first.",
           "steps": [
             {
-              "explain": "Use the log law for a quotient in the denominator.",
+              "explain": "Use the log law for a quotient.",
               "work": "\\(\\log_b\\dfrac ab=\\log_ba-\\log_bb\\)"
             },
             {
-              "explain": "The log of the base is 1.",
+              "explain": "A logarithm of its own base is 1.",
               "work": "\\(\\log_b\\dfrac ab=\\log_ba-1\\)"
             },
             {
-              "explain": "So the denominator simplifies.",
+              "explain": "Put this back into the expression and cancel.",
               "work": "\\(1+\\log_ba-1=\\log_ba\\)"
             },
             {
-              "explain": "The index is now a quotient of logs with the same base, which is the change of base rule.",
+              "explain": "A ratio of logs with the same base is a change of base.",
               "work": "\\(\\dfrac{\\log_bc}{\\log_ba}=\\log_ac\\)"
             },
             {
-              "explain": "A base raised to its own logarithm gives the number back.",
+              "explain": "Raising a base to its own logarithm returns the number.",
               "work": "\\(a^{\\log_ac}=c\\)"
             },
             {

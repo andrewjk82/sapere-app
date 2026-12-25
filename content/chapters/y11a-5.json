@@ -15135,19 +15135,19 @@
           "hint": "Split the index using an index law.",
           "steps": [
             {
-              "explain": "Use the law for adding indices.",
+              "explain": "Use an index law to split the power.",
               "work": "\\(3^{x+1}=3^x\\times3^1\\)"
             },
             {
-              "explain": "Write the constant in front.",
+              "explain": "Rearrange so the original function appears.",
               "work": "\\(y=3\\times3^x\\)"
             },
             {
-              "explain": "Every y-value of the original graph is multiplied by 3.",
+              "explain": "This says every y-value of \\(f\\) is multiplied by 3.",
               "work": "\\(y=3f(x)\\)"
             },
             {
-              "explain": "Multiplying y-values is a vertical dilation.",
+              "explain": "Describe this in words.",
               "work": "Vertical dilation by a factor of 3."
             },
             {
@@ -22070,11 +22070,11 @@
           "hint": "The inside can be \\(\\dfrac12\\) or \\(-\\dfrac12\\).",
           "steps": [
             {
-              "explain": "An absolute value equal to a positive number gives two equations.",
+              "explain": "An absolute value equal to a number gives two cases: the inside is that number or its negative.",
               "work": "\\(3x-5=\\dfrac12\\quad\\text{or}\\quad3x-5=-\\dfrac12\\)"
             },
             {
-              "explain": "Solve the first: add 5.",
+              "explain": "Solve the first case by adding 5.",
               "work": "\\(3x=\\dfrac{11}{2}\\)"
             },
             {
@@ -22082,7 +22082,7 @@
               "work": "\\(x=\\dfrac{11}{6}\\)"
             },
             {
-              "explain": "Solve the second: add 5.",
+              "explain": "Solve the second case the same way.",
               "work": "\\(3x=\\dfrac92\\)"
             },
             {
@@ -32837,19 +32837,19 @@
           "hint": "Change the amplitude, then the period, then shift.",
           "steps": [
             {
-              "explain": "The number in front changes from 2 to 1, so every height is halved.",
+              "explain": "Work from the starting curve to the final one. First the amplitude is halved: a vertical dilation.",
               "work": "\\(y=2\\sin x\\ \\to\\ y=\\sin x\\)"
             },
             {
-              "explain": "Next, x is replaced by x divided by 3. This stretches horizontally by a factor of 3.",
+              "explain": "Then the graph is stretched horizontally: replace \\(x\\) with \\(x\\) divided by 3.",
               "work": "\\(y=\\sin\\dfrac{x}{3}\\)"
             },
             {
-              "explain": "Finally replace x by \\(x + \\pi\\), which moves the graph left by \\(\\pi\\).",
+              "explain": "Then it is shifted left: replace \\(x\\) with \\(x+\\pi\\).",
               "work": "\\(y=\\sin\\dfrac{x+\\pi}{3}\\)"
             },
             {
-              "explain": "The result matches the target equation.",
+              "explain": "Describe all three in order.",
               "work": "Dilate by one half vertically, by 3 horizontally, then left \\(\\pi\\)."
             },
             {

@@ -3938,15 +3938,15 @@
           "hint": "Split the first integral at 4.",
           "steps": [
             {
-              "explain": "An integral can be split at any point between the limits.",
+              "explain": "An integral over a long interval is the sum of the integrals over its parts.",
               "work": "\\(\\int_0^8=\\int_0^4+\\int_4^8\\)"
             },
             {
-              "explain": "Substitute the known values.",
+              "explain": "Substitute the two known values.",
               "work": "\\(-7=6+\\int_4^8f(x)\\,dx\\)"
             },
             {
-              "explain": "Solve for the unknown integral.",
+              "explain": "Subtract 6 from both sides.",
               "work": "\\(\\int_4^8f(x)\\,dx=-13\\)"
             },
             {
@@ -3954,7 +3954,7 @@
               "work": "\\(\\int_8^4f(x)\\,dx=-\\int_4^8f(x)\\,dx\\)"
             },
             {
-              "explain": "So the value is positive 13.",
+              "explain": "So the answer is the positive value.",
               "work": "\\(13\\)"
             },
             {
@@ -20395,11 +20395,11 @@
           "hint": "Add the upper and lower lengths on each line first.",
           "steps": [
             {
-              "explain": "The three dashed lines split 150 m into four equal strips.",
+              "explain": "Four equal strips cover the width.",
               "work": "\\(h=\\dfrac{150}{4}=37.5\\)"
             },
             {
-              "explain": "At each line the full width is the part above plus the part below the centre line. The ends have width 0.",
+              "explain": "Find the total width of the region at each dividing line by adding the two parts.",
               "work": "\\(0,\\ 25+17=42,\\ 33+26=59,\\ 18+18=36,\\ 0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 445 225\" width=\"100%\" height=\"auto\" style=\"max-width:445px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"70\" y=\"70\" width=\"300\" height=\"120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><path d=\"M70.0 130.0 L86.0 114.0 L106.0 92.0 L130.0 86.0 L145.0 80.0 L166.0 74.0 L190.0 74.0 L220.0 64.0 L238.0 76.0 L260.0 76.0 L280.0 90.0 L295.0 94.0 L314.0 102.0 L340.0 114.0 L370.0 130.0 L370.0 130.0 L346.0 142.0 L320.0 152.0 L295.0 166.0 L270.0 172.0 L240.0 186.0 L220.0 182.0 L194.0 168.0 L170.0 164.0 L145.0 164.0 L122.0 158.0 L98.0 148.0 L80.0 144.0 L70.0 130.0Z\" fill=\"#e5e7eb\" fill-opacity=\"1\"/><polyline points=\"70.0,130.0 86.0,114.0 106.0,92.0 130.0,86.0 145.0,80.0 166.0,74.0 190.0,74.0 220.0,64.0 238.0,76.0 260.0,76.0 280.0,90.0 295.0,94.0 314.0,102.0 340.0,114.0 370.0,130.0 370.0,130.0 346.0,142.0 320.0,152.0 295.0,166.0 270.0,172.0 240.0,186.0 220.0,182.0 194.0,168.0 170.0,164.0 145.0,164.0 122.0,158.0 98.0,148.0 80.0,144.0 70.0,130.0 70.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"70.0\" x2=\"145.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"145.0\" y1=\"80.0\" x2=\"145.0\" y2=\"164.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"163.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><text x=\"163.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17 m</text><line x1=\"220.0\" y1=\"70.0\" x2=\"220.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"220.0\" y1=\"64.0\" x2=\"220.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"101.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">33 m</text><text x=\"238.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26 m</text><line x1=\"295.0\" y1=\"70.0\" x2=\"295.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"295.0\" y1=\"94.0\" x2=\"295.0\" y2=\"166.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"313.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18 m</text><text x=\"313.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18 m</text><line x1=\"220.0\" y1=\"200.0\" x2=\"75.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"70.0,200.0 77.0,197.2 77.0,202.8\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"200.0\" x2=\"364.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"370.0,200.0 363.0,202.8 363.0,197.2\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150 m</text><line x1=\"55.0\" y1=\"130.0\" x2=\"55.0\" y2=\"75.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,70.0 57.8,77.0 52.2,77.0\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"130.0\" x2=\"55.0\" y2=\"184.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"55.0,190.0 52.2,183.0 57.8,183.0\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 m</text><text x=\"410.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"410.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
@@ -20418,7 +20418,7 @@
               "work": "\\(A\\approx37.5\\times137=5137.5\\)"
             },
             {
-              "explain": "Round to the nearest whole number.",
+              "explain": "Round and add units.",
               "work": "\\(5138\\ \\text{m}^2\\)"
             },
             {
@@ -22093,23 +22093,23 @@
           "hint": "Reverse chain rule with a power of one half.",
           "steps": [
             {
-              "explain": "Write the square root as a power.",
+              "explain": "Write the square root as a power of one half.",
               "work": "\\(\\int4(2x-3)^{\\frac12}\\,dx\\)"
             },
             {
-              "explain": "For a linear inside, raise the power by one, divide by the new power and by the coefficient of x.",
+              "explain": "Use the reverse chain rule for a linear function inside a power.",
               "work": "\\(\\int(ax+b)^n\\,dx=\\dfrac{(ax+b)^{n+1}}{a(n+1)}+c\\)"
             },
             {
-              "explain": "Substitute \\(a = 2\\) and \\(n =\\) one half.",
+              "explain": "Raise the power by one, then divide by the new power and by the coefficient of \\(x\\).",
               "work": "\\(4\\times\\dfrac{(2x-3)^{\\frac32}}{2\\times\\dfrac32}+c\\)"
             },
             {
-              "explain": "Simplify the denominator.",
+              "explain": "The 2 and three halves multiply to 3.",
               "work": "\\(4\\times\\dfrac{(2x-3)^{\\frac32}}{3}+c\\)"
             },
             {
-              "explain": "Write in root form.",
+              "explain": "Write the answer back in surd form.",
               "work": "\\(\\dfrac43\\left(\\sqrt{2x-3}\\right)^3+c\\)"
             },
             {
