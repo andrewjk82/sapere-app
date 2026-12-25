@@ -288,6 +288,16 @@ reasoning-blueprint layer (DNA-generic warmup pools + question-specific
 pre-steps) — kept as a skill rather than inline here since it only
 applies to that specific workflow.
 
+## Step-by-step solutions are always written in full detail (2026-12-25)
+
+Standing rule for EVERY question you add or edit, never needs to be repeated. `steps` must let a student follow alone:
+
+- Never skip a step. One idea / one line of algebra per step (usually 5 or more steps; fewer only for a truly one-line question).
+- Each `explain` says WHAT is done and WHY (which rule or formula, why it applies, where each number comes from), in plain English. Not a bare heading like "Differentiate." or "Solve.".
+- `work` shows that line of calculation, including the substitution before the result. Name a formula in general form before substituting.
+- End with a check or the final statement; keep the "Why not the others" step on MC.
+- Diagrams/graphs: put a highlighted step figure wherever a side, angle, region or point is used.
+
 ## Response style
 
 Reply in the most concise form possible. Skip pleasantries, preambles, and recaps of the user's question. No phrases like "I'd be happy to", "Great question", or "Let me explain".

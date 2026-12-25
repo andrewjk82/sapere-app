@@ -2684,19 +2684,27 @@
           "hint": "Both depend on t. Use the chain rule.",
           "steps": [
             {
-              "explain": "Differentiate u with respect to t.",
+              "explain": "Both u and v depend on t, so find each rate with respect to t first.",
               "work": "\\(\\dfrac{du}{dt}=2t\\)"
             },
             {
-              "explain": "Differentiate v with respect to t using the chain rule.",
-              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{t}{\\sqrt{t^2-1}}=\\dfrac{t}{v}\\)"
+              "explain": "Write v as a power so the chain rule can be used.",
+              "work": "\\(v=(t^2-1)^{\\frac12}\\)"
             },
             {
-              "explain": "Divide one rate by the other so that dt cancels.",
-              "work": "\\(\\dfrac{du}{dv}=2t\\div\\dfrac{t}{v}\\)"
+              "explain": "Differentiate v.",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac12(t^2-1)^{-\\frac12}\\times2t=\\dfrac{t}{\\sqrt{t^2-1}}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "The square root is v itself.",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{t}{v}\\)"
+            },
+            {
+              "explain": "Divide the two rates, because dt cancels.",
+              "work": "\\(\\dfrac{du}{dv}=\\dfrac{du}{dt}\\div\\dfrac{dv}{dt}=2t\\times\\dfrac{v}{t}\\)"
+            },
+            {
+              "explain": "The factor t cancels.",
               "work": "\\(\\dfrac{du}{dv}=2v\\)"
             },
             {
@@ -2744,19 +2752,23 @@
               "hint": "Write h in terms of r.",
               "steps": [
                 {
-                  "explain": "The height equals the diameter, which is twice the radius.",
+                  "explain": "The height of the cylinder equals its diameter, and the diameter is twice the radius.",
                   "work": "\\(h=2r\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><ellipse cx=\"170\" cy=\"135\" rx=\"80\" ry=\"24\" fill=\"#fbcfe8\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M90 40 L90 135 A80 24 0 0 0 250 135 L250 40 A80 24 0 0 1 90 40 Z\" fill=\"#fbcfe8\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"170\" cy=\"40\" rx=\"80\" ry=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"175.0\" y1=\"38.0\" x2=\"241.6\" y2=\"38.0\" stroke=\"#dc2626\" stroke-dasharray=\"4 3\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"248.0,38.0 240.0,41.2 240.0,34.8\" fill=\"#dc2626\"/><circle cx=\"170.0\" cy=\"38.0\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"210.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><line x1=\"60.0\" y1=\"82.0\" x2=\"60.0\" y2=\"44.4\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,38.0 63.2,46.0 56.8,46.0\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"95.0\" x2=\"60.0\" y2=\"131.6\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,138.0 56.8,130.0 63.2,130.0\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = 2r</text></svg>"
                   }
                 },
                 {
-                  "explain": "Use the volume of a cylinder.",
+                  "explain": "Write the formula for the volume of a cylinder.",
                   "work": "\\(V=\\pi r^2h\\)"
                 },
                 {
-                  "explain": "Substitute for h.",
-                  "work": "\\(V=\\pi r^2(2r)=2\\pi r^3\\)"
+                  "explain": "Replace h so that only r is left.",
+                  "work": "\\(V=\\pi r^2(2r)\\)"
+                },
+                {
+                  "explain": "Multiply the powers of r.",
+                  "work": "\\(V=2\\pi r^3\\)"
                 }
               ],
               "keyPoints": [
@@ -2785,19 +2797,27 @@
               "hint": "Link the two rates with the chain rule.",
               "steps": [
                 {
-                  "explain": "Differentiate the volume with respect to r.",
+                  "explain": "We know the rate of the volume and want the rate of the radius.",
+                  "work": "\\(\\dfrac{dV}{dt}=120\\)"
+                },
+                {
+                  "explain": "Differentiate the result of part (i) with respect to r.",
                   "work": "\\(\\dfrac{dV}{dr}=6\\pi r^2\\)"
                 },
                 {
-                  "explain": "Write the chain rule.",
-                  "work": "\\(\\dfrac{dr}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dr}\\)"
+                  "explain": "Link the rates with the chain rule.",
+                  "work": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\times\\dfrac{dr}{dt}\\)"
                 },
                 {
-                  "explain": "Substitute r = 2 and the given rate.",
+                  "explain": "Make the wanted rate the subject.",
+                  "work": "\\(\\dfrac{dr}{dt}=\\dfrac{120}{6\\pi r^2}\\)"
+                },
+                {
+                  "explain": "Substitute r = 2.",
                   "work": "\\(\\dfrac{dr}{dt}=\\dfrac{120}{24\\pi}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify and give the unit.",
                   "work": "\\(\\dfrac{5}{\\pi}\\ \\text{cm/s}\\)"
                 },
                 {
@@ -6211,20 +6231,32 @@
           "hint": "Use V = π∫y² dx and reduce sin² x.",
           "steps": [
             {
-              "explain": "Set up the volume integral.",
-              "work": "\\(V=\\pi\\int_0^{\\frac\\pi3}\\sin^2x\\,dx\\)"
+              "explain": "A region rotated about the x-axis gives a solid made of discs of radius y.",
+              "work": "\\(V=\\pi\\int_a^by^2\\,dx\\)"
             },
             {
-              "explain": "Replace sin² x with the double-angle form.",
-              "work": "\\(V=\\dfrac\\pi2\\int_0^{\\frac\\pi3}(1-\\cos2x)\\,dx\\)"
+              "explain": "Substitute the curve and the limits.",
+              "work": "\\(V=\\pi\\int_0^{\\frac{\\pi}{3}}\\sin^2x\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac\\pi2\\left[x-\\dfrac12\\sin2x\\right]_0^{\\frac\\pi3}\\)"
+              "explain": "We cannot integrate sin² x directly, so use the double angle formula.",
+              "work": "\\(\\sin^2x=\\dfrac12(1-\\cos2x)\\)"
             },
             {
-              "explain": "Substitute the limits.",
-              "work": "\\(\\dfrac\\pi2\\left(\\dfrac\\pi3-\\dfrac{\\sqrt3}{4}\\right)\\)"
+              "explain": "Take the half outside the integral.",
+              "work": "\\(V=\\dfrac{\\pi}{2}\\int_0^{\\frac{\\pi}{3}}(1-\\cos2x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac{\\pi}{2}\\left[x-\\dfrac12\\sin2x\\right]_0^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Substitute the limits. The lower limit gives zero.",
+              "work": "\\(\\dfrac{\\pi}{2}\\left(\\dfrac{\\pi}{3}-\\dfrac12\\sin\\dfrac{2\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Use the exact value of the sine.",
+              "work": "\\(\\dfrac{\\pi}{2}\\left(\\dfrac{\\pi}{3}-\\dfrac{\\sqrt3}{4}\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

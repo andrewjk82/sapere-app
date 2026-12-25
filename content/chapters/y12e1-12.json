@@ -3006,20 +3006,24 @@
           "hint": "This is an inverse tangent integral with a = 4.",
           "steps": [
             {
-              "explain": "Match the standard form. Here a² = 16.",
-              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\)"
+              "explain": "The bottom is a square number plus x squared, so this is the inverse tangent standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C\\)"
             },
             {
-              "explain": "Write the integral with a = 4.",
+              "explain": "Compare with the question to find a.",
+              "work": "\\(a^2=16\\Rightarrow a=4\\)"
+            },
+            {
+              "explain": "Write the definite integral.",
               "work": "\\(\\left[\\dfrac14\\tan^{-1}\\dfrac{x}{4}\\right]_0^4\\)"
             },
             {
-              "explain": "Substitute both limits.",
-              "work": "\\(\\dfrac14\\left(\\tan^{-1}1-\\tan^{-1}0\\right)\\)"
+              "explain": "Substitute the upper limit, then subtract the lower limit.",
+              "work": "\\(\\dfrac14\\tan^{-1}1-\\dfrac14\\tan^{-1}0\\)"
             },
             {
               "explain": "Use the exact values.",
-              "work": "\\(\\dfrac14\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{16}\\)"
+              "work": "\\(\\dfrac14\\times\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{16}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3057,19 +3061,27 @@
           "hint": "Use the product rule, and the chain rule on the inverse sine.",
           "steps": [
             {
-              "explain": "Split into two functions for the product rule.",
-              "work": "\\(u=x^2,\\quad v=\\sin^{-1}(2x)\\)"
+              "explain": "The function is a product of two functions of x, so name them.",
+              "work": "\\(u=x^2,\\qquad v=\\sin^{-1}(2x)\\)"
             },
             {
-              "explain": "Differentiate each. The chain rule gives a factor of 2.",
-              "work": "\\(u'=2x,\\quad v'=\\dfrac{2}{\\sqrt{1-(2x)^2}}\\)"
+              "explain": "Differentiate the first.",
+              "work": "\\(u'=2x\\)"
             },
             {
-              "explain": "Apply the product rule.",
+              "explain": "Differentiate the second with the chain rule: the derivative of the inside 2x is 2.",
+              "work": "\\(v'=\\dfrac{2}{\\sqrt{1-(2x)^2}}\\)"
+            },
+            {
+              "explain": "State the product rule.",
               "work": "\\(y'=u'v+uv'\\)"
             },
             {
-              "explain": "Substitute and simplify the square.",
+              "explain": "Substitute.",
+              "work": "\\(y'=2x\\sin^{-1}(2x)+x^2\\times\\dfrac{2}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "Tidy the second term.",
               "work": "\\(y'=2x\\sin^{-1}(2x)+\\dfrac{2x^2}{\\sqrt{1-4x^2}}\\)"
             },
             {
@@ -6296,24 +6308,32 @@
           "hint": "Use the double-angle formulae for cos 2θ.",
           "steps": [
             {
-              "explain": "Differentiate the substitution to replace dx.",
-              "work": "\\(dx=-2\\sin2\\theta\\,d\\theta\\)"
+              "explain": "Differentiate the substitution so that dx can be replaced.",
+              "work": "\\(x=\\cos2\\theta\\Rightarrow dx=-2\\sin2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Rewrite the top and bottom inside the root using the double-angle formulae.",
-              "work": "\\(1-\\cos2\\theta=2\\sin^2\\theta\\)\n\\(1+\\cos2\\theta=2\\cos^2\\theta\\)"
+              "explain": "Use the double angle formula to rewrite the top inside the root.",
+              "work": "\\(1-x=1-\\cos2\\theta=2\\sin^2\\theta\\)"
             },
             {
-              "explain": "Simplify the root, taking θ in the first quadrant.",
+              "explain": "Do the same for the bottom.",
+              "work": "\\(1+x=1+\\cos2\\theta=2\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Divide and take the square root, with θ in the first quadrant so the tangent is positive.",
               "work": "\\(\\sqrt{\\dfrac{2\\sin^2\\theta}{2\\cos^2\\theta}}=\\tan\\theta\\)"
             },
             {
-              "explain": "Expand sin 2θ.",
+              "explain": "Expand sin 2θ inside dx.",
               "work": "\\(dx=-4\\sin\\theta\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Multiply. The cos θ cancels.",
-              "work": "\\(\\tan\\theta\\times(-4\\sin\\theta\\cos\\theta)=-4\\sin^2\\theta\\)"
+              "explain": "Multiply the two parts. Writing tan θ as a fraction lets cos θ cancel.",
+              "work": "\\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\times(-4\\sin\\theta\\cos\\theta)=-4\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "This is the required integral.",
+              "work": "\\(\\int\\sqrt{\\dfrac{1-x}{1+x}}\\,dx=\\int-4\\sin^2\\theta\\,d\\theta\\)"
             }
           ],
           "keyPoints": [
@@ -6342,24 +6362,32 @@
           "hint": "Change the limits as well as the variable.",
           "steps": [
             {
-              "explain": "Express x and dx in terms of u.",
-              "work": "\\(x=u-1,\\quad dx=du\\)"
+              "explain": "Rearrange the substitution to express x, and differentiate to replace dx.",
+              "work": "\\(x=u-1,\\qquad dx=du\\)"
             },
             {
-              "explain": "Change the limits.",
-              "work": "\\(x=-1\\to u=0,\\quad x=0\\to u=1\\)"
+              "explain": "The limits are x values, so change them into u values.",
+              "work": "\\(x=-1\\Rightarrow u=0,\\qquad x=0\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Rewrite the integral and split the fraction.",
+              "explain": "Rewrite the whole integral in u.",
+              "work": "\\(\\int_0^1\\dfrac{u-1}{\\sqrt u}\\,du\\)"
+            },
+            {
+              "explain": "Split the fraction into two powers of u.",
               "work": "\\(\\int_0^1\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate by adding 1 to each power and dividing by the new power.",
               "work": "\\(\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_0^1\\)"
             },
             {
               "explain": "Substitute the limits.",
-              "work": "\\(\\dfrac23-2=-\\dfrac43\\)"
+              "work": "\\(\\left(\\dfrac23-2\\right)-0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac43\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10853,15 +10881,27 @@
           "hint": "Turn the product into a sum.",
           "steps": [
             {
-              "explain": "Use the product-to-sum formula.",
+              "explain": "The integrand is a product of cosine and sine, so change it into a sum first.",
               "work": "\\(2\\cos A\\sin B=\\sin(A+B)-\\sin(A-B)\\)"
             },
             {
-              "explain": "Put A = 5x and B = 6x. The sine of a negative angle changes sign.",
+              "explain": "Here A = 5x and B = 6x.",
+              "work": "\\(2\\cos5x\\sin6x=\\sin11x-\\sin(-x)\\)"
+            },
+            {
+              "explain": "Sine is an odd function, so the minus signs make a plus.",
               "work": "\\(\\sin11x+\\sin x\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate the first term, dividing by 11.",
+              "work": "\\(\\int\\sin11x\\,dx=-\\dfrac{1}{11}\\cos11x\\)"
+            },
+            {
+              "explain": "Integrate the second term.",
+              "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
+            },
+            {
+              "explain": "Add the constant of integration.",
               "work": "\\(-\\dfrac{1}{11}\\cos11x-\\cos x+C\\)"
             },
             {

@@ -4337,15 +4337,23 @@
           "hint": "Go from A to B: end minus start.",
           "steps": [
             {
-              "explain": "The vector from A to B is the position of B minus the position of A.",
+              "explain": "The vector from A to B is found by going back to the origin from A and then out to B.",
               "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
             },
             {
-              "explain": "Substitute the two vectors.",
-              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}8\\\\ 3\\end{pmatrix}-\\begin{pmatrix}3\\\\ -7\\end{pmatrix}\\)"
+              "explain": "Substitute the two position vectors.",
+              "work": "\\(\\begin{pmatrix}8\\\\ 3\\end{pmatrix}-\\begin{pmatrix}3\\\\ -7\\end{pmatrix}\\)"
             },
             {
-              "explain": "Subtract the horizontal and vertical parts separately.",
+              "explain": "Subtract the top numbers.",
+              "work": "\\(8-3=5\\)"
+            },
+            {
+              "explain": "Subtract the bottom numbers. Taking away a negative adds.",
+              "work": "\\(3-(-7)=10\\)"
+            },
+            {
+              "explain": "Write the vector.",
               "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}5\\\\ 10\\end{pmatrix}\\)"
             },
             {
@@ -8310,19 +8318,27 @@
           "hint": "Use the dot product formula.",
           "steps": [
             {
-              "explain": "Find the dot product.",
+              "explain": "The angle between two vectors comes from the dot product formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "Multiply matching components and add.",
               "work": "\\(2\\times9+3\\times1=21\\)"
             },
             {
-              "explain": "Find both lengths.",
-              "work": "\\(\\sqrt{13},\\quad\\sqrt{82}\\)"
+              "explain": "Find the length of the first vector.",
+              "work": "\\(\\sqrt{2^2+3^2}=\\sqrt{13}\\)"
             },
             {
-              "explain": "Substitute in the cosine formula.",
+              "explain": "Find the length of the second vector.",
+              "work": "\\(\\sqrt{9^2+1^2}=\\sqrt{82}\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
               "work": "\\(\\cos\\theta=\\dfrac{21}{\\sqrt{13}\\sqrt{82}}\\)"
             },
             {
-              "explain": "Take the inverse cosine with the calculator in radians.",
+              "explain": "Take the inverse cosine with the calculator in radian mode.",
               "work": "\\(\\theta\\approx0.872\\)"
             },
             {
@@ -10858,15 +10874,19 @@
               "hint": "Divide the vector by its length.",
               "steps": [
                 {
-                  "explain": "Subtract the position vectors.",
-                  "work": "\\(\\overrightarrow{AB}=-4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
+                  "explain": "Find the vector from A to B by subtracting position vectors.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=-4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
                 },
                 {
-                  "explain": "Find the length.",
-                  "work": "\\(\\sqrt{16+9}=5\\)"
+                  "explain": "A unit vector has length 1, so find the current length.",
+                  "work": "\\(|\\overrightarrow{AB}|=\\sqrt{(-4)^2+3^2}=5\\)"
                 },
                 {
-                  "explain": "Divide by the length.",
+                  "explain": "Divide the vector by its length.",
+                  "work": "\\(\\dfrac15\\left(-4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\right)\\)"
+                },
+                {
+                  "explain": "Write the answer.",
                   "work": "\\(-\\dfrac45\\underset{\\sim}{i}+\\dfrac35\\underset{\\sim}{j}\\)"
                 },
                 {
@@ -10905,19 +10925,27 @@
               "hint": "Write P using a parameter and set a dot product to zero.",
               "steps": [
                 {
-                  "explain": "P is on the line AB.",
+                  "explain": "P lies on AB, so start at A and go a fraction t along AB.",
+                  "work": "\\(\\overrightarrow{OP}=\\overrightarrow{OA}+t\\,\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Write this in components.",
                   "work": "\\(\\overrightarrow{OP}=(3-4t)\\underset{\\sim}{i}+(-2+3t)\\underset{\\sim}{j}\\)"
                 },
                 {
-                  "explain": "Set the dot product with AB to zero.",
+                  "explain": "Perpendicular vectors have a dot product of zero.",
+                  "work": "\\(\\overrightarrow{OP}\\cdot\\overrightarrow{AB}=0\\)"
+                },
+                {
+                  "explain": "Expand the dot product.",
                   "work": "\\(-4(3-4t)+3(-2+3t)=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Collect terms and solve for t.",
                   "work": "\\(25t=18\\Rightarrow t=\\dfrac{18}{25}\\)"
                 },
                 {
-                  "explain": "Substitute back.",
+                  "explain": "Substitute t back into the components.",
                   "work": "\\(\\overrightarrow{OP}=\\dfrac{3}{25}\\underset{\\sim}{i}+\\dfrac{4}{25}\\underset{\\sim}{j}\\)"
                 },
                 {

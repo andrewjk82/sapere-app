@@ -1269,15 +1269,27 @@
           "hint": "Use the general term of the binomial expansion.",
           "steps": [
             {
-              "explain": "Write the general term.",
-              "work": "\\(T_{r+1}=\\binom{6}{r}(2y)^r\\)"
+              "explain": "The binomial theorem gives the general term. Here n = 6, the first part is 1 and the second is 2y.",
+              "work": "\\(T_{r+1}=\\binom{6}{r}(1)^{6-r}(2y)^r\\)"
             },
             {
-              "explain": "The power of y is 4, so choose r = 4.",
-              "work": "\\(\\binom{6}{4}2^4y^4\\)"
+              "explain": "Separate the number from the power of y, because the 2 is also raised to the power.",
+              "work": "\\(T_{r+1}=\\binom{6}{r}2^r y^r\\)"
             },
             {
-              "explain": "Evaluate each factor.",
+              "explain": "We want the term containing y to the fourth.",
+              "work": "\\(r=4\\)"
+            },
+            {
+              "explain": "Substitute r = 4.",
+              "work": "\\(T_5=\\binom{6}{4}2^4y^4\\)"
+            },
+            {
+              "explain": "Work out each number.",
+              "work": "\\(\\binom{6}{4}=15,\\qquad 2^4=16\\)"
+            },
+            {
+              "explain": "Multiply to get the coefficient.",
               "work": "\\(15\\times16=240\\)"
             },
             {
@@ -1316,20 +1328,28 @@
           "hint": "Write the general term and set the power of x to zero.",
           "steps": [
             {
-              "explain": "Write the general term.",
-              "work": "\\(T_{k+1}=\\binom{12}{k}\\left(\\dfrac2x\\right)^{12-k}(-x^2)^k\\)"
+              "explain": "Write the general term of the expansion with n = 12.",
+              "work": "\\(T_{k+1}=\\binom{12}{k}\\left(\\dfrac{2}{x}\\right)^{12-k}(-x^2)^k\\)"
             },
             {
-              "explain": "Collect the powers of x.",
-              "work": "\\(x^{-(12-k)+2k}=x^{3k-12}\\)"
+              "explain": "Separate the numbers, the signs and the powers of x.",
+              "work": "\\(T_{k+1}=\\binom{12}{k}2^{12-k}(-1)^k x^{-(12-k)}x^{2k}\\)"
             },
             {
-              "explain": "The term has no x when the power is zero.",
+              "explain": "Add the indices of x.",
+              "work": "\\(x^{-12+k+2k}=x^{3k-12}\\)"
+            },
+            {
+              "explain": "A term independent of x has x to the power zero.",
               "work": "\\(3k-12=0\\Rightarrow k=4\\)"
             },
             {
-              "explain": "Evaluate the term. The even power makes the sign positive.",
-              "work": "\\(\\binom{12}{4}2^8=495\\times256=126720\\)"
+              "explain": "Substitute k = 4. The even power of −1 makes the term positive.",
+              "work": "\\(T_5=\\binom{12}{4}2^8\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(495\\times256=126720\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6057,19 +6077,23 @@
           "hint": "Count the letters, then find which letters repeat.",
           "steps": [
             {
-              "explain": "Count how many letters the word has, because this fixes the size of the factorial.",
-              "work": "\\(\\text{A R R A N G E M E N T}\\ \\Rightarrow 11\\ \\text{letters}\\)"
+              "explain": "First count the letters, because all of them are being arranged.",
+              "work": "\\(\\text{ARRANGEMENT has }11\\text{ letters}\\)"
             },
             {
-              "explain": "Find the repeated letters. Swapping two identical letters does not make a new arrangement.",
-              "work": "\\(\\text{A}\\times2,\\ \\text{R}\\times2,\\ \\text{N}\\times2,\\ \\text{E}\\times2\\)"
+              "explain": "List the letters that appear more than once.",
+              "work": "\\(\\text{A}\\times2,\\quad\\text{R}\\times2,\\quad\\text{N}\\times2,\\quad\\text{E}\\times2\\)"
             },
             {
-              "explain": "Divide 11! by 2! once for each repeated letter.",
+              "explain": "If all letters were different there would be 11 factorial arrangements.",
+              "work": "\\(11!=39916800\\)"
+            },
+            {
+              "explain": "Swapping two identical letters gives the same word, so divide by 2 factorial for each repeated letter.",
               "work": "\\(\\dfrac{11!}{2!\\,2!\\,2!\\,2!}\\)"
             },
             {
-              "explain": "Evaluate the top and the bottom.",
+              "explain": "Evaluate the bottom and divide.",
               "work": "\\(\\dfrac{39916800}{16}=2494800\\)"
             },
             {
@@ -8275,11 +8299,19 @@
               "hint": "Order does not matter.",
               "steps": [
                 {
-                  "explain": "Count everyone who can be chosen.",
+                  "explain": "Anyone in the building can be chosen, so add the adults and the children.",
                   "work": "\\(16+9=25\\)"
                 },
                 {
-                  "explain": "Order does not matter, so use a combination.",
+                  "explain": "A group has no order: choosing the same six people in a different order is the same group. So use a combination.",
+                  "work": "\\(\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}\\)"
+                },
+                {
+                  "explain": "Substitute n = 25 and r = 6.",
+                  "work": "\\(\\binom{25}{6}=\\dfrac{25\\times24\\times23\\times22\\times21\\times20}{6!}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
                   "work": "\\(\\binom{25}{6}=177100\\)"
                 },
                 {
@@ -8318,6 +8350,10 @@
               "hint": "Choose adults and children separately, then multiply.",
               "steps": [
                 {
+                  "explain": "The group must have exactly four adults and two children, so choose each kind separately.",
+                  "work": "\\(\\text{adults from }16,\\quad\\text{children from }9\\)"
+                },
+                {
                   "explain": "Choose 4 of the 16 adults.",
                   "work": "\\(\\binom{16}{4}=1820\\)"
                 },
@@ -8326,8 +8362,12 @@
                   "work": "\\(\\binom{9}{2}=36\\)"
                 },
                 {
-                  "explain": "Both choices happen together, so multiply.",
-                  "work": "\\(1820\\times36=65520\\)"
+                  "explain": "Every adult choice can go with every child choice, so multiply.",
+                  "work": "\\(1820\\times36\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(65520\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

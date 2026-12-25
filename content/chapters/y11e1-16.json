@@ -4512,20 +4512,28 @@
           "hint": "Recall the t-formulae for the double angle.",
           "steps": [
             {
-              "explain": "Replace the bottom using the Pythagorean identity.",
+              "explain": "The bottom of the fraction matches a Pythagorean identity, so replace it first.",
               "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
             },
             {
-              "explain": "Divide by sec² θ, which is the same as multiplying by cos² θ.",
+              "explain": "Rewrite the fraction with this new bottom.",
+              "work": "\\(\\dfrac{2\\tan\\theta}{\\sec^2\\theta}\\)"
+            },
+            {
+              "explain": "Dividing by sec² θ is the same as multiplying by cos² θ.",
               "work": "\\(2\\tan\\theta\\cos^2\\theta\\)"
             },
             {
-              "explain": "Write tan θ as sin θ over cos θ and cancel one cos θ.",
+              "explain": "Write tan θ in terms of sine and cosine.",
+              "work": "\\(2\\times\\dfrac{\\sin\\theta}{\\cos\\theta}\\times\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "One factor of cos θ cancels.",
               "work": "\\(2\\sin\\theta\\cos\\theta\\)"
             },
             {
-              "explain": "This is the double-angle formula for sine.",
-              "work": "\\(\\sin2\\theta\\)"
+              "explain": "This is exactly the double angle formula for sine.",
+              "work": "\\(2\\sin\\theta\\cos\\theta=\\sin2\\theta\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7185,16 +7193,24 @@
               "hint": "Write both tangents as sine over cosine.",
               "steps": [
                 {
-                  "explain": "Write each tangent as a fraction.",
-                  "work": "\\(\\dfrac{\\sin2x}{\\cos2x}+\\dfrac{\\sin x}{\\cos x}\\)"
+                  "explain": "Start from the left side and write each tangent as sine over cosine, because the right side only has sines and cosines.",
+                  "work": "\\(\\tan2x+\\tan x=\\dfrac{\\sin2x}{\\cos2x}+\\dfrac{\\sin x}{\\cos x}\\)"
                 },
                 {
-                  "explain": "Add over a common denominator.",
-                  "work": "\\(\\dfrac{\\sin2x\\cos x+\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
+                  "explain": "The common denominator is cos 2x times cos x. Multiply each top by the other bottom.",
+                  "work": "\\(=\\dfrac{\\sin2x\\cos x}{\\cos2x\\cos x}+\\dfrac{\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
                 },
                 {
-                  "explain": "The top is the sine of a sum.",
-                  "work": "\\(\\dfrac{\\sin3x}{\\cos2x\\cos x}\\)"
+                  "explain": "Add the two fractions.",
+                  "work": "\\(=\\dfrac{\\sin2x\\cos x+\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
+                },
+                {
+                  "explain": "The top has the pattern of the compound angle formula with A = 2x and B = x.",
+                  "work": "\\(\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)\\)"
+                },
+                {
+                  "explain": "So the top is the sine of 3x, which gives the required result.",
+                  "work": "\\(\\tan2x+\\tan x=\\dfrac{\\sin3x}{\\cos2x\\cos x}\\)"
                 }
               ],
               "keyPoints": [
@@ -7223,16 +7239,28 @@
               "hint": "A fraction is zero when its top is zero.",
               "steps": [
                 {
-                  "explain": "Use the previous part.",
+                  "explain": "The word Hence means use part (i). The equation becomes a single fraction equal to zero.",
+                  "work": "\\(\\dfrac{\\sin3x}{\\cos2x\\cos x}=0\\)"
+                },
+                {
+                  "explain": "A fraction is zero only when its top is zero and its bottom is not zero.",
                   "work": "\\(\\sin3x=0\\)"
                 },
                 {
-                  "explain": "Give the range for 3x.",
-                  "work": "\\(0<3x<\\dfrac{3\\pi}{2}\\)"
+                  "explain": "Change the range for x into a range for 3x by multiplying every part by 3.",
+                  "work": "\\(0<x<\\dfrac{\\pi}{2}\\Rightarrow0<3x<\\dfrac{3\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(3x=\\pi\\Rightarrow x=\\dfrac\\pi3\\)"
+                  "explain": "Sine is zero at whole multiples of π. Only π lies inside this range.",
+                  "work": "\\(3x=\\pi\\)"
+                },
+                {
+                  "explain": "Divide by 3.",
+                  "work": "\\(x=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Check that the bottom is not zero at this value.",
+                  "work": "\\(\\cos\\dfrac{2\\pi}{3}\\cos\\dfrac{\\pi}{3}=-\\dfrac14\\ne0\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10795,16 +10823,28 @@
               "hint": "Expand R cos(θ + α) and compare.",
               "steps": [
                 {
-                  "explain": "Expand the target form.",
-                  "work": "\\(R\\cos\\theta\\cos\\alpha-R\\sin\\theta\\sin\\alpha\\)"
+                  "explain": "Expand the target form with the compound angle formula, so both sides look the same.",
+                  "work": "\\(R\\cos(\\theta+\\alpha)=R\\cos\\theta\\cos\\alpha-R\\sin\\theta\\sin\\alpha\\)"
                 },
                 {
-                  "explain": "Match the coefficients.",
-                  "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=1\\)"
+                  "explain": "Compare the number in front of cos θ with the original expression.",
+                  "work": "\\(R\\cos\\alpha=1\\)"
                 },
                 {
-                  "explain": "Square and add for R, divide for α.",
-                  "work": "\\(R=\\sqrt2,\\quad\\tan\\alpha=1\\)"
+                  "explain": "Compare the number in front of sin θ. The two minus signs match.",
+                  "work": "\\(R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Square both equations and add. The squares of cosine and sine add to 1.",
+                  "work": "\\(R^2=1^2+1^2=2\\Rightarrow R=\\sqrt2\\)"
+                },
+                {
+                  "explain": "Divide the second equation by the first to remove R.",
+                  "work": "\\(\\tan\\alpha=1\\Rightarrow\\alpha=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Write the final form.",
+                  "work": "\\(\\cos\\theta-\\sin\\theta=\\sqrt2\\cos\\left(\\theta+\\dfrac{\\pi}{4}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10842,19 +10882,23 @@
               "hint": "Solve for θ + π/4 over the shifted domain.",
               "steps": [
                 {
-                  "explain": "Use the previous part.",
-                  "work": "\\(\\cos\\left(\\theta+\\dfrac\\pi4\\right)=\\dfrac{1}{\\sqrt2}\\)"
+                  "explain": "Replace the left side with the result of part (i).",
+                  "work": "\\(\\sqrt2\\cos\\left(\\theta+\\dfrac{\\pi}{4}\\right)=1\\)"
                 },
                 {
-                  "explain": "Shift the domain.",
-                  "work": "\\(\\dfrac\\pi4\\le\\theta+\\dfrac\\pi4\\le\\dfrac{9\\pi}{4}\\)"
+                  "explain": "Divide by √2 to isolate the cosine.",
+                  "work": "\\(\\cos\\left(\\theta+\\dfrac{\\pi}{4}\\right)=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "List every angle in that range.",
-                  "work": "\\(\\dfrac\\pi4,\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
+                  "explain": "Add π/4 to each part of the range, so we know which angles are allowed.",
+                  "work": "\\(\\dfrac{\\pi}{4}\\le\\theta+\\dfrac{\\pi}{4}\\le\\dfrac{9\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Subtract π/4.",
+                  "explain": "Cosine is positive in the first and fourth quadrants with reference angle π/4. List every value in the range, including the ends.",
+                  "work": "\\(\\theta+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Subtract π/4 from each value.",
                   "work": "\\(\\theta=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
                 },
                 {
