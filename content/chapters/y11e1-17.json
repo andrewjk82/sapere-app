@@ -2599,11 +2599,11 @@
               "work": "\\((a+b)^n=\\sum{}^nC_ra^rb^{n-r}\\)"
             },
             {
-              "explain": "The general term of the expansion is a choice of powers of 2x and k.",
+              "explain": "The general term of the expansion is a choice of powers of \\(2x\\) and k.",
               "work": "\\(T_r={}^{6}C_r(2x)^rk^{6-r}\\)"
             },
             {
-              "explain": "The coefficient of x comes from r = 1.",
+              "explain": "The coefficient of x comes from \\(r = 1\\).",
               "work": "\\({}^{6}C_1\\times2\\times k^5=12k^5\\)"
             },
             {
@@ -2611,7 +2611,7 @@
               "work": "\\(6\\times2=12\\)"
             },
             {
-              "explain": "The coefficient of x² comes from r = 2.",
+              "explain": "The coefficient of \\(x^{2}\\) comes from \\(r = 2\\).",
               "work": "\\({}^{6}C_2\\times4\\times k^4=60k^4\\)"
             },
             {
@@ -2627,7 +2627,7 @@
               "work": "\\(12k^5-60k^4=0\\)"
             },
             {
-              "explain": "Since k is not zero, divide by 12k⁴.",
+              "explain": "Since k is not zero, divide by \\(12k^{4}\\).",
               "work": "\\(k=5\\)"
             },
             {

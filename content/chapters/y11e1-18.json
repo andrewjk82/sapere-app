@@ -690,7 +690,7 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Show that: \\(\\displaystyle n\\binom{n-1}{1}+n\\binom{n-1}{2}+\\ldots+n\\binom{n-1}{n-2}=n\\left(2^{n-1}-2\\right)\\)",
-              "hint": "Put x = 1 in the expansion.",
+              "hint": "Put \\(x = 1\\) in the expansion.",
               "steps": [
                 {
                   "explain": "Every term on the left has a factor \\(n\\), and the rest are binomial coefficients of \\((1+x)^{n-1}\\).",
@@ -701,7 +701,7 @@
                   "work": "\\((1+x)^{n-1}=1+\\binom{n-1}{1}x+\\dots+\\binom{n-1}{n-2}x^{n-2}+x^{n-1}\\)"
                 },
                 {
-                  "explain": "Put x = 1 so that all powers of x equal 1.",
+                  "explain": "Put \\(x = 1\\) so that all powers of x equal 1.",
                   "work": "\\(2^{n-1}=1+\\binom{n-1}{1}+\\dots+\\binom{n-1}{n-2}+1\\)"
                 },
                 {
@@ -720,7 +720,7 @@
               "keyPoints": [
                 {
                   "text": "Show that",
-                  "note": "Substitute x = 1."
+                  "note": "Substitute \\(x = 1\\)."
                 }
               ],
               "timeLimit": 60,
@@ -751,11 +751,11 @@
                   "work": "\\(n\\left(2^{n-1}-2\\right)>5000\\)"
                 },
                 {
-                  "explain": "It increases with n, so test values. For n = 8.",
+                  "explain": "It increases with n, so test values. For \\(n = 8\\).",
                   "work": "\\(8\\times126=1008\\)"
                 },
                 {
-                  "explain": "For n = 9.",
+                  "explain": "For \\(n = 9\\).",
                   "work": "\\(9\\times254=2286\\)"
                 },
                 {
@@ -763,7 +763,7 @@
                   "work": "\\(2^8-2=254\\)"
                 },
                 {
-                  "explain": "For n = 10.",
+                  "explain": "For \\(n = 10\\).",
                   "work": "\\(10\\times510=5100>5000\\)"
                 },
                 {

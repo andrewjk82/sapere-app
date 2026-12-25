@@ -3049,14 +3049,14 @@
               "work": "\\(m=12\\)"
             },
             {
-              "explain": "The mass is at rest, so the forces on it add to zero. The weight is 12g downwards.",
+              "explain": "The mass is at rest, so the forces on it add to zero. The weight is \\(12g\\) downwards.",
               "work": "\\(W=12g\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"30.0\" x2=\"320.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"30.0\" x2=\"170.0\" y2=\"168.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"170.0\" y2=\"168.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"138\" y=\"169\" width=\"64\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\"/><text x=\"170.0\" y=\"191.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 kg</text><polyline points=\"112.0,30.0 112.0,31.2 111.9,32.3 111.7,33.4 111.5,34.6 111.3,35.7 110.9,36.8 110.5,37.9 110.1,38.9 109.6,40.0 109.1,41.0 108.5,42.0 107.8,42.9 107.1,43.8 106.3,44.7 105.6,45.6 104.7,46.3 103.8,47.1 102.9,47.8 102.0,48.5 101.0,49.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"228.0,30.0 228.0,31.2 228.1,32.3 228.3,33.4 228.5,34.6 228.7,35.7 229.1,36.8 229.5,37.9 229.9,38.9 230.4,40.0 230.9,41.0 231.5,42.0 232.2,42.9 232.9,43.8 233.7,44.7 234.4,45.6 235.3,46.3 236.2,47.1 237.1,47.8 238.0,48.5 239.0,49.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"49.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><text x=\"216.0\" y=\"49.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><line x1=\"170.0\" y1=\"168.6\" x2=\"133.6\" y2=\"105.5\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"130.0,99.3 137.6,105.3 131.4,108.9\" fill=\"#2563eb\"/><line x1=\"170.0\" y1=\"168.6\" x2=\"206.4\" y2=\"105.5\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"210.0,99.3 208.6,108.9 202.4,105.3\" fill=\"#2563eb\"/><line x1=\"170.0\" y1=\"203.0\" x2=\"170.0\" y2=\"250.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.0,258.0 166.4,249.0 173.6,249.0\" fill=\"#dc2626\"/><text x=\"122.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><text x=\"220.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><text x=\"190.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12g</text></svg>"
               }
             },
             {
-              "explain": "Each string is at 60° to the horizontal, so its vertical part is T sin 60°.",
+              "explain": "Each string is at \\(60^\\circ\\) to the horizontal, so its vertical part is \\(T \\sin 60^\\circ\\).",
               "work": "\\(T\\sin60^\\circ\\)"
             },
             {
@@ -12428,7 +12428,7 @@
                   "work": "\\(\\left(\\dfrac{x}{v\\cos\\theta}\\right)^2=\\dfrac{x^2}{v^2\\cos^2\\theta}\\)"
                 },
                 {
-                  "explain": "Simplify the second term using 1/cos θ = sec θ.",
+                  "explain": "Simplify the second term using \\(\\dfrac{1}{\\cos\\theta} = \\sec \\theta\\).",
                   "work": "\\(\\dfrac{gx^2}{2v^2}\\sec^2\\theta\\)"
                 },
                 {
@@ -12481,7 +12481,7 @@
                   "work": "\\(\\dfrac{9.8\\times100}{2\\times490}=1\\)"
                 },
                 {
-                  "explain": "Substitute and use sec²θ = 1 + tan²θ.",
+                  "explain": "Substitute and use \\(\\sec ^{2}\\theta = 1 + \\tan ^{2}\\theta\\).",
                   "work": "\\(15=10\\tan\\theta-(1+\\tan^2\\theta)\\)"
                 },
                 {
@@ -12489,7 +12489,7 @@
                   "work": "\\(15=10\\tan\\theta-1-\\tan^2\\theta\\)"
                 },
                 {
-                  "explain": "Rearrange as a quadratic in tan θ.",
+                  "explain": "Rearrange as a quadratic in \\(\\tan \\theta\\).",
                   "work": "\\(\\tan^2\\theta-10\\tan\\theta+16=0\\)"
                 },
                 {
@@ -12501,7 +12501,7 @@
                   "work": "\\((\\tan\\theta-2)(\\tan\\theta-8)=0\\)"
                 },
                 {
-                  "explain": "The smaller angle is α.",
+                  "explain": "The smaller angle is \\(\\alpha\\).",
                   "work": "\\(\\tan\\alpha=2,\\ \\tan\\beta=8\\)"
                 }
               ],
@@ -12535,7 +12535,7 @@
                   "work": "\\(x=vt\\cos\\theta,\\quad x=10\\)"
                 },
                 {
-                  "explain": "The time to reach x = 10 is found from the horizontal motion.",
+                  "explain": "The time to reach \\(x = 10\\) is found from the horizontal motion.",
                   "work": "\\(t=\\dfrac{10}{7\\sqrt{10}\\cos\\theta}=\\dfrac{10\\sec\\theta}{7\\sqrt{10}}\\)"
                 },
                 {
@@ -12543,11 +12543,11 @@
                   "work": "\\(\\sec^2\\beta=1+64=65\\)\n\\(\\sec^2\\alpha=1+4=5\\)"
                 },
                 {
-                  "explain": "For the first ball tan β = 8.",
+                  "explain": "For the first ball \\(\\tan \\beta = 8\\).",
                   "work": "\\(\\sec\\beta=\\sqrt{65}\\)\n\\(t_1=\\dfrac{\\sqrt{650}}{7}\\)"
                 },
                 {
-                  "explain": "For the second ball tan α = 2.",
+                  "explain": "For the second ball \\(\\tan \\alpha = 2\\).",
                   "work": "\\(\\sec\\alpha=\\sqrt5\\)\n\\(t_2=\\dfrac{\\sqrt{50}}{7}\\)"
                 },
                 {

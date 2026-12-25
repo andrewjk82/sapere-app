@@ -7341,14 +7341,14 @@
               "type": "review",
               "difficulty": "easy",
               "stem": "Show that \\((x-3)\\) is a factor of the polynomial \\(P(x)=x^3-4x^2+x+6\\).",
-              "hint": "Evaluate P(3).",
+              "hint": "Evaluate \\(P(3)\\).",
               "steps": [
                 {
                   "explain": "The factor theorem: \\((x-a)\\) is a factor of \\(P(x)\\) when \\(P(a)=0\\).",
                   "work": "\\(P(x)=x^3-4x^2+x+6\\)"
                 },
                 {
-                  "explain": "By the factor theorem, x − 3 is a factor exactly when P(3) = 0.",
+                  "explain": "By the factor theorem, x − 3 is a factor exactly when \\(P(3) = 0\\).",
                   "work": "\\(x-3=0\\Rightarrow x=3\\)"
                 },
                 {
@@ -7398,7 +7398,7 @@
                   "work": "\\(P(x)=(x-3)(x^2+bx+c)\\)"
                 },
                 {
-                  "explain": "Divide P(x) by x − 3 using long division.",
+                  "explain": "Divide \\(P(x)\\) by x − 3 using long division.",
                   "work": "\\(P(x)=(x-3)(x^2-x-2)\\)"
                 },
                 {
