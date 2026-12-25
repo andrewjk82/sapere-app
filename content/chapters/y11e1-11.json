@@ -4668,6 +4668,53 @@
             "number": "12f",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2020-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which polynomial has a multiple root at \\(x=1\\)",
+          "hint": "A multiple root makes both P(1) and P'(1) zero.",
+          "steps": [
+            {
+              "explain": "Test the value of each polynomial at 1. Only A and B give zero.",
+              "work": "\\(A:\\ 1+3-4=0,\\quad B:\\ 1-3+2=0\\)"
+            },
+            {
+              "explain": "Differentiate B and test at 1.",
+              "work": "\\(P'(x)=3x^2-3,\\ P'(1)=0\\)"
+            },
+            {
+              "explain": "So B has a double root at 1.",
+              "work": "\\(x^3-3x+2=(x-1)^2(x+2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "For A the derivative at 1 is 9, so the root is single."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "multiple root",
+              "note": "P(1) = P'(1) = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x^3+3x^2-4\\)",
+            "\\(x^3-3x+2\\)",
+            "\\(x^3-3x-4\\)",
+            "\\(x^3+3x^2+2\\)"
+          ],
+          "answer": 1
         }
       ]
     },

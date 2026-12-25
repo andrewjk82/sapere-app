@@ -4741,6 +4741,113 @@
             "\\(n=70\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2020-e1-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Nine people are arranged around a circular table",
+          "parts": [
+            {
+              "id": "sth2020-e1-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many ways can they be arranged?",
+              "hint": "Fix one person to remove rotations.",
+              "steps": [
+                {
+                  "explain": "Seat one person as a reference point.",
+                  "work": "\\((9-1)!\\)"
+                },
+                {
+                  "explain": "Arrange the other eight.",
+                  "work": "\\(8!=40320\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "9! counts each rotation separately."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "How many ways",
+                  "note": "(n − 1)!."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "40320",
+                "362880",
+                "5040",
+                "20160"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2020-e1-q11aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If they are seated randomly, what is the probability that two individuals, Lois and Clark, are sitting next to each other?",
+              "hint": "Treat the pair as one unit.",
+              "steps": [
+                {
+                  "explain": "Join Lois and Clark into one unit, giving eight units around the table.",
+                  "work": "\\(7!\\)"
+                },
+                {
+                  "explain": "The two can swap places.",
+                  "work": "\\(2\\times7!\\)"
+                },
+                {
+                  "explain": "Divide by the total.",
+                  "work": "\\(\\dfrac{2\\times7!}{8!}=\\dfrac28=\\dfrac14\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1/8 forgets that the pair can swap."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "next to each other",
+                  "note": "Group the pair."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac14\\)",
+                "\\(\\dfrac18\\)",
+                "\\(\\dfrac29\\)",
+                "\\(\\dfrac12\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },

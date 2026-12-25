@@ -561,6 +561,53 @@
             "\\(1\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The heights in a population are normally distributed with a mean of 173 cm and a standard deviation of 7cm. Use the empirical rule to find the approximate probability that a randomly selected person has a height under 159 cm?",
+          "hint": "How many standard deviations below the mean is 159?",
+          "steps": [
+            {
+              "explain": "Find the z-score.",
+              "work": "\\(z=\\dfrac{159-173}{7}=-2\\)"
+            },
+            {
+              "explain": "The empirical rule puts 95% within two standard deviations.",
+              "work": "\\(P(-2<z<2)=95\\%\\)"
+            },
+            {
+              "explain": "The remaining 5% is shared equally between the two tails.",
+              "work": "\\(P(z<-2)=2.5\\%\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "5% is both tails."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "empirical rule",
+              "note": "68–95–99.7."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "2.5%",
+            "5%",
+            "16%",
+            "0.15%"
+          ],
+          "answer": 0
         }
       ]
     }

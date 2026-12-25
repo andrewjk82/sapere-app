@@ -3342,6 +3342,100 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2020-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the correct expression for \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{9-x^2}}\\) ?",
+          "hint": "Use the standard integral with a² = 9.",
+          "steps": [
+            {
+              "explain": "Match the integral with the standard form.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+c\\)"
+            },
+            {
+              "explain": "Here a squared is 9.",
+              "work": "\\(a=3\\)"
+            },
+            {
+              "explain": "Substitute a.",
+              "work": "\\(\\sin^{-1}\\dfrac x3+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Inverse cosine would give the negative of the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct expression",
+              "note": "Standard integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}3x+c\\)",
+            "\\(\\cos^{-1}3x+c\\)",
+            "\\(\\sin^{-1}\\dfrac x3+c\\)",
+            "\\(\\cos^{-1}\\dfrac x3+c\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) if \\(y=e^{2x}\\cos^{-1}x\\)",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Differentiate each factor.",
+              "work": "\\(u'=2e^{2x},\\quad v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Apply the product rule.",
+              "work": "\\(\\dfrac{dy}{dx}=u'v+uv'\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2e^{2x}\\cos^{-1}x-\\dfrac{e^{2x}}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The derivative of inverse cosine is negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2e^{2x}\\cos^{-1}x-\\dfrac{e^{2x}}{\\sqrt{1-x^2}}\\)",
+            "\\(2e^{2x}\\cos^{-1}x+\\dfrac{e^{2x}}{\\sqrt{1-x^2}}\\)",
+            "\\(-\\dfrac{2e^{2x}}{\\sqrt{1-x^2}}\\)",
+            "\\(e^{2x}\\cos^{-1}x-\\dfrac{e^{2x}}{\\sqrt{1-x^2}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6772,6 +6866,57 @@
             "\\(\\dfrac45(2x-1)^{\\frac52}+\\dfrac43(2x-1)^{\\frac32}+C\\)",
             "\\(\\dfrac25(2x-1)^{\\frac52}-\\dfrac23(2x-1)^{\\frac32}+C\\)",
             "\\(\\dfrac15(2x-1)^{\\frac52}+\\dfrac13(2x-1)^{\\frac32}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2020-e1-q11g",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Use the substitution \\(u=2-x^4\\), or otherwise, to find \\(\\displaystyle\\int7x^3(2-x^4)^5\\,dx\\)",
+          "hint": "Find du in terms of x³ dx.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-4x^3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral in u.",
+              "work": "\\(-\\dfrac74\\int u^5\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac74\\times\\dfrac{u^6}{6}+c\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(-\\dfrac{7}{24}(2-x^4)^6+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop the minus sign or a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "u = 2 − x⁴."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{7}{24}(2-x^4)^6+c\\)",
+            "\\(\\dfrac{7}{24}(2-x^4)^6+c\\)",
+            "\\(-\\dfrac76(2-x^4)^6+c\\)",
+            "\\(-\\dfrac74(2-x^4)^6+c\\)"
           ],
           "answer": 0
         }
