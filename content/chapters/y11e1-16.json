@@ -6621,6 +6621,48 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\dfrac{1-\\cos2\\theta}{1+\\cos2\\theta}+1=\\sec^2\\theta\\).",
+          "hint": "Replace cos 2θ with a suitable double-angle form in each place.",
+          "steps": [
+            {
+              "explain": "Rewrite the numerator using cos 2θ = 1 − 2 sin² θ.",
+              "work": "\\(1-\\cos2\\theta=2\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "Rewrite the denominator using cos 2θ = 2 cos² θ − 1.",
+              "work": "\\(1+\\cos2\\theta=2\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Simplify the fraction.",
+              "work": "\\(\\dfrac{2\\sin^2\\theta}{2\\cos^2\\theta}=\\tan^2\\theta\\)"
+            },
+            {
+              "explain": "Add 1 and use the Pythagorean identity.",
+              "work": "\\(\\tan^2\\theta+1=\\sec^2\\theta\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Double-angle forms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "1 − cos 2θ = 2 sin² θ and 1 + cos 2θ = 2 cos² θ, so the left side is tan² θ + 1 = sec² θ.",
+          "manual": true
         }
       ]
     },
@@ -10111,6 +10153,61 @@
             "\\(\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\)",
             "\\(\\dfrac{\\pi}{3},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{3}\\)",
             "\\(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q14d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using the \\(t\\)-formulae solve the equation \\(\\sin2x=\\tan x\\) for \\(0\\le x\\le\\pi\\).",
+          "hint": "Let t = tan x.",
+          "steps": [
+            {
+              "explain": "Let t = tan x and use the t-formula.",
+              "work": "\\(\\sin2x=\\dfrac{2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Set equal to t.",
+              "work": "\\(\\dfrac{2t}{1+t^2}=t\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(t^3-t=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(t=0,\\ \\pm1\\)"
+            },
+            {
+              "explain": "Solve in the interval.",
+              "work": "\\(x=0,\\ \\dfrac\\pi4,\\ \\dfrac{3\\pi}{4},\\ \\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses t = 0. C loses t = −1. D has the wrong angles."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "Do not divide by t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac\\pi4,\\ \\dfrac{3\\pi}{4},\\ \\pi\\)",
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=0,\\ \\dfrac\\pi4,\\ \\pi\\)",
+            "\\(x=0,\\ \\dfrac\\pi3,\\ \\dfrac{2\\pi}{3},\\ \\pi\\)"
           ],
           "answer": 0
         }
@@ -15519,6 +15616,61 @@
             "\\(2\\sqrt3\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions is equivalent to \\(3\\cos x-\\sqrt3\\sin x\\)?",
+          "hint": "Compare with R cos(x + α).",
+          "steps": [
+            {
+              "explain": "Expand the general form R cos(x + α).",
+              "work": "\\(R\\cos x\\cos\\alpha-R\\sin x\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match the coefficients.",
+              "work": "\\(R\\cos\\alpha=3,\\qquad R\\sin\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Square and add to find R.",
+              "work": "\\(R=\\sqrt{9+3}=2\\sqrt3\\)"
+            },
+            {
+              "explain": "Divide to find α.",
+              "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt3}{3}\\ \\Rightarrow\\ \\alpha=\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(2\\sqrt3\\cos\\left(x+\\dfrac\\pi6\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B use the wrong angle. D has the wrong sign inside."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "R cos(x + α)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sqrt3\\cos\\left(x+\\dfrac\\pi3\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x-\\dfrac\\pi3\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x+\\dfrac\\pi6\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x-\\dfrac\\pi6\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     }

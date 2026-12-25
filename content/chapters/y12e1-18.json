@@ -1722,6 +1722,108 @@
             "Guessing the correct answer in an extension 1 multiple choice question."
           ],
           "answer": 1
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An examination has 30 multiple-choice questions, each with 4 options. In each question, only one option is correct. For each question a student chooses one option at random. What is the probability that the student achieves a mark of at least 10% for the examination? Answer correct to three decimal places.",
+          "hint": "At least 10% means at least 3 correct.",
+          "steps": [
+            {
+              "explain": "10% of 30 is 3.",
+              "work": "\\(X\\ge3\\)"
+            },
+            {
+              "explain": "Use the complement.",
+              "work": "\\(P(X\\ge3)=1-P(0)-P(1)-P(2)\\)"
+            },
+            {
+              "explain": "Evaluate each term with p = 0.25.",
+              "work": "\\(0.00018,\\ 0.00179,\\ 0.00863\\)"
+            },
+            {
+              "explain": "Subtract from 1.",
+              "work": "\\(\\approx0.989\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the complement. C and D leave out or add terms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least 10%",
+              "note": "Complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.989",
+            "0.011",
+            "0.998",
+            "0.963"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q14e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Shares in company X are particularly volatile. On any given trading day, the probability that the share price will increase by \\(\\$1\\) is \\(\\dfrac35\\) and the probability that the share price will fall by \\(\\$1\\) is \\(\\dfrac25\\). If the share price is now \\(\\$6\\), calculate the probability that it will be less than \\(\\$6\\) after 5 trading days.",
+          "hint": "The price ends lower when there are more falls than rises.",
+          "steps": [
+            {
+              "explain": "With 5 days the price ends below 6 when there are at most 2 rises.",
+              "work": "\\(X\\le2\\)"
+            },
+            {
+              "explain": "X is binomial.",
+              "work": "\\(X\\sim B\\left(5,\\dfrac35\\right)\\)"
+            },
+            {
+              "explain": "Add the three probabilities.",
+              "work": "\\(\\dfrac{32+240+720}{3125}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{992}{3125}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the complement. C leaves out one term. D is only zero rises."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "less than",
+              "note": "At most 2 rises."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "14e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{992}{3125}\\)",
+            "\\(\\dfrac{2133}{3125}\\)",
+            "\\(\\dfrac{272}{3125}\\)",
+            "\\(\\dfrac{32}{3125}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5855,6 +5957,114 @@
             "school": "Merewether",
             "grade": "12",
             "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A NSW census showed that 40% of NSW adults completed at least 30 minutes of exercise each day.",
+          "parts": [
+            {
+              "id": "newcastlegrammar2021-e1-q13bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "A random sample of 26 NSW adults is to be conducted to find the proportion who completed at least 30 minutes of exercise each day. Show that the mean and standard deviation for the distribution of sample proportions are 0.4 and 0.0961 respectively.",
+              "hint": "Use the formulas for a sample proportion.",
+              "steps": [
+                {
+                  "explain": "The mean of the sample proportion is p.",
+                  "work": "\\(\\mu=p=0.4\\)"
+                },
+                {
+                  "explain": "Write the standard deviation formula.",
+                  "work": "\\(\\sigma=\\sqrt{\\dfrac{p(1-p)}{n}}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\sigma=\\sqrt{\\dfrac{0.4\\times0.6}{26}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\sigma\\approx0.0961\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Proportion formulas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "Mean = p = 0.4 and SD = √(0.4 × 0.6 / 26) ≈ 0.0961.",
+              "manual": true
+            },
+            {
+              "id": "newcastlegrammar2021-e1-q13bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Part of a table giving values of \\(P(Z<z)\\), where \\(Z\\) is a standard normal variable is shown below. Estimate the probability that a random sample of 21 NSW adults will find at most 2 who have completed at least 30 minutes of exercise each day.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 138\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"24.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">z</text><text x=\"69.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.00</text><text x=\"119.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.01</text><text x=\"169.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.02</text><text x=\"219.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.03</text><text x=\"269.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.04</text><text x=\"319.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.05</text><text x=\"369.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.06</text><text x=\"419.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.07</text><text x=\"469.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.08</text><text x=\"519.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.09</text><text x=\"24.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.4</text><text x=\"69.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9918</text><text x=\"119.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9920</text><text x=\"169.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9922</text><text x=\"219.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9925</text><text x=\"269.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9927</text><text x=\"319.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9929</text><text x=\"369.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9931</text><text x=\"419.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9931</text><text x=\"469.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9934</text><text x=\"519.0\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9936</text><text x=\"24.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.5</text><text x=\"69.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9938</text><text x=\"119.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9940</text><text x=\"169.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9943</text><text x=\"219.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9945</text><text x=\"269.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9945</text><text x=\"319.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9946</text><text x=\"369.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9948</text><text x=\"419.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9949</text><text x=\"469.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9951</text><text x=\"519.0\" y=\"89.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9952</text><text x=\"24.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.6</text><text x=\"69.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9953</text><text x=\"119.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9955</text><text x=\"169.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9956</text><text x=\"219.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9957</text><text x=\"269.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9959</text><text x=\"319.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9960</text><text x=\"369.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9961</text><text x=\"419.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9962</text><text x=\"469.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9963</text><text x=\"519.0\" y=\"121.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9964</text><line x1=\"4.0\" y1=\"4.0\" x2=\"544.0\" y2=\"4.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"4.0\" y1=\"36.0\" x2=\"544.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"4.0\" y1=\"68.0\" x2=\"544.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"4.0\" y1=\"100.0\" x2=\"544.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"4.0\" y1=\"132.0\" x2=\"544.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"4.0\" y1=\"4.0\" x2=\"4.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"4.0\" x2=\"44.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"4.0\" x2=\"94.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"144.0\" y1=\"4.0\" x2=\"144.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"194.0\" y1=\"4.0\" x2=\"194.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"4.0\" x2=\"244.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"4.0\" x2=\"294.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"344.0\" y1=\"4.0\" x2=\"344.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"4.0\" x2=\"394.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"444.0\" y1=\"4.0\" x2=\"444.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"494.0\" y1=\"4.0\" x2=\"494.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"544.0\" y1=\"4.0\" x2=\"544.0\" y2=\"132.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>"
+              },
+              "hint": "Convert the count to a proportion, then to a z-score.",
+              "steps": [
+                {
+                  "explain": "Use n = 21 as printed and turn the count into a proportion.",
+                  "work": "\\(\\hat p=\\dfrac{2}{21}\\approx0.0952\\)"
+                },
+                {
+                  "explain": "Find the standard deviation for n = 21.",
+                  "work": "\\(\\sigma=\\sqrt{\\dfrac{0.4\\times0.6}{21}}\\approx0.1069\\)"
+                },
+                {
+                  "explain": "Standardise.",
+                  "work": "\\(z=\\dfrac{0.0952-0.4}{0.1069}\\approx-2.85\\)"
+                },
+                {
+                  "explain": "This is beyond the table, so use a calculator.",
+                  "work": "\\(P(Z<-2.85)\\approx0.0022\\)"
+                },
+                {
+                  "explain": "Note the school's value for comparison.",
+                  "work": "\\(1-0.9948=0.0052\\quad(z=-2.56)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Estimate",
+                  "note": "Standardise the proportion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "answer": "The paper is flawed. It prints a sample of 21, while part (i) uses 26, and neither gives a z-score inside the table. As printed (n = 21): z ≈ −2.85 and the probability is about 0.002 (exact binomial 0.0024). The school's working gives 0.0052, which uses z = −2.56; that z-score matches at most 4 out of 26, not 2.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "13b",
             "origin": "teacher"
           }
         }

@@ -2403,6 +2403,60 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q14b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove that \\(2\\times1!+5\\times2!+10\\times3!+\\ldots+\\left(n^2+1\\right)n!=n\\left(n+1\\right)!\\) for \\(n\\in\\mathbb{Z}^+\\) by mathematical induction.",
+          "hint": "Add the next term to the assumed sum.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=2\\times1!=2,\\qquad\\text{RHS}=1\\times2!=2\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k.",
+              "work": "\\(S_k=k(k+1)!\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=k(k+1)!+\\left((k+1)^2+1\\right)(k+1)!\\)"
+            },
+            {
+              "explain": "Take out (k + 1)!.",
+              "work": "\\((k+1)!\\left(k^2+3k+2\\right)\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((k+1)!(k+1)(k+2)\\)"
+            },
+            {
+              "explain": "Combine the factorial.",
+              "work": "\\((k+1)(k+2)!\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "This is the formula with n = k + 1, so by induction it is true for all positive integers n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Factor out (k+1)!."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1. Assuming it for k, adding ((k+1)² + 1)(k+1)! gives (k+1)!(k² + 3k + 2) = (k+1)(k+2)!, so true for k + 1. Hence true for all positive integers n.",
+          "manual": true
         }
       ]
     },
@@ -4217,6 +4271,53 @@
           },
           "answer": "True for n = 1 (725 = 5 × 145). If 3^(2k+4) − 2^(2k) = 5M, then 3^(2k+6) − 2^(2k+2) = 5(9M + 2^(2k)), so true for n = k+1. By induction true for all n ≥ 1.",
           "manual": true
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(3^n+7^{n+1}\\) for integers \\(n\\ge1\\) is divisible by:",
+          "hint": "Test n = 1, then think about remainders.",
+          "steps": [
+            {
+              "explain": "Test n = 1.",
+              "work": "\\(3^1+7^2=52\\)"
+            },
+            {
+              "explain": "52 is divisible by 4 but not by 3, 5 or 10.",
+              "work": "\\(52=4\\times13\\)"
+            },
+            {
+              "explain": "Check in general: 3 and 7 both leave remainder −1 on division by 4.",
+              "work": "\\(3^n+7^{n+1}\\equiv(-1)^n+(-1)^{n+1}=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "52 is not divisible by 3, 5 or 10."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by",
+              "note": "Test small n."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "3",
+            "4",
+            "5",
+            "10"
+          ],
+          "answer": 1
         }
       ]
     }

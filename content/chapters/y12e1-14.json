@@ -7429,6 +7429,57 @@
             "\\(y=\\dfrac12\\tan 2x+\\dfrac12\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A curve has gradient given by \\(\\dfrac{dy}{dx}=2xy\\). Find an expression for \\(y\\) in terms of \\(x\\) given that the curve passes through the point \\(\\left(0,4\\right)\\).",
+          "hint": "Separate the variables.",
+          "steps": [
+            {
+              "explain": "Separate.",
+              "work": "\\(\\dfrac{dy}{y}=2x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\ln|y|=x^2+c\\)"
+            },
+            {
+              "explain": "Use (0, 4).",
+              "work": "\\(c=\\ln4\\)"
+            },
+            {
+              "explain": "Take exponentials.",
+              "work": "\\(y=4e^{x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B adds the constant outside. C integrates 2x as 2x. D is not a solution."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Separate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=4e^{x^2}\\)",
+            "\\(y=e^{x^2}+4\\)",
+            "\\(y=4e^{2x}\\)",
+            "\\(y=4+x^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10897,6 +10948,53 @@
           },
           "answer": "Adding the fractions gives 100/(y(100−y)). Separating and integrating gives ln(y/(100−y)) = x + c with c = ln(1/4), so y = 100/(1 + 4e^(−x)).",
           "manual": true
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The population, \\(P\\), of animals in an environment in which there are scarce resources is increasing such that \\(\\dfrac{dP}{dt}=P\\left(100-P\\right)\\), where \\(t\\) is time. The initial population is 20 animals. Which of the following is true?",
+          "hint": "Maximise the growth rate as a function of P.",
+          "steps": [
+            {
+              "explain": "The rate is a quadratic in P.",
+              "work": "\\(R(P)=100P-P^2\\)"
+            },
+            {
+              "explain": "Differentiate with respect to P.",
+              "work": "\\(R'(P)=100-2P\\)"
+            },
+            {
+              "explain": "The maximum is where this is zero.",
+              "work": "\\(P=50\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is not logistic. C confuses P with t. D is wrong because the carrying capacity is 100."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "true",
+              "note": "Vertex of P(100 − P)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(P=100-80e^{100t}\\)",
+            "The population is increasing most rapidly when \\(P=50\\).",
+            "The population is increasing most rapidly when \\(t=50\\).",
+            "The maximum population is \\(P=50\\)."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15473,6 +15571,120 @@
             "school": "Moriah",
             "grade": "12",
             "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A roast chicken is cooked in an oven at \\(240^\\circ C\\) and then taken out of the oven and left to cool to room temperature. The rate at which the chicken cools is given by \\(\\dfrac{dT}{dt}=-k\\left(T-22\\right)\\), where \\(T\\) is the temperature of the chicken in \\(^\\circ C\\), and \\(k\\) is a constant.",
+          "parts": [
+            {
+              "id": "newcastlegrammar2021-e1-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(T=22+218e^{-kt}\\) is a solution to the differential equation, where \\(t\\) is measured in minutes.",
+              "hint": "Differentiate the given T.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dT}{dt}=-218ke^{-kt}\\)"
+                },
+                {
+                  "explain": "From the formula, the exponential term is T − 22.",
+                  "work": "\\(218e^{-kt}=T-22\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{dT}{dt}=-k(T-22)\\)"
+                },
+                {
+                  "explain": "Check the start.",
+                  "work": "\\(T(0)=22+218=240\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solution",
+                  "note": "Differentiate and substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "dT/dt = −218k e^(−kt) = −k(T − 22), so it satisfies the equation (and T(0) = 240).",
+              "manual": true
+            },
+            {
+              "id": "newcastlegrammar2021-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If it takes 10 minutes for the chicken to cool to \\(180^\\circ C\\), how long will it take for the chicken to cool to \\(60^\\circ C\\)? Give your answer correct to the nearest second.",
+              "hint": "Find k from the first reading.",
+              "steps": [
+                {
+                  "explain": "Use T = 180 at t = 10.",
+                  "work": "\\(e^{-10k}=\\dfrac{158}{218}=\\dfrac{79}{109}\\)"
+                },
+                {
+                  "explain": "Set T = 60.",
+                  "work": "\\(e^{-kt}=\\dfrac{38}{218}=\\dfrac{19}{109}\\)"
+                },
+                {
+                  "explain": "Take logs and divide.",
+                  "work": "\\(t=\\dfrac{10\\ln\\dfrac{19}{109}}{\\ln\\dfrac{79}{109}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx54.2686\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "Convert the decimal to seconds.",
+                  "work": "\\(0.2686\\times60\\approx16\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B converts wrongly. C and D are arithmetic slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "how long",
+                  "note": "Ratio of logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "54 minutes 16 seconds",
+                "54 minutes 27 seconds",
+                "44 minutes 16 seconds",
+                "34 minutes 10 seconds"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "12a",
             "origin": "teacher"
           }
         }

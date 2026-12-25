@@ -2320,6 +2320,61 @@
             "252"
           ],
           "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q13e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the constant term in \\(\\left(x^2-\\dfrac{4}{3x^6}\\right)^8\\).",
+          "hint": "Make the total power of x zero.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_{r+1}=\\dbinom{8}{r}(x^2)^{8-r}\\left(-\\dfrac{4}{3x^6}\\right)^r\\)"
+            },
+            {
+              "explain": "Find the power of x.",
+              "work": "\\(16-8r\\)"
+            },
+            {
+              "explain": "Set it to zero.",
+              "work": "\\(r=2\\)"
+            },
+            {
+              "explain": "Evaluate the term.",
+              "work": "\\(\\dbinom{8}{2}\\left(-\\dfrac43\\right)^2=28\\times\\dfrac{16}{9}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{448}{9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C and D use wrong powers of 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant term",
+              "note": "Power of x is 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{448}{9}\\)",
+            "\\(-\\dfrac{448}{9}\\)",
+            "\\(\\dfrac{112}{9}\\)",
+            "\\(\\dfrac{32}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8093,6 +8148,57 @@
             "\\(10!\\,4!\\,2!\\)",
             "\\(10!\\)",
             "\\(\\dfrac{10!}{2!\\,4!}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The number of different words you can make by rearranging the letters in the word **WOODWARD** is:",
+          "hint": "Count the repeated letters.",
+          "steps": [
+            {
+              "explain": "The word has 8 letters.",
+              "work": "\\(8\\)"
+            },
+            {
+              "explain": "W, O and D each appear twice.",
+              "work": "\\(2!\\,2!\\,2!\\)"
+            },
+            {
+              "explain": "Divide to remove identical arrangements.",
+              "work": "\\(\\dfrac{8!}{2!\\,2!\\,2!}=\\dfrac{40320}{8}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(5040\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A ignores repeats. B and C divide by too little."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "different words",
+              "note": "Divide by repeats."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "40320",
+            "20160",
+            "10080",
+            "5040"
           ],
           "answer": 3
         }

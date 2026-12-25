@@ -6169,6 +6169,62 @@
             "\\(\\left(2,\\ \\dfrac{2\\pi}{3}\\right)\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(PQRS\\) is a quadrilateral where \\(\\overrightarrow{PQ}=\\vec p\\), \\(\\overrightarrow{QR}=\\vec q\\), \\(\\overrightarrow{RS}=\\vec r\\) and \\(\\overrightarrow{SP}=\\vec s\\). Which of the following is true?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 145\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"40.0,115.0 90.0,35.0 235.0,15.0 268.0,112.0 40.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><circle cx=\"90.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><circle cx=\"235.0\" cy=\"15.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"247.0\" y=\"15.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><circle cx=\"268.0\" cy=\"112.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text></svg>"
+          },
+          "hint": "Go from P to R two ways.",
+          "steps": [
+            {
+              "explain": "Going P to Q to R gives the diagonal.",
+              "work": "\\(\\overrightarrow{PR}=\\vec p+\\vec q\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 145\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"40.0,115.0 90.0,35.0 235.0,15.0 268.0,112.0 40.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><circle cx=\"90.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><circle cx=\"235.0\" cy=\"15.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"247.0\" y=\"15.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><circle cx=\"268.0\" cy=\"112.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><line x1=\"40.0\" y1=\"115.0\" x2=\"228.6\" y2=\"18.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,15.0 228.6,22.3 225.3,15.9\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"86.2\" y2=\"41.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"90.0,35.0 88.3,44.5 82.2,40.7\" fill=\"#2563eb\"/><line x1=\"90.0\" y1=\"35.0\" x2=\"227.9\" y2=\"16.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,15.0 226.6,19.8 225.6,12.7\" fill=\"#2563eb\"/><line x1=\"235.0\" y1=\"15.0\" x2=\"265.7\" y2=\"105.2\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"268.0,112.0 261.7,104.6 268.5,102.3\" fill=\"#7c3aed\"/><line x1=\"268.0\" y1=\"112.0\" x2=\"47.2\" y2=\"114.9\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"40.0,115.0 49.0,111.3 49.0,118.5\" fill=\"#7c3aed\"/><text x=\"150.0\" y=\"85.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p + q</text><text x=\"45.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p</text><text x=\"160.0\" y=\"14.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">q</text><text x=\"268.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"155.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">s</text></svg>"
+              }
+            },
+            {
+              "explain": "Going from R to S to P returns to the start.",
+              "work": "\\(\\overrightarrow{RP}=\\vec r+\\vec s\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 145\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"40.0,115.0 90.0,35.0 235.0,15.0 268.0,112.0 40.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><circle cx=\"90.0\" cy=\"35.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><circle cx=\"235.0\" cy=\"15.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"247.0\" y=\"15.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><circle cx=\"268.0\" cy=\"112.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><line x1=\"40.0\" y1=\"115.0\" x2=\"228.6\" y2=\"18.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,15.0 228.6,22.3 225.3,15.9\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"86.2\" y2=\"41.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"90.0,35.0 88.3,44.5 82.2,40.7\" fill=\"#2563eb\"/><line x1=\"90.0\" y1=\"35.0\" x2=\"227.9\" y2=\"16.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,15.0 226.6,19.8 225.6,12.7\" fill=\"#2563eb\"/><line x1=\"235.0\" y1=\"15.0\" x2=\"265.7\" y2=\"105.2\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"268.0,112.0 261.7,104.6 268.5,102.3\" fill=\"#7c3aed\"/><line x1=\"268.0\" y1=\"112.0\" x2=\"47.2\" y2=\"114.9\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"40.0,115.0 49.0,111.3 49.0,118.5\" fill=\"#7c3aed\"/><text x=\"150.0\" y=\"85.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p + q</text><text x=\"45.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p</text><text x=\"160.0\" y=\"14.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">q</text><text x=\"268.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"155.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">s</text></svg>"
+              }
+            },
+            {
+              "explain": "PR is the negative of RP.",
+              "work": "\\(\\vec p+\\vec q=-(\\vec r+\\vec s)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A misses the minus sign. C and D do not follow from the closed loop."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "true",
+              "note": "Closed loop sums to zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\vec p+\\vec q=\\vec s+\\vec r\\)",
+            "\\(\\vec p+\\vec q=-\\left(\\vec s+\\vec r\\right)\\)",
+            "\\(\\vec p+\\vec s=\\vec q+\\vec r\\)",
+            "\\(\\vec p+\\vec s=-\\left(\\vec q-\\vec r\\right)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -12809,6 +12865,121 @@
             "school": "Moriah",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "",
+          "parts": [
+            {
+              "id": "newcastlegrammar2021-e1-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "The vectors \\(\\vec p=\\dbinom{a}{3}\\) and \\(\\vec q=\\dbinom{2}{4}\\) are parallel. Find \\(a\\).",
+              "hint": "Parallel vectors have proportional components.",
+              "steps": [
+                {
+                  "explain": "Write the ratio.",
+                  "work": "\\(\\dfrac{a}{2}=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(a=\\dfrac32\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the perpendicular condition. C and D invert the ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "parallel",
+                  "note": "Ratios of components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac32\\)",
+                "\\(-6\\)",
+                "\\(6\\)",
+                "\\(\\dfrac23\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "newcastlegrammar2021-e1-q11eii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "The vector \\(\\vec r=\\dbinom{x}{y}\\) is perpendicular to vector \\(\\vec q\\) and \\(\\left|\\vec q-\\vec r\\right|=\\sqrt{65}\\). Find the possible values of \\(x\\) and \\(y\\).",
+              "hint": "Use the dot product and the length.",
+              "steps": [
+                {
+                  "explain": "Perpendicular means the dot product is zero.",
+                  "work": "\\(2x+4y=0\\ \\Rightarrow\\ x=-2y\\)"
+                },
+                {
+                  "explain": "Write q − r.",
+                  "work": "\\(\\dbinom{2+2y}{4-y}\\)"
+                },
+                {
+                  "explain": "Square the length.",
+                  "work": "\\((2+2y)^2+(4-y)^2=65\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(5y^2=45\\ \\Rightarrow\\ y=\\pm3\\)"
+                },
+                {
+                  "explain": "Find x.",
+                  "work": "\\(x=\\mp6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C are not perpendicular to q. D has the wrong length."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "possible values",
+                  "note": "Two equations."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+                "school": "Newcastle Grammar",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=6,\\ y=-3\\) or \\(x=-6,\\ y=3\\)",
+                "\\(x=3,\\ y=-6\\) or \\(x=-3,\\ y=6\\)",
+                "\\(x=6,\\ y=3\\) or \\(x=-6,\\ y=-3\\)",
+                "\\(x=4,\\ y=-2\\) or \\(x=-4,\\ y=2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "11e",
             "origin": "teacher"
           }
         }

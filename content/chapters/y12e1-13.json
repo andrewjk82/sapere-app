@@ -4149,6 +4149,61 @@
             "0.01"
           ],
           "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Water is poured into a container at a rate of 8 cm³ per second, and the volume of the water in the container is given by: \\(V=\\dfrac32\\left(h^2+8h\\right)\\), where \\(h\\) cm is the depth of the water. Find the rate of change of the depth of the water when \\(V=72\\) cm³.",
+          "hint": "Find h first, then use the chain rule.",
+          "steps": [
+            {
+              "explain": "Find h when V = 72.",
+              "work": "\\(h^2+8h-48=0\\ \\Rightarrow\\ h=4\\)"
+            },
+            {
+              "explain": "Differentiate V with respect to h.",
+              "work": "\\(\\dfrac{dV}{dh}=\\dfrac32(2h+8)\\)"
+            },
+            {
+              "explain": "Evaluate at h = 4.",
+              "work": "\\(\\dfrac{dV}{dh}=24\\)"
+            },
+            {
+              "explain": "Use the chain rule.",
+              "work": "\\(\\dfrac{dh}{dt}=\\dfrac{8}{24}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac13\\ \\text{cm/s}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is inverted. C forgets the 8. D doubles the answer."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate of change",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\) cm/s",
+            "\\(3\\) cm/s",
+            "\\(\\dfrac{1}{24}\\) cm/s",
+            "\\(\\dfrac{2}{3}\\) cm/s"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9480,6 +9535,100 @@
             "\\(\\dfrac{\\pi}{2}\\)",
             "\\(\\dfrac{8\\pi}{15}\\)",
             "\\(2\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The area enclosed between the curve \\(y=x^3-1\\), the \\(y\\)-axis, and the lines \\(y=1\\) and \\(y=2\\) is given by:",
+          "hint": "Area against the y-axis integrates x with respect to y.",
+          "steps": [
+            {
+              "explain": "Make x the subject.",
+              "work": "\\(x=\\sqrt[3]{y+1}\\)"
+            },
+            {
+              "explain": "Integrate x from y = 1 to y = 2.",
+              "work": "\\(A=\\int_1^2\\sqrt[3]{y+1}\\,dy\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A integrates in x-form. C adds 1 outside the root. D forgets the cube root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given by",
+              "note": "x as a function of y."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\int_1^2\\left(x^3-1\\right)dy\\)",
+            "\\(\\int_1^2\\left(\\sqrt[3]{y+1}\\right)dy\\)",
+            "\\(\\int_1^2\\left(\\sqrt[3]{y}+1\\right)dy\\)",
+            "\\(\\int_1^2\\left(y+1\\right)dy\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q13c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(f(x)=\\dfrac{2}{\\sqrt{x-1}}\\) is rotated around the \\(x\\)-axis between \\(x=3\\sqrt2\\) and \\(x=\\sqrt2\\). Calculate the volume of the solid of revolution formed.",
+          "hint": "Volume is π times the integral of y².",
+          "steps": [
+            {
+              "explain": "Square the function.",
+              "work": "\\(y^2=\\dfrac{4}{x-1}\\)"
+            },
+            {
+              "explain": "Set up the volume.",
+              "work": "\\(V=\\pi\\int_{\\sqrt2}^{3\\sqrt2}\\dfrac{4}{x-1}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(V=4\\pi\\left[\\ln|x-1|\\right]_{\\sqrt2}^{3\\sqrt2}\\)"
+            },
+            {
+              "explain": "Substitute and use the log law.",
+              "work": "\\(V=4\\pi\\ln\\left(\\dfrac{3\\sqrt2-1}{\\sqrt2-1}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses 2 instead of 4. C ignores the −1. D forgets π."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "volume",
+              "note": "π∫y² dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\pi\\ln\\left(\\dfrac{3\\sqrt2-1}{\\sqrt2-1}\\right)\\)",
+            "\\(2\\pi\\ln\\left(\\dfrac{3\\sqrt2-1}{\\sqrt2-1}\\right)\\)",
+            "\\(4\\pi\\ln3\\)",
+            "\\(4\\ln\\left(\\dfrac{3\\sqrt2-1}{\\sqrt2-1}\\right)\\)"
           ],
           "answer": 0
         }

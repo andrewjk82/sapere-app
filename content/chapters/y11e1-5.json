@@ -867,6 +867,49 @@
             "4"
           ],
           "answer": 1
+        },
+        {
+          "id": "newcastlegrammar2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The graph \\(y=f(x)\\) is reflected about the \\(x\\)-axis and dilated horizontally with a scale factor of 3. The transformed graph has the equation:",
+          "hint": "Reflection changes the sign of y; a horizontal dilation divides x.",
+          "steps": [
+            {
+              "explain": "Reflect in the x-axis by multiplying the function by −1.",
+              "work": "\\(y=-f(x)\\)"
+            },
+            {
+              "explain": "Dilate horizontally by factor 3 by replacing x with x/3.",
+              "work": "\\(y=-f\\left(\\dfrac x3\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B reflects in the y-axis. C translates. D dilates by one third."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "transformed",
+              "note": "x → x/3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newcastle Grammar 2021 Trial HSC Mathematics Extension 1",
+            "school": "Newcastle Grammar",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-f\\left(\\dfrac x3\\right)\\)",
+            "\\(y=f\\left(\\dfrac{-x}{3}\\right)\\)",
+            "\\(y=-f\\left(x-3\\right)\\)",
+            "\\(y=-f\\left(3x\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     }
