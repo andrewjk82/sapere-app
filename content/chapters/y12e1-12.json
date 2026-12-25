@@ -5957,6 +5957,100 @@
             "\\(\\dfrac{-8}{\\sqrt{4-x^2}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "newington2024-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin4x}{3x}\\)",
+          "hint": "Make the denominator match the angle.",
+          "steps": [
+            {
+              "explain": "Rewrite to create sin u over u with u = 4x.",
+              "work": "\\(\\dfrac{\\sin4x}{3x}=\\dfrac43\\times\\dfrac{\\sin4x}{4x}\\)"
+            },
+            {
+              "explain": "Use the standard limit.",
+              "work": "\\(\\lim_{u\\to0}\\dfrac{\\sin u}{u}=1\\)"
+            },
+            {
+              "explain": "State the value.",
+              "work": "\\(\\dfrac43\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B inverts the ratio. A and D ignore the standard limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "sin u / u → 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "0",
+            "\\(\\dfrac34\\)",
+            "\\(\\dfrac43\\)",
+            "\\(\\infty\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "newington2024-e1-q11e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(\\int\\dfrac{3}{1+4x^2}\\,dx\\).",
+          "hint": "Write 4x² as (2x)².",
+          "steps": [
+            {
+              "explain": "Use u = 2x.",
+              "work": "\\(du=2\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac32\\int\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac32\\tan^{-1}2x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B misses the half. C and D use wrong factors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac32\\tan^{-1}2x+c\\)",
+            "\\(3\\tan^{-1}2x+c\\)",
+            "\\(\\dfrac34\\tan^{-1}2x+c\\)",
+            "\\(6\\tan^{-1}2x+c\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10833,6 +10927,61 @@
             "\\(\\dfrac34\\left(\\sqrt x+1\\right)^{\\frac43}+c\\)",
             "\\(\\dfrac23\\left(\\sqrt x+1\\right)^{\\frac43}+c\\)",
             "\\(\\dfrac18\\left(\\sqrt x+1\\right)^{\\frac43}+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newington2024-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\int_3^{18}\\dfrac{x}{\\sqrt{x-2}}\\,dx\\) using the substitution \\(u=\\sqrt{x-2}\\).",
+          "hint": "Write x and dx in terms of u and change the limits.",
+          "steps": [
+            {
+              "explain": "Make x the subject.",
+              "work": "\\(x=u^2+2,\\qquad dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=3\\Rightarrow u=1,\\quad x=18\\Rightarrow u=4\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(2\\int_1^4(u^2+2)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac{u^3}{3}+2u\\right]_1^4\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2(21+6)=54\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the factor 2. C and D are arithmetic errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "dx = 2u du."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "54",
+            "27",
+            "42",
+            "66"
           ],
           "answer": 0
         }

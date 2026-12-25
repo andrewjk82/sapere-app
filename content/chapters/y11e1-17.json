@@ -11297,6 +11297,57 @@
             "3628800"
           ],
           "answer": 0
+        },
+        {
+          "id": "newington2024-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Sixteen people, consisting of eight doubles tennis partners, enter a local tennis competition. Only four sets of partners are chosen to attend the celebration dinner. They are seated around a circular table. In how many ways can the doubles partners be selected and seated around the circular table if the partners must sit together?",
+          "hint": "Choose pairs, treat each pair as a block, then order inside.",
+          "steps": [
+            {
+              "explain": "Choose 4 of the 8 pairs.",
+              "work": "\\({}^8C_4\\)"
+            },
+            {
+              "explain": "Arrange 4 blocks around a circle.",
+              "work": "\\(3!\\)"
+            },
+            {
+              "explain": "Each of the 4 pairs can swap seats.",
+              "work": "\\((2!)^4\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\({}^8C_4\\times3!\\times(2!)^4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A misses one swap. C and D choose people instead of pairs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sit together",
+              "note": "Blocks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\({}^8C_4\\times3!\\times(2!)^3\\)",
+            "\\({}^8C_4\\times3!\\times(2!)^4\\)",
+            "\\({}^{16}C_8\\times3!\\times(2!)^3\\)",
+            "\\({}^{16}C_8\\times3!\\times(2!)^4\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -13149,6 +13200,53 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A student representative committee of 7 people is to be chosen from a group of 10 men and 11 women. Find the probability that the committee is made of 3 men and 4 women.",
+          "hint": "Favourable selections over all selections.",
+          "steps": [
+            {
+              "explain": "Count all committees.",
+              "work": "\\(\\dbinom{21}{7}=116280\\)"
+            },
+            {
+              "explain": "Count 3 men and 4 women.",
+              "work": "\\(\\dbinom{10}{3}\\dbinom{11}{4}=120\\times330=39600\\)"
+            },
+            {
+              "explain": "Divide and simplify.",
+              "work": "\\(\\dfrac{39600}{116280}=\\dfrac{110}{323}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses 3 out of 7. C and D are miscounts."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "probability",
+              "note": "Combinations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{110}{323}\\)",
+            "\\(\\dfrac{3}{7}\\)",
+            "\\(\\dfrac{120}{323}\\)",
+            "\\(\\dfrac{55}{323}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

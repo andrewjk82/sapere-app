@@ -6663,6 +6663,146 @@
           },
           "answer": "1 − cos 2θ = 2 sin² θ and 1 + cos 2θ = 2 cos² θ, so the left side is tan² θ + 1 = sec² θ.",
           "manual": true
+        },
+        {
+          "id": "newington2024-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(2\\cos5x\\sin x\\)?",
+          "hint": "Use the products-to-sums identity.",
+          "steps": [
+            {
+              "explain": "Write the identity.",
+              "work": "\\(2\\cos A\\sin B=\\sin(A+B)-\\sin(A-B)\\)"
+            },
+            {
+              "explain": "Substitute A = 5x and B = x.",
+              "work": "\\(\\sin6x-\\sin4x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C has the wrong sign. A and B mix sine and cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Products to sums."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos6x+\\sin4x\\)",
+            "\\(\\cos6x-\\sin4x\\)",
+            "\\(\\sin6x+\\sin4x\\)",
+            "\\(\\sin6x-\\sin4x\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "newington2024-e1-q12d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(S=1+2\\cos\\theta+2\\cos2\\theta+2\\cos3\\theta\\).",
+          "parts": [
+            {
+              "id": "newington2024-e1-q12di",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Prove that \\(S\\times\\sin\\dfrac\\theta2=\\sin\\dfrac{7\\theta}{2}\\).",
+              "hint": "Turn each product into a difference of sines.",
+              "steps": [
+                {
+                  "explain": "Multiply every term by sin(θ/2).",
+                  "work": "\\(S\\sin\\dfrac\\theta2=\\sin\\dfrac\\theta2+\\sum_{k=1}^{3}2\\cos k\\theta\\sin\\dfrac\\theta2\\)"
+                },
+                {
+                  "explain": "Use the product identity.",
+                  "work": "\\(2\\cos k\\theta\\sin\\dfrac\\theta2=\\sin\\dfrac{(2k+1)\\theta}{2}-\\sin\\dfrac{(2k-1)\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Write the three terms.",
+                  "work": "\\(\\left(\\sin\\dfrac{3\\theta}{2}-\\sin\\dfrac\\theta2\\right)+\\left(\\sin\\dfrac{5\\theta}{2}-\\sin\\dfrac{3\\theta}{2}\\right)+\\left(\\sin\\dfrac{7\\theta}{2}-\\sin\\dfrac{5\\theta}{2}\\right)\\)"
+                },
+                {
+                  "explain": "Cancel in pairs, including the first sin(θ/2).",
+                  "work": "\\(\\sin\\dfrac{7\\theta}{2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Telescoping sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "answer": "Using 2 cos kθ sin(θ/2) = sin((k+½)θ) − sin((k−½)θ) for k = 1, 2, 3, the sum telescopes to sin(7θ/2).",
+              "manual": true
+            },
+            {
+              "id": "newington2024-e1-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence, show that if \\(\\theta=\\dfrac{2\\pi}{7}\\), then \\(1+2\\cos\\theta+2\\cos2\\theta+2\\cos3\\theta=0\\)",
+              "hint": "Substitute into part (i).",
+              "steps": [
+                {
+                  "explain": "Substitute into the right side.",
+                  "work": "\\(\\sin\\dfrac{7\\theta}{2}=\\sin\\pi=0\\)"
+                },
+                {
+                  "explain": "Check the other factor.",
+                  "work": "\\(\\sin\\dfrac\\pi7\\neq0\\)"
+                },
+                {
+                  "explain": "Therefore the first factor is zero.",
+                  "work": "\\(S=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "One factor is nonzero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "sin(7θ/2) = sin π = 0 while sin(θ/2) = sin(π/7) ≠ 0, so S = 0.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15671,6 +15811,57 @@
             "\\(2\\sqrt3\\cos\\left(x-\\dfrac\\pi6\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "newington2024-e1-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Express \\(3\\sin\\theta+4\\cos\\theta\\) in the form \\(R\\cos(\\theta-\\alpha)\\), where \\(R>0\\) and \\(0^\\circ\\le\\alpha\\le90^\\circ\\), correct to one decimal place.",
+          "hint": "Expand R cos(θ − α) and match coefficients.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(R\\cos\\theta\\cos\\alpha+R\\sin\\theta\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match.",
+              "work": "\\(R\\cos\\alpha=4,\\quad R\\sin\\alpha=3\\)"
+            },
+            {
+              "explain": "Find R.",
+              "work": "\\(R=\\sqrt{16+9}=5\\)"
+            },
+            {
+              "explain": "Find α.",
+              "work": "\\(\\tan\\alpha=\\dfrac34\\ \\Rightarrow\\ \\alpha\\approx36.9^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B swaps the ratio. C adds 3 and 4. D has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express",
+              "note": "R cos(θ − α)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5\\cos(\\theta-36.9^\\circ)\\)",
+            "\\(5\\cos(\\theta-53.1^\\circ)\\)",
+            "\\(7\\cos(\\theta-36.9^\\circ)\\)",
+            "\\(5\\cos(\\theta+36.9^\\circ)\\)"
+          ],
+          "answer": 0
         }
       ]
     }

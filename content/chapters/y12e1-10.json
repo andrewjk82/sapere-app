@@ -2556,6 +2556,131 @@
             "21 N"
           ],
           "answer": 2
+        },
+        {
+          "id": "newington2024-e1-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In still water, Anthony can swim at 1.5 m/s. Anthony is at point \\(A\\) on the edge of a riverbank and considers point \\(B\\) directly opposite. A current is flowing from the left at a constant speed of 0.5 m/s. For the following questions round your answers to 2 decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "newington2024-e1-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "If Anthony dives in straight towards \\(B\\), and swims without allowing for the current, what will his actual speed and direction be?",
+              "hint": "Add the two perpendicular velocities.",
+              "steps": [
+                {
+                  "explain": "The velocities are at right angles.",
+                  "work": "\\(1.5\\ \\text{across},\\quad0.5\\ \\text{downstream}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"117.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,110.0 253.6,119.0 246.4,119.0\" fill=\"#2563eb\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"292.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 291.0,113.6 291.0,106.4\" fill=\"#dc2626\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"297.7\" y2=\"116.8\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 300.6,119.7 293.7,117.4\" fill=\"#7c3aed\"/><text x=\"228.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.5</text><text x=\"276.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5</text><text x=\"302.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">resultant</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the speed.",
+                  "work": "\\(\\sqrt{1.5^2+0.5^2}\\approx1.58\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"117.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,110.0 253.6,119.0 246.4,119.0\" fill=\"#2563eb\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"292.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 291.0,113.6 291.0,106.4\" fill=\"#dc2626\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"297.7\" y2=\"116.8\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 300.6,119.7 293.7,117.4\" fill=\"#7c3aed\"/><text x=\"228.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.5</text><text x=\"276.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5</text><text x=\"302.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">resultant</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the angle from AB.",
+                  "work": "\\(\\tan^{-1}\\dfrac{0.5}{1.5}\\approx18.43^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"117.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,110.0 253.6,119.0 246.4,119.0\" fill=\"#2563eb\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"292.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 291.0,113.6 291.0,106.4\" fill=\"#dc2626\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"297.7\" y2=\"116.8\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,110.0 300.6,119.7 293.7,117.4\" fill=\"#7c3aed\"/><text x=\"228.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.5</text><text x=\"276.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5</text><text x=\"302.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">resultant</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B adds the speeds. C is measured from the bank. D subtracts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "speed and direction",
+                  "note": "Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.58 m/s at \\(18.43^\\circ\\) downstream of \\(AB\\)",
+                "2.00 m/s at \\(18.43^\\circ\\) downstream of \\(AB\\)",
+                "1.58 m/s at \\(71.57^\\circ\\) downstream of \\(AB\\)",
+                "1.41 m/s at \\(19.47^\\circ\\) downstream of \\(AB\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "newington2024-e1-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Anthony wants to swim directly across the canal to point \\(B\\). At what angle should Anthony aim to swim in order that the current will correct his direction?",
+              "hint": "The upstream part of his velocity must cancel the current.",
+              "steps": [
+                {
+                  "explain": "His upstream component must equal the current.",
+                  "work": "\\(1.5\\sin\\theta=0.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text><line x1=\"250.0\" y1=\"260.0\" x2=\"202.4\" y2=\"125.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,119.0 206.4,126.3 199.6,128.7\" fill=\"#2563eb\"/><line x1=\"200.0\" y1=\"119.0\" x2=\"242.8\" y2=\"119.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,119.0 241.0,122.6 241.0,115.4\" fill=\"#dc2626\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"126.2\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"250.0,119.0 253.6,128.0 246.4,128.0\" fill=\"#7c3aed\"/><text x=\"198.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.5</text><text x=\"224.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5</text><text x=\"236.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\sin\\theta=\\dfrac13\\ \\Rightarrow\\ \\theta\\approx19.47^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 295\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"260.0\" x2=\"380.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"250.0\" cy=\"260.0\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"250.0\" y=\"281.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><polyline points=\"250.0,248.0 262.0,248.0 262.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"132.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"140.0,150.0 131.0,153.6 131.0,146.4\" fill=\"#1e293b\"/><text x=\"92.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Current</text><text x=\"92.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5 m/s</text><line x1=\"250.0\" y1=\"260.0\" x2=\"202.4\" y2=\"125.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,119.0 206.4,126.3 199.6,128.7\" fill=\"#2563eb\"/><line x1=\"200.0\" y1=\"119.0\" x2=\"242.8\" y2=\"119.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,119.0 241.0,122.6 241.0,115.4\" fill=\"#dc2626\"/><line x1=\"250.0\" y1=\"260.0\" x2=\"250.0\" y2=\"126.2\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"250.0,119.0 253.6,128.0 246.4,128.0\" fill=\"#7c3aed\"/><text x=\"198.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.5</text><text x=\"224.0\" y=\"109.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5</text><text x=\"236.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses tan. C points with the current. D is measured from the bank."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle",
+                  "note": "sin θ = 0.5/1.5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(19.47^\\circ\\) upstream of \\(AB\\)",
+                "\\(18.43^\\circ\\) upstream of \\(AB\\)",
+                "\\(19.47^\\circ\\) downstream of \\(AB\\)",
+                "\\(70.53^\\circ\\) upstream of \\(AB\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7793,6 +7918,124 @@
             "school": "Moriah",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A stone is projected from point \\(O\\) with speed \\(V\\)ms⁻¹ at an angle \\(\\alpha=\\tan^{-1}\\left(\\dfrac43\\right)\\) above the horizontal. \\(O\\) is at the base of a ramp inclined at an angle \\(\\beta=\\tan^{-1}\\left(\\dfrac12\\right)\\) above the horizontal. The stone moves in a vertical plane above the ramp under gravity where the acceleration due to gravity is \\(g\\) ms⁻². At time \\(t\\) seconds the position vector of the stone relative to \\(O\\) is \\(\\underset{\\sim}{r}(t)=(Vt\\cos\\alpha)\\underset{\\sim}{i}+(Vt\\sin\\alpha-\\dfrac12gt^2)\\underset{\\sim}{j}\\).",
+          "parts": [
+            {
+              "id": "newington2024-e1-q14ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the stone hits the ramp after time \\(T=\\dfrac{V}{g}\\) seconds.",
+              "hint": "The ramp is the line y = x/2.",
+              "steps": [
+                {
+                  "explain": "Find the ratios for α.",
+                  "work": "\\(\\sin\\alpha=\\dfrac45,\\quad\\cos\\alpha=\\dfrac35\\)"
+                },
+                {
+                  "explain": "Write the ramp equation.",
+                  "work": "\\(y=\\dfrac x2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"240.0\" x2=\"330.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"240.0\" x2=\"340.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><polyline points=\"30.0,240.0 34.0,234.8 37.9,229.7 41.9,224.8 45.8,219.9 49.8,215.2 53.8,210.7 57.7,206.3 61.7,202.0 65.6,197.8 69.6,193.8 73.6,189.9 77.5,186.1 81.5,182.5 85.4,179.0 89.4,175.6 93.4,172.4 97.3,169.3 101.3,166.3 105.2,163.5 109.2,160.8 113.2,158.2 117.1,155.8 121.1,153.5 125.0,151.3 129.0,149.2 133.0,147.3 136.9,145.6 140.9,143.9 144.8,142.4 148.8,141.0 152.8,139.7 156.7,138.6 160.7,137.6 164.6,136.8 168.6,136.1 172.6,135.5 176.5,135.0 180.5,134.7 184.4,134.5 188.4,134.4 192.4,134.5 196.3,134.7 200.3,135.0 204.2,135.5 208.2,136.0 212.2,136.8 216.1,137.6 220.1,138.6 224.0,139.7 228.0,141.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"228.0\" cy=\"141.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"18.0\" y=\"252.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"250.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">ramp, slope ½</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute the position.",
+                  "work": "\\(\\dfrac45Vt-\\dfrac12gt^2=\\dfrac{3}{10}Vt\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac12Vt=\\dfrac12gt^2\\)"
+                },
+                {
+                  "explain": "Take the non-zero solution.",
+                  "work": "\\(T=\\dfrac Vg\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Meet the line y = x/2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "On the ramp y = x/2: 0.8Vt − gt²/2 = 0.3Vt, so t = V/g.",
+              "manual": true
+            },
+            {
+              "id": "newington2024-e1-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Use an appropriate trigonometric identity to show exactly that when the stone hits the ramp its direction of motion is inclined at an angle \\(\\dfrac\\pi4\\) to the ramp.",
+              "hint": "Add the angle below the horizontal to the ramp angle.",
+              "steps": [
+                {
+                  "explain": "Find the velocity at T.",
+                  "work": "\\(\\dot x=\\dfrac35V,\\quad\\dot y=\\dfrac45V-V=-\\dfrac15V\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"240.0\" x2=\"330.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"240.0\" x2=\"340.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><polyline points=\"30.0,240.0 34.0,234.8 37.9,229.7 41.9,224.8 45.8,219.9 49.8,215.2 53.8,210.7 57.7,206.3 61.7,202.0 65.6,197.8 69.6,193.8 73.6,189.9 77.5,186.1 81.5,182.5 85.4,179.0 89.4,175.6 93.4,172.4 97.3,169.3 101.3,166.3 105.2,163.5 109.2,160.8 113.2,158.2 117.1,155.8 121.1,153.5 125.0,151.3 129.0,149.2 133.0,147.3 136.9,145.6 140.9,143.9 144.8,142.4 148.8,141.0 152.8,139.7 156.7,138.6 160.7,137.6 164.6,136.8 168.6,136.1 172.6,135.5 176.5,135.0 180.5,134.7 184.4,134.5 188.4,134.4 192.4,134.5 196.3,134.7 200.3,135.0 204.2,135.5 208.2,136.0 212.2,136.8 216.1,137.6 220.1,138.6 224.0,139.7 228.0,141.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"228.0\" cy=\"141.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"18.0\" y=\"252.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"250.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">ramp, slope ½</text><line x1=\"228.0\" y1=\"141.0\" x2=\"287.6\" y2=\"160.9\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"294.4,163.1 284.7,163.7 287.0,156.9\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"183.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">velocity</text><text x=\"282.0\" y=\"145.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">π/4</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The direction is below the horizontal.",
+                  "work": "\\(\\tan\\phi=\\dfrac13\\)"
+                },
+                {
+                  "explain": "The angle to the ramp is the sum.",
+                  "work": "\\(\\theta=\\beta+\\phi\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"240.0\" x2=\"330.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"240.0\" x2=\"340.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><polyline points=\"30.0,240.0 34.0,234.8 37.9,229.7 41.9,224.8 45.8,219.9 49.8,215.2 53.8,210.7 57.7,206.3 61.7,202.0 65.6,197.8 69.6,193.8 73.6,189.9 77.5,186.1 81.5,182.5 85.4,179.0 89.4,175.6 93.4,172.4 97.3,169.3 101.3,166.3 105.2,163.5 109.2,160.8 113.2,158.2 117.1,155.8 121.1,153.5 125.0,151.3 129.0,149.2 133.0,147.3 136.9,145.6 140.9,143.9 144.8,142.4 148.8,141.0 152.8,139.7 156.7,138.6 160.7,137.6 164.6,136.8 168.6,136.1 172.6,135.5 176.5,135.0 180.5,134.7 184.4,134.5 188.4,134.4 192.4,134.5 196.3,134.7 200.3,135.0 204.2,135.5 208.2,136.0 212.2,136.8 216.1,137.6 220.1,138.6 224.0,139.7 228.0,141.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"228.0\" cy=\"141.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"18.0\" y=\"252.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"250.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">ramp, slope ½</text><line x1=\"228.0\" y1=\"141.0\" x2=\"287.6\" y2=\"160.9\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"294.4,163.1 284.7,163.7 287.0,156.9\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"183.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">velocity</text><text x=\"282.0\" y=\"145.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">π/4</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the tan sum identity.",
+                  "work": "\\(\\tan\\theta=\\dfrac{\\dfrac12+\\dfrac13}{1-\\dfrac16}=1\\)"
+                },
+                {
+                  "explain": "So the angle is π/4.",
+                  "work": "\\(\\theta=\\dfrac\\pi4\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "identity",
+                  "note": "tan(A + B)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "At T the velocity is (0.6V, −0.2V), at angle tan⁻¹(1/3) below the horizontal. tan(β + tan⁻¹(1/3)) = 1, so the angle to the ramp is π/4.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "14c",
             "origin": "teacher"
           }
         }

@@ -12982,6 +12982,213 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the size of the angle between the vectors \\(\\underset{\\sim}{a}=3\\underset{\\sim}{i}+\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\)?",
+          "hint": "Use the dot product.",
+          "steps": [
+            {
+              "explain": "Find the dot product.",
+              "work": "\\(3(2)+1(-1)=5\\)"
+            },
+            {
+              "explain": "Find the lengths.",
+              "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{10},\\qquad|\\underset{\\sim}{b}|=\\sqrt5\\)"
+            },
+            {
+              "explain": "Use the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{5}{\\sqrt{50}}=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "So the angle is π/4.",
+              "work": "\\(\\theta=\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other angles do not have this cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac\\pi6\\)",
+            "\\(\\dfrac\\pi4\\)",
+            "\\(\\dfrac\\pi3\\)",
+            "\\(\\dfrac\\pi2\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "newington2024-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The points \\(A\\), \\(B\\) and \\(C\\) have position vectors \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{c}\\), respectively. Point \\(D\\) lies on the line segment \\(AB\\), and has position vector \\(\\underset{\\sim}{d}\\). \\(\\lambda\\) and \\(\\mu\\) are non-zero numbers such that \\(\\lambda\\underset{\\sim}{a}+\\mu\\underset{\\sim}{b}-\\underset{\\sim}{c}=0\\) and \\(\\lambda+\\mu=1\\).",
+          "parts": [
+            {
+              "id": "newington2024-e1-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the points \\(A\\), \\(B\\) and \\(C\\) are collinear.",
+              "hint": "Write AC in terms of AB.",
+              "steps": [
+                {
+                  "explain": "Make c the subject.",
+                  "work": "\\(\\underset{\\sim}{c}=\\lambda\\underset{\\sim}{a}+\\mu\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Replace λ with 1 − μ.",
+                  "work": "\\(\\underset{\\sim}{c}=\\underset{\\sim}{a}+\\mu(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+                },
+                {
+                  "explain": "So AC is parallel to AB and shares the point A.",
+                  "work": "\\(\\overrightarrow{AC}=\\mu\\overrightarrow{AB}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "collinear",
+                  "note": "Parallel with a common point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "c = λa + μb with λ = 1 − μ gives c − a = μ(b − a), so AC is a multiple of AB and the points are collinear.",
+              "manual": true
+            },
+            {
+              "id": "newington2024-e1-q13cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "It is known that \\(|\\underset{\\sim}{a}|=2\\), the angle between \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) is acute and, the area of triangle \\(OAB\\) is \\(k\\) square units. Show that \\((\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2=4(\\,|\\underset{\\sim}{b}|^2-k^2)\\).",
+              "hint": "Use the area formula and the dot product.",
+              "steps": [
+                {
+                  "explain": "Write the area.",
+                  "work": "\\(k=\\dfrac12(2)|\\underset{\\sim}{b}|\\sin\\theta=|\\underset{\\sim}{b}|\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Write the dot product.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=2|\\underset{\\sim}{b}|\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Square and replace cos².",
+                  "work": "\\(4|\\underset{\\sim}{b}|^2(1-\\sin^2\\theta)\\)"
+                },
+                {
+                  "explain": "Use the area result.",
+                  "work": "\\(4(|\\underset{\\sim}{b}|^2-k^2)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "cos² = 1 − sin²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "k = |b| sin θ and a·b = 2|b| cos θ, so (a·b)² = 4|b|²(1 − sin²θ) = 4(|b|² − k²).",
+              "manual": true
+            },
+            {
+              "id": "newington2024-e1-q13ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Given that \\(k=6\\), \\(|\\underset{\\sim}{b}|=10\\) and \\(\\angle AOD=90^\\circ\\), find \\(\\underset{\\sim}{d}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+              "hint": "Find a·b, then make d perpendicular to a. Note that D ends up outside the segment.",
+              "steps": [
+                {
+                  "explain": "Use part (ii).",
+                  "work": "\\((\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2=4(100-36)=256\\)"
+                },
+                {
+                  "explain": "The angle is acute.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=16\\)"
+                },
+                {
+                  "explain": "Write d on the line AB.",
+                  "work": "\\(\\underset{\\sim}{d}=(1-t)\\underset{\\sim}{a}+t\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Set d · a = 0.",
+                  "work": "\\(4(1-t)+16t=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=-\\dfrac13\\)"
+                },
+                {
+                  "explain": "Note that t is negative, so D is on line AB extended beyond A. The question's word segment is wrong.",
+                  "work": "\\(\\underset{\\sim}{d}=\\dfrac43\\underset{\\sim}{a}-\\dfrac13\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B, C and D lie on the segment, where d · a is between 4 and 16 and cannot be 0."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find",
+                  "note": "d · a = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+                "school": "Newington",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{d}=\\dfrac43\\underset{\\sim}{a}-\\dfrac13\\underset{\\sim}{b}\\)",
+                "\\(\\underset{\\sim}{d}=\\dfrac34\\underset{\\sim}{a}+\\dfrac14\\underset{\\sim}{b}\\)",
+                "\\(\\underset{\\sim}{d}=\\dfrac45\\underset{\\sim}{a}+\\dfrac15\\underset{\\sim}{b}\\)",
+                "\\(\\underset{\\sim}{d}=\\dfrac23\\underset{\\sim}{a}+\\dfrac13\\underset{\\sim}{b}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },

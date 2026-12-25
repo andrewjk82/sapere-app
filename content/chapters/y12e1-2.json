@@ -2457,6 +2457,60 @@
           },
           "answer": "True for n = 1. Assuming it for k, adding ((k+1)² + 1)(k+1)! gives (k+1)!(k² + 3k + 2) = (k+1)(k+2)!, so true for k + 1. Hence true for all positive integers n.",
           "manual": true
+        },
+        {
+          "id": "newington2024-e1-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(2^3+4^3+6^3+\\cdots+(2n)^3=2n^2(n+1)^2\\) for all integers \\(n\\ge1\\).",
+          "hint": "Add the next cube and factor out (k + 1)².",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=8,\\qquad\\text{RHS}=2(1)(4)=8\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k.",
+              "work": "\\(S_k=2k^2(k+1)^2\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=2k^2(k+1)^2+(2k+2)^3\\)"
+            },
+            {
+              "explain": "Write the cube with (k + 1).",
+              "work": "\\((2k+2)^3=8(k+1)^3\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(2(k+1)^2\\left(k^2+4k+4\\right)\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(2(k+1)^2(k+2)^2\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "This is the formula with n = k + 1, so by induction it is true for all n ≥ 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Factor (k+1)²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1 (8 = 8). Assuming it for k, adding (2k+2)³ gives 2(k+1)²(k² + 4k + 4) = 2(k+1)²(k+2)², so true for k + 1. Hence true for all n ≥ 1.",
+          "manual": true
         }
       ]
     },

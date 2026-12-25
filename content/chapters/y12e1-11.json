@@ -4276,6 +4276,96 @@
             "\\(A=\\dfrac{2}{\\pi},\\ B=2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "newington2024-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A function is defined as \\(f(x)=\\tan^{-1}(\\tan(x))\\). What is the value of \\(f\\left(\\dfrac{9\\pi}{4}\\right)\\)?",
+          "hint": "Inverse tan only returns angles between −π/2 and π/2.",
+          "steps": [
+            {
+              "explain": "Tan has period π.",
+              "work": "\\(\\tan\\dfrac{9\\pi}{4}=\\tan\\dfrac\\pi4=1\\)"
+            },
+            {
+              "explain": "Apply inverse tan.",
+              "work": "\\(\\tan^{-1}1=\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B, C and D are outside the range of inverse tan."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Range of inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac\\pi4\\)",
+            "\\(\\dfrac{5\\pi}{4}\\)",
+            "\\(\\dfrac{7\\pi}{4}\\)",
+            "\\(\\dfrac{9\\pi}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "newington2024-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which statement is always true for the function \\(f(x)=\\arcsin(x^2+2x+1)\\)?",
+          "hint": "Complete the square and find where f is defined and one-to-one.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\(x^2+2x+1=(x+1)^2\\)"
+            },
+            {
+              "explain": "Arcsine needs this to be at most 1.",
+              "work": "\\(-2\\le x\\le0\\)"
+            },
+            {
+              "explain": "The square is one-to-one on one side of x = −1.",
+              "work": "\\([-1,0]\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A includes both sides of the turning point. C and D go outside the domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "always true",
+              "note": "One-to-one domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington 2024 Trial HSC Mathematics Extension 1",
+            "school": "Newington",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)\\) has an inverse function in the domain \\([-2,0]\\).",
+            "\\(f(x)\\) has an inverse function in the domain \\([-1,0]\\).",
+            "\\(f(x)\\) has an inverse function in the domain \\([-1,1]\\).",
+            "\\(f(x)\\) has an inverse function in the domain \\([-2,2]\\)."
+          ],
+          "answer": 1
         }
       ]
     }
