@@ -14757,23 +14757,27 @@
           "hint": "Find \\(d\\) and use \\(T_n=a+(n-1)d\\).",
           "steps": [
             {
-              "explain": "Subtract the first term from the second to get the common difference.",
+              "explain": "Subtract consecutive terms to find the common difference.",
               "work": "\\(d=(3x^2-9)-(3x^2-15)=6\\)"
             },
             {
-              "explain": "Write the 18th term using \\(a+17d\\).",
+              "explain": "Write the formula for the eighteenth term.",
+              "work": "\\(T_{18}=a+17d\\)"
+            },
+            {
+              "explain": "Substitute the first term and difference.",
               "work": "\\(T_{18}=3x^2-15+17\\times6=3x^2+87\\)"
             },
             {
-              "explain": "Set it equal to the given value.",
+              "explain": "Set this equal to the value that was given.",
               "work": "\\(3x^2+87=\\dfrac{265}{3}\\)"
             },
             {
-              "explain": "Solve for \\(x^2\\).",
+              "explain": "Subtract and divide to make the square the subject.",
               "work": "\\(x^2=\\dfrac49\\)"
             },
             {
-              "explain": "Take both square roots.",
+              "explain": "Both a positive and a negative root are possible.",
               "work": "\\(x=\\pm\\dfrac23\\)"
             },
             {
@@ -14818,20 +14822,24 @@
               "hint": "Add 15 each month.",
               "steps": [
                 {
-                  "explain": "Find the savings in the first months.",
+                  "explain": "Add one month of new track to the starting length.",
                   "work": "\\(80+15=95\\)"
                 },
                 {
-                  "explain": "Work out the next two.",
-                  "work": "\\(110,\\quad125\\)"
+                  "explain": "Add another month to get the second total.",
+                  "work": "\\(95+15=110\\)"
                 },
                 {
-                  "explain": "Check the differences.",
-                  "work": "\\(110-95=15,\\ 125-110=15\\)"
+                  "explain": "Add a third month for the third total.",
+                  "work": "\\(110+15=125\\)"
                 },
                 {
-                  "explain": "A constant difference means arithmetic.",
-                  "work": "Arithmetic sequence."
+                  "explain": "Subtract consecutive totals to compare the differences.",
+                  "work": "\\(110-95=15,\\quad125-110=15\\)"
+                },
+                {
+                  "explain": "A constant difference defines an arithmetic sequence.",
+                  "work": "The sequence is arithmetic."
                 }
               ],
               "keyPoints": [
@@ -14860,16 +14868,24 @@
               "hint": "The first term is after one month.",
               "steps": [
                 {
-                  "explain": "Read the first term and difference.",
-                  "work": "\\(a=95,\\ d=15\\)"
+                  "explain": "The first term is the length after one month.",
+                  "work": "\\(a=95,\\quad d=15\\)"
                 },
                 {
-                  "explain": "Write the \\(n\\)th term.",
-                  "work": "\\(95+(n-1)15\\)"
+                  "explain": "Write the general term of an arithmetic sequence.",
+                  "work": "\\(T_n=a+(n-1)d\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(80+15n\\)"
+                  "explain": "Substitute the first term and difference.",
+                  "work": "\\(T_n=95+(n-1)\\times15\\)"
+                },
+                {
+                  "explain": "Expand the bracket and collect the constants.",
+                  "work": "\\(T_n=80+15n\\)"
+                },
+                {
+                  "explain": "Check the formula with the third month.",
+                  "work": "\\(80+15\\times3=125\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14907,20 +14923,24 @@
               "hint": "Solve \\(80+15n\\ge392\\).",
               "steps": [
                 {
-                  "explain": "Set the term to reach the target.",
+                  "explain": "The line is finished when the length reaches the distance.",
                   "work": "\\(80+15n\\ge392\\)"
                 },
                 {
-                  "explain": "Solve the inequality.",
+                  "explain": "Subtract the starting length from both sides.",
+                  "work": "\\(15n\\ge312\\)"
+                },
+                {
+                  "explain": "Divide both sides by the monthly amount.",
                   "work": "\\(n\\ge20.8\\)"
                 },
                 {
-                  "explain": "Round up to a whole month.",
+                  "explain": "Months are whole, so round up the value.",
                   "work": "\\(n=21\\)"
                 },
                 {
-                  "explain": "Count on to find the month.",
-                  "work": "September 2024."
+                  "explain": "Count twenty one months forward from January 2023.",
+                  "work": "Finished in September 2024."
                 },
                 {
                   "explain": "Why are the other options wrong?",

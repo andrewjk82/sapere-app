@@ -8206,16 +8206,24 @@
           "hint": "Write \\(10=5\\times2\\).",
           "steps": [
             {
-              "explain": "Write \\(\\ln4\\) as \\(2\\ln2\\) and solve for \\(\\ln2\\).",
-              "work": "\\(m=\\ln4=2\\ln2\\Rightarrow\\ln2=\\dfrac m2\\)"
+              "explain": "Write the first given logarithm using a power of two.",
+              "work": "\\(m=\\ln4=2\\ln2\\)"
             },
             {
-              "explain": "Split \\(\\ln10\\) with the product law.",
+              "explain": "Divide both sides of this equation by two.",
+              "work": "\\(\\ln2=\\dfrac m2\\)"
+            },
+            {
+              "explain": "Split ten into a product of the known numbers.",
+              "work": "\\(\\ln10=\\ln(5\\times2)\\)"
+            },
+            {
+              "explain": "The logarithm of a product is a sum.",
               "work": "\\(\\ln10=\\ln5+\\ln2\\)"
             },
             {
-              "explain": "Substitute the given letters.",
-              "work": "\\(p+\\dfrac m2\\)"
+              "explain": "Substitute the two expressions in the given letters.",
+              "work": "\\(\\ln10=p+\\dfrac m2\\)"
             },
             {
               "explain": "Why are the other options wrong?",

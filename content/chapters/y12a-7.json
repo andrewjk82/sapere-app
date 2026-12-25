@@ -8293,11 +8293,23 @@
               "hint": "Put \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Substitute the time into the displacement function.",
+                  "explain": "The initial position is the position when time is zero.",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Substitute this time into the position formula.",
                   "work": "\\(x=0+1+\\dfrac{1}{1+0}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Work out the value of the fraction.",
+                  "work": "\\(\\dfrac{1}{1}=1\\)"
+                },
+                {
+                  "explain": "Add these two numbers to get the position.",
+                  "work": "\\(x=1+1\\)"
+                },
+                {
+                  "explain": "State the initial position of the particle.",
                   "work": "\\(x=2\\)"
                 },
                 {
@@ -8336,16 +8348,24 @@
               "hint": "Differentiate first.",
               "steps": [
                 {
-                  "explain": "Differentiate displacement to get velocity.",
+                  "explain": "Write the fraction as a negative power first.",
+                  "work": "\\(x=t+1+(1+t)^{-1}\\)"
+                },
+                {
+                  "explain": "Velocity is the derivative of position with respect to time.",
+                  "work": "\\(v=1-(1+t)^{-2}\\)"
+                },
+                {
+                  "explain": "Write the negative power as a fraction.",
                   "work": "\\(v=1-\\dfrac{1}{(1+t)^2}\\)"
                 },
                 {
-                  "explain": "Substitute the time.",
+                  "explain": "Substitute two seconds into the velocity.",
                   "work": "\\(v=1-\\dfrac19\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(v=\\dfrac89\\)"
+                  "explain": "Subtract the fraction from one for the velocity.",
+                  "work": "\\(v=\\dfrac89\\ \\text{units per second}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8383,15 +8403,23 @@
               "hint": "Differentiate the velocity.",
               "steps": [
                 {
-                  "explain": "Write the velocity with a negative power.",
+                  "explain": "Acceleration is the derivative of the velocity.",
+                  "work": "\\(a=\\dfrac{dv}{dt}\\)"
+                },
+                {
+                  "explain": "Start from the velocity written with a negative power.",
                   "work": "\\(v=1-(1+t)^{-2}\\)"
                 },
                 {
-                  "explain": "Differentiate again.",
-                  "work": "\\(a=2(1+t)^{-3}\\)"
+                  "explain": "The constant term differentiates to zero.",
+                  "work": "\\(\\dfrac{d}{dt}(1)=0\\)"
                 },
                 {
-                  "explain": "Write with a positive power.",
+                  "explain": "Bring the power down and reduce it by one.",
+                  "work": "\\(a=-(-2)(1+t)^{-3}\\)"
+                },
+                {
+                  "explain": "Simplify and write with a positive power.",
                   "work": "\\(a=\\dfrac{2}{(1+t)^3}\\)"
                 },
                 {

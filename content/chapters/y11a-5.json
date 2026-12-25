@@ -9631,20 +9631,24 @@
           "hint": "Rewrite \\(g(x)\\) as a negative of a bracket.",
           "steps": [
             {
-              "explain": "Track the transformations applied to \\(x^2\\), one at a time.",
+              "explain": "Factor out the negative sign from the second function.",
               "work": "\\(g(x)=-\\left((x+3)^2+1\\right)\\)"
             },
             {
-              "explain": "The shift of 3 replaces \\(x\\) with \\(x+3\\).",
-              "work": "\\((x+3)^2\\)"
+              "explain": "Replacing the variable by a sum shifts the graph to the left.",
+              "work": "\\((x+3)^2\\ \\text{: 3 units left}\\)"
             },
             {
-              "explain": "Then 1 is added.",
-              "work": "\\((x+3)^2+1\\)"
+              "explain": "Adding one to the result shifts the graph upwards.",
+              "work": "\\((x+3)^2+1\\ \\text{: 1 unit up}\\)"
             },
             {
-              "explain": "Finally the whole expression is reflected, giving a negative sign.",
+              "explain": "The negative sign in front reflects across the horizontal axis.",
               "work": "\\(-\\left((x+3)^2+1\\right)\\)"
+            },
+            {
+              "explain": "Check the vertex of the final graph against this description.",
+              "work": "\\(g(-3)=-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -23182,16 +23186,24 @@
           "hint": "The inside can be \\(16\\) or \\(-16\\).",
           "steps": [
             {
-              "explain": "An absolute value equals 16 when the inside is 16 or \\(-16\\).",
+              "explain": "An absolute value equal to sixteen allows two possible insides.",
               "work": "\\(x-2=16\\quad\\text{or}\\quad x-2=-16\\)"
             },
             {
-              "explain": "Solve the first equation.",
+              "explain": "Solve the first equation by adding two to each side.",
               "work": "\\(x=18\\)"
             },
             {
-              "explain": "Solve the second equation.",
+              "explain": "Solve the second equation in the same way.",
               "work": "\\(x=-14\\)"
+            },
+            {
+              "explain": "Substitute the first answer back to check it.",
+              "work": "\\(|18-2|=16\\)"
+            },
+            {
+              "explain": "Substitute the second answer back to check it too.",
+              "work": "\\(|-14-2|=16\\)"
             },
             {
               "explain": "Why are the other options wrong?",

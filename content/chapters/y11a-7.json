@@ -4533,20 +4533,24 @@
               "hint": "Compare the gradients of two sides.",
               "steps": [
                 {
-                  "explain": "Find the gradient of \\(AB\\).",
+                  "explain": "Find the gradient of the first side of the triangle.",
                   "work": "\\(m_{AB}=\\dfrac{1-(-5)}{17-2}=\\dfrac25\\)"
                 },
                 {
-                  "explain": "Find the gradient of \\(BC\\).",
+                  "explain": "Find the gradient of the second side.",
                   "work": "\\(m_{BC}=\\dfrac{10-(-5)}{-4-2}=-\\dfrac52\\)"
                 },
                 {
-                  "explain": "Multiply the gradients.",
-                  "work": "\\(\\dfrac25\\times\\left(-\\dfrac52\\right)=-1\\)"
+                  "explain": "Perpendicular lines have gradients multiplying to negative one.",
+                  "work": "\\(m_{AB}\\times m_{BC}=\\dfrac25\\times\\left(-\\dfrac52\\right)\\)"
                 },
                 {
-                  "explain": "A product of \\(-1\\) means the sides are perpendicular.",
-                  "work": "The triangle is right angled at B."
+                  "explain": "Carry out the multiplication of the fractions.",
+                  "work": "\\(m_{AB}\\times m_{BC}=-1\\)"
+                },
+                {
+                  "explain": "So there is a right angle at the shared vertex.",
+                  "work": "The triangle is right angled at \\(B\\)."
                 }
               ],
               "keyPoints": [
@@ -4575,16 +4579,24 @@
               "hint": "The legs are \\(AB\\) and \\(BC\\).",
               "steps": [
                 {
-                  "explain": "Use the distance formula for \\(AB\\).",
+                  "explain": "The right angle means the two shorter sides are perpendicular.",
+                  "work": "\\(A=\\dfrac12\\times AB\\times BC\\)"
+                },
+                {
+                  "explain": "Use the distance formula for the first short side.",
                   "work": "\\(AB=\\sqrt{15^2+6^2}=\\sqrt{261}\\)"
                 },
                 {
-                  "explain": "Use it again for \\(BC\\).",
+                  "explain": "Use the same formula for the second short side.",
                   "work": "\\(BC=\\sqrt{6^2+15^2}=\\sqrt{261}\\)"
                 },
                 {
-                  "explain": "The area is half the product of the two perpendicular sides.",
-                  "work": "\\(A=\\dfrac12\\times\\sqrt{261}\\times\\sqrt{261}=130.5\\)"
+                  "explain": "Substitute both lengths into the area formula.",
+                  "work": "\\(A=\\dfrac12\\times\\sqrt{261}\\times\\sqrt{261}\\)"
+                },
+                {
+                  "explain": "A square root times itself gives the number inside.",
+                  "work": "\\(A=\\dfrac{261}{2}=130.5\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

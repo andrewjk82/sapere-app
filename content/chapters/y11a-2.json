@@ -6094,20 +6094,24 @@
           "hint": "Expand with \\((p+q)^2=p^2+2pq+q^2\\).",
           "steps": [
             {
-              "explain": "Expand the square: first term squared.",
+              "explain": "Expand the square of a sum using the standard pattern.",
+              "work": "\\((a+b)^2=a^2+2ab+b^2\\)"
+            },
+            {
+              "explain": "Square the first term of the bracket.",
               "work": "\\((3\\sqrt2)^2=18\\)"
             },
             {
-              "explain": "Then the second term squared.",
+              "explain": "Square the second term of the bracket.",
               "work": "\\((4\\sqrt3)^2=48\\)"
             },
             {
-              "explain": "Then twice the product.",
+              "explain": "Work out twice the product of the two terms.",
               "work": "\\(2\\times3\\sqrt2\\times4\\sqrt3=24\\sqrt6\\)"
             },
             {
-              "explain": "Add the three results.",
-              "work": "\\(66+24\\sqrt6\\)"
+              "explain": "Add the whole numbers and keep the surd term.",
+              "work": "\\(66+24\\sqrt6\\Rightarrow a=66,\\ m=24\\)"
             },
             {
               "explain": "Why are the other options wrong?",

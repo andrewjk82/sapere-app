@@ -20712,16 +20712,24 @@
               "hint": "Derivative of \\(\\ln u\\) is \\(\\dfrac{u'}{u}\\).",
               "steps": [
                 {
-                  "explain": "Name the inside of the logarithm and differentiate it.",
-                  "work": "\\(u=x^2+3x+5,\\quad u'=2x+3\\)"
+                  "explain": "Name the expression inside the logarithm first.",
+                  "work": "\\(u=x^2+3x+5\\)"
                 },
                 {
-                  "explain": "The derivative of \\(\\ln u\\) is \\(\\dfrac{u'}{u}\\).",
-                  "work": "\\(\\dfrac{u'}{u}\\)"
+                  "explain": "Differentiate this inner expression term by term.",
+                  "work": "\\(u'=2x+3\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Recall the chain rule for a logarithm of a function.",
+                  "work": "\\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\)"
+                },
+                {
+                  "explain": "Substitute the two expressions into the rule.",
                   "work": "\\(\\dfrac{2x+3}{x^2+3x+5}\\)"
+                },
+                {
+                  "explain": "Note that the denominator is never zero, so it is valid.",
+                  "work": "\\(x^2+3x+5>0\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20759,15 +20767,23 @@
               "hint": "Chain rule, twice.",
               "steps": [
                 {
-                  "explain": "Bring down the power of the bracket.",
-                  "work": "\\(3(x+\\sin2x)^2\\)"
+                  "explain": "The expression is a bracket raised to a power.",
+                  "work": "\\(u=x+\\sin2x,\\quad y=u^3\\)"
                 },
                 {
-                  "explain": "Differentiate the inside.",
-                  "work": "\\(1+2\\cos2x\\)"
+                  "explain": "Differentiate the outer power and keep the inside.",
+                  "work": "\\(\\dfrac{dy}{du}=3(x+\\sin2x)^2\\)"
                 },
                 {
-                  "explain": "Multiply the two together.",
+                  "explain": "Differentiate the inside, using the chain rule on the sine.",
+                  "work": "\\(\\dfrac{du}{dx}=1+2\\cos2x\\)"
+                },
+                {
+                  "explain": "Multiply the two derivatives by the chain rule.",
+                  "work": "\\(\\dfrac{dy}{dx}=\\dfrac{dy}{du}\\times\\dfrac{du}{dx}\\)"
+                },
+                {
+                  "explain": "Write the product in its final order.",
                   "work": "\\(3(1+2\\cos2x)(x+\\sin2x)^2\\)"
                 },
                 {
@@ -20806,19 +20822,27 @@
               "hint": "Quotient rule, then take out a common factor.",
               "steps": [
                 {
-                  "explain": "Differentiate the top and the bottom.",
+                  "explain": "Name the numerator and denominator for the quotient rule.",
+                  "work": "\\(u=1-10x,\\quad v=(2x-1)^5\\)"
+                },
+                {
+                  "explain": "Differentiate both, using the chain rule for the power.",
                   "work": "\\(u'=-10,\\quad v'=10(2x-1)^4\\)"
                 },
                 {
-                  "explain": "Substitute into the quotient rule.",
+                  "explain": "Substitute into the quotient rule formula.",
                   "work": "\\(\\dfrac{-10(2x-1)^5-(1-10x)\\times10(2x-1)^4}{(2x-1)^{10}}\\)"
                 },
                 {
-                  "explain": "Cancel a factor of \\((2x-1)^4\\) and expand.",
+                  "explain": "Cancel the common power of the bracket.",
+                  "work": "\\(\\dfrac{-10(2x-1)-10(1-10x)}{(2x-1)^6}\\)"
+                },
+                {
+                  "explain": "Expand both brackets in the numerator.",
                   "work": "\\(\\dfrac{-20x+10-10+100x}{(2x-1)^6}\\)"
                 },
                 {
-                  "explain": "Collect like terms.",
+                  "explain": "Collect the like terms to finish.",
                   "work": "\\(\\dfrac{80x}{(2x-1)^6}\\)"
                 },
                 {
@@ -25894,23 +25918,23 @@
           "hint": "The normal gradient is the negative reciprocal.",
           "steps": [
             {
-              "explain": "Find the \\(y\\) coordinate of the point.",
+              "explain": "Find the height of the point on the curve.",
               "work": "\\(y=1+\\left(\\dfrac{\\sqrt3}{2}\\right)^4=\\dfrac{25}{16}\\)"
             },
             {
-              "explain": "Differentiate with the chain rule.",
+              "explain": "Differentiate using the chain rule on the power of sine.",
               "work": "\\(y'=4\\sin^3x\\cos x\\)"
             },
             {
-              "explain": "Substitute to get the tangent gradient.",
+              "explain": "Substitute the angle to get the tangent gradient.",
               "work": "\\(m=4\\times\\dfrac{3\\sqrt3}{8}\\times\\dfrac12=\\dfrac{3\\sqrt3}{4}\\)"
             },
             {
               "explain": "The normal gradient is the negative reciprocal.",
-              "work": "\\(-\\dfrac{4}{3\\sqrt3}\\)"
+              "work": "\\(m_N=-\\dfrac{4}{3\\sqrt3}\\)"
             },
             {
-              "explain": "Use point-gradient form.",
+              "explain": "Use the point-gradient form of a straight line.",
               "work": "\\(y-\\dfrac{25}{16}=-\\dfrac{4}{3\\sqrt3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
             },
             {
