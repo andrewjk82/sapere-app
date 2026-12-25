@@ -5229,16 +5229,24 @@
           "hint": "Expand as a difference of squares.",
           "steps": [
             {
-              "explain": "Write each term as a fraction.",
-              "work": "\\(\\sec^2x-\\tan^2x\\)"
+              "explain": "The product is a difference of two squares.",
+              "work": "\\(LHS=\\sec^2x-\\tan^2x\\)"
             },
             {
-              "explain": "Combine over \\(\\cos^2x\\).",
-              "work": "\\(\\dfrac{1-\\sin^2x}{\\cos^2x}\\)"
+              "explain": "Write each function using sine and cosine.",
+              "work": "\\(LHS=\\dfrac{1}{\\cos^2x}-\\dfrac{\\sin^2x}{\\cos^2x}\\)"
             },
             {
-              "explain": "Use \\(1-\\sin^2x=\\cos^2x\\).",
-              "work": "\\(\\dfrac{\\cos^2x}{\\cos^2x}=1\\)"
+              "explain": "The two fractions share a denominator, so combine them.",
+              "work": "\\(LHS=\\dfrac{1-\\sin^2x}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity on the numerator.",
+              "work": "\\(LHS=\\dfrac{\\cos^2x}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "A nonzero number divided by itself is one.",
+              "work": "\\(LHS=1=RHS\\)"
             }
           ],
           "keyPoints": [
@@ -8345,16 +8353,24 @@
           "hint": "Solve \\(\\sin 2x=\\pm1\\) with \\(2x\\) up to \\(4\\pi\\).",
           "steps": [
             {
-              "explain": "Take the square root of both sides.",
+              "explain": "An absolute value of one allows two values inside.",
               "work": "\\(\\sin2x=\\pm1\\)"
             },
             {
-              "explain": "Find all values of \\(2x\\) in two revolutions.",
+              "explain": "The angle runs over two full turns for this domain.",
+              "work": "\\(0\\le2x\\le4\\pi\\)"
+            },
+            {
+              "explain": "Sine reaches these values at every odd quarter turn.",
               "work": "\\(2x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\dfrac{7\\pi}{2}\\)"
             },
             {
-              "explain": "Halve each value.",
+              "explain": "Halve each angle to return to the variable.",
               "work": "\\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Count the distinct solutions found in the domain.",
+              "work": "\\(4\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8398,12 +8414,24 @@
               "hint": "The largest sine value is 1.",
               "steps": [
                 {
-                  "explain": "Substitute the time into the model.",
+                  "explain": "The depth changes only through the sine term.",
+                  "work": "\\(h=10+6\\sin\\left(\\dfrac{\\pi t}{12}\\right)\\)"
+                },
+                {
+                  "explain": "A sine value is never greater than one.",
+                  "work": "\\(-1\\le\\sin\\left(\\dfrac{\\pi t}{12}\\right)\\le1\\)"
+                },
+                {
+                  "explain": "Substitute the greatest value of sine.",
                   "work": "\\(h=10+6(1)\\)"
                 },
                 {
-                  "explain": "State the depth.",
-                  "work": "\\(16 m\\)"
+                  "explain": "Add to find the maximum depth.",
+                  "work": "\\(h=16\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Check that this happens within the day.",
+                  "work": "\\(t=6\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8441,19 +8469,23 @@
               "hint": "Solve for \\(t\\), then add to 6 am.",
               "steps": [
                 {
-                  "explain": "Set the depth equal to the value and isolate sine.",
+                  "explain": "Set the depth equal to seven metres.",
+                  "work": "\\(10+6\\sin\\dfrac{\\pi t}{12}=7\\)"
+                },
+                {
+                  "explain": "Subtract ten and divide by six.",
                   "work": "\\(\\sin\\dfrac{\\pi t}{12}=-\\dfrac12\\)"
                 },
                 {
-                  "explain": "List the angles with this sine.",
+                  "explain": "Find the angles in the third and fourth quadrants.",
                   "work": "\\(\\dfrac{\\pi t}{12}=\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Solve for \\(t\\).",
+                  "explain": "Multiply by twelve over pi to find time.",
                   "work": "\\(t=14,\\ 22\\)"
                 },
                 {
-                  "explain": "Convert to clock times.",
+                  "explain": "Count these hours forward from six in the morning.",
                   "work": "8 pm and 4 am."
                 },
                 {

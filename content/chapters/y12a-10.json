@@ -18338,19 +18338,23 @@
           "hint": "The area up to the median is one half.",
           "steps": [
             {
-              "explain": "The median has half the area to its left.",
-              "work": "\\(\\int_0^m\\dfrac1{12}(8x-x^3)\\,dx=\\dfrac12\\)"
+              "explain": "The median cuts the total area into two equal halves.",
+              "work": "\\(\\int_0^mf(x)\\,dx=\\dfrac12\\)"
             },
             {
-              "explain": "Integrate and set equal to one half.",
-              "work": "\\(\\dfrac1{12}\\left(4m^2-\\dfrac{m^4}{4}\\right)=\\dfrac12\\)"
+              "explain": "Substitute the given density into the integral.",
+              "work": "\\(\\int_0^m\\dfrac{1}{12}(8x-x^3)\\,dx=\\dfrac12\\)"
             },
             {
-              "explain": "Multiply by 12.",
+              "explain": "Integrate each term and substitute the limits.",
+              "work": "\\(\\dfrac{1}{12}\\left(4m^2-\\dfrac{m^4}{4}\\right)=\\dfrac12\\)"
+            },
+            {
+              "explain": "Multiply both sides of the equation by twelve.",
               "work": "\\(4m^2-\\dfrac{m^4}{4}=6\\)"
             },
             {
-              "explain": "Rearrange into a quadratic in \\(m^2\\).",
+              "explain": "Multiply by four and move every term across.",
               "work": "\\(m^4-16m^2+24=0\\)"
             },
             {
@@ -18395,19 +18399,23 @@
               "hint": "Total area is 1.",
               "steps": [
                 {
-                  "explain": "The total area under the density is 1.",
+                  "explain": "The total area under a density function is one.",
                   "work": "\\(\\int_0^1k\\sin\\pi x\\,dx=1\\)"
                 },
                 {
-                  "explain": "Integrate sine.",
-                  "work": "\\(k\\left[-\\dfrac{\\cos\\pi x}{\\pi}\\right]_0^1\\)"
+                  "explain": "Integrate sine, dividing by the inside coefficient.",
+                  "work": "\\(k\\left[-\\dfrac{\\cos\\pi x}{\\pi}\\right]_0^1=1\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the two limits into the primitive.",
+                  "work": "\\(\\dfrac{k}{\\pi}\\left(-\\cos\\pi+\\cos0\\right)=1\\)"
+                },
+                {
+                  "explain": "Use the exact values of cosine.",
                   "work": "\\(\\dfrac{2k}{\\pi}=1\\)"
                 },
                 {
-                  "explain": "Solve for \\(k\\).",
+                  "explain": "Solve for the constant to finish the proof.",
                   "work": "\\(k=\\dfrac{\\pi}{2}\\)"
                 }
               ],
@@ -18437,16 +18445,24 @@
               "hint": "Integrate from 0 to 0.5.",
               "steps": [
                 {
-                  "explain": "Integrate the density over the required interval.",
+                  "explain": "A probability is the area up to the given value.",
                   "work": "\\(\\int_0^{0.5}\\dfrac{\\pi}{2}\\sin\\pi x\\,dx\\)"
                 },
                 {
-                  "explain": "Find the primitive.",
+                  "explain": "Integrate the density using the constant found.",
                   "work": "\\(\\dfrac12\\left[-\\cos\\pi x\\right]_0^{0.5}\\)"
                 },
                 {
-                  "explain": "Substitute and evaluate.",
-                  "work": "\\(\\dfrac12(0+1)=\\dfrac12\\)"
+                  "explain": "Substitute the upper and lower limits.",
+                  "work": "\\(\\dfrac12\\left(-\\cos\\dfrac{\\pi}{2}+\\cos0\\right)\\)"
+                },
+                {
+                  "explain": "Use the exact values of these cosines.",
+                  "work": "\\(\\dfrac12(0+1)\\)"
+                },
+                {
+                  "explain": "State the probability, which matches the symmetry.",
+                  "work": "\\(\\dfrac12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27570,15 +27586,23 @@
           "hint": "The top 2.5% starts near \\(z=2\\) and the top 16% near \\(z=1\\).",
           "steps": [
             {
-              "explain": "Recall the empirical rule tail areas.",
-              "work": "\\(P(Z>1)\\approx16\\%,\\quad P(Z>2)\\approx2.5\\%\\)"
+              "explain": "The top five percent means the area above is small.",
+              "work": "\\(P(Z>z)=0.05\\)"
             },
             {
-              "explain": "The required area lies between these two values.",
+              "explain": "About sixteen percent lies above one standard deviation.",
+              "work": "\\(P(Z>1)\\approx16\\%\\)"
+            },
+            {
+              "explain": "About two and a half percent lies above two deviations.",
+              "work": "\\(P(Z>2)\\approx2.5\\%\\)"
+            },
+            {
+              "explain": "Five percent is between these, so the score is too.",
               "work": "\\(1<z<2\\)"
             },
             {
-              "explain": "Estimate the value within that interval.",
+              "explain": "It is much closer to two, so choose accordingly.",
               "work": "\\(z\\approx1.8\\)"
             },
             {
@@ -27623,16 +27647,24 @@
               "hint": "Find the z-score.",
               "steps": [
                 {
-                  "explain": "Find the z-score.",
+                  "explain": "Convert the weight into a standard score.",
+                  "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
+                },
+                {
+                  "explain": "Substitute the weight, mean and standard deviation.",
                   "work": "\\(z=\\dfrac{97-90}{3.5}=2\\)"
                 },
                 {
-                  "explain": "Use the empirical rule for two standard deviations.",
-                  "work": "\\(5\\%\\ \\text{outside}\\)"
+                  "explain": "About ninety five percent lie within two deviations.",
+                  "work": "\\(P(-2<Z<2)\\approx95\\%\\)"
                 },
                 {
-                  "explain": "Halve for one tail.",
-                  "work": "\\(2.5\\%\\)"
+                  "explain": "The rest is split between the two tails.",
+                  "work": "\\(100\\%-95\\%=5\\%\\)"
+                },
+                {
+                  "explain": "Take only the upper half of that remainder.",
+                  "work": "\\(P(Z>2)\\approx2.5\\%\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27670,16 +27702,24 @@
               "hint": "Find the limits one SD from the mean.",
               "steps": [
                 {
-                  "explain": "Find one standard deviation either side of the mean.",
-                  "work": "\\(90\\pm3.5\\Rightarrow 86.5\\ \\text{to}\\ 93.5\\)"
+                  "explain": "Find the limits one standard deviation from the mean.",
+                  "work": "\\(90-3.5=86.5,\\quad90+3.5=93.5\\)"
                 },
                 {
-                  "explain": "Compare each result.",
-                  "work": "91.2 inside, 94.6 outside, 86.9 inside."
+                  "explain": "Check the first packet against these limits.",
+                  "work": "\\(86.5<91.2<93.5\\)"
                 },
                 {
-                  "explain": "Conclude.",
-                  "work": "No."
+                  "explain": "Check the second packet against these limits.",
+                  "work": "\\(94.6>93.5\\)"
+                },
+                {
+                  "explain": "Check the third packet against these limits.",
+                  "work": "\\(86.5<86.9<93.5\\)"
+                },
+                {
+                  "explain": "Only one weight is outside, so no check is needed.",
+                  "work": "No, the machine does not need checking."
                 }
               ],
               "keyPoints": [
@@ -27708,20 +27748,24 @@
               "hint": "Binomial with \\(p=0.32\\).",
               "steps": [
                 {
-                  "explain": "Read the probability of one success.",
+                  "explain": "A single packet falls outside one deviation this often.",
                   "work": "\\(p=0.32\\)"
                 },
                 {
-                  "explain": "Use the complement of zero or one success.",
-                  "work": "\\(1-P(0)-P(1)\\)"
+                  "explain": "A check needs at least two of three outside.",
+                  "work": "\\(P=1-P(0)-P(1)\\)"
                 },
                 {
-                  "explain": "Write each term.",
-                  "work": "\\(1-0.68^3-3\\times0.32\\times0.68^2\\)"
+                  "explain": "Find the chance that no packet is outside.",
+                  "work": "\\(P(0)=0.68^3\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(\\approx0.2417\\)"
+                  "explain": "Find the chance that exactly one is outside.",
+                  "work": "\\(P(1)=3\\times0.32\\times0.68^2\\)"
+                },
+                {
+                  "explain": "Subtract both from one and round the result.",
+                  "work": "\\(1-0.68^3-3\\times0.32\\times0.68^2\\approx0.2417\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

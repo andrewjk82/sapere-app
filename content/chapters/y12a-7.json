@@ -22153,16 +22153,24 @@
               "hint": "Put \\(t=5\\); \\(P\\) is in thousands.",
               "steps": [
                 {
-                  "explain": "Substitute the time.",
+                  "explain": "Time is measured in years after the introduction.",
+                  "work": "\\(t=5\\)"
+                },
+                {
+                  "explain": "Substitute this time into the population model.",
+                  "work": "\\(P=30-25(1.8)^{-0.3\\times5}\\)"
+                },
+                {
+                  "explain": "Multiply out the number in the exponent.",
                   "work": "\\(P=30-25(1.8)^{-1.5}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the expression on the calculator.",
                   "work": "\\(P\\approx19.648\\)"
                 },
                 {
-                  "explain": "Change to the number of people.",
-                  "work": "\\(19\\,648\\)"
+                  "explain": "The model counts in thousands, so multiply.",
+                  "work": "\\(19\\,648\\ \\text{birds}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22200,16 +22208,24 @@
               "hint": "Differentiate the exponential.",
               "steps": [
                 {
-                  "explain": "Differentiate; the chain rule brings down \\(\\ln1.8\\) and 0.3.",
+                  "explain": "The rate of increase is the derivative of the population.",
                   "work": "\\(\\dfrac{dP}{dt}=25\\times0.3\\ln1.8\\times(1.8)^{-0.3t}\\)"
                 },
                 {
-                  "explain": "Substitute the time and evaluate.",
-                  "work": "\\(7.5\\ln1.8\\times1.8^{-1.5}\\approx1.825\\)"
+                  "explain": "Multiply the constants at the front.",
+                  "work": "\\(\\dfrac{dP}{dt}=7.5\\ln1.8\\times(1.8)^{-0.3t}\\)"
                 },
                 {
-                  "explain": "Change to the required units.",
-                  "work": "\\(1825\\)"
+                  "explain": "Substitute the time of five years.",
+                  "work": "\\(7.5\\ln1.8\\times1.8^{-1.5}\\)"
+                },
+                {
+                  "explain": "Evaluate the expression in thousands per year.",
+                  "work": "\\(\\approx1.825\\)"
+                },
+                {
+                  "explain": "Convert from thousands into single birds.",
+                  "work": "\\(\\approx1825\\ \\text{birds per year}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22247,20 +22263,24 @@
               "hint": "Set \\(P=27\\) and use logs.",
               "steps": [
                 {
-                  "explain": "Set the population equal to the target.",
+                  "explain": "Set the population to twenty seven thousand.",
                   "work": "\\(27=30-25(1.8)^{-0.3t}\\)"
                 },
                 {
-                  "explain": "Isolate the exponential.",
+                  "explain": "Rearrange so the exponential term is alone.",
                   "work": "\\((1.8)^{-0.3t}=0.12\\)"
                 },
                 {
-                  "explain": "Take logarithms.",
+                  "explain": "Take natural logarithms of both sides.",
                   "work": "\\(-0.3t\\ln1.8=\\ln0.12\\)"
                 },
                 {
-                  "explain": "Solve for \\(t\\).",
-                  "work": "\\(t\\approx12.02\\)"
+                  "explain": "Divide to make time the subject.",
+                  "work": "\\(t=\\dfrac{\\ln0.12}{-0.3\\ln1.8}\\)"
+                },
+                {
+                  "explain": "Evaluate and round to the nearest year.",
+                  "work": "\\(t\\approx12.02\\approx12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -26410,16 +26410,24 @@
           "hint": "The inside of a square root cannot be negative.",
           "steps": [
             {
-              "explain": "A square root needs its inside to be zero or more.",
+              "explain": "A square root needs the value inside to be zero or more.",
               "work": "\\(4x-5\\ge0\\)"
             },
             {
-              "explain": "Add 5 to both sides.",
+              "explain": "Add five to both sides of the inequality.",
               "work": "\\(4x\\ge5\\)"
             },
             {
-              "explain": "Divide by 4.",
+              "explain": "Divide both sides by four, which keeps the direction.",
               "work": "\\(x\\ge\\dfrac54\\)"
+            },
+            {
+              "explain": "Check the end value, where the root equals zero.",
+              "work": "\\(\\sqrt{4\\times\\dfrac54-5}=0\\)"
+            },
+            {
+              "explain": "Check a smaller value, which gives a negative inside.",
+              "work": "\\(x=1:\\ 4(1)-5=-1<0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
