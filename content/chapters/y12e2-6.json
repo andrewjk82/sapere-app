@@ -8003,6 +8003,112 @@
             "\\(4\\sqrt3-4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A primitive of \\(x^{17}\\left(-2xe^{-x^2}\\right)+17x^{16}e^{-x^2}\\) is?",
+          "hint": "Look for the product rule.",
+          "steps": [
+            {
+              "explain": "Name two functions.",
+              "work": "\\(u=x^{17},\\quad v=e^{-x^2}\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(u'=17x^{16},\\quad v'=-2x\\,e^{-x^2}\\)"
+            },
+            {
+              "explain": "The expression is the product rule.",
+              "work": "\\(u\\,v'+u'\\,v=(u\\,v)'\\)"
+            },
+            {
+              "explain": "So a primitive is",
+              "work": "\\(x^{17}e^{-x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiating the others does not give the expression."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Reverse product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x^{16}e^{-x^2}\\)",
+            "\\(2x^{17}e^{-x^2}-\\displaystyle\\int2x^{16}e^{-x^2}\\,dx\\)",
+            "\\(-17x^{16}e^{-x^2}+\\displaystyle\\int x^{16}e^{-x^2}\\,dx\\)",
+            "\\(x^{17}e^{-x^2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "shore2023-ext2-q14c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By using the substitution \\(p=1+x^{\\frac32}\\), find \\(\\displaystyle\\int\\dfrac{\\sqrt x}{\\sqrt{1+\\sqrt{x^3}}}\\,dx\\).",
+          "hint": "Find dp in terms of √x dx.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(dp=\\dfrac32\\sqrt x\\,dx\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\sqrt x\\,dx=\\dfrac23\\,dp\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\dfrac23\\int p^{-\\frac12}\\,dp\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac43\\sqrt p+C\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac43\\sqrt{1+x^{\\frac32}}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The last option changes the power of \\(x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "dp = 1.5√x dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac43\\sqrt{1+x^{\\frac32}}+C\\)",
+            "\\(\\dfrac23\\sqrt{1+x^{\\frac32}}+C\\)",
+            "\\(3\\sqrt{1+x^{\\frac32}}+C\\)",
+            "\\(\\dfrac43\\sqrt{1+x^2}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -19722,6 +19828,65 @@
             "\\(\\dfrac14e^{-2x}(2x+1)+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_1^{e^2}\\dfrac{\\ln x}{x^3}\\,dx\\).",
+          "hint": "Integrate by parts and differentiate ln x.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=\\ln x,\\quad v=-\\dfrac{1}{2x^2}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(-\\dfrac{\\ln x}{2x^2}+\\int\\dfrac{1}{2x^3}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac{\\ln x}{2x^2}-\\dfrac{1}{4x^2}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(-\\dfrac{1}{e^4}-\\dfrac{1}{4e^4}=-\\dfrac{5}{4e^4}\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-\\dfrac14\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac14-\\dfrac{5}{4e^4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The third option is negative although the integrand is positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac14-\\dfrac{5}{4e^4}\\)",
+            "\\(\\dfrac14-\\dfrac{3}{4e^4}\\)",
+            "\\(\\dfrac{5}{4e^4}-\\dfrac14\\)",
+            "\\(\\dfrac14+\\dfrac{5}{4e^4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22163,6 +22328,112 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q14a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{\\cos^2x}{1-\\sin x}\\,dx\\).",
+          "hint": "Replace cos² with 1 − sin².",
+          "steps": [
+            {
+              "explain": "Use the identity.",
+              "work": "\\(\\cos^2x=1-\\sin^2x\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((1-\\sin x)(1+\\sin x)\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\int(1+\\sin x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(x-\\cos x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The second option has the wrong sign for the integral of sine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x-\\cos x+C\\)",
+            "\\(x+\\cos x+C\\)",
+            "\\(x-\\sin x+C\\)",
+            "\\(-\\ln|1-\\sin x|+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find a primitive of \\(\\sec^6x\\).",
+          "hint": "Keep one sec² for du.",
+          "steps": [
+            {
+              "explain": "Split the power.",
+              "work": "\\(\\sec^6x=(1+\\tan^2x)^2\\sec^2x\\)"
+            },
+            {
+              "explain": "Let \\(u=\\tan x\\).",
+              "work": "\\(\\int(1+u^2)^2\\,du\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\int(1+2u^2+u^4)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(u+\\dfrac23u^3+\\dfrac15u^5\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\tan x+\\dfrac23\\tan^3x+\\dfrac15\\tan^5x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss a coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "u = tan x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan x+\\dfrac23\\tan^3x+\\dfrac15\\tan^5x\\)",
+            "\\(\\tan x+\\dfrac13\\tan^3x+\\dfrac15\\tan^5x\\)",
+            "\\(\\dfrac17\\sec^7x\\)",
+            "\\(\\tan x+2\\tan^3x+\\tan^5x\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -29901,6 +30172,124 @@
           },
           "answer": "By parts with \\(u=(1-x^2)^{\\frac{n-1}{2}}\\), \\(v=x\\), then write \\(x^2=1-(1-x^2)\\).",
           "manual": true
+        },
+        {
+          "id": "shore2023-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "If \\(I_n=\\displaystyle\\int_0^t\\dfrac{1}{(1+x^2)^n}\\,dx\\) for \\(n=1,2,3,\\ldots\\)",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q14di",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(2nI_{n+1}=(2n-1)I_n+\\dfrac{t}{(1+t^2)^n}\\) for \\(n=1,2,3,\\ldots\\)",
+              "hint": "Integrate I_n by parts with dv = dx.",
+              "steps": [
+                {
+                  "explain": "Choose the parts.",
+                  "work": "\\(u=(1+x^2)^{-n},\\quad v=x\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(du=-2n\\,x(1+x^2)^{-n-1}\\,dx\\)"
+                },
+                {
+                  "explain": "Apply the formula.",
+                  "work": "\\(I_n=\\dfrac{t}{(1+t^2)^n}+2n\\int_0^t\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx\\)"
+                },
+                {
+                  "explain": "Rewrite the numerator.",
+                  "work": "\\(x^2=(1+x^2)-1\\)"
+                },
+                {
+                  "explain": "Split the integral.",
+                  "work": "\\(I_n=\\dfrac{t}{(1+t^2)^n}+2n(I_n-I_{n+1})\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(2n\\,I_{n+1}=(2n-1)I_n+\\dfrac{t}{(1+t^2)^n}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "By parts on \\(I_n\\) with \\(u=(1+x^2)^{-n}\\), then write \\(x^2=(1+x^2)-1\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q14dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(I_3\\) in terms of \\(t\\).",
+              "hint": "Start from I_1 and apply the formula twice.",
+              "steps": [
+                {
+                  "explain": "First integral.",
+                  "work": "\\(I_1=\\tan^{-1}t\\)"
+                },
+                {
+                  "explain": "Formula with \\(n=1\\).",
+                  "work": "\\(I_2=\\dfrac12\\tan^{-1}t+\\dfrac{t}{2(1+t^2)}\\)"
+                },
+                {
+                  "explain": "Formula with \\(n=2\\).",
+                  "work": "\\(I_3=\\dfrac34I_2+\\dfrac{t}{4(1+t^2)^2}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac38\\tan^{-1}t+\\dfrac{3t}{8(1+t^2)}+\\dfrac{t}{4(1+t^2)^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use a wrong coefficient or power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Apply twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac38\\tan^{-1}t+\\dfrac{3t}{8(1+t^2)}+\\dfrac{t}{4(1+t^2)^2}\\)",
+                "\\(\\dfrac38\\tan^{-1}t+\\dfrac{t}{2(1+t^2)}+\\dfrac{t}{4(1+t^2)^2}\\)",
+                "\\(\\dfrac34\\tan^{-1}t+\\dfrac{3t}{8(1+t^2)}+\\dfrac{t}{4(1+t^2)^2}\\)",
+                "\\(\\dfrac38\\tan^{-1}t+\\dfrac{3t}{8(1+t^2)}+\\dfrac{t}{4(1+t^2)}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },

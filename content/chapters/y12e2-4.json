@@ -6240,6 +6240,104 @@
             "\\((-1,3,5)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the Cartesian equation of the line \\(\\underset{\\sim}{r}=\\begin{pmatrix}-5\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\cr -3\\end{pmatrix}\\)?",
+          "hint": "Eliminate the parameter.",
+          "steps": [
+            {
+              "explain": "Write the coordinates.",
+              "work": "\\(x=-5+2\\lambda,\\quad y=6-3\\lambda\\)"
+            },
+            {
+              "explain": "Multiply to match the parameter.",
+              "work": "\\(3x=-15+6\\lambda,\\quad2y=12-6\\lambda\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(3x+2y=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Test the point \\((-5,6)\\): only the first equation holds for every point of the line."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Cartesian equation",
+              "note": "Eliminate λ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2y+3x=-3\\)",
+            "\\(2x-3y=-8\\)",
+            "\\(3y+2x=8\\)",
+            "\\(3x-2y=28\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q15a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(\\underset{\\sim}{u}=\\begin{pmatrix}-9\\cr 8\\cr 1\\end{pmatrix}\\) and \\(\\underset{\\sim}{v}=\\begin{pmatrix}0\\cr 7\\cr -3\\end{pmatrix}\\), and \\(\\underset{\\sim}{u}-6\\underset{\\sim}{v}+4\\underset{\\sim}{w}=0\\), find vector \\(\\underset{\\sim}{w}\\).",
+          "hint": "Make w the subject.",
+          "steps": [
+            {
+              "explain": "Rearrange.",
+              "work": "\\(\\underset{\\sim}{w}=\\dfrac14\\left(6\\underset{\\sim}{v}-\\underset{\\sim}{u}\\right)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(6\\underset{\\sim}{v}=\\begin{pmatrix}0\\cr 42\\cr -18\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(6\\underset{\\sim}{v}-\\underset{\\sim}{u}=\\begin{pmatrix}9\\cr 34\\cr -19\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(\\underset{\\sim}{w}=\\dfrac14\\begin{pmatrix}9\\cr 34\\cr -19\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign error or miss the quarter."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find vector",
+              "note": "Solve for w."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac14\\begin{pmatrix}9\\cr 34\\cr -19\\end{pmatrix}\\)",
+            "\\(\\dfrac14\\begin{pmatrix}-9\\cr 50\\cr -17\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}9\\cr 34\\cr -19\\end{pmatrix}\\)",
+            "\\(\\dfrac14\\begin{pmatrix}-9\\cr -34\\cr 19\\end{pmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10779,6 +10877,60 @@
             "The lines are coincident."
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q15e",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Two particles travel along the curves \\(\\underset{\\sim}{r}(t)\\) and \\(\\underset{\\sim}{w}(t)\\), defined parametrically by \\(\\underset{\\sim}{r}(t)=t\\underset{\\sim}{i}+t^2\\underset{\\sim}{j}+t^3\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{w}(t)=(1-2t)\\underset{\\sim}{i}+(1+6t)\\underset{\\sim}{j}+(1+14t)\\underset{\\sim}{k}\\). Show that the particle's paths intersect but the particles do not collide.",
+          "hint": "Use different parameters for paths, the same time for collision.",
+          "steps": [
+            {
+              "explain": "For the paths use two different parameters.",
+              "work": "\\(t=1-2s,\\quad t^2=1+6s,\\quad t^3=1+14s\\)"
+            },
+            {
+              "explain": "Substitute the first into the second.",
+              "work": "\\(4s^2-10s=0\\Rightarrow s=0,\\ \\dfrac52\\)"
+            },
+            {
+              "explain": "With \\(s=0\\), \\(t=1\\), check the third.",
+              "work": "\\(1=1\\)"
+            },
+            {
+              "explain": "So the paths intersect.",
+              "work": "\\((1,1,1)\\)"
+            },
+            {
+              "explain": "For a collision the times must be equal.",
+              "work": "\\(t=1-2t\\Rightarrow t=\\dfrac13\\)"
+            },
+            {
+              "explain": "Test the second coordinate.",
+              "work": "\\(\\dfrac19\\ne3\\)"
+            },
+            {
+              "explain": "So the particles do not collide.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "do not collide",
+              "note": "Same time needed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "15e",
+            "origin": "teacher"
+          },
+          "answer": "\\(r(1)=w(0)=(1,1,1)\\), so the paths meet. At equal times the \\(x\\) parts give \\(t=\\dfrac13\\), where the \\(y\\) parts differ, so no collision.",
+          "manual": true
         }
       ]
     },
@@ -12661,6 +12813,61 @@
             "number": "15d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given the points \\(A(-1,-2,0)\\), \\(B(1,b,3)\\) and \\(C(-4,2,8)\\). \\(\\angle ABC\\) will equal \\(90^\\circ\\) when \\(b\\) has the values?",
+          "hint": "The vectors BA and BC are perpendicular.",
+          "steps": [
+            {
+              "explain": "First vector from \\(B\\).",
+              "work": "\\(\\overrightarrow{BA}=\\begin{pmatrix}-2\\cr -2-b\\cr -3\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Second vector from \\(B\\).",
+              "work": "\\(\\overrightarrow{BC}=\\begin{pmatrix}-5\\cr 2-b\\cr 5\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Scalar product.",
+              "work": "\\(10+(-2-b)(2-b)-15\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(b^2-9=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(b=\\pm3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The printed solution box says D, but \\(b=\\pm4\\) does not give a right angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "will equal",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pm1\\)",
+            "\\(\\pm2\\)",
+            "\\(\\pm3\\)",
+            "\\(\\pm4\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -16329,6 +16536,61 @@
             "\\((4,9,2)\\) and \\((-2,-3,10)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the sphere \\(\\mathbb{S}: x^2+y^2+z^2=26\\). A line \\(\\mathbb{L}\\) passes through the points \\((3,-1,-2)\\) and \\((5,3,-4)\\). The line \\(\\mathbb{L}\\) will intersect the sphere \\(S\\) at the point?",
+          "hint": "Write the line with a parameter and substitute.",
+          "steps": [
+            {
+              "explain": "Direction vector.",
+              "work": "\\((2,4,-2)\\parallel(1,2,-1)\\)"
+            },
+            {
+              "explain": "General point.",
+              "work": "\\((3+t,\\ -1+2t,\\ -2-t)\\)"
+            },
+            {
+              "explain": "Substitute in the sphere.",
+              "work": "\\(6t^2+6t+14=26\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(t^2+t-2=0\\Rightarrow t=1,\\ -2\\)"
+            },
+            {
+              "explain": "Points.",
+              "work": "\\((4,1,-3),\\quad(1,-5,0)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other pairs are not both on the line and the sphere."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "intersect",
+              "note": "Substitute the line."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-5,0,1)\\) and \\((7,7,-6)\\)",
+            "\\((4,-1,3)\\) and \\((2,-3,-1)\\)",
+            "\\((2,3,-4)\\) and \\((4,1,-3)\\)",
+            "\\((1,-5,0)\\) and \\((4,1,-3)\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -17077,6 +17339,57 @@
           },
           "answer": "\\(y=x^3-3x\\) for \\(x\\ge2\\) (so \\(y\\ge2\\)), starting at \\((2,2)\\) and increasing.",
           "manual": true
+        },
+        {
+          "id": "shore2023-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The displacement \\(\\underset{\\sim}{r}\\) of a particle at time \\(t\\) is represented parametrically by \\(\\underset{\\sim}{r}=\\cos t\\,\\underset{\\sim}{i}+\\sin(2t)\\,\\underset{\\sim}{j}+2t\\,\\underset{\\sim}{k}\\). The Cartesian equation in the \\(x-y\\) plane is?",
+          "hint": "Use the double angle formula.",
+          "steps": [
+            {
+              "explain": "Coordinates in the plane.",
+              "work": "\\(x=\\cos t,\\quad y=\\sin2t\\)"
+            },
+            {
+              "explain": "Double angle.",
+              "work": "\\(y=2\\sin t\\cos t\\)"
+            },
+            {
+              "explain": "Express the sine using \\(x\\).",
+              "work": "\\(\\sin t=\\pm\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "The option given takes the positive root.",
+              "work": "\\(y=2x\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first option is not real for \\(|x|<1\\), although the printed solution chose it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Cartesian equation",
+              "note": "sin 2t = 2 sin t cos t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2x\\sqrt{x^2-1}\\)",
+            "\\(y=2x\\sqrt{1-x^2}\\)",
+            "\\(y=x\\sqrt{x^2-1}\\)",
+            "\\(y=x\\sqrt{1-x^2}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -23834,6 +24147,53 @@
             "\\(\\left|\\underset{\\sim}{a}\\right|\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "shore2023-ext2-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(\\left|\\underset{\\sim}{v}\\right|=2\\), \\(\\left|\\underset{\\sim}{w}\\right|=1\\) and \\(\\underset{\\sim}{v}\\cdot\\underset{\\sim}{w}=2\\), find the value of \\(\\left|\\underset{\\sim}{v}-3\\underset{\\sim}{w}\\right|\\).",
+          "hint": "Square the length and expand as a dot product.",
+          "steps": [
+            {
+              "explain": "Square.",
+              "work": "\\(|\\underset{\\sim}{v}-3\\underset{\\sim}{w}|^2=|\\underset{\\sim}{v}|^2-6\\,\\underset{\\sim}{v}\\cdot\\underset{\\sim}{w}+9|\\underset{\\sim}{w}|^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(4-12+9=1\\)"
+            },
+            {
+              "explain": "Take the root.",
+              "work": "\\(1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop or change the sign of the middle term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value",
+              "note": "Square the length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(5\\)",
+            "\\(\\sqrt{13}\\)",
+            "\\(7\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -28786,6 +29146,52 @@
             "number": "14e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q15c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that if \\(\\underset{\\sim}{c}=\\left|\\underset{\\sim}{a}\\right|\\underset{\\sim}{b}+\\left|\\underset{\\sim}{b}\\right|\\underset{\\sim}{a}\\) where \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{c}\\) are all non-zero vectors then \\(\\underset{\\sim}{c}\\) bisects the angle between \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+          "hint": "Find the cosine of the angle c makes with each vector.",
+          "steps": [
+            {
+              "explain": "Cosine with the first vector.",
+              "work": "\\(\\cos\\alpha=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}}{|\\underset{\\sim}{a}||\\underset{\\sim}{c}|}\\)"
+            },
+            {
+              "explain": "Expand the numerator.",
+              "work": "\\(|\\underset{\\sim}{a}|\\,(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})+|\\underset{\\sim}{b}|\\,|\\underset{\\sim}{a}|^2\\)"
+            },
+            {
+              "explain": "Cancel.",
+              "work": "\\(\\cos\\alpha=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}{|\\underset{\\sim}{c}|}\\)"
+            },
+            {
+              "explain": "The same work with the second vector gives",
+              "work": "\\(\\cos\\beta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}{|\\underset{\\sim}{c}|}\\)"
+            },
+            {
+              "explain": "Equal cosines of angles between 0 and a straight angle give equal angles.",
+              "work": "\\(\\alpha=\\beta\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "bisects",
+              "note": "Equal cosines."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\cos(a,c)=\\dfrac{a\\cdot b+|a||b|}{|c|}=\\cos(b,c)\\), so the two angles are equal.",
+          "manual": true
         }
       ]
     },
@@ -30988,6 +31394,172 @@
             "origin": "teacher"
           },
           "answer": "\\(x=\\dfrac12\\), \\(y=\\dfrac{\\sqrt3}6\\) from dot products, then \\(z\\) from \\(|OC|=1\\).",
+          "manual": true
+        },
+        {
+          "id": "shore2023-ext2-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the vector \\(\\underset{\\sim}{r}\\), where \\(\\underset{\\sim}{r}=2a\\underset{\\sim}{i}+b\\underset{\\sim}{j}\\), \\(\\forall\\,a,b\\in\\mathbb{R}\\).",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write an expression for \\(\\left|\\underset{\\sim}{r}\\right|\\) in terms of \\(a\\) and \\(b\\).",
+              "hint": "Square each component.",
+              "steps": [
+                {
+                  "explain": "Length of a vector.",
+                  "work": "\\(\\sqrt{(2a)^2+b^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\sqrt{4a^2+b^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not square the whole first component or omit the root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expression",
+                  "note": "Pythagoras."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{4a^2+b^2}\\)",
+                "\\(\\sqrt{2a^2+b^2}\\)",
+                "\\(4a^2+b^2\\)",
+                "\\(2a+b\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2023-ext2-q12bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "By choosing another appropriate vector for \\(\\underset{\\sim}{v}\\), use the triangle inequality to prove \\(\\sqrt{a^2+b^2}\\le\\dfrac{\\sqrt{4a^2+b^2}+\\sqrt{a^2+4b^2}}{3}\\).",
+              "hint": "Choose v so that r + v has equal multiples of a and b.",
+              "steps": [
+                {
+                  "explain": "Choose the second vector.",
+                  "work": "\\(\\underset{\\sim}{v}=a\\,\\underset{\\sim}{i}+2b\\,\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Its length.",
+                  "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{a^2+4b^2}\\)"
+                },
+                {
+                  "explain": "Add the vectors.",
+                  "work": "\\(\\underset{\\sim}{r}+\\underset{\\sim}{v}=3a\\,\\underset{\\sim}{i}+3b\\,\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Length of the sum.",
+                  "work": "\\(3\\sqrt{a^2+b^2}\\)"
+                },
+                {
+                  "explain": "Triangle inequality.",
+                  "work": "\\(3\\sqrt{a^2+b^2}\\le\\sqrt{4a^2+b^2}+\\sqrt{a^2+4b^2}\\)"
+                },
+                {
+                  "explain": "Divide by 3.",
+                  "work": "\\(\\text{proved}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "v = ai + 2bj."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "answer": "With \\(v=a\\,i+2b\\,j\\): \\(|r+v|=3\\sqrt{a^2+b^2}\\le|r|+|v|\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2023-ext2-q15d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The points \\(A,B,C\\) and \\(D\\) have position vectors \\(\\left(0,\\dfrac{\\sqrt3}{6}x,\\dfrac{\\sqrt2}{\\sqrt3}x\\right)\\), \\(\\left(0,\\dfrac{\\sqrt3}{6}x,0\\right)\\), \\(\\left(-\\dfrac x2,0,0\\right)\\) and \\(\\left(\\dfrac x2,0,0\\right)\\) respectively. If \\(M\\) is the midpoint of \\(CD\\), show that \\(\\angle AMB\\approx70.5^\\circ\\).",
+          "hint": "M is the origin.",
+          "steps": [
+            {
+              "explain": "Midpoint of \\(CD\\).",
+              "work": "\\(M=(0,0,0)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 220\" width=\"100%\" height=\"auto\" style=\"max-width:285px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"195.0\" x2=\"225.0\" y2=\"145.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"201.9\" y2=\"47.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"205.0,40.0 204.8,50.8 197.4,47.7\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"237.2\" y2=\"151.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"245.0,150.0 236.0,156.0 234.4,148.1\" fill=\"#2563eb\"/><line x1=\"205.0\" y1=\"40.0\" x2=\"245.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"75.0\" cy=\"195.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"225.0\" cy=\"145.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"209.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"258.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.0\" y=\"199.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"221.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Scalar product of the two position vectors.",
+              "work": "\\(\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=\\dfrac{3x^2}{36}=\\dfrac{x^2}{12}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 220\" width=\"100%\" height=\"auto\" style=\"max-width:285px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"75.0\" y1=\"195.0\" x2=\"225.0\" y2=\"145.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"201.9\" y2=\"47.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"205.0,40.0 204.8,50.8 197.4,47.7\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"237.2\" y2=\"151.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"245.0,150.0 236.0,156.0 234.4,148.1\" fill=\"#2563eb\"/><line x1=\"205.0\" y1=\"40.0\" x2=\"245.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"75.0\" cy=\"195.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"225.0\" cy=\"145.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"209.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"258.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.0\" y=\"199.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"221.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Length of the first.",
+              "work": "\\(|\\overrightarrow{MA}|^2=\\dfrac{x^2}{12}+\\dfrac{2x^2}{3}=\\dfrac{3x^2}{4}\\)"
+            },
+            {
+              "explain": "Length of the second.",
+              "work": "\\(|\\overrightarrow{MB}|=\\dfrac{\\sqrt3}{6}|x|\\)"
+            },
+            {
+              "explain": "Cosine.",
+              "work": "\\(\\cos\\angle AMB=\\dfrac13\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\angle AMB\\approx70.5^\\circ\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "M is the origin."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          },
+          "answer": "\\(M\\) is \\(O\\). \\(\\cos\\angle AMB=\\dfrac{\\frac{x^2}{12}}{\\frac{\\sqrt3}{2}x\\cdot\\frac{\\sqrt3}{6}x}=\\dfrac13\\), so the angle is about \\(70.5^\\circ\\).",
           "manual": true
         }
       ]

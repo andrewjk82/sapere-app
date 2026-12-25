@@ -5324,6 +5324,61 @@
             "\\(6\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "shore2023-ext2-q13d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the range of values of \\(p\\), for \\(p\\in\\mathbb{R}\\) such that \\(x^4-px^3+px-1=0\\) has 1 pair of complex conjugate roots.",
+          "hint": "Factorise the quartic.",
+          "steps": [
+            {
+              "explain": "Group the terms.",
+              "work": "\\((x^4-1)-p\\,x(x^2-1)=0\\)"
+            },
+            {
+              "explain": "Common factor.",
+              "work": "\\((x^2-1)(x^2-p\\,x+1)=0\\)"
+            },
+            {
+              "explain": "Two roots are real.",
+              "work": "\\(x=\\pm1\\)"
+            },
+            {
+              "explain": "The quadratic needs a negative discriminant.",
+              "work": "\\(p^2-4<0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(-2<p<2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "At the end points the quadratic has a repeated real root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "range of values",
+              "note": "Discriminant negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2<p<2\\)",
+            "\\(-2\\le p\\le2\\)",
+            "\\(p<-2\\) or \\(p>2\\)",
+            "\\(-4<p<4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12552,6 +12607,115 @@
             "school": "Penrith",
             "grade": "12",
             "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2023-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "If \\(z=\\cos\\theta+i\\sin\\theta\\),",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q13ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By using expressions for \\(z^n+\\dfrac{1}{z^n}\\) and \\(z^n-\\dfrac{1}{z^n}\\), where \\(n\\) is a positive integer, expand \\(\\left(z+\\dfrac1z\\right)^4+\\left(z-\\dfrac1z\\right)^4\\) to show that \\(\\cos^4\\theta+\\sin^4\\theta=\\dfrac14\\left(\\cos(4\\theta)+3\\right)\\).",
+              "hint": "Odd powers cancel when you add.",
+              "steps": [
+                {
+                  "explain": "The standard results.",
+                  "work": "\\(z^n+\\dfrac{1}{z^n}=2\\cos n\\theta,\\quad z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Left side using \\(n=1\\).",
+                  "work": "\\((2\\cos\\theta)^4+(2i\\sin\\theta)^4=16(\\cos^4\\theta+\\sin^4\\theta)\\)"
+                },
+                {
+                  "explain": "Expand and add the two brackets.",
+                  "work": "\\(2z^4+12+\\dfrac{2}{z^4}\\)"
+                },
+                {
+                  "explain": "Use \\(n=4\\).",
+                  "work": "\\(4\\cos4\\theta+12\\)"
+                },
+                {
+                  "explain": "Divide by 16.",
+                  "work": "\\(\\cos^4\\theta+\\sin^4\\theta=\\dfrac14(\\cos4\\theta+3)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Binomial expansion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "The sum expands to \\(2\\left(z^4+\\dfrac{1}{z^4}\\right)+12=4\\cos4\\theta+12\\), and also equals \\(16(\\cos^4\\theta+\\sin^4\\theta)\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q13aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By letting \\(x=\\cos\\theta\\), show that the equation \\(8x^4+8\\left(1-x^2\\right)^2=7\\) has roots \\(\\pm\\cos\\dfrac{\\pi}{12}\\), \\(\\pm\\cos\\dfrac{5\\pi}{12}\\).",
+              "hint": "Turn the equation into one for cos 4θ.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(8\\cos^4\\theta+8\\sin^4\\theta=7\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(2(\\cos4\\theta+3)=7\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos4\\theta=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Four distinct values of \\(\\cos\\theta\\) come from",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{12},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{11\\pi}{12}\\)"
+                },
+                {
+                  "explain": "The last two are negatives of the first two.",
+                  "work": "\\(x=\\pm\\cos\\dfrac{\\pi}{12},\\ \\pm\\cos\\dfrac{5\\pi}{12}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "x = cos θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "It becomes \\(\\cos4\\theta=\\dfrac12\\), so \\(\\theta=\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{7\\pi}{12},\\dfrac{11\\pi}{12}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13a",
             "origin": "teacher"
           }
         }

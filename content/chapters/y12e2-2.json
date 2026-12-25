@@ -4908,6 +4908,53 @@
             "\\(\\sim P\\Rightarrow\\ \\sim Q\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "shore2023-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement: “For all odd primes \\(p<q\\) there exists positive non-primes \\(r<s\\) such that \\(p^2+q^2=r^2+s^2\\).” Which of the following is the negation of this statement?",
+          "hint": "Swap both quantifiers and negate the equation.",
+          "steps": [
+            {
+              "explain": "'For all' becomes 'there exists'.",
+              "work": "\\(\\exists\\ p<q\\)"
+            },
+            {
+              "explain": "'There exists' becomes 'for all'.",
+              "work": "\\(\\forall\\ r<s\\)"
+            },
+            {
+              "explain": "Negate the equation.",
+              "work": "\\(p^2+q^2\\ne r^2+s^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others leave a quantifier or the equation unchanged."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "Swap quantifiers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "For all odd primes \\(p<q\\) there exists positive non-primes \\(r<s\\) such that \\(p^2+q^2=r^2+s^2\\).",
+            "For all odd primes \\(p<q\\) and for all positive non-primes \\(r<s\\) \\(p^2+q^2\\ne r^2+s^2\\).",
+            "There exists odd primes \\(p<q\\) such that for all positive non-primes \\(r<s\\), \\(p^2+q^2=r^2+s^2\\).",
+            "There exists odd primes \\(p<q\\) such that for all positive non-primes \\(r<s\\), \\(p^2+q^2\\ne r^2+s^2\\)."
+          ],
+          "answer": 3
         }
       ]
     },
@@ -5495,6 +5542,57 @@
             "\\(\\exists p\\in P\\), \\(p\\) is of the form \\(4m+1\\) and \\(p\\) cannot be written as a sum of two squares."
           ],
           "answer": 3
+        },
+        {
+          "id": "shore2023-ext2-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "It is asserted that \\(|2x+1|\\le5\\implies|x|\\le2\\). Use a counter-example to disprove the assertion.",
+          "hint": "Find a number where the first statement is true and the second is false.",
+          "steps": [
+            {
+              "explain": "Solve the first inequality.",
+              "work": "\\(-5\\le2x+1\\le5\\Rightarrow-3\\le x\\le2\\)"
+            },
+            {
+              "explain": "We need a value in this interval with size more than 2.",
+              "work": "\\(x=-3\\)"
+            },
+            {
+              "explain": "Check the first statement.",
+              "work": "\\(|2(-3)+1|=5\\le5\\)"
+            },
+            {
+              "explain": "Check the second.",
+              "work": "\\(|-3|=3>2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(x=3\\) does not satisfy the first statement; the others satisfy both."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "counter-example",
+              "note": "True premise, false conclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-3\\)",
+            "\\(x=-2\\)",
+            "\\(x=1\\)",
+            "\\(x=3\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11590,6 +11688,103 @@
             "origin": "teacher"
           },
           "answer": "Contrapositive: if \\(x=2k\\) then \\(x^2-6x+5=2(2k^2-6k+2)+1\\), which is odd.",
+          "manual": true
+        },
+        {
+          "id": "shore2023-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the following statement for all real numbers \\(x\\) and \\(y\\): if the sum \\(x+y\\) is rational, then \\(x\\) is rational and \\(y\\) is rational. Which of the following is the contrapositive of this statement for \\(x,y\\in\\mathbb{R}\\)?",
+          "hint": "Negate both parts and swap them; 'and' becomes 'or'.",
+          "steps": [
+            {
+              "explain": "Name the two parts.",
+              "work": "\\(P:\\ x+y\\ \\text{rational},\\quad Q:\\ x\\ \\text{and}\\ y\\ \\text{rational}\\)"
+            },
+            {
+              "explain": "The contrapositive reverses and negates.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negating 'and' gives 'or'.",
+              "work": "\\(\\neg Q:\\ x\\ \\text{irrational or}\\ y\\ \\text{irrational}\\)"
+            },
+            {
+              "explain": "Negate the first part.",
+              "work": "\\(\\neg P:\\ x+y\\ \\text{irrational}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not swap the parts or do not negate correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "If \\(x\\) is irrational or \\(y\\) is irrational then the sum \\(x+y\\) is irrational.",
+            "If the sum \\(x+y\\) is irrational then \\(x\\) is rational or \\(y\\) is rational.",
+            "If \\(x\\) is rational and \\(y\\) is rational then the sum \\(x+y\\) is irrational.",
+            "If \\(x\\) is rational or \\(y\\) is rational then the sum \\(x+y\\) is irrational."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use contradiction to prove the following: there do not exist positive integers \\(m\\) and \\(n\\) such that \\(m^2-n^2=1\\).",
+          "hint": "Factorise the difference of squares.",
+          "steps": [
+            {
+              "explain": "Assume such positive integers exist.",
+              "work": "\\(m^2-n^2=1\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((m-n)(m+n)=1\\)"
+            },
+            {
+              "explain": "Both factors are integers whose product is 1.",
+              "work": "\\(m+n=\\pm1\\)"
+            },
+            {
+              "explain": "But both numbers are positive integers.",
+              "work": "\\(m+n\\ge2\\)"
+            },
+            {
+              "explain": "This is a contradiction, so none exist.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "Suppose they exist. \\((m-n)(m+n)=1\\) with \\(m+n\\ge2\\), which is impossible.",
           "manual": true
         }
       ]
@@ -23843,6 +24038,56 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Given the recurrence relation \\(T_n=T_{n-1}+2^n\\) for \\(n\\ge2\\) and \\(T_1=3\\), prove by Mathematical Induction that \\(T_n=2^{n+1}-1\\) \\(\\forall n\\ge1\\).",
+          "hint": "Use the recurrence to build the next term.",
+          "steps": [
+            {
+              "explain": "Base case.",
+              "work": "\\(T_1=2^2-1=3\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\).",
+              "work": "\\(T_k=2^{k+1}-1\\)"
+            },
+            {
+              "explain": "Use the recurrence.",
+              "work": "\\(T_{k+1}=T_k+2^{k+1}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2^{k+1}-1+2^{k+1}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2^{k+2}-1\\)"
+            },
+            {
+              "explain": "So it is true for \\(k+1\\) and, by induction, for all \\(n\\ge1\\).",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Induction",
+              "note": "Use the recurrence."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "\\(T_1=3=2^2-1\\). If \\(T_k=2^{k+1}-1\\) then \\(T_{k+1}=T_k+2^{k+1}=2^{k+2}-1\\).",
+          "manual": true
         }
       ]
     },
@@ -26707,6 +26952,60 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q12e",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "By considering \\(f(x)=x-\\ln\\left(1+x+\\dfrac12x^2\\right)\\), show that \\(e^x<1+x+\\dfrac12x^2\\) for \\(x<0\\).",
+          "hint": "Show that f is increasing and find f(0).",
+          "steps": [
+            {
+              "explain": "The logarithm is always defined.",
+              "work": "\\(1+x+\\dfrac12x^2=\\dfrac12(x+1)^2+\\dfrac12>0\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(f'(x)=1-\\dfrac{1+x}{1+x+\\frac{x^2}{2}}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(f'(x)=\\dfrac{\\frac{x^2}{2}}{1+x+\\frac{x^2}{2}}\\)"
+            },
+            {
+              "explain": "This is positive for negative \\(x\\), so the function is increasing up to zero.",
+              "work": "\\(f'(x)>0,\\ x<0\\)"
+            },
+            {
+              "explain": "Value at zero.",
+              "work": "\\(f(0)=0\\)"
+            },
+            {
+              "explain": "So the function is negative before zero.",
+              "work": "\\(x<\\ln\\left(1+x+\\dfrac12x^2\\right)\\)"
+            },
+            {
+              "explain": "Take exponentials.",
+              "work": "\\(e^x<1+x+\\dfrac12x^2\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Monotonic function."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "\\(f'(x)=\\dfrac{\\frac{x^2}{2}}{1+x+\\frac{x^2}{2}}\\ge0\\) and \\(f(0)=0\\), so \\(f(x)<0\\) for \\(x<0\\).",
+          "manual": true
         }
       ]
     },

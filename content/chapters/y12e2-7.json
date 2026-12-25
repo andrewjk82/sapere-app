@@ -5218,6 +5218,116 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is moving along a straight line. At time \\(t\\), its velocity is \\(v\\) and its displacement from a fixed origin is \\(x\\). If \\(v^2=\\dfrac12(x-3)\\), which of the following best describes the particle's acceleration and velocity?",
+          "hint": "Differentiate half of v squared with respect to x.",
+          "steps": [
+            {
+              "explain": "Use this form of acceleration.",
+              "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac{v^2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Here",
+              "work": "\\(\\dfrac{v^2}{2}=\\dfrac14(x-3)\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(a=\\dfrac14\\)"
+            },
+            {
+              "explain": "A positive constant acceleration means the velocity keeps increasing.",
+              "work": "\\(\\dfrac{dv}{dt}>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The acceleration does not depend on \\(x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration",
+              "note": "a = d(v²/2)/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "increasing acceleration and constant velocity.",
+            "constant acceleration and decreasing velocity.",
+            "constant acceleration and increasing velocity.",
+            "increasing acceleration and increasing velocity."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "shore2023-ext2-q16b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) kg, moving in a straight line, has acceleration of \\(x\\tan^{-1}x\\ \\mathrm{m\\,s^{-2}}\\); where \\(x\\) is measured in metres and time \\(t\\) is in seconds. Given that \\(v=3\\) when \\(x=0\\), find the velocity of the particle at position \\(x\\).",
+          "hint": "Use v dv/dx and integrate by parts.",
+          "steps": [
+            {
+              "explain": "Acceleration in terms of distance.",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{v^2}{2}\\right)=x\\tan^{-1}x\\)"
+            },
+            {
+              "explain": "By parts, choosing a convenient antiderivative.",
+              "work": "\\(u=\\tan^{-1}x,\\quad v_1=\\dfrac{x^2+1}{2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{v^2}{2}=\\dfrac{(x^2+1)\\tan^{-1}x}{2}-\\dfrac x2+c\\)"
+            },
+            {
+              "explain": "Use the starting values.",
+              "work": "\\(c=\\dfrac92\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(v^2=(x^2+1)\\tan^{-1}x-x+9\\)"
+            },
+            {
+              "explain": "The acceleration is never negative, so the speed never drops and the velocity stays positive.",
+              "work": "\\(v=\\sqrt{(x^2+1)\\tan^{-1}x-x+9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have an error in the integration."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "velocity",
+              "note": "v²/2 and by parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=\\sqrt{(x^2+1)\\tan^{-1}x-x+9}\\)",
+            "\\(v=\\sqrt{x^2\\tan^{-1}x-x+9}\\)",
+            "\\(v=\\sqrt{(x^2+1)\\tan^{-1}x+x+9}\\)",
+            "\\(v=\\sqrt{\\dfrac{(x^2+1)\\tan^{-1}x-x+9}{2}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16003,6 +16113,155 @@
             "\\(\\dfrac{\\pi}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is travelling in a straight line. Its displacement, \\(x\\) cm, from \\(O\\) at a given time, \\(t\\) seconds after the start of the motion, is given by \\(x=2+\\cos^2t\\).",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q16ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the particle is undergoing simple harmonic motion.",
+              "hint": "Use the double angle formula first.",
+              "steps": [
+                {
+                  "explain": "Double angle.",
+                  "work": "\\(x=\\dfrac52+\\dfrac12\\cos2t\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dot x=-\\sin2t\\)"
+                },
+                {
+                  "explain": "Differentiate again.",
+                  "work": "\\(\\ddot x=-2\\cos2t\\)"
+                },
+                {
+                  "explain": "Write in terms of \\(x\\).",
+                  "work": "\\(\\ddot x=-4\\left(x-\\dfrac52\\right)\\)"
+                },
+                {
+                  "explain": "This is the form of simple harmonic motion.",
+                  "work": "\\(n=2,\\ \\text{centre}\\ \\dfrac52\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simple harmonic",
+                  "note": "Acceleration form."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=\\dfrac52+\\dfrac12\\cos2t\\), so \\(\\ddot x=-2\\cos2t=-4\\left(x-\\dfrac52\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the period of the motion.",
+              "hint": "Period is 2π over n.",
+              "steps": [
+                {
+                  "explain": "From part (i).",
+                  "work": "\\(n=2\\)"
+                },
+                {
+                  "explain": "Period.",
+                  "work": "\\(T=\\dfrac{2\\pi}{2}=\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(2\\pi\\) uses \\(n=1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "2π/n."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pi\\) seconds",
+                "\\(2\\pi\\) seconds",
+                "\\(\\dfrac{\\pi}{2}\\) seconds",
+                "\\(4\\) seconds"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2023-ext2-q16aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine the distance travelled by the particle in the first \\(\\pi\\) seconds.",
+              "hint": "One period covers four amplitudes.",
+              "steps": [
+                {
+                  "explain": "The amplitude.",
+                  "work": "\\(a=\\dfrac12\\)"
+                },
+                {
+                  "explain": "This time is one full period.",
+                  "work": "\\(4a=2\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0 is the change in position, not the distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "4 × amplitude."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\) cm",
+                "\\(1\\) cm",
+                "\\(0\\) cm",
+                "\\(4\\) cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24104,6 +24363,163 @@
           "meta": {
             "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
             "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2023-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) kilograms is dropped from rest in a medium where the resistance to motion has magnitude \\(0.1mv^2\\) Newtons when the velocity of the particle is \\(v\\ \\mathrm{m\\,s^{-1}}\\). After \\(t\\) seconds the particle has fallen \\(x\\) metres, and has velocity \\(v\\ \\mathrm{m\\,s^{-1}}\\) and acceleration \\(a\\ \\mathrm{m\\,s^{-2}}\\). The particle hits the ground \\(\\ln\\left(1+\\sqrt2\\right)\\) seconds after it is dropped. Take \\(g=10\\ \\mathrm{m\\,s^{-2}}\\).",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q16ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "By drawing a diagram showing the forces on the particle, deduce that \\(a=\\dfrac{1}{10}\\left(100-v^2\\right)\\).",
+              "hint": "Weight down, resistance up.",
+              "steps": [
+                {
+                  "explain": "Draw the two forces.",
+                  "work": "\\(mg\\ \\text{down},\\quad0.1mv^2\\ \\text{up}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 215\" width=\"100%\" height=\"auto\" style=\"max-width:230px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"120\" cy=\"110\" r=\"13\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"97.0\" x2=\"120.0\" y2=\"43.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,35.0 124.0,45.0 116.0,45.0\" fill=\"#dc2626\"/><line x1=\"120.0\" y1=\"123.0\" x2=\"120.0\" y2=\"192.0\" stroke=\"#059669\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,200.0 116.0,190.0 124.0,190.0\" fill=\"#059669\"/><text x=\"168.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1mv²</text><text x=\"145.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"45.0\" y1=\"80.0\" x2=\"45.0\" y2=\"142.8\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"45.0,150.0 41.4,141.0 48.6,141.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">motion</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Newton's second law downwards.",
+                  "work": "\\(m\\,a=10m-0.1m\\,v^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 215\" width=\"100%\" height=\"auto\" style=\"max-width:230px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"120\" cy=\"110\" r=\"13\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"97.0\" x2=\"120.0\" y2=\"43.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,35.0 124.0,45.0 116.0,45.0\" fill=\"#dc2626\"/><line x1=\"120.0\" y1=\"123.0\" x2=\"120.0\" y2=\"192.0\" stroke=\"#059669\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,200.0 116.0,190.0 124.0,190.0\" fill=\"#059669\"/><text x=\"168.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1mv²</text><text x=\"145.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"45.0\" y1=\"80.0\" x2=\"45.0\" y2=\"142.8\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"45.0,150.0 41.4,141.0 48.6,141.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">motion</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by the mass and factor.",
+                  "work": "\\(a=\\dfrac{1}{10}(100-v^2)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Net force."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "Weight \\(mg\\) down, resistance \\(0.1mv^2\\) up: \\(ma=10m-0.1mv^2\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q16cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the particle hits the ground with a speed \\(5\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\).",
+              "hint": "Integrate dt/dv using partial fractions.",
+              "steps": [
+                {
+                  "explain": "Write as a differential equation.",
+                  "work": "\\(\\dfrac{dt}{dv}=\\dfrac{10}{100-v^2}\\)"
+                },
+                {
+                  "explain": "Partial fractions.",
+                  "work": "\\(\\dfrac{10}{100-v^2}=\\dfrac12\\left(\\dfrac{1}{10+v}+\\dfrac{1}{10-v}\\right)\\)"
+                },
+                {
+                  "explain": "Integrate from rest.",
+                  "work": "\\(t=\\dfrac12\\ln\\dfrac{10+v}{10-v}\\)"
+                },
+                {
+                  "explain": "Put in the time of impact.",
+                  "work": "\\(\\dfrac{10+v}{10-v}=(1+\\sqrt2)^2=3+2\\sqrt2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(v=\\dfrac{10(2+2\\sqrt2)}{4+2\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(v=5\\sqrt2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Partial fractions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(t=\\dfrac12\\ln\\dfrac{10+v}{10-v}\\); at \\(t=\\ln(1+\\sqrt2)\\), \\(\\dfrac{10+v}{10-v}=3+2\\sqrt2\\), so \\(v=5\\sqrt2\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q16ciii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the position of the particle when it reaches half of its terminal velocity is given by \\(x=10\\ln\\left(\\dfrac{2\\sqrt3}{3}\\right)\\).",
+              "hint": "Use v dv/dx.",
+              "steps": [
+                {
+                  "explain": "Terminal velocity makes the acceleration zero.",
+                  "work": "\\(v_T=10\\)"
+                },
+                {
+                  "explain": "Use the distance form.",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{100-v^2}{10}\\)"
+                },
+                {
+                  "explain": "Integrate from rest.",
+                  "work": "\\(x=5\\ln\\dfrac{100}{100-v^2}\\)"
+                },
+                {
+                  "explain": "Put in half the terminal velocity.",
+                  "work": "\\(x=5\\ln\\dfrac43\\)"
+                },
+                {
+                  "explain": "Rewrite.",
+                  "work": "\\(x=10\\ln\\dfrac{2}{\\sqrt3}=10\\ln\\dfrac{2\\sqrt3}{3}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "half of its terminal",
+                  "note": "v = 5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "16ciii",
+                "origin": "teacher"
+              },
+              "answer": "Terminal velocity 10. \\(x=5\\ln\\dfrac{100}{100-v^2}\\); at \\(v=5\\), \\(x=5\\ln\\dfrac43=10\\ln\\dfrac{2\\sqrt3}{3}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
             "grade": "12",
             "number": "16c",
             "origin": "teacher"

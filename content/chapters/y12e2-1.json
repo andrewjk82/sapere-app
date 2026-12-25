@@ -5110,6 +5110,65 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "shore2023-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find all the complex numbers \\(z=a+ib\\), where \\(a,b\\) are real, such that \\(|z|^2-iz=16-2i\\).",
+          "hint": "Compare real and imaginary parts.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(a^2+b^2-i(a+ib)=16-2i\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(a^2+b^2+b-ai=16-2i\\)"
+            },
+            {
+              "explain": "Imaginary parts.",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Real parts.",
+              "work": "\\(4+b^2+b=16\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((b+4)(b-3)=0\\)"
+            },
+            {
+              "explain": "Answers.",
+              "work": "\\(2+3i,\\quad2-4i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have sign errors or miss a root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complex numbers",
+              "note": "Equate parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2+3i\\) and \\(2-4i\\)",
+            "\\(2+4i\\) and \\(2-3i\\)",
+            "\\(-2+3i\\) and \\(-2-4i\\)",
+            "\\(2+3i\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8242,6 +8301,181 @@
             "school": "Pymble Ladies College",
             "grade": "12",
             "number": "15d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2023-ext2-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In an Argand diagram, a regular hexagon \\(ABCDEF\\), with the vertices taken in anticlockwise order, has its centre at the origin \\(O\\) and vertex \\(A\\) at \\(z=2\\). If \\(z\\) is a complex number that lies on the hexagon:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "shore2023-ext2-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the set of values of \\(\\text{Im}(z)\\).",
+              "hint": "Find the height of the top and bottom sides.",
+              "steps": [
+                {
+                  "explain": "Vertex \\(B\\) is at sixty degrees.",
+                  "work": "\\(B=2\\,\\text{cis}\\,\\dfrac{\\pi}{3}=1+\\sqrt3\\,i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"210.0\" y1=\"60.7\" x2=\"130.0\" y2=\"60.7\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"199.3\" x2=\"210.0\" y2=\"199.3\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"197.0\" y=\"51.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"197.0\" y=\"216.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The top and bottom sides are horizontal.",
+                  "work": "\\(-\\sqrt3\\le\\text{Im}(z)\\le\\sqrt3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"210.0\" y1=\"60.7\" x2=\"130.0\" y2=\"60.7\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"199.3\" x2=\"210.0\" y2=\"199.3\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"197.0\" y=\"51.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"197.0\" y=\"216.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2 is the distance to a vertex, not the height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "set of values",
+                  "note": "Top and bottom sides."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\sqrt3\\le\\text{Im}(z)\\le\\sqrt3\\)",
+                "\\(-2\\le\\text{Im}(z)\\le2\\)",
+                "\\(0\\le\\text{Im}(z)\\le\\sqrt3\\)",
+                "\\(-1\\le\\text{Im}(z)\\le1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2023-ext2-q11eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the set of values of \\(|z|\\).",
+              "hint": "Nearest points are the midpoints of the sides.",
+              "steps": [
+                {
+                  "explain": "The farthest points are the vertices.",
+                  "work": "\\(|z|=2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"170.0\" y1=\"130.0\" x2=\"250.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"130.0\" x2=\"230.0\" y2=\"95.4\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"200.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The nearest points are the midpoints of the sides.",
+                  "work": "\\(2\\cos\\dfrac{\\pi}{6}=\\sqrt3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"170.0\" y1=\"130.0\" x2=\"250.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"130.0\" x2=\"230.0\" y2=\"95.4\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"123.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"200.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\sqrt3\\le|z|\\le2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(z\\) is on the hexagon, not inside it."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "set of values",
+                  "note": "Vertices and midpoints."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt3\\le|z|\\le2\\)",
+                "\\(0\\le|z|\\le2\\)",
+                "\\(1\\le|z|\\le2\\)",
+                "\\(|z|=2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2023-ext2-q11eiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If the hexagon is rotated in a clockwise direction about the origin through an angle of \\(45^\\circ\\), find the complex number which is represented by the new position of vertex \\(C\\). Write your answer in modulus-argument form.",
+              "hint": "Clockwise means subtract the angle.",
+              "steps": [
+                {
+                  "explain": "Vertex \\(C\\).",
+                  "work": "\\(C=2\\,\\text{cis}\\,\\dfrac{2\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"170.0\" y1=\"130.0\" x2=\"130.0\" y2=\"60.7\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"130.0\" x2=\"190.7\" y2=\"52.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"190.7\" cy=\"52.7\" r=\"4\" fill=\"#1e293b\"/><text x=\"204.7\" y=\"43.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Rotate clockwise.",
+                  "work": "\\(\\dfrac{2\\pi}{3}-\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{12}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 265\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"130.0\" x2=\"288.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"295.0,130.0 287.0,133.2 287.0,126.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 173.2,20.0 166.8,20.0\" fill=\"#1e293b\"/><polyline points=\"250.0,130.0 210.0,60.7 130.0,60.7 90.0,130.0 130.0,199.3 210.0,199.3 250.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"221.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"118.0\" y=\"53.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"118.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"221.0\" y=\"215.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"158.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"170.0\" y1=\"130.0\" x2=\"130.0\" y2=\"60.7\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"130.0\" x2=\"190.7\" y2=\"52.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"190.7\" cy=\"52.7\" r=\"4\" fill=\"#1e293b\"/><text x=\"204.7\" y=\"43.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Answer.",
+                  "work": "\\(2\\,\\text{cis}\\,\\dfrac{5\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The second option adds the angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "clockwise",
+                  "note": "Subtract π/4."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "11eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\,\\text{cis}\\,\\dfrac{5\\pi}{12}\\)",
+                "\\(2\\,\\text{cis}\\,\\dfrac{11\\pi}{12}\\)",
+                "\\(2\\,\\text{cis}\\,\\dfrac{\\pi}{12}\\)",
+                "\\(2\\,\\text{cis}\\,\\dfrac{7\\pi}{12}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11e",
             "origin": "teacher"
           }
         }
@@ -17181,6 +17415,257 @@
             "school": "Saint Ignatius College Riverview",
             "grade": "12",
             "number": "11e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "shore2023-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the real part of \\(z\\) if \\(z=\\dfrac{1+e^{i\\theta}}{e^{i\\frac{\\theta}{2}}}\\).",
+          "hint": "Divide each term by the denominator.",
+          "steps": [
+            {
+              "explain": "Divide term by term.",
+              "work": "\\(z=e^{-i\\frac{\\theta}{2}}+e^{i\\frac{\\theta}{2}}\\)"
+            },
+            {
+              "explain": "Write in trigonometric form.",
+              "work": "\\(\\cos\\dfrac{\\theta}{2}-i\\sin\\dfrac{\\theta}{2}+\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "The imaginary parts cancel.",
+              "work": "\\(z=2\\cos\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "real part",
+              "note": "Split the fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\cos\\dfrac{\\theta}{2}\\)",
+            "\\(\\cos\\dfrac{\\theta}{2}\\)",
+            "\\(2\\cos\\theta\\)",
+            "\\(1+\\cos\\dfrac{\\theta}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q11c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Write the complex number \\(-1+i\\tan(3)\\) in the form \\(ae^{i\\theta}\\) where \\(a,\\theta\\in\\mathbb{R}\\).",
+          "hint": "Take out 1/cos 3, and watch its sign (3 radians is in the second quadrant).",
+          "steps": [
+            {
+              "explain": "Write the tangent as a ratio.",
+              "work": "\\(-1+i\\dfrac{\\sin3}{\\cos3}\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(-\\dfrac{1}{\\cos3}(\\cos3-i\\sin3)\\)"
+            },
+            {
+              "explain": "The bracket is an exponential.",
+              "work": "\\(\\cos3-i\\sin3=e^{-3i}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\((-\\sec3)\\,e^{-3i}\\)"
+            },
+            {
+              "explain": "Since \\(\\cos3<0\\), this modulus is positive.",
+              "work": "\\(-\\sec3>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other forms change the sign or the direction of rotation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "form",
+              "note": "Take out −sec 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-\\sec3)\\,e^{-3i}\\)",
+            "\\((\\sec3)\\,e^{-3i}\\)",
+            "\\((-\\sec3)\\,e^{3i}\\)",
+            "\\((\\sec3)\\,e^{3i}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the complex number \\(z=e^{i\\theta}\\).",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\cos i=\\dfrac{e^1+e^{-1}}{2}\\).",
+              "hint": "Write cos θ with exponentials.",
+              "steps": [
+                {
+                  "explain": "Add the two exponentials.",
+                  "work": "\\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos\\theta=\\dfrac{e^{i\\theta}+e^{-i\\theta}}{2}\\)"
+                },
+                {
+                  "explain": "Put in \\(\\theta=i\\).",
+                  "work": "\\(\\cos i=\\dfrac{e^{-1}+e^{1}}{2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Exponential form."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(\\theta=i\\) into \\(\\cos\\theta=\\dfrac{e^{i\\theta}+e^{-i\\theta}}{2}\\).",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find a similar expression for \\(\\sin i\\).",
+              "hint": "Subtract the exponentials and divide by 2i.",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\sin\\theta=\\dfrac{e^{i\\theta}-e^{-i\\theta}}{2i}\\)"
+                },
+                {
+                  "explain": "Put in \\(\\theta=i\\).",
+                  "work": "\\(\\sin i=\\dfrac{e^{-1}-e^{1}}{2i}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The second option has the order reversed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "similar expression",
+                  "note": "Divide by 2i."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{e^{-1}-e^1}{2i}\\)",
+                "\\(\\dfrac{e^1-e^{-1}}{2i}\\)",
+                "\\(\\dfrac{e^1-e^{-1}}{2}\\)",
+                "\\(\\dfrac{e^{-1}-e^1}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "shore2023-ext2-q13ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve \\(e^w=\\cos i-i\\sin i\\), where \\(w\\in\\mathbb{C}\\).",
+              "hint": "Simplify the right side first.",
+              "steps": [
+                {
+                  "explain": "Use the two results.",
+                  "work": "\\(\\dfrac{e+e^{-1}}{2}-i\\cdot\\dfrac{e^{-1}-e}{2i}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(=e\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(e^w=e^1\\)"
+                },
+                {
+                  "explain": "The exponential repeats every full turn.",
+                  "work": "\\(w=1+2n\\pi i,\\ n\\in\\mathbb{Z}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others change the sign or the period."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Right side is e."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(w=1+2n\\pi i\\), \\(n\\in\\mathbb{Z}\\)",
+                "\\(w=-1+2n\\pi i\\), \\(n\\in\\mathbb{Z}\\)",
+                "\\(w=1+n\\pi i\\), \\(n\\in\\mathbb{Z}\\)",
+                "\\(w=i+2n\\pi\\), \\(n\\in\\mathbb{Z}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "13c",
             "origin": "teacher"
           }
         }
@@ -29415,6 +29900,169 @@
             "The perpendicular bisector of the segment from \\((1,0)\\) to \\((0,2)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "shore2023-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the complex plane, a circle \\(\\mathbb{C}\\) has diameter \\(AB\\), where the points \\(A\\) and \\(B\\) represent the complex numbers \\(1-5i\\) and \\(3-i\\) respectively. What is the equation of \\(\\mathbb{C}\\)?",
+          "hint": "Centre is the midpoint; radius is half the diameter.",
+          "steps": [
+            {
+              "explain": "Midpoint.",
+              "work": "\\(\\dfrac{(1-5i)+(3-i)}{2}=2-3i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 330\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"40.0\" x2=\"293.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,40.0 292.0,43.2 292.0,36.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"301.0\" x2=\"60.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,12.0 63.2,20.0 56.8,20.0\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"175\" r=\"100.62305898749054\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"105.0\" y1=\"265.0\" x2=\"195.0\" y2=\"85.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"105.0\" cy=\"265.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"195.0\" cy=\"85.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"175.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"101.0\" y=\"283.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A (1 − 5i)</text><text x=\"229.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (3 − i)</text><text x=\"184.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 − 3i</text><text x=\"312.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"60.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text></svg>"
+              }
+            },
+            {
+              "explain": "Length of the diameter.",
+              "work": "\\(|(3-i)-(1-5i)|=|2+4i|=2\\sqrt5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 330\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"40.0\" x2=\"293.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,40.0 292.0,43.2 292.0,36.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"301.0\" x2=\"60.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,12.0 63.2,20.0 56.8,20.0\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"175\" r=\"100.62305898749054\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"105.0\" y1=\"265.0\" x2=\"195.0\" y2=\"85.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"105.0\" cy=\"265.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"195.0\" cy=\"85.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"175.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"101.0\" y=\"283.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A (1 − 5i)</text><text x=\"229.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (3 − i)</text><text x=\"184.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 − 3i</text><text x=\"312.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"60.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text></svg>"
+              }
+            },
+            {
+              "explain": "Radius.",
+              "work": "\\(\\sqrt5\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\(|z-(2-3i)|=\\sqrt5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first option uses the diameter; the last two have the wrong centre."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "diameter",
+              "note": "Midpoint and half the length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(|z-2+3i|=2\\sqrt5\\)",
+            "\\(|z-2+3i|=\\sqrt5\\)",
+            "\\(|z+2-3i|=2\\sqrt5\\)",
+            "\\(|z+2-3i|=\\sqrt5\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "shore2023-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In an Argand diagram, the point \\(P\\) representing the complex number \\(z\\) is described by \\(|z-(1+i)|=1\\).",
+          "parts": [
+            {
+              "id": "shore2023-ext2-q11bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Sketch the Cartesian equation representing \\(z\\).",
+              "hint": "The equation is a distance from a fixed point.",
+              "steps": [
+                {
+                  "explain": "Let \\(z\\) have real and imaginary parts.",
+                  "work": "\\(z=x+iy\\)"
+                },
+                {
+                  "explain": "The modulus gives",
+                  "work": "\\((x-1)^2+(y-1)^2=1\\)"
+                },
+                {
+                  "explain": "This is a circle that touches both axes.",
+                  "work": "\\(\\text{centre }(1,1),\\ r=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"60.0\" y2=\"31.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.0 63.2,33.0 56.8,33.0\" fill=\"#1e293b\"/><text x=\"293.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"48.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"140.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"140\" cy=\"150\" r=\"80\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"140.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Circle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "answer": "Circle \\((x-1)^2+(y-1)^2=1\\): centre \\((1,1)\\), radius 1, touching both axes.",
+              "manual": true
+            },
+            {
+              "id": "shore2023-ext2-q11bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Shade the region where \\(|z-(1+i)|\\le1\\) and \\(0<\\text{Arg}(z-i)<\\dfrac{\\pi}{4}\\).",
+              "hint": "The argument is measured from the point i.",
+              "steps": [
+                {
+                  "explain": "The disc is the circle of part (i) and its inside.",
+                  "work": "\\((x-1)^2+(y-1)^2\\le1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"60.0\" y2=\"31.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.0 63.2,33.0 56.8,33.0\" fill=\"#1e293b\"/><text x=\"293.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"48.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"140.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"140\" cy=\"150\" r=\"80\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"140.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"170.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 1)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The argument is measured from \\((0,1)\\).",
+                  "work": "\\(\\text{rays: }y=1\\ \\text{and}\\ y=x+1,\\ x>0\\)"
+                },
+                {
+                  "explain": "The upper ray meets the circle again here.",
+                  "work": "\\((x-1)^2+x^2=1\\Rightarrow x=1\\)"
+                },
+                {
+                  "explain": "Shade between the rays, inside the circle. Rays are dashed because the inequalities are strict.",
+                  "work": "\\(R\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 60 150 L 220 150 A 80 80 0 0 0 140 70 Z\" fill=\"#dbeafe\"/><line x1=\"30.0\" y1=\"230.0\" x2=\"273.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"280.0,230.0 272.0,233.2 272.0,226.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"60.0\" y2=\"31.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,25.0 63.2,33.0 56.8,33.0\" fill=\"#1e293b\"/><text x=\"293.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"48.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"140.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"46.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"140\" cy=\"150\" r=\"80\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"140.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polyline points=\"220.0,150.0 219.9,145.8 219.6,141.6 219.0,137.5 218.3,133.4 217.3,129.3 216.1,125.3 214.7,121.3 213.1,117.5 211.3,113.7 209.3,110.0 207.1,106.4 204.7,103.0 202.2,99.7 199.5,96.5 196.6,93.4 193.5,90.5 190.3,87.8 187.0,85.3 183.6,82.9 180.0,80.7 176.3,78.7 172.5,76.9 168.7,75.3 164.7,73.9 160.7,72.7 156.6,71.7 152.5,71.0 148.4,70.4 144.2,70.1 140.0,70.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"150\" r=\"4\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"150\" r=\"4\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"70\" r=\"4\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"156.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"254.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 1)</text><text x=\"134.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 2)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Shade",
+                  "note": "Two rays from i."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+                "school": "Shore School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "answer": "Inside or on the circle, above \\(y=1\\) and below \\(y=x+1\\). The arc is included; the two straight edges and the points \\((0,1)\\), \\((2,1)\\), \\((1,2)\\) are excluded.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Shore 2023 Trial Examination Mathematics Extension 2",
+            "school": "Shore School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },
