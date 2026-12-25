@@ -4514,6 +4514,112 @@
             "\\(\\dfrac{4}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2023-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "gosford2023-adv-q14a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the points \\(A(17,1)\\), \\(B(2,-5)\\) and \\(C(-4,10)\\) are the vertices of a right angled triangle.",
+              "hint": "Compare the gradients of two sides.",
+              "steps": [
+                {
+                  "explain": "Find the gradient of AB.",
+                  "work": "\\(m_{AB}=\\dfrac{1-(-5)}{17-2}=\\dfrac25\\)"
+                },
+                {
+                  "explain": "Find the gradient of BC.",
+                  "work": "\\(m_{BC}=\\dfrac{10-(-5)}{-4-2}=-\\dfrac52\\)"
+                },
+                {
+                  "explain": "Multiply the gradients.",
+                  "work": "\\(\\dfrac25\\times\\left(-\\dfrac52\\right)=-1\\)"
+                },
+                {
+                  "explain": "Perpendicular sides meet at B.",
+                  "work": "The triangle is right angled at B."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product of gradients is −1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "answer": "\\(m_{AB}=\\dfrac25\\), \\(m_{BC}=-\\dfrac52\\), \\(m_{AB}\\times m_{BC}=-1\\), so there is a right angle at \\(B\\).",
+              "manual": true
+            },
+            {
+              "id": "gosford2023-adv-q14b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, find the area of the triangle.",
+              "hint": "The legs are \\(AB\\) and \\(BC\\).",
+              "steps": [
+                {
+                  "explain": "Find the length of AB.",
+                  "work": "\\(AB=\\sqrt{15^2+6^2}=\\sqrt{261}\\)"
+                },
+                {
+                  "explain": "Find the length of BC.",
+                  "work": "\\(BC=\\sqrt{6^2+15^2}=\\sqrt{261}\\)"
+                },
+                {
+                  "explain": "Half the product of the legs.",
+                  "work": "\\(A=\\dfrac12\\times\\sqrt{261}\\times\\sqrt{261}=130.5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "261 forgets the half. The others use wrong lengths."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the right angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "130.5 units²",
+                "261 units²",
+                "65.25 units²",
+                "145.5 units²"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },

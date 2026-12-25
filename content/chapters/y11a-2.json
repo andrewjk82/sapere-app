@@ -6085,6 +6085,57 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2023-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Express \\((3\\sqrt2+4\\sqrt3)^2\\) in the form \\(a+m\\sqrt6\\) and find the values of \\(a\\) and \\(m\\).",
+          "hint": "Expand with \\((p+q)^2=p^2+2pq+q^2\\).",
+          "steps": [
+            {
+              "explain": "Square the first term.",
+              "work": "\\((3\\sqrt2)^2=18\\)"
+            },
+            {
+              "explain": "Square the second term.",
+              "work": "\\((4\\sqrt3)^2=48\\)"
+            },
+            {
+              "explain": "Twice the product.",
+              "work": "\\(2\\times3\\sqrt2\\times4\\sqrt3=24\\sqrt6\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(66+24\\sqrt6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss the factor 2 or square the surds wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express",
+              "note": "Middle term has 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=66,\\ m=24\\)",
+            "\\(a=66,\\ m=12\\)",
+            "\\(a=30,\\ m=24\\)",
+            "\\(a=18,\\ m=48\\)"
+          ],
+          "answer": 0
         }
       ]
     },

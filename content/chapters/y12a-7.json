@@ -8259,6 +8259,160 @@
             "\\(t=\\sqrt3\\) s, \\(v=\\dfrac{2\\sqrt3}{9}\\) m/s"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2023-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is moving in the \\(x\\)-axis. At time \\(t\\) its position is given by \\(x=t+1+\\dfrac{1}{1+t}\\) where \\(t\\) is measured in seconds.",
+          "parts": [
+            {
+              "id": "gosford2023-adv-q17a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the initial position of the particle?",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Initial means \\(t = 0\\).",
+                  "work": "\\(x=0+1+\\dfrac{1}{1+0}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x=2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others drop a term or add an extra one."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=2\\)",
+                "\\(x=1\\)",
+                "\\(x=0\\)",
+                "\\(x=3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2023-adv-q17b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the velocity of the particle at 2 seconds?",
+              "hint": "Differentiate first.",
+              "steps": [
+                {
+                  "explain": "Differentiate the position.",
+                  "work": "\\(v=1-\\dfrac{1}{(1+t)^2}\\)"
+                },
+                {
+                  "explain": "Substitute \\(t = 2\\).",
+                  "work": "\\(v=1-\\dfrac19\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(v=\\dfrac89\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{10}{9}\\) has the wrong sign. \\(\\dfrac{10}{3}\\) is the position. \\(\\dfrac{2}{3}\\) forgets to square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "velocity",
+                  "note": "\\(v = dx/dt\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac89\\) units/s",
+                "\\(\\dfrac{10}{9}\\) units/s",
+                "\\(\\dfrac{10}{3}\\) units/s",
+                "\\(\\dfrac23\\) units/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2023-adv-q17c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "An equation for the acceleration in terms of \\(t\\).",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Write the velocity with a negative index.",
+                  "work": "\\(v=1-(1+t)^{-2}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=2(1+t)^{-3}\\)"
+                },
+                {
+                  "explain": "Write as a fraction.",
+                  "work": "\\(a=\\dfrac{2}{(1+t)^3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong sign, coefficient or power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a = dv/dt\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "17c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=\\dfrac{2}{(1+t)^3}\\)",
+                "\\(a=-\\dfrac{2}{(1+t)^3}\\)",
+                "\\(a=\\dfrac{1}{(1+t)^3}\\)",
+                "\\(a=\\dfrac{2}{(1+t)^2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -8133,6 +8133,53 @@
             "\\(6x\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "gosford2023-adv-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\log_e4=m\\) and \\(\\log_e5=p\\), write an expression for \\(\\log_e10\\) in terms of \\(m\\) and \\(p\\).",
+          "hint": "Write \\(10=5\\times2\\).",
+          "steps": [
+            {
+              "explain": "Express \\(\\ln 2\\) using m.",
+              "work": "\\(m=\\ln4=2\\ln2\\Rightarrow\\ln2=\\dfrac m2\\)"
+            },
+            {
+              "explain": "Split \\(\\ln 10\\).",
+              "work": "\\(\\ln10=\\ln5+\\ln2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(p+\\dfrac m2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B gives \\(\\ln 20\\). C multiplies logs. D gives \\(\\ln 80\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "terms of",
+              "note": "Break into known logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p+\\dfrac m2\\)",
+            "\\(p+m\\)",
+            "\\(\\dfrac{mp}{2}\\)",
+            "\\(p+2m\\)"
+          ],
+          "answer": 0
         }
       ]
     },

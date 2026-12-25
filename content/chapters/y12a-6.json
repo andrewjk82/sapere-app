@@ -20528,6 +20528,168 @@
             "4"
           ],
           "answer": 1
+        },
+        {
+          "id": "gosford2023-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Differentiate with respect to \\(x\\):",
+          "parts": [
+            {
+              "id": "gosford2023-adv-q13a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(\\ln(x^2+3x+5)\\)",
+              "hint": "Derivative of \\(\\ln u\\) is \\(\\dfrac{u'}{u}\\).",
+              "steps": [
+                {
+                  "explain": "Name the inside function.",
+                  "work": "\\(u=x^2+3x+5,\\quad u'=2x+3\\)"
+                },
+                {
+                  "explain": "Apply the log rule.",
+                  "work": "\\(\\dfrac{u'}{u}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{2x+3}{x^2+3x+5}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets \\(u'\\). C is upside down. D is not a log derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "ln",
+                  "note": "\\(u'\\) over u."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2x+3}{x^2+3x+5}\\)",
+                "\\(\\dfrac{1}{x^2+3x+5}\\)",
+                "\\(\\dfrac{x^2+3x+5}{2x+3}\\)",
+                "\\((2x+3)\\ln x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2023-adv-q13b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "\\((x+\\sin2x)^3\\)",
+              "hint": "Chain rule, twice.",
+              "steps": [
+                {
+                  "explain": "Differentiate the outer power.",
+                  "work": "\\(3(x+\\sin2x)^2\\)"
+                },
+                {
+                  "explain": "Differentiate the inside.",
+                  "work": "\\(1+2\\cos2x\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(3(1+2\\cos2x)(x+\\sin2x)^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss the inner derivative or its factor 2 or sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sin",
+                  "note": "Inner derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3(1+2\\cos2x)(x+\\sin2x)^2\\)",
+                "\\(3(x+\\sin2x)^2\\)",
+                "\\(3(1+\\cos2x)(x+\\sin2x)^2\\)",
+                "\\(3(1-2\\cos2x)(x+\\sin2x)^2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2023-adv-q13c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "\\(\\dfrac{1-10x}{(2x-1)^5}\\)",
+              "hint": "Quotient rule, then take out a common factor.",
+              "steps": [
+                {
+                  "explain": "Differentiate top and bottom.",
+                  "work": "\\(u'=-10,\\quad v'=10(2x-1)^4\\)"
+                },
+                {
+                  "explain": "Apply the quotient rule.",
+                  "work": "\\(\\dfrac{-10(2x-1)^5-(1-10x)\\times10(2x-1)^4}{(2x-1)^{10}}\\)"
+                },
+                {
+                  "explain": "Cancel \\((2x - 1)^{4}\\).",
+                  "work": "\\(\\dfrac{-20x+10-10+100x}{(2x-1)^6}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{80x}{(2x-1)^6}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B differentiates top and bottom separately. C has a sign slip. D does not cancel."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "2x-1",
+                  "note": "Cancel before expanding."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+                "school": "Gosford",
+                "grade": "12",
+                "number": "13c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{80x}{(2x-1)^6}\\)",
+                "\\(\\dfrac{-10}{5(2x-1)^4}\\)",
+                "\\(\\dfrac{-120x+20}{(2x-1)^6}\\)",
+                "\\(\\dfrac{80x}{(2x-1)^{10}}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25289,6 +25451,61 @@
             "\\(y=x\\)",
             "\\(y=-x\\)",
             "\\(y=x-\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2023-adv-q19",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the equation of the normal to the graph \\(y=1+\\sin^4x\\) at \\(x=\\dfrac{\\pi}{3}\\).",
+          "hint": "The normal gradient is the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Find the point on the curve.",
+              "work": "\\(y=1+\\left(\\dfrac{\\sqrt3}{2}\\right)^4=\\dfrac{25}{16}\\)"
+            },
+            {
+              "explain": "Differentiate with the chain rule.",
+              "work": "\\(y'=4\\sin^3x\\cos x\\)"
+            },
+            {
+              "explain": "Gradient of the tangent at \\(\\dfrac{\\pi }{3}\\).",
+              "work": "\\(m=4\\times\\dfrac{3\\sqrt3}{8}\\times\\dfrac12=\\dfrac{3\\sqrt3}{4}\\)"
+            },
+            {
+              "explain": "Gradient of the normal.",
+              "work": "\\(-\\dfrac{4}{3\\sqrt3}\\)"
+            },
+            {
+              "explain": "Use point-gradient form.",
+              "work": "\\(y-\\dfrac{25}{16}=-\\dfrac{4}{3\\sqrt3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the tangent. C forgets the negative. D forgets the 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y-\\dfrac{25}{16}=-\\dfrac{4}{3\\sqrt3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y-\\dfrac{25}{16}=\\dfrac{3\\sqrt3}{4}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y-\\dfrac{25}{16}=\\dfrac{4}{3\\sqrt3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(y-\\dfrac{9}{16}=-\\dfrac{4}{3\\sqrt3}\\left(x-\\dfrac{\\pi}{3}\\right)\\)"
           ],
           "answer": 0
         }

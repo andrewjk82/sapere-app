@@ -9579,6 +9579,57 @@
             "\\(-f(x)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "gosford2023-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f(x)=x^2\\) and \\(g(x)=-1-(x+3)^2\\) what transformations map the graph of \\(f(x)\\) to \\(g(x)\\)?",
+          "hint": "Rewrite \\(g(x)\\) as a negative of a bracket.",
+          "steps": [
+            {
+              "explain": "Take out the negative sign.",
+              "work": "\\(g(x)=-\\left((x+3)^2+1\\right)\\)"
+            },
+            {
+              "explain": "x + 3 moves the graph 3 units left.",
+              "work": "\\((x+3)^2\\)"
+            },
+            {
+              "explain": "The + 1 inside the bracket moves it 1 unit up.",
+              "work": "\\((x+3)^2+1\\)"
+            },
+            {
+              "explain": "The negative sign in front reflects it in the x-axis.",
+              "work": "\\(-\\left((x+3)^2+1\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D move right. C reflects in the wrong axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "transformations",
+              "note": "Apply in order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "Horizontally translated 3 units to the left, vertically translated 1 unit up and reflected across the x-axis",
+            "Horizontally translated 3 units to the right, vertically translated 1 unit up and reflected across the x-axis",
+            "Horizontally translated 3 units to the left, vertically translated 1 unit up and reflected across the y-axis",
+            "Horizontally translated 3 units to the right, vertically translated 1 unit down and reflected across the x-axis"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22904,6 +22955,53 @@
             "\\(x\\le-\\dfrac{16}{3}\\) or \\(x\\ge2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2023-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What are the solutions to \\(|x-2|=16\\)?",
+          "hint": "The inside can be \\(16\\) or \\(-16\\).",
+          "steps": [
+            {
+              "explain": "Split the absolute value into two equations.",
+              "work": "\\(x-2=16\\quad\\text{or}\\quad x-2=-16\\)"
+            },
+            {
+              "explain": "Solve the first.",
+              "work": "\\(x=18\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(x=-14\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget to add 2 to one or both cases."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solutions",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford 2023 Trial HSC Mathematics Advanced",
+            "school": "Gosford",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=14,\\ 18\\)",
+            "\\(x=-14,\\ 18\\)",
+            "\\(x=-14,\\ 14\\)",
+            "\\(x=-18,\\ 18\\)"
+          ],
+          "answer": 1
         }
       ]
     },
