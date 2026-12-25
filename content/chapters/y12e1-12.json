@@ -6311,11 +6311,11 @@
               "work": "\\(4-9x^2=2^2-(3x)^2\\)"
             },
             {
-              "explain": "The reference sheet gives the integral of f′(x) over the root of \\(a^2 -\\) f(x)². Here \\(a = 2\\) and \\(f(x) = 3x\\).",
+              "explain": "The reference sheet gives the integral of \\(f'(x)\\) over the root of \\(a^2 -\\) \\(f(x)^{2}\\). Here \\(a = 2\\) and \\(f(x) = 3x\\).",
               "work": "\\(\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
             },
             {
-              "explain": "f′(x) \\(= 3\\) is missing from the numerator, so put in a 3 and balance it with one third.",
+              "explain": "\\(f'(x)\\) \\(= 3\\) is missing from the numerator, so put in a 3 and balance it with one third.",
               "work": "\\(\\dfrac{1}{3}\\int_0^k\\dfrac{3}{\\sqrt{4-9x^2}}\\,dx\\)"
             },
             {
@@ -6389,7 +6389,7 @@
               "type": "review",
               "difficulty": "easy",
               "stem": "Prove that \\(\\text{cosec}^{-1}x=\\sin^{-1}\\dfrac{1}{x}\\)",
-              "hint": "Name the angle and use cosec \\(=\\) 1/sin.",
+              "hint": "Name the angle and use cosec \\(=\\) \\(\\dfrac{1}{\\sin}\\).",
               "steps": [
                 {
                   "explain": "We must show two inverse functions give the same angle. Start by naming the angle from one side.",
@@ -6454,7 +6454,7 @@
                   "work": "\\(u=x^{-1}\\Rightarrow u'=-x^{-2}\\)"
                 },
                 {
-                  "explain": "Let \\(u =\\) 1/x. Its derivative is needed for the chain rule.",
+                  "explain": "Let \\(u =\\) \\(\\dfrac{1}{x}\\). Its derivative is needed for the chain rule.",
                   "work": "\\(u'=-\\dfrac{1}{x^2}\\)"
                 },
                 {
@@ -6575,7 +6575,7 @@
                   "work": "\\(y=x\\times\\cos^{-1}x\\)"
                 },
                 {
-                  "explain": "The function is a product, so use (uv)′ \\(=\\) u′v \\(+\\) uv′.",
+                  "explain": "The function is a product, so use \\((uv)'\\) \\(=\\) \\(u'v\\) \\(+\\) uv′.",
                   "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
                 },
                 {
@@ -6724,11 +6724,11 @@
               "work": "\\(x^2+6x+9+4\\)"
             },
             {
-              "explain": "This has the form f′(x) over a² + f(x)², with a = 2 and f(x) = x + 3.",
+              "explain": "This has the form \\(f'(x)\\) over \\(a^{2} + f(x)^{2}\\), with \\(a = 2\\) and \\(f(x) = x + 3\\).",
               "work": "\\(\\int\\dfrac{f'(x)}{a^2+[f(x)]^2}\\,dx=\\dfrac{1}{a}\\tan^{-1}\\dfrac{f(x)}{a}\\)"
             },
             {
-              "explain": "f′(x) = 1, which is already the numerator.",
+              "explain": "\\(f'(x) = 1\\), which is already the numerator.",
               "work": "\\(\\int\\dfrac{1}{2^2+(x+3)^2}\\,dx\\)"
             },
             {
@@ -6737,7 +6737,7 @@
             },
             {
               "explain": "Differentiate the answer mentally to check: the chain rule gives back the integrand.",
-              "work": "\\(\\dfrac12\\times\\dfrac{\\frac12}{1+\\left(\\frac{x+3}{2}\\right)^2}=\\dfrac{1}{4+(x+3)^2}\\)"
+              "work": "\\(\\dfrac12\\times\\left(\\dfrac{1}{2}\\div\\left(1+\\left(\\dfrac{x+3}{2}\\right)^2\\right)\\right)=\\dfrac{1}{4+(x+3)^2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -18625,7 +18625,7 @@
               "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\)"
             },
             {
-              "explain": "cos x is the derivative of sin x, so use a substitution.",
+              "explain": "\\(\\cos x\\) is the derivative of \\(\\sin x\\), so use a substitution.",
               "work": "\\(u=\\sin x\\)\n\\(du=\\cos x\\,dx\\)"
             },
             {

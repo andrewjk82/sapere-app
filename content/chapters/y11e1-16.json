@@ -7463,7 +7463,7 @@
                   "work": "\\(a=16,\\quad c=2-\\sqrt2\\)"
                 },
                 {
-                  "explain": "The product of the roots of am² \\(+\\) bm \\(+ c = 0\\) is c/a.",
+                  "explain": "The product of the roots of \\(am^{2}\\) \\(+\\) bm \\(+ c = 0\\) is \\(\\dfrac{c}{a}\\).",
                   "work": "\\(\\cos^2\\dfrac{\\pi}{16}\\cos^2\\dfrac{7\\pi}{16}=\\dfrac{2-\\sqrt2}{16}\\)"
                 },
                 {
@@ -7511,14 +7511,14 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(\\sin2\\theta=-\\dfrac{24}{25}\\).",
-              "hint": "Find sin θ first, with the correct sign.",
+              "hint": "Find \\(\\sin \\theta\\) first, with the correct sign.",
               "steps": [
                 {
                   "explain": "The quadrant given decides the sign of \\(\\sin\\theta\\).",
                   "work": "\\(\\dfrac{3\\pi}{2}\\le\\theta\\le2\\pi\\)"
                 },
                 {
-                  "explain": "θ is in the fourth quadrant, where cosine is positive and sine is negative.",
+                  "explain": "\\(\\theta\\) is in the fourth quadrant, where cosine is positive and sine is negative.",
                   "work": "\\(\\sin\\theta<0\\)"
                 },
                 {
@@ -7568,7 +7568,7 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "By considering \\(3\\theta=\\theta+2\\theta\\), show that \\(\\cos3\\theta=-\\dfrac{117}{125}\\).",
-              "hint": "Use the compound angle formula for cos(θ + 2θ).",
+              "hint": "Use the compound angle formula for \\(\\cos (\\theta + 2\\theta )\\).",
               "steps": [
                 {
                   "explain": "Split the angle \\(3\\theta\\) so that known ratios can be used.",
@@ -7579,7 +7579,7 @@
                   "work": "\\(\\cos3\\theta=\\cos\\theta\\cos2\\theta-\\sin\\theta\\sin2\\theta\\)"
                 },
                 {
-                  "explain": "Find cos 2θ from the two ratios.",
+                  "explain": "Find \\(\\cos 2\\theta\\) from the two ratios.",
                   "work": "\\(\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=\\dfrac{9}{25}-\\dfrac{16}{25}=-\\dfrac{7}{25}\\)"
                 },
                 {
@@ -7587,7 +7587,7 @@
                   "work": "\\(\\left(-\\dfrac45\\right)^2=\\dfrac{16}{25}\\)"
                 },
                 {
-                  "explain": "Substitute all four values. sin 2θ comes from part (i).",
+                  "explain": "Substitute all four values. \\(\\sin 2\\theta\\) comes from part (i).",
                   "work": "\\(\\cos3\\theta=\\dfrac{3}{5}\\left(-\\dfrac{7}{25}\\right)-\\left(-\\dfrac{4}{5}\\right)\\left(-\\dfrac{24}{25}\\right)\\)"
                 },
                 {
@@ -17634,7 +17634,7 @@
               "work": "\\(R\\sin(x+\\alpha)=R\\cos\\alpha\\sin x+R\\sin\\alpha\\cos x\\)"
             },
             {
-              "explain": "Match the number in front of sin x and the number in front of cos x.",
+              "explain": "Match the number in front of \\(\\sin x\\) and the number in front of \\(\\cos x\\).",
               "work": "\\(R\\cos\\alpha=1\\)\n\\(R\\sin\\alpha=\\sqrt3\\)"
             },
             {

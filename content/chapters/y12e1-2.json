@@ -2846,18 +2846,18 @@
               "type": "review",
               "difficulty": "hard",
               "stem": "Prove, by mathematical induction that \\(\\cos\\theta+\\cos3\\theta+\\cos5\\theta+\\ldots+\\cos(2n-1)\\theta=\\dfrac{\\sin2n\\theta}{2\\sin\\theta}\\) where \\(\\sin\\theta\\ne0\\) and \\(n\\in\\mathbb{Z}^+\\).",
-              "hint": "Use 2 cos A sin B = sin(A + B) − sin(A − B).",
+              "hint": "Use \\(2 \\cos A \\sin B = \\sin (A + B) - \\sin (A - B)\\).",
               "steps": [
                 {
                   "explain": "Induction: check the first case, assume case \\(k\\), then prove case \\(k+1\\).",
                   "work": "\\(\\text{LHS}(1)=\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Check n = 1.",
+                  "explain": "Check \\(n = 1\\).",
                   "work": "\\(\\dfrac{\\sin2\\theta}{2\\sin\\theta}=\\dfrac{2\\sin\\theta\\cos\\theta}{2\\sin\\theta}=\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Assume the result is true for n = k.",
+                  "explain": "Assume the result is true for \\(n = k\\).",
                   "work": "\\(\\cos\\theta+\\dots+\\cos(2k-1)\\theta=\\dfrac{\\sin2k\\theta}{2\\sin\\theta}\\)"
                 },
                 {
@@ -2865,7 +2865,7 @@
                   "work": "\\((2(k+1)-1)\\theta=(2k+1)\\theta\\)"
                 },
                 {
-                  "explain": "For n = k + 1 add the next term to both sides.",
+                  "explain": "For \\(n = k + 1\\) add the next term to both sides.",
                   "work": "\\(\\dfrac{\\sin2k\\theta}{2\\sin\\theta}+\\cos(2k+1)\\theta\\)"
                 },
                 {
@@ -2885,7 +2885,7 @@
                   "work": "\\(2\\cos(2k+1)\\theta\\sin\\theta=\\sin(2k+2)\\theta-\\sin2k\\theta\\)"
                 },
                 {
-                  "explain": "The sin 2kθ terms cancel.",
+                  "explain": "The \\(\\sin 2k\\theta\\) terms cancel.",
                   "work": "\\(\\dfrac{\\sin2(k+1)\\theta}{2\\sin\\theta}\\)"
                 },
                 {
@@ -2916,14 +2916,14 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Using part (i) and the substitution \\(\\theta=\\dfrac{\\pi}{2}-x\\), or otherwise, show that \\(\\sin x-\\sin3x+\\sin5x=\\dfrac{\\sin6x}{2\\cos x}\\).",
-              "hint": "Take n = 3 in part (i).",
+              "hint": "Take \\(n = 3\\) in part (i).",
               "steps": [
                 {
                   "explain": "Three terms on the left means \\(n=3\\) in part (i).",
                   "work": "\\(2n-1=5\\Rightarrow n=3\\)"
                 },
                 {
-                  "explain": "The left side has three terms, so use n = 3.",
+                  "explain": "The left side has three terms, so use \\(n = 3\\).",
                   "work": "\\(\\cos\\theta+\\cos3\\theta+\\cos5\\theta=\\dfrac{\\sin6\\theta}{2\\sin\\theta}\\)"
                 },
                 {
@@ -2931,7 +2931,7 @@
                   "work": "\\(\\cos\\left(\\dfrac{\\pi}{2}-x\\right)=\\sin x\\)"
                 },
                 {
-                  "explain": "Put θ = π/2 − x into each term on the left.",
+                  "explain": "Put \\(\\theta = \\dfrac{\\pi }{2} - x\\) into each term on the left.",
                   "work": "\\(\\cos\\theta=\\sin x\\)\n\\(\\cos3\\theta=\\cos\\left(\\dfrac{3\\pi}{2}-3x\\right)=-\\sin3x\\)\n\\(\\cos5\\theta=\\cos\\left(\\dfrac{5\\pi}{2}-5x\\right)=\\sin5x\\)"
                 },
                 {
@@ -2977,7 +2977,7 @@
                   "work": "\\(\\dfrac{\\sin6x}{2\\cos x}\\)"
                 },
                 {
-                  "explain": "The denominator is part (i) with θ = x and n = 3.",
+                  "explain": "The denominator is part (i) with \\(\\theta = x\\) and \\(n = 3\\).",
                   "work": "\\(\\dfrac{\\sin6x}{2\\sin x}\\)"
                 },
                 {
@@ -2985,7 +2985,7 @@
                   "work": "\\(\\dfrac{\\sin6x}{2\\cos x}\\times\\dfrac{2\\sin x}{\\sin6x}\\)"
                 },
                 {
-                  "explain": "Divide: sin 6x and 2 cancel.",
+                  "explain": "Divide: \\(\\sin 6x\\) and 2 cancel.",
                   "work": "\\(\\dfrac{\\sin x}{\\cos x}=\\tan x\\)"
                 },
                 {
@@ -2993,7 +2993,7 @@
                   "work": "\\(\\tan^2x=\\sec^2x-1\\)"
                 },
                 {
-                  "explain": "Rewrite tan²x so it can be integrated.",
+                  "explain": "Rewrite \\(\\tan ^{2}x\\) so it can be integrated.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{3}}(\\sec^2x-1)\\,dx\\)"
                 },
                 {
@@ -3008,7 +3008,7 @@
               "keyPoints": [
                 {
                   "text": "Show that",
-                  "note": "Reduce to tan²x."
+                  "note": "Reduce to \\(\\tan ^{2}x\\)."
                 }
               ],
               "timeLimit": 60,
