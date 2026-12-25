@@ -1547,6 +1547,57 @@
             "\\(12\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The polynomial \\(x^2+x+2\\) is a factor of the polynomial \\(x^4+4x^2+x+a\\). Determine the value of the constant \\(a\\).",
+          "hint": "Write the other factor as a quadratic.",
+          "steps": [
+            {
+              "explain": "The other factor must be a quadratic with leading term x².",
+              "work": "\\((x^2+x+2)(x^2+bx+c)\\)"
+            },
+            {
+              "explain": "The x³ coefficient is zero.",
+              "work": "\\(b+1=0\\Rightarrow b=-1\\)"
+            },
+            {
+              "explain": "Match the x² coefficient.",
+              "work": "\\(c+b+2=4\\Rightarrow c=3\\)"
+            },
+            {
+              "explain": "The constant is twice c.",
+              "work": "\\(a=2c=6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "3 is the value of c, not of a."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is a factor",
+              "note": "Compare coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-6\\)",
+            "\\(a=-3\\)",
+            "\\(a=3\\)",
+            "\\(a=6\\)"
+          ],
+          "answer": 3
         }
       ]
     },

@@ -3146,6 +3146,96 @@
             "\\(e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-2x^2}}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(0<x<1\\), which of the following represents the derivative of \\(\\sin^{-1}\\sqrt{1-x^2}\\)?",
+          "hint": "Use the chain rule, or recognise the function.",
+          "steps": [
+            {
+              "explain": "Let u be the square root and differentiate it.",
+              "work": "\\(u=\\sqrt{1-x^2},\\quad u'=\\dfrac{-x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Simplify what sits under the root in the inverse sine derivative.",
+              "work": "\\(\\sqrt{1-u^2}=\\sqrt{x^2}=x\\)"
+            },
+            {
+              "explain": "Apply the chain rule.",
+              "work": "\\(\\dfrac{u'}{x}=\\dfrac{-1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The function equals the inverse cosine of x here, so the derivative is negative with no extra x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-1}{x\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{1}{x\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{-1}{\\sqrt{1-x^2}}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneygirls2020-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) given \\(y=x^3\\tan^{-1}(2x)\\).",
+          "hint": "Product rule with the chain rule.",
+          "steps": [
+            {
+              "explain": "Differentiate each factor.",
+              "work": "\\((x^3)'=3x^2,\\quad(\\tan^{-1}2x)'=\\dfrac{2}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Apply the product rule.",
+              "work": "\\(y'=3x^2\\tan^{-1}(2x)+\\dfrac{2x^3}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose the factor 2, the first term, or square 2x wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3x^2\\tan^{-1}(2x)+\\dfrac{2x^3}{1+4x^2}\\)",
+            "\\(3x^2\\tan^{-1}(2x)+\\dfrac{x^3}{1+4x^2}\\)",
+            "\\(\\dfrac{6x^2}{1+4x^2}\\)",
+            "\\(3x^2\\tan^{-1}(2x)+\\dfrac{2x^3}{1+2x^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6274,6 +6364,159 @@
             "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{8}\\)",
             "\\(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{4}\\)",
             "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find: \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{12-4x^2}}\\).",
+          "hint": "Take the 4 out of the square root.",
+          "steps": [
+            {
+              "explain": "Take 4 out of the root.",
+              "work": "\\(\\sqrt{12-4x^2}=2\\sqrt{3-x^2}\\)"
+            },
+            {
+              "explain": "Put the constant in front.",
+              "work": "\\(\\dfrac12\\int\\dfrac{dx}{\\sqrt{3-x^2}}\\)"
+            },
+            {
+              "explain": "Use the standard integral with a = √3.",
+              "work": "\\(\\dfrac12\\sin^{-1}\\dfrac{x}{\\sqrt3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget the half or use 3 instead of √3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Standard form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\sin^{-1}\\dfrac{x}{\\sqrt3}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x}{\\sqrt3}+C\\)",
+            "\\(\\dfrac12\\sin^{-1}\\dfrac{x}{3}+C\\)",
+            "\\(\\dfrac14\\sin^{-1}\\dfrac{x}{\\sqrt3}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(x=\\cos\\theta\\) (where \\(0<\\theta<\\dfrac\\pi2\\)) to determine: \\(\\displaystyle\\int\\sqrt{\\dfrac{x^2}{1-x^2}}\\,dx\\).",
+          "hint": "Simplify the root using sin² + cos² = 1.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(dx=-\\sin\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Simplify the root. Both ratios are positive here.",
+              "work": "\\(\\sqrt{\\dfrac{\\cos^2\\theta}{\\sin^2\\theta}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Multiply and cancel.",
+              "work": "\\(-\\int\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\sin\\theta+C\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(-\\sqrt{1-x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign error or a wrong function."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "x = cos θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\sqrt{1-x^2}+C\\)",
+            "\\(\\sqrt{1-x^2}+C\\)",
+            "\\(-\\sin^{-1}x+C\\)",
+            "\\(-\\dfrac12\\sqrt{1-x^2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q11f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=e^x\\) to evaluate (correct to three decimal places): \\(\\displaystyle\\int_{\\ln3}^{\\ln5}\\dfrac{2e^x}{2+e^{2x}}\\,dx\\).",
+          "hint": "The integral becomes an inverse tangent.",
+          "steps": [
+            {
+              "explain": "Differentiate and change the limits.",
+              "work": "\\(du=e^x\\,dx,\\quad u:3\\to5\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(2\\int_3^5\\dfrac{du}{2+u^2}\\)"
+            },
+            {
+              "explain": "Integrate with a = √2.",
+              "work": "\\(\\sqrt2\\left[\\tan^{-1}\\dfrac{u}{\\sqrt2}\\right]_3^5\\)"
+            },
+            {
+              "explain": "Evaluate in radians.",
+              "work": "\\(\\approx0.233\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The last choice uses degrees. 0.165 forgets the factor √2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "tan⁻¹."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.233",
+            "0.165",
+            "0.466",
+            "13.361"
           ],
           "answer": 0
         }

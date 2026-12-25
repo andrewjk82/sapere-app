@@ -5894,6 +5894,57 @@
             "24"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Ten people are to be seated around a circular table. The ten people consists of five students and five parents. In how many ways can the people be arranged around the table if at least two of the students must sit next to each other?",
+          "hint": "Count the opposite case.",
+          "steps": [
+            {
+              "explain": "Around a round table ten people can be arranged in 9! ways.",
+              "work": "\\(9!=362880\\)"
+            },
+            {
+              "explain": "The opposite case is that no two students sit together, so students and parents alternate. Seat the parents first.",
+              "work": "\\(4!=24\\)"
+            },
+            {
+              "explain": "Place the students in the five gaps.",
+              "work": "\\(5!=120\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(362880-2880=360000\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The larger choices use 10!. 361 440 subtracts only half of the alternating cases."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least",
+              "note": "Complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "3 600 000",
+            "3 614 400",
+            "360 000",
+            "361 440"
+          ],
+          "answer": 2
         }
       ]
     },

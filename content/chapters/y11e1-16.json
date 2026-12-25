@@ -2158,6 +2158,57 @@
             "\\(\\cos8x\\cos x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sydneygirls2020-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\sin\\left(x-\\dfrac\\pi3\\right)=3\\cos\\left(x-\\dfrac\\pi4\\right)\\), find the exact value of \\(\\tan x\\).",
+          "hint": "Expand both sides and divide by cos x.",
+          "steps": [
+            {
+              "explain": "Expand both sides.",
+              "work": "\\(\\dfrac12\\sin x-\\dfrac{\\sqrt3}{2}\\cos x=\\dfrac{3}{\\sqrt2}(\\cos x+\\sin x)\\)"
+            },
+            {
+              "explain": "Divide by cos x.",
+              "work": "\\(\\dfrac12\\tan x-\\dfrac{\\sqrt3}{2}=\\dfrac{3\\sqrt2}{2}(1+\\tan x)\\)"
+            },
+            {
+              "explain": "Collect tan x.",
+              "work": "\\(\\tan x\\,(1-3\\sqrt2)=3\\sqrt2+\\sqrt3\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by √2.",
+              "work": "\\(\\tan x=\\dfrac{\\sqrt6+6}{\\sqrt2-6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Compound angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt6+6}{6-\\sqrt2}\\)",
+            "\\(\\dfrac{\\sqrt6+6}{\\sqrt2-6}\\)",
+            "\\(\\dfrac{\\sqrt2-6}{\\sqrt6+6}\\)",
+            "\\(\\dfrac{6-\\sqrt2}{\\sqrt6+6}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -4414,6 +4465,57 @@
             "\\(\\sin2\\theta\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sydneygirls2020-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(\\sin2\\theta\\) given that \\(\\sin\\theta=\\dfrac{\\sqrt3}{4}\\) and \\(\\theta\\) is obtuse?",
+          "hint": "An obtuse angle has a negative cosine.",
+          "steps": [
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\cos^2\\theta=1-\\dfrac{3}{16}=\\dfrac{13}{16}\\)"
+            },
+            {
+              "explain": "The angle is obtuse, so take the negative root.",
+              "work": "\\(\\cos\\theta=-\\dfrac{\\sqrt{13}}{4}\\)"
+            },
+            {
+              "explain": "Use the double angle formula.",
+              "work": "\\(2\\times\\dfrac{\\sqrt3}{4}\\times\\left(-\\dfrac{\\sqrt{13}}{4}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac{\\sqrt{39}}{8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The positive choice forgets that θ is obtuse."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is obtuse",
+              "note": "cos is negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sqrt{39}}{8}\\)",
+            "\\(-\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac{\\sqrt{39}}{8}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7034,6 +7136,53 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2020-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the relationship \\(\\sin A\\cos B=\\dfrac12\\left[\\sin(A+B)+\\sin(A-B)\\right]\\), or otherwise, to determine where the curve \\(y=\\sin5x+\\sin x\\) cuts the \\(x\\)-axis for \\(0\\le x\\le\\dfrac\\pi2\\).",
+          "hint": "Turn the sum into a product.",
+          "steps": [
+            {
+              "explain": "Choose A = 3x and B = 2x.",
+              "work": "\\(\\sin5x+\\sin x=2\\sin3x\\cos2x\\)"
+            },
+            {
+              "explain": "Solve the first factor.",
+              "work": "\\(\\sin3x=0\\Rightarrow x=0,\\ \\dfrac\\pi3\\)"
+            },
+            {
+              "explain": "Solve the second factor.",
+              "work": "\\(\\cos2x=0\\Rightarrow x=\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss a solution or include values where y is not zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cuts",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac\\pi4,\\ \\dfrac\\pi3\\)",
+            "\\(x=0,\\ \\dfrac\\pi3\\)",
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac\\pi3\\)",
+            "\\(x=0,\\ \\dfrac\\pi6,\\ \\dfrac\\pi2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10563,6 +10712,168 @@
             "\\(x=15^\\circ,\\ 105^\\circ\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(4\\sin\\theta+3\\cos\\theta=-5\\), what is the value of \\(\\tan\\dfrac\\theta2\\)?",
+          "hint": "Use the t-formulae.",
+          "steps": [
+            {
+              "explain": "Let t be tan of half the angle and substitute.",
+              "work": "\\(\\dfrac{8t+3(1-t^2)}{1+t^2}=-5\\)"
+            },
+            {
+              "explain": "Multiply through.",
+              "work": "\\(8t+3-3t^2=-5-5t^2\\)"
+            },
+            {
+              "explain": "Collect terms.",
+              "work": "\\(2t^2+8t+8=0\\)"
+            },
+            {
+              "explain": "Factorise and solve.",
+              "work": "\\(2(t+2)^2=0\\Rightarrow t=-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not satisfy the quadratic."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "t = tan(θ/2)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\)",
+            "\\(-1\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2020-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\cos x-\\sqrt3\\sin x\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2020-e1-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\cos x-\\sqrt3\\sin x\\) in the form \\(R\\cos(x+\\alpha)\\).",
+              "hint": "Compare with the expansion of R cos(x + α).",
+              "steps": [
+                {
+                  "explain": "Expand the required form and match terms.",
+                  "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Find R.",
+                  "work": "\\(R=\\sqrt{1+3}=2\\)"
+                },
+                {
+                  "explain": "Find the angle.",
+                  "work": "\\(\\tan\\alpha=\\sqrt3\\Rightarrow\\alpha=\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(2\\cos\\left(x+\\dfrac\\pi3\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong angle, sign or R."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in the form",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(2\\cos\\left(x+\\dfrac\\pi6\\right)\\)",
+                "\\(2\\cos\\left(x-\\dfrac\\pi3\\right)\\)",
+                "\\(4\\cos\\left(x+\\dfrac\\pi3\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2020-e1-q11eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence, state the greatest value of the function: \\(f(x)=\\cos x-\\sqrt3\\sin x+10\\).",
+              "hint": "A cosine is at most 1.",
+              "steps": [
+                {
+                  "explain": "Rewrite the function.",
+                  "work": "\\(f(x)=2\\cos\\left(x+\\dfrac\\pi3\\right)+10\\)"
+                },
+                {
+                  "explain": "The largest value of the cosine is 1.",
+                  "work": "\\(2(1)+10=12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "10 ignores the amplitude."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greatest value",
+                  "note": "R + 10."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Girls High School",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "12",
+                "10",
+                "11",
+                "14"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     }
