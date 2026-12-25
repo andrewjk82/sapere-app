@@ -9648,34 +9648,34 @@
           "hint": "Find \\(A\\), \\(B\\), \\(n\\), then set \\(V'(t)=200\\).",
           "steps": [
             {
-              "explain": "A is the middle value and B the amplitude.",
+              "explain": "The centre line is the middle of the range and the amplitude is half the range.",
               "work": "\\(A=105,\\quad B=35\\)"
             },
             {
-              "explain": "One beat per second.",
+              "explain": "The period gives the coefficient of \\(t\\).",
               "work": "\\(\\dfrac{2\\pi}{n}=1\\Rightarrow n=2\\pi\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 165\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"150.0\" x2=\"324.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"330.0,150.0 323.0,152.8 323.0,147.2\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"30.0\" y2=\"25.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"30.0,20.0 32.8,27.0 27.2,27.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"24.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><polyline points=\"30.0,120.0 32.0,119.4 34.0,117.8 36.0,115.0 38.0,111.4 40.0,106.8 42.0,101.6 44.0,95.8 46.0,89.7 48.0,83.4 50.0,77.2 52.0,71.2 54.0,65.7 56.0,60.8 58.0,56.7 60.0,53.5 62.0,51.3 64.0,50.1 66.0,50.1 68.0,51.3 70.0,53.5 72.0,56.7 74.0,60.8 76.0,65.7 78.0,71.2 80.0,77.2 82.0,83.4 84.0,89.7 86.0,95.8 88.0,101.6 90.0,106.8 92.0,111.4 94.0,115.0 96.0,117.8 98.0,119.4 100.0,120.0 102.0,119.4 104.0,117.8 106.0,115.0 108.0,111.4 110.0,106.8 112.0,101.6 114.0,95.8 116.0,89.7 118.0,83.4 120.0,77.2 122.0,71.2 124.0,65.7 126.0,60.8 128.0,56.7 130.0,53.5 132.0,51.3 134.0,50.1 136.0,50.1 138.0,51.3 140.0,53.5 142.0,56.7 144.0,60.8 146.0,65.7 148.0,71.2 150.0,77.2 152.0,83.4 154.0,89.7 156.0,95.8 158.0,101.6 160.0,106.8 162.0,111.4 164.0,115.0 166.0,117.8 168.0,119.4 170.0,120.0 172.0,119.4 174.0,117.8 176.0,115.0 178.0,111.4 180.0,106.8 182.0,101.6 184.0,95.8 186.0,89.7 188.0,83.4 190.0,77.2 192.0,71.2 194.0,65.7 196.0,60.8 198.0,56.7 200.0,53.5 202.0,51.3 204.0,50.1 206.0,50.1 208.0,51.3 210.0,53.5 212.0,56.7 214.0,60.8 216.0,65.7 218.0,71.2 220.0,77.2 222.0,83.4 224.0,89.7 226.0,95.8 228.0,101.6 230.0,106.8 232.0,111.4 234.0,115.0 236.0,117.8 238.0,119.4 240.0,120.0 242.0,119.4 244.0,117.8 246.0,115.0 248.0,111.4 250.0,106.8 252.0,101.6 254.0,95.8 256.0,89.7 258.0,83.4 260.0,77.2 262.0,71.2 264.0,65.7 266.0,60.8 268.0,56.7 270.0,53.5 272.0,51.3 274.0,50.1 276.0,50.1 278.0,51.3 280.0,53.5 282.0,56.7 284.0,60.8 286.0,65.7 288.0,71.2 290.0,77.2 292.0,83.4 294.0,89.7 296.0,95.8 298.0,101.6 300.0,106.8 302.0,111.4 304.0,115.0 306.0,117.8 308.0,119.4 310.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"106.8\" x2=\"307.6\" y2=\"114.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"312.0,119.4 304.2,115.8 308.8,111.4\" fill=\"#1e293b\"/><line x1=\"65.0\" y1=\"35.0\" x2=\"135.0\" y2=\"35.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">period = 1 s</text><line x1=\"65.0\" y1=\"35.0\" x2=\"135.0\" y2=\"35.0\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"29.0\" x2=\"65.0\" y2=\"41.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"135.0\" y1=\"29.0\" x2=\"135.0\" y2=\"41.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 beat</text></svg>"
               }
             },
             {
-              "explain": "The model.",
+              "explain": "Write the model.",
               "work": "\\(V=105-35\\cos2\\pi t\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate for the rate.",
               "work": "\\(V'=70\\pi\\sin2\\pi t\\)"
             },
             {
-              "explain": "Set equal to 200.",
+              "explain": "Set the rate to the given value.",
               "work": "\\(\\sin2\\pi t=\\dfrac{200}{70\\pi}=0.9095\\)"
             },
             {
-              "explain": "Solve in radians.",
+              "explain": "Take the inverse sine in radians.",
               "work": "\\(2\\pi t=1.142\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide by \\(2\\pi\\).",
               "work": "\\(t\\approx0.18\\ \\text{s}\\)"
             },
             {
@@ -30997,19 +30997,19 @@
               "hint": "Product rule.",
               "steps": [
                 {
-                  "explain": "Name the factors.",
+                  "explain": "Name the two factors of the product.",
                   "work": "\\(u=x,\\ v=\\cos x\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate each.",
                   "work": "\\(u'=1,\\ v'=-\\sin x\\)"
                 },
                 {
-                  "explain": "Product rule.",
+                  "explain": "Use the product rule.",
                   "work": "\\(y'=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Result.",
+                  "explain": "Substitute.",
                   "work": "\\(y'=\\cos x-x\\sin x\\)"
                 },
                 {
@@ -31048,7 +31048,7 @@
               "hint": "Make \\(x\\sin x\\) the subject.",
               "steps": [
                 {
-                  "explain": "From part (a).",
+                  "explain": "Rearrange the derivative to make the required integrand the subject.",
                   "work": "\\(x\\sin x=\\cos x-\\dfrac{d}{dx}(x\\cos x)\\)"
                 },
                 {
@@ -31056,11 +31056,11 @@
                   "work": "\\(\\int_0^\\pi x\\sin x\\,dx=\\left[\\sin x-x\\cos x\\right]_0^\\pi\\)"
                 },
                 {
-                  "explain": "Upper limit.",
+                  "explain": "Substitute the upper limit.",
                   "work": "\\(\\sin\\pi-\\pi\\cos\\pi=\\pi\\)"
                 },
                 {
-                  "explain": "Lower limit.",
+                  "explain": "Substitute the lower limit.",
                   "work": "\\(0-0=0\\)"
                 },
                 {

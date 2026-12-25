@@ -52,23 +52,23 @@
           "hint": "Simplify the top, then rationalise.",
           "steps": [
             {
-              "explain": "Multiply the numbers and the surds.",
+              "explain": "Multiply the numbers outside the roots together and the numbers inside together.",
               "work": "\\(4\\sqrt2\\times5\\sqrt{34}=20\\sqrt{68}\\)"
             },
             {
-              "explain": "Simplify the surd.",
+              "explain": "Simplify the root by taking out the square factor 4.",
               "work": "\\(20\\sqrt{68}=20\\times2\\sqrt{17}=40\\sqrt{17}\\)"
             },
             {
-              "explain": "Multiply top and bottom by the conjugate.",
+              "explain": "Rationalise the denominator by multiplying top and bottom by its conjugate.",
               "work": "\\(\\dfrac{40\\sqrt{17}\\left(\\sqrt2-1\\right)}{\\left(\\sqrt2+1\\right)\\left(\\sqrt2-1\\right)}\\)"
             },
             {
-              "explain": "The bottom is \\(2 - 1 = 1\\).",
+              "explain": "The denominator becomes 2 minus 1, which is 1.",
               "work": "\\(40\\sqrt{17}\\left(\\sqrt2-1\\right)\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand to finish.",
               "work": "\\(40\\sqrt{34}-40\\sqrt{17}\\)"
             },
             {

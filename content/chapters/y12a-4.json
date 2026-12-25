@@ -21209,19 +21209,19 @@
           "hint": "Quotient rule.",
           "steps": [
             {
-              "explain": "Quotient rule.",
+              "explain": "This is a quotient.",
               "work": "\\(y'=\\dfrac{vu'-uv'}{v^2}\\)"
             },
             {
-              "explain": "Here u and v.",
+              "explain": "Name the top and bottom.",
               "work": "\\(u=e^x,\\ v=10x-1\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Apply the quotient rule.",
               "work": "\\(y'=\\dfrac{(10x-1)e^x-10e^x}{(10x-1)^2}\\)"
             },
             {
-              "explain": "Factor out the exponential.",
+              "explain": "Take out the common factor on top.",
               "work": "\\(y'=\\dfrac{e^x(10x-11)}{(10x-1)^2}\\)"
             },
             {
@@ -25023,11 +25023,11 @@
           "hint": "Divide by \\(5\\ln8\\).",
           "steps": [
             {
-              "explain": "Rule for a general base.",
+              "explain": "Use the rule for a general exponential.",
               "work": "\\(\\int a^{kx+b}dx=\\dfrac{a^{kx+b}}{k\\ln a}+C\\)"
             },
             {
-              "explain": "Identify a and k.",
+              "explain": "Identify the base and coefficient.",
               "work": "\\(a=8,\\ k=5\\)"
             },
             {

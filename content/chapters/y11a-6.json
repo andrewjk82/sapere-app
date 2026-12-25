@@ -46624,26 +46624,26 @@
           "hint": "Find the angle at \\(A\\), then use the cosine rule.",
           "steps": [
             {
-              "explain": "The bearing changes by \\(60^\\circ\\) at A.",
+              "explain": "Compare the two bearings to find the angle between them.",
               "work": "\\(200^\\circ-140^\\circ=60^\\circ\\)"
             },
             {
-              "explain": "The angle inside the triangle is its supplement.",
+              "explain": "The interior angle at this vertex is on a straight line with that angle.",
               "work": "\\(\\angle A=180^\\circ-60^\\circ=120^\\circ\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 70.0 L239.8 163.1 L220.2 247.9Z\" fill=\"#fde68a\" fill-opacity=\"0.9\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"239.8\" y2=\"163.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"239.8\" y1=\"163.1\" x2=\"220.2\" y2=\"247.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"220.2\" y2=\"247.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"163.9\" y=\"108.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.8 km</text><text x=\"260.0\" y=\"210.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5 km</text><text x=\"251.8\" y=\"167.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"226.2\" y=\"263.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"197.8\" y=\"177.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text></svg>"
               }
             },
             {
-              "explain": "Cosine rule.",
+              "explain": "Apply the cosine rule with the two sides and the included angle.",
               "work": "\\(SB^2=3.8^2+1.5^2-2(3.8)(1.5)\\cos120^\\circ\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate. The cosine of 120° is negative, so the last term adds.",
               "work": "\\(SB^2=22.39\\)"
             },
             {
-              "explain": "Square root.",
+              "explain": "Take the square root.",
               "work": "\\(SB\\approx4.73\\ \\text{km}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 70.0 L239.8 163.1 L220.2 247.9Z\" fill=\"#fde68a\" fill-opacity=\"0.9\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"239.8\" y2=\"163.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"239.8\" y1=\"163.1\" x2=\"220.2\" y2=\"247.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"220.2\" y2=\"247.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"163.9\" y=\"108.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.8 km</text><text x=\"260.0\" y=\"210.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5 km</text><text x=\"251.8\" y=\"167.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"226.2\" y=\"263.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"

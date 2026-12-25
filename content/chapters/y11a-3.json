@@ -23209,15 +23209,15 @@
           "hint": "Break even means income equals cost.",
           "steps": [
             {
-              "explain": "Each cupcake brings in 4 dollars.",
+              "explain": "Write the income rule from the graph: income starts at zero and rises by a fixed amount per item.",
               "work": "\\(I=4x\\)"
             },
             {
-              "explain": "Break even when income equals cost.",
+              "explain": "Break even means income equals cost, so set the two rules equal.",
               "work": "\\(4x=200+2x\\)"
             },
             {
-              "explain": "Subtract \\(2x\\).",
+              "explain": "Subtract \\(2x\\) from both sides.",
               "work": "\\(2x=200\\)"
             },
             {
@@ -23225,7 +23225,7 @@
               "work": "\\(x=100\\)"
             },
             {
-              "explain": "Check both sides.",
+              "explain": "Check that both rules give the same amount.",
               "work": "\\(I=400,\\quad C=400\\)"
             },
             {
@@ -23264,19 +23264,19 @@
           "hint": "Write \\(T=\\dfrac kN\\).",
           "steps": [
             {
-              "explain": "Inverse proportion.",
+              "explain": "Inverse variation means the product stays constant.",
               "work": "\\(T=\\dfrac kN\\)"
             },
             {
-              "explain": "Use the known values.",
+              "explain": "Use the known pair to find the constant.",
               "work": "\\(8=\\dfrac k3\\)"
             },
             {
-              "explain": "Find k.",
+              "explain": "Solve for it.",
               "work": "\\(k=24\\)"
             },
             {
-              "explain": "Use 5 hoses.",
+              "explain": "Substitute the new number.",
               "work": "\\(T=\\dfrac{24}{5}=4.8\\)"
             },
             {
@@ -34655,27 +34655,27 @@
           "hint": "Find where the denominator is zero, then the possible outputs.",
           "steps": [
             {
-              "explain": "The denominator cannot be zero.",
+              "explain": "The denominator cannot be zero, so find the excluded x-values.",
               "work": "\\(x\\ne\\pm1\\)"
             },
             {
-              "explain": "The domain is the union of three intervals.",
+              "explain": "Write the domain as three intervals.",
               "work": "\\((-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)\\)"
             },
             {
-              "explain": "Rewrite the function.",
+              "explain": "Rewrite the function to see the range.",
               "work": "\\(y=1+\\dfrac{2}{x^2-1}\\)"
             },
             {
-              "explain": "Outside \\(\\pm 1\\) the fraction is positive.",
+              "explain": "When \\(x^2\\) is more than 1 the fraction is positive.",
               "work": "\\(y>1\\)"
             },
             {
-              "explain": "Between \\(\\pm 1\\) the outputs are at most −1.",
+              "explain": "When \\(x^2\\) is less than 1 the denominator lies from −1 up to 0.",
               "work": "\\(y\\le-1\\)"
             },
             {
-              "explain": "So A is the best choice.",
+              "explain": "Note the endpoint case.",
               "work": "Strictly, \\(y = -1\\) is reached at \\(x = 0\\), so that end should be closed."
             },
             {

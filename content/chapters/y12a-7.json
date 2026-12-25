@@ -7865,11 +7865,11 @@
               "hint": "At rest means \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "The particle is at rest when velocity is zero; write the velocity.",
                   "work": "\\(v=2t^2-t-15\\)"
                 },
                 {
-                  "explain": "Set to zero.",
+                  "explain": "Set it to zero.",
                   "work": "\\(2t^2-t-15=0\\)"
                 },
                 {
@@ -7916,11 +7916,11 @@
               "hint": "Differentiate the velocity.",
               "steps": [
                 {
-                  "explain": "Differentiate v.",
+                  "explain": "Acceleration is the derivative of velocity.",
                   "work": "\\(a=4t-1\\)"
                 },
                 {
-                  "explain": "Substitute \\(t = 2\\).",
+                  "explain": "Substitute the time.",
                   "work": "\\(a=4(2)-1\\)"
                 },
                 {
@@ -7928,7 +7928,7 @@
                   "work": "\\(a=7\\)"
                 },
                 {
-                  "explain": "Units.",
+                  "explain": "Add units.",
                   "work": "\\(7\\ \\text{ms}^{-2}\\)"
                 },
                 {
@@ -7967,27 +7967,27 @@
               "hint": "Split at the turning time.",
               "steps": [
                 {
-                  "explain": "Start.",
+                  "explain": "Find the starting position.",
                   "work": "\\(x(0)=3\\)"
                 },
                 {
-                  "explain": "At the turning time.",
+                  "explain": "Find the position where it turns.",
                   "work": "\\(x(3)=-28.5\\)"
                 },
                 {
-                  "explain": "At 5 seconds.",
+                  "explain": "Find the final position.",
                   "work": "\\(x(5)=-\\dfrac76\\)"
                 },
                 {
-                  "explain": "First leg.",
+                  "explain": "Distance of the first leg.",
                   "work": "\\(3-(-28.5)=31.5\\)"
                 },
                 {
-                  "explain": "Second leg.",
+                  "explain": "Distance of the second leg.",
                   "work": "\\(-\\dfrac76-(-28.5)=27\\dfrac13\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add the two.",
                   "work": "\\(31.5+27\\dfrac13=58\\dfrac56\\ \\text{m}\\)"
                 },
                 {
@@ -19077,7 +19077,7 @@
               "hint": "Use \\(A=25\\) at \\(t=30\\).",
               "steps": [
                 {
-                  "explain": "Half of 50 is 25 after 30 years.",
+                  "explain": "Use the second data point in the decay model.",
                   "work": "\\(25=50e^{30k}\\)"
                 },
                 {
@@ -19085,11 +19085,11 @@
                   "work": "\\(0.5=e^{30k}\\)"
                 },
                 {
-                  "explain": "Take logs.",
+                  "explain": "Take logarithms.",
                   "work": "\\(\\ln0.5=30k\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=\\dfrac1{30}\\ln0.5\\)"
                 }
               ],
@@ -19119,19 +19119,19 @@
               "hint": "Solve \\(10=50e^{kt}\\).",
               "steps": [
                 {
-                  "explain": "Set \\(A = 10\\).",
+                  "explain": "Set the amount to the value wanted.",
                   "work": "\\(10=50e^{kt}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by 50.",
                   "work": "\\(0.2=e^{kt}\\)"
                 },
                 {
-                  "explain": "Take logs.",
+                  "explain": "Take logarithms and solve for \\(t\\).",
                   "work": "\\(t=\\dfrac{\\ln0.2}{k}\\)"
                 },
                 {
-                  "explain": "Substitute k.",
+                  "explain": "Substitute the value of \\(k\\).",
                   "work": "\\(t=\\dfrac{30\\ln0.2}{\\ln0.5}\\)"
                 },
                 {
@@ -19174,19 +19174,19 @@
               "hint": "Differentiate.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate the model.",
                   "work": "\\(\\dfrac{dA}{dt}=50ke^{kt}\\)"
                 },
                 {
-                  "explain": "Substitute k and \\(t = 20\\).",
+                  "explain": "Substitute the time and \\(k\\).",
                   "work": "\\(50\\times\\dfrac{\\ln0.5}{30}\\times e^{20k}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate; it is negative because the amount falls.",
                   "work": "\\(\\dfrac{dA}{dt}\\approx-0.73\\)"
                 },
                 {
-                  "explain": "The rate of decrease is the positive size.",
+                  "explain": "State the rate of decay with units.",
                   "work": "\\(0.73\\ \\text{mg per year}\\)"
                 },
                 {

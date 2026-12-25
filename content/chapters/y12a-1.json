@@ -14415,11 +14415,11 @@
               "hint": "\\(T_n=a+(n-1)d\\).",
               "steps": [
                 {
-                  "explain": "First term and difference.",
+                  "explain": "The terms go down by the same amount, so this is arithmetic.",
                   "work": "\\(a=507,\\ d=-6\\)"
                 },
                 {
-                  "explain": "Formula.",
+                  "explain": "Write the 15th term formula.",
                   "work": "\\(T_{15}=a+14d\\)"
                 },
                 {
@@ -14466,7 +14466,7 @@
               "hint": "Average of first and last, times 15.",
               "steps": [
                 {
-                  "explain": "Formula.",
+                  "explain": "Use the sum formula with first and last terms.",
                   "work": "\\(S_n=\\dfrac n2(a+l)\\)"
                 },
                 {
@@ -14474,11 +14474,11 @@
                   "work": "\\(S_{15}=\\dfrac{15}{2}(507+423)\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add inside the bracket.",
                   "work": "\\(S_{15}=\\dfrac{15}{2}\\times930\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Multiply.",
                   "work": "\\(S_{15}=6975\\)"
                 },
                 {
@@ -14517,23 +14517,23 @@
               "hint": "Solve \\(T_n<200\\).",
               "steps": [
                 {
-                  "explain": "Set up the inequality.",
+                  "explain": "Set the general term less than the limit.",
                   "work": "\\(507-6(n-1)<200\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Expand and rearrange; the sign flips when dividing by a negative.",
                   "work": "\\(-6n<-313\\)"
                 },
                 {
-                  "explain": "Divide and flip the sign.",
+                  "explain": "Solve.",
                   "work": "\\(n>52.17\\)"
                 },
                 {
-                  "explain": "First whole number.",
+                  "explain": "Round up to a whole number.",
                   "work": "\\(n=53\\)"
                 },
                 {
-                  "explain": "Find the term.",
+                  "explain": "Find that term.",
                   "work": "\\(T_{53}=507-6\\times52=195\\)"
                 },
                 {
@@ -54930,15 +54930,15 @@
               "hint": "Weekly growth is geometric.",
               "steps": [
                 {
-                  "explain": "Growth in week 1.",
+                  "explain": "The weekly growth is a fraction of the previous growth, starting from the first week.",
                   "work": "\\(T_1=0.2\\times50=10\\)"
                 },
                 {
-                  "explain": "Each later growth is 20% of the one before.",
+                  "explain": "So the growth is geometric with this ratio.",
                   "work": "\\(r=0.2\\)"
                 },
                 {
-                  "explain": "Use the nth term.",
+                  "explain": "The fifth term uses four factors of the ratio.",
                   "work": "\\(T_5=10\\times0.2^4\\)"
                 },
                 {
@@ -54981,11 +54981,11 @@
               "hint": "Limiting sum plus the starting height.",
               "steps": [
                 {
-                  "explain": "Total growth is a limiting sum.",
+                  "explain": "The total growth over a long time is the limiting sum.",
                   "work": "\\(S=\\dfrac{a}{1-r}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the first term and ratio.",
                   "work": "\\(S=\\dfrac{10}{0.8}=12.5\\)"
                 },
                 {
@@ -54993,7 +54993,7 @@
                   "work": "\\(50+12.5\\)"
                 },
                 {
-                  "explain": "Maximum height.",
+                  "explain": "State the limit.",
                   "work": "\\(62.5\\ \\text{cm}\\)"
                 },
                 {

@@ -10765,15 +10765,15 @@
           "hint": "\\(E(X)=\\sum xp(x)\\).",
           "steps": [
             {
-              "explain": "Write the formula.",
+              "explain": "The expected value weights each value by its probability.",
               "work": "\\(E(X)=\\sum x\\,p(x)\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute every value and probability from the table.",
               "work": "\\(E(X)=0\\times\\dfrac18+1\\times\\dfrac38+2\\times\\dfrac38+3\\times\\dfrac18\\)"
             },
             {
-              "explain": "Add the numerators.",
+              "explain": "Combine over the common denominator.",
               "work": "\\(E(X)=\\dfrac{0+3+6+3}{8}\\)"
             },
             {

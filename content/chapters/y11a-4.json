@@ -9684,11 +9684,11 @@
           "hint": "Discriminant negative.",
           "steps": [
             {
-              "explain": "No real roots when the discriminant is negative.",
+              "explain": "No real roots means the discriminant is negative.",
               "work": "\\(\\Delta=b^2-4ac<0\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the coefficients.",
               "work": "\\(4-8k<0\\)"
             },
             {
@@ -9696,7 +9696,7 @@
               "work": "\\(8k>4\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Divide by 8.",
               "work": "\\(k>\\dfrac12\\)"
             },
             {
