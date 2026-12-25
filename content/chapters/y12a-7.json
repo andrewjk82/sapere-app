@@ -13356,23 +13356,23 @@
               "hint": "Expand, then integrate.",
               "steps": [
                 {
-                  "explain": "Expand the velocity.",
+                  "explain": "Integrate acceleration to get velocity, using the initial velocity.",
                   "work": "\\(v=4t^3-6t^2+2t\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate velocity to get position.",
                   "work": "\\(x=t^4-2t^3+t^2+C\\)"
                 },
                 {
-                  "explain": "It starts at the origin.",
+                  "explain": "The particle starts at the origin.",
                   "work": "\\(C=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise the position.",
                   "work": "\\(x=t^2(t-1)^2\\)"
                 },
                 {
-                  "explain": "Set \\(x = 0\\).",
+                  "explain": "Set it to zero.",
                   "work": "\\(t=0,\\ 1\\)"
                 },
                 {
@@ -13411,19 +13411,19 @@
               "hint": "The particle turns where \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "The velocity is zero at \\(t = 0\\), \\(\\dfrac{1}{2}\\) and 1.",
+                  "explain": "The particle turns where velocity is zero.",
                   "work": "\\(v=0\\)"
                 },
                 {
-                  "explain": "Position at the turning time.",
+                  "explain": "Find the position at the turn.",
                   "work": "\\(x\\left(\\dfrac12\\right)=\\dfrac14\\times\\dfrac14=\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "It goes out to \\(\\dfrac{1}{16} m\\) and returns.",
+                  "explain": "Find the positions at the start and end.",
                   "work": "\\(x(0)=x(1)=0\\)"
                 },
                 {
-                  "explain": "Add the two distances.",
+                  "explain": "Add the distance out and back.",
                   "work": "\\(\\dfrac1{16}+\\dfrac1{16}=\\dfrac18\\)"
                 },
                 {
@@ -18907,7 +18907,7 @@
               "hint": "Put \\(N=12\\) when \\(t=20\\).",
               "steps": [
                 {
-                  "explain": "Doubling means 12 bacteria after 20 minutes.",
+                  "explain": "Substitute the time and population given.",
                   "work": "\\(12=6e^{20k}\\)"
                 },
                 {
@@ -18919,7 +18919,7 @@
                   "work": "\\(20k=\\ln2\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=\\dfrac{\\ln2}{20}\\)"
                 },
                 {
@@ -18958,15 +18958,15 @@
               "hint": "Change hours to minutes.",
               "steps": [
                 {
-                  "explain": "Six hours is 360 minutes.",
+                  "explain": "Convert six hours to minutes.",
                   "work": "\\(t=360\\)"
                 },
                 {
-                  "explain": "Count the doublings.",
+                  "explain": "Count how many doubling periods this is.",
                   "work": "\\(360\\div20=18\\)"
                 },
                 {
-                  "explain": "Multiply the starting number.",
+                  "explain": "Double that many times from the start value.",
                   "work": "\\(N=6\\times2^{18}\\)"
                 },
                 {
@@ -19009,11 +19009,11 @@
               "hint": "Rate is \\(\\dfrac{dN}{dt}=kN\\).",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate the exponential; it is \\(k\\) times the population.",
                   "work": "\\(\\dfrac{dN}{dt}=6ke^{kt}=kN\\)"
                 },
                 {
-                  "explain": "Use N at 360 minutes.",
+                  "explain": "Substitute the values.",
                   "work": "\\(\\dfrac{dN}{dt}=\\dfrac{\\ln2}{20}\\times1\\,572\\,864\\)"
                 },
                 {
@@ -19021,7 +19021,7 @@
                   "work": "\\(\\approx54\\,511.3\\)"
                 },
                 {
-                  "explain": "Round.",
+                  "explain": "Give the rate with units.",
                   "work": "\\(54\\,511\\ \\text{bacteria per minute}\\)"
                 },
                 {

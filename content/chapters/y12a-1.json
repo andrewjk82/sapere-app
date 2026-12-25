@@ -37170,19 +37170,19 @@
           "hint": "Find the number of terms first.",
           "steps": [
             {
-              "explain": "The common difference.",
+              "explain": "Find the common difference from the first terms.",
               "work": "\\(d=3.5\\)"
             },
             {
-              "explain": "Set the nth term equal to 66.",
+              "explain": "Use the general term to find which term is last.",
               "work": "\\(3+3.5(n-1)=66\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for the number of terms.",
               "work": "\\(n=19\\)"
             },
             {
-              "explain": "Use the sum formula with first and last terms.",
+              "explain": "Use the sum formula with the first and last terms.",
               "work": "\\(S=\\dfrac{19}{2}(3+66)\\)"
             },
             {

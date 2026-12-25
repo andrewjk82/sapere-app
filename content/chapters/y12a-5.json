@@ -20051,19 +20051,19 @@
               "hint": "Split the logarithm.",
               "steps": [
                 {
-                  "explain": "Use the log law for a quotient.",
+                  "explain": "Use the quotient law first.",
                   "work": "\\(\\ln\\dfrac{x}{x+1}=\\ln x-\\ln(x+1)\\)"
                 },
                 {
-                  "explain": "Differentiate each term.",
+                  "explain": "Differentiate each logarithm.",
                   "work": "\\(\\dfrac1x-\\dfrac1{x+1}\\)"
                 },
                 {
-                  "explain": "Use a common denominator.",
+                  "explain": "Combine over a common denominator.",
                   "work": "\\(\\dfrac{(x+1)-x}{x(x+1)}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the top.",
                   "work": "\\(\\dfrac{1}{x^2+x}\\)"
                 }
               ],
@@ -20093,7 +20093,7 @@
               "hint": "Reverse part (a).",
               "steps": [
                 {
-                  "explain": "Use the derivative from part (a).",
+                  "explain": "The integrand is twice the derivative just found.",
                   "work": "\\(\\int_1^3\\dfrac{2}{x^2+x}dx=2\\left[\\ln\\dfrac{x}{x+1}\\right]_1^3\\)"
                 },
                 {
@@ -20101,15 +20101,15 @@
                   "work": "\\(2\\left(\\ln\\dfrac34-\\ln\\dfrac12\\right)\\)"
                 },
                 {
-                  "explain": "Subtract logs.",
+                  "explain": "Use the log law for a difference.",
                   "work": "\\(2\\ln\\dfrac32\\)"
                 },
                 {
-                  "explain": "Move the 2 into the power.",
+                  "explain": "Bring the factor 2 inside as a square.",
                   "work": "\\(\\ln\\dfrac94\\)"
                 },
                 {
-                  "explain": "So k.",
+                  "explain": "Read off \\(k\\).",
                   "work": "\\(k=\\dfrac94\\)"
                 },
                 {

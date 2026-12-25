@@ -15168,19 +15168,19 @@
           "hint": "The mode is the maximum of the density.",
           "steps": [
             {
-              "explain": "Differentiate with the product rule.",
+              "explain": "The mode is where the density is greatest, so differentiate using the product rule.",
               "work": "\\(f'(x)=2e^{-x^2}-4x^2e^{-x^2}\\)"
             },
             {
-              "explain": "Take out the common factor.",
+              "explain": "Factorise the derivative.",
               "work": "\\(f'(x)=2e^{-x^2}(1-2x^2)\\)"
             },
             {
-              "explain": "Set it to zero; the exponential is never zero.",
+              "explain": "The exponential is never zero, so the bracket is zero.",
               "work": "\\(x^2=\\dfrac12\\)"
             },
             {
-              "explain": "x is not negative.",
+              "explain": "Take the positive root inside the domain.",
               "work": "\\(x=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
@@ -17084,7 +17084,7 @@
                   "work": "\\(\\int_0^1kx(1-x)^2dx=1\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the integrand.",
                   "work": "\\(k\\int_0^1(x-2x^2+x^3)dx\\)"
                 },
                 {
@@ -17092,11 +17092,11 @@
                   "work": "\\(k\\left[\\dfrac{x^2}{2}-\\dfrac{2x^3}{3}+\\dfrac{x^4}{4}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Substitute the limits.",
                   "work": "\\(k\\left(\\dfrac12-\\dfrac23+\\dfrac14\\right)=\\dfrac{k}{12}\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=12\\)"
                 }
               ],
@@ -17126,19 +17126,19 @@
               "hint": "\\(F\\) is the area up to \\(x\\).",
               "steps": [
                 {
-                  "explain": "Before the distribution starts no probability has built up.",
+                  "explain": "Below the domain no probability has accumulated.",
                   "work": "\\(F(x)=0\\ (x<0)\\)"
                 },
                 {
-                  "explain": "In between, integrate from 0.",
+                  "explain": "Inside, integrate the density from 0.",
                   "work": "\\(F(x)=12\\int_0^x(t-2t^2+t^3)dt\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Evaluate.",
                   "work": "\\(F(x)=6x^2-8x^3+3x^4\\)"
                 },
                 {
-                  "explain": "After 1 all the probability is included.",
+                  "explain": "Above the domain all probability has accumulated.",
                   "work": "\\(F(x)=1\\ (x>1)\\)"
                 },
                 {
@@ -17177,19 +17177,19 @@
               "hint": "Use \\(1-F(0.5)\\).",
               "steps": [
                 {
-                  "explain": "At least half means x from 0.5 up.",
+                  "explain": "Use the complement of the cumulative function.",
                   "work": "\\(P(X\\ge0.5)=1-F(0.5)\\)"
                 },
                 {
-                  "explain": "Evaluate F.",
+                  "explain": "Substitute 0.5.",
                   "work": "\\(F(0.5)=1.5-1+0.1875\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Evaluate.",
                   "work": "\\(F(0.5)=0.6875\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract from 1.",
                   "work": "\\(1-0.6875=0.3125\\)"
                 },
                 {
@@ -17228,19 +17228,19 @@
               "hint": "\\(\\sigma^2=E(X^2)-\\mu^2\\).",
               "steps": [
                 {
-                  "explain": "Find the mean.",
+                  "explain": "Find the mean by integrating \\(x\\) times the density.",
                   "work": "\\(E(X)=12\\int_0^1(x^2-2x^3+x^4)dx=12\\left(\\dfrac13-\\dfrac12+\\dfrac15\\right)=0.4\\)"
                 },
                 {
-                  "explain": "Find E of X squared.",
+                  "explain": "Find the mean of \\(x^2\\).",
                   "work": "\\(E(X^2)=12\\left(\\dfrac14-\\dfrac25+\\dfrac16\\right)=0.2\\)"
                 },
                 {
-                  "explain": "Variance.",
+                  "explain": "Variance is this minus the mean squared.",
                   "work": "\\(0.2-0.4^2=0.04\\)"
                 },
                 {
-                  "explain": "Standard deviation is the square root.",
+                  "explain": "Take the square root.",
                   "work": "\\(\\sigma=0.2\\)"
                 },
                 {

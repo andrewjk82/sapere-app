@@ -4916,15 +4916,15 @@
               "hint": "Break down first, then add.",
               "steps": [
                 {
-                  "explain": "After the first addition.",
+                  "explain": "After the first dose the amount equals the dose.",
                   "work": "\\(A_1=2.4\\)"
                 },
                 {
-                  "explain": "12.5% breaks down, leaving 87.5%.",
+                  "explain": "After one interval a fraction remains.",
                   "work": "\\(2.4\\times0.875=2.1\\)"
                 },
                 {
-                  "explain": "Add the second day.",
+                  "explain": "Then a new dose is added.",
                   "work": "\\(A_2=2.1+2.4\\)"
                 },
                 {
@@ -4967,15 +4967,15 @@
               "hint": "Find the limiting sum.",
               "steps": [
                 {
-                  "explain": "The amounts form a geometric series.",
+                  "explain": "Write the pattern of amounts after many doses.",
                   "work": "\\(A_n=2.4+2.4(0.875)+2.4(0.875)^2+\\ldots\\)"
                 },
                 {
-                  "explain": "The ratio is less than 1, so there is a limit.",
+                  "explain": "It is geometric with this ratio.",
                   "work": "\\(r=0.875\\)"
                 },
                 {
-                  "explain": "Use the limiting sum.",
+                  "explain": "The ratio is less than 1, so use the limiting sum.",
                   "work": "\\(S=\\dfrac{2.4}{1-0.875}\\)"
                 },
                 {
@@ -4983,7 +4983,7 @@
                   "work": "\\(S=19.2\\ \\text{L}\\)"
                 },
                 {
-                  "explain": "Compare with the capacity.",
+                  "explain": "Compare with the safe level.",
                   "work": "\\(19.2>18\\)"
                 },
                 {
@@ -26165,11 +26165,11 @@
               "hint": "Find the monthly rate and look for a geometric series.",
               "steps": [
                 {
-                  "explain": "The monthly rate is 4.8% divided by 12.",
+                  "explain": "Find the monthly rate.",
                   "work": "\\(r=0.004\\)"
                 },
                 {
-                  "explain": "After one month interest is added and a repayment is taken.",
+                  "explain": "After one month add interest and subtract the payment.",
                   "work": "\\(A_1=532\\,000(1.004)-M\\)"
                 },
                 {
@@ -26177,7 +26177,7 @@
                   "work": "\\(A_2=532\\,000(1.004)^2-M(1.004+1)\\)"
                 },
                 {
-                  "explain": "Continue to n months.",
+                  "explain": "Extend the pattern.",
                   "work": "\\(A_n=532\\,000(1.004)^n-M(1+1.004+\\ldots+1.004^{n-1})\\)"
                 },
                 {
@@ -26185,7 +26185,7 @@
                   "work": "\\(1+\\ldots+1.004^{n-1}=\\dfrac{1.004^n-1}{0.004}\\)"
                 },
                 {
-                  "explain": "Since \\(1 \\div 0.004 = 250\\), the result follows.",
+                  "explain": "Substitute.",
                   "work": "\\(A_n=532\\,000(1.004)^n-250M(1.004^n-1)\\)"
                 }
               ],
@@ -26215,15 +26215,15 @@
               "hint": "The loan is zero after 300 months.",
               "steps": [
                 {
-                  "explain": "25 years is 300 months and then nothing is owing.",
+                  "explain": "The loan is repaid after 300 months.",
                   "work": "\\(n=300,\\quad A_{300}=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Set the balance to zero.",
                   "work": "\\(0=532\\,000(1.004)^{300}-250M(1.004^{300}-1)\\)"
                 },
                 {
-                  "explain": "Make M the subject.",
+                  "explain": "Make \\(M\\) the subject.",
                   "work": "\\(M=\\dfrac{532\\,000(1.004)^{300}}{250(1.004^{300}-1)}\\)"
                 },
                 {
@@ -26257,23 +26257,23 @@
               "hint": "The repayment scales with the principal.",
               "steps": [
                 {
-                  "explain": "Original interest: total repaid minus the loan.",
+                  "explain": "Find the total interest on the original loan.",
                   "work": "\\(3048.34\\times300-532\\,000=382\\,502\\)"
                 },
                 {
-                  "explain": "With a 20% deposit he borrows 80%.",
+                  "explain": "The new loan is smaller after the deposit.",
                   "work": "\\(0.8\\times532\\,000=425\\,600\\)"
                 },
                 {
-                  "explain": "The repayment is also 80%.",
+                  "explain": "The repayment scales with the loan.",
                   "work": "\\(0.8\\times3048.34=2438.672\\)"
                 },
                 {
-                  "explain": "New interest.",
+                  "explain": "Find the new total interest.",
                   "work": "\\(2438.672\\times300-425\\,600=306\\,001.60\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract to find the saving.",
                   "work": "\\(382\\,502-306\\,001.60=76\\,500.40\\)"
                 },
                 {

@@ -19124,7 +19124,7 @@
           "hint": "A logarithm needs a positive input.",
           "steps": [
             {
-              "explain": "The input of a logarithm must be positive.",
+              "explain": "A logarithm only accepts a positive input, so set the inside greater than zero.",
               "work": "\\(2x-3>0\\)"
             },
             {
@@ -19136,7 +19136,7 @@
               "work": "\\(x>\\dfrac32\\)"
             },
             {
-              "explain": "Write as an interval with an open end.",
+              "explain": "Write the domain in interval notation with a round bracket, since the end is excluded.",
               "work": "\\(\\left(\\dfrac32,\\infty\\right)\\)"
             },
             {

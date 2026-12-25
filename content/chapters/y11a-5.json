@@ -9361,19 +9361,19 @@
           "hint": "Reflect first, then shift.",
           "steps": [
             {
-              "explain": "Reflection in the x-axis changes the sign of y.",
+              "explain": "Reflecting in the x-axis changes the sign of the whole function.",
               "work": "\\(y=-(3^x+2)\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the negative.",
               "work": "\\(y=-3^x-2\\)"
             },
             {
-              "explain": "Moving down 2 subtracts 2.",
+              "explain": "A translation down 2 units subtracts 2.",
               "work": "\\(y=-3^x-2-2\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Collect the constants.",
               "work": "\\(y=-3^x-4\\)"
             },
             {
@@ -22125,11 +22125,11 @@
           "hint": "Isolate the absolute value first.",
           "steps": [
             {
-              "explain": "Add 2 to both sides.",
+              "explain": "An absolute value equal to 5 means the inside is 5 or −5.",
               "work": "\\(|3x-4|=5\\)"
             },
             {
-              "explain": "Write two cases.",
+              "explain": "Write both equations.",
               "work": "\\(3x-4=5\\quad\\text{or}\\quad3x-4=-5\\)"
             },
             {

@@ -8044,19 +8044,19 @@
           "hint": "Write everything in terms of \\(\\ln2\\) and \\(\\ln3\\).",
           "steps": [
             {
-              "explain": "Bring down the powers in the numerator.",
+              "explain": "Use the power law to bring each exponent in front of the logarithm.",
               "work": "\\(\\ln8^x=3x\\ln2,\\quad3\\ln3^x=3x\\ln3\\)"
             },
             {
-              "explain": "Factorise the numerator.",
+              "explain": "Factorise the top.",
               "work": "\\(3x(\\ln2+\\ln3)\\)"
             },
             {
-              "explain": "Simplify the denominator.",
+              "explain": "Rewrite the bottom using \\(\\ln 9\\) and \\(\\ln 8\\) and subtract.",
               "work": "\\(2\\ln3+3\\ln2-\\ln2=2(\\ln3+\\ln2)\\)"
             },
             {
-              "explain": "Cancel the common bracket.",
+              "explain": "Cancel the common factor.",
               "work": "\\(\\dfrac{3x}{2}\\)"
             },
             {
@@ -11782,11 +11782,11 @@
           "hint": "Let \\(u=3^x\\).",
           "steps": [
             {
-              "explain": "Set the two expressions equal.",
+              "explain": "Intersections satisfy both equations.",
               "work": "\\(9^x+4=13-8\\times3^x\\)"
             },
             {
-              "explain": "Let u stand for 3 to the x.",
+              "explain": "Let \\(u=3^x\\) and collect terms.",
               "work": "\\(u^2+8u-9=0\\)"
             },
             {
@@ -11794,11 +11794,11 @@
               "work": "\\((u-1)(u+9)=0\\)"
             },
             {
-              "explain": "3 to the x is positive, so \\(u = 1\\).",
+              "explain": "A power is positive, so reject the negative root.",
               "work": "\\(3^x=1\\Rightarrow x=0\\)"
             },
             {
-              "explain": "Find y.",
+              "explain": "Find the y-value.",
               "work": "\\(y=9^0+4=5\\)"
             },
             {

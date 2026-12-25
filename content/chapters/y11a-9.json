@@ -6837,27 +6837,27 @@
           "hint": "Normal gradient is the negative reciprocal.",
           "steps": [
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate to get the gradient function.",
               "work": "\\(y'=4x^3-6\\)"
             },
             {
-              "explain": "Tangent gradient at \\(x = 2\\).",
+              "explain": "Evaluate it at \\(x=2\\).",
               "work": "\\(m_T=26\\)"
             },
             {
-              "explain": "Find the point.",
+              "explain": "Find the y-value of the point.",
               "work": "\\(y=16-12-3=1\\)"
             },
             {
-              "explain": "Normal gradient.",
+              "explain": "The normal gradient is the negative reciprocal.",
               "work": "\\(m_N=-\\dfrac1{26}\\)"
             },
             {
-              "explain": "Point-gradient form.",
+              "explain": "Use point-gradient form.",
               "work": "\\(y-1=-\\dfrac1{26}(x-2)\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Multiply by 26 and rearrange.",
               "work": "\\(x+26y-28=0\\)"
             },
             {

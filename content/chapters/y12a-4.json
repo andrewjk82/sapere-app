@@ -21103,19 +21103,19 @@
           "hint": "Write \\(3^x\\) as a power of \\(e\\).",
           "steps": [
             {
-              "explain": "Rewrite with base e.",
+              "explain": "Rewrite the power of 3 as a power of \\(e\\).",
               "work": "\\(3^x=e^{x\\ln3}\\)"
             },
             {
-              "explain": "Integrate the exponential.",
+              "explain": "Use the rule for integrating an exponential.",
               "work": "\\(\\int e^{kx}dx=\\dfrac{e^{kx}}{k}+C\\)"
             },
             {
-              "explain": "Here k is \\(\\ln 3\\).",
+              "explain": "Apply it with \\(k=\\ln 3\\).",
               "work": "\\(\\dfrac{e^{x\\ln3}}{\\ln3}+C\\)"
             },
             {
-              "explain": "Change back.",
+              "explain": "Change back to base 3.",
               "work": "\\(\\dfrac{3^x}{\\ln3}+C\\)"
             },
             {
@@ -21154,23 +21154,23 @@
           "hint": "Build \\(2x\\) inside the integral.",
           "steps": [
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the derivative to recover the function.",
               "work": "\\(f(x)=\\int3xe^{x^2}dx\\)"
             },
             {
-              "explain": "The derivative of \\(x^{2}\\) is \\(2x\\).",
+              "explain": "Make the integrand match the derivative of \\(e^{x^2}\\).",
               "work": "\\(f(x)=\\dfrac32\\int2xe^{x^2}dx\\)"
             },
             {
-              "explain": "Use the exponential rule.",
+              "explain": "Integrate.",
               "work": "\\(f(x)=\\dfrac32e^{x^2}+C\\)"
             },
             {
-              "explain": "Substitute (0, 4).",
+              "explain": "Use the given point.",
               "work": "\\(4=\\dfrac32+C\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for the constant.",
               "work": "\\(C=\\dfrac52\\)"
             },
             {

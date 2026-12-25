@@ -10601,11 +10601,11 @@
               "hint": "Probabilities add to 1.",
               "steps": [
                 {
-                  "explain": "All probabilities add to 1.",
+                  "explain": "The probabilities must total 1.",
                   "work": "\\(0.1+2a+5a+a=1\\)"
                 },
                 {
-                  "explain": "Collect terms.",
+                  "explain": "Collect like terms.",
                   "work": "\\(8a+0.1=1\\)"
                 },
                 {
@@ -10652,15 +10652,15 @@
               "hint": "\\(E(X)=\\sum xp(x)\\).",
               "steps": [
                 {
-                  "explain": "Write the formula.",
+                  "explain": "The expected value is the sum of each score times its probability.",
                   "work": "\\(E(X)=0\\times0.1+1\\times2a+2\\times5a+3\\times a\\)"
                 },
                 {
-                  "explain": "Collect.",
+                  "explain": "Simplify.",
                   "work": "\\(E(X)=15a\\)"
                 },
                 {
-                  "explain": "Substitute a.",
+                  "explain": "Substitute the value of \\(a\\).",
                   "work": "\\(E(X)=15\\times\\dfrac{9}{80}\\)"
                 },
                 {
@@ -10703,19 +10703,19 @@
               "hint": "Divide by the average per level.",
               "steps": [
                 {
-                  "explain": "On average each level gives 1.6875 star points.",
+                  "explain": "Use the expected points per level.",
                   "work": "\\(E(X)=1.6875\\)"
                 },
                 {
-                  "explain": "Divide the cost by the average.",
+                  "explain": "Divide the target by it.",
                   "work": "\\(50\\div1.6875=29.6\\ldots\\)"
                 },
                 {
-                  "explain": "A part level is not possible, so round up.",
+                  "explain": "Round up, since levels are whole.",
                   "work": "\\(n=30\\)"
                 },
                 {
-                  "explain": "Check.",
+                  "explain": "Check that this many levels reaches the target.",
                   "work": "\\(30\\times1.6875=50.6\\)"
                 },
                 {
