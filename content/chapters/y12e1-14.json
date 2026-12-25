@@ -12911,7 +12911,7 @@
               "work": "\\(0<P<k\\)"
             },
             {
-              "explain": "Whether P increases or decreases depends on the sign of \\(dP/dt\\), so check each factor.",
+              "explain": "Whether P increases or decreases depends on the sign of \\(\\dfrac{dP}{dt}\\), so check each factor.",
               "work": "\\(\\dfrac{dP}{dt}=a\\times\\left(1-\\dfrac{P}{k}\\right)\\times P\\)"
             },
             {
@@ -12936,13 +12936,13 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B needs dP/dt \\(= 0 (P = 0\\) or \\(P = k)\\). C needs P greater than k."
+              "work": "B needs \\dfrac{dP}{dt} \\(= 0 (P = 0\\) or \\(P = k)\\). C needs P greater than k."
             }
           ],
           "keyPoints": [
             {
               "text": "must be true",
-              "note": "Check the sign of \\(dP/dt\\)."
+              "note": "Check the sign of \\(\\dfrac{dP}{dt}\\)."
             }
           ],
           "timeLimit": 60,

@@ -3255,7 +3255,7 @@
                 },
                 {
                   "explain": "The side vertex makes the angle \\(\\theta\\) (half of \\(2\\theta )\\) with that radius. Use tangent in the right triangle.",
-                  "work": "\\(\\tan\\theta=\\dfrac{\\frac{\\sqrt2}{2}}{r+\\frac{\\sqrt2}{2}}\\)"
+                  "work": "\\(\\tan\\theta=\\dfrac{\\dfrac{\\sqrt2}{2}}{r+\\dfrac{\\sqrt2}{2}}\\)"
                 },
                 {
                   "explain": "Tangent is opposite over adjacent.",
@@ -3293,7 +3293,7 @@
                 "number": "14di",
                 "origin": "teacher"
               },
-              "answer": "A unit square has half-diagonal \\(\\dfrac{\\sqrt2}{2}\\). So \\(\\tan\\theta=\\dfrac{\\frac{\\sqrt2}{2}}{r+\\frac{\\sqrt2}{2}}\\), giving \\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\).",
+              "answer": "A unit square has half-diagonal \\(\\dfrac{\\sqrt2}{2}\\). So \\(\\tan\\theta=\\dfrac{\\dfrac{\\sqrt2}{2}}{r+\\dfrac{\\sqrt2}{2}}\\), giving \\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\).",
               "manual": true
             },
             {
@@ -3328,7 +3328,7 @@
                 },
                 {
                   "explain": "Divide R by r. The factor \\(\\dfrac{1}{\\sqrt{2}}\\) cancels.",
-                  "work": "\\(\\dfrac Rr=\\dfrac{\\frac{1}{\\tan\\theta}+1}{\\frac{1}{\\tan\\theta}-1}\\)"
+                  "work": "\\(\\dfrac Rr=\\dfrac{\\dfrac{1}{\\tan\\theta}+1}{\\dfrac{1}{\\tan\\theta}-1}\\)"
                 },
                 {
                   "explain": "Each term is multiplied by \\(\\tan\\theta\\).",
@@ -3432,7 +3432,7 @@
                 "\\(\\dfrac{1+\\tan36^\\circ}{1-\\tan36^\\circ}\\approx6.31\\)",
                 "\\(\\dfrac{1+\\tan45^\\circ}{1-\\tan45^\\circ}\\), which is unbounded",
                 "\\(\\dfrac{1+\\tan30^\\circ}{1-\\tan30^\\circ}\\approx3.73\\)",
-                "\\(\\dfrac{1+\\tan\\frac{180^\\circ}{17}}{1-\\tan\\frac{180^\\circ}{17}}\\approx1.46\\)"
+                "\\(\\dfrac{1+\\tan\\dfrac{180^\\circ}{17}}{1-\\tan\\dfrac{180^\\circ}{17}}\\approx1.46\\)"
               ],
               "answer": 0
             }
