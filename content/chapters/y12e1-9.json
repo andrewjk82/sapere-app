@@ -3402,6 +3402,67 @@
             "number": "11g",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram shows a trapezium \\(OPQR\\). If \\(\\overrightarrow{OP}=\\underset{\\sim}{p}\\), \\(\\overrightarrow{OR}=\\underset{\\sim}{r}\\) and using that fact that \\(\\overrightarrow{OP}=3\\overrightarrow{RQ}\\), find an expression for \\(\\overrightarrow{PQ}\\) in terms of \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{r}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"150.0\" x2=\"285.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"285.0\" y1=\"150.0\" x2=\"232.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"45.0\" x2=\"125.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"45.0\" x2=\"45.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"298.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"244.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"113.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text></svg>"
+          },
+          "hint": "Travel from P to Q through O and R.",
+          "steps": [
+            {
+              "explain": "Go from P to Q along the path P, O, R, Q.",
+              "work": "\\(\\overrightarrow{PQ}=\\overrightarrow{PO}+\\overrightarrow{OR}+\\overrightarrow{RQ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"150.0\" x2=\"285.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"285.0\" y1=\"150.0\" x2=\"232.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"45.0\" x2=\"125.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"125.0\" y1=\"45.0\" x2=\"45.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"32.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"298.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"244.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"113.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><line x1=\"285.0\" y1=\"150.0\" x2=\"53.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"45.0,150.0 55.0,146.0 55.0,154.0\" fill=\"#dc2626\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"120.2\" y2=\"51.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"125.0,45.0 122.1,55.4 115.8,50.5\" fill=\"#2563eb\"/><line x1=\"125.0\" y1=\"45.0\" x2=\"224.0\" y2=\"45.0\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"232.0,45.0 222.0,49.0 222.0,41.0\" fill=\"#7c3aed\"/><text x=\"165.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−p</text><text x=\"68.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"178.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">⅓p</text></svg>"
+              }
+            },
+            {
+              "explain": "PO is the reverse of OP.",
+              "work": "\\(\\overrightarrow{PO}=-\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "From OP = 3RQ, divide by 3.",
+              "work": "\\(\\overrightarrow{RQ}=\\dfrac13\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Substitute all three.",
+              "work": "\\(-\\underset{\\sim}{p}+\\underset{\\sim}{r}+\\dfrac13\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Collect the p terms.",
+              "work": "\\(\\overrightarrow{PQ}=\\underset{\\sim}{r}-\\dfrac23\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign of p wrong. C subtracts the third. D multiplies by 3 instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "Vector path."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{r}-\\dfrac23\\underset{\\sim}{p}\\)",
+            "\\(\\underset{\\sim}{r}+\\dfrac23\\underset{\\sim}{p}\\)",
+            "\\(\\underset{\\sim}{r}-\\dfrac43\\underset{\\sim}{p}\\)",
+            "\\(\\underset{\\sim}{r}+2\\underset{\\sim}{p}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11929,6 +11990,61 @@
             "\\(\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following vectors is perpendicular to \\(\\dbinom{4}{-1}\\) and has a magnitude of 5?",
+          "hint": "Perpendicular means a zero dot product.",
+          "steps": [
+            {
+              "explain": "Test the direction (1, 4) with a dot product.",
+              "work": "\\(4(1)+(-1)(4)=0\\)"
+            },
+            {
+              "explain": "So (1, 4) is perpendicular.",
+              "work": "\\(\\dbinom14\\)"
+            },
+            {
+              "explain": "Find its length.",
+              "work": "\\(\\sqrt{1^2+4^2}=\\sqrt{17}\\)"
+            },
+            {
+              "explain": "Divide by the length to get a unit vector.",
+              "work": "\\(\\dfrac{1}{\\sqrt{17}}\\dbinom14\\)"
+            },
+            {
+              "explain": "Multiply by 5.",
+              "work": "\\(\\dfrac{5}{\\sqrt{17}}\\dbinom14\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B are parallel to the given vector. C has the wrong length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Unit vector then scale."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(5\\dbinom{-4}{1}\\)",
+            "\\(\\dfrac{5}{\\sqrt{17}}\\dbinom{-4}{1}\\)",
+            "\\(\\dfrac{5}{\\sqrt{15}}\\dbinom{1}{4}\\)",
+            "\\(\\dfrac{5}{\\sqrt{17}}\\dbinom{1}{4}\\)"
+          ],
+          "answer": 3
         }
       ]
     },

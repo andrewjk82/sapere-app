@@ -4047,6 +4047,53 @@
           },
           "answer": "\\(\\tan^{-1}\\dfrac{x}{\\sqrt{1-x^2}}=\\sin^{-1}x\\), so the angle is \\(\\dfrac\\pi2\\).",
           "manual": true
+        },
+        {
+          "id": "knox2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the domain of \\(f(x)=2\\cos^{-1}(\\ln x)\\)?",
+          "hint": "The input of inverse cosine must lie between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Inverse cosine only accepts inputs from −1 to 1.",
+              "work": "\\(-1\\le\\ln x\\le1\\)"
+            },
+            {
+              "explain": "The exponential function is increasing, so apply it to all three parts.",
+              "work": "\\(e^{-1}\\le x\\le e\\)"
+            },
+            {
+              "explain": "All these x are positive, so ln x is defined.",
+              "work": "\\(x>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A treats ln x as x. B and D do not keep ln x in range."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Inside between −1 and 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-1\\le x\\le1\\)",
+            "\\(0<x\\le1\\)",
+            "\\(e^{-1}\\le x\\le e\\)",
+            "\\(-e<x\\le e\\)"
+          ],
+          "answer": 2
         }
       ]
     }

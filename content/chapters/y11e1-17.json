@@ -2152,6 +2152,69 @@
           },
           "answer": "\\(^{16}C_9\\,5^7\\) (equal to \\(^{16}C_7\\,5^7\\)). None of the printed options is correct.",
           "manual": true
+        },
+        {
+          "id": "knox2022-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the coefficient of \\(x^3\\) in the expansion of \\(\\left(2x-\\dfrac{3}{x^2}\\right)^9\\).",
+          "hint": "Write the general term and set the power to 3.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T=\\dbinom9k(2x)^{9-k}\\left(-\\dfrac{3}{x^2}\\right)^k\\)"
+            },
+            {
+              "explain": "Add the powers of x.",
+              "work": "\\(x^{9-k}\\times x^{-2k}=x^{9-3k}\\)"
+            },
+            {
+              "explain": "Set the power equal to 3.",
+              "work": "\\(9-3k=3\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(k=2\\)"
+            },
+            {
+              "explain": "Substitute k = 2.",
+              "work": "\\(\\dbinom92(2)^7(-3)^2\\)"
+            },
+            {
+              "explain": "Evaluate each factor.",
+              "work": "\\(36\\times128\\times9\\)"
+            },
+            {
+              "explain": "Multiply. The square makes the sign positive.",
+              "work": "\\(41472\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B keeps the minus sign. C omits the 9. D uses the wrong k."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "41472",
+            "−41472",
+            "4608",
+            "−489888"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6224,6 +6287,57 @@
           },
           "answer": "Taking a unit square, split it into four squares of side \\(\\dfrac12\\). By the pigeonhole principle two points lie in the same small square, whose diagonal is \\(\\dfrac{\\sqrt2}{2}\\).",
           "manual": true
+        },
+        {
+          "id": "knox2022-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The Year 8 Mathematics class has 25 students. Their teacher marks each student’s birthday on a class calendar. It is known that every month there is at least one birthday. What is the greatest number of students who could be born in the same month?",
+          "hint": "Give every other month exactly one birthday.",
+          "steps": [
+            {
+              "explain": "There are 12 months and each has at least one birthday.",
+              "work": "\\(12\\ \\text{months}\\)"
+            },
+            {
+              "explain": "To make one month as large as possible, give each of the other 11 months just one student.",
+              "work": "\\(11\\ \\text{students}\\)"
+            },
+            {
+              "explain": "The rest all go in the chosen month.",
+              "work": "\\(25-11\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(14\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the number of extra birthdays after one per month. D ignores the other months."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greatest number",
+              "note": "Fill others with one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "12",
+            "13",
+            "14",
+            "25"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -7605,6 +7719,57 @@
             "60 480"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In how many ways can the letters of the word EXCELLENT be arranged?",
+          "hint": "Count the repeated letters.",
+          "steps": [
+            {
+              "explain": "Count the letters.",
+              "work": "\\(9\\ \\text{letters}\\)"
+            },
+            {
+              "explain": "Find the repeats: E appears three times and L twice.",
+              "work": "\\(3\\ \\text{E's},\\ 2\\ \\text{L's}\\)"
+            },
+            {
+              "explain": "Divide 9! by the factorials of the repeats.",
+              "work": "\\(\\dfrac{9!}{3!\\,2!}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{362880}{12}=30240\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is too small. C only divides by 3!. D ignores repeats."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "EXCELLENT",
+              "note": "Repeated letters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "3024",
+            "30240",
+            "60480",
+            "362880"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -10644,6 +10809,63 @@
             "\\(\\dfrac{n!}{\\left(n-(k-1)\\right)!}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "knox2022-e1-q11f",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows a grid consisting of unit squares. Chris needs to travel from point A to point B but can only do so by moving right or down along the grid lines. How many paths are there for Chris?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 212\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"30.0\" x2=\"84.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"60.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"30.0\" x2=\"128.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"260.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"120.0\" x2=\"260.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"30.0\" x2=\"216.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"30.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"30.0\" r=\"6\" fill=\"#1e3a8a\"/><circle cx=\"260.0\" cy=\"180.0\" r=\"6\" fill=\"#1e3a8a\"/><text x=\"25.0\" y=\"35.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"276.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text></svg>"
+          },
+          "hint": "Every path is a sequence of rights and downs.",
+          "steps": [
+            {
+              "explain": "Count the squares across and down on the grid.",
+              "work": "\\(5\\ \\text{across},\\ 5\\ \\text{down}\\)"
+            },
+            {
+              "explain": "Each path uses exactly 5 right moves and 5 down moves.",
+              "work": "\\(10\\ \\text{moves}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 212\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"30.0\" x2=\"84.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"60.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"30.0\" x2=\"128.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"260.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"120.0\" x2=\"260.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"30.0\" x2=\"216.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"30.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polyline points=\"40.0,30.0 84.0,30.0 128.0,30.0 128.0,60.0 128.0,90.0 172.0,90.0 216.0,90.0 216.0,120.0 216.0,150.0 260.0,150.0 260.0,180.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"202.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 right and 5 down, in some order</text><circle cx=\"40.0\" cy=\"30.0\" r=\"6\" fill=\"#1e3a8a\"/><circle cx=\"260.0\" cy=\"180.0\" r=\"6\" fill=\"#1e3a8a\"/><text x=\"25.0\" y=\"35.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"276.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Choose which 5 of the 10 moves go right.",
+              "work": "\\(\\dbinom{10}{5}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{10!}{5!\\,5!}=252\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B counts squares. C allows any mix of 10 moves. D orders 10 distinct moves."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "paths",
+              "note": "Choose the right moves."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "252",
+            "25",
+            "1024",
+            "3628800"
+          ],
+          "answer": 0
         }
       ]
     },

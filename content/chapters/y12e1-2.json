@@ -3925,6 +3925,64 @@
           },
           "answer": "Proven by induction.",
           "manual": true
+        },
+        {
+          "id": "knox2022-e1-q12c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use the principle of mathematical induction to show that for all integers \\(n\\ge1\\), \\(3\\times5^{2n+1}+2^{3n+1}\\) is divisible by 17.",
+          "hint": "Write the k + 1 term using the k term.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(3\\times5^3+2^4=391\\)"
+            },
+            {
+              "explain": "Factor it.",
+              "work": "\\(391=17\\times23\\)"
+            },
+            {
+              "explain": "Assume true for n = k with M an integer.",
+              "work": "\\(3\\times5^{2k+1}+2^{3k+1}=17M\\)"
+            },
+            {
+              "explain": "Write the expression for n = k + 1.",
+              "work": "\\(3\\times5^{2k+3}+2^{3k+4}\\)"
+            },
+            {
+              "explain": "Separate the extra powers.",
+              "work": "\\(25\\times3\\times5^{2k+1}+8\\times2^{3k+1}\\)"
+            },
+            {
+              "explain": "Write 8 as 25 minus 17.",
+              "work": "\\(25\\left(3\\times5^{2k+1}+2^{3k+1}\\right)-17\\times2^{3k+1}\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(25(17M)-17\\times2^{3k+1}=17\\left(25M-2^{3k+1}\\right)\\)"
+            },
+            {
+              "explain": "So it is divisible by 17. Since it holds for n = 1 and passes from k to k + 1, it holds for all n ≥ 1.",
+              "work": "\\(\\text{true for all }n\\ge1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 17",
+              "note": "Induction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\) since \\(391=17\\times23\\). The step gives \\(25(17M)-17\\times2^{3k+1}\\), divisible by 17.",
+          "manual": true
         }
       ]
     }

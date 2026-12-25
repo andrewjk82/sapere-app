@@ -3425,6 +3425,61 @@
             "number": "12a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The random variable \\(X\\) is distributed binomially such that \\(X\\sim\\text{Bin}(n,0.2)\\). If the mean of \\(X\\) is double the size of the standard deviation of \\(X\\), what is the size of \\(n\\)?",
+          "hint": "Mean is np, standard deviation is √(np(1−p)).",
+          "steps": [
+            {
+              "explain": "Write the mean.",
+              "work": "\\(\\mu=np=0.2n\\)"
+            },
+            {
+              "explain": "Write the standard deviation.",
+              "work": "\\(\\sigma=\\sqrt{np(1-p)}=\\sqrt{0.16n}\\)"
+            },
+            {
+              "explain": "The mean is twice the standard deviation.",
+              "work": "\\(0.2n=2\\sqrt{0.16n}\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(0.04n^2=0.64n\\)"
+            },
+            {
+              "explain": "Since n is not 0, divide by 0.04n.",
+              "work": "\\(n=16\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Substituting the others does not give mean = 2 standard deviations."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "double",
+              "note": "Set up and square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "8",
+            "12",
+            "16"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -5134,6 +5189,179 @@
             "0.1131"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Tomatoes are considered to be either determinate or indeterminate. Mario buys tomatoes from his local store where the tomatoes are twice as likely to be sourced from Farm A than Farm B. It is known that 60% of Farm A’s tomatoes are determinate while 70% of Farm B’s tomatoes are determinate. Mario cannot tell the difference between these tomatoes from their appearance.",
+          "parts": [
+            {
+              "id": "knox2022-e1-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the probability that a randomly selected tomato is determinate is \\(\\dfrac{19}{30}\\).",
+              "hint": "Add the two farm cases.",
+              "steps": [
+                {
+                  "explain": "Twice as likely from A means these probabilities.",
+                  "work": "\\(P(A)=\\dfrac23,\\ P(B)=\\dfrac13\\)"
+                },
+                {
+                  "explain": "Add the two ways to get a determinate tomato.",
+                  "work": "\\(\\dfrac23\\times\\dfrac35+\\dfrac13\\times\\dfrac{7}{10}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(\\dfrac25+\\dfrac{7}{30}\\)"
+                },
+                {
+                  "explain": "Use a common denominator.",
+                  "work": "\\(\\dfrac{12}{30}+\\dfrac{7}{30}=\\dfrac{19}{30}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Total probability."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac23(0.6)+\\dfrac13(0.7)=\\dfrac{19}{30}\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-e1-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Mario buys ten tomatoes. Find the probability, correct to two decimal places, that no more than eight of these are determinate.",
+              "hint": "Subtract the cases 9 and 10 from 1.",
+              "steps": [
+                {
+                  "explain": "The number determinate is binomial.",
+                  "work": "\\(X\\sim B\\left(10,\\dfrac{19}{30}\\right)\\)"
+                },
+                {
+                  "explain": "Use the complement.",
+                  "work": "\\(P(X\\le8)=1-P(9)-P(10)\\)"
+                },
+                {
+                  "explain": "Calculate P(9).",
+                  "work": "\\(\\dbinom{10}{9}\\left(\\dfrac{19}{30}\\right)^9\\left(\\dfrac{11}{30}\\right)=0.0601\\)"
+                },
+                {
+                  "explain": "Calculate P(10).",
+                  "work": "\\(\\left(\\dfrac{19}{30}\\right)^{10}=0.0104\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(1-0.0705=0.93\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is P(X ≥ 9). C leaves out P(9). D is the answer to part (iii)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "no more than eight",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.93",
+                "0.07",
+                "0.99",
+                "0.84"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-e1-q13ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Mario buys 33 tomatoes to make a batch of tomato paste and knows from his grandmother that at least 55% of the tomatoes should be determinate to achieve a fine paste. By using a normal approximation to the sample proportion, determine the approximate probability that the tomato paste produced will be considered fine.",
+              "hint": "Find the z-score of 0.55.",
+              "steps": [
+                {
+                  "explain": "The mean of the sample proportion is p.",
+                  "work": "\\(\\mu=\\dfrac{19}{30}\\)"
+                },
+                {
+                  "explain": "The variance is p(1−p) over n.",
+                  "work": "\\(\\sigma^2=\\dfrac{19\\times11}{900\\times33}=\\dfrac{19}{2700}\\)"
+                },
+                {
+                  "explain": "Take the square root.",
+                  "work": "\\(\\sigma=0.0839\\)"
+                },
+                {
+                  "explain": "Find the z-score.",
+                  "work": "\\(z=\\dfrac{0.55-0.6333}{0.0839}\\approx-1\\)"
+                },
+                {
+                  "explain": "About 68% lie within one standard deviation, so 34% lie between −1 and 0.",
+                  "work": "\\(P(Z\\ge-1)=0.34+0.5\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(0.84\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the lower tail. C is the middle 68%. D uses two standard deviations."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "normal approximation",
+                  "note": "z-score."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.84",
+                "0.16",
+                "0.68",
+                "0.97"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     }

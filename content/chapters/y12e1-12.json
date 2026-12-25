@@ -5313,6 +5313,187 @@
             "\\(\\dfrac{5}{\\sqrt{1-25x^2}}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "knox2022-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which is equal to \\(\\int\\dfrac{2}{2+x^2}\\,dx\\)?",
+          "hint": "Match the form a² + x².",
+          "steps": [
+            {
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac xa+c\\)"
+            },
+            {
+              "explain": "Here a² = 2, so find a.",
+              "work": "\\(a=\\sqrt2\\)"
+            },
+            {
+              "explain": "Take the constant 2 outside the integral.",
+              "work": "\\(2\\int\\dfrac{dx}{2+x^2}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(2\\times\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
+            },
+            {
+              "explain": "Simplify 2 divided by root 2.",
+              "work": "\\(\\dfrac{2}{\\sqrt2}=\\sqrt2\\)"
+            },
+            {
+              "explain": "State the result.",
+              "work": "\\(\\sqrt2\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A forgets the 2 over a. B forgets the numerator 2. D forgets to divide by a."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Inverse tangent."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(\\sqrt2\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(2\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "knox2022-e1-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "knox2022-e1-q13bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(\\dfrac{d}{dx}\\left[\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)\\right]=2\\dfrac{d}{dx}\\left[\\tan^{-1}e^x\\right]\\)",
+              "hint": "Use the chain rule on each side.",
+              "steps": [
+                {
+                  "explain": "Use the derivative of inverse tangent.",
+                  "work": "\\(\\dfrac{d}{dx}\\tan^{-1}f=\\dfrac{f'}{1+f^2}\\)"
+                },
+                {
+                  "explain": "Differentiate the inside.",
+                  "work": "\\(f'=\\dfrac{e^x+e^{-x}}{2}\\)"
+                },
+                {
+                  "explain": "Simplify the denominator.",
+                  "work": "\\(1+\\left(\\dfrac{e^x-e^{-x}}2\\right)^2=\\dfrac{(e^x+e^{-x})^2}{4}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{2}{e^x+e^{-x}}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by the exponential.",
+                  "work": "\\(\\dfrac{2e^x}{e^{2x}+1}\\)"
+                },
+                {
+                  "explain": "Differentiate the right side.",
+                  "work": "\\(2\\times\\dfrac{e^x}{1+e^{2x}}\\)"
+                },
+                {
+                  "explain": "The two sides are equal.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "Both sides equal \\(\\dfrac{2e^x}{e^{2x}+1}\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-e1-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, state the relationship between \\(\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)\\) and \\(\\tan^{-1}e^x\\).",
+              "hint": "Functions with equal derivatives differ by a constant.",
+              "steps": [
+                {
+                  "explain": "Equal derivatives mean the functions differ by a constant.",
+                  "work": "\\(\\tan^{-1}\\dfrac{e^x-e^{-x}}2=2\\tan^{-1}e^x+C\\)"
+                },
+                {
+                  "explain": "Put x = 0.",
+                  "work": "\\(0=2\\times\\dfrac{\\pi}{4}+C\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(C=-\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "State the relationship.",
+                  "work": "\\(2\\tan^{-1}e^x-\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the constant. C has its sign wrong. D forgets the factor 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "relationship",
+                  "note": "Find the constant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)=2\\tan^{-1}e^x-\\dfrac{\\pi}{2}\\)",
+                "\\(\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)=2\\tan^{-1}e^x\\)",
+                "\\(\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)=2\\tan^{-1}e^x+\\dfrac{\\pi}{2}\\)",
+                "\\(\\tan^{-1}\\left(\\dfrac{e^x-e^{-x}}{2}\\right)=\\tan^{-1}e^x-\\dfrac{\\pi}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9794,6 +9975,132 @@
             "\\(\\dfrac{2-\\sqrt2}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q14d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "knox2022-e1-q14di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{x^2}{x+1}=x-1+\\dfrac{1}{x+1}\\)",
+              "hint": "Start from the right side.",
+              "steps": [
+                {
+                  "explain": "Start with the right side and use a common denominator.",
+                  "work": "\\(\\dfrac{(x-1)(x+1)+1}{x+1}\\)"
+                },
+                {
+                  "explain": "Expand the difference of squares.",
+                  "work": "\\(\\dfrac{x^2-1+1}{x+1}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{x^2}{x+1}\\)"
+                },
+                {
+                  "explain": "This is the left side.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Common denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "\\(x-1+\\dfrac1{x+1}=\\dfrac{(x-1)(x+1)+1}{x+1}=\\dfrac{x^2}{x+1}\\).",
+              "manual": true
+            },
+            {
+              "id": "knox2022-e1-q14dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Use the substitution \\(u=\\sqrt{x-1}\\) to find the exact value of \\(\\int_2^5\\dfrac{x-1}{x-1+\\sqrt{x-1}}\\,dx\\)",
+              "hint": "Write dx in terms of du.",
+              "steps": [
+                {
+                  "explain": "Square the substitution and differentiate.",
+                  "work": "\\(u^2=x-1,\\ dx=2u\\,du\\)"
+                },
+                {
+                  "explain": "Change the limits.",
+                  "work": "\\(x=2:\\ u=1,\\quad x=5:\\ u=2\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\int_1^2\\dfrac{u^2}{u^2+u}\\,2u\\,du\\)"
+                },
+                {
+                  "explain": "Cancel a factor of u.",
+                  "work": "\\(2\\int_1^2\\dfrac{u^2}{u+1}\\,du\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(2\\int_1^2\\left(u-1+\\dfrac1{u+1}\\right)du\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(2\\left[\\dfrac{u^2}{2}-u+\\ln(u+1)\\right]_1^2\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(2\\left[\\ln3-\\left(-\\dfrac12+\\ln2\\right)\\right]\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(1+2\\ln\\dfrac32\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the 2. C halves only the log. D ignores the lower limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Rewrite in u."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1+2\\ln\\dfrac32\\)",
+                "\\(\\dfrac12+\\ln\\dfrac32\\)",
+                "\\(1+\\ln\\dfrac32\\)",
+                "\\(2+2\\ln3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11267,6 +11574,69 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int_{\\frac{\\pi}{9}}^{\\frac{\\pi}{6}}2\\cos^2 3x\\,dx\\)",
+          "hint": "Use the double angle identity to remove the square.",
+          "steps": [
+            {
+              "explain": "Use the identity for cosine squared.",
+              "work": "\\(\\cos^2 3x=\\dfrac12(1+\\cos6x)\\)"
+            },
+            {
+              "explain": "Multiply by 2.",
+              "work": "\\(2\\cos^23x=1+\\cos6x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[x+\\dfrac{\\sin6x}{6}\\right]_{\\frac{\\pi}{9}}^{\\frac{\\pi}{6}}\\)"
+            },
+            {
+              "explain": "Upper limit: sin π = 0.",
+              "work": "\\(\\dfrac{\\pi}{6}+0\\)"
+            },
+            {
+              "explain": "Lower limit: sin(2π/3) is root 3 over 2.",
+              "work": "\\(\\dfrac{\\pi}{9}+\\dfrac{\\sqrt3}{12}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{\\pi}{6}-\\dfrac{\\pi}{9}-\\dfrac{\\sqrt3}{12}\\)"
+            },
+            {
+              "explain": "Combine the π terms.",
+              "work": "\\(\\dfrac{\\pi}{18}-\\dfrac{\\sqrt3}{12}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has a sign error. C forgets to divide by 6. D halves everything."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Identity first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{18}-\\dfrac{\\sqrt3}{12}\\)",
+            "\\(\\dfrac{\\pi}{18}+\\dfrac{\\sqrt3}{12}\\)",
+            "\\(\\dfrac{\\pi}{18}-\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac{\\pi}{36}-\\dfrac{\\sqrt3}{24}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

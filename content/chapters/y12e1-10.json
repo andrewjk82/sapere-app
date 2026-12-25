@@ -2307,6 +2307,131 @@
             "\\(\\dfrac{mg}{F}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "knox2022-e1-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Forces of \\(6N\\), \\(3N\\) and \\(2N\\) act on an object, considered point A, as shown in the diagram. The vector sum of these forces acting on the object at point \\(A\\) is called the resultant force. The force 6N is acting along a horizontal plane.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 200\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"175.0\" x2=\"207.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"215.0,175.0 205.0,179.0 205.0,171.0\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"175.0\" x2=\"185.3\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"192.2,90.0 185.6,98.5 181.6,91.5\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"175.0\" x2=\"152.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"158.1,61.9 153.9,71.8 148.2,66.1\" fill=\"#1e293b\"/><polyline points=\"103.0,175.0 103.0,173.5 102.9,172.0 102.8,170.4 102.7,168.9 102.5,167.4 102.3,165.9 102.0,164.4 101.7,162.9 101.4,161.5 101.0,160.0 100.6,158.5 100.2,157.1 99.7,155.6 99.1,154.2 98.6,152.8 98.0,151.4 97.3,150.0 96.7,148.7 96.0,147.3 95.2,146.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"107.4,139.0 106.9,138.2 106.4,137.4 105.9,136.6 105.4,135.8 104.9,135.0 104.3,134.2 103.8,133.4 103.2,132.7 102.7,131.9 102.1,131.2 101.5,130.4 101.0,129.7 100.4,129.0 99.7,128.2 99.1,127.5 98.5,126.8 97.9,126.1 97.2,125.4 96.6,124.8 95.9,124.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.2\" y=\"163.3\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><text x=\"118.8\" y=\"118.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15°</text><text x=\"235.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6 N</text><text x=\"214.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3 N</text><text x=\"172.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 N</text><circle cx=\"45.0\" cy=\"175.0\" r=\"6\" fill=\"#1e3a8a\"/><text x=\"28.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "knox2022-e1-q12di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the magnitude of the resultant force, correct to one decimal place.",
+              "hint": "Resolve into horizontal and vertical parts.",
+              "steps": [
+                {
+                  "explain": "Find each angle from the horizontal. The 2 N force is at 30° + 15°.",
+                  "work": "\\(0^\\circ,\\ 30^\\circ,\\ 45^\\circ\\)"
+                },
+                {
+                  "explain": "Add the horizontal components.",
+                  "work": "\\(6+3\\cos30^\\circ+2\\cos45^\\circ=10.012\\)"
+                },
+                {
+                  "explain": "Add the vertical components.",
+                  "work": "\\(3\\sin30^\\circ+2\\sin45^\\circ=2.914\\)"
+                },
+                {
+                  "explain": "Use Pythagoras.",
+                  "work": "\\(R=\\sqrt{10.012^2+2.914^2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 200\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"175.0\" x2=\"207.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"215.0,175.0 205.0,179.0 205.0,171.0\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"175.0\" x2=\"185.3\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"192.2,90.0 185.6,98.5 181.6,91.5\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"175.0\" x2=\"152.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"158.1,61.9 153.9,71.8 148.2,66.1\" fill=\"#1e293b\"/><polyline points=\"103.0,175.0 103.0,173.5 102.9,172.0 102.8,170.4 102.7,168.9 102.5,167.4 102.3,165.9 102.0,164.4 101.7,162.9 101.4,161.5 101.0,160.0 100.6,158.5 100.2,157.1 99.7,155.6 99.1,154.2 98.6,152.8 98.0,151.4 97.3,150.0 96.7,148.7 96.0,147.3 95.2,146.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"107.4,139.0 106.9,138.2 106.4,137.4 105.9,136.6 105.4,135.8 104.9,135.0 104.3,134.2 103.8,133.4 103.2,132.7 102.7,131.9 102.1,131.2 101.5,130.4 101.0,129.7 100.4,129.0 99.7,128.2 99.1,127.5 98.5,126.8 97.9,126.1 97.2,125.4 96.6,124.8 95.9,124.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128.2\" y=\"163.3\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><text x=\"118.8\" y=\"118.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15°</text><text x=\"235.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6 N</text><text x=\"214.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3 N</text><text x=\"172.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 N</text><circle cx=\"45.0\" cy=\"175.0\" r=\"6\" fill=\"#1e3a8a\"/><text x=\"28.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><line x1=\"45.0\" y1=\"175.0\" x2=\"207.5\" y2=\"127.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"215.2,125.5 206.7,132.1 204.5,124.4\" fill=\"#dc2626\"/><text x=\"245.2\" y=\"127.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">resultant</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(R=10.4\\ \\text{N}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B adds the sizes. C is only the horizontal part. D subtracts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "magnitude",
+                  "note": "Components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "10.4 N",
+                "11.0 N",
+                "10.0 N",
+                "7.0 N"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-e1-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the direction of this resultant force, correct to one decimal place.",
+              "hint": "Use tangent of the two components.",
+              "steps": [
+                {
+                  "explain": "The angle satisfies tangent = vertical over horizontal.",
+                  "work": "\\(\\tan\\theta=\\dfrac{2.914}{10.012}\\)"
+                },
+                {
+                  "explain": "Evaluate the ratio.",
+                  "work": "\\(\\tan\\theta=0.2911\\)"
+                },
+                {
+                  "explain": "Take inverse tangent.",
+                  "work": "\\(\\theta=16.2^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is measured from the vertical. C averages the angles. D comes from using sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "direction",
+                  "note": "Inverse tangent."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(16.2^\\circ\\) above the horizontal",
+                "\\(73.8^\\circ\\) above the horizontal",
+                "\\(25.0^\\circ\\) above the horizontal",
+                "\\(17.0^\\circ\\) above the horizontal"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7140,6 +7265,133 @@
             "school": "Killara High School",
             "grade": "12",
             "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2022-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A projectile is launched at an angle \\(30^\\circ\\) to the horizontal and at an initial speed of 60 m/s. By taking the point of projection as the origin, the projectile’s displacement vector \\(\\underset{\\sim}{d}\\) at any time \\(t\\) seconds is \\(\\underset{\\sim}{d}=(30\\sqrt3t)\\underset{\\sim}{i}+(30t-5t^2)\\underset{\\sim}{j}\\). Do not prove this.",
+          "parts": [
+            {
+              "id": "knox2022-e1-q12bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the maximum height of the projectile.",
+              "hint": "Vertical velocity is zero at the top.",
+              "steps": [
+                {
+                  "explain": "The height is the j component.",
+                  "work": "\\(y=30t-5t^2\\)"
+                },
+                {
+                  "explain": "Differentiate for vertical velocity.",
+                  "work": "\\(\\dot y=30-10t\\)"
+                },
+                {
+                  "explain": "Set it to zero.",
+                  "work": "\\(t=3\\)"
+                },
+                {
+                  "explain": "Substitute into the height.",
+                  "work": "\\(y=90-45\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(45\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the second term. C is the initial vertical speed. D is the time of flight times 30."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "Vertical velocity zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "45 m",
+                "90 m",
+                "30 m",
+                "180 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-e1-q12bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact speed of the projectile two seconds after it was launched.",
+              "hint": "Find both velocity components at t = 2.",
+              "steps": [
+                {
+                  "explain": "Differentiate both components.",
+                  "work": "\\(\\dot x=30\\sqrt3,\\ \\dot y=30-10t\\)"
+                },
+                {
+                  "explain": "Put t = 2.",
+                  "work": "\\(\\dot y=10\\)"
+                },
+                {
+                  "explain": "Speed is the length of the velocity vector.",
+                  "work": "\\(\\sqrt{(30\\sqrt3)^2+10^2}\\)"
+                },
+                {
+                  "explain": "Simplify inside the root.",
+                  "work": "\\(\\sqrt{2700+100}=\\sqrt{2800}\\)"
+                },
+                {
+                  "explain": "Take out the square factor.",
+                  "work": "\\(20\\sqrt7\\ \\text{m/s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B adds instead of using Pythagoras. C ignores the vertical part. D adds 30 and 10."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact speed",
+                  "note": "Pythagoras on velocity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(20\\sqrt7\\) m/s",
+                "\\(10\\sqrt{28}+10\\) m/s",
+                "\\(30\\sqrt3\\) m/s",
+                "\\(40\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "12b",
             "origin": "teacher"
           }
         }

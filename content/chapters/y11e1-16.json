@@ -6165,6 +6165,129 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2022-e1-q12a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Suppose \\(\\underset{\\sim}{u}=\\dbinom21\\), \\(\\underset{\\sim}{v}=\\dbinom03\\) and \\(\\theta\\) is the acute angle between them. Show that the exact value of \\(\\sin2\\theta\\) is \\(\\dfrac45\\). Give clear reasoning for your answer.",
+          "hint": "Find cos θ from the dot product.",
+          "steps": [
+            {
+              "explain": "Use the dot product formula for the angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\)"
+            },
+            {
+              "explain": "Calculate the dot product.",
+              "work": "\\(2(0)+1(3)=3\\)"
+            },
+            {
+              "explain": "Calculate both lengths.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt5,\\ |\\underset{\\sim}{v}|=3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\sin^2\\theta=1-\\dfrac15=\\dfrac45\\)"
+            },
+            {
+              "explain": "θ is acute, so sine is positive.",
+              "work": "\\(\\sin\\theta=\\dfrac{2}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Apply the double angle formula.",
+              "work": "\\(\\sin2\\theta=2\\times\\dfrac{2}{\\sqrt5}\\times\\dfrac{1}{\\sqrt5}=\\dfrac45\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Dot product then double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt5}\\), \\(\\sin\\theta=\\dfrac{2}{\\sqrt5}\\), so \\(\\sin2\\theta=\\dfrac45\\).",
+          "manual": true
+        },
+        {
+          "id": "knox2022-e1-q14b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "\\(\\triangle XYZ\\) is a right-angled triangle, with M located along the side \\(YZ\\) as shown. The lengths of \\(YZ\\) and \\(YX\\) are 2 cm and \\(\\sqrt2\\) cm respectively. It is also known that \\(\\angle MXY=\\angle ZXM=\\theta\\). Find the exact length of \\(MY\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 215\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"190.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"60.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"25.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"60.0,178.0 72.0,178.0 72.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"162.0,190.0 162.0,189.0 162.1,188.0 162.1,187.0 162.2,186.1 162.3,185.1 162.5,184.1 162.6,183.1 162.8,182.2 163.0,181.2 163.3,180.2 163.5,179.3 163.8,178.4 164.1,177.4 164.5,176.5 164.8,175.6 165.2,174.7 165.6,173.8 166.1,172.9 166.5,172.0 167.0,171.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"158.3,166.2 158.7,165.5 159.2,164.7 159.6,164.0 160.1,163.3 160.6,162.7 161.0,162.0 161.5,161.3 162.0,160.6 162.5,160.0 163.1,159.3 163.6,158.7 164.2,158.1 164.7,157.4 165.3,156.8 165.9,156.2 166.5,155.6 167.1,155.1 167.7,154.5 168.3,153.9 168.9,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"145.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"45.0\" y=\"195.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Y</text><text x=\"45.0\" y=\"29.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Z</text><text x=\"45.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"215.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">X</text></svg>"
+          },
+          "hint": "The whole angle at X is 2θ.",
+          "steps": [
+            {
+              "explain": "In the large triangle the angle at X is 2θ.",
+              "work": "\\(\\tan2\\theta=\\dfrac{YZ}{YX}=\\dfrac{2}{\\sqrt2}=\\sqrt2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 235 215\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"190.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"60.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"25.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"60.0,178.0 72.0,178.0 72.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"162.0,190.0 162.0,189.0 162.1,188.0 162.1,187.0 162.2,186.1 162.3,185.1 162.5,184.1 162.6,183.1 162.8,182.2 163.0,181.2 163.3,180.2 163.5,179.3 163.8,178.4 164.1,177.4 164.5,176.5 164.8,175.6 165.2,174.7 165.6,173.8 166.1,172.9 166.5,172.0 167.0,171.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"158.3,166.2 158.7,165.5 159.2,164.7 159.6,164.0 160.1,163.3 160.6,162.7 161.0,162.0 161.5,161.3 162.0,160.6 162.5,160.0 163.1,159.3 163.6,158.7 164.2,158.1 164.7,157.4 165.3,156.8 165.9,156.2 166.5,155.6 167.1,155.1 167.7,154.5 168.3,153.9 168.9,153.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"145.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"45.0\" y=\"195.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Y</text><text x=\"45.0\" y=\"29.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Z</text><text x=\"45.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"215.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">X</text><line x1=\"60.0\" y1=\"190.0\" x2=\"60.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"155.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">MY</text><text x=\"128.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">YX = √2</text><line x1=\"60.0\" y1=\"190.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"22.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">YZ = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the double angle formula with t = tan θ.",
+              "work": "\\(\\dfrac{2t}{1-t^2}=\\sqrt2\\)"
+            },
+            {
+              "explain": "Cross multiply.",
+              "work": "\\(2t=\\sqrt2-\\sqrt2t^2\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(t^2+\\sqrt2t-1=0\\)"
+            },
+            {
+              "explain": "Use the quadratic formula. θ is acute so take the positive root.",
+              "work": "\\(t=\\dfrac{-\\sqrt2+\\sqrt6}{2}\\)"
+            },
+            {
+              "explain": "In the small triangle, MY = YX tan θ.",
+              "work": "\\(MY=\\sqrt2\\times\\dfrac{\\sqrt6-\\sqrt2}{2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(MY=\\sqrt3-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B assumes M is the midpoint. C is tan θ itself. D has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact length",
+              "note": "Double angle tangent."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt3-1\\) cm",
+            "\\(1\\) cm",
+            "\\(\\dfrac{\\sqrt6-\\sqrt2}{2}\\) cm",
+            "\\(\\sqrt3+1\\) cm"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14708,6 +14831,129 @@
             "\\(x=2\\tan^{-1}(-5)+2n\\pi\\) or \\(x=\\dfrac{\\pi}{2}+2n\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The ampere (or amp), is a unit used to measure electric current. The current \\(i\\) in amperes, at time \\(t\\), in a circuit is calculated using the equation \\(i=12\\sin t+5\\cos t\\)",
+          "parts": [
+            {
+              "id": "knox2022-e1-q11ei",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Write an expression for \\(i\\) in the form \\(R\\sin(t+\\alpha)\\) where \\(R>0\\) and \\(0\\le\\alpha\\le\\dfrac{\\pi}{2}\\). Give the value of \\(\\alpha\\) in radians correct to two decimal places.",
+              "hint": "Expand R sin(t + α) and compare.",
+              "steps": [
+                {
+                  "explain": "Expand the target form.",
+                  "work": "\\(R\\sin t\\cos\\alpha+R\\cos t\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match the coefficients.",
+                  "work": "\\(R\\cos\\alpha=12,\\ R\\sin\\alpha=5\\)"
+                },
+                {
+                  "explain": "Square and add to find R.",
+                  "work": "\\(R=\\sqrt{12^2+5^2}=13\\)"
+                },
+                {
+                  "explain": "Divide to find α.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{5}{12}\\)"
+                },
+                {
+                  "explain": "Evaluate in radians.",
+                  "work": "\\(\\alpha=0.39\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps 12 and 5. C adds 12 and 5. D has the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expression",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(13\\sin(t+0.39)\\)",
+                "\\(13\\sin(t+1.18)\\)",
+                "\\(17\\sin(t+0.39)\\)",
+                "\\(13\\sin(t-0.39)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "knox2022-e1-q11eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Using the result in part (i) or otherwise, find the maximum current in the circuit and the first time it occurs. Give your answer to two decimal places.",
+              "hint": "Sine is at most 1.",
+              "steps": [
+                {
+                  "explain": "The largest value of sine is 1, so the largest current is R.",
+                  "work": "\\(i_{max}=13\\)"
+                },
+                {
+                  "explain": "This happens when the angle equals π/2.",
+                  "work": "\\(t+0.39=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Use the unrounded α in the calculator.",
+                  "work": "\\(t=1.5708-0.3948\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(t=1.18\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets α. C uses 17. D gives α itself."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first time",
+                  "note": "Set the angle to π/2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Knox Grammar School",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "13 A at \\(t=1.18\\) s",
+                "13 A at \\(t=1.57\\) s",
+                "17 A at \\(t=1.18\\) s",
+                "13 A at \\(t=0.39\\) s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     }

@@ -2427,6 +2427,60 @@
             "\\((x^2-3x+1)(2x^2-16x-2)-1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "knox2022-e1-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Consider the polynomial \\(P(x)=Ax^n+3x^{n-2}-12\\), where \\(A\\neq0\\). When \\(P(x)\\) is divided by \\((x-1)\\), the remainder is \\(-2\\) and when \\(P(x)\\) is divided by \\((x+1)\\), the remainder is \\(-22\\). Show that \\(P(x)\\) is of odd degree, greater than or equal to 3.",
+          "hint": "Use the remainder theorem twice.",
+          "steps": [
+            {
+              "explain": "The remainder on division by x − 1 is P(1).",
+              "work": "\\(P(1)=A+3-12=-2\\)"
+            },
+            {
+              "explain": "Solve for A.",
+              "work": "\\(A=7\\)"
+            },
+            {
+              "explain": "The remainder on division by x + 1 is P(−1).",
+              "work": "\\(7(-1)^n+3(-1)^{n-2}-12=-22\\)"
+            },
+            {
+              "explain": "Note that (−1) to the power n − 2 equals (−1) to the n.",
+              "work": "\\((-1)^{n-2}=(-1)^n\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(10(-1)^n=-10\\)"
+            },
+            {
+              "explain": "So the power of −1 is negative, which means n is odd.",
+              "work": "\\((-1)^n=-1\\)"
+            },
+            {
+              "explain": "A polynomial needs n − 2 ≥ 0, so n ≥ 2, and the smallest odd such value is 3.",
+              "work": "\\(n\\ge3\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "odd degree",
+              "note": "Remainder theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "\\(A=7\\), then \\(10(-1)^n=-10\\) so \\(n\\) is odd; \\(n-2\\ge0\\) and odd gives \\(n\\ge3\\).",
+          "manual": true
         }
       ]
     },
@@ -6070,6 +6124,67 @@
             "\\(a=20,\\ b=-52\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "knox2022-e1-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The graph of the polynomial \\(y=f'(x)\\) is shown. Which of the following MUST be correct about the function \\(y=f(x)\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.0\" y1=\"110.0\" x2=\"277.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"283.0,110.0 276.0,112.8 276.0,107.2\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"194.0\" x2=\"150.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.8,15.0 147.2,15.0\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"150.0\" y=\"1.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"27.5,193.5 28.6,189.5 29.7,185.7 30.9,181.9 32.0,178.3 33.1,174.7 34.2,171.3 35.3,168.0 36.5,164.8 37.6,161.7 38.7,158.7 39.8,155.8 40.9,153.0 42.1,150.3 43.2,147.7 44.3,145.3 45.4,142.9 46.5,140.6 47.7,138.4 48.8,136.3 49.9,134.3 51.0,132.3 52.1,130.5 53.3,128.8 54.4,127.1 55.5,125.5 56.6,124.1 57.7,122.7 58.9,121.3 60.0,120.1 61.1,118.9 62.2,117.9 63.3,116.8 64.5,115.9 65.6,115.1 66.7,114.3 67.8,113.6 68.9,112.9 70.1,112.3 71.2,111.8 72.3,111.4 73.4,111.0 74.5,110.7 75.7,110.4 76.8,110.2 77.9,110.1 79.0,110.0 80.1,110.0 81.3,110.0 82.4,110.1 83.5,110.3 84.6,110.5 85.7,110.7 86.9,111.0 88.0,111.3 89.1,111.7 90.2,112.1 91.3,112.6 92.5,113.1 93.6,113.7 94.7,114.3 95.8,114.9 96.9,115.6 98.1,116.3 99.2,117.0 100.3,117.8 101.4,118.6 102.5,119.4 103.7,120.3 104.8,121.1 105.9,122.0 107.0,123.0 108.1,123.9 109.3,124.9 110.4,125.9 111.5,126.9 112.6,128.0 113.7,129.0 114.9,130.1 116.0,131.2 117.1,132.3 118.2,133.4 119.3,134.5 120.5,135.7 121.6,136.8 122.7,137.9 123.8,139.1 124.9,140.2 126.1,141.4 127.2,142.5 128.3,143.7 129.4,144.8 130.5,146.0 131.7,147.1 132.8,148.3 133.9,149.4 135.0,150.5 136.1,151.6 137.3,152.7 138.4,153.8 139.5,154.9 140.6,155.9 141.7,157.0 142.9,158.0 144.0,159.0 145.1,160.0 146.2,160.9 147.3,161.9 148.5,162.8 149.6,163.7 150.7,164.5 151.8,165.4 152.9,166.2 154.1,166.9 155.2,167.7 156.3,168.4 157.4,169.1 158.5,169.7 159.7,170.3 160.8,170.8 161.9,171.4 163.0,171.8 164.1,172.3 165.3,172.6 166.4,173.0 167.5,173.3 168.6,173.5 169.7,173.7 170.9,173.9 172.0,174.0 173.1,174.0 174.2,174.0 175.3,173.9 176.5,173.8 177.6,173.6 178.7,173.3 179.8,173.0 180.9,172.7 182.1,172.2 183.2,171.7 184.3,171.1 185.4,170.5 186.5,169.8 187.7,169.0 188.8,168.2 189.9,167.2 191.0,166.2 192.1,165.2 193.3,164.0 194.4,162.8 195.5,161.5 196.6,160.1 197.7,158.6 198.9,157.0 200.0,155.4 201.1,153.6 202.2,151.8 203.3,149.9 204.5,147.9 205.6,145.8 206.7,143.6 207.8,141.3 208.9,138.9 210.1,136.5 211.2,133.9 212.3,131.2 213.4,128.4 214.5,125.6 215.7,122.6 216.8,119.5 217.9,116.3 219.0,113.0 220.1,109.6 221.3,106.0 222.4,102.4 223.5,98.7 224.6,94.8 225.7,90.8 226.9,86.7 228.0,82.5 229.1,78.2 230.2,73.7 231.3,69.1 232.5,64.4 233.6,59.6 234.7,54.6 235.8,49.5 236.9,44.3 238.1,39.0 239.2,33.5 240.3,27.9 241.4,22.1 242.5,16.2 243.7,10.2 244.8,4.1 245.9,-2.2 247.0,-8.7 248.1,-15.2 249.3,-22.0 250.4,-28.8 251.5,-35.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"230.0\" y=\"126.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"141.0\" y=\"125.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0</text></svg>"
+          },
+          "hint": "f changes by the signed area under f′.",
+          "steps": [
+            {
+              "explain": "The change in f is the integral of f′.",
+              "work": "\\(f(1)-f(-1)=\\int_{-1}^{1}f'(x)\\,dx\\)"
+            },
+            {
+              "explain": "Between −1 and 1 the graph of f′ is below the axis.",
+              "work": "\\(f'(x)\\le0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M80.0 110.0 L80.0 110.0 L82.3 110.1 L84.7 110.5 L87.0 111.0 L89.3 111.8 L91.7 112.8 L94.0 113.9 L96.3 115.2 L98.7 116.7 L101.0 118.3 L103.3 120.0 L105.7 121.9 L108.0 123.8 L110.3 125.9 L112.7 128.0 L115.0 130.2 L117.3 132.5 L119.7 134.9 L122.0 137.2 L124.3 139.6 L126.7 142.0 L129.0 144.4 L131.3 146.8 L133.7 149.1 L136.0 151.5 L138.3 153.8 L140.7 156.0 L143.0 158.1 L145.3 160.2 L147.7 162.1 L150.0 164.0 L152.3 165.7 L154.7 167.3 L157.0 168.8 L159.3 170.1 L161.7 171.2 L164.0 172.2 L166.3 173.0 L168.7 173.5 L171.0 173.9 L173.3 174.0 L175.7 173.9 L178.0 173.5 L180.3 172.9 L182.7 172.0 L185.0 170.8 L187.3 169.2 L189.7 167.4 L192.0 165.3 L194.3 162.8 L196.7 160.0 L199.0 156.8 L201.3 153.3 L203.7 149.3 L206.0 145.0 L208.3 140.2 L210.7 135.1 L213.0 129.5 L215.3 123.5 L217.7 117.0 L220.0 110.0 L220.0 110.0Z\" fill=\"#fecaca\" fill-opacity=\"1\"/><line x1=\"17.0\" y1=\"110.0\" x2=\"277.4\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"283.0,110.0 276.0,112.8 276.0,107.2\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"194.0\" x2=\"150.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.8,15.0 147.2,15.0\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"150.0\" y=\"1.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"27.5,193.5 28.6,189.5 29.7,185.7 30.9,181.9 32.0,178.3 33.1,174.7 34.2,171.3 35.3,168.0 36.5,164.8 37.6,161.7 38.7,158.7 39.8,155.8 40.9,153.0 42.1,150.3 43.2,147.7 44.3,145.3 45.4,142.9 46.5,140.6 47.7,138.4 48.8,136.3 49.9,134.3 51.0,132.3 52.1,130.5 53.3,128.8 54.4,127.1 55.5,125.5 56.6,124.1 57.7,122.7 58.9,121.3 60.0,120.1 61.1,118.9 62.2,117.9 63.3,116.8 64.5,115.9 65.6,115.1 66.7,114.3 67.8,113.6 68.9,112.9 70.1,112.3 71.2,111.8 72.3,111.4 73.4,111.0 74.5,110.7 75.7,110.4 76.8,110.2 77.9,110.1 79.0,110.0 80.1,110.0 81.3,110.0 82.4,110.1 83.5,110.3 84.6,110.5 85.7,110.7 86.9,111.0 88.0,111.3 89.1,111.7 90.2,112.1 91.3,112.6 92.5,113.1 93.6,113.7 94.7,114.3 95.8,114.9 96.9,115.6 98.1,116.3 99.2,117.0 100.3,117.8 101.4,118.6 102.5,119.4 103.7,120.3 104.8,121.1 105.9,122.0 107.0,123.0 108.1,123.9 109.3,124.9 110.4,125.9 111.5,126.9 112.6,128.0 113.7,129.0 114.9,130.1 116.0,131.2 117.1,132.3 118.2,133.4 119.3,134.5 120.5,135.7 121.6,136.8 122.7,137.9 123.8,139.1 124.9,140.2 126.1,141.4 127.2,142.5 128.3,143.7 129.4,144.8 130.5,146.0 131.7,147.1 132.8,148.3 133.9,149.4 135.0,150.5 136.1,151.6 137.3,152.7 138.4,153.8 139.5,154.9 140.6,155.9 141.7,157.0 142.9,158.0 144.0,159.0 145.1,160.0 146.2,160.9 147.3,161.9 148.5,162.8 149.6,163.7 150.7,164.5 151.8,165.4 152.9,166.2 154.1,166.9 155.2,167.7 156.3,168.4 157.4,169.1 158.5,169.7 159.7,170.3 160.8,170.8 161.9,171.4 163.0,171.8 164.1,172.3 165.3,172.6 166.4,173.0 167.5,173.3 168.6,173.5 169.7,173.7 170.9,173.9 172.0,174.0 173.1,174.0 174.2,174.0 175.3,173.9 176.5,173.8 177.6,173.6 178.7,173.3 179.8,173.0 180.9,172.7 182.1,172.2 183.2,171.7 184.3,171.1 185.4,170.5 186.5,169.8 187.7,169.0 188.8,168.2 189.9,167.2 191.0,166.2 192.1,165.2 193.3,164.0 194.4,162.8 195.5,161.5 196.6,160.1 197.7,158.6 198.9,157.0 200.0,155.4 201.1,153.6 202.2,151.8 203.3,149.9 204.5,147.9 205.6,145.8 206.7,143.6 207.8,141.3 208.9,138.9 210.1,136.5 211.2,133.9 212.3,131.2 213.4,128.4 214.5,125.6 215.7,122.6 216.8,119.5 217.9,116.3 219.0,113.0 220.1,109.6 221.3,106.0 222.4,102.4 223.5,98.7 224.6,94.8 225.7,90.8 226.9,86.7 228.0,82.5 229.1,78.2 230.2,73.7 231.3,69.1 232.5,64.4 233.6,59.6 234.7,54.6 235.8,49.5 236.9,44.3 238.1,39.0 239.2,33.5 240.3,27.9 241.4,22.1 242.5,16.2 243.7,10.2 244.8,4.1 245.9,-2.2 247.0,-8.7 248.1,-15.2 249.3,-22.0 250.4,-28.8 251.5,-35.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"230.0\" y=\"126.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"141.0\" y=\"125.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0</text><text x=\"118.5\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">area below: f ′ &lt; 0</text></svg>"
+              }
+            },
+            {
+              "explain": "So the integral is negative.",
+              "work": "\\(\\int_{-1}^{1}f'(x)\\,dx<0\\)"
+            },
+            {
+              "explain": "Therefore f(1) is less than f(−1).",
+              "work": "\\(f(1)<f(-1)\\)"
+            },
+            {
+              "explain": "Roots of f are not determined by f′ because of the constant of integration, and the degree of f′ cannot be read for certain.",
+              "work": "\\(f=\\int f'\\,dx+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B need not hold: the sketch could be a higher degree. C and D depend on the unknown constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "MUST be correct",
+              "note": "Area under f′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(1)<f(-1)\\)",
+            "\\(y=f(x)\\) is a polynomial of degree 4",
+            "\\(x=-1\\) is a root of multiplicity 2",
+            "\\(x=-1\\) is a root of odd multiplicity"
+          ],
+          "answer": 0
         }
       ]
     },
