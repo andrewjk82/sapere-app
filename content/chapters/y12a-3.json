@@ -4039,6 +4039,120 @@
             "4"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q21",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(f(x)\\) be a continuous function, such that \\(\\displaystyle\\int_1^5 3f(x)\\,dx=12\\).",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q21a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\displaystyle\\int_5^1 f(x)\\,dx=-4\\).",
+              "hint": "Take the constant out, then reverse the limits.",
+              "steps": [
+                {
+                  "explain": "A constant can be taken outside an integral.",
+                  "work": "\\(3\\int_1^5f(x)\\,dx=12\\)"
+                },
+                {
+                  "explain": "Divide by 3.",
+                  "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
+                },
+                {
+                  "explain": "Swapping the limits changes the sign.",
+                  "work": "\\(\\int_5^1f(x)\\,dx=-\\int_1^5f(x)\\,dx\\)"
+                },
+                {
+                  "explain": "State the result.",
+                  "work": "\\(\\int_5^1f(x)\\,dx=-4\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Limits reversed."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\displaystyle\\int_1^5f(x)\\,dx=4\\), and swapping the limits changes the sign.",
+              "manual": true
+            },
+            {
+              "id": "danebank2022-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the value of \\(\\displaystyle\\int_1^2\\big(x+f(x)\\big)dx+\\int_2^5\\big(x+f(x)\\big)dx\\).",
+              "hint": "The two integrals join into one from 1 to 5.",
+              "steps": [
+                {
+                  "explain": "The limits meet at 2, so the integrals join.",
+                  "work": "\\(\\int_1^5\\big(x+f(x)\\big)dx\\)"
+                },
+                {
+                  "explain": "Split into two integrals.",
+                  "work": "\\(\\int_1^5x\\,dx+\\int_1^5f(x)\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate x.",
+                  "work": "\\(\\left[\\dfrac{x^2}{2}\\right]_1^5=\\dfrac{25-1}{2}=12\\)"
+                },
+                {
+                  "explain": "Use the known value for f.",
+                  "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(12+4=16\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "8 uses −4 for f. 28 uses \\(12 \\times 3\\) minus 8. 4 leaves out the x part."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the value",
+                  "note": "Join the intervals."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "16",
+                "8",
+                "28",
+                "4"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21068,6 +21182,175 @@
             "86 800 m²"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a), (b) and (c).",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the area bounded by the curve \\(y=\\dfrac1x\\), the \\(x\\)-axis and the lines \\(x=2\\) and \\(x=6\\) by using the trapezoidal rule with seven function values. Answer correct to three decimal places.",
+              "hint": "Seven function values make six strips.",
+              "steps": [
+                {
+                  "explain": "Six strips between 2 and 6.",
+                  "work": "\\(h=\\dfrac{6-2}{6}=\\dfrac23\\)"
+                },
+                {
+                  "explain": "The x values go up in steps of h.",
+                  "work": "\\(x=2,\\ \\dfrac83,\\ \\dfrac{10}3,\\ 4,\\ \\dfrac{14}3,\\ \\dfrac{16}3,\\ 6\\)"
+                },
+                {
+                  "explain": "Find the heights.",
+                  "work": "\\(y=\\dfrac12,\\ \\dfrac38,\\ \\dfrac3{10},\\ \\dfrac14,\\ \\dfrac3{14},\\ \\dfrac3{16},\\ \\dfrac16\\)"
+                },
+                {
+                  "explain": "Write the rule.",
+                  "work": "\\(A\\approx\\dfrac h2\\left[\\text{first}+\\text{last}+2\\times\\text{others}\\right]\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(A\\approx\\dfrac13\\left[0.66667+2\\times1.32679\\right]\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(A\\approx1.107\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1.099 is the exact integral. 2.214 uses h instead of half h."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "seven function values",
+                  "note": "Six strips."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.107",
+                "1.099",
+                "1.092",
+                "2.214"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "danebank2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Calculate the same area by evaluating \\(\\displaystyle\\int_2^6\\dfrac1x\\,dx\\). Answer correct to 3 decimal places.",
+              "hint": "The integral of \\(1\\div x\\) is \\(\\ln x\\).",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\Big[\\ln x\\Big]_2^6\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(\\ln6-\\ln2\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\ln3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(1.099\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1.107 is the estimate. 0.477 uses log base 10. 1.386 is \\(\\ln 4\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Calculate",
+                  "note": "Exact area."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.099",
+                "1.107",
+                "0.477",
+                "1.386"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "danebank2022-adv-q26c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain the difference between your answers in parts (a) and (b).",
+              "hint": "Think about the shape of the curve.",
+              "steps": [
+                {
+                  "explain": "Find the second derivative to test concavity.",
+                  "work": "\\(y''=\\dfrac{2}{x^3}>0\\ \\text{for}\\ x>0\\)"
+                },
+                {
+                  "explain": "So the curve is concave up.",
+                  "work": "It bends upwards."
+                },
+                {
+                  "explain": "The straight top of each trapezium is a chord, which lies above a concave up curve.",
+                  "work": "Each strip includes extra area."
+                },
+                {
+                  "explain": "So the estimate is larger than the true area.",
+                  "work": "\\(1.107>1.099\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Concavity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "answer": "The curve \\(y=\\dfrac1x\\) is concave up, so each trapezium lies above the curve and the trapezoidal rule overestimates the area.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22581,6 +22864,57 @@
             "\\(\\dfrac{(x^5-3)^3}{3}+C\\)",
             "\\(\\dfrac{x^5(x^5-3)^3}{15}+C\\)",
             "\\(\\dfrac{5(x^5-3)^3}{3}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is \\(\\displaystyle\\int6x^2(4x^3-5)^3\\,dx\\)?",
+          "hint": "\\(x^2\\) is a multiple of the derivative of the bracket.",
+          "steps": [
+            {
+              "explain": "Differentiate the inside of the bracket.",
+              "work": "\\(\\dfrac{d}{dx}(4x^3-5)=12x^2\\)"
+            },
+            {
+              "explain": "Our integrand has \\(6x^{2}\\), which is half of this.",
+              "work": "\\(\\dfrac12\\int12x^2(4x^3-5)^3\\,dx\\)"
+            },
+            {
+              "explain": "Use the reverse chain rule.",
+              "work": "\\(\\dfrac12\\times\\dfrac{(4x^3-5)^4}{4}+C\\)"
+            },
+            {
+              "explain": "Multiply the constants.",
+              "work": "\\(\\dfrac{(4x^3-5)^4}{8}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options integrate the \\(x^{2}\\) factor separately, which is not allowed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{(4x^3-5)^4}{8}+C\\)",
+            "\\(12x(4x^3-5)^4+C\\)",
+            "\\(2x^3(4x^3-5)^4+C\\)",
+            "\\(\\dfrac{2x^3(4x^3-5)^4}{8}+C\\)"
           ],
           "answer": 0
         }

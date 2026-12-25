@@ -26604,6 +26604,128 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "danebank2022-adv-q33",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Ryan opens a bank account. At the start of each month he deposits \\(\\$M\\) into the bank account. At the end of each month, after interest is added into the bank account, the bank withdraws \\(\\$1\\,950\\) from the bank account as a loan repayment. Let \\(A_n\\) be the amount in the bank account after the \\(n\\)th withdrawal. The bank account pays interest of 3.6% per annum compounded monthly.",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q33a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that after the second withdrawal the amount in the bank account is given by: \\(A_2=M\\left[(1.003)^2+(1.003)\\right]-1950(1.003+1)\\).",
+              "hint": "Write \\(A_1\\) first, then \\(A_2\\).",
+              "steps": [
+                {
+                  "explain": "Find the monthly rate.",
+                  "work": "\\(\\dfrac{3.6\\%}{12}=0.3\\%,\\quad\\text{multiplier }1.003\\)"
+                },
+                {
+                  "explain": "Month 1: deposit, add interest, withdraw.",
+                  "work": "\\(A_1=M(1.003)-1950\\)"
+                },
+                {
+                  "explain": "Month 2: add another deposit, then interest, then withdraw.",
+                  "work": "\\(A_2=(A_1+M)(1.003)-1950\\)"
+                },
+                {
+                  "explain": "Substitute for \\(A_1\\).",
+                  "work": "\\(A_2=(1.003M-1950+M)(1.003)-1950\\)"
+                },
+                {
+                  "explain": "Expand and group.",
+                  "work": "\\(A_2=M\\left[(1.003)^2+1.003\\right]-1950(1.003+1)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Build month by month."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "33a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_1=1.003M-1950\\) and \\(A_2=1.003(A_1+M)-1950\\).",
+              "manual": true
+            },
+            {
+              "id": "danebank2022-adv-q33b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "What is the amount Ryan needs to deposit into the bank account each month, \\(\\$M\\), so that \\(\\$70\\,000\\) remains after the last withdrawal of the fifth year? Answer correct to the nearest dollar.",
+              "hint": "Extend the pattern to \\(n=60\\).",
+              "steps": [
+                {
+                  "explain": "Five years of months.",
+                  "work": "\\(n=60\\)"
+                },
+                {
+                  "explain": "Extend the pattern.",
+                  "work": "\\(A_{60}=M(1.003+\\cdots+1.003^{60})-1950(1+\\cdots+1.003^{59})\\)"
+                },
+                {
+                  "explain": "Sum the geometric series.",
+                  "work": "\\(1+\\cdots+1.003^{59}=\\dfrac{1.003^{60}-1}{0.003}\\approx65.631\\)"
+                },
+                {
+                  "explain": "The deposit series is 1.003 times as large.",
+                  "work": "\\(A_{60}=65.828M-1950\\times65.631\\)"
+                },
+                {
+                  "explain": "Set the balance to 70 000.",
+                  "work": "\\(65.828M=70000+127981\\)"
+                },
+                {
+                  "explain": "Solve and round.",
+                  "work": "\\(M\\approx3008\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3017 forgets that deposits earn interest in their first month. 1064 ignores the withdrawals. 1945 ignores the required balance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest dollar",
+                  "note": "Deposits are at the start of the month."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "33b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$3008\\)",
+                "\\(\\$3017\\)",
+                "\\(\\$1064\\)",
+                "\\(\\$1945\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -29126,6 +29248,117 @@
             "source": "Shore 2023 Year 12 Trial Examination Mathematics Advanced",
             "school": "Shore School",
             "number": "Q16"
+          }
+        },
+        {
+          "id": "danebank2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Harrison received a lump sum from his superannuation fund when he retired. He deposited some of this into a new bank account, earning 2% per annum compound interest. The table below shows present value interest factors for an annuity of \\(\\$1\\) for various interest rates (r) and numbers of periods (N).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"70.0\" height=\"108.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"10.0\" width=\"260.0\" height=\"36.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Number</text><text x=\"45.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">of</text><text x=\"45.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">interest</text><text x=\"45.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">periods</text><text x=\"45.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(N)</text><text x=\"210.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Interest rate per period as a decimal</text><rect x=\"80.0\" y=\"46.0\" width=\"260.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"80.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.01</text><rect x=\"145.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.015</text><rect x=\"210.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><rect x=\"275.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.025</text><rect x=\"10.0\" y=\"118.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"80.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.8534</text><rect x=\"145.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7826</text><rect x=\"210.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7135</text><rect x=\"275.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.6458</text><rect x=\"10.0\" y=\"146.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"80.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.4713</text><rect x=\"145.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.2222</text><rect x=\"210.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.9826</text><rect x=\"275.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.7521</text><rect x=\"10.0\" y=\"174.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><rect x=\"80.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.8651</text><rect x=\"145.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.3432</text><rect x=\"210.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.8493</text><rect x=\"275.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.3814</text><rect x=\"10.0\" y=\"202.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"80.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18.0456</text><rect x=\"145.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17.1686</text><rect x=\"210.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16.3514</text><rect x=\"275.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15.5892</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "danebank2022-adv-q31a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "For the first 5 years following retirement, Harrison was able to withdraw \\(\\$36\\,000\\) at the end of each year to pay his remaining mortgage and living expenses. Show that the present value of a \\(\\$36\\,000\\) annuity for 5 years is \\(\\$169\\,686\\).",
+              "hint": "Read the factor for \\(N=5\\) and \\(r=0.02\\).",
+              "steps": [
+                {
+                  "explain": "The interest is 2% per year and there are 5 yearly withdrawals.",
+                  "work": "\\(r=0.02,\\quad N=5\\)"
+                },
+                {
+                  "explain": "Read the factor from the table.",
+                  "work": "\\(4.7135\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"70.0\" height=\"108.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"10.0\" width=\"260.0\" height=\"36.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Number</text><text x=\"45.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">of</text><text x=\"45.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">interest</text><text x=\"45.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">periods</text><text x=\"45.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(N)</text><text x=\"210.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Interest rate per period as a decimal</text><rect x=\"80.0\" y=\"46.0\" width=\"260.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"80.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.01</text><rect x=\"145.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.015</text><rect x=\"210.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><rect x=\"275.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.025</text><rect x=\"10.0\" y=\"118.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"80.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.8534</text><rect x=\"145.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7826</text><rect x=\"210.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7135</text><rect x=\"275.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.6458</text><rect x=\"10.0\" y=\"146.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"80.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.4713</text><rect x=\"145.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.2222</text><rect x=\"210.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.9826</text><rect x=\"275.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.7521</text><rect x=\"10.0\" y=\"174.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><rect x=\"80.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.8651</text><rect x=\"145.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.3432</text><rect x=\"210.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.8493</text><rect x=\"275.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.3814</text><rect x=\"10.0\" y=\"202.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"80.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18.0456</text><rect x=\"145.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17.1686</text><rect x=\"210.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16.3514</text><rect x=\"275.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15.5892</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply by the yearly withdrawal.",
+                  "work": "\\(36000\\times4.7135=169686\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use the table."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(36000\\times4.7135=169686\\).",
+              "manual": true
+            },
+            {
+              "id": "danebank2022-adv-q31b",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Harrison wants to reduce his withdrawal to \\(\\$20\\,000\\) per year for the next 10 years, starting 5 years after his retirement. If the amount he deposited when he opened the account was \\(\\$340\\,000\\), would he be able to make these planned withdrawals over the ten years? (Justify your answer with calculations)",
+              "hint": "Find the present value today of the later withdrawals.",
+              "steps": [
+                {
+                  "explain": "Imagine 15 years of $20 000 withdrawals, starting now.",
+                  "work": "\\(20000\\times12.8493=256986\\)"
+                },
+                {
+                  "explain": "Remove the first 5 years, which are not part of the second plan.",
+                  "work": "\\(20000\\times4.7135=94270\\)"
+                },
+                {
+                  "explain": "The difference is the present value of years 6 to 15.",
+                  "work": "\\(256986-94270=162716\\)"
+                },
+                {
+                  "explain": "Add the value needed for the first 5 years.",
+                  "work": "\\(169686+162716=332402\\)"
+                },
+                {
+                  "explain": "Compare with the deposit.",
+                  "work": "\\(332402<340000\\)"
+                },
+                {
+                  "explain": "So he can make all the planned withdrawals.",
+                  "work": "Yes."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Justify",
+                  "note": "Compare present values."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "answer": "Yes. The money needed today is \\(\\$169686+\\$162716=\\$332402\\), which is less than \\(\\$340000\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
           }
         }
       ]

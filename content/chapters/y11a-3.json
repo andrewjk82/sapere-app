@@ -32753,6 +32753,61 @@
             "\\(k\\le5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q17",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The circle \\(x^2-2x+y^2+8y+8=0\\) is reflected in the \\(x\\)-axis. Find the coordinates of the centre and the radius.",
+          "hint": "Complete the square, then reflect the centre.",
+          "steps": [
+            {
+              "explain": "Group the x and y terms.",
+              "work": "\\((x^2-2x)+(y^2+8y)=-8\\)"
+            },
+            {
+              "explain": "Complete both squares, adding the same amounts to the right.",
+              "work": "\\((x-1)^2+(y+4)^2=-8+1+16\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\((x-1)^2+(y+4)^2=9\\)"
+            },
+            {
+              "explain": "Read the centre and radius.",
+              "work": "\\(\\text{centre}(1,-4),\\quad r=3\\)"
+            },
+            {
+              "explain": "Reflecting in the x-axis changes the sign of y only.",
+              "work": "\\(\\text{centre}(1,4),\\quad r=3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has not been reflected. C reflects in the wrong axis. 9 is the radius squared."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reflected",
+              "note": "The radius does not change."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "Centre \\((1, 4)\\), radius 3",
+            "Centre \\((1, -4)\\), radius 3",
+            "Centre \\((-1, 4)\\), radius 3",
+            "Centre \\((1, 4)\\), radius 9"
+          ],
+          "answer": 0
         }
       ]
     },

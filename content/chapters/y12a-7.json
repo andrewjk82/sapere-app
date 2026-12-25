@@ -20178,6 +20178,129 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "danebank2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A scientist grows the number of bacteria according to the equation \\(N=N_0e^{0.15t}\\) where \\(t\\) is measured in days and \\(N_0\\) is a constant.",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q27a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "When \\(t=3\\) the number of bacteria was estimated at \\(1.5\\times10^8\\). Evaluate \\(N_0\\). Answer in scientific notation correct to two significant figures.",
+              "hint": "Substitute \\(t=3\\) and solve for \\(N_0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute the data.",
+                  "work": "\\(1.5\\times10^8=N_0e^{0.45}\\)"
+                },
+                {
+                  "explain": "Divide by the exponential.",
+                  "work": "\\(N_0=\\dfrac{1.5\\times10^8}{e^{0.45}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(N_0\\approx9.564\\times10^7\\)"
+                },
+                {
+                  "explain": "Round to two significant figures.",
+                  "work": "\\(9.6\\times10^7\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B multiplies instead of dividing. C ignores the growth. D has the wrong power of 10."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Initial number is smaller."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(9.6\\times10^7\\)",
+                "\\(2.4\\times10^8\\)",
+                "\\(1.5\\times10^8\\)",
+                "\\(9.6\\times10^8\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "danebank2022-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The number of bacteria doubles every x days. Find x. Answer correct to one decimal place.",
+              "hint": "Solve \\(e^{0.15x}=2\\).",
+              "steps": [
+                {
+                  "explain": "Doubling means N becomes twice the starting number.",
+                  "work": "\\(2N_0=N_0e^{0.15x}\\)"
+                },
+                {
+                  "explain": "Divide by the starting number.",
+                  "work": "\\(e^{0.15x}=2\\)"
+                },
+                {
+                  "explain": "Take natural logs.",
+                  "work": "\\(0.15x=\\ln2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x=\\dfrac{\\ln2}{0.15}\\approx4.62\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(x=4.6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values divide the wrong numbers, for example \\(2 \\div 0.15 = 13.3\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "doubles",
+                  "note": "Use logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.6",
+                "2.0",
+                "6.7",
+                "13.3"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     }

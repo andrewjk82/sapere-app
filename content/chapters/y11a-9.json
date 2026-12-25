@@ -6993,6 +6993,65 @@
             "\\(6x+y-4=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the equation of the normal to the curve \\(y=x^2+3x\\) at \\(x=1\\).",
+          "hint": "Find the point, the tangent gradient, then the perpendicular gradient.",
+          "steps": [
+            {
+              "explain": "Find the y value at \\(x = 1\\).",
+              "work": "\\(y=1+3=4\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=2x+3\\)"
+            },
+            {
+              "explain": "Gradient of the tangent at \\(x = 1\\).",
+              "work": "\\(m_T=5\\)"
+            },
+            {
+              "explain": "The normal is perpendicular.",
+              "work": "\\(m_N=-\\dfrac15\\)"
+            },
+            {
+              "explain": "Use point–gradient form.",
+              "work": "\\(y-4=-\\dfrac15(x-1)\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(x+5y-21=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the tangent. C and D use the wrong gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+5y-21=0\\)",
+            "\\(5x-y-1=0\\)",
+            "\\(x-5y+19=0\\)",
+            "\\(5x+y-9=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9869,6 +9928,61 @@
             "\\(\\dfrac{1}{\\sqrt{x}}+\\dfrac{1}{3}\\)",
             "\\(-\\dfrac{1}{x\\sqrt{x}}-\\dfrac{3}{x^2}\\)",
             "\\(-\\dfrac{4}{x\\sqrt{x}}-\\dfrac{1}{3x^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(f'(4)\\) given \\(f(x)=\\sqrt x\\left(3x-\\dfrac{2}{x\\sqrt x}\\right)\\).",
+          "hint": "Expand and write with powers before differentiating.",
+          "steps": [
+            {
+              "explain": "Multiply out the bracket.",
+              "work": "\\(f(x)=3x\\sqrt x-\\dfrac{2\\sqrt x}{x\\sqrt x}\\)"
+            },
+            {
+              "explain": "Simplify each term to a power.",
+              "work": "\\(f(x)=3x^{\\frac32}-2x^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(f'(x)=\\dfrac92x^{\\frac12}+2x^{-2}\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 4\\).",
+              "work": "\\(f'(4)=\\dfrac92\\times2+\\dfrac{2}{16}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(f'(4)=9+\\dfrac18=\\dfrac{73}{8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "71 over 8 has the sign of the second term wrong. 47 over 2 is \\(f(4)\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given",
+              "note": "Simplify first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{73}{8}\\)",
+            "\\(\\dfrac{71}{8}\\)",
+            "\\(\\dfrac{47}{2}\\)",
+            "\\(\\dfrac{19}{2}\\)"
           ],
           "answer": 0
         }

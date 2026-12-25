@@ -23317,6 +23317,65 @@
             "\\(x=-\\dfrac{8}{7}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Express \\(\\dfrac{2x}{x^2-4}-\\dfrac{x+1}{x^2-x-2}\\) as a single algebraic fraction, in simplest form.",
+          "hint": "Factorise both denominators first.",
+          "steps": [
+            {
+              "explain": "Factorise the first denominator.",
+              "work": "\\(x^2-4=(x-2)(x+2)\\)"
+            },
+            {
+              "explain": "Factorise the second.",
+              "work": "\\(x^2-x-2=(x-2)(x+1)\\)"
+            },
+            {
+              "explain": "Cancel x + 1 in the second fraction.",
+              "work": "\\(\\dfrac{x+1}{(x-2)(x+1)}=\\dfrac{1}{x-2}\\)"
+            },
+            {
+              "explain": "Use the common denominator.",
+              "work": "\\(\\dfrac{2x-(x+2)}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Simplify the top.",
+              "work": "\\(\\dfrac{x-2}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Cancel x − 2.",
+              "work": "\\(\\dfrac{1}{x+2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options lose the minus sign or cancel the wrong factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single algebraic fraction",
+              "note": "Factorise first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{x+2}\\)",
+            "\\(\\dfrac{1}{x-2}\\)",
+            "\\(\\dfrac{x-1}{x^2-4}\\)",
+            "\\(\\dfrac{3x+2}{x^2-4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

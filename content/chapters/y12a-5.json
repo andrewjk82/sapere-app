@@ -14168,6 +14168,115 @@
             "\\(\\dfrac{10^{x+4}}{\\ln10}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q32",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is initially at the origin and moves along a straight line with its displacement given by \\(x=\\dfrac{20\\ln(1+t)}{(1+t)^2}\\).",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q32a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the velocity of the particle is given by \\(v=\\dfrac{20\\big(1-2\\ln(1+t)\\big)}{(1+t)^3}\\).",
+              "hint": "Use the quotient rule.",
+              "steps": [
+                {
+                  "explain": "Velocity is the derivative of displacement.",
+                  "work": "\\(v=\\dfrac{dx}{dt}\\)"
+                },
+                {
+                  "explain": "Name the top and bottom.",
+                  "work": "\\(u=20\\ln(1+t),\\quad w=(1+t)^2\\)"
+                },
+                {
+                  "explain": "Differentiate each.",
+                  "work": "\\(u'=\\dfrac{20}{1+t},\\quad w'=2(1+t)\\)"
+                },
+                {
+                  "explain": "Apply the quotient rule.",
+                  "work": "\\(v=\\dfrac{20(1+t)-40(1+t)\\ln(1+t)}{(1+t)^4}\\)"
+                },
+                {
+                  "explain": "Cancel one factor of 1 + t.",
+                  "work": "\\(v=\\dfrac{20(1-2\\ln(1+t))}{(1+t)^3}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Quotient rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "32a",
+                "origin": "teacher"
+              },
+              "answer": "Quotient rule: \\(v=\\dfrac{20(1+t)-40(1+t)\\ln(1+t)}{(1+t)^4}\\), then cancel \\((1+t)\\).",
+              "manual": true
+            },
+            {
+              "id": "danebank2022-adv-q32b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Describe what happens to the displacement and velocity eventually.",
+              "hint": "Let \\(t\\) become very large.",
+              "steps": [
+                {
+                  "explain": "In x, the square grows much faster than the logarithm.",
+                  "work": "\\(x\\to0\\ \\text{as}\\ t\\to\\infty\\)"
+                },
+                {
+                  "explain": "The displacement is always positive for \\(t > 0\\).",
+                  "work": "\\(x\\to0^+\\)"
+                },
+                {
+                  "explain": "In v, the cube grows much faster than the logarithm too.",
+                  "work": "\\(v\\to0\\)"
+                },
+                {
+                  "explain": "For large t the top is negative.",
+                  "work": "\\(1-2\\ln(1+t)<0,\\ v\\to0^-\\)"
+                },
+                {
+                  "explain": "Put this into words.",
+                  "work": "The particle approaches the origin again, moving ever more slowly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "eventually",
+                  "note": "Large t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "32b",
+                "origin": "teacher"
+              },
+              "answer": "\\(x\\to0\\) from above and \\(v\\to0\\) from below: the particle moves back towards the origin, slowing down, but never reaches it again.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20523,6 +20632,125 @@
             "\\(\\dfrac{1}{2\\sqrt x}+\\dfrac{2}{x^2}-3e^{-x}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "danebank2022-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "danebank2022-adv-q18a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{2x+3}\\,dx\\).",
+              "hint": "Make the top the derivative of the bottom.",
+              "steps": [
+                {
+                  "explain": "The derivative of \\(2x + 3\\) is 2.",
+                  "work": "\\(\\dfrac{d}{dx}(2x+3)=2\\)"
+                },
+                {
+                  "explain": "Put 2 on top and one half in front.",
+                  "work": "\\(\\dfrac12\\int\\dfrac{2}{2x+3}\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate to a logarithm.",
+                  "work": "\\(\\dfrac12\\ln|2x+3|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the half. C multiplies by 2. D differentiates."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Logarithmic integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln|2x+3|+C\\)",
+                "\\(\\ln|2x+3|+C\\)",
+                "\\(2\\ln|2x+3|+C\\)",
+                "\\(-\\dfrac{2}{(2x+3)^2}+C\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "danebank2022-adv-q18b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Given that \\(\\displaystyle\\int_0^3\\dfrac{1}{2x+3}\\,dx=\\ln\\sqrt P\\), find the value of \\(P\\).",
+              "hint": "Evaluate the integral and write it as the log of a square root.",
+              "steps": [
+                {
+                  "explain": "Use the result of part (a) with limits 0 and 3.",
+                  "work": "\\(\\dfrac12\\Big[\\ln(2x+3)\\Big]_0^3\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac12(\\ln9-\\ln3)\\)"
+                },
+                {
+                  "explain": "Combine the logs.",
+                  "work": "\\(\\dfrac12\\ln3\\)"
+                },
+                {
+                  "explain": "Move the half inside as a power.",
+                  "work": "\\(\\ln\\sqrt3\\)"
+                },
+                {
+                  "explain": "Compare with the given form.",
+                  "work": "\\(\\sqrt P=\\sqrt3\\Rightarrow P=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "9 uses only the upper limit. \\(\\sqrt{3}\\) is \\(√P\\), not P. 6 subtracts instead of dividing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of",
+                  "note": "ln of a root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+                "school": "Danebank",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "3",
+                "9",
+                "\\(\\sqrt3\\)",
+                "6"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },

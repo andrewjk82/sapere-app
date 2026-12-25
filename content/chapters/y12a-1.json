@@ -14693,6 +14693,61 @@
             "number": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "danebank2022-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The first three terms of an arithmetic series are 2, 7 and 12. What is the 15th term of this series?",
+          "hint": "Find \\(a\\) and \\(d\\), then use \\(T_n=a+(n-1)d\\).",
+          "steps": [
+            {
+              "explain": "The first term is 2.",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "The common difference is the gap between terms.",
+              "work": "\\(d=7-2=5\\)"
+            },
+            {
+              "explain": "Write the nth term formula.",
+              "work": "\\(T_n=a+(n-1)d\\)"
+            },
+            {
+              "explain": "Substitute \\(n = 15\\).",
+              "work": "\\(T_{15}=2+14\\times5\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(T_{15}=72\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "77 uses 15 differences. 555 is the sum of 15 terms. 595 is a different sum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "15th term",
+              "note": "A term, not a sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "72",
+            "77",
+            "555",
+            "595"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -47259,6 +47314,65 @@
             "number": "25",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "danebank2022-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\sum_{r=2}^{10}3^r\\).",
+          "hint": "This is a geometric series. Count the terms carefully.",
+          "steps": [
+            {
+              "explain": "Write the first few terms.",
+              "work": "\\(3^2+3^3+\\cdots+3^{10}\\)"
+            },
+            {
+              "explain": "It is geometric with first term 9 and ratio 3.",
+              "work": "\\(a=9,\\quad r=3\\)"
+            },
+            {
+              "explain": "From \\(r = 2\\) to \\(r = 10\\) there are 9 terms.",
+              "work": "\\(n=10-2+1=9\\)"
+            },
+            {
+              "explain": "Use the sum formula.",
+              "work": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(S_9=\\dfrac{9(3^9-1)}{2}\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(S_9=\\dfrac{9\\times19682}{2}=88569\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "88572 includes \\(r = 1\\). 59049 is only the last term. 29520 stops one term early."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Nine terms, not ten."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank 2022 Trial HSC Mathematics Advanced",
+            "school": "Danebank",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "88569",
+            "88572",
+            "59049",
+            "29520"
+          ],
+          "answer": 0
         }
       ]
     },
