@@ -7052,6 +7052,65 @@
             "\\(5x+y-9=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find, in general form, the equation of the normal to the curve \\(y=2\\sqrt x\\) at the point on the curve where \\(x=4\\).",
+          "hint": "Normal gradient is the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Find the point.",
+              "work": "\\(y=2\\sqrt4=4\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=x^{-\\frac12}\\)"
+            },
+            {
+              "explain": "Gradient of the tangent at \\(x = 4\\).",
+              "work": "\\(m_T=\\dfrac12\\)"
+            },
+            {
+              "explain": "Gradient of the normal.",
+              "work": "\\(m_N=-2\\)"
+            },
+            {
+              "explain": "Use point-gradient form.",
+              "work": "\\(y-4=-2(x-4)\\)"
+            },
+            {
+              "explain": "Write in general form.",
+              "work": "\\(2x+y-12=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the tangent. C and D use the wrong gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x+y-12=0\\)",
+            "\\(x-2y+4=0\\)",
+            "\\(2x-y-4=0\\)",
+            "\\(x+2y-12=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },

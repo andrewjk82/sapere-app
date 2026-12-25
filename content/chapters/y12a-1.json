@@ -14960,6 +14960,61 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-adv-q20",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For the arithmetic series defined by \\(S_n=2n^2+3n\\), find the first, second and tenth terms.",
+          "hint": "\\(T_n=S_n-S_{n-1}\\).",
+          "steps": [
+            {
+              "explain": "The first term is the first sum.",
+              "work": "\\(T_1=S_1=5\\)"
+            },
+            {
+              "explain": "Find the sum of two terms.",
+              "work": "\\(S_2=14\\)"
+            },
+            {
+              "explain": "Subtract to get the second term.",
+              "work": "\\(T_2=14-5=9\\)"
+            },
+            {
+              "explain": "Find the common difference.",
+              "work": "\\(d=4\\)"
+            },
+            {
+              "explain": "Use the term formula.",
+              "work": "\\(T_{10}=5+9\\times4=41\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B gives sums, not terms. C and D use a wrong start or difference."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "terms",
+              "note": "Sum minus previous sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          },
+          "options": [
+            "5, 9, 41",
+            "5, 14, 230",
+            "5, 9, 45",
+            "7, 11, 43"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22106,6 +22161,61 @@
             "\\(2, 6, 18\\) only",
             "\\(1, 5, 9\\) or \\(-2, 2, -18\\)",
             "\\(-2, 2, -18\\) or \\(1, 5, 9\\) only"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsby2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For the geometric series \\(4+8+16+\\ldots\\), write an equation for the sum of a geometric series given that \\(S_n=508\\) and solve the equation to find the value of \\(n\\).",
+          "hint": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\).",
+          "steps": [
+            {
+              "explain": "Read a and r.",
+              "work": "\\(a=4,\\ r=2\\)"
+            },
+            {
+              "explain": "Write the equation.",
+              "work": "\\(508=\\dfrac{4(2^n-1)}{2-1}\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(127=2^n-1\\)"
+            },
+            {
+              "explain": "Add 1.",
+              "work": "\\(2^n=128\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "127 is \\(2^{n} - 1\\), not n. The others are off by one."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "Isolate the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(n=7\\)",
+            "\\(n=8\\)",
+            "\\(n=6\\)",
+            "\\(n=127\\)"
           ],
           "answer": 0
         }

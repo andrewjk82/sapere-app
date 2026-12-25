@@ -4603,6 +4603,56 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a group of \\(60\\) students, \\(24\\) have subscribed to SFLIX and \\(38\\) have subscribed to NETAN. If \\(12\\) students have subscribed to both SFLIX and NETAN, what is the probability that a student chosen at random has subscribed to neither SFLIX nor NETAN?",
+          "hint": "Find how many subscribed to at least one.",
+          "steps": [
+            {
+              "explain": "Use the addition rule to count at least one.",
+              "work": "\\(24+38-12=50\\)"
+            },
+            {
+              "explain": "Subtract from the total.",
+              "work": "\\(60-50=10\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              }
+            },
+            {
+              "explain": "Write as a probability.",
+              "work": "\\(\\dfrac{10}{60}=\\dfrac16\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others count the overlap twice or count the wrong region."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "neither",
+              "note": "Complement of the union."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\)",
+            "\\(\\dfrac16\\)",
+            "\\(\\dfrac{19}{30}\\)",
+            "\\(\\dfrac{11}{30}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -5817,6 +5867,159 @@
             "21"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Matt and Ingrid are playing a game. The dice they play with is four-sided and is marked with the numbers 1, 2, 3, 4. They take turns throwing two dice. The game is won by the first player to throw a double four. Matt starts the game.",
+          "parts": [
+            {
+              "id": "hornsby2022-adv-q31a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the probability that Ingrid wins the game on her first throw is \\(\\dfrac{15}{256}\\).",
+              "hint": "Matt must fail first.",
+              "steps": [
+                {
+                  "explain": "A double four has one outcome out of 16.",
+                  "work": "\\(P(W)=\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "Matt fails on his first throw.",
+                  "work": "\\(\\dfrac{15}{16}\\)"
+                },
+                {
+                  "explain": "Then Ingrid succeeds.",
+                  "work": "\\(\\dfrac{15}{16}\\times\\dfrac1{16}=\\dfrac{15}{256}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Fail, then win."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{15}{16}\\times\\dfrac{1}{16}=\\dfrac{15}{256}\\)",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability that Matt wins the game on the first or on the second throw?",
+              "hint": "For his second throw, both must fail first.",
+              "steps": [
+                {
+                  "explain": "Matt wins at once.",
+                  "work": "\\(\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "Or both fail once and then Matt wins.",
+                  "work": "\\(\\left(\\dfrac{15}{16}\\right)^2\\times\\dfrac1{16}=\\dfrac{225}{4096}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{256+225}{4096}=\\dfrac{481}{4096}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{1}{8}\\) ignores that the game may end. \\(\\dfrac{225}{4096}\\) is only the second case."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first or",
+                  "note": "Add the two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{481}{4096}\\)",
+                "\\(\\dfrac{1}{8}\\)",
+                "\\(\\dfrac{31}{256}\\)",
+                "\\(\\dfrac{225}{4096}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-adv-q31c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the probability that Matt eventually wins the game.",
+              "hint": "Sum an infinite geometric series.",
+              "steps": [
+                {
+                  "explain": "Matt wins on his \\(1st\\), \\(2nd\\), \\(3rd\\) turn and so on.",
+                  "work": "\\(\\dfrac1{16}+\\left(\\dfrac{15}{16}\\right)^2\\dfrac1{16}+\\ldots\\)"
+                },
+                {
+                  "explain": "Read a and r.",
+                  "work": "\\(a=\\dfrac1{16},\\ r=\\dfrac{225}{256}\\)"
+                },
+                {
+                  "explain": "Use the limiting sum.",
+                  "work": "\\(S=\\dfrac{a}{1-r}=\\dfrac1{16}\\times\\dfrac{256}{31}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(S=\\dfrac{16}{31}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{15}{31}\\) is Ingrid's chance. \\(\\dfrac{1}{2}\\) ignores the first-turn advantage."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "eventually",
+                  "note": "Limiting sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{16}{31}\\)",
+                "\\(\\dfrac{15}{31}\\)",
+                "\\(\\dfrac12\\)",
+                "\\(\\dfrac{1}{16}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15393,6 +15596,175 @@
             "school": "Gosford",
             "grade": "12",
             "number": "22",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A game consists of a player throwing three fair coins. You lose \\(\\$4\\) if three heads appear and lose \\(\\$2\\) if two heads appear. You win \\(\\$2\\) if one head appears and win \\(\\$3\\) if no heads appear. Let \\(X\\) be the amount you win or lose per game.",
+          "parts": [
+            {
+              "id": "hornsby2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Complete the probability distribution table below.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 72\" width=\"100%\" height=\"auto\" style=\"max-width:316px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6.0\" y=\"6.0\" width=\"80.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"86.0\" y=\"6.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"114.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><rect x=\"142.0\" y=\"6.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"170.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><rect x=\"198.0\" y=\"6.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"226.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"254.0\" y=\"6.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6.0\" y=\"36.0\" width=\"80.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"86.0\" y=\"36.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"114.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"142.0\" y=\"36.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"170.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"198.0\" y=\"36.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"226.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"254.0\" y=\"36.0\" width=\"56.0\" height=\"30.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"282.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              },
+              "hint": "List the 8 outcomes.",
+              "steps": [
+                {
+                  "explain": "There are eight equally likely outcomes.",
+                  "work": "\\(2^3=8\\)"
+                },
+                {
+                  "explain": "Count three heads and two heads.",
+                  "work": "\\(1\\ \\text{and}\\ 3\\)"
+                },
+                {
+                  "explain": "Count one head and no heads.",
+                  "work": "\\(3\\ \\text{and}\\ 1\\)"
+                },
+                {
+                  "explain": "Divide by 8.",
+                  "work": "\\(\\dfrac18,\\ \\dfrac38,\\ \\dfrac38,\\ \\dfrac18\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not count the outcomes correctly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Complete",
+                  "note": "Count outcomes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac18,\\ \\dfrac38,\\ \\dfrac38,\\ \\dfrac18\\)",
+                "\\(\\dfrac14,\\ \\dfrac14,\\ \\dfrac14,\\ \\dfrac14\\)",
+                "\\(\\dfrac18,\\ \\dfrac14,\\ \\dfrac14,\\ \\dfrac18\\)",
+                "\\(\\dfrac38,\\ \\dfrac18,\\ \\dfrac18,\\ \\dfrac38\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate \\(E(X)\\) and hence determine the expected profit or loss if you played the game 500 times.",
+              "hint": "\\(E(X)=\\sum xP(x)\\).",
+              "steps": [
+                {
+                  "explain": "Multiply each amount by its probability.",
+                  "work": "\\(E(X)=\\dfrac{-4-6+6+3}{8}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(E(X)=-\\dfrac18\\)"
+                },
+                {
+                  "explain": "Multiply by the number of games.",
+                  "work": "\\(500\\times\\left(-\\dfrac18\\right)=-62.5\\)"
+                },
+                {
+                  "explain": "A negative value is a loss.",
+                  "work": "Loss of $62.50."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong sign or forget to multiply."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "hence",
+                  "note": "Times 500."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "Loss of \\(\\$62\\).50",
+                "Profit of \\(\\$62\\).50",
+                "Loss of \\(\\$0\\).13",
+                "Loss of \\(\\$500\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-adv-q26c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Evaluate \\(P(X<-2\\,|\\,X\\le-2)\\)",
+              "hint": "Conditional probability.",
+              "steps": [
+                {
+                  "explain": "The condition covers \\(x = -4\\) and \\(x = -2\\).",
+                  "work": "\\(P(X\\le-2)=\\dfrac12\\)"
+                },
+                {
+                  "explain": "The event inside is \\(x = -4\\).",
+                  "work": "\\(P(X=-4)=\\dfrac18\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1}{8}\\div\\dfrac12=\\dfrac14\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{1}{8}\\) forgets to divide. \\(\\dfrac{1}{2}\\) is the condition. \\(\\dfrac{3}{4}\\) is the complement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Divide by the condition."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "26c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac14\\)",
+                "\\(\\dfrac18\\)",
+                "\\(\\dfrac12\\)",
+                "\\(\\dfrac34\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "26",
             "origin": "teacher"
           }
         }

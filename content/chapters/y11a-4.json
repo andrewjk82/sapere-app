@@ -7348,6 +7348,112 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-adv-q11",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(f(x)=(x+1)(x-1)\\) and \\(g(x)=x^3\\),",
+          "parts": [
+            {
+              "id": "hornsby2022-adv-q11a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the degree of \\(f(x)\\times g(x)\\).",
+              "hint": "Add the degrees.",
+              "steps": [
+                {
+                  "explain": "Expand \\(f(x)\\).",
+                  "work": "\\(f(x)=x^2-1\\)"
+                },
+                {
+                  "explain": "Multiply by \\(g(x)\\).",
+                  "work": "\\((x^2-1)x^3=x^5-x^3\\)"
+                },
+                {
+                  "explain": "The highest power is 5.",
+                  "work": "Degree 5."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "6 multiplies the degrees. 3 and 2 use one function only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "degree",
+                  "note": "Highest power."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "11a",
+                "origin": "teacher"
+              },
+              "options": [
+                "5",
+                "6",
+                "3",
+                "2"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-adv-q11b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Is \\(f(x)\\times g(x)\\) odd or even? Justify your answer.",
+              "hint": "Find \\(F(-x)\\).",
+              "steps": [
+                {
+                  "explain": "Name the product.",
+                  "work": "\\(F(x)=x^5-x^3\\)"
+                },
+                {
+                  "explain": "Replace x with −x.",
+                  "work": "\\(F(-x)=(-x)^5-(-x)^3=-x^5+x^3\\)"
+                },
+                {
+                  "explain": "Take out −1.",
+                  "work": "\\(F(-x)=-(x^5-x^3)=-F(x)\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "The function is odd."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "odd or even",
+                  "note": "Test \\(F(-x)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "11b",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(F(x)=x^5-x^3\\). \\(F(-x)=-x^5+x^3=-F(x)\\), so it is odd.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -9630,6 +9630,61 @@
             "Horizontally translated 3 units to the right, vertically translated 1 unit down and reflected across the x-axis"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-adv-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Give a possible sequence of transformations that transforms \\(y=f(x)\\) to \\(y=3\\times f(2x-4)+1\\). Ensure that you use appropriate terminology in your response.",
+          "hint": "Factorise inside the bracket.",
+          "steps": [
+            {
+              "explain": "Factorise the inside.",
+              "work": "\\(2x-4=2(x-2)\\)"
+            },
+            {
+              "explain": "The 2 is a horizontal dilation by one half.",
+              "work": "Factor \\(\\dfrac{1}{2}\\)."
+            },
+            {
+              "explain": "Then translate 2 units right.",
+              "work": "\\(x-2\\)"
+            },
+            {
+              "explain": "The 3 is a vertical dilation.",
+              "work": "Factor 3."
+            },
+            {
+              "explain": "Finally translate 1 unit up.",
+              "work": "The order of the last two matters."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong dilation factor. C translates 4 although the dilation is done first. D would give \\(3f + 3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sequence",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "Dilate horizontally by a factor of ½, translate 2 units right, dilate vertically by a factor of 3, translate 1 unit up",
+            "Dilate horizontally by a factor of 2, translate 4 units right, dilate vertically by a factor of 3, translate 1 unit up",
+            "Dilate horizontally by a factor of ½, translate 4 units right, dilate vertically by a factor of 3, translate 1 unit up",
+            "Dilate horizontally by a factor of ½, translate 2 units right, translate 1 unit up, dilate vertically by a factor of 3"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -23002,6 +23057,167 @@
             "\\(x=-18,\\ 18\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "hornsby2022-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a), (b) and (c).",
+          "parts": [
+            {
+              "id": "hornsby2022-adv-q29a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Sketch the graph of \\(y=|2x+5|\\) on the lines provided below, clearly labelling the \\(x\\) and \\(y\\) intercepts.",
+              "hint": "Find where the inside is zero.",
+              "steps": [
+                {
+                  "explain": "The vertex is where the inside is zero.",
+                  "work": "\\(x=-\\dfrac52\\)"
+                },
+                {
+                  "explain": "The y intercept is at \\(x = 0\\).",
+                  "work": "\\(y=5\\)"
+                },
+                {
+                  "explain": "Draw the V shape.",
+                  "work": "Both arms have gradient size 2.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"190.0\" x2=\"293.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,190.0 292.0,193.2 292.0,186.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"210.4\" x2=\"230.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,20.0 233.2,28.0 226.8,28.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"55.0\" y1=\"105.0\" x2=\"142.5\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"142.5\" y1=\"190.0\" x2=\"300.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"142.5\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"105.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.5\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"134.5\" y1=\"206.0\" x2=\"150.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"142.5\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"240.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"340.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = |2x + 5|</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Label intercepts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "A V shape with vertex \\(\\left(-\\dfrac52,0\\right)\\) and \\(y\\)-intercept \\(5\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-adv-q29b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, solve \\(|4x+10|+2=8\\).",
+              "hint": "Rewrite as \\(|2x+5|=3\\).",
+              "steps": [
+                {
+                  "explain": "Subtract 2.",
+                  "work": "\\(|4x+10|=6\\)"
+                },
+                {
+                  "explain": "Take out the factor 2.",
+                  "work": "\\(|2x+5|=3\\)"
+                },
+                {
+                  "explain": "First case.",
+                  "work": "\\(2x+5=3\\Rightarrow x=-1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"190.0\" x2=\"293.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,190.0 292.0,193.2 292.0,186.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"210.4\" x2=\"230.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,20.0 233.2,28.0 226.8,28.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"55.0\" y1=\"105.0\" x2=\"142.5\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"142.5\" y1=\"190.0\" x2=\"300.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"142.5\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"105.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.5\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"134.5\" y1=\"206.0\" x2=\"150.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"142.5\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"240.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"340.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = |2x + 5|</text><line x1=\"55.0\" y1=\"139.0\" x2=\"300.0\" y2=\"139.0\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"90.0\" cy=\"139.0\" r=\"4\" fill=\"#059669\"/><circle cx=\"195.0\" cy=\"139.0\" r=\"4\" fill=\"#059669\"/><text x=\"90.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><text x=\"199.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"322.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Second case.",
+                  "work": "\\(2x+5=-3\\Rightarrow x=-4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"190.0\" x2=\"293.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,190.0 292.0,193.2 292.0,186.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"210.4\" x2=\"230.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,20.0 233.2,28.0 226.8,28.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"55.0\" y1=\"105.0\" x2=\"142.5\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"142.5\" y1=\"190.0\" x2=\"300.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"142.5\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"105.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.5\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"134.5\" y1=\"206.0\" x2=\"150.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"142.5\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"240.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"340.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = |2x + 5|</text><line x1=\"55.0\" y1=\"139.0\" x2=\"300.0\" y2=\"139.0\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"90.0\" cy=\"139.0\" r=\"4\" fill=\"#059669\"/><circle cx=\"195.0\" cy=\"139.0\" r=\"4\" fill=\"#059669\"/><text x=\"90.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><text x=\"199.0\" y=\"157.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"322.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 3</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss a case or have sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solve",
+                  "note": "Two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=-1,\\ -4\\)",
+                "\\(x=-1\\) only",
+                "\\(x=1,\\ 4\\)",
+                "\\(x=0,\\ -5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-adv-q29c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "By using the graph sketched in part (a) above, or otherwise, state the value(s) of \\(m\\) such that \\(|2x+5|=m\\) has no solutions.",
+              "hint": "Think of a horizontal line.",
+              "steps": [
+                {
+                  "explain": "The graph never goes below the x axis.",
+                  "work": "\\(|2x+5|\\ge0\\)"
+                },
+                {
+                  "explain": "A horizontal line below the axis misses it.",
+                  "work": "\\(m<0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"190.0\" x2=\"293.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,190.0 292.0,193.2 292.0,186.8\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"210.4\" x2=\"230.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"230.0,20.0 233.2,28.0 226.8,28.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"220.0\" y=\"205.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"55.0\" y1=\"105.0\" x2=\"142.5\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"142.5\" y1=\"190.0\" x2=\"300.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"142.5\" cy=\"190.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"105.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"142.5\" y=\"202.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"134.5\" y1=\"206.0\" x2=\"150.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"142.5\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.5\" y=\"212.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"240.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"340.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = |2x + 5|</text><line x1=\"55.0\" y1=\"205.3\" x2=\"300.0\" y2=\"205.3\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"295.0\" y=\"221.3\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = m < 0</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(m = 0\\) has one solution. The others have solutions."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "no solutions",
+                  "note": "Horizontal line test."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+                "school": "Hornsby Girls",
+                "grade": "12",
+                "number": "29c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(m<0\\)",
+                "\\(m\\le0\\)",
+                "\\(m>0\\)",
+                "\\(m<5\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls 2022 Trial HSC Mathematics Advanced",
+            "school": "Hornsby Girls",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },
