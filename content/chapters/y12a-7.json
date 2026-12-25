@@ -14019,11 +14019,11 @@
                   "work": "\\(x=3\\times\\dfrac{(t+1)^{\\frac32}}{\\dfrac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Simplify the fraction: dividing by 3/2 multiplies by 2/3.",
+                  "explain": "Simplify the fraction: dividing by \\(\\dfrac{3}{2}\\) multiplies by \\(\\dfrac{2}{3}\\).",
                   "work": "\\(x=2(t+1)^{\\frac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Use the initial position, x = 0 when t = 0.",
+                  "explain": "Use the initial position, \\(x=0\\) when \\(t=0\\).",
                   "work": "\\(0=2(1)^{\\frac32}-0+C\\)"
                 },
                 {
@@ -14031,7 +14031,7 @@
                   "work": "\\(C=-2\\)"
                 },
                 {
-                  "explain": "Write the result, using (t + 1) to the power 3/2 = (t + 1)√(t + 1).",
+                  "explain": "Write the result, using \\((t+1)^{\\frac{3}{2}}=(t+1)\\sqrt{t+1}\\).",
                   "work": "\\(x=2(t+1)\\sqrt{t+1}-9t-2\\)"
                 }
               ],
@@ -20968,7 +20968,7 @@
           "hint": "Use \\(t=0\\) for \\(N_0\\), then \\(t=60\\) for \\(k\\).",
           "steps": [
             {
-              "explain": "At the start t = 0, so the constant in front is the initial number.",
+              "explain": "At the start \\(t=0\\), so the constant in front is the initial number.",
               "work": "\\(N_0=18\\)"
             },
             {
@@ -20988,7 +20988,7 @@
               "work": "\\(N=18e^{80k}\\)"
             },
             {
-              "explain": "Because e⁶⁰ᵏ is known, e⁸⁰ᵏ is that value to the power 80/60, which avoids rounding.",
+              "explain": "Because \\(e^{60k}\\) is known, \\(e^{80k}\\) is that value to the power \\(\\dfrac{80}{60}\\), which avoids rounding.",
               "work": "\\(N=18\\times\\left(\\dfrac{5000}{18}\\right)^{\\frac43}\\)"
             },
             {

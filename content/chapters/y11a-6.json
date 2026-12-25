@@ -9109,11 +9109,11 @@
           "hint": "Write \\(\\sec\\) as \\(\\dfrac{1}{\\cos}\\) and use the exact values for \\(30°\\).",
           "steps": [
             {
-              "explain": "Secant is defined as the reciprocal of cosine, so rewrite sec 30° in terms of cos 30°.",
+              "explain": "Secant is defined as the reciprocal of cosine, so rewrite \\(\\sec30^\\circ\\) in terms of \\(\\cos30^\\circ\\).",
               "work": "\\(\\sec30°=\\dfrac{1}{\\cos30°}\\)"
             },
             {
-              "explain": "Use the exact value from the 30-60-90 triangle (sides 1, √3, 2): cosine is adjacent over hypotenuse. Then flip the fraction to get the secant.",
+              "explain": "Use the exact value from the 30-60-90 triangle (sides \\(1,\\ \\sqrt3,\\ 2\\)): cosine is adjacent over hypotenuse. Then flip the fraction to get the secant.",
               "work": "\\(\\cos30°=\\dfrac{\\sqrt3}{2}\\)\n\\(\\sec30°=\\dfrac{2}{\\sqrt3}\\)"
             },
             {
@@ -9121,11 +9121,11 @@
               "work": "\\(\\tan30°=\\dfrac{1}{\\sqrt3}\\)"
             },
             {
-              "explain": "Add the two values. They already share the denominator √3, so only the numerators are added.",
+              "explain": "Add the two values. They already share the denominator \\(\\sqrt3\\), so only the numerators are added.",
               "work": "\\(\\sec30°+\\tan30°=\\dfrac{2}{\\sqrt3}+\\dfrac{1}{\\sqrt3}\\)\n\\(=\\dfrac{3}{\\sqrt3}\\)"
             },
             {
-              "explain": "Rationalise the denominator: multiply top and bottom by √3, which does not change the value, then cancel the 3.",
+              "explain": "Rationalise the denominator: multiply top and bottom by \\(\\sqrt3\\), which does not change the value, then cancel the 3.",
               "work": "\\(\\dfrac{3}{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3}=\\dfrac{3\\sqrt3}{3}=\\sqrt3\\)"
             },
             {
@@ -24076,7 +24076,7 @@
               "work": "\\(\\sin^2\\theta+1+2\\cos\\theta+\\cos^2\\theta\\)"
             },
             {
-              "explain": "Replace sin²θ + cos²θ with 1.",
+              "explain": "Replace \\(\\sin^2\\theta+\\cos^2\\theta\\) with 1.",
               "work": "\\(=1+1+2\\cos\\theta=2+2\\cos\\theta\\)"
             },
             {
@@ -24084,11 +24084,11 @@
               "work": "\\(=2(1+\\cos\\theta)\\)"
             },
             {
-              "explain": "Cancel the factor (1 + cos θ) from the top and bottom.",
+              "explain": "Cancel the factor \\((1+\\cos\\theta)\\) from the top and bottom.",
               "work": "\\(LHS=\\dfrac{2(1+\\cos\\theta)}{\\sin\\theta(1+\\cos\\theta)}=\\dfrac{2}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Since 1/sin θ is cosec θ, this is the right side, which proves the identity.",
+              "explain": "Since \\(\\dfrac{1}{\\sin\\theta}\\) is \\(\\operatorname{cosec}\\theta\\), this is the right side, which proves the identity.",
               "work": "\\(=2\\operatorname{cosec}\\theta=RHS\\)"
             }
           ],
@@ -27287,7 +27287,7 @@
               "work": "\\(u=-\\dfrac12\\quad\\text{or}\\quad u=2\\)"
             },
             {
-              "explain": "sin x can never be bigger than 1, so u = 2 gives no solution. Only the negative value remains.",
+              "explain": "\\(\\sin x\\) can never be bigger than 1, so \\(u=2\\) gives no solution. Only the negative value remains.",
               "work": "\\(\\sin x=-\\dfrac12\\)"
             },
             {

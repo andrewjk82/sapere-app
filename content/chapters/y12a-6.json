@@ -25686,7 +25686,7 @@
               "work": "\\(y-\\dfrac{\\pi}{2}=-\\left(x-\\dfrac{\\pi}{2}\\right)\\)"
             },
             {
-              "explain": "Expand and add π/2 to both sides.",
+              "explain": "Expand and add \\(\\dfrac{\\pi}{2}\\) to both sides.",
               "work": "\\(y=-x+\\pi\\)"
             },
             {
@@ -32909,11 +32909,11 @@
                   "work": "\\(\\int e^{5x-1}dx=\\dfrac{e^{5x-1}}{5}\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit, x = 1, so the power is 5 − 1.",
+                  "explain": "Substitute the upper limit, \\(x=1\\), so the power is \\(5-1\\).",
                   "work": "\\(\\dfrac{e^{4}}{5}\\)"
                 },
                 {
-                  "explain": "Substitute the lower limit, x = 0, so the power is −1.",
+                  "explain": "Substitute the lower limit, \\(x=0\\), so the power is \\(-1\\).",
                   "work": "\\(\\dfrac{e^{-1}}{5}\\)"
                 },
                 {
@@ -36560,19 +36560,19 @@
                   "work": "\\(d=\\int4\\pi\\sin\\left(\\dfrac{\\pi t}{6}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrating sin gives −cos, and dividing by π/6 is multiplying by 6/π.",
+                  "explain": "Integrating \\(\\sin\\) gives \\(-\\cos\\), and dividing by \\(\\dfrac{\\pi}{6}\\) is multiplying by \\(\\dfrac{6}{\\pi}\\).",
                   "work": "\\(d=-4\\pi\\times\\dfrac{6}{\\pi}\\cos\\left(\\dfrac{\\pi t}{6}\\right)+C\\)"
                 },
                 {
-                  "explain": "Simplify the coefficient: π cancels.",
+                  "explain": "Simplify the coefficient: \\(\\pi\\) cancels.",
                   "work": "\\(d=-24\\cos\\left(\\dfrac{\\pi t}{6}\\right)+C\\)"
                 },
                 {
-                  "explain": "Use the starting depth, d = 2 when t = 0, to find the constant.",
+                  "explain": "Use the starting depth, \\(d=2\\) when \\(t=0\\), to find the constant.",
                   "work": "\\(2=-24\\cos0+C\\)"
                 },
                 {
-                  "explain": "Since cos 0 = 1, solve 2 = −24 + C.",
+                  "explain": "Since \\(\\cos0=1\\), solve \\(2=-24+C\\).",
                   "work": "\\(C=26\\)"
                 },
                 {
@@ -36619,11 +36619,11 @@
                   "work": "\\(t=3\\)"
                 },
                 {
-                  "explain": "Simplify the angle: 3π/6 is π/2.",
+                  "explain": "Simplify the angle: \\(\\dfrac{3\\pi}{6}\\) is \\(\\dfrac{\\pi}{2}\\).",
                   "work": "\\(d=26-24\\cos\\left(\\dfrac{3\\pi}{6}\\right)\\)"
                 },
                 {
-                  "explain": "The cosine of π/2 is zero.",
+                  "explain": "The cosine of \\(\\dfrac{\\pi}{2}\\) is zero.",
                   "work": "\\(\\cos\\dfrac{\\pi}{2}=0\\)"
                 },
                 {
