@@ -2774,7 +2774,7 @@
               "keyPoints": [
                 {
                   "text": "volume in terms of the radius",
-                  "note": "h = 2r."
+                  "note": "\\(h = 2r\\)."
                 }
               ],
               "timeLimit": 60,
@@ -2813,16 +2813,16 @@
                   "work": "\\(\\dfrac{dr}{dt}=\\dfrac{120}{6\\pi r^2}\\)"
                 },
                 {
-                  "explain": "Substitute r = 2.",
+                  "explain": "Substitute \\(r = 2\\).",
                   "work": "\\(\\dfrac{dr}{dt}=\\dfrac{120}{24\\pi}\\)"
                 },
                 {
                   "explain": "Simplify and give the unit.",
-                  "work": "\\(\\dfrac{5}{\\pi}\\ \\text{cm/s}\\)"
+                  "work": "\\(\\dfrac{5}{\\pi}\\ \\mathrm{cm\\,s^{-1}}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "The others differentiate wrongly or put π on top."
+                  "work": "The others differentiate wrongly or put \\(\\pi\\) on top."
                 }
               ],
               "keyPoints": [
@@ -6228,7 +6228,7 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Find the volume generated when \\(y=\\sin x\\) between \\(x=0\\) and \\(x=\\dfrac\\pi3\\) is rotated around the \\(x\\)-axis.",
-          "hint": "Use V = π∫y² dx and reduce sin² x.",
+          "hint": "Use \\(V =\\) \\(\\pi\\int y^2\\,dx\\) and reduce \\(\\sin ^2 x\\).",
           "steps": [
             {
               "explain": "A region rotated about the x-axis gives a solid made of discs of radius y.",
@@ -6239,7 +6239,7 @@
               "work": "\\(V=\\pi\\int_0^{\\frac{\\pi}{3}}\\sin^2x\\,dx\\)"
             },
             {
-              "explain": "We cannot integrate sin² x directly, so use the double angle formula.",
+              "explain": "We cannot integrate \\(\\sin ^2 x\\) directly, so use the double angle formula.",
               "work": "\\(\\sin^2x=\\dfrac12(1-\\cos2x)\\)"
             },
             {
@@ -6266,7 +6266,7 @@
           "keyPoints": [
             {
               "text": "volume",
-              "note": "π∫y²."
+              "note": "\\(\\pi\\int y^2\\,dx\\)."
             }
           ],
           "timeLimit": 60,

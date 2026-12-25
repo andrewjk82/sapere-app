@@ -1331,15 +1331,15 @@
           "hint": "Add the next power of 2 to the assumed sum.",
           "steps": [
             {
-              "explain": "Show the statement is true for the first value n = 1.",
+              "explain": "Show the statement is true for the first value \\(n = 1\\).",
               "work": "\\(\\text{LHS}=2,\\qquad\\text{RHS}=\\dfrac{2(2^2-1)}{3}=2\\)"
             },
             {
-              "explain": "Assume it is true for n = k. This assumption will be used in the next step.",
+              "explain": "Assume it is true for \\(n = k\\). This assumption will be used in the next step.",
               "work": "\\(2+2^3+\\ldots+2^{2k-1}=\\dfrac{2(2^{2k}-1)}{3}\\)"
             },
             {
-              "explain": "State what has to be proved for n = k + 1.",
+              "explain": "State what has to be proved for \\(n = k + 1\\).",
               "work": "\\(2+2^3+\\ldots+2^{2k+1}=\\dfrac{2(2^{2k+2}-1)}{3}\\)"
             },
             {
@@ -1355,11 +1355,11 @@
               "work": "\\(=\\dfrac{2\\left(2^{2k}-1+3\\times2^{2k}\\right)}{3}\\)"
             },
             {
-              "explain": "Four lots of 2 to the 2k make 2 to the 2k + 2.",
+              "explain": "Four lots of 2 to the 2k make 2 to the \\(2k + 2\\).",
               "work": "\\(=\\dfrac{2(2^{2k+2}-1)}{3}\\)"
             },
             {
-              "explain": "This is the right side for k + 1. By induction the statement is true for all integers n ≥ 1.",
+              "explain": "This is the right side for \\(k + 1\\). By induction the statement is true for all integers \\(n \\ge 1\\).",
               "work": "\\(\\text{proved}\\)"
             }
           ],

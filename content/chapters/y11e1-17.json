@@ -1269,7 +1269,7 @@
           "hint": "Use the general term of the binomial expansion.",
           "steps": [
             {
-              "explain": "The binomial theorem gives the general term. Here n = 6, the first part is 1 and the second is 2y.",
+              "explain": "The binomial theorem gives the general term. Here \\(n = 6\\), the first part is 1 and the second is 2y.",
               "work": "\\(T_{r+1}=\\binom{6}{r}(1)^{6-r}(2y)^r\\)"
             },
             {
@@ -1281,7 +1281,7 @@
               "work": "\\(r=4\\)"
             },
             {
-              "explain": "Substitute r = 4.",
+              "explain": "Substitute \\(r = 4\\).",
               "work": "\\(T_5=\\binom{6}{4}2^4y^4\\)"
             },
             {
@@ -1294,7 +1294,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "15 forgets the power of 2, and 60 uses only 2²."
+              "work": "15 forgets the power of 2, and 60 uses only \\(2^2\\)."
             }
           ],
           "keyPoints": [
@@ -1328,7 +1328,7 @@
           "hint": "Write the general term and set the power of x to zero.",
           "steps": [
             {
-              "explain": "Write the general term of the expansion with n = 12.",
+              "explain": "Write the general term of the expansion with \\(n = 12\\).",
               "work": "\\(T_{k+1}=\\binom{12}{k}\\left(\\dfrac{2}{x}\\right)^{12-k}(-x^2)^k\\)"
             },
             {
@@ -1344,7 +1344,7 @@
               "work": "\\(3k-12=0\\Rightarrow k=4\\)"
             },
             {
-              "explain": "Substitute k = 4. The even power of −1 makes the term positive.",
+              "explain": "Substitute \\(k = 4\\). The even power of \\(-1\\) makes the term positive.",
               "work": "\\(T_5=\\binom{12}{4}2^8\\)"
             },
             {
@@ -8307,7 +8307,7 @@
                   "work": "\\(\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}\\)"
                 },
                 {
-                  "explain": "Substitute n = 25 and r = 6.",
+                  "explain": "Substitute \\(n = 25\\) and \\(r = 6\\).",
                   "work": "\\(\\binom{25}{6}=\\dfrac{25\\times24\\times23\\times22\\times21\\times20}{6!}\\)"
                 },
                 {

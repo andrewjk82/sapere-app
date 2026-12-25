@@ -802,7 +802,7 @@
           "hint": "Differentiate twice and substitute.",
           "steps": [
             {
-              "explain": "Differentiate y once. The chain rule brings down 3 and −2.",
+              "explain": "Differentiate y once. The chain rule brings down 3 and \\(-2\\).",
               "work": "\\(y'=3Ae^{3x}-2Be^{-2x}\\)"
             },
             {
@@ -7178,7 +7178,7 @@
                   "work": "\\(\\dfrac{dt}{dP}=\\dfrac{1}{100}\\left(\\dfrac{1}{P}+\\dfrac{1}{100-P}\\right)\\)"
                 },
                 {
-                  "explain": "Integrate. The second logarithm has a minus sign because of the −P.",
+                  "explain": "Integrate. The second logarithm has a minus sign because of the \\(-P\\).",
                   "work": "\\(t=\\dfrac{1}{100}\\left(\\ln P-\\ln(100-P)\\right)+C\\)"
                 },
                 {
@@ -7186,7 +7186,7 @@
                   "work": "\\(100t+c=\\ln\\dfrac{P}{100-P}\\)"
                 },
                 {
-                  "explain": "Use P = 10 when t = 0 to find the constant.",
+                  "explain": "Use \\(P = 10\\) when \\(t = 0\\) to find the constant.",
                   "work": "\\(c=\\ln\\dfrac{10}{90}=\\ln\\dfrac19\\)"
                 },
                 {

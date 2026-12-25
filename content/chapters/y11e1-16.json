@@ -4520,15 +4520,15 @@
               "work": "\\(\\dfrac{2\\tan\\theta}{\\sec^2\\theta}\\)"
             },
             {
-              "explain": "Dividing by sec² θ is the same as multiplying by cos² θ.",
+              "explain": "Dividing by \\(\\sec ^2 \\theta\\) is the same as multiplying by \\(\\cos ^2 \\theta\\).",
               "work": "\\(2\\tan\\theta\\cos^2\\theta\\)"
             },
             {
-              "explain": "Write tan θ in terms of sine and cosine.",
+              "explain": "Write \\(\\tan \\theta\\) in terms of sine and cosine.",
               "work": "\\(2\\times\\dfrac{\\sin\\theta}{\\cos\\theta}\\times\\cos^2\\theta\\)"
             },
             {
-              "explain": "One factor of cos θ cancels.",
+              "explain": "One factor of \\(\\cos \\theta\\) cancels.",
               "work": "\\(2\\sin\\theta\\cos\\theta\\)"
             },
             {
@@ -4537,13 +4537,13 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "tan 2θ has 1 − tan² θ underneath, and cos 2θ has 1 − tan² θ on top."
+              "work": "\\(\\tan 2\\theta\\) has \\(1 - \\tan ^2 \\theta\\) underneath, and \\(\\cos 2\\theta\\) has \\(1 - \\tan ^2 \\theta\\) on top."
             }
           ],
           "keyPoints": [
             {
               "text": "equivalent to",
-              "note": "Use sec²θ."
+              "note": "Use \\(\\sec ^2\\theta\\)."
             }
           ],
           "timeLimit": 60,
@@ -7197,7 +7197,7 @@
                   "work": "\\(\\tan2x+\\tan x=\\dfrac{\\sin2x}{\\cos2x}+\\dfrac{\\sin x}{\\cos x}\\)"
                 },
                 {
-                  "explain": "The common denominator is cos 2x times cos x. Multiply each top by the other bottom.",
+                  "explain": "The common denominator is \\(\\cos 2x\\) times \\(\\cos x\\). Multiply each top by the other bottom.",
                   "work": "\\(=\\dfrac{\\sin2x\\cos x}{\\cos2x\\cos x}+\\dfrac{\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
                 },
                 {
@@ -7205,7 +7205,7 @@
                   "work": "\\(=\\dfrac{\\sin2x\\cos x+\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
                 },
                 {
-                  "explain": "The top has the pattern of the compound angle formula with A = 2x and B = x.",
+                  "explain": "The top has the pattern of the compound angle formula with \\(A = 2x\\) and \\(B = x\\).",
                   "work": "\\(\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)\\)"
                 },
                 {
@@ -7251,7 +7251,7 @@
                   "work": "\\(0<x<\\dfrac{\\pi}{2}\\Rightarrow0<3x<\\dfrac{3\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Sine is zero at whole multiples of π. Only π lies inside this range.",
+                  "explain": "Sine is zero at whole multiples of \\(\\pi\\). Only \\(\\pi\\) lies inside this range.",
                   "work": "\\(3x=\\pi\\)"
                 },
                 {
@@ -7264,13 +7264,13 @@
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "The others do not make sin 3x zero."
+                  "work": "The others do not make \\(\\sin 3x\\) zero."
                 }
               ],
               "keyPoints": [
                 {
                   "text": "solve",
-                  "note": "sin 3x = 0."
+                  "note": "\\(\\sin 3x = 0\\)."
                 }
               ],
               "timeLimit": 60,
@@ -10820,18 +10820,18 @@
               "type": "mc",
               "difficulty": "easy",
               "stem": "Express \\(\\cos\\theta-\\sin\\theta\\) in the form \\(R\\cos(\\theta+\\alpha)\\), where \\(0<\\alpha<\\dfrac\\pi2\\).",
-              "hint": "Expand R cos(θ + α) and compare.",
+              "hint": "Expand \\(R \\cos (\\theta + \\alpha )\\) and compare.",
               "steps": [
                 {
                   "explain": "Expand the target form with the compound angle formula, so both sides look the same.",
                   "work": "\\(R\\cos(\\theta+\\alpha)=R\\cos\\theta\\cos\\alpha-R\\sin\\theta\\sin\\alpha\\)"
                 },
                 {
-                  "explain": "Compare the number in front of cos θ with the original expression.",
+                  "explain": "Compare the number in front of \\(\\cos \\theta\\) with the original expression.",
                   "work": "\\(R\\cos\\alpha=1\\)"
                 },
                 {
-                  "explain": "Compare the number in front of sin θ. The two minus signs match.",
+                  "explain": "Compare the number in front of \\(\\sin \\theta\\). The two minus signs match.",
                   "work": "\\(R\\sin\\alpha=1\\)"
                 },
                 {
@@ -10879,26 +10879,26 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "Hence solve the equation \\(\\cos\\theta-\\sin\\theta=1\\) for \\(0\\le\\theta\\le2\\pi\\).",
-              "hint": "Solve for θ + π/4 over the shifted domain.",
+              "hint": "Solve for \\(\\theta + \\dfrac{\\pi }{4}\\) over the shifted domain.",
               "steps": [
                 {
                   "explain": "Replace the left side with the result of part (i).",
                   "work": "\\(\\sqrt2\\cos\\left(\\theta+\\dfrac{\\pi}{4}\\right)=1\\)"
                 },
                 {
-                  "explain": "Divide by √2 to isolate the cosine.",
+                  "explain": "Divide by \\(\\sqrt{2}\\) to isolate the cosine.",
                   "work": "\\(\\cos\\left(\\theta+\\dfrac{\\pi}{4}\\right)=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "Add π/4 to each part of the range, so we know which angles are allowed.",
+                  "explain": "Add \\(\\dfrac{\\pi }{4}\\) to each part of the range, so we know which angles are allowed.",
                   "work": "\\(\\dfrac{\\pi}{4}\\le\\theta+\\dfrac{\\pi}{4}\\le\\dfrac{9\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Cosine is positive in the first and fourth quadrants with reference angle π/4. List every value in the range, including the ends.",
+                  "explain": "Cosine is positive in the first and fourth quadrants with reference angle \\(\\dfrac{\\pi }{4}\\). List every value in the range, including the ends.",
                   "work": "\\(\\theta+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Subtract π/4 from each value.",
+                  "explain": "Subtract \\(\\dfrac{\\pi }{4}\\) from each value.",
                   "work": "\\(\\theta=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
                 },
                 {

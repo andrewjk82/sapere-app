@@ -3003,7 +3003,7 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "What is the exact value of \\(\\displaystyle\\int_0^4\\dfrac{dx}{x^2+16}\\)?",
-          "hint": "This is an inverse tangent integral with a = 4.",
+          "hint": "This is an inverse tangent integral with \\(a = 4\\).",
           "steps": [
             {
               "explain": "The bottom is a square number plus x squared, so this is the inverse tangent standard integral.",
@@ -3027,13 +3027,13 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "π/4 forgets the factor 1/a. A negative answer is impossible because the integrand is positive."
+              "work": "\\(\\dfrac{\\pi }{4}\\) forgets the factor 1/a. A negative answer is impossible because the integrand is positive."
             }
           ],
           "keyPoints": [
             {
               "text": "exact value",
-              "note": "a = 4."
+              "note": "\\(a = 4\\)."
             }
           ],
           "timeLimit": 60,
@@ -6305,7 +6305,7 @@
           "type": "review",
           "difficulty": "hard",
           "stem": "Use the substitution \\(x=\\cos2\\theta\\) to show that \\(\\displaystyle\\int\\sqrt{\\dfrac{1-x}{1+x}}\\,dx=\\int-4\\sin^2\\theta\\,d\\theta\\).",
-          "hint": "Use the double-angle formulae for cos 2θ.",
+          "hint": "Use the double-angle formulae for \\(\\cos 2\\theta\\).",
           "steps": [
             {
               "explain": "Differentiate the substitution so that dx can be replaced.",
@@ -6320,15 +6320,15 @@
               "work": "\\(1+x=1+\\cos2\\theta=2\\cos^2\\theta\\)"
             },
             {
-              "explain": "Divide and take the square root, with θ in the first quadrant so the tangent is positive.",
+              "explain": "Divide and take the square root, with \\(\\theta\\) in the first quadrant so the tangent is positive.",
               "work": "\\(\\sqrt{\\dfrac{2\\sin^2\\theta}{2\\cos^2\\theta}}=\\tan\\theta\\)"
             },
             {
-              "explain": "Expand sin 2θ inside dx.",
+              "explain": "Expand \\(\\sin 2\\theta\\) inside dx.",
               "work": "\\(dx=-4\\sin\\theta\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Multiply the two parts. Writing tan θ as a fraction lets cos θ cancel.",
+              "explain": "Multiply the two parts. Writing \\(\\tan \\theta\\) as a fraction lets \\(\\cos \\theta\\) cancel.",
               "work": "\\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\times(-4\\sin\\theta\\cos\\theta)=-4\\sin^2\\theta\\)"
             },
             {
@@ -10885,7 +10885,7 @@
               "work": "\\(2\\cos A\\sin B=\\sin(A+B)-\\sin(A-B)\\)"
             },
             {
-              "explain": "Here A = 5x and B = 6x.",
+              "explain": "Here \\(A = 5x\\) and \\(B = 6x\\).",
               "work": "\\(2\\cos5x\\sin6x=\\sin11x-\\sin(-x)\\)"
             },
             {
