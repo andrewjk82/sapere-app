@@ -5159,6 +5159,10 @@
           "hint": "Write 9ᵏ in terms of the assumption.",
           "steps": [
             {
+              "explain": "Induction needs three parts: a first case, the step from \\(k\\) to \\(k+1\\), and a conclusion.",
+              "work": "\\(P(n):\\ 9^n+7=8M\\)"
+            },
+            {
               "explain": "Prove the first case n = 1.",
               "work": "\\(9^1+7=16=8\\times2\\)"
             },
@@ -5167,8 +5171,16 @@
               "work": "\\(9^k+7=8p\\)\n\\(9^k=8p-7\\)"
             },
             {
+              "explain": "We will use this assumed fact later, so make \\(9^k\\) the subject.",
+              "work": "\\(p\\ \\text{is an integer}\\)"
+            },
+            {
               "explain": "Write the expression for n = k + 1 and split the power so that 9ᵏ appears.",
               "work": "\\(9^{k+1}+7=9\\times9^k+7\\)"
+            },
+            {
+              "explain": "State the goal for the next case.",
+              "work": "\\(9^{k+1}+7\\ \\text{is divisible by}\\ 8\\)"
             },
             {
               "explain": "Use the assumption to replace 9ᵏ.",
@@ -5177,6 +5189,10 @@
             {
               "explain": "Expand and simplify.",
               "work": "\\(=72p-63+7\\)\n\\(=72p-56\\)"
+            },
+            {
+              "explain": "Multiply both terms in the bracket by 9.",
+              "work": "\\(9\\times8p=72p,\\quad9\\times7=63\\)"
             },
             {
               "explain": "Take out the factor 8. Since 9p − 7 is an integer, the result is divisible by 8.",

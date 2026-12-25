@@ -12119,6 +12119,10 @@
               "hint": "The particle lands when y = 0.",
               "steps": [
                 {
+                  "explain": "The time of flight is the time from launch until the particle is back on the ground.",
+                  "work": "\\(y=-\\dfrac12gt^2+Vt\\sin\\alpha\\)"
+                },
+                {
                   "explain": "At the landing point the height is zero.",
                   "work": "\\(y=0\\)"
                 },
@@ -12127,12 +12131,20 @@
                   "work": "\\(t\\left(V\\sin\\alpha-\\dfrac{1}{2}gt\\right)=0\\)"
                 },
                 {
+                  "explain": "A product is zero when one factor is zero.",
+                  "work": "\\(t=0\\quad\\text{or}\\quad V\\sin\\alpha-\\dfrac12gt=0\\)"
+                },
+                {
                   "explain": "t = 0 is the launch, so take the other factor.",
                   "work": "\\(V\\sin\\alpha=\\dfrac{1}{2}gt\\)"
                 },
                 {
                   "explain": "Solve for t.",
                   "work": "\\(t=\\dfrac{2V\\sin\\alpha}{g}\\)"
+                },
+                {
+                  "explain": "Multiply both sides by 2 and divide by \\(g\\).",
+                  "work": "\\(2V\\sin\\alpha=gt\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12170,6 +12182,10 @@
               "hint": "Put the time of flight into x.",
               "steps": [
                 {
+                  "explain": "\\(A\\) is the landing point, so \\(OA\\) is the value of \\(x\\) when the flight ends.",
+                  "work": "\\(t=\\dfrac{2V\\sin\\alpha}{g}\\)"
+                },
+                {
                   "explain": "OA is the horizontal distance at the time of flight.",
                   "work": "\\(OA=Vt\\cos\\alpha\\)"
                 },
@@ -12178,8 +12194,16 @@
                   "work": "\\(OA=V\\cos\\alpha\\times\\dfrac{2V\\sin\\alpha}{g}\\)"
                 },
                 {
+                  "explain": "Multiply the numerators: \\(V\\times2V=2V^2\\).",
+                  "work": "\\(OA=\\dfrac{2V^2\\sin\\alpha\\cos\\alpha}{g}\\)"
+                },
+                {
                   "explain": "Collect the terms.",
                   "work": "\\(OA=\\dfrac{V^2(2\\sin\\alpha\\cos\\alpha)}{g}\\)"
+                },
+                {
+                  "explain": "The double angle formula is:",
+                  "work": "\\(\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha\\)"
                 },
                 {
                   "explain": "Use the double angle formula.",
@@ -12212,6 +12236,14 @@
               "hint": "Q has only half of P's flight time.",
               "steps": [
                 {
+                  "explain": "Plan: find where and when \\(P\\) lands, then make \\(Q\\) cover the same distance in half that time.",
+                  "work": "\\(\\tan\\alpha=\\dfrac43\\)"
+                },
+                {
+                  "explain": "The opposite side is 4 and the adjacent side is 3, so use Pythagoras for the hypotenuse.",
+                  "work": "\\(\\sqrt{3^2+4^2}=5\\)"
+                },
+                {
                   "explain": "Draw a right triangle for tan α = 4/3. The hypotenuse is 5.",
                   "work": "\\(\\sin\\alpha=\\dfrac{4}{5},\\quad\\cos\\alpha=\\dfrac{3}{5}\\)",
                   "figure": {
@@ -12227,6 +12259,10 @@
                   "work": "\\(T_P=\\dfrac{2V}{g}\\times\\dfrac{4}{5}=\\dfrac{8V}{5g}\\)"
                 },
                 {
+                  "explain": "The top of a symmetric path is reached at half the flight time.",
+                  "work": "\\(\\dfrac12T_P=\\dfrac{4V}{5g}\\)"
+                },
+                {
                   "explain": "Q starts when P is at the top, which is half way through, and they land together.",
                   "work": "\\(T_Q=\\dfrac{4V}{5g}\\)",
                   "figure": {
@@ -12234,20 +12270,40 @@
                   }
                 },
                 {
+                  "explain": "\\(P\\) has this long left after \\(Q\\) starts, and both arrive at \\(A\\) together.",
+                  "work": "\\(T_Q=T_P-\\dfrac12T_P\\)"
+                },
+                {
                   "explain": "Q travels the horizontal distance OA in this time.",
                   "work": "\\(U\\cos\\beta\\times\\dfrac{4V}{5g}=\\dfrac{24V^2}{25g}\\)\n\\(U\\cos\\beta=\\dfrac{6V}{5}\\)"
+                },
+                {
+                  "explain": "Divide both sides by \\(\\frac{4V}{5g}\\).",
+                  "work": "\\(U\\cos\\beta=\\dfrac{24V^2}{25g}\\times\\dfrac{5g}{4V}\\)"
                 },
                 {
                   "explain": "Q returns to ground level after this time, so its height is zero.",
                   "work": "\\(0=U\\sin\\beta\\,T_Q-\\dfrac{1}{2}gT_Q^2\\)\n\\(U\\sin\\beta=\\dfrac{gT_Q}{2}=\\dfrac{2V}{5}\\)"
                 },
                 {
+                  "explain": "Divide by \\(T_Q\\), which is not zero, then substitute it.",
+                  "work": "\\(U\\sin\\beta=\\dfrac g2\\times\\dfrac{4V}{5g}\\)"
+                },
+                {
                   "explain": "Square and add to remove β.",
                   "work": "\\(U^2=\\dfrac{36V^2}{25}+\\dfrac{4V^2}{25}=\\dfrac{40V^2}{25}\\)"
                 },
                 {
+                  "explain": "Use \\(\\cos^2\\beta+\\sin^2\\beta=1\\).",
+                  "work": "\\(U^2\\cos^2\\beta+U^2\\sin^2\\beta=U^2\\)"
+                },
+                {
                   "explain": "Take the positive square root.",
                   "work": "\\(U=\\dfrac{2\\sqrt{10}\\,V}{5}\\)"
+                },
+                {
+                  "explain": "Simplify the square root: \\(40=4\\times10\\).",
+                  "work": "\\(U=\\dfrac{\\sqrt{4\\times10}\\,V}{5}\\)"
                 }
               ],
               "keyPoints": [

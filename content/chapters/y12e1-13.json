@@ -10963,12 +10963,20 @@
               "hint": "Make x the subject before integrating.",
               "steps": [
                 {
+                  "explain": "For a solid formed about the \\(y\\)-axis, the formula is:",
+                  "work": "\\(V=\\pi\\int_a^bx^2\\,dy\\)"
+                },
+                {
                   "explain": "Rotation about the y-axis needs x in terms of y. Start by dividing by 2.",
                   "work": "\\(\\dfrac{y}{2}=\\ln(x-1)\\)"
                 },
                 {
                   "explain": "Undo the logarithm with the exponential.",
                   "work": "\\(x=e^{\\frac{y}{2}}+1\\)"
+                },
+                {
+                  "explain": "Add 1 to both sides.",
+                  "work": "\\(x-1=e^{\\frac y2}\\)"
                 },
                 {
                   "explain": "Each slice is a disc of radius x, shown in red.",
@@ -10978,12 +10986,24 @@
                   }
                 },
                 {
+                  "explain": "Expand with \\((a+b)^2=a^2+2ab+b^2\\).",
+                  "work": "\\((e^{\\frac y2}+1)^2=(e^{\\frac y2})^2+2e^{\\frac y2}+1\\)"
+                },
+                {
                   "explain": "Square x.",
                   "work": "\\(x^2=e^y+2e^{\\frac{y}{2}}+1\\)"
                 },
                 {
+                  "explain": "Recall that \\(\\int e^{ky}dy=\\frac1ke^{ky}\\). With \\(k=\\frac12\\) the factor is 2.",
+                  "work": "\\(\\int2e^{\\frac y2}dy=4e^{\\frac y2}\\)"
+                },
+                {
                   "explain": "Integrate term by term.",
                   "work": "\\(V=\\pi\\left[e^y+4e^{\\frac{y}{2}}+y\\right]_0^p\\)"
+                },
+                {
+                  "explain": "Substitute the top limit \\(y=p\\).",
+                  "work": "\\(e^p+4e^{\\frac p2}+p\\)"
                 },
                 {
                   "explain": "Subtract the value at y = 0, which is 1 + 4 + 0 = 5.",
@@ -11016,6 +11036,10 @@
               "hint": "Use the chain rule dV/dt = dV/dp × dp/dt.",
               "steps": [
                 {
+                  "explain": "List what is given and what is wanted.",
+                  "work": "\\(\\dfrac{dp}{dt}=0.2,\\quad\\text{find}\\ \\dfrac{dV}{dt}\\ \\text{at}\\ p=4\\)"
+                },
+                {
                   "explain": "We know how fast p changes and want how fast V changes, so link them with the chain rule.",
                   "work": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dp}\\times\\dfrac{dp}{dt}\\)"
                 },
@@ -11024,8 +11048,16 @@
                   "work": "\\(\\dfrac{dV}{dp}=\\pi\\left(e^p+2e^{\\frac{p}{2}}+1\\right)\\)"
                 },
                 {
+                  "explain": "Differentiate term by term. The constant \\(-5\\) disappears.",
+                  "work": "\\(\\dfrac{d}{dp}4e^{\\frac p2}=2e^{\\frac p2}\\)"
+                },
+                {
                   "explain": "Put p = 4.",
                   "work": "\\(\\dfrac{dV}{dp}=\\pi\\left(e^4+2e^2+1\\right)\\approx221.1\\)"
+                },
+                {
+                  "explain": "Evaluate the exponentials.",
+                  "work": "\\(e^4\\approx54.598,\\quad e^2\\approx7.389\\)"
                 },
                 {
                   "explain": "Multiply by dp/dt = 0.2.",

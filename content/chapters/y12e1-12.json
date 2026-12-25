@@ -6307,6 +6307,10 @@
           "hint": "Use the inverse sine integral with f(x) = 3x.",
           "steps": [
             {
+              "explain": "The integrand looks like the inverse sine form. Write the root as a difference of squares.",
+              "work": "\\(4-9x^2=2^2-(3x)^2\\)"
+            },
+            {
               "explain": "The reference sheet gives the integral of f′(x) over the root of a² − f(x)². Here a = 2 and f(x) = 3x.",
               "work": "\\(\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
             },
@@ -6315,16 +6319,36 @@
               "work": "\\(\\dfrac{1}{3}\\int_0^k\\dfrac{3}{\\sqrt{4-9x^2}}\\,dx\\)"
             },
             {
+              "explain": "Multiplying by \\(\\frac13\\) and by 3 together does not change the value.",
+              "work": "\\(\\dfrac13\\times3=1\\)"
+            },
+            {
               "explain": "Integrate and apply the limits. The lower limit gives sin⁻¹0 = 0.",
               "work": "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{3k}{2}\\)"
+            },
+            {
+              "explain": "Write the limits in full.",
+              "work": "\\(\\dfrac13\\left[\\sin^{-1}\\dfrac{3x}{2}\\right]_0^k\\)"
             },
             {
               "explain": "Set this equal to π/18 and multiply by 3.",
               "work": "\\(\\sin^{-1}\\dfrac{3k}{2}=\\dfrac{\\pi}{6}\\)"
             },
             {
+              "explain": "Multiply both sides by 3.",
+              "work": "\\(3\\times\\dfrac{\\pi}{18}=\\dfrac{\\pi}{6}\\)"
+            },
+            {
               "explain": "Take the sine of both sides and solve for k.",
               "work": "\\(\\dfrac{3k}{2}=\\dfrac{1}{2}\\)\n\\(k=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Use the exact value of sine.",
+              "work": "\\(\\sin\\dfrac{\\pi}{6}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Multiply by 2 and divide by 3.",
+              "work": "\\(3k=1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6368,6 +6392,10 @@
               "hint": "Name the angle and use cosec = 1/sin.",
               "steps": [
                 {
+                  "explain": "We must show two inverse functions give the same angle. Start by naming the angle from one side.",
+                  "work": "\\(\\text{LHS}=\\text{cosec}^{-1}x\\)"
+                },
+                {
                   "explain": "Give the angle a name so that the inverse can be undone.",
                   "work": "\\(m=\\text{cosec}^{-1}x\\)\n\\(x=\\text{cosec}\\,m\\)"
                 },
@@ -6376,12 +6404,20 @@
                   "work": "\\(x=\\dfrac{1}{\\sin m}\\)\n\\(\\sin m=\\dfrac{1}{x}\\)"
                 },
                 {
+                  "explain": "Take the reciprocal of both sides.",
+                  "work": "\\(\\sin m=\\dfrac{1}{\\text{cosec}\\,m}\\)"
+                },
+                {
                   "explain": "For x ≥ 1 the angle m is between 0 and π/2, which is inside the range of inverse sine.",
                   "work": "\\(0<m\\le\\dfrac{\\pi}{2}\\)"
                 },
                 {
                   "explain": "So m can be written with inverse sine.",
                   "work": "\\(m=\\sin^{-1}\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "Replace \\(m\\) with its first definition to finish the proof.",
+                  "work": "\\(\\text{cosec}^{-1}x=\\sin^{-1}\\dfrac1x\\)"
                 }
               ],
               "keyPoints": [
@@ -6414,8 +6450,16 @@
                   "work": "\\(f(x)=\\cos^{-1}\\dfrac{1}{x}+\\sin^{-1}\\dfrac{1}{x}\\)"
                 },
                 {
+                  "explain": "Write \\(u\\) as a power so the power rule applies.",
+                  "work": "\\(u=x^{-1}\\Rightarrow u'=-x^{-2}\\)"
+                },
+                {
                   "explain": "Let u = 1/x. Its derivative is needed for the chain rule.",
                   "work": "\\(u'=-\\dfrac{1}{x^2}\\)"
+                },
+                {
+                  "explain": "The standard derivatives are:",
+                  "work": "\\(\\dfrac{d}{du}\\cos^{-1}u=-\\dfrac{1}{\\sqrt{1-u^2}}\\)\n\\(\\dfrac{d}{du}\\sin^{-1}u=\\dfrac{1}{\\sqrt{1-u^2}}\\)"
                 },
                 {
                   "explain": "Differentiate the inverse cosine term.",
@@ -6424,6 +6468,10 @@
                 {
                   "explain": "Differentiate the inverse sine term.",
                   "work": "\\(\\dfrac{1}{\\sqrt{1-u^2}}\\times u'=-\\dfrac{1}{x^2\\sqrt{1-\\dfrac{1}{x^2}}}\\)"
+                },
+                {
+                  "explain": "Add the two derivatives.",
+                  "work": "\\(f'(x)=\\dfrac{1}{x^2\\sqrt{1-\\frac{1}{x^2}}}-\\dfrac{1}{x^2\\sqrt{1-\\frac{1}{x^2}}}\\)"
                 },
                 {
                   "explain": "The two results are opposites, so their sum is zero for every x > 1.",
@@ -6460,12 +6508,20 @@
                   "work": "\\(f(x)=C\\)"
                 },
                 {
+                  "explain": "A function with zero derivative on an interval does not change there.",
+                  "work": "\\(f'(x)=0,\\ x>1\\)"
+                },
+                {
                   "explain": "A constant can be found from any value. Choose x = 1.",
                   "work": "\\(C=f(1)=\\cos^{-1}1+\\sin^{-1}1\\)"
                 },
                 {
                   "explain": "Use the exact values.",
                   "work": "\\(C=0+\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "\\(\\cos^{-1}1\\) is the angle with cosine 1, and \\(\\sin^{-1}1\\) is the angle with sine 1.",
+                  "work": "\\(\\cos^{-1}1=0,\\quad\\sin^{-1}1=\\dfrac{\\pi}{2}\\)"
                 },
                 {
                   "explain": "Therefore the identity holds for all x ≥ 1.",
@@ -6515,12 +6571,20 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
+                  "explain": "Two functions of \\(x\\) are multiplied, which decides the rule.",
+                  "work": "\\(y=x\\times\\cos^{-1}x\\)"
+                },
+                {
                   "explain": "The function is a product, so use (uv)′ = u′v + uv′.",
                   "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
                 },
                 {
                   "explain": "Differentiate each factor.",
                   "work": "\\(u'=1\\)\n\\(v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "The derivative of inverse cosine is on the reference sheet and is negative.",
+                  "work": "\\(\\dfrac{d}{dx}\\cos^{-1}x=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
                 },
                 {
                   "explain": "Substitute into the product rule.",
@@ -6566,6 +6630,10 @@
               "hint": "Integrate the result of part (i).",
               "steps": [
                 {
+                  "explain": "The word 'hence' means use the derivative just found.",
+                  "work": "\\(\\dfrac{d}{dx}(x\\cos^{-1}x)=\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
                   "explain": "Integrating the derivative from part (i) gives the original function back.",
                   "work": "\\(x\\cos^{-1}x=\\int\\cos^{-1}x\\,dx-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
                 },
@@ -6578,8 +6646,20 @@
                   "work": "\\(du=-2x\\,dx\\)"
                 },
                 {
+                  "explain": "From \\(du=-2x\\,dx\\), solve for the part in our integral.",
+                  "work": "\\(x\\,dx=-\\dfrac12du\\)"
+                },
+                {
+                  "explain": "The square root becomes a power of \\(u\\).",
+                  "work": "\\(\\dfrac{1}{\\sqrt u}=u^{-\\frac12}\\)"
+                },
+                {
                   "explain": "Rewrite and integrate the remaining integral.",
                   "work": "\\(-\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}\\,du=-\\sqrt u\\)"
+                },
+                {
+                  "explain": "Raise the power by one and divide by the new power.",
+                  "work": "\\(\\int u^{-\\frac12}du=2u^{\\frac12}\\)\n\\(-\\dfrac12\\times2u^{\\frac12}=-\\sqrt u\\)"
                 },
                 {
                   "explain": "Replace u and add the constant.",
@@ -12436,6 +12516,10 @@
           "hint": "Change the limits as well as the variable.",
           "steps": [
             {
+              "explain": "The derivative of \\(3+e^x\\) is \\(e^x\\), which is already on top. That is why this substitution works.",
+              "work": "\\(\\dfrac{du}{dx}=e^x\\)"
+            },
+            {
               "explain": "Differentiate the substitution to replace eˣ dx.",
               "work": "\\(u=3+e^x\\)\n\\(du=e^x\\,dx\\)"
             },
@@ -12444,12 +12528,24 @@
               "work": "\\(x=0:\\ u=4\\)\n\\(x=\\ln6:\\ u=9\\)"
             },
             {
+              "explain": "Remember \\(e^0=1\\) and \\(e^{\\ln6}=6\\).",
+              "work": "\\(u=3+1=4\\)\n\\(u=3+6=9\\)"
+            },
+            {
               "explain": "Rewrite the integral completely in terms of u.",
               "work": "\\(\\int_4^9u^{-\\frac{1}{2}}\\,du\\)"
             },
             {
+              "explain": "One over a square root is a power of negative one half.",
+              "work": "\\(\\dfrac{du}{\\sqrt u}=u^{-\\frac12}du\\)"
+            },
+            {
               "explain": "Integrate with the power rule.",
               "work": "\\(\\left[2\\sqrt u\\right]_4^9\\)"
+            },
+            {
+              "explain": "Add one to the power, then divide by the new power.",
+              "work": "\\(\\dfrac{u^{\\frac12}}{\\frac12}=2\\sqrt u\\)"
             },
             {
               "explain": "Substitute the limits.",
@@ -18501,6 +18597,10 @@
           "hint": "Let u = sin x.",
           "steps": [
             {
+              "explain": "The integrand is a power of \\(\\sin x\\) multiplied by its derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\)"
+            },
+            {
               "explain": "cos x is the derivative of sin x, so use a substitution.",
               "work": "\\(u=\\sin x\\)\n\\(du=\\cos x\\,dx\\)"
             },
@@ -18509,12 +18609,20 @@
               "work": "\\(x=0:\\ u=0\\)\n\\(x=\\dfrac{\\pi}{2}:\\ u=1\\)"
             },
             {
+              "explain": "Put each old limit into \\(u=\\sin x\\).",
+              "work": "\\(\\sin0=0,\\quad\\sin\\dfrac{\\pi}{2}=1\\)"
+            },
+            {
               "explain": "Rewrite the integral.",
               "work": "\\(\\int_0^1u^2\\,du\\)"
             },
             {
               "explain": "Integrate and substitute.",
               "work": "\\(\\left[\\dfrac{u^3}{3}\\right]_0^1=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Use the power rule.",
+              "work": "\\(\\int u^2\\,du=\\dfrac{u^3}{3}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

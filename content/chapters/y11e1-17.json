@@ -7148,6 +7148,10 @@
           "hint": "Place the sky-blue paint first.",
           "steps": [
             {
+              "explain": "There are two conditions: sky-blue must be chosen, and it cannot be on the centre star. Handle the restricted colour first.",
+              "work": "\\(5\\ \\text{stars},\\ 1\\ \\text{centre},\\ 4\\ \\text{others}\\)"
+            },
+            {
               "explain": "Start with the colour that has a restriction. Sky-blue must be used and cannot go on the centre star, so it has 4 possible stars.",
               "work": "\\(4\\ \\text{choices}\\)",
               "figure": {
@@ -7163,8 +7167,16 @@
               "work": "\\({}^{10}P_4\\)"
             },
             {
+              "explain": "Fill the four remaining stars one at a time. Each time there is one fewer colour.",
+              "work": "\\(10\\times9\\times8\\times7={}^{10}P_4\\)"
+            },
+            {
               "explain": "Multiply the two stages with the multiplication principle.",
               "work": "\\(4\\times{}^{10}P_4\\)"
+            },
+            {
+              "explain": "For each place chosen for sky-blue, every arrangement of the other colours is possible, so we multiply.",
+              "work": "\\(4\\times5040=20160\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7202,6 +7214,10 @@
           "hint": "Group the numbers into pairs that differ by 3.",
           "steps": [
             {
+              "explain": "We want a number of picks that forces two chosen numbers to differ by 3. So list every such pair.",
+              "work": "\\(8-5=3,\\ 9-6=3,\\ 10-7=3\\)"
+            },
+            {
               "explain": "The pigeonhole principle needs boxes. Make boxes from the pairs of numbers that differ by 3.",
               "work": "\\(\\{5,8\\},\\ \\{6,9\\},\\ \\{7,10\\}\\)"
             },
@@ -7216,6 +7232,10 @@
             {
               "explain": "A fourth number must go into a box that already has one, which completes a pair.",
               "work": "\\(3+1=4\\)"
+            },
+            {
+              "explain": "The pigeonhole principle: \\(n+1\\) objects in \\(n\\) boxes means some box holds at least two.",
+              "work": "\\(n=3\\Rightarrow n+1=4\\)"
             },
             {
               "explain": "Why are the other options wrong?",

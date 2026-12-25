@@ -3050,12 +3050,24 @@
           "hint": "Find where the curve is above the line.",
           "steps": [
             {
+              "explain": "The line \\(y=\\frac{x}{4}\\) and the curve \\(y=\\frac1x\\) are both on the graph, so compare their heights.",
+              "work": "\\(\\text{curve higher than line}\\)"
+            },
+            {
               "explain": "The inequation asks for the x-values where the curve y = 1/x is higher than the line y = x/4.",
               "work": "\\(\\dfrac{1}{x}>\\dfrac{x}{4}\\)"
             },
             {
+              "explain": "The crossing points come from setting the two equal.",
+              "work": "\\(\\dfrac1x=\\dfrac x4\\)\n\\(x^2=4\\Rightarrow x=\\pm2\\)"
+            },
+            {
               "explain": "The graphs cross at x = −2 and x = 2, and the curve breaks at x = 0. These three values split the x-axis into four intervals.",
               "work": "\\(x=-2,\\ 0,\\ 2\\)"
+            },
+            {
+              "explain": "Test each of the four intervals: \\(x<-2\\), \\(-2<x<0\\), \\(0<x<2\\) and \\(x>2\\).",
+              "work": "\\(x=-1:\\ -1>-0.25\\ \\text{false}\\)\n\\(x=3:\\ \\dfrac13>\\dfrac34\\ \\text{false}\\)"
             },
             {
               "explain": "For x < −2 and for 0 < x < 2 the curve is above the line (shaded on the graph).",
@@ -3067,6 +3079,10 @@
             {
               "explain": "Check one value from each shaded interval. At x = −4: −0.25 > −1 is true. At x = 1: 1 > 0.25 is true.",
               "work": "\\(x<-2,\\quad 0<x<2\\)"
+            },
+            {
+              "explain": "The end values are left out because the sign is strictly greater than, and \\(x=0\\) is undefined.",
+              "work": "\\(x\\ne-2,\\ 0,\\ 2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3104,12 +3120,20 @@
           "hint": "Multiply by the square of the denominator.",
           "steps": [
             {
+              "explain": "We cannot simply multiply by \\(x-1\\), because it may be negative and that would flip the sign.",
+              "work": "\\(\\dfrac{x}{x-1}\\ge-2\\)"
+            },
+            {
               "explain": "The denominator cannot be zero, so note that restriction first.",
               "work": "\\(x\\ne1\\)"
             },
             {
               "explain": "Multiply both sides by (x − 1)². A square is positive, so the inequality sign does not change.",
               "work": "\\(x(x-1)\\ge-2(x-1)^2\\)"
+            },
+            {
+              "explain": "On the left one factor of \\(x-1\\) cancels. The right side keeps the square.",
+              "work": "\\(\\dfrac{x}{x-1}\\times(x-1)^2=x(x-1)\\)"
             },
             {
               "explain": "Bring everything to one side.",
@@ -3120,12 +3144,24 @@
               "work": "\\((x-1)\\left[x+2(x-1)\\right]\\ge0\\)\n\\((x-1)(3x-2)\\ge0\\)"
             },
             {
+              "explain": "Simplify inside the square bracket.",
+              "work": "\\(x+2x-2=3x-2\\)"
+            },
+            {
               "explain": "This is a parabola opening upwards with zeros at 2/3 and 1, so it is non-negative outside the zeros.",
               "work": "\\(x\\le\\dfrac{2}{3}\\ \\text{or}\\ x\\ge1\\)"
             },
             {
+              "explain": "Find the zeros from each factor.",
+              "work": "\\(x-1=0\\Rightarrow x=1\\)\n\\(3x-2=0\\Rightarrow x=\\dfrac23\\)"
+            },
+            {
               "explain": "Remove x = 1 because of the restriction.",
               "work": "\\(x\\le\\dfrac{2}{3}\\ \\text{or}\\ x>1\\)"
+            },
+            {
+              "explain": "Check one value from each region.",
+              "work": "\\(x=0:\\ 0\\ge-2\\ \\text{true}\\)\n\\(x=0.8:\\ -4\\ge-2\\ \\text{false}\\)\n\\(x=2:\\ 2\\ge-2\\ \\text{true}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10464,6 +10500,10 @@
               "hint": "|x| is never negative.",
               "steps": [
                 {
+                  "explain": "Here the absolute value is applied to \\(x\\) before \\(f\\). So the input of \\(f\\) is never negative.",
+                  "work": "\\(y=f(|x|)\\)"
+                },
+                {
                   "explain": "For x ≥ 0 we have |x| = x, so the graph is unchanged on the right of the y-axis.",
                   "work": "\\(x\\ge0:\\ y=f(x)\\)"
                 },
@@ -10481,6 +10521,10 @@
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 340\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"46.0\" y1=\"310.4\" x2=\"46.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"310.4\" x2=\"64.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"82.0\" y1=\"310.4\" x2=\"82.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"310.4\" x2=\"100.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"118.0\" y1=\"310.4\" x2=\"118.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"310.4\" x2=\"136.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"154.0\" y1=\"310.4\" x2=\"154.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"310.4\" x2=\"172.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"310.4\" x2=\"190.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"208.0\" y1=\"310.4\" x2=\"208.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"226.0\" y1=\"310.4\" x2=\"226.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"310.4\" x2=\"244.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"310.4\" x2=\"262.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"310.4\" x2=\"280.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"310.4\" x2=\"298.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"316.0\" y1=\"310.4\" x2=\"316.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"310.4\" x2=\"334.0\" y2=\"29.6\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"300.0\" x2=\"348.4\" y2=\"300.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"274.0\" x2=\"348.4\" y2=\"274.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"248.0\" x2=\"348.4\" y2=\"248.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"222.0\" x2=\"348.4\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"196.0\" x2=\"348.4\" y2=\"196.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"170.0\" x2=\"348.4\" y2=\"170.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"144.0\" x2=\"348.4\" y2=\"144.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"118.0\" x2=\"348.4\" y2=\"118.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"348.4\" y2=\"92.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"66.0\" x2=\"348.4\" y2=\"66.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"40.0\" x2=\"348.4\" y2=\"40.0\" stroke=\"#e2e8f0\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"31.6\" y1=\"170.0\" x2=\"346.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"352.0,170.0 345.0,172.8 345.0,167.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"315.6\" x2=\"190.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,24.4 192.8,31.4 187.2,31.4\" fill=\"#1e293b\"/><text x=\"361.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"17.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"177.3,312.6 177.5,309.3 177.7,306.1 177.9,302.9 178.1,299.8 178.3,296.6 178.6,293.6 178.8,290.5 179.0,287.5 179.2,284.5 179.4,281.5 179.6,278.6 179.8,275.7 180.1,272.8 180.3,270.0 180.5,267.2 180.7,264.4 180.9,261.7 181.1,258.9 181.4,256.3 181.6,253.6 181.8,251.0 182.0,248.4 182.2,245.8 182.4,243.2 182.7,240.7 182.9,238.2 183.1,235.8 183.3,233.3 183.5,230.9 183.7,228.5 184.0,226.2 184.2,223.9 184.4,221.5 184.6,219.3 184.8,217.0 185.0,214.8 185.2,212.6 185.5,210.4 185.7,208.2 185.9,206.1 186.1,204.0 186.3,201.9 186.5,199.9 186.8,197.8 187.0,195.8 187.2,193.8 187.4,191.9 187.6,189.9 187.8,188.0 188.1,186.1 188.3,184.2 188.5,182.4 188.7,180.6 188.9,178.7 189.1,176.9 189.4,175.2 189.6,173.4 189.8,171.7 190.0,170.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"190.0,170.0 190.5,166.0 191.0,162.0 191.6,158.2 192.1,154.5 192.6,150.9 193.1,147.5 193.7,144.1 194.2,140.8 194.7,137.6 195.2,134.5 195.7,131.6 196.3,128.7 196.8,125.9 197.3,123.2 197.8,120.5 198.4,118.0 198.9,115.5 199.4,113.2 199.9,110.9 200.4,108.7 201.0,106.5 201.5,104.4 202.0,102.5 202.5,100.5 203.1,98.7 203.6,96.9 204.1,95.2 204.6,93.5 205.1,91.9 205.7,90.4 206.2,88.9 206.7,87.5 207.2,86.2 207.7,84.9 208.3,83.6 208.8,82.4 209.3,81.3 209.8,80.2 210.4,79.2 210.9,78.2 211.4,77.3 211.9,76.4 212.4,75.5 213.0,74.7 213.5,73.9 214.0,73.2 214.5,72.5 215.1,71.9 215.6,71.3 216.1,70.7 216.6,70.2 217.1,69.7 217.7,69.3 218.2,68.8 218.7,68.4 219.2,68.1 219.8,67.8 220.3,67.5 220.8,67.2 221.3,67.0 221.8,66.7 222.4,66.6 222.9,66.4 223.4,66.3 223.9,66.2 224.5,66.1 225.0,66.0 225.5,66.0 226.0,66.0 226.5,66.0 227.1,66.0 227.6,66.1 228.1,66.2 228.6,66.3 229.2,66.4 229.7,66.5 230.2,66.7 230.7,66.8 231.2,67.0 231.8,67.2 232.3,67.4 232.8,67.6 233.3,67.9 233.8,68.1 234.4,68.4 234.9,68.7 235.4,69.0 235.9,69.3 236.5,69.6 237.0,70.0 237.5,70.3 238.0,70.7 238.5,71.0 239.1,71.4 239.6,71.8 240.1,72.2 240.6,72.6 241.2,73.0 241.7,73.4 242.2,73.8 242.7,74.3 243.2,74.7 243.8,75.2 244.3,75.6 244.8,76.1 245.3,76.6 245.9,77.0 246.4,77.5 246.9,78.0 247.4,78.5 247.9,79.0 248.5,79.5 249.0,80.0 249.5,80.5 250.0,81.0 250.6,81.6 251.1,82.1 251.6,82.6 252.1,83.1 252.6,83.7 253.2,84.2 253.7,84.7 254.2,85.3 254.7,85.8 255.2,86.4 255.8,86.9 256.3,87.4 256.8,88.0 257.3,88.5 257.9,89.1 258.4,89.6 258.9,90.2 259.4,90.7 259.9,91.3 260.5,91.9 261.0,92.4 261.5,93.0 262.0,93.5 262.6,94.1 263.1,94.6 263.6,95.2 264.1,95.7 264.6,96.3 265.2,96.8 265.7,97.4 266.2,97.9 266.7,98.5 267.3,99.0 267.8,99.6 268.3,100.1 268.8,100.7 269.3,101.2 269.9,101.8 270.4,102.3 270.9,102.9 271.4,103.4 272.0,103.9 272.5,104.5 273.0,105.0 273.5,105.5 274.0,106.1 274.6,106.6 275.1,107.1 275.6,107.7 276.1,108.2 276.7,108.7 277.2,109.2 277.7,109.7 278.2,110.2 278.7,110.8 279.3,111.3 279.8,111.8 280.3,112.3 280.8,112.8 281.4,113.3 281.9,113.8 282.4,114.3 282.9,114.8 283.4,115.3 284.0,115.7 284.5,116.2 285.0,116.7 285.5,117.2 286.0,117.7 286.6,118.1 287.1,118.6 287.6,119.1 288.1,119.5 288.7,120.0 289.2,120.5 289.7,120.9 290.2,121.4 290.7,121.8 291.3,122.3 291.8,122.7 292.3,123.2 292.8,123.6 293.4,124.0 293.9,124.5 294.4,124.9 294.9,125.3 295.4,125.7 296.0,126.2 296.5,126.6 297.0,127.0 297.5,127.4 298.1,127.8 298.6,128.2 299.1,128.6 299.6,129.0 300.1,129.4 300.7,129.8 301.2,130.2 301.7,130.6 302.2,131.0 302.8,131.4 303.3,131.7 303.8,132.1 304.3,132.5 304.8,132.9 305.4,133.2 305.9,133.6 306.4,134.0 306.9,134.3 307.4,134.7 308.0,135.0 308.5,135.4 309.0,135.7 309.5,136.1 310.1,136.4 310.6,136.8 311.1,137.1 311.6,137.4 312.1,137.8 312.7,138.1 313.2,138.4 313.7,138.7 314.2,139.1 314.8,139.4 315.3,139.7 315.8,140.0 316.3,140.3 316.8,140.6 317.4,140.9 317.9,141.2 318.4,141.5 318.9,141.8 319.5,142.1 320.0,142.4 320.5,142.7 321.0,143.0 321.5,143.3 322.1,143.5 322.6,143.8 323.1,144.1 323.6,144.4 324.2,144.6 324.7,144.9 325.2,145.2 325.7,145.4 326.2,145.7 326.8,146.0 327.3,146.2 327.8,146.5 328.3,146.7 328.9,147.0 329.4,147.2 329.9,147.4 330.4,147.7 330.9,147.9 331.5,148.2 332.0,148.4 332.5,148.6 333.0,148.9 333.5,149.1 334.1,149.3 334.6,149.5 335.1,149.8 335.6,150.0 336.2,150.2 336.7,150.4 337.2,150.6 337.7,150.8 338.2,151.1 338.8,151.3 339.3,151.5 339.8,151.7 340.3,151.9 340.9,152.1 341.4,152.3 341.9,152.5 342.4,152.7 342.9,152.8 343.5,153.0 344.0,153.2 344.5,153.4 345.0,153.6 345.6,153.8 346.1,153.9 346.6,154.1\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"33.4,154.1 33.9,153.9 34.4,153.8 35.0,153.6 35.5,153.4 36.0,153.2 36.5,153.0 37.1,152.8 37.6,152.7 38.1,152.5 38.6,152.3 39.1,152.1 39.7,151.9 40.2,151.7 40.7,151.5 41.2,151.3 41.8,151.1 42.3,150.8 42.8,150.6 43.3,150.4 43.8,150.2 44.4,150.0 44.9,149.8 45.4,149.5 45.9,149.3 46.5,149.1 47.0,148.9 47.5,148.6 48.0,148.4 48.5,148.2 49.1,147.9 49.6,147.7 50.1,147.4 50.6,147.2 51.1,147.0 51.7,146.7 52.2,146.5 52.7,146.2 53.2,146.0 53.8,145.7 54.3,145.4 54.8,145.2 55.3,144.9 55.8,144.6 56.4,144.4 56.9,144.1 57.4,143.8 57.9,143.5 58.5,143.3 59.0,143.0 59.5,142.7 60.0,142.4 60.5,142.1 61.1,141.8 61.6,141.5 62.1,141.2 62.6,140.9 63.2,140.6 63.7,140.3 64.2,140.0 64.7,139.7 65.2,139.4 65.8,139.1 66.3,138.7 66.8,138.4 67.3,138.1 67.9,137.8 68.4,137.4 68.9,137.1 69.4,136.8 69.9,136.4 70.5,136.1 71.0,135.7 71.5,135.4 72.0,135.0 72.6,134.7 73.1,134.3 73.6,134.0 74.1,133.6 74.6,133.2 75.2,132.9 75.7,132.5 76.2,132.1 76.7,131.7 77.2,131.4 77.8,131.0 78.3,130.6 78.8,130.2 79.3,129.8 79.9,129.4 80.4,129.0 80.9,128.6 81.4,128.2 81.9,127.8 82.5,127.4 83.0,127.0 83.5,126.6 84.0,126.2 84.6,125.7 85.1,125.3 85.6,124.9 86.1,124.5 86.6,124.0 87.2,123.6 87.7,123.2 88.2,122.7 88.7,122.3 89.3,121.8 89.8,121.4 90.3,120.9 90.8,120.5 91.3,120.0 91.9,119.5 92.4,119.1 92.9,118.6 93.4,118.1 94.0,117.7 94.5,117.2 95.0,116.7 95.5,116.2 96.0,115.7 96.6,115.3 97.1,114.8 97.6,114.3 98.1,113.8 98.7,113.3 99.2,112.8 99.7,112.3 100.2,111.8 100.7,111.3 101.3,110.8 101.8,110.2 102.3,109.7 102.8,109.2 103.3,108.7 103.9,108.2 104.4,107.7 104.9,107.1 105.4,106.6 106.0,106.1 106.5,105.5 107.0,105.0 107.5,104.5 108.0,103.9 108.6,103.4 109.1,102.9 109.6,102.3 110.1,101.8 110.7,101.2 111.2,100.7 111.7,100.1 112.2,99.6 112.7,99.0 113.3,98.5 113.8,97.9 114.3,97.4 114.8,96.8 115.4,96.3 115.9,95.7 116.4,95.2 116.9,94.6 117.4,94.1 118.0,93.5 118.5,93.0 119.0,92.4 119.5,91.9 120.1,91.3 120.6,90.7 121.1,90.2 121.6,89.6 122.1,89.1 122.7,88.5 123.2,88.0 123.7,87.4 124.2,86.9 124.8,86.4 125.3,85.8 125.8,85.3 126.3,84.7 126.8,84.2 127.4,83.7 127.9,83.1 128.4,82.6 128.9,82.1 129.4,81.6 130.0,81.0 130.5,80.5 131.0,80.0 131.5,79.5 132.1,79.0 132.6,78.5 133.1,78.0 133.6,77.5 134.1,77.0 134.7,76.6 135.2,76.1 135.7,75.6 136.2,75.2 136.8,74.7 137.3,74.3 137.8,73.8 138.3,73.4 138.8,73.0 139.4,72.6 139.9,72.2 140.4,71.8 140.9,71.4 141.5,71.0 142.0,70.7 142.5,70.3 143.0,70.0 143.5,69.6 144.1,69.3 144.6,69.0 145.1,68.7 145.6,68.4 146.2,68.1 146.7,67.9 147.2,67.6 147.7,67.4 148.2,67.2 148.8,67.0 149.3,66.8 149.8,66.7 150.3,66.5 150.8,66.4 151.4,66.3 151.9,66.2 152.4,66.1 152.9,66.0 153.5,66.0 154.0,66.0 154.5,66.0 155.0,66.0 155.5,66.1 156.1,66.2 156.6,66.3 157.1,66.4 157.6,66.6 158.2,66.7 158.7,67.0 159.2,67.2 159.7,67.5 160.2,67.8 160.8,68.1 161.3,68.4 161.8,68.8 162.3,69.3 162.9,69.7 163.4,70.2 163.9,70.7 164.4,71.3 164.9,71.9 165.5,72.5 166.0,73.2 166.5,73.9 167.0,74.7 167.6,75.5 168.1,76.4 168.6,77.3 169.1,78.2 169.6,79.2 170.2,80.2 170.7,81.3 171.2,82.4 171.7,83.6 172.3,84.9 172.8,86.2 173.3,87.5 173.8,88.9 174.3,90.4 174.9,91.9 175.4,93.5 175.9,95.2 176.4,96.9 177.0,98.7 177.5,100.5 178.0,102.5 178.5,104.4 179.0,106.5 179.6,108.7 180.1,110.9 180.6,113.2 181.1,115.5 181.6,118.0 182.2,120.5 182.7,123.2 183.2,125.9 183.7,128.7 184.3,131.6 184.8,134.5 185.3,137.6 185.8,140.8 186.3,144.1 186.9,147.5 187.4,150.9 187.9,154.5 188.4,158.2 189.0,162.0 189.5,166.0 190.0,170.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0</text><text x=\"46.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"118.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"262.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"334.0\" y=\"185.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"178.0\" y=\"304.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−5</text><text x=\"178.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"269.2\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = f(|x|)</text></svg>"
                   }
+                },
+                {
+                  "explain": "Read the key points of the original graph for \\(x\\ge0\\), then mirror each one.",
+                  "work": "\\((a,b)\\to(-a,b)\\)"
                 }
               ],
               "keyPoints": [
@@ -10509,6 +10553,10 @@
               "hint": "Square root only where f is not negative.",
               "steps": [
                 {
+                  "explain": "This relation says the square of the new height equals the old height.",
+                  "work": "\\(y^2=f(x)\\)"
+                },
+                {
                   "explain": "Solve for y. There are two branches, one the reflection of the other.",
                   "work": "\\(y=\\pm\\sqrt{f(x)}\\)"
                 },
@@ -10521,8 +10569,16 @@
                   "work": "\\((0,0),\\ (1,2)\\)"
                 },
                 {
+                  "explain": "Take the square root of the heights at the key points.",
+                  "work": "\\(\\sqrt0=0,\\quad\\sqrt4=2\\)"
+                },
+                {
                   "explain": "Where f(x) > 1 the root is below f(x); where 0 < f(x) < 1 the root is above it. At the origin the curve is vertical.",
                   "work": "\\(f(x)=1\\Rightarrow\\sqrt{f(x)}=1\\)"
+                },
+                {
+                  "explain": "A square root keeps the same order, so the highest point stays at the same \\(x\\).",
+                  "work": "\\(\\max\\ \\text{at}\\ x=1\\)"
                 },
                 {
                   "explain": "Reflect in the x-axis to draw the negative branch.",
@@ -19992,8 +20048,16 @@
           "hint": "Make cos θ and sin θ the subjects, then use the Pythagorean identity.",
           "steps": [
             {
+              "explain": "The centre and radius are read from the Cartesian equation, so we must remove the parameter \\(\\theta\\).",
+              "work": "\\((x-h)^2+(y-k)^2=r^2\\)"
+            },
+            {
               "explain": "Rearrange each equation so that the trig function is alone.",
               "work": "\\(\\cos\\theta=\\dfrac{x-2}{4}\\)\n\\(\\sin\\theta=\\dfrac{y-3}{4}\\)"
+            },
+            {
+              "explain": "First move the constant, then divide by 4.",
+              "work": "\\(x-2=4\\cos\\theta\\)\n\\(y-3=4\\sin\\theta\\)"
             },
             {
               "explain": "Use the identity that links them, which removes θ.",
@@ -20010,6 +20074,10 @@
             {
               "explain": "Compare with (x − h)² + (y − k)² = r². The radius is the square root of 16.",
               "work": "\\((h,k)=(2,3),\\quad r=4\\)"
+            },
+            {
+              "explain": "Quick check: \\(\\theta=0\\) gives a point 4 units right of the centre.",
+              "work": "\\((6,3)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

@@ -4836,6 +4836,10 @@
           "hint": "Ask which inputs inverse cosine accepts.",
           "steps": [
             {
+              "explain": "Recall the parent function: \\(y=\\cos^{-1}u\\) is defined only for \\(u\\) between \\(-1\\) and \\(1\\).",
+              "work": "\\(f(x)=2\\cos^{-1}(2x)\\)"
+            },
+            {
               "explain": "The domain is the set of x-values that can be put into the function. Inverse cosine only accepts numbers from −1 to 1.",
               "work": "\\(-1\\le u\\le1\\ \\text{for}\\ \\cos^{-1}u\\)"
             },
@@ -4850,6 +4854,10 @@
             {
               "explain": "The factor 2 in front only stretches the graph vertically, so it changes the range and not the domain.",
               "work": "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
+            },
+            {
+              "explain": "Check an end value.",
+              "work": "\\(f\\left(\\dfrac12\\right)=2\\cos^{-1}1=0\\)"
             },
             {
               "explain": "Why are the other options wrong?",

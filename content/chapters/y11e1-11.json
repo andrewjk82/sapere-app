@@ -2904,6 +2904,10 @@
               "hint": "Each factor gives a zero of f.",
               "steps": [
                 {
+                  "explain": "We have two unknowns, \\(p\\) and \\(q\\), so we need two equations. Each given factor supplies one.",
+                  "work": "\\(f(x)=x^3+x^2+px+q\\)"
+                },
+                {
                   "explain": "The factor theorem says that if (x − a) is a factor then f(a) = 0.",
                   "work": "\\(f(3)=0,\\quad f(-2)=0\\)"
                 },
@@ -2912,16 +2916,32 @@
                   "work": "\\(27+9+3p+q=0\\)\n\\(3p+q=-36\\)"
                 },
                 {
+                  "explain": "Work out the powers first: \\(3^3=27\\) and \\(3^2=9\\). Then move the numbers to the right side.",
+                  "work": "\\(36+3p+q=0\\)"
+                },
+                {
                   "explain": "Substitute x = −2.",
                   "work": "\\(-8+4-2p+q=0\\)\n\\(-2p+q=4\\)"
+                },
+                {
+                  "explain": "Watch the signs: \\((-2)^3=-8\\) but \\((-2)^2=+4\\).",
+                  "work": "\\(-4-2p+q=0\\)"
                 },
                 {
                   "explain": "Subtract the second equation from the first to remove q.",
                   "work": "\\(5p=-40\\)\n\\(p=-8\\)"
                 },
                 {
+                  "explain": "Both equations have \\(+q\\), so subtracting removes it. On the left \\(3p-(-2p)=5p\\), on the right \\(-36-4=-40\\).",
+                  "work": "\\((3p+q)-(-2p+q)=-36-4\\)"
+                },
+                {
                   "explain": "Put p back into the first equation.",
                   "work": "\\(-24+q=-36\\)\n\\(q=-12\\)"
+                },
+                {
+                  "explain": "Check the pair in the equation we did not use for substitution.",
+                  "work": "\\(-2(-8)+(-12)=16-12=4\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -2959,6 +2979,10 @@
               "hint": "Find the third factor from the constant term.",
               "steps": [
                 {
+                  "explain": "Factorising completely means writing the cubic as a product of three linear factors. Part (i) gives two of them already.",
+                  "work": "\\(f(x)=(x-3)(x+2)(\\ldots)\\)"
+                },
+                {
                   "explain": "With the values from part (i) the polynomial is known.",
                   "work": "\\(f(x)=x^3+x^2-8x-12\\)"
                 },
@@ -2967,12 +2991,24 @@
                   "work": "\\((x-3)(x+2)=x^2-x-6\\)"
                 },
                 {
+                  "explain": "Expand the two known factors term by term.",
+                  "work": "\\((x-3)(x+2)=x^2+2x-3x-6\\)\n\\(=x^2-x-6\\)"
+                },
+                {
+                  "explain": "Write the unknown third factor and match the constant term on both sides.",
+                  "work": "\\((x^2-x-6)(x+c)=x^3+x^2-8x-12\\)"
+                },
+                {
                   "explain": "The polynomial is a monic cubic, so the remaining factor is (x + c). Compare the constant terms.",
                   "work": "\\(-6c=-12\\)\n\\(c=2\\)"
                 },
                 {
                   "explain": "So (x + 2) appears twice. Check the x² term: −3 + 2 + 2 = 1, which is correct.",
                   "work": "\\(f(x)=(x-3)(x+2)^2\\)"
+                },
+                {
+                  "explain": "Write the repeated factor as a square to finish.",
+                  "work": "\\(f(x)=(x-3)(x+2)(x+2)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
