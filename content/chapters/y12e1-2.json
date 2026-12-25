@@ -2860,34 +2860,42 @@
           "hint": "Replace 4^k using the assumption.",
           "steps": [
             {
-              "explain": "Check the first case.",
+              "explain": "Check the first case \\(n = 1\\).",
               "work": "\\(4^1+14=18=6\\times3\\)"
             },
             {
-              "explain": "Assume it is true for n = k, where M is an integer.",
+              "explain": "Assume the statement is true for \\(n = k\\), where M is an integer.",
               "work": "\\(4^k+14=6M\\)"
             },
             {
-              "explain": "Rearrange the assumption.",
+              "explain": "Make the power the subject for later use.",
               "work": "\\(4^k=6M-14\\)"
             },
             {
-              "explain": "Consider the next case and substitute.",
-              "work": "\\(4^{k+1}+14=4(6M-14)+14\\)"
+              "explain": "Write the next case and split the power.",
+              "work": "\\(4^{k+1}+14=4\\times4^k+14\\)"
             },
             {
-              "explain": "Simplify and take out 6.",
-              "work": "\\(24M-42=6(4M-7)\\)"
+              "explain": "Use the assumption.",
+              "work": "\\(4(6M-14)+14\\)"
             },
             {
-              "explain": "So it is true for k + 1, and by induction for all n ≥ 1.",
+              "explain": "Expand and collect.",
+              "work": "\\(24M-42\\)"
+            },
+            {
+              "explain": "Take out the factor 6. Since \\(4M - 7\\) is an integer, the number is divisible by 6.",
+              "work": "\\(6(4M-7)\\)"
+            },
+            {
+              "explain": "So it is true for \\(n = k + 1\\), and by induction for all \\(n \\ge 1\\).",
               "work": "\\(\\text{proved}\\)"
             }
           ],
           "keyPoints": [
             {
               "text": "induction",
-              "note": "Use 4^k = 6M − 14."
+              "note": "Use 4^k \\(= 6M - 14\\)."
             }
           ],
           "timeLimit": 60,

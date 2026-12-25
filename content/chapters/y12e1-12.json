@@ -3120,16 +3120,28 @@
           "hint": "Use the product rule and the chain rule.",
           "steps": [
             {
-              "explain": "Differentiate the exponential and the inverse sine separately.",
-              "work": "\\((e^x)'=e^x,\\quad(\\arcsin2x)'=\\dfrac{2}{\\sqrt{1-4x^2}}\\)"
+              "explain": "The function is a product, so name the two factors.",
+              "work": "\\(u=e^x,\\quad v=\\arcsin(2x)\\)"
+            },
+            {
+              "explain": "Differentiate the exponential.",
+              "work": "\\(u'=e^x\\)"
+            },
+            {
+              "explain": "Differentiate the inverse sine with the chain rule. The inside 2x gives a factor of 2.",
+              "work": "\\(v'=\\dfrac{2}{\\sqrt{1-4x^2}}\\)"
             },
             {
               "explain": "Apply the product rule.",
-              "work": "\\(y'=e^x\\arcsin2x+\\dfrac{2e^x}{\\sqrt{1-4x^2}}\\)"
+              "work": "\\(y'=u'v+uv'\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\(e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-4x^2}}\\right)\\)"
+              "explain": "Substitute.",
+              "work": "\\(y'=e^x\\arcsin(2x)+\\dfrac{2e^x}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(y'=e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-4x^2}}\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6425,19 +6437,23 @@
           "hint": "Substitute for the expression inside the root.",
           "steps": [
             {
-              "explain": "Let u be the expression under the root and differentiate.",
-              "work": "\\(u=9-x^2,\\quad du=-2x\\,dx\\)"
+              "explain": "The top is related to the derivative of the expression under the root, so use a substitution.",
+              "work": "\\(u=9-x^2\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-2x\\,dx\\Rightarrow x\\,dx=-\\dfrac12du\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral in u.",
               "work": "\\(-\\dfrac12\\int u^{-\\frac12}\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate by adding 1 to the power and dividing by the new power.",
               "work": "\\(-\\dfrac12\\times2u^{\\frac12}+C\\)"
             },
             {
-              "explain": "Replace u.",
+              "explain": "Simplify and replace u.",
               "work": "\\(-\\sqrt{9-x^2}+C\\)"
             },
             {
@@ -6448,7 +6464,7 @@
           "keyPoints": [
             {
               "text": "expression",
-              "note": "u = 9 − x²."
+              "note": "\\(u = 9 - x^2\\)."
             }
           ],
           "timeLimit": 60,
@@ -6482,16 +6498,24 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
-                  "explain": "Name the two factors and differentiate them.",
-                  "work": "\\(u=x,\\ v=e^{-x},\\quad u'=1,\\ v'=-e^{-x}\\)"
+                  "explain": "The function is a product of two parts.",
+                  "work": "\\(u=x,\\quad v=e^{-x}\\)"
+                },
+                {
+                  "explain": "Differentiate each part. The chain rule gives a minus sign.",
+                  "work": "\\(u'=1,\\quad v'=-e^{-x}\\)"
                 },
                 {
                   "explain": "Apply the product rule.",
+                  "work": "\\(y'=u'v+uv'\\)"
+                },
+                {
+                  "explain": "Substitute.",
                   "work": "\\(y'=e^{-x}-xe^{-x}\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\(e^{-x}(1-x)\\)"
+                  "explain": "Take out the common factor.",
+                  "work": "\\(y'=e^{-x}(1-x)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6529,20 +6553,28 @@
               "hint": "Integrate both sides of part (i).",
               "steps": [
                 {
-                  "explain": "Integrate the result of part (i).",
-                  "work": "\\(\\int_0^1\\left(e^{-x}-xe^{-x}\\right)dx=\\left[xe^{-x}\\right]_0^1\\)"
+                  "explain": "Integrate both sides of part (i) from 0 to 1. Integration undoes differentiation on the left.",
+                  "work": "\\(\\left[xe^{-x}\\right]_0^1=\\int_0^1\\left(e^{-x}-xe^{-x}\\right)dx\\)"
                 },
                 {
-                  "explain": "Rearrange for the integral we want.",
-                  "work": "\\(\\int_0^1xe^{-x}\\,dx=\\int_0^1e^{-x}\\,dx-\\dfrac{1}{e}\\)"
+                  "explain": "Split the integral and make the wanted one the subject.",
+                  "work": "\\(\\int_0^1xe^{-x}\\,dx=\\int_0^1e^{-x}\\,dx-\\left[xe^{-x}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Evaluate the bracket.",
+                  "work": "\\(\\left[xe^{-x}\\right]_0^1=\\dfrac1e\\)"
                 },
                 {
                   "explain": "Evaluate the remaining integral.",
-                  "work": "\\(\\int_0^1e^{-x}\\,dx=1-\\dfrac{1}{e}\\)"
+                  "work": "\\(\\int_0^1e^{-x}\\,dx=\\left[-e^{-x}\\right]_0^1=1-\\dfrac1e\\)"
                 },
                 {
-                  "explain": "Combine.",
-                  "work": "\\(1-\\dfrac{2}{e}\\)"
+                  "explain": "Subtract.",
+                  "work": "\\(\\left(1-\\dfrac1e\\right)-\\dfrac1e\\)"
+                },
+                {
+                  "explain": "Collect the like terms.",
+                  "work": "\\(1-\\dfrac2e\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6588,27 +6620,39 @@
           "type": "mc",
           "difficulty": "hard",
           "stem": "Find the exact value of \\(\\displaystyle\\int_0^{\\frac12}\\dfrac{x^2}{\\sqrt{1-x^2}}\\,dx\\), using the substitution \\(x=\\sin\\theta\\).",
-          "hint": "Change the limits, then use the double angle for sin².",
+          "hint": "Change the limits, then use the double angle for \\(\\sin ^2\\).",
           "steps": [
             {
-              "explain": "Differentiate the substitution and change the limits.",
-              "work": "\\(dx=\\cos\\theta\\,d\\theta,\\quad x=0\\to0,\\ x=\\dfrac12\\to\\dfrac\\pi6\\)"
+              "explain": "Differentiate the substitution so dx can be replaced.",
+              "work": "\\(x=\\sin\\theta\\Rightarrow dx=\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Simplify the root.",
+              "explain": "Change the limits into \\(\\theta\\) values.",
+              "work": "\\(x=0\\Rightarrow\\theta=0,\\quad x=\\dfrac12\\Rightarrow\\theta=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Simplify the root with the Pythagorean identity.",
               "work": "\\(\\sqrt{1-\\sin^2\\theta}=\\cos\\theta\\)"
             },
             {
-              "explain": "The cosines cancel.",
-              "work": "\\(\\int_0^{\\frac\\pi6}\\sin^2\\theta\\,d\\theta\\)"
+              "explain": "Substitute everything. The cosines cancel.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{6}}\\sin^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use the double-angle form.",
-              "work": "\\(\\dfrac12\\int_0^{\\frac\\pi6}(1-\\cos2\\theta)\\,d\\theta\\)"
+              "explain": "Replace \\(\\sin ^2\\theta\\) using the double angle formula.",
+              "work": "\\(\\dfrac12\\int_0^{\\frac{\\pi}{6}}(1-\\cos2\\theta)\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate and substitute.",
-              "work": "\\(\\dfrac12\\left(\\dfrac\\pi6-\\dfrac{\\sqrt3}{4}\\right)=\\dfrac\\pi{12}-\\dfrac{\\sqrt3}{8}\\)"
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac12\\left[\\theta-\\dfrac12\\sin2\\theta\\right]_0^{\\frac{\\pi}{6}}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{4}\\right)\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{8}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6618,7 +6662,7 @@
           "keyPoints": [
             {
               "text": "substitution",
-              "note": "x = sin θ."
+              "note": "\\(x = \\sin \\theta\\)."
             }
           ],
           "timeLimit": 60,

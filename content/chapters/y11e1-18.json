@@ -477,12 +477,24 @@
           "hint": "Differentiate, then choose a value of x.",
           "steps": [
             {
-              "explain": "Differentiate both sides with respect to x.",
-              "work": "\\(n(1+x)^{n-1}={}^nC_1+2\\,{}^nC_2x+\\ldots+n\\,{}^nC_nx^{n-1}\\)"
+              "explain": "Start with the given binomial expansion.",
+              "work": "\\((1+x)^n={}^nC_0+{}^nC_1x+{}^nC_2x^2+\\ldots+{}^nC_nx^n\\)"
             },
             {
-              "explain": "Substitute x = 1.",
-              "work": "\\(n2^{n-1}={}^nC_1+2\\,{}^nC_2+\\ldots+n\\,{}^nC_n\\)"
+              "explain": "The right side of the result has the factors 1, 2, 3 up to n. Differentiating brings these powers down.",
+              "work": "\\(\\dfrac{d}{dx}\\)"
+            },
+            {
+              "explain": "Differentiate the left side with the chain rule.",
+              "work": "\\(n(1+x)^{n-1}\\)"
+            },
+            {
+              "explain": "Differentiate the right side term by term. The constant disappears.",
+              "work": "\\({}^nC_1+2\\,{}^nC_2x+3\\,{}^nC_3x^2+\\ldots+n\\,{}^nC_nx^{n-1}\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) so that every power of x becomes 1.",
+              "work": "\\(n2^{n-1}={}^nC_1+2\\,{}^nC_2+3\\,{}^nC_3+\\ldots+n\\,{}^nC_n\\)"
             }
           ],
           "keyPoints": [

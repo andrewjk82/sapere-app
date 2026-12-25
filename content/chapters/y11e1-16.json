@@ -10948,19 +10948,23 @@
           "hint": "Write the left side as a single sine.",
           "steps": [
             {
-              "explain": "Use the compound angle formula backwards.",
-              "work": "\\(\\sin x\\cos45^\\circ+\\cos x\\sin45^\\circ=\\sin(x+45^\\circ)\\)"
+              "explain": "Split the left side into two fractions that match the exact values of 45°.",
+              "work": "\\(\\sin x\\times\\dfrac{1}{\\sqrt2}+\\cos x\\times\\dfrac{1}{\\sqrt2}=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Write the new equation.",
+              "explain": "Since cos 45° and \\(\\sin 45^\\circ\\) both equal 1/√2, this is the sine of a sum.",
               "work": "\\(\\sin(x+45^\\circ)=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Give the shifted range and list the angles.",
+              "explain": "Move the range by 45° as well.",
+              "work": "\\(45^\\circ\\le x+45^\\circ\\le405^\\circ\\)"
+            },
+            {
+              "explain": "Sine equals √3/2 at 60° and 120° in this range.",
               "work": "\\(x+45^\\circ=60^\\circ,\\ 120^\\circ\\)"
             },
             {
-              "explain": "Subtract 45°.",
+              "explain": "Subtract 45° from each angle.",
               "work": "\\(x=15^\\circ,\\ 75^\\circ\\)"
             },
             {

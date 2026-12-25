@@ -1509,26 +1509,34 @@
           "hint": "A factor gives a zero of the polynomial.",
           "steps": [
             {
-              "explain": "By the factor theorem, if x − 2 is a factor then substituting x = 2 gives zero.",
+              "explain": "The factor theorem says that if \\(x - 2\\) is a factor of P(x), then P(2) equals zero.",
               "work": "\\(P(2)=0\\)"
             },
             {
-              "explain": "Substitute 2 into the polynomial.",
+              "explain": "Substitute \\(x = 2\\) into every term of the polynomial.",
               "work": "\\(2^3+2(2)+k=0\\)"
             },
             {
-              "explain": "Simplify and solve for k.",
-              "work": "\\(12+k=0\\Rightarrow k=-12\\)"
+              "explain": "Work out each power and product.",
+              "work": "\\(8+4+k=0\\)"
+            },
+            {
+              "explain": "Collect the numbers.",
+              "work": "\\(12+k=0\\)"
+            },
+            {
+              "explain": "Subtract 12 from both sides to find k.",
+              "work": "\\(k=-12\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "12 has the wrong sign. ±10 come from an arithmetic slip such as using 2x = 2."
+              "work": "12 has the wrong sign. ±10 come from an arithmetic slip such as using \\(2x = 2\\)."
             }
           ],
           "keyPoints": [
             {
               "text": "as a factor",
-              "note": "P(2) = 0."
+              "note": "\\(P(2) = 0\\)."
             }
           ],
           "timeLimit": 60,
@@ -4619,20 +4627,28 @@
               "hint": "Look at the discriminant of the derivative.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "The number of times a cubic crosses the axis depends on its turning points, so differentiate.",
                   "work": "\\(Q'(x)=3Ax^2+2Bx+C\\)"
                 },
                 {
-                  "explain": "Find its discriminant.",
-                  "work": "\\(4B^2-12AC=4(B^2-3AC)<0\\)"
+                  "explain": "Turning points occur where this quadratic is zero, so find its discriminant.",
+                  "work": "\\(\\Delta=(2B)^2-4(3A)(C)\\)"
                 },
                 {
-                  "explain": "So the derivative is never zero and never changes sign.",
-                  "work": "\\(Q\\ \\text{is strictly monotonic}\\)"
+                  "explain": "Simplify and take out the common factor 4.",
+                  "work": "\\(\\Delta=4(B^2-3AC)\\)"
                 },
                 {
-                  "explain": "A monotonic cubic crosses the axis exactly once, and not at a flat point.",
-                  "work": "\\(\\text{one simple real zero, two non-real}\\)"
+                  "explain": "We are told the bracket is negative, so the derivative is never zero and keeps one sign.",
+                  "work": "\\(\\Delta<0\\)"
+                },
+                {
+                  "explain": "So Q is always increasing or always decreasing and can cross the axis only once.",
+                  "work": "\\(Q\\ \\text{is monotonic}\\)"
+                },
+                {
+                  "explain": "A cubic has three zeros. The other two must be a non-real conjugate pair.",
+                  "work": "\\(1\\ \\text{real},\\ 2\\ \\text{non-real}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4670,15 +4686,23 @@
               "hint": "Check which derivatives are also zero there.",
               "steps": [
                 {
-                  "explain": "With zero discriminant the derivative is a perfect square.",
+                  "explain": "With \\(B^2 -\\) 3AC \\(= 0\\) the derivative has one repeated root, so it is a perfect square.",
                   "work": "\\(Q'(x)=3A\\left(x+\\dfrac{B}{3A}\\right)^2\\)"
                 },
                 {
-                  "explain": "So the first derivative is zero at the point, and so is the second.",
-                  "work": "\\(Q'=0,\\quad Q''=0\\)"
+                  "explain": "So the first derivative is zero at this point.",
+                  "work": "\\(Q'\\left(-\\dfrac{B}{3A}\\right)=0\\)"
                 },
                 {
-                  "explain": "The value of Q is also zero there.",
+                  "explain": "Differentiate again and substitute the same point.",
+                  "work": "\\(Q''(x)=6A\\left(x+\\dfrac{B}{3A}\\right)\\Rightarrow Q''\\left(-\\dfrac{B}{3A}\\right)=0\\)"
+                },
+                {
+                  "explain": "The question says Q is also zero there.",
+                  "work": "\\(Q\\left(-\\dfrac{B}{3A}\\right)=0\\)"
+                },
+                {
+                  "explain": "Q and its first two derivatives vanish, so the root is repeated three times.",
                   "work": "\\(\\text{multiplicity }3\\)"
                 },
                 {

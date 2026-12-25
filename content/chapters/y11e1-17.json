@@ -1387,20 +1387,28 @@
           "hint": "Use the general term.",
           "steps": [
             {
-              "explain": "Write the general term.",
-              "work": "\\(T_{k+1}=\\binom9k(2x)^{9-k}\\left(-\\dfrac{1}{2x}\\right)^k\\)"
+              "explain": "Write the general term of the expansion with \\(n = 9\\).",
+              "work": "\\(T_{k+1}=\\binom{9}{k}(2x)^{9-k}\\left(-\\dfrac{1}{2x}\\right)^k\\)"
             },
             {
-              "explain": "Collect the power of x.",
+              "explain": "Separate the numbers from the powers of x.",
+              "work": "\\(T_{k+1}=\\binom{9}{k}2^{9-k}\\left(-\\dfrac12\\right)^kx^{9-k}x^{-k}\\)"
+            },
+            {
+              "explain": "Add the indices of x.",
               "work": "\\(x^{9-2k}\\)"
             },
             {
-              "explain": "We need the power to be 1.",
+              "explain": "The coefficient of x needs the power 1.",
               "work": "\\(9-2k=1\\Rightarrow k=4\\)"
             },
             {
-              "explain": "Evaluate the coefficient. The even power keeps it positive.",
-              "work": "\\(\\binom94\\times2^5\\times\\dfrac{1}{2^4}=126\\times2=252\\)"
+              "explain": "Substitute \\(k = 4\\). The even power makes the sign positive.",
+              "work": "\\(\\binom{9}{4}2^5\\times\\dfrac{1}{2^4}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(126\\times2=252\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -1438,24 +1446,32 @@
           "hint": "Count how many ways the letters a and b can fill the remaining places.",
           "steps": [
             {
-              "explain": "Choose k of the unlike letters. The other n − k places are filled with a and b.",
-              "work": "\\(\\binom nk\\ \\text{ways}\\)"
+              "explain": "Choose the unlike letters first. There are n of them, and we take k.",
+              "work": "\\(\\binom{n}{k}\\)"
             },
             {
-              "explain": "The number of a letters can be 0, 1, up to n − k, and b fills the rest.",
+              "explain": "The other \\(n - k\\) letters must be a or b. The number of a can be 0 up to \\(n - k\\).",
               "work": "\\(n-k+1\\ \\text{ways}\\)"
             },
             {
-              "explain": "Add over all k and use symmetry to rename n − k.",
-              "work": "\\(\\sum_{k=0}^n(n-k+1)\\binom nk=\\sum_{k=0}^n(k+1)\\binom nk\\)"
+              "explain": "Add over every possible k.",
+              "work": "\\(N=\\sum_{k=0}^n(n-k+1)\\binom{n}{k}\\)"
             },
             {
-              "explain": "Split the sum and use the previous identity.",
-              "work": "\\(n2^{n-1}+2^n\\)"
+              "explain": "Because choosing k is the same as leaving out \\(n - k\\), rename \\(n - k\\) as k.",
+              "work": "\\(N=\\sum_{k=0}^n(k+1)\\binom{n}{k}\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\((n+2)2^{n-1}\\)"
+              "explain": "Split into two sums.",
+              "work": "\\(N=\\sum_{k=0}^nk\\binom{n}{k}+\\sum_{k=0}^n\\binom{n}{k}\\)"
+            },
+            {
+              "explain": "The first sum is the result of part (i) and the second is the sum of a row of Pascal's triangle.",
+              "work": "\\(N=n2^{n-1}+2^n\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(N=(n+2)2^{n-1}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4770,20 +4786,28 @@
           "hint": "Write the larger factorial in terms of the smaller.",
           "steps": [
             {
-              "explain": "Expand the left side down to n!.",
+              "explain": "Write the larger factorial as a product that ends in n!.",
+              "work": "\\((n+2)!=(n+2)(n+1)\\,n!\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
               "work": "\\((n+2)(n+1)\\,n!=72\\,n!\\)"
             },
             {
-              "explain": "Divide both sides by n!, which is never zero.",
+              "explain": "n! is never zero, so divide both sides by it.",
               "work": "\\((n+2)(n+1)=72\\)"
             },
             {
-              "explain": "Notice that 72 is the product of consecutive integers.",
-              "work": "\\(9\\times8=72\\)"
+              "explain": "Expand and move 72 across.",
+              "work": "\\(n^2+3n-70=0\\)"
             },
             {
-              "explain": "Solve and reject the negative root.",
-              "work": "\\(n+2=9\\Rightarrow n=7\\)"
+              "explain": "Factorise.",
+              "work": "\\((n-7)(n+10)=0\\)"
+            },
+            {
+              "explain": "A factorial needs a whole number that is not negative, so reject \\(-10\\).",
+              "work": "\\(n=7\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6132,12 +6156,20 @@
           "hint": "Two of the six colours are identical.",
           "steps": [
             {
-              "explain": "Six chairs in a row would give 6! orders if all colours were different.",
+              "explain": "First imagine that all six chairs have different colours.",
               "work": "\\(6!=720\\)"
             },
             {
-              "explain": "The two black chairs can be swapped without changing what we see, so divide by 2!.",
+              "explain": "Two chairs are both black. Swapping them gives the same row of colours.",
+              "work": "\\(2!=2\\)"
+            },
+            {
+              "explain": "So each row was counted twice. Divide by 2!.",
               "work": "\\(\\dfrac{6!}{2!}\\)"
+            },
+            {
+              "explain": "The other four colours are all different, so no further division is needed.",
+              "work": "\\(\\dfrac{720}{2}\\)"
             },
             {
               "explain": "Evaluate.",
@@ -8416,15 +8448,23 @@
           "hint": "Order does not matter.",
           "steps": [
             {
-              "explain": "The order of choosing does not matter, so use a combination.",
-              "work": "\\(\\binom{20}{4}\\)"
+              "explain": "The four people form a group, so the order of choosing does not matter.",
+              "work": "\\(\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}\\)"
             },
             {
-              "explain": "Write it out.",
+              "explain": "Substitute \\(n = 20\\) and \\(r = 4\\).",
+              "work": "\\(\\binom{20}{4}=\\dfrac{20!}{4!\\,16!}\\)"
+            },
+            {
+              "explain": "Cancel 16! from top and bottom.",
               "work": "\\(\\dfrac{20\\times19\\times18\\times17}{4\\times3\\times2\\times1}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Multiply the top and the bottom.",
+              "work": "\\(\\dfrac{116280}{24}\\)"
+            },
+            {
+              "explain": "Divide.",
               "work": "\\(4845\\)"
             },
             {
@@ -8469,16 +8509,20 @@
               "hint": "Choose boys and girls separately.",
               "steps": [
                 {
-                  "explain": "Choose two boys from 14.",
-                  "work": "\\(\\binom{14}{2}=91\\)"
+                  "explain": "Two boys are chosen from the 14 boys. Order does not matter.",
+                  "work": "\\(\\binom{14}{2}=\\dfrac{14\\times13}{2}=91\\)"
                 },
                 {
-                  "explain": "Choose two girls from 13.",
-                  "work": "\\(\\binom{13}{2}=78\\)"
+                  "explain": "Two girls are chosen from the 13 girls.",
+                  "work": "\\(\\binom{13}{2}=\\dfrac{13\\times12}{2}=78\\)"
                 },
                 {
-                  "explain": "Multiply.",
-                  "work": "\\(91\\times78=7098\\)"
+                  "explain": "Every pair of boys can go with every pair of girls, so multiply.",
+                  "work": "\\(91\\times78\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(7098\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8516,15 +8560,23 @@
               "hint": "One boy and one girl are still needed.",
               "steps": [
                 {
-                  "explain": "Henry fills one boy place, so choose one more from the other 13 boys.",
+                  "explain": "Henry already takes one of the two boy places, so one boy is still needed.",
+                  "work": "\\(14-1=13\\ \\text{boys left}\\)"
+                },
+                {
+                  "explain": "Choose that one boy.",
                   "work": "\\(\\binom{13}{1}=13\\)"
                 },
                 {
-                  "explain": "Olivia fills one girl place, so choose one from the other 12 girls.",
+                  "explain": "Olivia takes one girl place, so one girl is chosen from the rest.",
+                  "work": "\\(13-1=12\\ \\text{girls left}\\)"
+                },
+                {
+                  "explain": "Choose that one girl.",
                   "work": "\\(\\binom{12}{1}=12\\)"
                 },
                 {
-                  "explain": "Multiply.",
+                  "explain": "Multiply the two choices.",
                   "work": "\\(13\\times12=156\\)"
                 },
                 {
@@ -10096,16 +10148,24 @@
           "hint": "Think of the unluckiest case.",
           "steps": [
             {
-              "explain": "There are four colours. In the worst case Marty draws nine of every colour first.",
+              "explain": "To guarantee ten of one colour, think of the worst possible luck.",
+              "work": "\\(4\\ \\text{colours}\\)"
+            },
+            {
+              "explain": "In the worst case Marty draws nine socks of every colour before any colour reaches ten.",
               "work": "\\(4\\times9=36\\)"
             },
             {
-              "explain": "At that point there are still not ten of any colour.",
-              "work": "\\(36\\ \\text{socks}\\)"
+              "explain": "After 36 socks there may still be no set of ten.",
+              "work": "\\(9,\\ 9,\\ 9,\\ 9\\)"
             },
             {
-              "explain": "The next sock must complete a set of ten.",
-              "work": "\\(36+1=37\\)"
+              "explain": "The next sock must be one of the four colours, so one colour reaches ten.",
+              "work": "\\(36+1\\)"
+            },
+            {
+              "explain": "This is the pigeonhole principle.",
+              "work": "\\(37\\)"
             },
             {
               "explain": "Why are the other options wrong?",
