@@ -2265,6 +2265,61 @@
           },
           "answer": "Split each coefficient k+1 into k + 1: the sum is n·2^(2n) plus (2^(2n) − 1), which equals (n+1)·2^(2n) − 1.",
           "manual": true
+        },
+        {
+          "id": "merewether2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the constant term in the expansion \\(\\left(2x+\\dfrac{3}{x^3}\\right)^8\\)",
+          "hint": "Write the general term and set the power of x to zero.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(\\dbinom{8}{r}(2x)^{8-r}\\left(\\dfrac{3}{x^3}\\right)^r\\)"
+            },
+            {
+              "explain": "Collect the powers of x.",
+              "work": "\\(x^{8-r-3r}=x^{8-4r}\\)"
+            },
+            {
+              "explain": "The constant term has power zero.",
+              "work": "\\(8-4r=0\\ \\Rightarrow\\ r=2\\)"
+            },
+            {
+              "explain": "Substitute r = 2.",
+              "work": "\\(\\dbinom{8}{2}\\times2^6\\times3^2\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(28\\times64\\times9=16128\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the 3². C forgets the 2⁶. D is 28 × 9 only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant term",
+              "note": "Power of x = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "16128",
+            "1792",
+            "2016",
+            "252"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6506,6 +6561,57 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If there are 7 people to sit at a round table and two particular people refuse to sit together how many arrangements are then possible?",
+          "hint": "Count all circular arrangements and subtract those with the pair together.",
+          "steps": [
+            {
+              "explain": "Arrange 7 people in a circle.",
+              "work": "\\((7-1)!=720\\)"
+            },
+            {
+              "explain": "Treat the two people as one block, giving 6 objects in a circle.",
+              "work": "\\((6-1)!=120\\)"
+            },
+            {
+              "explain": "The two people can swap inside the block.",
+              "work": "\\(120\\times2=240\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(720-240=480\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B counts the arrangements with them together. C ignores the restriction. D is a line arrangement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "round table",
+              "note": "Complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "480",
+            "240",
+            "720",
+            "3600"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7938,6 +8044,57 @@
             "362880"
           ],
           "answer": 1
+        },
+        {
+          "id": "merewether2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How many arrangements are possible from the word MEREWETHER?",
+          "hint": "Count all the letters, then the repeats.",
+          "steps": [
+            {
+              "explain": "Write out the letters and count them.",
+              "work": "\\(\\text{M E R E W E T H E R}\\ (10)\\)"
+            },
+            {
+              "explain": "The letter E appears four times.",
+              "work": "\\(4\\ \\text{E's}\\)"
+            },
+            {
+              "explain": "The letter R appears twice.",
+              "work": "\\(2\\ \\text{R's}\\)"
+            },
+            {
+              "explain": "Swapping identical letters gives the same word, so divide by the factorials of the repeats.",
+              "work": "\\(\\dfrac{10!}{4!\\,2!}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A ignores the two R's. B multiplies instead of dividing. C treats every letter as different."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "arrangements",
+              "note": "Divide by repeats."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{10!}{4!}\\)",
+            "\\(10!\\,4!\\,2!\\)",
+            "\\(10!\\)",
+            "\\(\\dfrac{10!}{2!\\,4!}\\)"
+          ],
+          "answer": 3
         }
       ]
     },

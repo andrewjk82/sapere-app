@@ -1671,6 +1671,57 @@
             "\\(\\dfrac{32}{3125}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following does NOT describe a Bernoulli random variable?",
+          "hint": "A Bernoulli variable can only be 0 or 1.",
+          "steps": [
+            {
+              "explain": "A Bernoulli variable records a single trial with two outcomes, success or failure.",
+              "work": "\\(X\\in\\{0,1\\}\\)"
+            },
+            {
+              "explain": "Hit or miss, salt and vinegar or not, correct or wrong are each two outcomes.",
+              "work": "A, C and D are Bernoulli."
+            },
+            {
+              "explain": "The number of heads from two coins can be 0, 1 or 2.",
+              "work": "\\(X\\in\\{0,1,2\\}\\)"
+            },
+            {
+              "explain": "Three values means it is binomial, not Bernoulli.",
+              "work": "\\(X\\sim\\text{Bin}(2,0.5)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, C and D are each one trial with two outcomes."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT",
+              "note": "Only two outcomes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "An arrow hitting its target.",
+            "The number of heads when tossing 2 coins.",
+            "Selecting a packet of salt and vinegar chips from mix of chip types.",
+            "Guessing the correct answer in an extension 1 multiple choice question."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -5643,6 +5694,167 @@
             "school": "Knox Grammar School",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A fair six sided die is tossed 3600 times. The random variable \\(X\\) is the number of even numbered rolls recorded.",
+          "parts": [
+            {
+              "id": "merewether2021-e1-q14ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Assuming that \\(X\\) can be accurately approximated by a normal distribution, find the values of \\(\\mu\\) and \\(\\sigma\\) such that \\(X\\sim N(\\mu,\\sigma^2)\\)",
+              "hint": "Use np and √(np(1−p)).",
+              "steps": [
+                {
+                  "explain": "Identify n and p.",
+                  "work": "\\(n=3600,\\ p=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Find the mean.",
+                  "work": "\\(\\mu=np=1800\\)"
+                },
+                {
+                  "explain": "Find the standard deviation.",
+                  "work": "\\(\\sigma=\\sqrt{3600\\times\\dfrac12\\times\\dfrac12}=30\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B gives the variance. C uses p = 1/6. D is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "normal distribution",
+                  "note": "np and √(npq)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\mu=1800,\\ \\sigma=30\\)",
+                "\\(\\mu=1800,\\ \\sigma=900\\)",
+                "\\(\\mu=600,\\ \\sigma=30\\)",
+                "\\(\\mu=1800,\\ \\sigma=60\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "merewether2021-e1-q14cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the z scores for throwing 1725 evens and 1845 evens.",
+              "hint": "z = (x − μ)/σ.",
+              "steps": [
+                {
+                  "explain": "Standardise 1725.",
+                  "work": "\\(z=\\dfrac{1725-1800}{30}=-2.5\\)"
+                },
+                {
+                  "explain": "Standardise 1845.",
+                  "work": "\\(z=\\dfrac{1845-1800}{30}=1.5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and D have the signs wrong. C forgets to divide by σ."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "z scores",
+                  "note": "Subtract then divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2.5\\) and \\(1.5\\)",
+                "\\(2.5\\) and \\(-1.5\\)",
+                "\\(-75\\) and \\(45\\)",
+                "\\(-1.5\\) and \\(2.5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "merewether2021-e1-q14ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence use the table below to estimate the probability of throwing between 1845 evens and 1725 evens.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 175\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10\" y=\"10\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"40\" y=\"10\" width=\"480\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"280.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">First Decimal Place</text><rect x=\"10\" y=\"36\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"25.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">z</text><rect x=\"40\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"64.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.0</text><rect x=\"88\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"112.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.1</text><rect x=\"136\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"160.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.2</text><rect x=\"184\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"208.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.3</text><rect x=\"232\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"256.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.4</text><rect x=\"280\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"304.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.5</text><rect x=\"328\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"352.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.6</text><rect x=\"376\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"400.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.7</text><rect x=\"424\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"448.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.8</text><rect x=\"472\" y=\"36\" width=\"48\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"496.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">.9</text><rect x=\"10\" y=\"62\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"25.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0</text><rect x=\"40\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"64.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5000</text><rect x=\"88\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"112.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5398</text><rect x=\"136\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"160.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.5793</text><rect x=\"184\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"208.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.6179</text><rect x=\"232\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"256.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.6554</text><rect x=\"280\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"304.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.6915</text><rect x=\"328\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"352.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.7257</text><rect x=\"376\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"400.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.7580</text><rect x=\"424\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"448.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.7881</text><rect x=\"472\" y=\"62\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"496.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.8159</text><rect x=\"10\" y=\"88\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"25.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><rect x=\"40\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"64.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.8413</text><rect x=\"88\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"112.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.8643</text><rect x=\"136\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"160.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.8849</text><rect x=\"184\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"208.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9032</text><rect x=\"232\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"256.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9192</text><rect x=\"280\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"304.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9332</text><rect x=\"328\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"352.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9452</text><rect x=\"376\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"400.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9554</text><rect x=\"424\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"448.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9641</text><rect x=\"472\" y=\"88\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"496.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9713</text><rect x=\"10\" y=\"114\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"25.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><rect x=\"40\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"64.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9772</text><rect x=\"88\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"112.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9821</text><rect x=\"136\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"160.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9861</text><rect x=\"184\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"208.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9893</text><rect x=\"232\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"256.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9918</text><rect x=\"280\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"304.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9938</text><rect x=\"328\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"352.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9953</text><rect x=\"376\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"400.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9965</text><rect x=\"424\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"448.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9974</text><rect x=\"472\" y=\"114\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"496.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9981</text><rect x=\"10\" y=\"140\" width=\"30\" height=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"25.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><rect x=\"40\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"64.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><rect x=\"88\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"112.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><rect x=\"136\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"160.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9993</text><rect x=\"184\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"208.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9995</text><rect x=\"232\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"256.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9997</text><rect x=\"280\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"304.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9998</text><rect x=\"328\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"352.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9998</text><rect x=\"376\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"400.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9999</text><rect x=\"424\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"448.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9999</text><rect x=\"472\" y=\"140\" width=\"48\" height=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"496.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.0000</text></svg>"
+              },
+              "hint": "Use Φ(1.5) − Φ(−2.5).",
+              "steps": [
+                {
+                  "explain": "Write the probability.",
+                  "work": "\\(P(-2.5<Z<1.5)=\\Phi(1.5)-\\Phi(-2.5)\\)"
+                },
+                {
+                  "explain": "Read Φ(1.5) from the table.",
+                  "work": "\\(\\Phi(1.5)=0.9332\\)"
+                },
+                {
+                  "explain": "Use symmetry for the negative value.",
+                  "work": "\\(\\Phi(-2.5)=1-0.9938=0.0062\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(0.9332-0.0062=0.9270\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B adds the tail. C is the complement. D is only half the interval."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "table",
+                  "note": "Use symmetry."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.9270",
+                "0.9394",
+                "0.0730",
+                "0.4332"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "14c",
             "origin": "teacher"
           }
         }

@@ -6347,6 +6347,57 @@
             "\\(-\\dfrac{2\\sqrt2}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is a simplified expression for \\(\\dfrac{\\sin2x}{1-\\cos2x}\\)?",
+          "hint": "Choose the form of cos 2x that cancels the 1.",
+          "steps": [
+            {
+              "explain": "Use the double-angle formula for sine.",
+              "work": "\\(\\sin2x=2\\sin x\\cos x\\)"
+            },
+            {
+              "explain": "Use cos 2x = 1 − 2 sin² x.",
+              "work": "\\(1-\\cos2x=2\\sin^2x\\)"
+            },
+            {
+              "explain": "Write the fraction.",
+              "work": "\\(\\dfrac{2\\sin x\\cos x}{2\\sin^2x}\\)"
+            },
+            {
+              "explain": "Cancel 2 sin x.",
+              "work": "\\(\\dfrac{\\cos x}{\\sin x}=\\cot x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C is the reciprocal. A and B do not survive a test value such as x = 45°."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simplified",
+              "note": "Double angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin x\\)",
+            "\\(\\cos x\\)",
+            "\\(\\tan x\\)",
+            "\\(\\cot x\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -9784,6 +9835,61 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2021-e1-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sin2x=\\cos x\\) for \\(0\\le x\\le2\\pi\\)",
+          "hint": "Expand sin 2x and factorise; do not divide by cos x.",
+          "steps": [
+            {
+              "explain": "Use the double-angle formula.",
+              "work": "\\(2\\sin x\\cos x=\\cos x\\)"
+            },
+            {
+              "explain": "Bring to one side and factorise.",
+              "work": "\\(\\cos x(2\\sin x-1)=0\\)"
+            },
+            {
+              "explain": "Solve the first factor.",
+              "work": "\\(\\cos x=0\\Rightarrow x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\)"
+            },
+            {
+              "explain": "Solve the second factor.",
+              "work": "\\(\\sin x=\\dfrac12\\Rightarrow x=\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\)"
+            },
+            {
+              "explain": "Collect all four solutions.",
+              "work": "\\(x=\\dfrac{\\pi}{6},\\dfrac{\\pi}{2},\\dfrac{5\\pi}{6},\\dfrac{3\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B lost cos x = 0 by dividing. C uses cos x = ½. D only gives the first-quadrant values."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2},\\dfrac{5\\pi}{6},\\dfrac{3\\pi}{2}\\)",
+            "\\(\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

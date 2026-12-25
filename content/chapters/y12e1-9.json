@@ -3524,6 +3524,59 @@
             "D"
           ],
           "answer": 1
+        },
+        {
+          "id": "merewether2021-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the following diagram, \\(M\\) is the midpoint of the line segment \\(AB\\), and \\(\\overrightarrow{ON}=\\dfrac45\\overrightarrow{OM}\\). It is given that \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\). Which of the following expressions correctly relates \\(\\overrightarrow{NM}\\) with \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"125.7\" y2=\"45.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,40.0 127.5,49.4 121.7,45.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"343.3\" y2=\"42.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,40.0 342.9,46.6 340.3,39.9\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"233.8\" y2=\"43.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 234.1,47.7 230.4,41.5\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"350.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"64.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"130.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"354.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"214.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"72.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"72.0\" y=\"103.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"215.0\" y=\"125.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"215.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text></svg>"
+          },
+          "hint": "NM is one fifth of OM.",
+          "steps": [
+            {
+              "explain": "M is the midpoint of AB, so write OM.",
+              "work": "\\(\\overrightarrow{OM}=\\dfrac12(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "N is four fifths of the way along OM, so NM is the remaining fifth.",
+              "work": "\\(\\overrightarrow{NM}=\\dfrac15\\overrightarrow{OM}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"125.7\" y2=\"45.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.0,40.0 127.5,49.4 121.7,45.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"343.3\" y2=\"42.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"350.0,40.0 342.9,46.6 340.3,39.9\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"233.8\" y2=\"43.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 234.1,47.7 230.4,41.5\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"350.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"64.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"64.0\" x2=\"233.8\" y2=\"43.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 234.1,47.7 230.4,41.5\" fill=\"#dc2626\"/><text x=\"28.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"130.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"354.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"214.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"72.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"72.0\" y=\"103.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"215.0\" y=\"125.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"215.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\overrightarrow{NM}=\\dfrac1{10}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is ON. A and D subtract the vectors, which gives a direction along AB."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "Fraction of OM."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\overrightarrow{NM}=\\dfrac45(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac25(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac1{10}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)",
+            "\\(\\overrightarrow{NM}=\\dfrac1{10}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -12299,6 +12352,262 @@
             "school": "Manly Selective",
             "grade": "12",
             "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2021-e1-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of \\(a\\) are the vectors \\(\\dbinom{a}{-1}\\) and \\(\\dbinom{2a-3}{2}\\) perpendicular?",
+          "hint": "Perpendicular vectors have a zero dot product.",
+          "steps": [
+            {
+              "explain": "Set the dot product to zero.",
+              "work": "\\(a(2a-3)+(-1)(2)=0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(2a^2-3a-2=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((2a+1)(a-2)=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=2\\ \\text{or}\\ -\\dfrac12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has both signs reversed. C does not satisfy the equation. D misses a root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=2\\) or \\(a=-\\dfrac12\\)",
+            "\\(a=-2\\) or \\(a=\\dfrac12\\)",
+            "\\(a=1\\) or \\(a=\\dfrac12\\)",
+            "\\(a=2\\) only"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider vectors \\(\\underset{\\sim}{a}=4\\underset{\\sim}{i}-5\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\).",
+          "parts": [
+            {
+              "id": "merewether2021-e1-q13ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the magnitude and direction of \\(\\underset{\\sim}{a}+\\underset{\\sim}{b}\\).",
+              "hint": "Add the components first.",
+              "steps": [
+                {
+                  "explain": "Add the components.",
+                  "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{b}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Find the magnitude.",
+                  "work": "\\(\\sqrt{2^2+(-1)^2}=\\sqrt5\\)"
+                },
+                {
+                  "explain": "The vector is in the fourth quadrant; find the angle.",
+                  "work": "\\(\\tan\\theta=\\dfrac12\\ \\Rightarrow\\ \\theta=26^\\circ34'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the components. C forgets the root and the direction. D subtracts instead of adding."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "magnitude and direction",
+                  "note": "Components first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt5\\), \\(26^\\circ34'\\) below the positive x-axis",
+                "\\(\\sqrt5\\), \\(63^\\circ26'\\) below the positive x-axis",
+                "\\(5\\), \\(26^\\circ34'\\) above the positive x-axis",
+                "\\(\\sqrt{117}\\), \\(26^\\circ34'\\) below the positive x-axis"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "merewether2021-e1-q13aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the resultant vector \\(2\\underset{\\sim}{b}-\\underset{\\sim}{a}\\).",
+              "hint": "Double b, then subtract a.",
+              "steps": [
+                {
+                  "explain": "Double b.",
+                  "work": "\\(2\\underset{\\sim}{b}=-4\\underset{\\sim}{i}+8\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Subtract a.",
+                  "work": "\\((-4-4)\\underset{\\sim}{i}+(8-(-5))\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-8\\underset{\\sim}{i}+13\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is a − 2b. C and D make sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "resultant",
+                  "note": "Watch the double negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-8\\underset{\\sim}{i}+13\\underset{\\sim}{j}\\)",
+                "\\(8\\underset{\\sim}{i}-13\\underset{\\sim}{j}\\)",
+                "\\(0\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)",
+                "\\(-8\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "merewether2021-e1-q13aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Calculate the dot product \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\).",
+              "hint": "Multiply matching components and add.",
+              "steps": [
+                {
+                  "explain": "Multiply the i components.",
+                  "work": "\\(4\\times(-2)=-8\\)"
+                },
+                {
+                  "explain": "Multiply the j components.",
+                  "work": "\\((-5)\\times4=-20\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(-28\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C subtract the products. D loses the sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "dot product",
+                  "note": "x₁x₂ + y₁y₂."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "−28",
+                "12",
+                "−12",
+                "28"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "merewether2021-e1-q13aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the angle between the vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)",
+              "hint": "Use cos θ = a·b over the product of lengths.",
+              "steps": [
+                {
+                  "explain": "Find both lengths.",
+                  "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{41},\\quad|\\underset{\\sim}{b}|=\\sqrt{20}\\)"
+                },
+                {
+                  "explain": "Use the dot product from part (iii).",
+                  "work": "\\(\\cos\\theta=\\dfrac{-28}{\\sqrt{41}\\sqrt{20}}\\approx-0.9778\\)"
+                },
+                {
+                  "explain": "Take the inverse cosine.",
+                  "work": "\\(\\theta\\approx167^\\circ54'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B drops the negative sign. C and D are not inverse cosine of −0.9778."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle between",
+                  "note": "Use the dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(167^\\circ54'\\)",
+                "\\(12^\\circ6'\\)",
+                "\\(102^\\circ6'\\)",
+                "\\(154^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "13a",
             "origin": "teacher"
           }
         }

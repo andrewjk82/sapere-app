@@ -4045,6 +4045,64 @@
           },
           "answer": "True for \\(n=1\\) since \\(391=17\\times23\\). The step gives \\(25(17M)-17\\times2^{3k+1}\\), divisible by 17.",
           "manual": true
+        },
+        {
+          "id": "merewether2021-e1-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by induction that for all integers \\(n\\ge1\\), that \\(3^{2n+4}-2^{2n}\\) is divisible by \\(5\\)",
+          "hint": "Use the assumption to replace 3^(2k+4).",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(3^6-2^2=729-4=725=5\\times145\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k, with M an integer.",
+              "work": "\\(3^{2k+4}-2^{2k}=5M\\)"
+            },
+            {
+              "explain": "Write the expression for n = k + 1.",
+              "work": "\\(3^{2k+6}-2^{2k+2}\\)"
+            },
+            {
+              "explain": "Split off the extra powers.",
+              "work": "\\(=9\\times3^{2k+4}-4\\times2^{2k}\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(=9(5M+2^{2k})-4\\times2^{2k}\\)"
+            },
+            {
+              "explain": "Collect terms.",
+              "work": "\\(=45M+5\\times2^{2k}\\)"
+            },
+            {
+              "explain": "Take out the factor 5.",
+              "work": "\\(=5(9M+2^{2k})\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "It is true for n = 1 and truth for k gives truth for k + 1, so it is true for all integers n ≥ 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Base, assume, step."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1 (725 = 5 × 145). If 3^(2k+4) − 2^(2k) = 5M, then 3^(2k+6) − 2^(2k+2) = 5(9M + 2^(2k)), so true for n = k+1. By induction true for all n ≥ 1.",
+          "manual": true
         }
       ]
     }

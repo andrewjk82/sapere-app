@@ -10663,6 +10663,111 @@
             "\\(x=-2,\\ -3,\\ 1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Given that \\(\\alpha\\) and \\(\\beta\\) are two roots of the polynomial equation \\(x^3+px^2+qx+r=0\\), it is known that one of roots equals the sum of the other two roots.",
+          "parts": [
+            {
+              "id": "merewether2021-e1-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show \\(p=2(\\alpha+\\beta)\\)",
+              "hint": "Use the sum of the roots.",
+              "steps": [
+                {
+                  "explain": "The third root is the sum of the other two.",
+                  "work": "\\(\\alpha,\\ \\beta,\\ \\alpha+\\beta\\)"
+                },
+                {
+                  "explain": "Add the three roots.",
+                  "work": "\\(2(\\alpha+\\beta)\\)"
+                },
+                {
+                  "explain": "For x³ + px² + qx + r the sum of the roots is −p.",
+                  "work": "\\(2(\\alpha+\\beta)=-p\\)"
+                },
+                {
+                  "explain": "So the correct result has a minus sign; the question as printed omits it.",
+                  "work": "\\(p=-2(\\alpha+\\beta)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Sum of roots = −p."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "The printed statement has a sign error. The roots are α, β, α+β, so their sum 2(α+β) equals −p, giving p = −2(α+β).",
+              "manual": true
+            },
+            {
+              "id": "merewether2021-e1-q13cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence or otherwise, prove that \\(p^3=4pq-8r\\).",
+              "hint": "One root is −p/2.",
+              "steps": [
+                {
+                  "explain": "From the sum of roots, the root α + β equals −p/2.",
+                  "work": "\\(x=-\\dfrac p2\\)"
+                },
+                {
+                  "explain": "Substitute it into the equation.",
+                  "work": "\\(-\\dfrac{p^3}{8}+\\dfrac{p^3}{4}-\\dfrac{pq}{2}+r=0\\)"
+                },
+                {
+                  "explain": "Combine the cubic terms.",
+                  "work": "\\(\\dfrac{p^3}{8}-\\dfrac{pq}{2}+r=0\\)"
+                },
+                {
+                  "explain": "Multiply by 8.",
+                  "work": "\\(p^3-4pq+8r=0\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(p^3=4pq-8r\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove that",
+                  "note": "Substitute the root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+                "school": "Merewether",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "α+β = −p/2 is a root, so substituting x = −p/2 gives p³/8 − pq/2 + r = 0, hence p³ = 4pq − 8r.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     }

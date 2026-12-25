@@ -5549,6 +5549,158 @@
             "\\(y=\\dfrac{\\sqrt3}{2}x+\\dfrac{\\pi}{2}-\\dfrac{\\sqrt3}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{d}{dx}(\\cos^{-1}x+3)^4\\)",
+          "hint": "Use the chain rule; the derivative of inverse cosine is negative.",
+          "steps": [
+            {
+              "explain": "Let the bracket be u.",
+              "work": "\\(u=\\cos^{-1}x+3,\\quad y=u^4\\)"
+            },
+            {
+              "explain": "Differentiate the outer power.",
+              "work": "\\(\\dfrac{dy}{du}=4u^3\\)"
+            },
+            {
+              "explain": "Differentiate the inside.",
+              "work": "\\(\\dfrac{du}{dx}=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Multiply by the chain rule.",
+              "work": "\\(\\dfrac{-4}{\\sqrt{1-x^2}}(\\cos^{-1}x+3)^3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the minus sign. C and D have 1 + x² under the root, which belongs to another function."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-4}{\\sqrt{1-x^2}}(\\cos^{-1}x+3)^3\\)",
+            "\\(\\dfrac{4}{\\sqrt{1-x^2}}(\\cos^{-1}x+3)^3\\)",
+            "\\(\\dfrac{-4}{\\sqrt{1+x^2}}(\\cos^{-1}x+3)^3\\)",
+            "\\(\\dfrac{-1}{\\sqrt{1+x^2}}(\\cos^{-1}x+3)^3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the equation of the tangent to \\(y=\\sin^{-1}(\\ln(x))\\) at \\(x=1\\).",
+          "hint": "Differentiate with the chain rule.",
+          "steps": [
+            {
+              "explain": "Find the point at x = 1.",
+              "work": "\\(y=\\sin^{-1}(\\ln1)=\\sin^{-1}0=0\\)"
+            },
+            {
+              "explain": "Differentiate with the chain rule.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{\\sqrt{1-(\\ln x)^2}}\\times\\dfrac1x\\)"
+            },
+            {
+              "explain": "Substitute x = 1.",
+              "work": "\\(m=\\dfrac{1}{\\sqrt{1-0}}\\times1=1\\)"
+            },
+            {
+              "explain": "Use point-gradient form.",
+              "work": "\\(y-0=1(x-1)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=x-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong intercept. C and D have the wrong gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=x-1\\)",
+            "\\(y=x+1\\)",
+            "\\(y=-x+1\\)",
+            "\\(y=1-\\dfrac{x}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(x\\tan^{-1}x\\) and hence show that \\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)",
+          "hint": "Use the product rule, then integrate both sides.",
+          "steps": [
+            {
+              "explain": "Apply the product rule.",
+              "work": "\\(\\dfrac{d}{dx}\\left(x\\tan^{-1}x\\right)=\\tan^{-1}x+\\dfrac{x}{1+x^2}\\)"
+            },
+            {
+              "explain": "Make inverse tan the subject.",
+              "work": "\\(\\tan^{-1}x=\\dfrac{d}{dx}(x\\tan^{-1}x)-\\dfrac{x}{1+x^2}\\)"
+            },
+            {
+              "explain": "Integrate from 0 to 1.",
+              "work": "\\(\\int_0^1\\tan^{-1}x\\,dx=\\left[x\\tan^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
+            },
+            {
+              "explain": "The second integral is a logarithm.",
+              "work": "\\(\\int_0^1\\dfrac{x}{1+x^2}\\,dx=\\left[\\dfrac12\\ln(1+x^2)\\right]_0^1=\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\int_0^1\\tan^{-1}x\\,dx=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence show",
+              "note": "Product rule first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "The derivative is tan⁻¹x + x/(1+x²). Integrating from 0 to 1 gives π/4 = ∫tan⁻¹x dx + ½ ln 2, so the integral is π/4 − ½ ln 2.",
+          "manual": true
         }
       ]
     },
@@ -10264,6 +10416,61 @@
             "\\(\\dfrac{\\pi}{3}\\)",
             "\\(\\dfrac{\\pi}{12}\\)",
             "\\(\\dfrac12\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=e^x\\) to integrate \\(\\int\\dfrac{e^x}{1+e^{2x}}\\,dx\\).",
+          "hint": "Write e^(2x) as u².",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(u=e^x\\ \\Rightarrow\\ du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "Note that e^(2x) is u squared.",
+              "work": "\\(e^{2x}=u^2\\)"
+            },
+            {
+              "explain": "Replace every part.",
+              "work": "\\(\\int\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "Use the standard integral.",
+              "work": "\\(\\tan^{-1}u+c\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(\\tan^{-1}(e^x)+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C would need e^(2x) on the top. D has the wrong power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "du = eˣ dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}(e^x)+c\\)",
+            "\\(\\ln(1+e^{2x})+c\\)",
+            "\\(\\dfrac12\\ln(1+e^{2x})+c\\)",
+            "\\(\\tan^{-1}(e^{2x})+c\\)"
           ],
           "answer": 0
         }
@@ -15752,6 +15959,53 @@
             "\\(\\dfrac{\\pi}{24}-\\dfrac{\\sqrt3}{16}\\)",
             "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{16}\\)",
             "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{8}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "merewether2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int(\\cos x-\\sin x)(\\sin x+\\cos x)\\,dx\\)",
+          "hint": "Multiply the brackets first and look for a double angle.",
+          "steps": [
+            {
+              "explain": "The brackets form a difference of two squares.",
+              "work": "\\(\\cos^2x-\\sin^2x\\)"
+            },
+            {
+              "explain": "This is cos 2x.",
+              "work": "\\(\\cos^2x-\\sin^2x=\\cos2x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int\\cos2x\\,dx=\\dfrac12\\sin2x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C multiplies by 2 instead of dividing. D assumes the product equals 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Use cos 2x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether 2021 Trial HSC Mathematics Extension 1",
+            "school": "Merewether",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\sin2x+c\\)",
+            "\\(-\\dfrac12\\sin2x+c\\)",
+            "\\(2\\sin2x+c\\)",
+            "\\(x+c\\)"
           ],
           "answer": 0
         }
