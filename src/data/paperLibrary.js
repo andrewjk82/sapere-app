@@ -510,6 +510,7 @@ export const PAPER_LIBRARY = [
   'Ascham 2023 Trial Advanced',
   'Barker 2022 Trial Advanced',
   'Baulkham Hills 2023 Trial Advanced',
+  'Blacktown Boys 2023 Trial Advanced',
 ];
 
 /** Same paper whatever the spacing, case, ".pdf" or underscores. */

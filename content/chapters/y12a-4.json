@@ -21251,6 +21251,57 @@
             "\\(\\dfrac{e^x(10x-11)}{10x-1}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\int\\dfrac{9^x}{2}\\,dx\\) is equivalent to which of the following, where \\(C\\) is a constant?",
+          "hint": "\\(\\ln9=2\\ln3\\).",
+          "steps": [
+            {
+              "explain": "Take out the constant.",
+              "work": "\\(\\dfrac12\\int9^x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\times\\dfrac{9^x}{\\ln9}\\)"
+            },
+            {
+              "explain": "Write \\(\\ln 9\\) in terms of \\(\\ln 3\\).",
+              "work": "\\(\\ln9=2\\ln3\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac{9^x}{4\\ln3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose a factor of 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "\\(\\ln 9 = 2 \\ln 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2\\times9^x}{\\ln9}+C\\)",
+            "\\(\\dfrac{9^x}{2\\ln3}+C\\)",
+            "\\(\\dfrac{9^x}{\\ln9}+C\\)",
+            "\\(\\dfrac{9^x}{4\\ln3}+C\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -27066,6 +27117,219 @@
             "\\(2^x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The function \\(g(x)=xe^{x+1}\\) has first derivative \\(g'(x)=(1+x)e^{x+1}\\).",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q30a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(g''(x)=(2+x)e^{x+1}\\)",
+              "hint": "Product rule.",
+              "steps": [
+                {
+                  "explain": "Name the factors.",
+                  "work": "\\(u=1+x,\\ v=e^{x+1}\\)"
+                },
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(g''=u'v+uv'\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(e^{x+1}+(1+x)e^{x+1}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((2+x)e^{x+1}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "answer": "\\(g''(x)=e^{x+1}+(1+x)e^{x+1}=(2+x)e^{x+1}\\).",
+              "manual": true
+            },
+            {
+              "id": "blacktownboys2023-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the coordinates of the stationary point and determine its nature.",
+              "hint": "Set \\(g'(x)=0\\).",
+              "steps": [
+                {
+                  "explain": "Set the derivative to zero.",
+                  "work": "\\((1+x)e^{x+1}=0\\)"
+                },
+                {
+                  "explain": "The exponential is never zero.",
+                  "work": "\\(x=-1\\)"
+                },
+                {
+                  "explain": "Find y.",
+                  "work": "\\(g(-1)=-e^0=-1\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(g''(-1)=1>0\\)"
+                },
+                {
+                  "explain": "So it is a minimum.",
+                  "work": "\\((-1,-1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are not stationary points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nature",
+                  "note": "Use g″."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((-1,-1)\\), minimum",
+                "\\((-1,-1)\\), maximum",
+                "\\((1,e^2)\\), minimum",
+                "\\((0,0)\\), minimum"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q30c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the coordinates of any point of inflection.",
+              "hint": "Solve \\(g''(x)=0\\) and test.",
+              "steps": [
+                {
+                  "explain": "Set the second derivative to zero.",
+                  "work": "\\(x=-2\\)"
+                },
+                {
+                  "explain": "Find y.",
+                  "work": "\\(g(-2)=-2e^{-1}\\)"
+                },
+                {
+                  "explain": "Concavity changes sign.",
+                  "work": "\\(g''(-3)<0,\\ g''(-1)>0\\)"
+                },
+                {
+                  "explain": "Point.",
+                  "work": "\\(\\left(-2,-\\dfrac2e\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "(−1, −1) is the minimum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inflection",
+                  "note": "Check the sign change."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(-2,-\\dfrac2e\\right)\\)",
+                "\\(\\left(-2,-2e\\right)\\)",
+                "\\(\\left(2,2e^3\\right)\\)",
+                "\\((-1,-1)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q30d",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Sketch the curve \\(g(x)=xe^{x+1}\\), showing the stationary point, the point of inflection and other key features.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"120.0\" x2=\"378.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"385.0,120.0 377.0,123.2 377.0,116.8\" fill=\"#1e293b\"/><line x1=\"260.0\" y1=\"230.0\" x2=\"260.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"260.0,10.0 263.2,18.0 256.8,18.0\" fill=\"#1e293b\"/><text x=\"392.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"274.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+              },
+              "hint": "Plot key points and the limit.",
+              "steps": [
+                {
+                  "explain": "Intercept.",
+                  "work": "\\((0,0)\\)"
+                },
+                {
+                  "explain": "As x goes to minus infinity.",
+                  "work": "\\(g(x)\\to0^-\\)"
+                },
+                {
+                  "explain": "Mark the two special points.",
+                  "work": "\\((-1,-1),\\ \\left(-2,-\\dfrac2e\\right)\\)"
+                },
+                {
+                  "explain": "Draw.",
+                  "work": "Then rises steeply.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"120.0\" x2=\"378.6\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"385.0,120.0 377.0,123.2 377.0,116.8\" fill=\"#1e293b\"/><line x1=\"260.0\" y1=\"230.0\" x2=\"260.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"260.0,10.0 263.2,18.0 256.8,18.0\" fill=\"#1e293b\"/><text x=\"392.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"274.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"20.0,121.6 21.3,121.7 22.6,121.7 23.9,121.8 25.1,121.8 26.4,121.8 27.7,121.9 29.0,121.9 30.3,122.0 31.6,122.1 32.8,122.1 34.1,122.2 35.4,122.2 36.7,122.3 38.0,122.3 39.3,122.4 40.5,122.5 41.8,122.5 43.1,122.6 44.4,122.7 45.7,122.7 47.0,122.8 48.2,122.9 49.5,123.0 50.8,123.0 52.1,123.1 53.4,123.2 54.7,123.3 56.0,123.4 57.2,123.5 58.5,123.6 59.8,123.6 61.1,123.7 62.4,123.8 63.7,123.9 64.9,124.0 66.2,124.1 67.5,124.3 68.8,124.4 70.1,124.5 71.4,124.6 72.6,124.7 73.9,124.8 75.2,125.0 76.5,125.1 77.8,125.2 79.1,125.3 80.3,125.5 81.6,125.6 82.9,125.8 84.2,125.9 85.5,126.0 86.8,126.2 88.1,126.4 89.3,126.5 90.6,126.7 91.9,126.8 93.2,127.0 94.5,127.2 95.8,127.4 97.0,127.5 98.3,127.7 99.6,127.9 100.9,128.1 102.2,128.3 103.5,128.5 104.7,128.7 106.0,128.9 107.3,129.1 108.6,129.3 109.9,129.6 111.2,129.8 112.4,130.0 113.7,130.3 115.0,130.5 116.3,130.8 117.6,131.0 118.9,131.3 120.2,131.5 121.4,131.8 122.7,132.1 124.0,132.3 125.3,132.6 126.6,132.9 127.9,133.2 129.1,133.5 130.4,133.8 131.7,134.1 133.0,134.4 134.3,134.7 135.6,135.1 136.8,135.4 138.1,135.7 139.4,136.1 140.7,136.4 142.0,136.8 143.3,137.1 144.5,137.5 145.8,137.9 147.1,138.3 148.4,138.6 149.7,139.0 151.0,139.4 152.3,139.8 153.5,140.2 154.8,140.6 156.1,141.0 157.4,141.4 158.7,141.9 160.0,142.3 161.2,142.7 162.5,143.2 163.8,143.6 165.1,144.1 166.4,144.5 167.7,145.0 168.9,145.4 170.2,145.9 171.5,146.3 172.8,146.8 174.1,147.3 175.4,147.7 176.6,148.2 177.9,148.7 179.2,149.1 180.5,149.6 181.8,150.1 183.1,150.6 184.4,151.0 185.6,151.5 186.9,152.0 188.2,152.4 189.5,152.9 190.8,153.3 192.1,153.8 193.3,154.2 194.6,154.7 195.9,155.1 197.2,155.5 198.5,155.9 199.8,156.3 201.0,156.7 202.3,157.1 203.6,157.4 204.9,157.8 206.2,158.1 207.5,158.4 208.7,158.7 210.0,158.9 211.3,159.2 212.6,159.4 213.9,159.6 215.2,159.7 216.5,159.9 217.7,159.9 219.0,160.0 220.3,160.0 221.6,160.0 222.9,159.9 224.2,159.8 225.4,159.6 226.7,159.4 228.0,159.1 229.3,158.7 230.6,158.3 231.9,157.9 233.1,157.3 234.4,156.7 235.7,156.0 237.0,155.2 238.3,154.3 239.6,153.3 240.8,152.3 242.1,151.1 243.4,149.8 244.7,148.4 246.0,146.8 247.3,145.2 248.6,143.4 249.8,141.4 251.1,139.3 252.4,137.1 253.7,134.7 255.0,132.1 256.3,129.3 257.5,126.3 258.8,123.1 260.1,119.7 261.4,116.1 262.7,112.2 264.0,108.1 265.2,103.7 266.5,99.1 267.8,94.2 269.1,89.0 270.4,83.4 271.7,77.6 272.9,71.4 274.2,64.8 275.5,57.8 276.8,50.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"160.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"180.0\" cy=\"149.4\" r=\"4\" fill=\"#059669\"/><circle cx=\"260.0\" cy=\"120.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"220.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (−1, −1)</text><text x=\"130.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inflection (−2, −2/e)</text><text x=\"272.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Asymptote \\(y = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "30d",
+                "origin": "teacher"
+              },
+              "answer": "Minimum \\((-1,-1)\\), inflection \\(\\left(-2,-\\dfrac2e\\right)\\), passes through the origin, asymptote \\(y=0\\) as \\(x\\to-\\infty\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },

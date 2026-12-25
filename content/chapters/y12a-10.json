@@ -15380,6 +15380,162 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "blacktownboys2023-adv-q29",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The mass, \\(X\\) kg, of luggage taken on board an aircraft by a passenger can be modelled by the probability density function \\(f(x)=kx^3(30-x)\\) for \\(0\\le x\\le30\\), \\(0\\) otherwise.",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q29a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the value of \\(k\\) is \\(\\dfrac{1}{1215000}\\)",
+              "hint": "Total area is 1.",
+              "steps": [
+                {
+                  "explain": "Total probability is 1.",
+                  "work": "\\(k\\int_0^{30}(30x^3-x^4)\\,dx=1\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(k\\left[\\dfrac{15x^4}{2}-\\dfrac{x^5}{5}\\right]_0^{30}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(k(6\\,075\\,000-4\\,860\\,000)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(1\\,215\\,000k=1\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=\\dfrac1{1215000}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Area \\(= 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "\\(k\\int_0^{30}(30x^3-x^4)\\,dx=1215000k=1\\).",
+              "manual": true
+            },
+            {
+              "id": "blacktownboys2023-adv-q29b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Verify that the median mass of luggage is about 20.586 kg.",
+              "hint": "Show the area up to 20.586 is one half.",
+              "steps": [
+                {
+                  "explain": "The median splits the area in half.",
+                  "work": "\\(F(m)=0.5\\)"
+                },
+                {
+                  "explain": "Write F.",
+                  "work": "\\(F(x)=\\dfrac{1}{1215000}\\left(\\dfrac{15x^4}{2}-\\dfrac{x^5}{5}\\right)\\)"
+                },
+                {
+                  "explain": "Substitute 20.586.",
+                  "work": "\\(F(20.586)\\approx0.5000\\)"
+                },
+                {
+                  "explain": "So the median is about this value.",
+                  "work": "\\(m\\approx20.586\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Verify",
+                  "note": "\\(F = 0.5\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "answer": "\\(F(20.586)=k\\left(\\dfrac{15}{2}x^4-\\dfrac{x^5}{5}\\right)\\approx0.5\\).",
+              "manual": true
+            },
+            {
+              "id": "blacktownboys2023-adv-q29c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the probability of a passenger taking on board luggage with a mass greater than 10 kg and less than 30 kg. Round the answer to 2 decimal places.",
+              "hint": "Use \\(1-F(10)\\).",
+              "steps": [
+                {
+                  "explain": "Since 30 is the top.",
+                  "work": "\\(P(10<X<30)=1-F(10)\\)"
+                },
+                {
+                  "explain": "Find \\(F(10)\\).",
+                  "work": "\\(F(10)=\\dfrac{75\\,000-20\\,000}{1\\,215\\,000}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(F(10)\\approx0.0453\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(0.9547\\approx0.95\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.05 is below 10 kg."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greater than",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "29c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.95",
+                "0.05",
+                "0.50",
+                "0.67"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25230,6 +25386,235 @@
             "school": "Baulkham Hills High School",
             "grade": "12",
             "number": "22",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "blacktownboys2023-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a normally distributed set of scores, the mean is 61 and the standard deviation is 8. Approximately what percentage of the scores will lie between 53 and 85?",
+          "hint": "Count standard deviations from the mean.",
+          "steps": [
+            {
+              "explain": "Lower score.",
+              "work": "\\(z=\\dfrac{53-61}{8}=-1\\)"
+            },
+            {
+              "explain": "Upper score.",
+              "work": "\\(z=\\dfrac{85-61}{8}=3\\)"
+            },
+            {
+              "explain": "From −1 to 0 is half of 68%.",
+              "work": "\\(34\\%\\)"
+            },
+            {
+              "explain": "From 0 to 3 is half of 99.7%.",
+              "work": "\\(49.85\\%\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(83.85\\%\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "81.5 uses \\(z = 2\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between",
+              "note": "Split at the mean."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "83.85%",
+            "81.5%",
+            "65.7%",
+            "49.85%"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The mean mass of a golden retriever dog is 34 kg and the standard deviation is 5 kg.",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q19a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the \\(z\\)-score of a 28 kg golden retriever dog?",
+              "hint": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(z=\\dfrac{28-34}{5}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(z=-1.2\\)"
+                },
+                {
+                  "explain": "Below the mean, so negative.",
+                  "work": "Correct sign."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "−6 forgets to divide."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "z",
+                  "note": "Subtract then divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "−1.2",
+                "1.2",
+                "−6",
+                "−0.83"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q19b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "The recommended mass for golden retrievers is between 24 kg and 34 kg. If a golden retriever's mass has a \\(z\\)-score of 1.8, what is the minimum mass it needs to lose to lie within the healthy mass range?",
+              "hint": "Find the mass first.",
+              "steps": [
+                {
+                  "explain": "Mass from the z-score.",
+                  "work": "\\(x=34+1.8\\times5\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x=43\\ \\text{kg}\\)"
+                },
+                {
+                  "explain": "The top of the range is 34 kg.",
+                  "work": "\\(43-34\\)"
+                },
+                {
+                  "explain": "Mass to lose.",
+                  "work": "\\(9\\ \\text{kg}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "43 is the mass itself. 19 goes to the bottom of the range."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum mass",
+                  "note": "To the top of the range."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "9 kg",
+                "43 kg",
+                "1.8 kg",
+                "19 kg"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q19c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "It is known from statistical table that for this distribution approximately 79% of the golden retrievers have a mass less than 38 kg. What is the approximate percentage of golden retrievers with a mass between 30 kg and 44 kg?",
+              "hint": "Use symmetry.",
+              "steps": [
+                {
+                  "explain": "38 kg is 0.8 above, 30 kg is 0.8 below.",
+                  "work": "\\(z=\\pm0.8\\)"
+                },
+                {
+                  "explain": "From the mean to 38 kg.",
+                  "work": "\\(79-50=29\\%\\)"
+                },
+                {
+                  "explain": "So from 30 kg to the mean is also.",
+                  "work": "\\(29\\%\\)"
+                },
+                {
+                  "explain": "44 kg is \\(z = 2\\).",
+                  "work": "\\(47.5\\%\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(29+47.5=76.5\\%\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use only whole standard deviations."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "between",
+                  "note": "Symmetry."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "19c",
+                "origin": "teacher"
+              },
+              "options": [
+                "76.5%",
+                "68%",
+                "79%",
+                "95%"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "19",
             "origin": "teacher"
           }
         }

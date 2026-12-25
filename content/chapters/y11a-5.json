@@ -15241,6 +15241,61 @@
             "b < c < a"
           ],
           "answer": 1
+        },
+        {
+          "id": "blacktownboys2023-adv-q27",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=x^2\\) is transformed into the graph of \\(y=3x^2+24x+33\\) by the transformations: a vertical stretch with scale factor \\(k\\) followed by a horizontal translation of \\(p\\) units followed by a vertical translation of \\(q\\) units. Write down the values of \\(k\\), \\(p\\) and \\(q\\).",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Factor out 3.",
+              "work": "\\(y=3(x^2+8x)+33\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(y=3\\left((x+4)^2-16\\right)+33\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=3(x+4)^2-15\\)"
+            },
+            {
+              "explain": "Read the transformations.",
+              "work": "\\(k=3,\\ p=-4,\\ q=-15\\)"
+            },
+            {
+              "explain": "p is negative because the shift is to the left.",
+              "work": "4 units left."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(p = 4\\) shifts right. \\(q = 33\\) forgets the −48."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "values",
+              "note": "Completed square form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=3\\), \\(p=-4\\), \\(q=-15\\)",
+            "\\(k=3\\), \\(p=4\\), \\(q=-15\\)",
+            "\\(k=3\\), \\(p=-4\\), \\(q=33\\)",
+            "\\(k=\\dfrac13\\), \\(p=-4\\), \\(q=-15\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -25515,6 +25570,57 @@
             "\\(-2\\le x\\le2\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "blacktownboys2023-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The function \\(y=\\log_ex\\) is transformed to \\(y=\\log_e(3x-3)\\). Which of the following describes the transformation that took place?",
+          "hint": "Factorise inside the log.",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\(y=\\log_e3(x-1)\\)"
+            },
+            {
+              "explain": "Replacing x with \\(3x\\) compresses by one third.",
+              "work": "\\(y=\\log_e3x\\)"
+            },
+            {
+              "explain": "Replacing x with x − 1 shifts right 1.",
+              "work": "\\(y=\\log_e3(x-1)\\)"
+            },
+            {
+              "explain": "So C.",
+              "work": "Dilate then translate."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A factor of 3 would use \\(x \\div 3\\). The shift is 1, not 3, after factorising."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "transformation",
+              "note": "Factorise first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "Horizontal dilation factor 3, followed by translation right 1 unit.",
+            "Horizontal dilation factor 3, followed by translation right 3 units.",
+            "Horizontal dilation factor \\(\\dfrac13\\), followed by translation right 1 unit.",
+            "Horizontal dilation factor \\(\\dfrac13\\), followed by translation right 3 units."
+          ],
+          "answer": 2
         }
       ]
     },
@@ -34566,6 +34672,61 @@
             "\\(\\left(\\dfrac{-1}{2},-4\\right)\\)",
             "\\(\\left(\\dfrac12,-4\\right)\\)",
             "\\((-2,-4)\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "blacktownboys2023-adv-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "It is known that \\(f(x)\\) is an odd function and \\(g(x)\\) is an even function. Given that \\(f(5)=-3\\) and \\(g(3)=-5\\), what is the value of \\(f(g(-3))-g(f(-5))\\)?",
+          "hint": "Even: \\(g(-x)=g(x)\\). Odd: \\(f(-x)=-f(x)\\).",
+          "steps": [
+            {
+              "explain": "g is even.",
+              "work": "\\(g(-3)=g(3)=-5\\)"
+            },
+            {
+              "explain": "f is odd.",
+              "work": "\\(f(-5)=-f(5)=3\\)"
+            },
+            {
+              "explain": "First term.",
+              "work": "\\(f(g(-3))=f(-5)=3\\)"
+            },
+            {
+              "explain": "Second term.",
+              "work": "\\(g(f(-5))=g(3)=-5\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(3-(-5)=8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others mix up the odd and even rules."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Work inside out."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "15",
+            "8",
+            "2",
+            "−8"
           ],
           "answer": 1
         }

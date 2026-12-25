@@ -8028,6 +8028,176 @@
             "number": "23",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "blacktownboys2023-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves on the \\(x\\)-axis with its velocity, \\(v\\) m/s, given at any time, \\(t\\) seconds, \\(t\\ge0\\), by \\(v=\\dfrac{6}{\\sqrt{5t+4}}\\). Initially the particle is at the origin.",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q31a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the initial velocity.",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t = 0\\).",
+                  "work": "\\(v=\\dfrac{6}{\\sqrt4}\\)"
+                },
+                {
+                  "explain": "Square root.",
+                  "work": "\\(\\sqrt4=2\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(v=3\\)"
+                },
+                {
+                  "explain": "Units.",
+                  "work": "\\(3\\ \\text{ms}^{-1}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "6 forgets the denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "3 m/s",
+                "6 m/s",
+                "1.5 m/s",
+                "0 m/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact acceleration of the particle after 9 seconds.",
+              "hint": "Differentiate \\(v\\).",
+              "steps": [
+                {
+                  "explain": "Write with a power.",
+                  "work": "\\(v=6(5t+4)^{-\\frac12}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=-15(5t+4)^{-\\frac32}\\)"
+                },
+                {
+                  "explain": "\\(At t = 9\\).",
+                  "work": "\\(5(9)+4=49\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(a=-\\dfrac{15}{343}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{6}{7}\\) is the velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "\\(a = dv/dt\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{15}{343}\\text{ ms}^{-2}\\)",
+                "\\(\\dfrac{15}{343}\\text{ ms}^{-2}\\)",
+                "\\(-\\dfrac{3}{343}\\text{ ms}^{-2}\\)",
+                "\\(\\dfrac67\\text{ ms}^{-2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q31c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the displacement of the particle as a function of time.",
+              "hint": "Integrate and use \\(x(0)=0\\).",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=\\dfrac{6(5t+4)^{\\frac12}}{\\dfrac12\\times5}+C\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(x=\\dfrac{12}{5}\\sqrt{5t+4}+C\\)"
+                },
+                {
+                  "explain": "\\(At t = 0\\), \\(x = 0\\).",
+                  "work": "\\(0=\\dfrac{24}{5}+C\\)"
+                },
+                {
+                  "explain": "So C.",
+                  "work": "\\(C=-\\dfrac{24}{5}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Find C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{12}{5}\\sqrt{5t+4}-\\dfrac{24}{5}\\)",
+                "\\(x=\\dfrac{12}{5}\\sqrt{5t+4}\\)",
+                "\\(x=12\\sqrt{5t+4}-24\\)",
+                "\\(x=\\dfrac65\\sqrt{5t+4}-\\dfrac{12}{5}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19055,6 +19225,176 @@
             "school": "Baulkham Hills High School",
             "grade": "12",
             "number": "20",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "blacktownboys2023-adv-q22",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A bottle of vintage wine cost \\(\\$375\\) when first released. After \\(t\\) years its value, \\(\\$V\\), is given by \\(V=375e^{0.05t}\\).",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q22a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the value of the bottle of wine after 7 years, correct to the nearest dollar.",
+              "hint": "Substitute \\(t=7\\).",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(V=375e^{0.35}\\)"
+                },
+                {
+                  "explain": "Evaluate the power.",
+                  "work": "\\(e^{0.35}\\approx1.4191\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(V\\approx532.15\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(\\$532\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "506 uses simple interest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "7 years",
+                  "note": "\\(t = 7\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$532\\)",
+                "\\(\\$506\\)",
+                "\\(\\$528\\)",
+                "\\(\\$394\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find how many years it takes for the value of the wine to increase to \\(\\$1200\\) per bottle. Round your answer to 1 decimal place.",
+              "hint": "Solve using logs.",
+              "steps": [
+                {
+                  "explain": "Set \\(V = 1200\\).",
+                  "work": "\\(1200=375e^{0.05t}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(3.2=e^{0.05t}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(\\ln3.2=0.05t\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(t\\approx23.3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3.2 is the growth factor, not the time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "how many years",
+                  "note": "Use ln."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "23.3 years",
+                "44.0 years",
+                "16.1 years",
+                "3.2 years"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q22c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the rate of increase in the value of the wine 7 years after it was first released? Round your answer to 1 decimal place.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dV}{dt}=18.75e^{0.05t}\\)"
+                },
+                {
+                  "explain": "Substitute \\(t = 7\\).",
+                  "work": "\\(18.75e^{0.35}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx26.6\\)"
+                },
+                {
+                  "explain": "Units.",
+                  "work": "\\(26.6\\ \\text{dollars per year}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "18.8 is the rate at \\(t = 0\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate of increase",
+                  "note": "\\(dV/dt\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$26\\).6 per year",
+                "\\(\\$18\\).8 per year",
+                "\\(\\$532\\).2 per year",
+                "\\(\\$22\\).4 per year"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "22",
             "origin": "teacher"
           }
         }

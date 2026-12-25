@@ -7758,6 +7758,116 @@
             "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q21",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q21a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove the identity \\(\\dfrac{1}{\\sin x+1}-\\dfrac{1}{\\sin x-1}=2\\sec^2x\\)",
+              "hint": "Use a common denominator.",
+              "steps": [
+                {
+                  "explain": "Common denominator.",
+                  "work": "\\(\\dfrac{(\\sin x-1)-(\\sin x+1)}{(\\sin x+1)(\\sin x-1)}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{-2}{\\sin^2x-1}\\)"
+                },
+                {
+                  "explain": "Use the Pythagorean identity.",
+                  "work": "\\(\\sin^2x-1=-\\cos^2x\\)"
+                },
+                {
+                  "explain": "Cancel the signs.",
+                  "work": "\\(\\dfrac{2}{\\cos^2x}=2\\sec^2x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "LHS to RHS."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "answer": "LHS \\(=\\dfrac{-2}{\\sin^2x-1}=\\dfrac{2}{\\cos^2x}=2\\sec^2x\\).",
+              "manual": true
+            },
+            {
+              "id": "blacktownboys2023-adv-q21b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(\\int_0^{\\frac\\pi4}\\left(\\dfrac{1}{3\\sin x+3}-\\dfrac{1}{3\\sin x-3}\\right)dx\\)",
+              "hint": "Take out \\(\\dfrac13\\).",
+              "steps": [
+                {
+                  "explain": "Factor out one third.",
+                  "work": "\\(\\dfrac13\\int_0^{\\frac\\pi4}2\\sec^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac23\\left[\\tan x\\right]_0^{\\frac\\pi4}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac23(1-0)\\)"
+                },
+                {
+                  "explain": "Result.",
+                  "work": "\\(\\dfrac23\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2 forgets the factor one third."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac23\\)",
+                "\\(2\\)",
+                "\\(\\dfrac13\\)",
+                "\\(6\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
         }
       ]
     },

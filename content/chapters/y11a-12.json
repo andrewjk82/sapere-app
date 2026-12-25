@@ -14154,6 +14154,57 @@
             "\\(\\dfrac35\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sam has six different pairs of socks. If two socks are selected at random, what is the probability that they will be a matching pair?",
+          "hint": "The first sock can be anything.",
+          "steps": [
+            {
+              "explain": "There are 12 socks.",
+              "work": "\\(6\\times2=12\\)"
+            },
+            {
+              "explain": "The first sock can be any sock.",
+              "work": "\\(P=1\\)"
+            },
+            {
+              "explain": "Only one of the remaining socks matches it.",
+              "work": "\\(\\dfrac{1}{11}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(1\\times\\dfrac1{11}=\\dfrac1{11}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{1}{6}\\) treats it as picking a pair. \\(\\dfrac{1}{132}\\) fixes a particular pair in order."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "matching pair",
+              "note": "1 of 11."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac16\\)",
+            "\\(\\dfrac1{11}\\)",
+            "\\(\\dfrac1{36}\\)",
+            "\\(\\dfrac1{132}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -19860,6 +19911,176 @@
             "school": "Ascham School",
             "grade": "12",
             "number": "30",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "blacktownboys2023-adv-q15",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Jordan and Riley take their driving tests on the same day. The probability of Riley passing his driving test is 0.65. The probability of both Jordan and Riley passing is 0.533.",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q15a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the probability of Jordan passing his driving test?",
+              "hint": "The results are independent.",
+              "steps": [
+                {
+                  "explain": "Multiply for both passing.",
+                  "work": "\\(P(J)\\times0.65=0.533\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(P(J)=\\dfrac{0.533}{0.65}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(0.82\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\(0.82\\times0.65=0.533\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.117 subtracts. 0.35 is Riley failing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "passing",
+                  "note": "Divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.82",
+                "0.35",
+                "0.533",
+                "0.117"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q15b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability of both Jordan and Riley failing their driving tests?",
+              "hint": "Multiply the failing probabilities.",
+              "steps": [
+                {
+                  "explain": "Jordan fails.",
+                  "work": "\\(1-0.82=0.18\\)"
+                },
+                {
+                  "explain": "Riley fails.",
+                  "work": "\\(1-0.65=0.35\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(0.18\\times0.35\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(0.063\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.467 is at least one failing. 0.53 adds."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "failing",
+                  "note": "Both \\(=\\) product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.063",
+                "0.467",
+                "0.937",
+                "0.53"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q15c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the probability of at least one of them failing their driving tests?",
+              "hint": "Complement of both passing.",
+              "steps": [
+                {
+                  "explain": "At least one fails is not both pass.",
+                  "work": "\\(1-P(\\text{both pass})\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(1-0.533\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(0.467\\)"
+                },
+                {
+                  "explain": "Makes sense.",
+                  "work": "Larger than both failing."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.533 is both passing."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "1 − both pass."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "15c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.467",
+                "0.063",
+                "0.533",
+                "0.937"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "15",
             "origin": "teacher"
           }
         }

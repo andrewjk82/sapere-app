@@ -14574,6 +14574,125 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "blacktownboys2023-adv-q12",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "For the arithmetic sequences \\(6, 17, 28, 39, \\ldots\\)",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q12a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the \\(13^{\\text{th}}\\) term?",
+              "hint": "\\(a+12d\\).",
+              "steps": [
+                {
+                  "explain": "First term and difference.",
+                  "work": "\\(a=6,\\ d=11\\)"
+                },
+                {
+                  "explain": "Formula.",
+                  "work": "\\(T_{13}=a+12d\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(6+132\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(138\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "149 uses \\(13d\\). 127 uses \\(11d\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "term",
+                  "note": "12 differences."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "12a",
+                "origin": "teacher"
+              },
+              "options": [
+                "138",
+                "149",
+                "127",
+                "143"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q12b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the sum of the first 21 terms.",
+              "hint": "Use \\(S_n=\\dfrac n2(2a+(n-1)d)\\).",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_{21}=\\dfrac{21}{2}(2a+20d)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{21}{2}(12+220)\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\dfrac{21}{2}\\times232\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(2436\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4872 forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sum",
+                  "note": "21 terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "12b",
+                "origin": "teacher"
+              },
+              "options": [
+                "2436",
+                "2310",
+                "4872",
+                "2673"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21608,6 +21727,57 @@
             "number": "27",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "blacktownboys2023-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The third and fifth terms of a geometric series are 21.6 and 31.104 respectively. Find the values of the first term and the common ratio.",
+          "hint": "Divide the two terms.",
+          "steps": [
+            {
+              "explain": "Write both terms.",
+              "work": "\\(ar^2=21.6,\\quad ar^4=31.104\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(r^2=1.44\\)"
+            },
+            {
+              "explain": "Square root.",
+              "work": "\\(r=\\pm1.2\\)"
+            },
+            {
+              "explain": "Find a.",
+              "work": "\\(a=\\dfrac{21.6}{1.44}=15\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "1.44 is r squared."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "third and fifth",
+              "note": "Ratio \\(r^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=15\\), \\(r=\\pm1.2\\)",
+            "\\(a=18\\), \\(r=\\pm1.2\\)",
+            "\\(a=15\\), \\(r=\\pm1.44\\)",
+            "\\(a=12.5\\), \\(r=\\pm1.2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -46248,6 +46418,180 @@
           },
           "answer": "\\(a=\\dfrac{\\pi}{2}\\), \\(r=2\\), so \\(S_n=\\dfrac{\\pi}{2}\\cdot\\dfrac{2^n-1}{2-1}\\).",
           "manual": true
+        },
+        {
+          "id": "blacktownboys2023-adv-q25",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A brand of rechargeable batteries provides power for 32 hours when first purchased fully charged. After its first recharge it only provides power for 30.4 hours. After its second recharge it only supplies power for 28.88 hours. Each subsequent recharging results in the battery having 95% of its previous power available.",
+          "parts": [
+            {
+              "id": "blacktownboys2023-adv-q25a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many hours of power is available after the third recharge? Round to 2 decimal places.",
+              "hint": "\\(32\\times0.95^3\\).",
+              "steps": [
+                {
+                  "explain": "Geometric with ratio 0.95.",
+                  "work": "\\(a=32,\\ r=0.95\\)"
+                },
+                {
+                  "explain": "After the third recharge.",
+                  "work": "\\(32\\times0.95^3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(27.436\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(27.44\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "26.06 is the fourth recharge."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "third recharge",
+                  "note": "Power 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "25a",
+                "origin": "teacher"
+              },
+              "options": [
+                "27.44 hours",
+                "26.06 hours",
+                "27.36 hours",
+                "28.88 hours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q25b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many hours could you expect to get out of the battery?",
+              "hint": "Limiting sum.",
+              "steps": [
+                {
+                  "explain": "All the charges form a series.",
+                  "work": "\\(32+30.4+28.88+\\ldots\\)"
+                },
+                {
+                  "explain": "Limiting sum.",
+                  "work": "\\(S=\\dfrac{a}{1-r}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{32}{0.05}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(640\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "608 leaves out the first charge."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expect to get",
+                  "note": "S∞."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "25b",
+                "origin": "teacher"
+              },
+              "options": [
+                "640 hours",
+                "608 hours",
+                "320 hours",
+                "1280 hours"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "blacktownboys2023-adv-q25c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If the battery is thrown away when its charge level after recharging is less than two hours, how many times would it be recharged?",
+              "hint": "Solve \\(32\\times0.95^n<2\\).",
+              "steps": [
+                {
+                  "explain": "Set up.",
+                  "work": "\\(32\\times0.95^n<2\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(0.95^n<\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "Take logs; the sign flips.",
+                  "work": "\\(n>\\dfrac{\\ln\\dfrac{1}{16}}{\\ln0.95}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(n>54.05\\)"
+                },
+                {
+                  "explain": "First whole number.",
+                  "work": "\\(n=55\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "54 still gives just over 2 hours."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "less than two hours",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Blacktown Boys High School",
+                "grade": "12",
+                "number": "25c",
+                "origin": "teacher"
+              },
+              "options": [
+                "55",
+                "54",
+                "56",
+                "16"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -54690,6 +55034,57 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "blacktownboys2023-adv-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "An infinite geometric series has a first term of 15 and a limiting sum of 10.5. What is the common ratio?",
+          "hint": "Use \\(S=\\dfrac{a}{1-r}\\).",
+          "steps": [
+            {
+              "explain": "Limiting sum formula.",
+              "work": "\\(S=\\dfrac{a}{1-r}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(10.5=\\dfrac{15}{1-r}\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(1-r=\\dfrac{15}{10.5}=\\dfrac{10}{7}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(r=-\\dfrac37\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not give a sum of 10.5."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(a/(1 - r)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{7}{10}\\)",
+            "\\(-\\dfrac{7}{10}\\)",
+            "\\(\\dfrac37\\)",
+            "\\(-\\dfrac37\\)"
+          ],
+          "answer": 3
         }
       ]
     },

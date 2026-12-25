@@ -6887,6 +6887,57 @@
             "\\(x+26y-24=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "blacktownboys2023-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the gradient of the normal to the curve \\(y=\\dfrac{(4-x^2)}{e^{3x}}\\) at the point \\((0,4)\\).",
+          "hint": "Differentiate, then take the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Write as a product.",
+              "work": "\\(y=(4-x^2)e^{-3x}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(y'=-2xe^{-3x}-3(4-x^2)e^{-3x}\\)"
+            },
+            {
+              "explain": "\\(At x = 0\\).",
+              "work": "\\(y'=0-12=-12\\)"
+            },
+            {
+              "explain": "Normal gradient.",
+              "work": "\\(m=-\\dfrac{1}{-12}=\\dfrac1{12}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "−12 is the tangent gradient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "\\(-\\dfrac{1}{m}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Blacktown Boys High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Blacktown Boys High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac1{12}\\)",
+            "\\(-12\\)",
+            "\\(-\\dfrac1{12}\\)",
+            "\\(\\dfrac14\\)"
+          ],
+          "answer": 0
         }
       ]
     },
