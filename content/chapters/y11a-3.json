@@ -27601,19 +27601,23 @@
           "hint": "The square is smallest (zero) on the axis of symmetry.",
           "steps": [
             {
-              "explain": "Use the turning point form of a parabola that opens downwards.",
+              "explain": "A parabola in turning point form shows its vertex directly.",
+              "work": "\\(y=a(x-h)^2+k\\)"
+            },
+            {
+              "explain": "Compare the given equation with this general form term by term.",
               "work": "\\(y=-k(x+b)^2+c\\)"
             },
             {
-              "explain": "Write \\(x+b\\) as \\(x\\) minus something to read the turning point.",
+              "explain": "Rewrite the sum inside the bracket as a subtraction.",
               "work": "\\(x+b=x-(-b)\\)"
             },
             {
-              "explain": "So the \\(x\\) coordinate of the vertex is \\(-b\\).",
+              "explain": "The horizontal coordinate of the vertex is the number being subtracted.",
               "work": "\\(h=-b\\)"
             },
             {
-              "explain": "The axis of symmetry passes through the vertex.",
+              "explain": "The axis of symmetry is the vertical line through the vertex.",
               "work": "\\(x=-b\\)"
             },
             {

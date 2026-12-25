@@ -14190,24 +14190,32 @@
           "hint": "Integrate the rate, use the starting volume, then set \\(V=0\\).",
           "steps": [
             {
-              "explain": "The volume is found by integrating its rate of change.",
+              "explain": "The rate is the derivative of volume, so integrate to recover the volume.",
               "work": "\\(V=\\int-100t\\,dt\\)"
             },
             {
-              "explain": "Integrate and include a constant.",
+              "explain": "Raise the power of the variable by one and divide by it.",
               "work": "\\(V=-50t^2+C\\)"
             },
             {
-              "explain": "Use the starting volume, 800 at \\(t=0\\), to find the constant.",
-              "work": "\\(800=C\\)\n\\(V=800-50t^2\\)"
+              "explain": "Use the starting volume, when the time is zero, to find the constant.",
+              "work": "\\(800=-50(0)^2+C\\Rightarrow C=800\\)"
+            },
+            {
+              "explain": "Write the volume formula with the constant in place.",
+              "work": "\\(V=800-50t^2\\)"
             },
             {
               "explain": "The tank is empty when the volume is zero.",
               "work": "\\(800-50t^2=0\\)"
             },
             {
-              "explain": "Solve for \\(t\\) and keep the positive time.",
-              "work": "\\(t^2=16\\)\n\\(t=4\\ \\text{minutes}\\)"
+              "explain": "Rearrange to make the square of the time the subject.",
+              "work": "\\(t^2=16\\)"
+            },
+            {
+              "explain": "Time cannot be negative, so take the positive square root.",
+              "work": "\\(t=4\\ \\text{minutes}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14251,27 +14259,31 @@
               "hint": "Integrate to get velocity, then solve \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "Velocity is the integral of acceleration.",
+                  "explain": "Velocity is found by integrating the acceleration function.",
+                  "work": "\\(v=\\int(\\pi\\cos\\pi t+\\pi\\sin\\pi t)\\,dt\\)"
+                },
+                {
+                  "explain": "Integrate each term, dividing by the coefficient inside the angle.",
                   "work": "\\(v=\\sin\\pi t-\\cos\\pi t+C\\)"
                 },
                 {
-                  "explain": "Use \\(v=-1\\) at \\(t=0\\) to find the constant.",
-                  "work": "\\(-1=0-1+C\\)\n\\(C=0\\)"
+                  "explain": "Moving left at the start means the initial velocity is negative one.",
+                  "work": "\\(-1=0-1+C\\Rightarrow C=0\\)"
                 },
                 {
-                  "explain": "The particle is at rest when the velocity is zero.",
+                  "explain": "Direction can only change when the velocity equals zero.",
                   "work": "\\(\\sin\\pi t=\\cos\\pi t\\)"
                 },
                 {
-                  "explain": "Divide by \\(\\cos\\pi t\\).",
+                  "explain": "Divide both sides by the cosine to obtain a tangent equation.",
                   "work": "\\(\\tan\\pi t=1\\)"
                 },
                 {
-                  "explain": "Find the first positive angle whose tangent is 1.",
-                  "work": "\\(\\pi t=\\dfrac{\\pi}{4}\\)\n\\(t=\\dfrac14\\)"
+                  "explain": "Take the smallest positive solution for the first time.",
+                  "work": "\\(\\pi t=\\dfrac{\\pi}{4}\\Rightarrow t=\\dfrac14\\)"
                 },
                 {
-                  "explain": "Check the velocity on each side to see that it changes direction.",
+                  "explain": "Check that the velocity changes sign around this time.",
                   "work": "\\(v(0)=-1,\\quad v\\left(\\dfrac12\\right)=1\\)"
                 },
                 {
@@ -14310,27 +14322,27 @@
               "hint": "The particle turns at \\(t=\\dfrac14\\), so add the two distances separately.",
               "steps": [
                 {
-                  "explain": "Position is the integral of velocity.",
+                  "explain": "Integrate the velocity to find the position of the particle.",
                   "work": "\\(x=-\\dfrac{\\cos\\pi t}{\\pi}-\\dfrac{\\sin\\pi t}{\\pi}+D\\)"
                 },
                 {
-                  "explain": "Find the position at the start.",
-                  "work": "\\(x(0)=-\\dfrac1\\pi\\)"
+                  "explain": "The particle turns once, so find the position at the start.",
+                  "work": "\\(x(0)=-\\dfrac1\\pi+D\\)"
                 },
                 {
-                  "explain": "Find the position when the particle is at rest.",
-                  "work": "\\(x\\left(\\dfrac14\\right)=-\\dfrac{\\sqrt2}{\\pi}\\)"
+                  "explain": "Find the position at the turning time from part a.",
+                  "work": "\\(x\\left(\\dfrac14\\right)=-\\dfrac{\\sqrt2}{\\pi}+D\\)"
                 },
                 {
-                  "explain": "Find the position at the end of the interval.",
-                  "work": "\\(x\\left(\\dfrac12\\right)=-\\dfrac1\\pi\\)"
+                  "explain": "Find the position at the end of half a minute.",
+                  "work": "\\(x\\left(\\dfrac12\\right)=-\\dfrac1\\pi+D\\)"
                 },
                 {
-                  "explain": "Add the sizes of the two changes in position, before and after the turn.",
+                  "explain": "Add the sizes of the two separate movements.",
                   "work": "\\(\\dfrac{\\sqrt2-1}{\\pi}+\\dfrac{\\sqrt2-1}{\\pi}\\)"
                 },
                 {
-                  "explain": "Simplify to one fraction.",
+                  "explain": "Combine the equal parts into one exact distance.",
                   "work": "\\(\\dfrac{2(\\sqrt2-1)}{\\pi}\\ \\text{cm}\\)"
                 },
                 {
@@ -14386,19 +14398,23 @@
               "hint": "Integrate the rate and use the starting height.",
               "steps": [
                 {
-                  "explain": "Integrate the rate to get the height.",
+                  "explain": "The height is found by integrating its rate of change.",
                   "work": "\\(H=\\int\\left(1-\\dfrac{t}{20}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate term by term and add a constant.",
+                  "explain": "Integrate each term, raising the power by one.",
                   "work": "\\(H=t-\\dfrac{t^2}{40}+C\\)"
                 },
                 {
-                  "explain": "Use the starting height to find the constant.",
-                  "work": "\\(5=0-0+C\\)\n\\(C=5\\)"
+                  "explain": "The height was five metres when the dam began spilling.",
+                  "work": "\\(5=0-0+C\\)"
                 },
                 {
-                  "explain": "Write the function.",
+                  "explain": "Solve this equation for the constant of integration.",
+                  "work": "\\(C=5\\)"
+                },
+                {
+                  "explain": "Write the height formula in the required order.",
                   "work": "\\(H=-\\dfrac{t^2}{40}+t+5\\)"
                 }
               ],
@@ -14428,24 +14444,24 @@
               "hint": "The height is greatest when the rate is zero.",
               "steps": [
                 {
-                  "explain": "The maximum occurs when the rate is zero.",
+                  "explain": "A maximum can occur only where the rate of change is zero.",
                   "work": "\\(1-\\dfrac{t}{20}=0\\)"
                 },
                 {
-                  "explain": "Solve for \\(t\\).",
+                  "explain": "Solve this linear equation for the time.",
                   "work": "\\(t=20\\)"
                 },
                 {
-                  "explain": "Check that the rate changes from positive to negative.",
-                  "work": "\\(+\\to0\\to-\\)"
+                  "explain": "The rate changes from positive to negative, so it is a maximum.",
+                  "work": "\\(\\dfrac{dH}{dt}:\\ +\\to0\\to-\\)"
                 },
                 {
-                  "explain": "Substitute that time into the height function.",
-                  "work": "\\(H=-\\dfrac{400}{40}+20+5\\)"
+                  "explain": "Substitute this time into the height formula.",
+                  "work": "\\(H=-\\dfrac{20^2}{40}+20+5\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(H=15\\ \\text{m}\\)"
+                  "explain": "Evaluate each term to get the greatest height.",
+                  "work": "\\(H=-10+25=15\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14483,28 +14499,28 @@
               "hint": "Solve \\(H=12.5\\) for both values of \\(t\\).",
               "steps": [
                 {
-                  "explain": "Set the height equal to the required value.",
+                  "explain": "Set the height formula equal to the closing height.",
                   "work": "\\(-\\dfrac{t^2}{40}+t+5=12.5\\)"
                 },
                 {
-                  "explain": "Multiply by \\(-40\\) and rearrange into standard form.",
+                  "explain": "Multiply by negative forty and collect every term.",
                   "work": "\\(t^2-40t+300=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise using two numbers that multiply and add correctly.",
                   "work": "\\((t-10)(t-30)=0\\)"
                 },
                 {
-                  "explain": "Read both solutions.",
+                  "explain": "Set each factor to zero to find the two times.",
                   "work": "\\(t=10,\\quad t=30\\)"
                 },
                 {
-                  "explain": "Convert the first time into a day and clock time.",
-                  "work": "8 pm Sunday"
+                  "explain": "Count ten hours forward from ten in the morning on Sunday.",
+                  "work": "Closed at 8 pm Sunday."
                 },
                 {
-                  "explain": "Convert the second time in the same way.",
-                  "work": "4 pm Monday"
+                  "explain": "Count thirty hours forward from the same starting time.",
+                  "work": "Reopened at 4 pm Monday."
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21045,15 +21061,23 @@
               "hint": "Put \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Use the initial value: substitute \\(t=0\\).",
+                  "explain": "The starting count corresponds to a time of zero minutes.",
+                  "work": "\\(t=0,\\ N=1800\\)"
+                },
+                {
+                  "explain": "Substitute these two values into the given model.",
+                  "work": "\\(1800=Ae^{-k\\times0}\\)"
+                },
+                {
+                  "explain": "Multiplying by zero leaves an exponent equal to zero.",
                   "work": "\\(1800=Ae^{0}\\)"
                 },
                 {
-                  "explain": "Any number to the power zero is 1.",
+                  "explain": "Any non-zero number to the power zero equals one.",
                   "work": "\\(e^0=1\\)"
                 },
                 {
-                  "explain": "So the constant equals the initial amount.",
+                  "explain": "So the constant equals the starting number of bacteria.",
                   "work": "\\(A=1800\\)"
                 },
                 {
@@ -21092,23 +21116,27 @@
               "hint": "Use \\(N=550\\) when \\(t=10\\).",
               "steps": [
                 {
-                  "explain": "Substitute the second data point into the model.",
+                  "explain": "Substitute the count recorded after ten minutes into the model.",
                   "work": "\\(550=1800e^{-10k}\\)"
                 },
                 {
-                  "explain": "Divide by 1800.",
+                  "explain": "Divide both sides by the initial number of bacteria.",
                   "work": "\\(e^{-10k}=\\dfrac{550}{1800}\\)"
+                },
+                {
+                  "explain": "Simplify the fraction before taking logarithms.",
+                  "work": "\\(e^{-10k}=\\dfrac{11}{36}\\)"
                 },
                 {
                   "explain": "Take the natural logarithm of both sides.",
                   "work": "\\(-10k=\\ln\\dfrac{11}{36}\\)"
                 },
                 {
-                  "explain": "Divide by \\(-10\\).",
+                  "explain": "Divide both sides by negative ten.",
                   "work": "\\(k=-\\dfrac1{10}\\ln\\dfrac{11}{36}\\)"
                 },
                 {
-                  "explain": "Evaluate as a decimal.",
+                  "explain": "Evaluate and round to four decimal places.",
                   "work": "\\(k\\approx0.1186\\)"
                 },
                 {
@@ -21147,27 +21175,27 @@
               "hint": "Solve \\(1800e^{-kt}\\le100\\).",
               "steps": [
                 {
-                  "explain": "Set up the inequality for the amount to be at most 100.",
+                  "explain": "Require the number of bacteria to be at most one hundred.",
                   "work": "\\(1800e^{-0.1186t}\\le100\\)"
                 },
                 {
-                  "explain": "Divide by 1800.",
+                  "explain": "Divide both sides by the initial number.",
                   "work": "\\(e^{-0.1186t}\\le\\dfrac1{18}\\)"
                 },
                 {
-                  "explain": "Take logarithms of both sides.",
+                  "explain": "Take natural logarithms of both sides of the inequality.",
                   "work": "\\(-0.1186t\\le-\\ln18\\)"
                 },
                 {
-                  "explain": "Divide by a negative number, so reverse the sign.",
+                  "explain": "Dividing by a negative number reverses the inequality sign.",
                   "work": "\\(t\\ge\\dfrac{\\ln18}{0.1186}\\approx24.37\\)"
                 },
                 {
-                  "explain": "Round up to the next whole minute.",
+                  "explain": "Round up, since a shorter time leaves too many bacteria.",
                   "work": "\\(t=25\\ \\text{minutes}\\)"
                 },
                 {
-                  "explain": "Check the values on both sides of the answer.",
+                  "explain": "Check the counts just before and at this time.",
                   "work": "\\(N(24)\\approx104,\\quad N(25)\\approx93\\)"
                 },
                 {

@@ -23009,27 +23009,27 @@
           "hint": "A modulus at least 11 means the inside is at least 11 or at most −11.",
           "steps": [
             {
-              "explain": "An absolute value of at least 11 means the inside is at least 11 or at most \\(-11\\).",
+              "explain": "An absolute value at least eleven means the inside is far from zero.",
               "work": "\\(5-3x\\ge11\\quad\\text{or}\\quad5-3x\\le-11\\)"
             },
             {
-              "explain": "Solve the first inequality: subtract 5 from both sides.",
+              "explain": "Solve the first case by subtracting five from both sides.",
               "work": "\\(-3x\\ge6\\)"
             },
             {
-              "explain": "Divide by \\(-3\\) and reverse the inequality sign.",
+              "explain": "Dividing by a negative number reverses the inequality sign.",
               "work": "\\(x\\le-2\\)"
             },
             {
-              "explain": "Solve the second inequality: subtract 5 from both sides.",
+              "explain": "Solve the second case by subtracting five from both sides.",
               "work": "\\(-3x\\le-16\\)"
             },
             {
-              "explain": "Divide by \\(-3\\) and reverse the sign again.",
+              "explain": "Divide by negative three and reverse the sign again.",
               "work": "\\(x\\ge\\dfrac{16}{3}\\)"
             },
             {
-              "explain": "Combine the two solution sets.",
+              "explain": "Either case is allowed, so join the two sets with the word or.",
               "work": "\\(x\\le-2\\ \\text{or}\\ x\\ge\\dfrac{16}{3}\\)"
             },
             {
@@ -26664,19 +26664,23 @@
           "hint": "Write out \\(f(g(x))\\), then ask when the bottom is zero.",
           "steps": [
             {
-              "explain": "\\(f(g(x))\\) means apply \\(g\\) first, so put \\(g(x)=x+2\\) into \\(f\\).",
+              "explain": "A composite function means the output of the inner function goes into the outer one.",
               "work": "\\(f(g(x))=f(x+2)\\)"
             },
             {
-              "explain": "\\(f\\) takes the reciprocal of its input, so write one over \\(x+2\\).",
+              "explain": "Replace every letter in the outer function with the whole inner expression.",
               "work": "\\(f(x+2)=\\dfrac{1}{x+2}\\)"
             },
             {
-              "explain": "A fraction is undefined when its denominator is zero, so find that value of \\(x\\).",
-              "work": "\\(x+2=0\\)\n\\(x=-2\\)"
+              "explain": "A fraction is undefined when its denominator equals zero, so find that value.",
+              "work": "\\(x+2=0\\)"
             },
             {
-              "explain": "Exclude that value from the domain.",
+              "explain": "Subtract two from both sides to solve for the excluded value.",
+              "work": "\\(x=-2\\)"
+            },
+            {
+              "explain": "The inner function is defined everywhere, so this is the only restriction.",
               "work": "\\(x\\ne-2\\)"
             },
             {
@@ -34329,24 +34333,28 @@
           "hint": "Deal with the inside (x) and the outside (y) separately.",
           "steps": [
             {
-              "explain": "Read the value of the function at the given point.",
+              "explain": "The point lies on the first graph, so read its function value.",
               "work": "\\(f(8)=-3\\)"
             },
             {
-              "explain": "Find which \\(x\\) makes the input of \\(f\\) in \\(g\\) equal to that point.",
-              "work": "\\(x+7=8\\)\n\\(x=1\\)"
+              "explain": "The new graph uses a shifted input, so match that input to eight.",
+              "work": "\\(x+7=8\\)"
             },
             {
-              "explain": "Substitute that \\(x\\) into the rule for \\(g\\).",
+              "explain": "Subtract seven from both sides to find the new horizontal coordinate.",
+              "work": "\\(x=1\\)"
+            },
+            {
+              "explain": "Write the new function at this input, using the known value.",
               "work": "\\(g(1)=-2f(8)+5\\)"
             },
             {
-              "explain": "Use the known value of \\(f(8)\\) and simplify.",
-              "work": "\\(g(1)=-2\\times(-3)+5=11\\)"
+              "explain": "Substitute the value of the original function and multiply first.",
+              "work": "\\(g(1)=-2\\times(-3)+5=6+5\\)"
             },
             {
-              "explain": "Write the image point.",
-              "work": "\\(P'=(1,11)\\)"
+              "explain": "Add to get the new height and state the image point.",
+              "work": "\\(g(1)=11,\\quad P'=(1,11)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

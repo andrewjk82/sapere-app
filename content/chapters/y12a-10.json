@@ -15879,23 +15879,23 @@
               "hint": "The total probability is 1.",
               "steps": [
                 {
-                  "explain": "The total probability over the domain must equal 1.",
+                  "explain": "The total area under any probability density function must be one.",
                   "work": "\\(\\int_1^{14}\\dfrac{k}{2t-1}\\,dt=1\\)"
                 },
                 {
-                  "explain": "Integrate: the derivative of \\(2t-1\\) is 2, so a factor of one half appears.",
+                  "explain": "The integral of a reciprocal linear term is a logarithm divided by two.",
                   "work": "\\(k\\left[\\dfrac12\\ln(2t-1)\\right]_1^{14}=1\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the two limits into the primitive and subtract.",
                   "work": "\\(\\dfrac k2\\left(\\ln27-\\ln1\\right)=1\\)"
                 },
                 {
-                  "explain": "Since \\(\\ln1=0\\), the expression simplifies.",
+                  "explain": "The logarithm of one is zero, which removes the second term.",
                   "work": "\\(\\dfrac k2\\ln27=1\\)"
                 },
                 {
-                  "explain": "Solve for \\(k\\).",
+                  "explain": "Multiply both sides by two and divide by the logarithm.",
                   "work": "\\(k=\\dfrac{2}{\\ln27}\\)"
                 }
               ],
@@ -15925,23 +15925,27 @@
               "hint": "Set the cumulative probability from 1 to \\(T\\) equal to 0.75.",
               "steps": [
                 {
-                  "explain": "We need the time by which the cumulative probability is 0.75.",
+                  "explain": "A seventy five percent chance means the area up to that day is this value.",
                   "work": "\\(\\int_1^{T}\\dfrac{k}{2t-1}\\,dt=0.75\\)"
                 },
                 {
-                  "explain": "Evaluate the integral from 1 to \\(T\\) and substitute \\(k\\).",
-                  "work": "\\(\\dfrac k2\\ln(2T-1)=\\dfrac{\\ln(2T-1)}{\\ln27}\\)"
+                  "explain": "Integrate as before and substitute the upper and lower limits.",
+                  "work": "\\(\\dfrac k2\\ln(2T-1)=0.75\\)"
                 },
                 {
-                  "explain": "Multiply both sides by \\(\\ln27\\).",
+                  "explain": "Replace the constant using the value found in part a.",
+                  "work": "\\(\\dfrac{\\ln(2T-1)}{\\ln27}=0.75\\)"
+                },
+                {
+                  "explain": "Multiply both sides by the denominator to isolate the logarithm.",
                   "work": "\\(\\ln(2T-1)=0.75\\ln27\\)"
                 },
                 {
-                  "explain": "Remove the logarithm from both sides using the log law \\(a\\ln b=\\ln b^a\\).",
+                  "explain": "Undo the natural logarithm by using the exponential function.",
                   "work": "\\(2T-1=27^{0.75}\\approx11.845\\)"
                 },
                 {
-                  "explain": "Add 1 and divide by 2.",
+                  "explain": "Add one and halve to find the number of days.",
                   "work": "\\(T\\approx\\dfrac{12.845}{2}\\approx6.4\\ \\text{days}\\)"
                 },
                 {

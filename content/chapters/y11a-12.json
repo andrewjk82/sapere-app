@@ -10852,19 +10852,23 @@
               "hint": "Use the complement: nobody has green eyes.",
               "steps": [
                 {
-                  "explain": "'At least one' is the complement of 'none'.",
+                  "explain": "The event at least one is the opposite of nobody at all.",
                   "work": "\\(P(\\text{at least one})=1-P(\\text{none})\\)"
                 },
                 {
-                  "explain": "Find the chance that one item is not faulty.",
-                  "work": "\\(0.96\\)"
+                  "explain": "Find the chance that one person does not have green eyes.",
+                  "work": "\\(1-0.04=0.96\\)"
                 },
                 {
-                  "explain": "Multiply for two independent items.",
-                  "work": "\\(P(\\text{none})=0.96^2=0.9216\\)"
+                  "explain": "The two people are independent, so multiply their probabilities.",
+                  "work": "\\(P(\\text{none})=0.96\\times0.96\\)"
                 },
                 {
-                  "explain": "Subtract from 1.",
+                  "explain": "Evaluate the product of the two decimals.",
+                  "work": "\\(P(\\text{none})=0.9216\\)"
+                },
+                {
+                  "explain": "Subtract from one to get the required probability.",
                   "work": "\\(1-0.9216=0.0784\\)"
                 },
                 {
@@ -10903,27 +10907,27 @@
               "hint": "Solve \\(1-0.96^n>0.4\\).",
               "steps": [
                 {
-                  "explain": "Use the same complement idea for \\(n\\) items.",
+                  "explain": "Extend the complement rule to any number of people.",
                   "work": "\\(P(\\text{at least one})=1-0.96^n\\)"
                 },
                 {
-                  "explain": "Set the probability to be more than 0.4.",
+                  "explain": "The question requires this probability to exceed four tenths.",
                   "work": "\\(1-0.96^n>0.4\\)"
                 },
                 {
-                  "explain": "Rearrange to isolate the power.",
+                  "explain": "Rearrange so that the power is on its own.",
                   "work": "\\(0.96^n<0.6\\)"
                 },
                 {
-                  "explain": "Take logarithms; dividing by a negative logarithm reverses the sign.",
+                  "explain": "Take logarithms and reverse the sign, since the logarithm is negative.",
                   "work": "\\(n>\\dfrac{\\ln0.6}{\\ln0.96}\\approx12.51\\)"
                 },
                 {
-                  "explain": "Choose the smallest whole number larger than this.",
+                  "explain": "The number of people is whole, so round up.",
                   "work": "\\(n=13\\)"
                 },
                 {
-                  "explain": "Check the values on each side.",
+                  "explain": "Check the numbers on each side of the boundary.",
                   "work": "\\(1-0.96^{12}\\approx0.387,\\quad1-0.96^{13}\\approx0.412\\)"
                 },
                 {

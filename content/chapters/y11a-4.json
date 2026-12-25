@@ -9975,24 +9975,28 @@
           "hint": "Real roots need \\(\\Delta\\ge0\\).",
           "steps": [
             {
-              "explain": "Identify \\(a\\), \\(b\\) and \\(c\\) in the quadratic.",
+              "explain": "Identify the three coefficients of the quadratic equation.",
               "work": "\\(a=5,\\ b=-2,\\ c=8k-15\\)"
             },
             {
-              "explain": "Real roots need the discriminant to be zero or positive.",
+              "explain": "Real roots exist when the discriminant is not negative.",
               "work": "\\(b^2-4ac\\ge0\\)"
             },
             {
-              "explain": "Substitute into the discriminant.",
-              "work": "\\(4-20(8k-15)\\ge0\\)"
+              "explain": "Substitute the three coefficients into the discriminant.",
+              "work": "\\((-2)^2-4\\times5\\times(8k-15)\\ge0\\)"
             },
             {
-              "explain": "Expand and simplify.",
+              "explain": "Simplify the products and expand the bracket.",
+              "work": "\\(4-160k+300\\ge0\\)"
+            },
+            {
+              "explain": "Collect the two constants into a single number.",
               "work": "\\(304-160k\\ge0\\)"
             },
             {
-              "explain": "Solve the inequality, reversing the sign when dividing by a negative number.",
-              "work": "\\(k\\le\\dfrac{19}{10}\\)"
+              "explain": "Make the unknown the subject and simplify the fraction.",
+              "work": "\\(k\\le\\dfrac{304}{160}=\\dfrac{19}{10}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

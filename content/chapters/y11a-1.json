@@ -29493,24 +29493,24 @@
           "hint": "Multiply every term by 3.",
           "steps": [
             {
-              "explain": "Substitute the second equation or expression so that only \\(x\\) remains.",
+              "explain": "Remove the fraction by multiplying every term of the equation by three.",
               "work": "\\(3x+(x-4)=6\\)"
             },
             {
-              "explain": "Collect like terms.",
+              "explain": "Collect the two terms that contain the unknown on the left.",
               "work": "\\(4x-4=6\\)"
             },
             {
-              "explain": "Add 4 to both sides.",
+              "explain": "Add four to both sides to isolate the unknown term.",
               "work": "\\(4x=10\\)"
             },
             {
-              "explain": "Divide by 4.",
-              "work": "\\(x=\\dfrac52\\)"
+              "explain": "Divide both sides by four and simplify the fraction.",
+              "work": "\\(x=\\dfrac{10}{4}=\\dfrac52\\)"
             },
             {
-              "explain": "Substitute \\(x\\) back to find the required value.",
-              "work": "\\(\\dfrac52+\\dfrac{\\dfrac52-4}{3}=\\dfrac52-\\dfrac12=2\\)"
+              "explain": "Check by substituting the answer into the original left hand side.",
+              "work": "\\(\\dfrac52+\\dfrac13\\left(\\dfrac52-4\\right)=\\dfrac52-\\dfrac12=2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
