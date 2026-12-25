@@ -1443,23 +1443,31 @@
           "hint": "Add the next term to the assumed sum.",
           "steps": [
             {
-              "explain": "Check n = 1.",
-              "work": "\\(1=\\dfrac12(3-1)\\)"
+              "explain": "Check the first case.",
+              "work": "\\(1=\\dfrac12(3^1-1)\\)"
             },
             {
-              "explain": "Assume it is true for n = k.",
-              "work": "\\(S_k=\\dfrac12(3^k-1)\\)"
+              "explain": "Assume the result for \\(n = k\\).",
+              "work": "\\(1+3+\\ldots+3^{k-1}=\\dfrac12(3^k-1)\\)"
             },
             {
-              "explain": "Add the next term.",
-              "work": "\\(S_{k+1}=\\dfrac12(3^k-1)+3^k\\)"
+              "explain": "State the goal for \\(n = k + 1\\).",
+              "work": "\\(1+3+\\ldots+3^k=\\dfrac12(3^{k+1}-1)\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac12(3\\times3^k-1)=\\dfrac12(3^{k+1}-1)\\)"
+              "explain": "Use the assumption and keep the new term.",
+              "work": "\\(\\text{LHS}=\\dfrac12(3^k-1)+3^k\\)"
             },
             {
-              "explain": "So by induction it is true for all positive integers n.",
+              "explain": "Collect the powers of 3.",
+              "work": "\\(\\dfrac32\\times3^k-\\dfrac12\\)"
+            },
+            {
+              "explain": "Write 3 times 3 to the k as 3 to the \\(k + 1\\).",
+              "work": "\\(\\dfrac12(3^{k+1}-1)\\)"
+            },
+            {
+              "explain": "So it is true for \\(k + 1\\), and by induction for all positive integers n.",
               "work": "\\(\\text{proved}\\)"
             }
           ],

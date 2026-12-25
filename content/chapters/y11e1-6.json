@@ -1720,20 +1720,28 @@
           "hint": "You may only multiply by something that is always positive.",
           "steps": [
             {
-              "explain": "The domain is x > 2 with x ≠ 3.",
+              "explain": "Find the natural domain first. The root needs \\(x - 2\\) to be positive, and \\(x - 3\\) cannot be zero.",
               "work": "\\(x>2,\\ x\\ne3\\)"
             },
             {
-              "explain": "Student I multiplied by x − 3, which can be negative. The sign may need reversing, so this is wrong.",
-              "work": "\\(x-3\\lessgtr0\\)"
+              "explain": "Student I multiplied by \\((x-3)\\sqrt{x-2}\\). The factor \\(x - 3\\) can be negative, which would reverse the sign.",
+              "work": "\\(x-3<0\\ \\text{for}\\ 2<x<3\\)"
             },
             {
-              "explain": "Student II multiplied by positive quantities only.",
+              "explain": "So Student I's inequality is not equivalent.",
+              "work": "\\(\\text{I is wrong}\\)"
+            },
+            {
+              "explain": "Student II multiplied by \\((x-3)^2\\sqrt{x-2}\\), which is positive.",
               "work": "\\((x-3)^2\\sqrt{x-2}>0\\)"
             },
             {
-              "explain": "Student III also multiplied by a positive quantity.",
+              "explain": "Student III multiplied by \\((x-3)^2(x-2)\\), also positive.",
               "work": "\\((x-3)^2(x-2)>0\\)"
+            },
+            {
+              "explain": "Both II and III keep the same solution set.",
+              "work": "\\(\\text{II and III}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

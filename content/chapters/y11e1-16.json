@@ -4642,20 +4642,28 @@
           "hint": "Use a double angle formula.",
           "steps": [
             {
-              "explain": "Choose the form of cos 2x that uses only sine.",
+              "explain": "Cos 2x has three forms. Choose the one with only sine so that the 1 cancels.",
               "work": "\\(\\cos2x=1-2\\sin^2x\\)"
             },
             {
-              "explain": "Subtract it from 1.",
-              "work": "\\(1-(1-2\\sin^2x)\\)"
+              "explain": "Substitute it into the expression.",
+              "work": "\\(1-\\cos2x=1-(1-2\\sin^2x)\\)"
+            },
+            {
+              "explain": "Remove the brackets, changing both signs.",
+              "work": "\\(1-1+2\\sin^2x\\)"
             },
             {
               "explain": "Simplify.",
               "work": "\\(2\\sin^2x\\)"
             },
             {
+              "explain": "Check at \\(x = \\dfrac{\\pi }{2}\\): the left side is 2 and so is the right.",
+              "work": "\\(1-\\cos\\pi=2\\)"
+            },
+            {
               "explain": "Why are the other options wrong?",
-              "work": "The others do not equal zero when x = 0, or have the wrong sign."
+              "work": "The others do not equal zero when \\(x = 0\\), or have the wrong sign."
             }
           ],
           "keyPoints": [
@@ -7388,16 +7396,32 @@
           "hint": "Do not divide by sin x.",
           "steps": [
             {
-              "explain": "Use the double angle formula and factorise.",
-              "work": "\\(\\sin x\\,(2\\cos x-\\sqrt2)=0\\)"
+              "explain": "Write sin 2x with the double angle formula.",
+              "work": "\\(2\\sin x\\cos x=\\sqrt2\\sin x\\)"
             },
             {
-              "explain": "First factor.",
+              "explain": "Do not divide by sin x, because it may be zero. Move everything to one side.",
+              "work": "\\(2\\sin x\\cos x-\\sqrt2\\sin x=0\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(\\sin x(2\\cos x-\\sqrt2)=0\\)"
+            },
+            {
+              "explain": "The first factor gives these solutions in the range.",
               "work": "\\(\\sin x=0\\Rightarrow x=0,\\ \\pi,\\ 2\\pi\\)"
             },
             {
-              "explain": "Second factor.",
-              "work": "\\(\\cos x=\\dfrac{1}{\\sqrt2}\\Rightarrow x=\\dfrac\\pi4,\\ \\dfrac{7\\pi}{4}\\)"
+              "explain": "The second factor gives a cosine value.",
+              "work": "\\(\\cos x=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Cosine is positive in the first and fourth quadrants.",
+              "work": "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "List all solutions in order.",
+              "work": "\\(x=0,\\ \\dfrac{\\pi}{4},\\ \\pi,\\ \\dfrac{7\\pi}{4},\\ 2\\pi\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11227,12 +11251,28 @@
               "hint": "Match the expansion.",
               "steps": [
                 {
-                  "explain": "Compare coefficients.",
-                  "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
+                  "explain": "Expand the required form.",
+                  "work": "\\(R\\cos(\\theta+\\alpha)=R\\cos\\theta\\cos\\alpha-R\\sin\\theta\\sin\\alpha\\)"
                 },
                 {
-                  "explain": "Find R and α.",
-                  "work": "\\(R=2,\\quad\\alpha=\\dfrac\\pi6\\)"
+                  "explain": "Match the coefficient of \\(\\cos \\theta\\).",
+                  "work": "\\(R\\cos\\alpha=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Match the coefficient of \\(\\sin \\theta\\).",
+                  "work": "\\(R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Square and add to find R.",
+                  "work": "\\(R^2=3+1=4\\Rightarrow R=2\\)"
+                },
+                {
+                  "explain": "Divide to find \\(\\alpha\\).",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{\\sqrt3}\\Rightarrow\\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(2\\cos\\left(\\theta+\\dfrac{\\pi}{6}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11270,16 +11310,24 @@
               "hint": "Solve for the shifted angle first.",
               "steps": [
                 {
-                  "explain": "Use part (i).",
-                  "work": "\\(\\cos\\left(\\theta+\\dfrac\\pi6\\right)=-\\dfrac12\\)"
+                  "explain": "Use part (i) to replace the left side.",
+                  "work": "\\(2\\cos\\left(\\theta+\\dfrac{\\pi}{6}\\right)=-1\\)"
                 },
                 {
-                  "explain": "List the shifted angles.",
-                  "work": "\\(\\theta+\\dfrac\\pi6=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+                  "explain": "Isolate the cosine.",
+                  "work": "\\(\\cos\\left(\\theta+\\dfrac{\\pi}{6}\\right)=-\\dfrac12\\)"
                 },
                 {
-                  "explain": "Subtract π/6.",
-                  "work": "\\(\\theta=\\dfrac\\pi2,\\ \\dfrac{7\\pi}{6}\\)"
+                  "explain": "Shift the range by \\(\\dfrac{\\pi }{6}\\).",
+                  "work": "\\(\\dfrac{\\pi}{6}\\le\\theta+\\dfrac{\\pi}{6}\\le\\dfrac{13\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Cosine is negative in the second and third quadrants.",
+                  "work": "\\(\\theta+\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Subtract \\(\\dfrac{\\pi }{6}\\).",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{2},\\ \\dfrac{7\\pi}{6}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11325,23 +11373,35 @@
           "type": "mc",
           "difficulty": "hard",
           "stem": "Use \\(t\\) formulae to solve \\(\\sin x-7\\cos x=5\\), for \\(0\\le x\\le2\\pi\\).",
-          "hint": "Let t = tan(x/2).",
+          "hint": "Let \\(t = \\tan (x/2)\\).",
           "steps": [
             {
-              "explain": "Substitute the t formulae.",
+              "explain": "Use \\(t = \\tan (x/2)\\) to write sine and cosine.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
               "work": "\\(\\dfrac{2t-7(1-t^2)}{1+t^2}=5\\)"
             },
             {
-              "explain": "Multiply out and collect.",
+              "explain": "Multiply both sides by \\(1 + t^2\\).",
+              "work": "\\(2t-7+7t^2=5+5t^2\\)"
+            },
+            {
+              "explain": "Collect terms and divide by 2.",
               "work": "\\(t^2+t-6=0\\)"
             },
             {
               "explain": "Factorise.",
-              "work": "\\(t=2\\ \\text{or}\\ t=-3\\)"
+              "work": "\\((t-2)(t+3)=0\\)"
             },
             {
-              "explain": "Solve for x in the range.",
-              "work": "\\(x=2\\tan^{-1}2\\approx2.21,\\quad x=2\\pi-2\\tan^{-1}3\\approx3.79\\)"
+              "explain": "For \\(t = 2\\) the half angle is in the first quadrant.",
+              "work": "\\(x=2\\tan^{-1}2\\approx2.21\\)"
+            },
+            {
+              "explain": "For \\(t = -3\\) the half angle is in the second quadrant.",
+              "work": "\\(x=2(\\pi-\\tan^{-1}3)\\approx3.79\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11351,7 +11411,7 @@
           "keyPoints": [
             {
               "text": "t",
-              "note": "t = tan(x/2)."
+              "note": "\\(t = \\tan (x/2)\\)."
             }
           ],
           "timeLimit": 60,

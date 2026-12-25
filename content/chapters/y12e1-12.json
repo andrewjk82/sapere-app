@@ -3299,19 +3299,23 @@
               "hint": "Swap x and y.",
               "steps": [
                 {
-                  "explain": "Swap x and y.",
-                  "work": "\\(x=\\sec y\\)"
+                  "explain": "Write \\(y = \\sec x\\), then swap x and y to form the inverse.",
+                  "work": "\\(x=\\sec y,\\quad0<y<\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Write in terms of cosine.",
-                  "work": "\\(\\cos y=\\dfrac{1}{x}\\)"
+                  "explain": "Write secant in terms of cosine.",
+                  "work": "\\(x=\\dfrac{1}{\\cos y}\\)"
                 },
                 {
-                  "explain": "So the inverse is",
-                  "work": "\\(y=\\cos^{-1}\\dfrac{1}{x}\\)"
+                  "explain": "Make cos y the subject.",
+                  "work": "\\(\\cos y=\\dfrac1x\\)"
                 },
                 {
-                  "explain": "The domain is the range of sec x on this interval.",
+                  "explain": "y is acute, so inverse cosine gives it.",
+                  "work": "\\(y=\\cos^{-1}\\dfrac1x\\)"
+                },
+                {
+                  "explain": "The domain of the inverse is the range of sec x on the interval.",
                   "work": "\\(x>1\\)"
                 }
               ],
@@ -3341,20 +3345,32 @@
               "hint": "Use the chain rule on inverse cosine.",
               "steps": [
                 {
-                  "explain": "Apply the chain rule.",
+                  "explain": "Differentiate inverse cosine of 1/x with the chain rule.",
+                  "work": "\\(-\\dfrac{1}{\\sqrt{1-\\frac{1}{x^2}}}\\times\\dfrac{d}{dx}\\left(\\dfrac1x\\right)\\)"
+                },
+                {
+                  "explain": "The derivative of 1/x is negative.",
                   "work": "\\(-\\dfrac{1}{\\sqrt{1-\\frac{1}{x^2}}}\\times\\left(-\\dfrac{1}{x^2}\\right)\\)"
                 },
                 {
-                  "explain": "Simplify, using x > 1.",
+                  "explain": "Simplify the root for \\(x > 1\\).",
+                  "work": "\\(\\sqrt{1-\\dfrac{1}{x^2}}=\\dfrac{\\sqrt{x^2-1}}{x}\\)"
+                },
+                {
+                  "explain": "Combine.",
                   "work": "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\)"
                 },
                 {
-                  "explain": "The gradient tends to zero and the value tends to the inverse cosine of zero.",
-                  "work": "\\(f^{-1}(x)\\to\\dfrac\\pi2\\)"
+                  "explain": "As x grows the gradient tends to zero.",
+                  "work": "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\to0\\)"
+                },
+                {
+                  "explain": "The value tends to inverse cosine of zero, so there is a horizontal asymptote.",
+                  "work": "\\(y\\to\\dfrac{\\pi}{2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "The gradient is positive and the limit is π/2."
+                  "work": "The gradient is positive and the limit is \\(\\dfrac{\\pi }{2}\\)."
                 }
               ],
               "keyPoints": [
@@ -6888,18 +6904,22 @@
           "steps": [
             {
               "explain": "Differentiate the substitution.",
-              "work": "\\(du=-\\sin x\\,dx\\)"
+              "work": "\\(u=\\cos x\\Rightarrow du=-\\sin x\\,dx\\)"
             },
             {
-              "explain": "Change the limits.",
-              "work": "\\(x=0\\to u=1,\\quad x=\\dfrac\\pi3\\to u=\\dfrac12\\)"
+              "explain": "Change the lower limit.",
+              "work": "\\(x=0\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\dfrac{\\pi}{3}\\Rightarrow u=\\dfrac12\\)"
+            },
+            {
+              "explain": "Substitute everything.",
               "work": "\\(-\\int_1^{\\frac12}u^5\\,du\\)"
             },
             {
-              "explain": "Swap the limits to remove the minus sign.",
+              "explain": "Swapping the limits removes the minus sign.",
               "work": "\\(\\int_{\\frac12}^1u^5\\,du\\)"
             },
             {
@@ -6935,23 +6955,31 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Find the exact value of \\(\\displaystyle\\int_0^2\\dfrac{1}{4+x^2}\\,dx\\).",
-          "hint": "Standard inverse tangent integral with a = 2.",
+          "hint": "Standard inverse tangent integral with \\(a = 2\\).",
           "steps": [
             {
-              "explain": "Use the standard form.",
+              "explain": "This is the inverse tangent standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac xa+C\\)"
+            },
+            {
+              "explain": "Here \\(a^2 = 4\\).",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Write the definite integral.",
               "work": "\\(\\left[\\dfrac12\\tan^{-1}\\dfrac x2\\right]_0^2\\)"
             },
             {
               "explain": "Substitute the limits.",
-              "work": "\\(\\dfrac12\\left(\\tan^{-1}1-0\\right)\\)"
+              "work": "\\(\\dfrac12\\tan^{-1}1-\\dfrac12\\tan^{-1}0\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\dfrac\\pi8\\)"
+              "explain": "Use the exact value.",
+              "work": "\\(\\dfrac12\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{8}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "π/4 forgets the factor one half."
+              "work": "\\(\\dfrac{\\pi }{4}\\) forgets the factor one half."
             }
           ],
           "keyPoints": [
@@ -6985,19 +7013,27 @@
           "hint": "Write x in terms of u.",
           "steps": [
             {
-              "explain": "Change variable.",
+              "explain": "Rearrange the substitution and differentiate it.",
               "work": "\\(x=\\dfrac{u+1}{2},\\quad dx=\\dfrac{du}{2}\\)"
             },
             {
-              "explain": "Substitute and simplify.",
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int4\\left(\\dfrac{u+1}{2}\\right)\\sqrt u\\,\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "The numbers cancel.",
               "work": "\\(\\int(u+1)\\sqrt u\\,du\\)"
             },
             {
-              "explain": "Expand the brackets.",
+              "explain": "Expand the brackets as powers of u.",
               "work": "\\(\\int\\left(u^{\\frac32}+u^{\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate and return to x.",
+              "explain": "Integrate each power.",
+              "work": "\\(\\dfrac25u^{\\frac52}+\\dfrac23u^{\\frac32}+C\\)"
+            },
+            {
+              "explain": "Return to x.",
               "work": "\\(\\dfrac25(2x-1)^{\\frac52}+\\dfrac23(2x-1)^{\\frac32}+C\\)"
             },
             {
@@ -7008,7 +7044,7 @@
           "keyPoints": [
             {
               "text": "substitution",
-              "note": "u = 2x − 1."
+              "note": "\\(u = 2x - 1\\)."
             }
           ],
           "timeLimit": 60,
@@ -7997,20 +8033,28 @@
           "hint": "Write tan as sine over cosine.",
           "steps": [
             {
-              "explain": "Rewrite the function.",
+              "explain": "Write tan x as a fraction.",
               "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)"
             },
             {
-              "explain": "The top is minus the derivative of the bottom.",
+              "explain": "The derivative of the bottom is the top with a minus sign.",
+              "work": "\\(\\dfrac{d}{dx}\\cos x=-\\sin x\\)"
+            },
+            {
+              "explain": "So the integral is a logarithm.",
               "work": "\\(\\int\\tan x\\,dx=-\\ln|\\cos x|+c\\)"
             },
             {
-              "explain": "Write the constant as a logarithm.",
-              "work": "\\(c=-\\ln|A|\\Rightarrow-\\ln|A\\cos x|\\)"
+              "explain": "Write the constant as a logarithm so it can be combined.",
+              "work": "\\(c=-\\ln|A|\\)"
+            },
+            {
+              "explain": "Use the logarithm law.",
+              "work": "\\(-\\ln|A\\cos x|\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "sec² x is the derivative of tan x."
+              "work": "\\(\\sec ^2 x\\) is the derivative of tan x."
             }
           ],
           "keyPoints": [
@@ -11028,16 +11072,24 @@
           "hint": "Use the double angle formula backwards.",
           "steps": [
             {
-              "explain": "Reduce the power.",
+              "explain": "Use the double angle formula with angle 2x.",
               "work": "\\(\\cos^22x=\\dfrac12(1+\\cos4x)\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[\\dfrac x2+\\dfrac{\\sin4x}{8}\\right]_0^{\\frac\\pi6}\\)"
+              "explain": "Put this into the integral.",
+              "work": "\\(\\dfrac12\\int_0^{\\frac{\\pi}{6}}(1+\\cos4x)\\,dx\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Integrate. The 4 divides the sine.",
+              "work": "\\(\\left[\\dfrac x2+\\dfrac{\\sin4x}{8}\\right]_0^{\\frac{\\pi}{6}}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit. The lower gives zero.",
               "work": "\\(\\dfrac{\\pi}{12}+\\dfrac18\\sin\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Use the exact value.",
+              "work": "\\(\\sin\\dfrac{2\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
               "explain": "Simplify.",

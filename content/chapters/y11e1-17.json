@@ -1506,19 +1506,27 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "What is the coefficient of the \\(x^3\\) term in the expansion of \\((2-3x)^8\\)?",
-          "hint": "Keep the powers of both 2 and −3.",
+          "hint": "Keep the powers of both 2 and \\(-3\\).",
           "steps": [
             {
-              "explain": "Write the term containing x³.",
-              "work": "\\(\\binom83(2)^5(-3x)^3\\)"
+              "explain": "State the general term of the expansion.",
+              "work": "\\(T_{k+1}=\\binom{8}{k}2^{8-k}(-3x)^k\\)"
             },
             {
-              "explain": "Evaluate each factor.",
-              "work": "\\(56\\times32\\times(-27)\\)"
+              "explain": "The \\(x^3\\) term needs \\(k = 3\\).",
+              "work": "\\(\\binom{8}{3}2^5(-3x)^3\\)"
+            },
+            {
+              "explain": "Work out the binomial coefficient.",
+              "work": "\\(\\binom{8}{3}=56\\)"
+            },
+            {
+              "explain": "Work out the two powers. The odd power keeps the minus sign.",
+              "work": "\\(2^5=32,\\quad(-3)^3=-27\\)"
             },
             {
               "explain": "Multiply.",
-              "work": "\\(-48384\\)"
+              "work": "\\(56\\times32\\times(-27)=-48384\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8634,16 +8642,24 @@
           "hint": "Split into the two possible mixes.",
           "steps": [
             {
-              "explain": "Either two men and one woman, or one man and two women.",
-              "work": "\\(\\binom52\\binom51+\\binom51\\binom52\\)"
+              "explain": "At least one of each sex means either 2 men and 1 woman, or 1 man and 2 women.",
+              "work": "\\(\\text{2M1W or 1M2W}\\)"
             },
             {
-              "explain": "Evaluate each case.",
-              "work": "\\(10\\times5+5\\times10\\)"
+              "explain": "Count 2 men from 5 and 1 woman from 5.",
+              "work": "\\(\\binom52\\binom51=10\\times5=50\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(100\\)"
+              "explain": "Count 1 man and 2 women.",
+              "work": "\\(\\binom51\\binom52=5\\times10=50\\)"
+            },
+            {
+              "explain": "The cases cannot happen together, so add.",
+              "work": "\\(50+50=100\\)"
+            },
+            {
+              "explain": "Check: all committees minus the single sex ones.",
+              "work": "\\(\\binom{10}{3}-2\\binom53=120-20=100\\)"
             },
             {
               "explain": "Why are the other options wrong?",
