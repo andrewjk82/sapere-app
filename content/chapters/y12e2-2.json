@@ -4703,6 +4703,113 @@
             "\\(\\exists n\\in Z\\), \\(n\\ne9m+2\\) and \\(n\\) can be written as a sum of two square integers"
           ],
           "answer": 1
+        },
+        {
+          "id": "pymble2024-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the statement “If Sally studies, she will pass the test.”",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write down the converse of the statement.",
+              "hint": "The converse swaps the two parts.",
+              "steps": [
+                {
+                  "explain": "Name the parts.",
+                  "work": "\\(P:\\ \\text{Sally studies},\\quad Q:\\ \\text{she passes}\\)"
+                },
+                {
+                  "explain": "The converse of \\(P\\Rightarrow Q\\) is",
+                  "work": "\\(Q\\Rightarrow P\\)"
+                },
+                {
+                  "explain": "In words.",
+                  "work": "\\(\\text{If Sally passes the test, then she studied.}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the inverse, C the contrapositive and D the negation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "converse",
+                  "note": "Swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "If Sally passes the test, then she studied.",
+                "If Sally does not study, then she will not pass the test.",
+                "If Sally does not pass the test, then she did not study.",
+                "Sally studies and does not pass the test."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2024-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write down the contrapositive of the statement.",
+              "hint": "Swap and negate.",
+              "steps": [
+                {
+                  "explain": "The contrapositive of \\(P\\Rightarrow Q\\) is",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                },
+                {
+                  "explain": "In words.",
+                  "work": "\\(\\text{If Sally does not pass the test, then she did not study.}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the converse, C the inverse and D the negation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Swap and negate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "If Sally does not pass the test, then she did not study.",
+                "If Sally passes the test, then she studied.",
+                "If Sally does not study, then she will not pass the test.",
+                "Sally studies and does not pass the test."
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -23266,6 +23373,64 @@
             "number": "16d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(3n^2-3n\\le2^n-1\\) for \\(n\\ge7\\).",
+          "hint": "Write \\(2^{k+1}-1\\) in terms of \\(2^k-1\\).",
+          "steps": [
+            {
+              "explain": "Base case \\(n=7\\).",
+              "work": "\\(3(49)-21=126\\)\n\\(2^7-1=127\\)\n\\(126\\le127\\)"
+            },
+            {
+              "explain": "Assume true for \\(n=k\\ge7\\).",
+              "work": "\\(3k^2-3k\\le2^k-1\\)"
+            },
+            {
+              "explain": "We must show the result for \\(k+1\\).",
+              "work": "\\(3(k+1)^2-3(k+1)\\le2^{k+1}-1\\)"
+            },
+            {
+              "explain": "Simplify the left side.",
+              "work": "\\(3k^2+3k\\)"
+            },
+            {
+              "explain": "Rewrite the right side and use the assumption.",
+              "work": "\\(2^{k+1}-1=2(2^k-1)+1\\ge6k^2-6k+1\\)"
+            },
+            {
+              "explain": "Compare with the left side.",
+              "work": "\\(6k^2-6k+1-(3k^2+3k)=3k^2-9k+1\\)"
+            },
+            {
+              "explain": "This is positive for \\(k\\ge7\\).",
+              "work": "\\(3k(k-3)+1>0\\)"
+            },
+            {
+              "explain": "So the statement holds for \\(k+1\\), and by induction for all \\(n\\ge7\\).",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Double the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=7\\): \\(126\\le127\\). Assume for \\(k\\). \\(2^{k+1}-1=2(2^k-1)+1\\ge6k^2-6k+1\\), and \\(6k^2-6k+1-(3k^2+3k)=3k^2-9k+1>0\\) for \\(k\\ge7\\). Hence true for all \\(n\\ge7\\).",
+          "manual": true
         }
       ]
     },
@@ -25897,6 +26062,121 @@
           "meta": {
             "source": "North Sydney Girls High School 2022 Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2024-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the function \\(y=\\dfrac{1}{x\\sqrt x}\\).",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q16bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "By considering the graph of \\(y=\\dfrac{1}{x\\sqrt x}\\), or otherwise, show that for all positive integers \\(k\\ge1\\), \\(\\dfrac{1}{(k+1)\\sqrt{k+1}}<\\dfrac{2}{\\sqrt k}-\\dfrac{2}{\\sqrt{k+1}}\\).",
+              "hint": "Compare a rectangle with the area under a decreasing curve.",
+              "steps": [
+                {
+                  "explain": "The function is decreasing for \\(x>0\\).",
+                  "work": "\\(y=x^{-\\frac32}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 240\" width=\"100%\" height=\"auto\" style=\"max-width:375px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"165,210 165,177.2834847459212 225,177.2834847459212 225,210\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"338.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,210.0 337.0,213.2 337.0,206.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"225.0\" x2=\"45.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,15.0 48.2,23.0 41.8,23.0\" fill=\"#1e293b\"/><text x=\"358.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"45.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"100.2,17.4 104.2,36.5 108.2,52.7 112.2,66.6 116.2,78.5 120.2,88.8 124.2,97.9 128.2,105.9 132.2,113.0 136.2,119.3 140.2,124.9 144.2,130.0 148.2,134.6 152.2,138.8 156.2,142.6 160.2,146.1 164.2,149.3 168.2,152.2 172.2,154.9 176.2,157.4 180.2,159.7 184.2,161.9 188.2,163.9 192.2,165.8 196.2,167.5 200.2,169.1 204.2,170.7 208.2,172.1 212.2,173.5 216.2,174.7 220.2,175.9 224.2,177.1 228.2,178.1 232.2,179.2 236.2,180.1 240.2,181.0 244.2,181.9 248.2,182.7 252.2,183.5 256.2,184.3 260.2,185.0 264.2,185.7 268.2,186.3 272.2,186.9 276.2,187.5 280.2,188.1 284.2,188.6 288.2,189.2 292.2,189.7 296.2,190.2 300.2,190.6 304.2,191.1 308.2,191.5 312.2,191.9 316.2,192.3 320.2,192.7 324.2,193.1 328.2,193.4 332.2,193.8 336.2,194.1 340.2,194.4 344.2,194.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"225.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k + 1</text><text x=\"150.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/(x√x)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The rectangle of width 1 and height equal to the right-hand value lies under the curve.",
+                  "work": "\\(\\dfrac{1}{(k+1)\\sqrt{k+1}}<\\int_k^{k+1}x^{-\\frac32}\\,dx\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 240\" width=\"100%\" height=\"auto\" style=\"max-width:375px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"165,210 165,177.2834847459212 225,177.2834847459212 225,210\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"338.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,210.0 337.0,213.2 337.0,206.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"225.0\" x2=\"45.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,15.0 48.2,23.0 41.8,23.0\" fill=\"#1e293b\"/><text x=\"358.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"45.0\" y=\"9.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"100.2,17.4 104.2,36.5 108.2,52.7 112.2,66.6 116.2,78.5 120.2,88.8 124.2,97.9 128.2,105.9 132.2,113.0 136.2,119.3 140.2,124.9 144.2,130.0 148.2,134.6 152.2,138.8 156.2,142.6 160.2,146.1 164.2,149.3 168.2,152.2 172.2,154.9 176.2,157.4 180.2,159.7 184.2,161.9 188.2,163.9 192.2,165.8 196.2,167.5 200.2,169.1 204.2,170.7 208.2,172.1 212.2,173.5 216.2,174.7 220.2,175.9 224.2,177.1 228.2,178.1 232.2,179.2 236.2,180.1 240.2,181.0 244.2,181.9 248.2,182.7 252.2,183.5 256.2,184.3 260.2,185.0 264.2,185.7 268.2,186.3 272.2,186.9 276.2,187.5 280.2,188.1 284.2,188.6 288.2,189.2 292.2,189.7 296.2,190.2 300.2,190.6 304.2,191.1 308.2,191.5 312.2,191.9 316.2,192.3 320.2,192.7 324.2,193.1 328.2,193.4 332.2,193.8 336.2,194.1 340.2,194.4 344.2,194.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"225.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k + 1</text><text x=\"150.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/(x√x)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[-2x^{-\\frac12}\\right]_k^{k+1}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\dfrac{2}{\\sqrt k}-\\dfrac{2}{\\sqrt{k+1}}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Rectangle under curve."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "The curve decreases, so the rectangle of height \\(f(k+1)\\) on \\([k,k+1]\\) is below the curve: \\(\\dfrac{1}{(k+1)\\sqrt{k+1}}<\\int_k^{k+1}x^{-\\frac32}dx=\\dfrac{2}{\\sqrt k}-\\dfrac{2}{\\sqrt{k+1}}\\).",
+              "manual": true
+            },
+            {
+              "id": "pymble2024-ext2-q16bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence, use Mathematical Induction to show that for all positive integers \\(n\\ge2\\), \\(\\dfrac{1}{1\\sqrt1}+\\dfrac{1}{2\\sqrt2}+\\dfrac{1}{3\\sqrt3}+\\ldots+\\dfrac{1}{n\\sqrt n}<3-\\dfrac{2}{\\sqrt n}\\).",
+              "hint": "Add the next term to the assumption and use part (i).",
+              "steps": [
+                {
+                  "explain": "Base case \\(n=2\\).",
+                  "work": "\\(1+\\dfrac{1}{2\\sqrt2}\\approx1.354\\)\n\\(3-\\dfrac{2}{\\sqrt2}\\approx1.586\\)"
+                },
+                {
+                  "explain": "Assume true for \\(n=k\\).",
+                  "work": "\\(S_k<3-\\dfrac{2}{\\sqrt k}\\)"
+                },
+                {
+                  "explain": "Add the next term.",
+                  "work": "\\(S_{k+1}<3-\\dfrac{2}{\\sqrt k}+\\dfrac{1}{(k+1)\\sqrt{k+1}}\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(S_{k+1}<3-\\dfrac{2}{\\sqrt k}+\\dfrac{2}{\\sqrt k}-\\dfrac{2}{\\sqrt{k+1}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(S_{k+1}<3-\\dfrac{2}{\\sqrt{k+1}}\\)"
+                },
+                {
+                  "explain": "So the result is true for all \\(n\\ge2\\) by induction.",
+                  "work": "\\(\\text{proved}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Induction",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(n=2\\): \\(1.354<1.586\\). Assume for \\(k\\); then \\(S_{k+1}<3-\\dfrac{2}{\\sqrt k}+\\dfrac{1}{(k+1)\\sqrt{k+1}}<3-\\dfrac{2}{\\sqrt{k+1}}\\) by part (i).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "number": "16b",
             "origin": "teacher"

@@ -17550,6 +17550,136 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the complex, non-real cube roots of unity \\(w\\) and \\(w^2\\). What is the value of \\(\\left(1-w+w^2\\right)\\left(1+w-w^2\\right)\\)?",
+          "hint": "Use \\(1+w+w^2=0\\) to simplify each bracket.",
+          "steps": [
+            {
+              "explain": "The three cube roots of unity add to zero.",
+              "work": "\\(1+w+w^2=0\\)"
+            },
+            {
+              "explain": "Simplify the first bracket using \\(1+w^2=-w\\).",
+              "work": "\\(1-w+w^2=-2w\\)"
+            },
+            {
+              "explain": "Simplify the second using \\(1+w=-w^2\\).",
+              "work": "\\(1+w-w^2=-2w^2\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\((-2w)(-2w^2)=4w^3\\)"
+            },
+            {
+              "explain": "Use \\(w^3=1\\).",
+              "work": "\\(4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values come from mistakes in substituting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cube roots of unity",
+              "note": "1 + w + w² = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(4\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "pymble2024-ext2-q15a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The cube roots of unity are represented on the Argand diagram below by the points \\(A\\), \\(B\\) and \\(C\\). The points \\(L\\), \\(M\\) and \\(N\\) are the midpoints of the line segments \\(AB\\), \\(BC\\) and \\(CA\\) respectively. Determine a degree 6 polynomial equation with integer coefficient whose roots are the complex numbers represented by the points \\(A\\), \\(B\\), \\(C\\), \\(L\\), \\(M\\) and \\(N\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 285\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"140.0\" x2=\"353.6\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"360.0,140.0 352.0,143.2 352.0,136.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 153.2,26.0 146.8,26.0\" fill=\"#1e293b\"/><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"139.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"289.6,140.0 79.6,59.7 79.6,220.3 289.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"289.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"294.6\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"79.6\" cy=\"59.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.6\" y=\"56.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"67.6\" y=\"229.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"184.6\" cy=\"99.8\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"192.6\" y=\"92.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><circle cx=\"79.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"66.6\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"184.6\" cy=\"180.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"187.6\" y=\"198.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"345.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"345.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "Find what the midpoints are the cube roots of.",
+          "steps": [
+            {
+              "explain": "The points \\(A\\), \\(B\\), \\(C\\) are the roots of this equation.",
+              "work": "\\(z^3-1=0:\\ 1,\\ \\omega,\\ \\omega^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 285\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"140.0\" x2=\"353.6\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"360.0,140.0 352.0,143.2 352.0,136.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 153.2,26.0 146.8,26.0\" fill=\"#1e293b\"/><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"139.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"289.6,140.0 79.6,59.7 79.6,220.3 289.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"289.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"294.6\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"79.6\" cy=\"59.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.6\" y=\"56.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"67.6\" y=\"229.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"184.6\" cy=\"99.8\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"192.6\" y=\"92.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><circle cx=\"79.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"66.6\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"184.6\" cy=\"180.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"187.6\" y=\"198.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"289.6\" cy=\"140.0\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"59.7\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"220.3\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"184.6\" cy=\"99.8\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"79.6\" cy=\"140.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"184.6\" cy=\"180.2\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"315.6\" y=\"128.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"81.6\" y=\"41.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"81.6\" y=\"246.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><text x=\"55.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½</text><text x=\"204.6\" y=\"79.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω²/2</text><text x=\"210.6\" y=\"204.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω/2</text><text x=\"345.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"345.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "The midpoint of \\(BC\\) uses \\(\\omega+\\omega^2=-1\\).",
+              "work": "\\(M=\\dfrac{\\omega+\\omega^2}{2}=-\\dfrac12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 285\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"140.0\" x2=\"353.6\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"360.0,140.0 352.0,143.2 352.0,136.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 153.2,26.0 146.8,26.0\" fill=\"#1e293b\"/><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"139.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"289.6,140.0 79.6,59.7 79.6,220.3 289.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"289.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"294.6\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"79.6\" cy=\"59.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.6\" y=\"56.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"67.6\" y=\"229.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"184.6\" cy=\"99.8\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"192.6\" y=\"92.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><circle cx=\"79.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"66.6\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"184.6\" cy=\"180.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"187.6\" y=\"198.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"289.6\" cy=\"140.0\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"59.7\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"220.3\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"184.6\" cy=\"99.8\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"79.6\" cy=\"140.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"184.6\" cy=\"180.2\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"315.6\" y=\"128.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"81.6\" y=\"41.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"81.6\" y=\"246.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><text x=\"55.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½</text><text x=\"204.6\" y=\"79.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω²/2</text><text x=\"210.6\" y=\"204.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω/2</text><text x=\"345.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"345.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Similarly for the other two.",
+              "work": "\\(L=\\dfrac{1+\\omega}{2}=-\\dfrac{\\omega^2}{2},\\quad N=-\\dfrac{\\omega}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 285\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"140.0\" x2=\"353.6\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"360.0,140.0 352.0,143.2 352.0,136.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 153.2,26.0 146.8,26.0\" fill=\"#1e293b\"/><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"150.0\" y=\"10.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"139.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"289.6,140.0 79.6,59.7 79.6,220.3 289.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"289.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"294.6\" y=\"157.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"79.6\" cy=\"59.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.6\" y=\"56.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"67.6\" y=\"229.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"184.6\" cy=\"99.8\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"192.6\" y=\"92.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><circle cx=\"79.6\" cy=\"140.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"66.6\" y=\"133.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"184.6\" cy=\"180.2\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"187.6\" y=\"198.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"289.6\" cy=\"140.0\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"59.7\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"79.6\" cy=\"220.3\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"184.6\" cy=\"99.8\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"79.6\" cy=\"140.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"184.6\" cy=\"180.2\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"315.6\" y=\"128.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"81.6\" y=\"41.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"81.6\" y=\"246.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><text x=\"55.6\" y=\"156.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½</text><text x=\"204.6\" y=\"79.8\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω²/2</text><text x=\"210.6\" y=\"204.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−ω/2</text><text x=\"345.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"345.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Cube any of the midpoints.",
+              "work": "\\(z^3=-\\dfrac18\\)"
+            },
+            {
+              "explain": "So they are the roots of",
+              "work": "\\(8z^3+1=0\\)"
+            },
+            {
+              "explain": "Multiply the two cubics.",
+              "work": "\\((z^3-1)(8z^3+1)=0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(8z^6-7z^3-1=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use \\(+\\dfrac18\\) or \\(8\\) for the midpoints."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "degree 6",
+              "note": "Two cubics multiplied."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(8z^6-7z^3-1=0\\)",
+            "\\(8z^6-9z^3+1=0\\)",
+            "\\(z^6-9z^3+8=0\\)",
+            "\\(8z^6+7z^3-1=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },

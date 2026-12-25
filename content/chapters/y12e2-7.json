@@ -498,6 +498,66 @@
             "\\(F\\cos\\theta-N\\cos\\theta=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2024-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A 10 kg box on a plane inclined at an angle of \\(30^\\circ\\) to the horizontal is undergoing uniform acceleration of \\(1.5\\ \\mathrm{m\\,s^{-2}}\\) down the plane. Take the acceleration \\(g\\) due to gravity to be \\(9.8\\ \\mathrm{m\\,s^{-2}}\\). What is the magnitude of the frictional force resisting the motion of the box?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"190.0\" x2=\"290.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"269.2\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"152.3,142.5 212.9,107.5 191.9,71.1 131.3,106.1 152.3,142.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"139.2\" y1=\"125.8\" x2=\"109.0\" y2=\"143.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"102.8,146.8 108.8,139.2 112.4,145.4\" fill=\"#1e293b\"/><polyline points=\"132.0,190.0 131.9,187.3 131.8,184.6 131.5,181.9 131.1,179.2 130.5,176.6 129.9,174.0 129.1,171.4 128.3,168.8 127.3,166.3 126.2,163.8 125.0,161.4 123.7,159.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text></svg>"
+          },
+          "hint": "Apply Newton's second law along the plane.",
+          "steps": [
+            {
+              "explain": "Down the plane there is a component of the weight; friction acts up the plane.",
+              "work": "\\(10g\\sin30^\\circ\\ \\text{down},\\quad F\\ \\text{up}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"190.0\" x2=\"290.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"269.2\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"152.3,142.5 212.9,107.5 191.9,71.1 131.3,106.1 152.3,142.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"139.2\" y1=\"125.8\" x2=\"109.0\" y2=\"143.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"102.8,146.8 108.8,139.2 112.4,145.4\" fill=\"#1e293b\"/><polyline points=\"132.0,190.0 131.9,187.3 131.8,184.6 131.5,181.9 131.1,179.2 130.5,176.6 129.9,174.0 129.1,171.4 128.3,168.8 127.3,166.3 126.2,163.8 125.0,161.4 123.7,159.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"172.1\" y1=\"106.8\" x2=\"172.1\" y2=\"169.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172.1,176.8 168.5,167.8 175.7,167.8\" fill=\"#059669\"/><text x=\"192.1\" y=\"174.8\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10g</text><line x1=\"202.4\" y1=\"89.3\" x2=\"239.5\" y2=\"67.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"245.7,64.3 239.7,71.9 236.1,65.7\" fill=\"#dc2626\"/><text x=\"262.3\" y=\"58.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"172.1\" y1=\"106.8\" x2=\"138.7\" y2=\"49.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"135.1,42.7 142.7,48.7 136.5,52.3\" fill=\"#2563eb\"/><text x=\"123.1\" y=\"42.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton's second law down the plane.",
+              "work": "\\(10g\\sin30^\\circ-F=10\\times1.5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 245\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"190.0\" x2=\"290.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"269.2\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"152.3,142.5 212.9,107.5 191.9,71.1 131.3,106.1 152.3,142.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"139.2\" y1=\"125.8\" x2=\"109.0\" y2=\"143.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"102.8,146.8 108.8,139.2 112.4,145.4\" fill=\"#1e293b\"/><polyline points=\"132.0,190.0 131.9,187.3 131.8,184.6 131.5,181.9 131.1,179.2 130.5,176.6 129.9,174.0 129.1,171.4 128.3,168.8 127.3,166.3 126.2,163.8 125.0,161.4 123.7,159.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"172.1\" y1=\"106.8\" x2=\"172.1\" y2=\"169.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172.1,176.8 168.5,167.8 175.7,167.8\" fill=\"#059669\"/><text x=\"192.1\" y=\"174.8\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10g</text><line x1=\"202.4\" y1=\"89.3\" x2=\"239.5\" y2=\"67.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"245.7,64.3 239.7,71.9 236.1,65.7\" fill=\"#dc2626\"/><text x=\"262.3\" y=\"58.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"172.1\" y1=\"106.8\" x2=\"138.7\" y2=\"49.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"135.1,42.7 142.7,48.7 136.5,52.3\" fill=\"#2563eb\"/><text x=\"123.1\" y=\"42.7\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the weight component.",
+              "work": "\\(10\\times9.8\\times\\dfrac12=49\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(F=49-15=34\\ \\text{N}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "64 N adds the two numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "frictional force",
+              "note": "mg sin θ − F = ma."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "34 N",
+            "64 N",
+            "70 N",
+            "100 N"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -1711,6 +1771,74 @@
           },
           "answer": "Along the plane \\(T=m_1g\\sin\\theta\\); perpendicular to the plane \\(N=m_1g\\cos\\theta\\). Squaring, dividing by \\(m_1^2\\) and adding gives \\(g^2(\\sin^2\\theta+\\cos^2\\theta)=g^2\\).",
           "manual": true
+        },
+        {
+          "id": "pymble2024-ext2-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Two masses, \\(M_1\\) kilograms and \\(M_2\\) kilograms, are attached by a light inextensible string. The string is placed over a smooth pulley, and the mass \\(M_1\\) rests on a smooth frictionless plane inclined at 30 degrees to the horizontal as shown. The mass \\(M_2\\) is suspended vertically by the string. The mass \\(M_1\\) accelerates down the inclined plane at \\(2\\ \\mathrm{m\\,s^{-2}}\\), and \\(g=10\\ \\mathrm{m\\,s^{-2}}\\). Given \\(M_1=kM_2\\), find the value of \\(k\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 225\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"205.0\" x2=\"170.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"205.0\" x2=\"268.2\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"142.6,140.0 194.5,110.0 175.5,77.1 123.6,107.1 142.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"159.1\" y=\"113.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><circle cx=\"304.1281292110204\" cy=\"39.803847577293396\" r=\"13\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"304.1\" cy=\"39.8\" r=\"2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"93.5\" x2=\"297.6\" y2=\"28.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"317.1\" y1=\"39.8\" x2=\"317.1\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"299.1,128.0 335.1,128.0 335.1,160.0 299.1,160.0 299.1,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"317.1\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₂</text><polyline points=\"64.0,205.0 64.0,203.5 63.9,202.0 63.7,200.6 63.5,199.1 63.2,197.6 62.8,196.2 62.4,194.8 61.9,193.4 61.4,192.0 60.8,190.6 60.2,189.3 59.4,188.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"395.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"395.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "Write Newton's second law for each mass.",
+          "steps": [
+            {
+              "explain": "For \\(M_1\\), down the slope is positive.",
+              "work": "\\(M_1g\\sin30^\\circ-T=2M_1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 225\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"205.0\" x2=\"170.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"205.0\" x2=\"268.2\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"142.6,140.0 194.5,110.0 175.5,77.1 123.6,107.1 142.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"159.1\" y=\"113.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><circle cx=\"304.1281292110204\" cy=\"39.803847577293396\" r=\"13\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"304.1\" cy=\"39.8\" r=\"2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"93.5\" x2=\"297.6\" y2=\"28.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"317.1\" y1=\"39.8\" x2=\"317.1\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"299.1,128.0 335.1,128.0 335.1,160.0 299.1,160.0 299.1,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"317.1\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₂</text><polyline points=\"64.0,205.0 64.0,203.5 63.9,202.0 63.7,200.6 63.5,199.1 63.2,197.6 62.8,196.2 62.4,194.8 61.9,193.4 61.4,192.0 60.8,190.6 60.2,189.3 59.4,188.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"185.0\" y1=\"93.5\" x2=\"217.8\" y2=\"74.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"224.0,71.0 218.0,78.7 214.4,72.4\" fill=\"#dc2626\"/><text x=\"201.8\" y=\"66.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"317.1\" y1=\"128.0\" x2=\"317.1\" y2=\"102.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"317.1,95.0 320.7,104.0 313.5,104.0\" fill=\"#dc2626\"/><text x=\"330.1\" y=\"104.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"317.1\" y1=\"160.0\" x2=\"317.1\" y2=\"204.8\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"317.1,212.0 313.5,203.0 320.7,203.0\" fill=\"#059669\"/><text x=\"344.1\" y=\"206.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₂g</text><line x1=\"168.6\" y1=\"125.0\" x2=\"168.6\" y2=\"172.8\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"168.6,180.0 165.0,171.0 172.2,171.0\" fill=\"#059669\"/><text x=\"194.6\" y=\"180.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁g</text><text x=\"395.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"395.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(g=10\\).",
+              "work": "\\(T=5M_1-2M_1=3M_1\\)"
+            },
+            {
+              "explain": "For \\(M_2\\), it moves up with the same acceleration.",
+              "work": "\\(T-M_2g=2M_2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 225\" width=\"100%\" height=\"auto\" style=\"max-width:430px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"205.0\" x2=\"170.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"205.0\" x2=\"268.2\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"142.6,140.0 194.5,110.0 175.5,77.1 123.6,107.1 142.6,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"159.1\" y=\"113.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><circle cx=\"304.1281292110204\" cy=\"39.803847577293396\" r=\"13\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"304.1\" cy=\"39.8\" r=\"2\" fill=\"#1e293b\"/><line x1=\"185.0\" y1=\"93.5\" x2=\"297.6\" y2=\"28.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"317.1\" y1=\"39.8\" x2=\"317.1\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"299.1,128.0 335.1,128.0 335.1,160.0 299.1,160.0 299.1,128.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"317.1\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₂</text><polyline points=\"64.0,205.0 64.0,203.5 63.9,202.0 63.7,200.6 63.5,199.1 63.2,197.6 62.8,196.2 62.4,194.8 61.9,193.4 61.4,192.0 60.8,190.6 60.2,189.3 59.4,188.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"198.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"185.0\" y1=\"93.5\" x2=\"217.8\" y2=\"74.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"224.0,71.0 218.0,78.7 214.4,72.4\" fill=\"#dc2626\"/><text x=\"201.8\" y=\"66.6\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"317.1\" y1=\"128.0\" x2=\"317.1\" y2=\"102.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"317.1,95.0 320.7,104.0 313.5,104.0\" fill=\"#dc2626\"/><text x=\"330.1\" y=\"104.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"317.1\" y1=\"160.0\" x2=\"317.1\" y2=\"204.8\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"317.1,212.0 313.5,203.0 320.7,203.0\" fill=\"#059669\"/><text x=\"344.1\" y=\"206.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₂g</text><line x1=\"168.6\" y1=\"125.0\" x2=\"168.6\" y2=\"172.8\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"168.6,180.0 165.0,171.0 172.2,171.0\" fill=\"#059669\"/><text x=\"194.6\" y=\"180.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁g</text><text x=\"395.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"395.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "So",
+              "work": "\\(T=12M_2\\)"
+            },
+            {
+              "explain": "Equate the tensions.",
+              "work": "\\(3M_1=12M_2\\)"
+            },
+            {
+              "explain": "Therefore",
+              "work": "\\(M_1=4M_2,\\quad k=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac14\\) inverts the ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of \\(k\\)",
+              "note": "One equation per mass."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(\\dfrac14\\)",
+            "\\(\\dfrac{12}{5}\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4837,6 +4965,65 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle has initial velocity \\(2\\underset{\\sim}{i}\\ \\mathrm{m\\,s^{-1}}\\). At time \\(t\\) seconds it has acceleration \\((2t-3)\\underset{\\sim}{i}+\\dfrac{\\pi}{2}\\cos\\left(\\dfrac{\\pi}{2}t\\right)\\underset{\\sim}{j}\\ \\mathrm{m\\,s^{-2}}\\). When is the particle at rest?",
+          "hint": "Integrate to get velocity, then both components must be zero together.",
+          "steps": [
+            {
+              "explain": "Integrate the \\(i\\) component.",
+              "work": "\\(v_x=t^2-3t+c_1\\)"
+            },
+            {
+              "explain": "At \\(t=0\\) the velocity is \\(2\\) in the \\(i\\) direction.",
+              "work": "\\(v_x=t^2-3t+2\\)"
+            },
+            {
+              "explain": "Integrate the \\(j\\) component; its initial value is zero.",
+              "work": "\\(v_y=\\sin\\dfrac{\\pi t}{2}\\)"
+            },
+            {
+              "explain": "The horizontal part is zero at two times.",
+              "work": "\\((t-1)(t-2)=0\\Rightarrow t=1,2\\)"
+            },
+            {
+              "explain": "Test them in the vertical part.",
+              "work": "\\(t=1:\\ \\sin\\dfrac{\\pi}{2}=1\\ne0\\)\n\\(t=2:\\ \\sin\\pi=0\\)"
+            },
+            {
+              "explain": "So the particle is at rest only at",
+              "work": "\\(t=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "At \\(t=1\\) it is still moving vertically."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at rest",
+              "note": "Both components zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "Never.",
+            "At time \\(t=1\\) second only.",
+            "At time \\(t=2\\) seconds only.",
+            "At time \\(t=1\\) and \\(t=2\\) seconds."
+          ],
+          "answer": 2
         }
       ]
     },
@@ -9076,6 +9263,103 @@
             "number": "15c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The velocity of a particle moving in simple harmonic motion along the \\(x\\)-axis is given by \\(V^2=60+8x-4x^2\\). What is the centre of motion?",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "SHM about a centre \\(c\\) satisfies this equation, so we want \\(V^2\\) in that shape.",
+              "work": "\\(V^2=n^2\\left(a^2-(x-c)^2\\right)\\)"
+            },
+            {
+              "explain": "Take out the factor \\(-4\\) from the \\(x\\) terms.",
+              "work": "\\(V^2=-4(x^2-2x-15)\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(x^2-2x-15=(x-1)^2-16\\)"
+            },
+            {
+              "explain": "Multiply back.",
+              "work": "\\(V^2=4\\left(16-(x-1)^2\\right)\\)"
+            },
+            {
+              "explain": "Read off the centre.",
+              "work": "\\(x=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(-3\\) and \\(5\\) are where \\(V=0\\), the ends of the motion; the other values are not the centre."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "centre of motion",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-5\\)",
+            "\\(x=3\\)",
+            "\\(x=1\\)",
+            "\\(x=60\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "pymble2024-ext2-q11b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A particle starts at rest from the origin and moves in a straight line such that its displacement \\(x\\) metres at time \\(t\\) seconds is determined by the equation \\(\\ddot{x}=-25x\\). How long will it take for the particle to first return to the origin?",
+          "hint": "Compare with \\(\\ddot{x}=-n^2x\\).",
+          "steps": [
+            {
+              "explain": "This is simple harmonic motion about the origin.",
+              "work": "\\(\\ddot{x}=-n^2x,\\quad n=5\\)"
+            },
+            {
+              "explain": "The period is",
+              "work": "\\(T=\\dfrac{2\\pi}{5}\\)"
+            },
+            {
+              "explain": "A particle that leaves the centre comes back after half a period.",
+              "work": "\\(t=\\dfrac T2=\\dfrac{\\pi}{5}\\)"
+            },
+            {
+              "explain": "Note: at the origin the acceleration is zero, so a particle that is at rest there would stay there. The question should say the particle starts at the origin with some velocity.",
+              "work": "\\(x=0,\\ v=0\\Rightarrow x(t)=0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first return",
+              "note": "Half a period."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "answer": "As printed the particle is at rest at the centre of motion, so it never moves. The intended answer is half a period, \\(\\dfrac{\\pi}{5}\\) seconds (the particle starts at the origin moving).",
+          "manual": true
         }
       ]
     },
@@ -18163,6 +18447,69 @@
             "\\(3.46\\ \\mathrm{m\\,s^{-1}}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "pymble2024-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is initially 2 metres to the left of the origin, moving to the left at a speed of \\(3\\ \\mathrm{m\\,s^{-1}}\\). The acceleration of the particle is given by \\(a=v+v^3\\), where \\(v\\) is the velocity of the particle. Find an expression for \\(x\\), the displacement of the particle, in terms of \\(v\\).",
+          "hint": "Write \\(a=v\\dfrac{dv}{dx}\\). Moving left means \\(v\\) is negative.",
+          "steps": [
+            {
+              "explain": "Use the form of acceleration that involves \\(x\\).",
+              "work": "\\(v\\dfrac{dv}{dx}=v+v^3\\)"
+            },
+            {
+              "explain": "Divide by \\(v\\).",
+              "work": "\\(\\dfrac{dv}{dx}=1+v^2\\)"
+            },
+            {
+              "explain": "Turn it over.",
+              "work": "\\(\\dfrac{dx}{dv}=\\dfrac{1}{1+v^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(x=\\tan^{-1}v+c\\)"
+            },
+            {
+              "explain": "Initially \\(x=-2\\) and \\(v=-3\\).",
+              "work": "\\(-2=\\tan^{-1}(-3)+c\\)"
+            },
+            {
+              "explain": "Inverse tangent is odd.",
+              "work": "\\(c=\\tan^{-1}3-2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x=\\tan^{-1}v+\\tan^{-1}3-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses \\(v=+3\\); D integrates the wrong expression."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "v dv/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\tan^{-1}v+\\tan^{-1}3-2\\)",
+            "\\(x=\\tan^{-1}v-\\tan^{-1}3-2\\)",
+            "\\(x=\\tan^{-1}v+\\tan^{-1}3+2\\)",
+            "\\(x=\\ln(1+v^2)-\\ln10-2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -23093,6 +23440,56 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q15c",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) is projected vertically upward under gravity with speed \\(u\\) in a medium in which the resistance is \\(mk\\) times the speed, where \\(k\\) is a positive constant. If the particle reaches its greatest height \\(H\\) in time \\(T\\), show that \\(u=gT+kH\\).",
+          "hint": "Integrate the equation of motion with respect to time over the whole upward journey.",
+          "steps": [
+            {
+              "explain": "Both gravity and resistance act downwards while it rises.",
+              "work": "\\(m\\dfrac{dv}{dt}=-mg-mk\\,v\\)"
+            },
+            {
+              "explain": "Cancel \\(m\\).",
+              "work": "\\(\\dfrac{dv}{dt}=-g-k\\,v\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(t\\) from the start to the top.",
+              "work": "\\(\\int_0^T\\dfrac{dv}{dt}\\,dt=-\\int_0^Tg\\,dt-k\\int_0^Tv\\,dt\\)"
+            },
+            {
+              "explain": "The velocity changes from \\(u\\) to \\(0\\).",
+              "work": "\\(0-u=-gT-k\\int_0^Tv\\,dt\\)"
+            },
+            {
+              "explain": "The integral of velocity is the distance risen.",
+              "work": "\\(\\int_0^Tv\\,dt=H\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(u=gT+kH\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Integrate over time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dot v=-g-kv\\). Integrate from \\(0\\) to \\(T\\): \\(0-u=-gT-kH\\), so \\(u=gT+kH\\).",
+          "manual": true
         }
       ]
     },
@@ -25264,6 +25661,123 @@
             "school": "Normanhurst Boys",
             "grade": "12",
             "number": "16b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2024-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A missile is fired from point O with speed \\(V\\ \\mathrm{m\\,s^{-1}}\\) at an angle \\(\\alpha\\) above the horizontal where \\(\\dfrac{\\pi}{4}<\\alpha<\\dfrac{\\pi}{2}\\). The missile moves in a vertical plane under gravity where the acceleration due to gravity is \\(g\\ \\mathrm{m\\,s^{-2}}\\). At time \\(t\\) seconds the position vector of the missile relative to O is \\(\\underset{\\sim}{r}(t)=(Vt\\cos\\alpha)\\underset{\\sim}{i}+\\left(Vt\\sin\\alpha-\\dfrac12g\\,t^2\\right)\\underset{\\sim}{j}\\).",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q14ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the greatest height reached by the missile is \\(H=\\dfrac{V^2\\sin^2\\alpha}{2g}\\) metres and that when the missile is at its greatest height its angle of elevation from O is \\(\\tan^{-1}\\left(\\dfrac12\\tan\\alpha\\right)\\).",
+              "hint": "The greatest height is when the vertical velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Vertical velocity.",
+                  "work": "\\(\\dot y=V\\sin\\alpha-g\\,t\\)"
+                },
+                {
+                  "explain": "It is zero at the top.",
+                  "work": "\\(t=\\dfrac{V\\sin\\alpha}{g}\\)"
+                },
+                {
+                  "explain": "Substitute into \\(y\\).",
+                  "work": "\\(H=\\dfrac{V^2\\sin^2\\alpha}{g}-\\dfrac{V^2\\sin^2\\alpha}{2g}=\\dfrac{V^2\\sin^2\\alpha}{2g}\\)"
+                },
+                {
+                  "explain": "Horizontal distance at that time.",
+                  "work": "\\(x=\\dfrac{V^2\\sin\\alpha\\cos\\alpha}{g}\\)"
+                },
+                {
+                  "explain": "Tangent of the elevation is height over distance.",
+                  "work": "\\(\\tan\\theta=\\dfrac Hx=\\dfrac{\\sin\\alpha}{2\\cos\\alpha}=\\dfrac12\\tan\\alpha\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\theta=\\tan^{-1}\\left(\\dfrac12\\tan\\alpha\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "ẏ = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dot y=0\\) at \\(t=\\dfrac{V\\sin\\alpha}{g}\\), giving \\(H\\). There \\(x=\\dfrac{V^2\\sin\\alpha\\cos\\alpha}{g}\\), so \\(\\dfrac Hx=\\dfrac12\\tan\\alpha\\).",
+              "manual": true
+            },
+            {
+              "id": "pymble2024-ext2-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "When the missile reaches a height of \\(h\\) metres its angle of inclination to the horizontal falls to \\(\\dfrac{\\pi}{4}\\). Show that \\(\\dfrac hH=2-\\text{cosec}^2\\alpha\\).",
+              "hint": "At \\(45^\\circ\\) the two velocity components are equal.",
+              "steps": [
+                {
+                  "explain": "Inclination \\(\\dfrac{\\pi}{4}\\) on the way up means the components are equal.",
+                  "work": "\\(\\dot y=\\dot x=V\\cos\\alpha\\)"
+                },
+                {
+                  "explain": "For vertical motion under gravity,",
+                  "work": "\\(\\dot y^2=V^2\\sin^2\\alpha-2gh\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(V^2\\cos^2\\alpha=V^2\\sin^2\\alpha-2gh\\)"
+                },
+                {
+                  "explain": "Solve for \\(h\\).",
+                  "work": "\\(h=\\dfrac{V^2(\\sin^2\\alpha-\\cos^2\\alpha)}{2g}\\)"
+                },
+                {
+                  "explain": "Divide by \\(H\\).",
+                  "work": "\\(\\dfrac hH=\\dfrac{\\sin^2\\alpha-\\cos^2\\alpha}{\\sin^2\\alpha}=1-\\cot^2\\alpha\\)"
+                },
+                {
+                  "explain": "Use \\(\\cot^2\\alpha=\\text{cosec}^2\\alpha-1\\).",
+                  "work": "\\(\\dfrac hH=2-\\text{cosec}^2\\alpha\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "ẏ = ẋ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "At \\(45^\\circ\\), \\(\\dot y=V\\cos\\alpha\\). Using \\(\\dot y^2=V^2\\sin^2\\alpha-2gh\\) gives \\(h=\\dfrac{V^2(\\sin^2\\alpha-\\cos^2\\alpha)}{2g}\\), so \\(\\dfrac hH=1-\\cot^2\\alpha=2-\\text{cosec}^2\\alpha\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "14c",
             "origin": "teacher"
           }
         }

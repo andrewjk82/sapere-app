@@ -7779,6 +7779,183 @@
             "\\(\\dfrac{2\\sqrt3-3}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2024-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\tan^3x\\sec^2x\\,dx\\)?",
+          "hint": "\\(\\sec^2x\\) is the derivative of \\(\\tan x\\).",
+          "steps": [
+            {
+              "explain": "Let \\(u=\\tan x\\).",
+              "work": "\\(du=\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int u^3\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{u^4}{4}+c\\)"
+            },
+            {
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{\\tan^4x}{4}+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to divide by 4; C integrates \\(\\tan^4x+\\tan^2x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Substitute u = tan x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\tan^4x}{4}+c\\)",
+            "\\(\\tan^4x+c\\)",
+            "\\(\\dfrac{\\tan^5x}{5}+\\dfrac{\\tan^3x}{3}+c\\)",
+            "\\(\\tan^5x+\\tan^3x+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2024-ext2-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac{1}{\\sqrt2}}\\dfrac{x^3}{\\sqrt{1-x^2}}\\,dx\\).",
+          "hint": "Let \\(u=1-x^2\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=1-x^2,\\quad x\\,dx=-\\dfrac{du}{2},\\quad x^2=1-u\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=1\\)\n\\(x=\\dfrac{1}{\\sqrt2}\\Rightarrow u=\\dfrac12\\)"
+            },
+            {
+              "explain": "Rewrite, swapping the limits to remove the minus sign.",
+              "work": "\\(\\dfrac12\\int_{\\frac12}^1\\left(u^{-\\frac12}-u^{\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[u^{\\frac12}-\\dfrac13u^{\\frac32}\\right]_{\\frac12}^1\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(1-\\dfrac13=\\dfrac23\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(\\dfrac{1}{\\sqrt2}-\\dfrac{1}{6\\sqrt2}=\\dfrac{5}{6\\sqrt2}=\\dfrac{5\\sqrt2}{12}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac23-\\dfrac{5\\sqrt2}{12}=\\dfrac{8-5\\sqrt2}{12}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others mishandle the lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitute u = 1 − x²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{8-5\\sqrt2}{12}\\)",
+            "\\(\\dfrac{8+5\\sqrt2}{12}\\)",
+            "\\(\\dfrac{2}{3}-\\dfrac{\\sqrt2}{3}\\)",
+            "\\(\\dfrac{4-\\sqrt2}{12}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "pymble2024-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^4\\dfrac{1}{\\sqrt{1+\\sqrt x}}\\,dx\\).",
+          "hint": "Let \\(u=1+\\sqrt x\\).",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=1+\\sqrt x,\\quad x=(u-1)^2\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(dx=2(u-1)\\,du\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0\\Rightarrow u=1,\\quad x=4\\Rightarrow u=3\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(2\\int_1^3\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_1^3\\)"
+            },
+            {
+              "explain": "Upper value.",
+              "work": "\\(\\dfrac23\\cdot3\\sqrt3-2\\sqrt3=0\\)"
+            },
+            {
+              "explain": "Subtract the lower value.",
+              "work": "\\(2\\left(0-\\left(\\dfrac23-2\\right)\\right)=\\dfrac83\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac43\\) forgets the factor 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "u = 1 + √x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac83\\)",
+            "\\(\\dfrac43\\)",
+            "\\(\\dfrac{8\\sqrt3}{3}\\)",
+            "\\(4\\sqrt3-4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12574,6 +12751,129 @@
             "\\(\\ln 8\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "pymble2024-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The function \\(f(x)\\) is defined by \\(f(x)=\\dfrac{6x+4}{(x-1)(x+1)(2x+3)}\\).",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q11di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(f(x)\\) in terms of partial fractions.",
+              "hint": "Substitute the roots of each factor.",
+              "steps": [
+                {
+                  "explain": "Write the form and clear fractions.",
+                  "work": "\\(6x+4=A(x+1)(2x+3)+B(x-1)(2x+3)+C(x-1)(x+1)\\)"
+                },
+                {
+                  "explain": "Put \\(x=1\\).",
+                  "work": "\\(10=10A\\Rightarrow A=1\\)"
+                },
+                {
+                  "explain": "Put \\(x=-1\\).",
+                  "work": "\\(-2=-2B\\Rightarrow B=1\\)"
+                },
+                {
+                  "explain": "Put \\(x=-\\dfrac32\\).",
+                  "work": "\\(-5=\\dfrac54C\\Rightarrow C=-4\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(f(x)=\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{4}{2x+3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Check \\(x=0\\): only A gives \\(-\\dfrac43\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "partial fractions",
+                  "note": "Cover-up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{4}{2x+3}\\)",
+                "\\(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}-\\dfrac{4}{2x+3}\\)",
+                "\\(\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{2}{2x+3}\\)",
+                "\\(\\dfrac{2}{x-1}+\\dfrac{1}{x+1}-\\dfrac{4}{2x+3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2024-ext2-q11dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, find \\(\\displaystyle\\int\\dfrac{3x+2}{(x-1)(x+1)(2x+3)}\\,dx\\).",
+              "hint": "The integrand is half of \\(f(x)\\).",
+              "steps": [
+                {
+                  "explain": "Compare the numerators.",
+                  "work": "\\(3x+2=\\dfrac12(6x+4)\\)"
+                },
+                {
+                  "explain": "So integrate half of \\(f(x)\\).",
+                  "work": "\\(\\dfrac12\\int\\left(\\dfrac{1}{x-1}+\\dfrac{1}{x+1}-\\dfrac{4}{2x+3}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate; the last term needs a factor of \\(\\dfrac12\\).",
+                  "work": "\\(\\int\\dfrac{4}{2x+3}\\,dx=2\\ln|2x+3|\\)"
+                },
+                {
+                  "explain": "Multiply by one half.",
+                  "work": "\\(\\dfrac12\\ln|x-1|+\\dfrac12\\ln|x+1|-\\ln|2x+3|+c\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Half of f."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln|x-1|+\\dfrac12\\ln|x+1|-\\ln|2x+3|+c\\)",
+                "\\(\\ln|x-1|+\\ln|x+1|-2\\ln|2x+3|+c\\)",
+                "\\(\\dfrac12\\ln|x-1|+\\dfrac12\\ln|x+1|-2\\ln|2x+3|+c\\)",
+                "\\(\\dfrac12\\ln|x-1|+\\dfrac12\\ln|x+1|+\\ln|2x+3|+c\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -29217,6 +29517,120 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2024-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the integrals \\(I_n=\\displaystyle\\int_0^3t^n\\sqrt{16+t^2}\\,dt\\) and the expression \\(\\left(16+t^2\\right)^{\\frac32}\\).",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q15bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Differentiate \\(\\left(16+t^2\\right)^{\\frac32}\\) with respect to \\(t\\).",
+              "hint": "Chain rule.",
+              "steps": [
+                {
+                  "explain": "Bring down the power and multiply by the derivative of the inside.",
+                  "work": "\\(\\dfrac32(16+t^2)^{\\frac12}\\times2t\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(3t\\sqrt{16+t^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss the factor \\(2t\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3t\\sqrt{16+t^2}\\)",
+                "\\(\\dfrac32\\sqrt{16+t^2}\\)",
+                "\\(3\\sqrt{16+t^2}\\)",
+                "\\(\\dfrac32t\\sqrt{16+t^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "pymble2024-ext2-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Let \\(I_n=\\displaystyle\\int_0^3t^n\\sqrt{16+t^2}\\,dt\\) for integers \\(n\\ge1\\). Show that, for \\(n\\ge3\\), \\((n+2)I_n=125\\times3^{n-1}-16(n-1)I_{n-2}\\).",
+              "hint": "Split \\(t^n\\) into \\(t^{n-1}\\times t\\) and integrate by parts.",
+              "steps": [
+                {
+                  "explain": "Choose the parts using part (i).",
+                  "work": "\\(u=t^{n-1},\\quad v=\\dfrac13(16+t^2)^{\\frac32}\\)"
+                },
+                {
+                  "explain": "Integrate by parts.",
+                  "work": "\\(I_n=\\left[\\dfrac{t^{n-1}}{3}(16+t^2)^{\\frac32}\\right]_0^3-\\dfrac{n-1}{3}\\int_0^3t^{n-2}(16+t^2)^{\\frac32}\\,dt\\)"
+                },
+                {
+                  "explain": "Evaluate the bracket, since \\(25^{\\frac32}=125\\).",
+                  "work": "\\(\\dfrac{125\\times3^{n-1}}{3}\\)"
+                },
+                {
+                  "explain": "Split the power.",
+                  "work": "\\((16+t^2)^{\\frac32}=(16+t^2)\\sqrt{16+t^2}\\)"
+                },
+                {
+                  "explain": "So the integral is",
+                  "work": "\\(16I_{n-2}+I_n\\)"
+                },
+                {
+                  "explain": "Multiply by 3.",
+                  "work": "\\(3I_n=125\\times3^{n-1}-(n-1)(16I_{n-2}+I_n)\\)"
+                },
+                {
+                  "explain": "Collect the \\(I_n\\) terms.",
+                  "work": "\\((n+2)I_n=125\\times3^{n-1}-16(n-1)I_{n-2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "By parts with \\(u=t^{n-1}\\), \\(dv=t\\sqrt{16+t^2}\\,dt\\): \\(3I_n=125\\cdot3^{n-1}-(n-1)(16I_{n-2}+I_n)\\), which rearranges to the result.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -32079,6 +32493,128 @@
             "school": "Cheltenham Girls",
             "grade": "12",
             "number": "15b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2024-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "This question uses a reflection property of definite integrals.",
+          "parts": [
+            {
+              "id": "pymble2024-ext2-q14di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Prove that \\(\\displaystyle\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx\\)",
+              "hint": "Substitute \\(u=a-x\\).",
+              "steps": [
+                {
+                  "explain": "Start with the right side and let \\(u=a-x\\).",
+                  "work": "\\(du=-dx\\)"
+                },
+                {
+                  "explain": "Limits.",
+                  "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
+                },
+                {
+                  "explain": "Rewrite.",
+                  "work": "\\(\\int_a^0f(u)(-du)=\\int_0^af(u)\\,du\\)"
+                },
+                {
+                  "explain": "The letter used does not matter.",
+                  "work": "\\(=\\int_0^af(x)\\,dx\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "u = a − x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(u=a-x\\), \\(du=-dx\\); the limits swap, which removes the minus sign.",
+              "manual": true
+            },
+            {
+              "id": "pymble2024-ext2-q14dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence or otherwise, to find the value of \\(\\displaystyle\\int_0^{\\pi}\\dfrac{\\sin x}{e^{\\frac{\\pi}{2}}+e^x}\\,dx\\).",
+              "hint": "Replace \\(x\\) with \\(\\pi-x\\) and add the two forms.",
+              "steps": [
+                {
+                  "explain": "Call the integral \\(I\\) and apply part (i).",
+                  "work": "\\(I=\\int_0^{\\pi}\\dfrac{\\sin x}{e^{\\frac{\\pi}{2}}+e^{\\pi-x}}\\,dx\\)"
+                },
+                {
+                  "explain": "Factorise the new denominator.",
+                  "work": "\\(e^{\\frac{\\pi}{2}}+e^{\\pi-x}=e^{\\frac{\\pi}{2}-x}\\left(e^x+e^{\\frac{\\pi}{2}}\\right)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I=\\int_0^{\\pi}\\dfrac{e^{x-\\frac{\\pi}{2}}\\sin x}{e^{\\frac{\\pi}{2}}+e^x}\\,dx\\)"
+                },
+                {
+                  "explain": "Add the two forms.",
+                  "work": "\\(2I=\\int_0^{\\pi}\\dfrac{\\left(1+e^{x-\\frac{\\pi}{2}}\\right)\\sin x}{e^{\\frac{\\pi}{2}}+e^x}\\,dx\\)"
+                },
+                {
+                  "explain": "The bracket cancels with the denominator.",
+                  "work": "\\(1+e^{x-\\frac{\\pi}{2}}=e^{-\\frac{\\pi}{2}}\\left(e^{\\frac{\\pi}{2}}+e^x\\right)\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(2I=e^{-\\frac{\\pi}{2}}\\int_0^{\\pi}\\sin x\\,dx=2e^{-\\frac{\\pi}{2}}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(I=e^{-\\frac{\\pi}{2}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Add the two forms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+                "school": "Pymble Ladies College",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(e^{-\\frac{\\pi}{2}}\\)",
+                "\\(2e^{-\\frac{\\pi}{2}}\\)",
+                "\\(e^{\\frac{\\pi}{2}}\\)",
+                "\\(\\dfrac12e^{-\\frac{\\pi}{2}}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "14d",
             "origin": "teacher"
           }
         }

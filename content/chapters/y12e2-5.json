@@ -268,6 +268,65 @@
             "\\(\\displaystyle\\int_0^1\\dfrac{2}{(1+t)^2}\\,dt\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "pymble2024-ext2-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the \\(t\\)-formula to evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{3-\\cos x}\\).",
+          "hint": "Let \\(t=\\tan\\dfrac x2\\).",
+          "steps": [
+            {
+              "explain": "Write the t-formulae.",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Limits.",
+              "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{2}\\Rightarrow t=1\\)"
+            },
+            {
+              "explain": "Denominator.",
+              "work": "\\(3-\\cos x=\\dfrac{3+3t^2-1+t^2}{1+t^2}=\\dfrac{2+4t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute and cancel.",
+              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{2+4t^2}=\\int_0^1\\dfrac{dt}{1+2t^2}\\)"
+            },
+            {
+              "explain": "Inverse tangent form.",
+              "work": "\\(\\dfrac{1}{\\sqrt2}\\left[\\tan^{-1}\\sqrt2\\,t\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\sqrt2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B multiplies by \\(\\sqrt2\\) instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "t = tan(x/2)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2024 Trial Examination Mathematics Extension 2",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\sqrt2\\)",
+            "\\(\\sqrt2\\tan^{-1}\\sqrt2\\)",
+            "\\(\\dfrac12\\tan^{-1}2\\)",
+            "\\(\\dfrac{\\pi}{4\\sqrt2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
