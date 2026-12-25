@@ -3099,6 +3099,53 @@
             "\\(2x\\sin^{-1}(2x)+\\dfrac{x^2}{\\sqrt{1-2x^2}}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sydneyboys2020-e1-q11f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(y=e^x\\arcsin(2x)\\).",
+          "hint": "Use the product rule and the chain rule.",
+          "steps": [
+            {
+              "explain": "Differentiate the exponential and the inverse sine separately.",
+              "work": "\\((e^x)'=e^x,\\quad(\\arcsin2x)'=\\dfrac{2}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "Apply the product rule.",
+              "work": "\\(y'=e^x\\arcsin2x+\\dfrac{2e^x}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-4x^2}}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop the factor 2, the first term, or square 2x wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-4x^2}}\\right)\\)",
+            "\\(e^x\\left(\\arcsin2x+\\dfrac{1}{\\sqrt{1-4x^2}}\\right)\\)",
+            "\\(\\dfrac{2e^x}{\\sqrt{1-4x^2}}\\)",
+            "\\(e^x\\left(\\arcsin2x+\\dfrac{2}{\\sqrt{1-2x^2}}\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6006,6 +6053,227 @@
             "\\(\\dfrac43\\)",
             "\\(-\\dfrac23\\)",
             "\\(-\\dfrac83\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{9-x^2}}\\,dx\\)?",
+          "hint": "Substitute for the expression inside the root.",
+          "steps": [
+            {
+              "explain": "Let u be the expression under the root and differentiate.",
+              "work": "\\(u=9-x^2,\\quad du=-2x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(-\\dfrac12\\int u^{-\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac12\\times2u^{\\frac12}+C\\)"
+            },
+            {
+              "explain": "Replace u.",
+              "work": "\\(-\\sqrt{9-x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D forget the half, and C has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "u = 9 − x²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\sqrt{9-x^2}+C\\)",
+            "\\(-2\\sqrt{9-x^2}+C\\)",
+            "\\(\\sqrt{9-x^2}+C\\)",
+            "\\(2\\sqrt{9-x^2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(y=xe^{-x}\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2020-e1-q11bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\dfrac{dy}{dx}\\) if \\(y=xe^{-x}\\).",
+              "hint": "Use the product rule.",
+              "steps": [
+                {
+                  "explain": "Name the two factors and differentiate them.",
+                  "work": "\\(u=x,\\ v=e^{-x},\\quad u'=1,\\ v'=-e^{-x}\\)"
+                },
+                {
+                  "explain": "Apply the product rule.",
+                  "work": "\\(y'=e^{-x}-xe^{-x}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(e^{-x}(1-x)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error or differentiate the factors separately."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(y=xe^{-x}\\)",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(e^{-x}(1-x)\\)",
+                "\\(e^{-x}(1+x)\\)",
+                "\\(-e^{-x}\\)",
+                "\\(e^{-x}(x-1)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-e1-q11bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(\\displaystyle\\int_0^1xe^{-x}\\,dx\\).",
+              "hint": "Integrate both sides of part (i).",
+              "steps": [
+                {
+                  "explain": "Integrate the result of part (i).",
+                  "work": "\\(\\int_0^1\\left(e^{-x}-xe^{-x}\\right)dx=\\left[xe^{-x}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Rearrange for the integral we want.",
+                  "work": "\\(\\int_0^1xe^{-x}\\,dx=\\int_0^1e^{-x}\\,dx-\\dfrac{1}{e}\\)"
+                },
+                {
+                  "explain": "Evaluate the remaining integral.",
+                  "work": "\\(\\int_0^1e^{-x}\\,dx=1-\\dfrac{1}{e}\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(1-\\dfrac{2}{e}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the second term. C is negative although the integrand is positive."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence find",
+                  "note": "Reverse the derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1-\\dfrac{2}{e}\\)",
+                "\\(1-\\dfrac{1}{e}\\)",
+                "\\(\\dfrac{2}{e}-1\\)",
+                "\\(\\dfrac{1}{e}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2020-e1-q13d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_0^{\\frac12}\\dfrac{x^2}{\\sqrt{1-x^2}}\\,dx\\), using the substitution \\(x=\\sin\\theta\\).",
+          "hint": "Change the limits, then use the double angle for sin².",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution and change the limits.",
+              "work": "\\(dx=\\cos\\theta\\,d\\theta,\\quad x=0\\to0,\\ x=\\dfrac12\\to\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Simplify the root.",
+              "work": "\\(\\sqrt{1-\\sin^2\\theta}=\\cos\\theta\\)"
+            },
+            {
+              "explain": "The cosines cancel.",
+              "work": "\\(\\int_0^{\\frac\\pi6}\\sin^2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the double-angle form.",
+              "work": "\\(\\dfrac12\\int_0^{\\frac\\pi6}(1-\\cos2\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate and substitute.",
+              "work": "\\(\\dfrac12\\left(\\dfrac\\pi6-\\dfrac{\\sqrt3}{4}\\right)=\\dfrac\\pi{12}-\\dfrac{\\sqrt3}{8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign error or lose a factor of one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "x = sin θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{8}\\)",
+            "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{8}\\)",
+            "\\(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{4}\\)",
+            "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{4}\\)"
           ],
           "answer": 0
         }

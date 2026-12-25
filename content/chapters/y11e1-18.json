@@ -468,6 +468,40 @@
           },
           "answer": "Put \\(x=1\\) in \\((1+x)^n\\).",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2020-e1-q14ci",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "By considering \\((1+x)^n={}^nC_0+{}^nC_1x+{}^nC_2x^2+\\ldots+{}^nC_nx^n\\), where \\(n\\in\\mathbb{Z}^+\\), show that \\(n2^{n-1}={}^nC_1+2\\,{}^nC_2+3\\,{}^nC_3+\\ldots+n\\,{}^nC_n\\).",
+          "hint": "Differentiate, then choose a value of x.",
+          "steps": [
+            {
+              "explain": "Differentiate both sides with respect to x.",
+              "work": "\\(n(1+x)^{n-1}={}^nC_1+2\\,{}^nC_2x+\\ldots+n\\,{}^nC_nx^{n-1}\\)"
+            },
+            {
+              "explain": "Substitute x = 1.",
+              "work": "\\(n2^{n-1}={}^nC_1+2\\,{}^nC_2+\\ldots+n\\,{}^nC_n\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Differentiate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14ci",
+            "origin": "teacher"
+          },
+          "answer": "Differentiate both sides and put \\(x=1\\).",
+          "manual": true
         }
       ]
     }

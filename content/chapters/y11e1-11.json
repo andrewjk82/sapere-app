@@ -1500,6 +1500,53 @@
             "\\(x^2+3x+4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The polynomial \\(P(x)=x^3+2x+k\\) has \\((x-2)\\) as a factor. What is the value of \\(k\\)?",
+          "hint": "A factor gives a zero of the polynomial.",
+          "steps": [
+            {
+              "explain": "By the factor theorem, if x − 2 is a factor then substituting x = 2 gives zero.",
+              "work": "\\(P(2)=0\\)"
+            },
+            {
+              "explain": "Substitute 2 into the polynomial.",
+              "work": "\\(2^3+2(2)+k=0\\)"
+            },
+            {
+              "explain": "Simplify and solve for k.",
+              "work": "\\(12+k=0\\Rightarrow k=-12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "12 has the wrong sign. ±10 come from an arithmetic slip such as using 2x = 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "as a factor",
+              "note": "P(2) = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-12\\)",
+            "\\(-10\\)",
+            "\\(10\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4408,6 +4455,121 @@
             "\\(P(x)=(x-1)^3(2-x)^2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneyboys2020-e1-q12f",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Suppose \\(Q(x)=Ax^3+Bx^2+Cx+D\\) with \\(A,B,C,D\\in\\mathbb{R}\\), \\(A\\ne0\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2020-e1-q12fi",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "What can be deduced about the zeros of \\(Q(x)\\) if \\(B^2-3AC<0\\)?",
+              "hint": "Look at the discriminant of the derivative.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(Q'(x)=3Ax^2+2Bx+C\\)"
+                },
+                {
+                  "explain": "Find its discriminant.",
+                  "work": "\\(4B^2-12AC=4(B^2-3AC)<0\\)"
+                },
+                {
+                  "explain": "So the derivative is never zero and never changes sign.",
+                  "work": "\\(Q\\ \\text{is strictly monotonic}\\)"
+                },
+                {
+                  "explain": "A monotonic cubic crosses the axis exactly once, and not at a flat point.",
+                  "work": "\\(\\text{one simple real zero, two non-real}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A cubic always has a real zero, and three or repeated real zeros need stationary points."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "zeros",
+                  "note": "Derivative discriminant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12fi",
+                "origin": "teacher"
+              },
+              "options": [
+                "Exactly one zero is real and the other two are non-real",
+                "All three zeros are real and distinct",
+                "There is a repeated real zero",
+                "There are no real zeros"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-e1-q12fii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If \\(B^2-3AC=0\\) and \\(Q\\left(-\\dfrac{B}{3A}\\right)=0\\), what is the multiplicity of the root \\(x=-\\dfrac{B}{3A}\\)?",
+              "hint": "Check which derivatives are also zero there.",
+              "steps": [
+                {
+                  "explain": "With zero discriminant the derivative is a perfect square.",
+                  "work": "\\(Q'(x)=3A\\left(x+\\dfrac{B}{3A}\\right)^2\\)"
+                },
+                {
+                  "explain": "So the first derivative is zero at the point, and so is the second.",
+                  "work": "\\(Q'=0,\\quad Q''=0\\)"
+                },
+                {
+                  "explain": "The value of Q is also zero there.",
+                  "work": "\\(\\text{multiplicity }3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A double root would need the second derivative to be non-zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "multiplicity",
+                  "note": "Triple root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12fii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\)",
+                "\\(1\\)",
+                "\\(2\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12f",
+            "origin": "teacher"
+          }
         }
       ]
     },

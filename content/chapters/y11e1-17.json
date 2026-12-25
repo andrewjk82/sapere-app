@@ -1358,6 +1358,112 @@
             "7 920"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the coefficient of \\(x\\) in the expansion of \\(\\left(2x-\\dfrac{1}{2x}\\right)^9\\).",
+          "hint": "Use the general term.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_{k+1}=\\binom9k(2x)^{9-k}\\left(-\\dfrac{1}{2x}\\right)^k\\)"
+            },
+            {
+              "explain": "Collect the power of x.",
+              "work": "\\(x^{9-2k}\\)"
+            },
+            {
+              "explain": "We need the power to be 1.",
+              "work": "\\(9-2k=1\\Rightarrow k=4\\)"
+            },
+            {
+              "explain": "Evaluate the coefficient. The even power keeps it positive.",
+              "work": "\\(\\binom94\\times2^5\\times\\dfrac{1}{2^4}=126\\times2=252\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "126 forgets the powers of 2. The negative choice has a sign error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient of",
+              "note": "Power one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(252\\)",
+            "\\(-252\\)",
+            "\\(126\\)",
+            "\\(504\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q14cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "By considering the coefficient of \\(x^n\\) in the expansion of \\(\\left(1+x+x^2+\\ldots+x^n\\right)^2(1+x)^n\\), find the number of combinations of \\(n\\) letters out of \\(3n\\) letters of which \\(n\\) letters are ‘a’, \\(n\\) letters are ‘b’ and the rest of the letters are unlike. Leave your answer in simplest exact form.",
+          "hint": "Count how many ways the letters a and b can fill the remaining places.",
+          "steps": [
+            {
+              "explain": "Choose k of the unlike letters. The other n − k places are filled with a and b.",
+              "work": "\\(\\binom nk\\ \\text{ways}\\)"
+            },
+            {
+              "explain": "The number of a letters can be 0, 1, up to n − k, and b fills the rest.",
+              "work": "\\(n-k+1\\ \\text{ways}\\)"
+            },
+            {
+              "explain": "Add over all k and use symmetry to rename n − k.",
+              "work": "\\(\\sum_{k=0}^n(n-k+1)\\binom nk=\\sum_{k=0}^n(k+1)\\binom nk\\)"
+            },
+            {
+              "explain": "Split the sum and use the previous identity.",
+              "work": "\\(n2^{n-1}+2^n\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((n+2)2^{n-1}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others count only part of the sum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "number of combinations",
+              "note": "Split the sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14cii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((n+2)2^{n-1}\\)",
+            "\\(n\\,2^{n-1}\\)",
+            "\\((n+1)2^n\\)",
+            "\\(2^n\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4537,6 +4643,57 @@
             "\\(14\\,400\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sydneyboys2020-e1-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\((n+2)!=72n!\\)",
+          "hint": "Write the larger factorial in terms of the smaller.",
+          "steps": [
+            {
+              "explain": "Expand the left side down to n!.",
+              "work": "\\((n+2)(n+1)\\,n!=72\\,n!\\)"
+            },
+            {
+              "explain": "Divide both sides by n!, which is never zero.",
+              "work": "\\((n+2)(n+1)=72\\)"
+            },
+            {
+              "explain": "Notice that 72 is the product of consecutive integers.",
+              "work": "\\(9\\times8=72\\)"
+            },
+            {
+              "explain": "Solve and reject the negative root.",
+              "work": "\\(n+2=9\\Rightarrow n=7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "8 and 9 are the factors, not n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Cancel n!."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(n=7\\)",
+            "\\(n=8\\)",
+            "\\(n=9\\)",
+            "\\(n=70\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5688,6 +5845,53 @@
             "4 989 600",
             "9 979 200",
             "39 916 800"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Six chairs are to be painted. Two of the chairs are to be painted black. The other four are to be painted blue, green, yellow and grey. The chairs are then arranged in a row. How many possible arrangements are there for the colours of the chairs?",
+          "hint": "Two of the six colours are identical.",
+          "steps": [
+            {
+              "explain": "Six chairs in a row would give 6! orders if all colours were different.",
+              "work": "\\(6!=720\\)"
+            },
+            {
+              "explain": "The two black chairs can be swapped without changing what we see, so divide by 2!.",
+              "work": "\\(\\dfrac{6!}{2!}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(360\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "720 ignores the repeat. 120 treats the black chairs as one block."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "colours of the chairs",
+              "note": "Divide by 2!."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "360",
+            "720",
+            "120",
+            "24"
           ],
           "answer": 0
         }
@@ -7860,6 +8064,164 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How many different ways can 4 people be chosen from a group of 20 people?",
+          "hint": "Order does not matter.",
+          "steps": [
+            {
+              "explain": "The order of choosing does not matter, so use a combination.",
+              "work": "\\(\\binom{20}{4}\\)"
+            },
+            {
+              "explain": "Write it out.",
+              "work": "\\(\\dfrac{20\\times19\\times18\\times17}{4\\times3\\times2\\times1}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(4845\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "116 280 counts different orders. 160 000 is 20⁴."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "chosen",
+              "note": "Combination."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "4 845",
+            "160 000",
+            "116 280",
+            "240 000"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q12d",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "In a class of 27 students, there are 14 boys and 13 girls. The class needs to elect two boys and two girls for the student council.",
+          "parts": [
+            {
+              "id": "sydneyboys2020-e1-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "In how many ways could the representatives be chosen?",
+              "hint": "Choose boys and girls separately.",
+              "steps": [
+                {
+                  "explain": "Choose two boys from 14.",
+                  "work": "\\(\\binom{14}{2}=91\\)"
+                },
+                {
+                  "explain": "Choose two girls from 13.",
+                  "work": "\\(\\binom{13}{2}=78\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(91\\times78=7098\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "169 adds, 17 550 ignores the gender rule, and 28 392 counts orders."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "representatives be chosen",
+                  "note": "Multiply."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "7 098",
+                "169",
+                "17 550",
+                "28 392"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2020-e1-q12dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "If the class elected Henry and Olivia for the student council, in how many ways could the representatives now be chosen?",
+              "hint": "One boy and one girl are still needed.",
+              "steps": [
+                {
+                  "explain": "Henry fills one boy place, so choose one more from the other 13 boys.",
+                  "work": "\\(\\binom{13}{1}=13\\)"
+                },
+                {
+                  "explain": "Olivia fills one girl place, so choose one from the other 12 girls.",
+                  "work": "\\(\\binom{12}{1}=12\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(13\\times12=156\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "25 adds the choices."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Henry and Olivia",
+                  "note": "One of each left."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "156",
+                "25",
+                "7 098",
+                "300"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9286,6 +9648,53 @@
             "\\(31\\)",
             "\\(27\\)",
             "\\(35\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2020-e1-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Marty the Martian has an infinite number of red, blue, yellow, and black socks in a drawer. If Marty is pulling out socks in the dark, what is the smallest number of socks that Marty must pull out of the drawer to guarantee getting ten socks of the same colour?",
+          "hint": "Think of the unluckiest case.",
+          "steps": [
+            {
+              "explain": "There are four colours. In the worst case Marty draws nine of every colour first.",
+              "work": "\\(4\\times9=36\\)"
+            },
+            {
+              "explain": "At that point there are still not ten of any colour.",
+              "work": "\\(36\\ \\text{socks}\\)"
+            },
+            {
+              "explain": "The next sock must complete a set of ten.",
+              "work": "\\(36+1=37\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "36 does not guarantee ten. 40 is more than needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "guarantee",
+              "note": "Pigeonhole."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "37",
+            "40",
+            "10",
+            "36"
           ],
           "answer": 0
         }

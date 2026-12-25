@@ -2693,6 +2693,56 @@
           },
           "answer": "\\(n=1\\): \\(15\\). If \\(4^{2k}-1=3M\\) then \\(4^{2k+2}-1=3(16M+5)\\).",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2020-e1-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(4^n+14\\) is divisible by 6 for all positive integers \\(n\\), \\(n\\ge1\\).",
+          "hint": "Replace 4^k using the assumption.",
+          "steps": [
+            {
+              "explain": "Check the first case.",
+              "work": "\\(4^1+14=18=6\\times3\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k, where M is an integer.",
+              "work": "\\(4^k+14=6M\\)"
+            },
+            {
+              "explain": "Rearrange the assumption.",
+              "work": "\\(4^k=6M-14\\)"
+            },
+            {
+              "explain": "Consider the next case and substitute.",
+              "work": "\\(4^{k+1}+14=4(6M-14)+14\\)"
+            },
+            {
+              "explain": "Simplify and take out 6.",
+              "work": "\\(24M-42=6(4M-7)\\)"
+            },
+            {
+              "explain": "So it is true for k + 1, and by induction for all n ≥ 1.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Use 4^k = 6M − 14."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(18=6\\times3\\). If \\(4^k+14=6M\\) then \\(4^{k+1}+14=4(6M-14)+14=6(4M-7)\\).",
+          "manual": true
         }
       ]
     }

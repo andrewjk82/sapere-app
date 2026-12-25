@@ -10512,6 +10512,57 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2020-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\dfrac{\\sin x+\\cos x}{\\sqrt2}=\\dfrac{\\sqrt3}{2}\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
+          "hint": "Write the left side as a single sine.",
+          "steps": [
+            {
+              "explain": "Use the compound angle formula backwards.",
+              "work": "\\(\\sin x\\cos45^\\circ+\\cos x\\sin45^\\circ=\\sin(x+45^\\circ)\\)"
+            },
+            {
+              "explain": "Write the new equation.",
+              "work": "\\(\\sin(x+45^\\circ)=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Give the shifted range and list the angles.",
+              "work": "\\(x+45^\\circ=60^\\circ,\\ 120^\\circ\\)"
+            },
+            {
+              "explain": "Subtract 45°.",
+              "work": "\\(x=15^\\circ,\\ 75^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget to subtract or use the wrong reference angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Single sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=15^\\circ,\\ 75^\\circ\\)",
+            "\\(x=105^\\circ,\\ 165^\\circ\\)",
+            "\\(x=60^\\circ,\\ 120^\\circ\\)",
+            "\\(x=15^\\circ,\\ 105^\\circ\\)"
+          ],
+          "answer": 0
         }
       ]
     }
