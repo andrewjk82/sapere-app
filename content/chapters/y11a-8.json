@@ -12032,12 +12032,24 @@
           "hint": "Write 16 as a power of 2.",
           "steps": [
             {
-              "explain": "Use the power law.",
-              "work": "\\(\\log_416=4\\log_42\\)"
+              "explain": "Write the top argument as a power of two.",
+              "work": "\\(16=2^4\\)"
             },
             {
-              "explain": "Cancel.",
-              "work": "\\(\\dfrac{4\\log_42}{\\log_42}=4\\)"
+              "explain": "Write the bottom expression using the same base.",
+              "work": "\\(\\log_42\\)"
+            },
+            {
+              "explain": "Use the power law on the numerator.",
+              "work": "\\(\\log_416=\\log_4 2^4=4\\log_42\\)"
+            },
+            {
+              "explain": "Substitute this into the original fraction.",
+              "work": "\\(\\dfrac{4\\log_42}{\\log_42}\\)"
+            },
+            {
+              "explain": "Cancel the common logarithm from both parts.",
+              "work": "\\(4\\)"
             },
             {
               "explain": "Why are the other options wrong?",

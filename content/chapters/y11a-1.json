@@ -23378,15 +23378,23 @@
           "hint": "Factorise top and bottom.",
           "steps": [
             {
-              "explain": "Top.",
-              "work": "\\((x-2)(x+2)\\)"
+              "explain": "Factorise the numerator using difference of squares.",
+              "work": "\\(x^2-4=(x-2)(x+2)\\)"
             },
             {
-              "explain": "Bottom.",
+              "explain": "Find two numbers to split the middle term.",
+              "work": "\\(2x^2+4x-x-2\\)"
+            },
+            {
+              "explain": "Factorise the denominator by grouping pairs.",
               "work": "\\((2x-1)(x+2)\\)"
             },
             {
-              "explain": "Cancel.",
+              "explain": "Write the fraction with factorised parts.",
+              "work": "\\(\\dfrac{(x-2)(x+2)}{(2x-1)(x+2)}\\)"
+            },
+            {
+              "explain": "Cancel the factor common to both parts.",
               "work": "\\(\\dfrac{x-2}{2x-1}\\)"
             },
             {

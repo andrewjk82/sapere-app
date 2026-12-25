@@ -13471,8 +13471,24 @@
               "hint": "Substitute.",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(v=2-\\dfrac{4}{2}=0\\ \\blacksquare\\)"
+                  "explain": "A particle at rest has zero velocity.",
+                  "work": "\\(v=0\\)"
+                },
+                {
+                  "explain": "Substitute one second into the velocity.",
+                  "work": "\\(v=2-\\dfrac{4}{1+1}\\)"
+                },
+                {
+                  "explain": "Simplify the denominator of fraction for this question.",
+                  "work": "\\(v=2-\\dfrac42\\)"
+                },
+                {
+                  "explain": "Carry out the division and subtract.",
+                  "work": "\\(v=2-2=0\\)"
+                },
+                {
+                  "explain": "This proves it is at rest then.",
+                  "work": "\\(v(1)=0\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13501,16 +13517,24 @@
               "hint": "Integrate and use the start value.",
               "steps": [
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate velocity to obtain displacement for this question.",
+                  "work": "\\(x=\\int\\left(2-\\dfrac4{t+1}\\right)dt\\)"
+                },
+                {
+                  "explain": "Write the antiderivative with constant for this question.",
                   "work": "\\(x=2t-4\\ln(t+1)+c\\)"
                 },
                 {
-                  "explain": "Start.",
-                  "work": "\\(c=1\\)"
+                  "explain": "Use the initial condition to find constant.",
+                  "work": "\\(x(0)=1\\Rightarrow c=1\\)"
                 },
                 {
-                  "explain": "At 1.",
-                  "work": "\\(3-4\\ln2\\approx0.227\\)"
+                  "explain": "Substitute the time when at rest.",
+                  "work": "\\(x=3-4\\ln2\\)"
+                },
+                {
+                  "explain": "Evaluate to three decimal places for this question.",
+                  "work": "\\(x\\approx0.227\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13548,8 +13572,24 @@
               "hint": "Differentiate v.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Acceleration is the derivative of velocity.",
+                  "work": "\\(a=\\dfrac{dv}{dt}\\)"
+                },
+                {
+                  "explain": "Rewrite the fraction as a power.",
+                  "work": "\\(v=2-4(t+1)^{-1}\\)"
+                },
+                {
+                  "explain": "Differentiate using the power rule for this question.",
                   "work": "\\(a=4(t+1)^{-2}\\)"
+                },
+                {
+                  "explain": "Check that the constant disappears for this question.",
+                  "work": "\\(\\dfrac{d}{dt}2=0\\)"
+                },
+                {
+                  "explain": "Write with a positive index for this question.",
+                  "work": "\\(a=\\dfrac4{(t+1)^2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13587,15 +13627,23 @@
               "hint": "Find the smallest value of x.",
               "steps": [
                 {
-                  "explain": "Only one stationary point.",
-                  "work": "\\(t=1\\)"
+                  "explain": "The displacement is stationary at rest.",
+                  "work": "\\(v=0\\Rightarrow t=1\\)"
                 },
                 {
-                  "explain": "It is a minimum.",
-                  "work": "\\(a=\\dfrac{4}{(t+1)^2}>0\\)"
+                  "explain": "Check the sign of the acceleration.",
+                  "work": "\\(a=\\dfrac4{(t+1)^2}>0\\)"
                 },
                 {
-                  "explain": "The smallest value is positive.",
+                  "explain": "So this stationary point is minimum.",
+                  "work": "\\(\\text{minimum at }t=1\\)"
+                },
+                {
+                  "explain": "Find the displacement at that time.",
+                  "work": "\\(x=3-4\\ln2\\approx0.227\\)"
+                },
+                {
+                  "explain": "The smallest value is still positive.",
                   "work": "\\(x\\ge0.227>0\\ \\blacksquare\\)"
                 }
               ],
@@ -20179,12 +20227,24 @@
               "hint": "Substitute \\(t=1\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(22+60e^{-0.1}\\)"
+                  "explain": "Use the temperature model that was given.",
+                  "work": "\\(T=22+60e^{-0.1t}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(\\approx76^\\circ\\)"
+                  "explain": "Substitute one minute for the time.",
+                  "work": "\\(T=22+60e^{-0.1}\\)"
+                },
+                {
+                  "explain": "Evaluate the exponential with a calculator.",
+                  "work": "\\(e^{-0.1}\\approx0.9048\\)"
+                },
+                {
+                  "explain": "Multiply and then add the room value.",
+                  "work": "\\(22+54.29=76.29\\)"
+                },
+                {
+                  "explain": "Round to the nearest whole degree.",
+                  "work": "\\(76^\\circ\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20222,15 +20282,23 @@
               "hint": "Isolate the exponential, then take logs.",
               "steps": [
                 {
-                  "explain": "Set T.",
+                  "explain": "Set the temperature equal to target value.",
                   "work": "\\(62=22+60e^{-0.1t}\\)"
                 },
                 {
-                  "explain": "Isolate.",
-                  "work": "\\(e^{-0.1t}=\\dfrac{2}{3}\\)"
+                  "explain": "Subtract twenty two from both sides.",
+                  "work": "\\(40=60e^{-0.1t}\\)"
                 },
                 {
-                  "explain": "Logs.",
+                  "explain": "Divide to isolate the exponential term.",
+                  "work": "\\(e^{-0.1t}=\\dfrac23\\)"
+                },
+                {
+                  "explain": "Take natural logarithm of both sides.",
+                  "work": "\\(-0.1t=\\ln\\dfrac23\\)"
+                },
+                {
+                  "explain": "Divide and evaluate the time needed.",
                   "work": "\\(t=10\\ln1.5\\approx4.05\\)"
                 },
                 {
@@ -20286,8 +20354,24 @@
               "hint": "Set V to zero.",
               "steps": [
                 {
-                  "explain": "Solve.",
-                  "work": "\\(1-\\dfrac{t}{90}=0\\Rightarrow t=90\\)"
+                  "explain": "The tank is empty when volume vanishes.",
+                  "work": "\\(V=0\\)"
+                },
+                {
+                  "explain": "Set the volume formula equal to zero.",
+                  "work": "\\(8100\\left(1-\\dfrac t{90}\\right)^2=0\\)"
+                },
+                {
+                  "explain": "The squared bracket must therefore be zero.",
+                  "work": "\\(1-\\dfrac t{90}=0\\)"
+                },
+                {
+                  "explain": "Rearrange to solve for the time.",
+                  "work": "\\(\\dfrac t{90}=1\\)"
+                },
+                {
+                  "explain": "So the tank drains after this time.",
+                  "work": "\\(t=90\\ \\text{minutes}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20325,8 +20409,24 @@
               "hint": "Substitute 20.",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(8100\\left(\\dfrac{7}{9}\\right)^2=4900\\)"
+                  "explain": "Substitute twenty minutes into the model.",
+                  "work": "\\(V=8100\\left(1-\\dfrac{20}{90}\\right)^2\\)"
+                },
+                {
+                  "explain": "Simplify the fraction inside the bracket.",
+                  "work": "\\(1-\\dfrac29=\\dfrac79\\)"
+                },
+                {
+                  "explain": "Square this value before multiplying for this question.",
+                  "work": "\\(\\left(\\dfrac79\\right)^2=\\dfrac{49}{81}\\)"
+                },
+                {
+                  "explain": "Multiply by the initial volume for this question.",
+                  "work": "\\(8100\\times\\dfrac{49}{81}\\)"
+                },
+                {
+                  "explain": "State the volume with its unit.",
+                  "work": "\\(4900\\ \\text{L}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20364,15 +20464,23 @@
               "hint": "Differentiate with the chain rule.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
-                  "work": "\\(\\dfrac{dV}{dt}=-180\\left(1-\\dfrac{t}{90}\\right)\\)"
+                  "explain": "Differentiate the volume using chain rule.",
+                  "work": "\\(\\dfrac{dV}{dt}=16200\\left(1-\\dfrac t{90}\\right)\\left(-\\dfrac1{90}\\right)\\)"
                 },
                 {
-                  "explain": "At 30.",
+                  "explain": "Simplify the constants in the derivative.",
+                  "work": "\\(\\dfrac{dV}{dt}=-180\\left(1-\\dfrac t{90}\\right)\\)"
+                },
+                {
+                  "explain": "Substitute thirty minutes into this for this question.",
+                  "work": "\\(-180\\left(1-\\dfrac13\\right)\\)"
+                },
+                {
+                  "explain": "Evaluate the expression carefully for this question.",
                   "work": "\\(-120\\)"
                 },
                 {
-                  "explain": "Draining rate.",
+                  "explain": "Negative means draining, so report rate.",
                   "work": "\\(120\\ \\text{litres per minute}\\)"
                 },
                 {
@@ -20411,12 +20519,24 @@
               "hint": "Look at the size of the rate over time.",
               "steps": [
                 {
-                  "explain": "Size of the rate.",
-                  "work": "\\(180\\left(1-\\dfrac{t}{90}\\right)\\)"
+                  "explain": "The draining rate is the derivative size.",
+                  "work": "\\(R=180\\left(1-\\dfrac t{90}\\right)\\)"
                 },
                 {
-                  "explain": "It is largest at the start.",
+                  "explain": "This rate is linear in the time.",
+                  "work": "\\(\\text{decreasing as }t\\text{ increases}\\)"
+                },
+                {
+                  "explain": "The domain of the model is limited.",
+                  "work": "\\(0\\le t\\le90\\)"
+                },
+                {
+                  "explain": "So the largest rate is at start.",
                   "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "State the time of fastest draining.",
+                  "work": "\\(t=0\\ \\text{minutes}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

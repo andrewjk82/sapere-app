@@ -4484,12 +4484,24 @@
           "hint": "Make y the subject.",
           "steps": [
             {
-              "explain": "Rearrange.",
+              "explain": "Start with the equation of the given line.",
+              "work": "\\(3x+4y+5=0\\)"
+            },
+            {
+              "explain": "Move the other terms to the right.",
               "work": "\\(4y=-3x-5\\)"
             },
             {
-              "explain": "Divide by 4.",
-              "work": "\\(y=-\\dfrac{3}{4}x-\\dfrac{5}{4}\\)"
+              "explain": "Divide every term by the coefficient of y.",
+              "work": "\\(y=-\\dfrac34x-\\dfrac54\\)"
+            },
+            {
+              "explain": "Compare with the gradient and intercept form.",
+              "work": "\\(y=mx+c\\)"
+            },
+            {
+              "explain": "Read the gradient from the coefficient of x.",
+              "work": "\\(m=-\\dfrac34\\)"
             },
             {
               "explain": "Why are the other options wrong?",

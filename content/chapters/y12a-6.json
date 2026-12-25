@@ -8489,8 +8489,24 @@
               "hint": "Divide \\(2\\pi\\) by the coefficient of \\(t\\).",
               "steps": [
                 {
-                  "explain": "Period.",
-                  "work": "\\(2\\pi\\div\\dfrac{\\pi}{6}=12\\)"
+                  "explain": "Recall the period formula for sine.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+                },
+                {
+                  "explain": "Identify the coefficient of time here.",
+                  "work": "\\(n=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Substitute into the period formula for this question.",
+                  "work": "\\(T=2\\pi\\div\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Dividing by a fraction multiplies for this question.",
+                  "work": "\\(T=2\\pi\\times\\dfrac6\\pi\\)"
+                },
+                {
+                  "explain": "Cancel and state the period for this question.",
+                  "work": "\\(12\\ \\text{hours}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8528,15 +8544,23 @@
               "hint": "Low tide is when sine is −1.",
               "steps": [
                 {
-                  "explain": "Height.",
-                  "work": "\\(1-0.4=0.6\\)"
+                  "explain": "Low tide occurs when sine is smallest.",
+                  "work": "\\(\\sin\\left(\\dfrac{\\pi}{6}t\\right)=-1\\)"
                 },
                 {
-                  "explain": "Angle.",
-                  "work": "\\(\\dfrac{\\pi t}{6}=\\dfrac{3\\pi}{2}\\Rightarrow t=9\\)"
+                  "explain": "Substitute this into the height for this question.",
+                  "work": "\\(h=1-0.4=0.6\\)"
                 },
                 {
-                  "explain": "Clock time.",
+                  "explain": "Find the angle where sine equals that.",
+                  "work": "\\(\\dfrac{\\pi t}{6}=\\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve this equation for the time.",
+                  "work": "\\(t=9\\)"
+                },
+                {
+                  "explain": "Count hours from eight in morning.",
                   "work": "\\(8\\text{ am}+9\\text{ h}=5\\text{ pm}\\)"
                 },
                 {
@@ -8575,15 +8599,23 @@
               "hint": "Solve sine equals one half.",
               "steps": [
                 {
-                  "explain": "Inequality.",
-                  "work": "\\(\\sin\\dfrac{\\pi t}{6}\\ge\\dfrac{1}{2}\\)"
+                  "explain": "Require the tide to be high enough.",
+                  "work": "\\(1+0.4\\sin\\left(\\dfrac{\\pi}{6}t\\right)\\ge1.2\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Isolate the sine term first for this question.",
+                  "work": "\\(\\sin\\left(\\dfrac{\\pi}{6}t\\right)\\ge\\dfrac12\\)"
+                },
+                {
+                  "explain": "Find the angles satisfying this inequality.",
+                  "work": "\\(\\dfrac{\\pi}{6}\\le\\dfrac{\\pi t}{6}\\le\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Multiply to solve for time values.",
                   "work": "\\(1\\le t\\le5\\)"
                 },
                 {
-                  "explain": "Clock times.",
+                  "explain": "Convert hours to clock times for this question.",
                   "work": "\\(9\\text{ am to }1\\text{ pm}\\)"
                 },
                 {
@@ -20119,11 +20151,23 @@
           "hint": "Chain rule on tan.",
           "steps": [
             {
-              "explain": "The constant gives 0.",
-              "work": "\\(0\\)"
+              "explain": "Differentiate the sum one term at a time.",
+              "work": "\\(\\dfrac{d}{dx}3+\\dfrac{d}{dx}\\tan8x\\)"
             },
             {
-              "explain": "Tangent gives secant squared, times 8.",
+              "explain": "The derivative of a constant is zero.",
+              "work": "\\(\\dfrac{d}{dx}3=0\\)"
+            },
+            {
+              "explain": "Use the rule for differentiating tangent.",
+              "work": "\\(\\dfrac{d}{dx}\\tan u=\\sec^2u\\cdot u'\\)"
+            },
+            {
+              "explain": "The inside function has derivative eight.",
+              "work": "\\(u=8x,\\ u'=8\\)"
+            },
+            {
+              "explain": "Combine the parts to get the derivative.",
               "work": "\\(8\\sec^28x\\)"
             },
             {
@@ -32801,11 +32845,23 @@
           "hint": "Use a Pythagorean identity.",
           "steps": [
             {
-              "explain": "Identity.",
+              "explain": "Look for an identity that simplifies integrand.",
               "work": "\\(1+\\tan^2x=\\sec^2x\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Replace the integrand with secant squared.",
+              "work": "\\(\\int\\sec^2x\\,dx\\)"
+            },
+            {
+              "explain": "Recall which function has this derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\)"
+            },
+            {
+              "explain": "So integrating reverses that derivative rule.",
+              "work": "\\(\\tan x\\)"
+            },
+            {
+              "explain": "Add the constant of integration at end.",
               "work": "\\(\\tan x+C\\)"
             },
             {

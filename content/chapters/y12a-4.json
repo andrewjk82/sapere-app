@@ -10402,11 +10402,23 @@
           "hint": "Chain rule.",
           "steps": [
             {
-              "explain": "Derivative of the exponent.",
-              "work": "\\(2x\\)"
+              "explain": "Use the chain rule for exponential functions.",
+              "work": "\\(\\dfrac{d}{dx}e^{u}=e^u u'\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Identify the inside function in the exponent.",
+              "work": "\\(u=x^2-1\\)"
+            },
+            {
+              "explain": "Differentiate this inside function with care.",
+              "work": "\\(u'=2x\\)"
+            },
+            {
+              "explain": "Substitute into the chain rule formula.",
+              "work": "\\(e^{x^2-1}\\times2x\\)"
+            },
+            {
+              "explain": "Write the factor in front for neatness.",
               "work": "\\(2xe^{x^2-1}\\)"
             },
             {
@@ -10451,11 +10463,23 @@
               "hint": "Product rule.",
               "steps": [
                 {
-                  "explain": "Product rule.",
-                  "work": "\\(e^{2x}+x\\cdot2e^{2x}\\)"
+                  "explain": "Use the product rule for two factors.",
+                  "work": "\\((uv)'=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Identify the two factors in function.",
+                  "work": "\\(u=x,\\ v=e^{2x}\\)"
+                },
+                {
+                  "explain": "Differentiate each factor on its own.",
+                  "work": "\\(u'=1,\\ v'=2e^{2x}\\)"
+                },
+                {
+                  "explain": "Substitute these into the product rule.",
+                  "work": "\\(e^{2x}+2xe^{2x}\\)"
+                },
+                {
+                  "explain": "Take the common exponential factor out.",
                   "work": "\\((1+2x)e^{2x}\\)"
                 },
                 {
@@ -10494,15 +10518,23 @@
               "hint": "The integrand is 3 times the derivative in (a).",
               "steps": [
                 {
-                  "explain": "Rewrite.",
-                  "work": "\\(3\\int_0^2(1+2x)e^{2x}dx\\)"
+                  "explain": "Take a factor three out of integrand.",
+                  "work": "\\(3+6x=3(1+2x)\\)"
                 },
                 {
-                  "explain": "Use part (a).",
+                  "explain": "Recognise the derivative found in part a.",
+                  "work": "\\(\\dfrac{d}{dx}xe^{2x}=(1+2x)e^{2x}\\)"
+                },
+                {
+                  "explain": "So the integral reverses that derivative.",
                   "work": "\\(3\\left[xe^{2x}\\right]_0^2\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the upper limit into bracket.",
+                  "work": "\\(3\\times2e^4\\)"
+                },
+                {
+                  "explain": "The lower limit gives zero, so finish.",
                   "work": "\\(6e^4\\)"
                 },
                 {

@@ -7962,12 +7962,24 @@
           "hint": "Right means subtract inside; up means add outside.",
           "steps": [
             {
-              "explain": "Move right 2.",
+              "explain": "Start with the original function given here.",
+              "work": "\\(f(x)=\\dfrac1x\\)"
+            },
+            {
+              "explain": "Moving right replaces x by x minus two.",
               "work": "\\(\\dfrac{1}{x-2}\\)"
             },
             {
-              "explain": "Move up 3.",
-              "work": "\\(g(x)=\\dfrac{1}{x-2}+3\\)"
+              "explain": "Moving up adds three to the whole function.",
+              "work": "\\(\\dfrac1{x-2}+3\\)"
+            },
+            {
+              "explain": "Check the new vertical asymptote position.",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Check the new horizontal asymptote and state function.",
+              "work": "\\(g(x)=\\dfrac1{x-2}+3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22721,12 +22733,28 @@
           "hint": "Two cases.",
           "steps": [
             {
-              "explain": "Positive case.",
-              "work": "\\(4x-2=10\\Rightarrow x=3\\)"
+              "explain": "An absolute value gives two possible cases.",
+              "work": "\\(|4x-2|=10\\)"
             },
             {
-              "explain": "Negative case.",
-              "work": "\\(4x-2=-10\\Rightarrow x=-2\\)"
+              "explain": "First case: the inside equals positive ten.",
+              "work": "\\(4x-2=10\\)"
+            },
+            {
+              "explain": "Solve this first equation for the unknown.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Second case: the inside equals negative ten.",
+              "work": "\\(4x-2=-10\\)"
+            },
+            {
+              "explain": "Solve this second equation for the unknown.",
+              "work": "\\(x=-2\\)"
+            },
+            {
+              "explain": "Check both values in the original equation.",
+              "work": "\\(|10|=10,\\ |-10|=10\\)"
             },
             {
               "explain": "Why are the other options wrong?",

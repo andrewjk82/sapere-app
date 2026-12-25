@@ -9855,16 +9855,24 @@
           "hint": "Find the tangent gradient, then take the negative reciprocal.",
           "steps": [
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the logarithm with base two.",
               "work": "\\(y'=\\dfrac{1}{x\\ln2}\\)"
             },
             {
-              "explain": "At 8.",
-              "work": "\\(\\dfrac{1}{8\\ln2}\\)"
+              "explain": "Substitute the point's horizontal coordinate into this.",
+              "work": "\\(m_t=\\dfrac1{8\\ln2}\\)"
             },
             {
-              "explain": "Negative reciprocal.",
-              "work": "\\(-8\\ln2\\)"
+              "explain": "The normal is perpendicular to the tangent.",
+              "work": "\\(m_t\\times m_n=-1\\)"
+            },
+            {
+              "explain": "Take the negative reciprocal of the gradient.",
+              "work": "\\(m_n=-8\\ln2\\)"
+            },
+            {
+              "explain": "Check the point lies on the curve.",
+              "work": "\\(\\log_28=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9902,11 +9910,23 @@
           "hint": "Derivative over the function.",
           "steps": [
             {
-              "explain": "Rule for a log.",
+              "explain": "Use the chain rule for logarithm functions.",
+              "work": "\\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\)"
+            },
+            {
+              "explain": "Identify the inside function of the logarithm.",
+              "work": "\\(u=\\cos x\\)"
+            },
+            {
+              "explain": "Differentiate the cosine function carefully now.",
+              "work": "\\(u'=-\\sin x\\)"
+            },
+            {
+              "explain": "Substitute both into the rule above.",
               "work": "\\(\\dfrac{-\\sin x}{\\cos x}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify using the definition of tangent.",
               "work": "\\(-\\tan x\\)"
             },
             {
@@ -14322,11 +14342,23 @@
           "hint": "Use the rule for a number to a power.",
           "steps": [
             {
-              "explain": "Rule.",
-              "work": "\\(\\dfrac{d}{dx}a^{u}=a^u\\ln a\\cdot u'\\)"
+              "explain": "Use the rule for an exponential with base.",
+              "work": "\\(\\dfrac{d}{dx}a^u=a^u\\ln a\\cdot u'\\)"
             },
             {
-              "explain": "Here u' is 1.",
+              "explain": "Identify the base and the exponent here.",
+              "work": "\\(a=10,\\ u=x+4\\)"
+            },
+            {
+              "explain": "Differentiate the exponent with respect to x.",
+              "work": "\\(u'=1\\)"
+            },
+            {
+              "explain": "Substitute these into the general rule.",
+              "work": "\\(10^{x+4}\\ln10\\times1\\)"
+            },
+            {
+              "explain": "Write the simplified derivative as answer.",
               "work": "\\(10^{x+4}\\ln10\\)"
             },
             {

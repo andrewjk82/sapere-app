@@ -4172,20 +4172,28 @@
               "hint": "Find the overlap, then decide which regions count.",
               "steps": [
                 {
-                  "explain": "People willing for at least one vaccine.",
+                  "explain": "Find how many residents were willing for neither.",
+                  "work": "\\(\\text{neither}=12\\)"
+                },
+                {
+                  "explain": "Subtract to count those willing for something.",
                   "work": "\\(50-12=38\\)"
                 },
                 {
-                  "explain": "Overlap.",
+                  "explain": "Use inclusion and exclusion for the overlap.",
                   "work": "\\(26+22-38=10\\)"
                 },
                 {
-                  "explain": "Venn regions.",
-                  "work": "\\(\\text{Pfizer only }16,\\ \\text{both }10,\\ \\text{AZ only }12,\\ \\text{neither }12\\)"
+                  "explain": "Fill the Venn diagram regions from these.",
+                  "work": "\\(\\text{Pfizer only }16,\\ \\text{both }10,\\ \\text{AZ only }12\\)"
                 },
                 {
-                  "explain": "Willing for one or the other.",
+                  "explain": "Probability is favourable over total residents.",
                   "work": "\\(\\dfrac{38}{50}=\\dfrac{19}{25}\\)"
+                },
+                {
+                  "explain": "Note the school's other reading of question.",
+                  "work": "\\(\\text{both: }\\dfrac{10}{50}=\\dfrac15\\)"
                 }
               ],
               "keyPoints": [
@@ -4214,11 +4222,23 @@
               "hint": "Use one minus the chance that neither is willing.",
               "steps": [
                 {
-                  "explain": "Neither willing.",
-                  "work": "\\(\\dfrac{12}{50}\\times\\dfrac{11}{49}\\)"
+                  "explain": "Use the complement rule for at least one.",
+                  "work": "\\(1-P(\\text{neither willing})\\)"
                 },
                 {
-                  "explain": "Subtract from 1.",
+                  "explain": "Twelve residents were willing for neither vaccine.",
+                  "work": "\\(P(\\text{first not})=\\dfrac{12}{50}\\)"
+                },
+                {
+                  "explain": "One fewer remains for the second pick.",
+                  "work": "\\(P(\\text{second not})=\\dfrac{11}{49}\\)"
+                },
+                {
+                  "explain": "Multiply the two probabilities together for this question.",
+                  "work": "\\(\\dfrac{12}{50}\\times\\dfrac{11}{49}=\\dfrac{66}{1225}\\)"
+                },
+                {
+                  "explain": "Subtract from one to get the answer.",
                   "work": "\\(1-\\dfrac{66}{1225}=\\dfrac{1159}{1225}\\)"
                 },
                 {
@@ -21574,12 +21594,24 @@
           "hint": "Use the conditional probability formula.",
           "steps": [
             {
-              "explain": "Formula.",
+              "explain": "Recall the formula for conditional probability.",
               "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)"
             },
             {
-              "explain": "Rearrange.",
-              "work": "\\(P(B)=\\dfrac{0.2}{0.25}=0.8\\)"
+              "explain": "Substitute the two probabilities that are given.",
+              "work": "\\(0.25=\\dfrac{0.2}{P(B)}\\)"
+            },
+            {
+              "explain": "Multiply both sides by the unknown probability.",
+              "work": "\\(0.25P(B)=0.2\\)"
+            },
+            {
+              "explain": "Divide both sides by the known value.",
+              "work": "\\(P(B)=\\dfrac{0.2}{0.25}\\)"
+            },
+            {
+              "explain": "Carry out the division to finish.",
+              "work": "\\(P(B)=0.8\\)"
             },
             {
               "explain": "Why are the other options wrong?",
