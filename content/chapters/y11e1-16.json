@@ -7203,6 +7203,110 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-e1-q11a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "It is given that \\(\\cos\\theta=\\dfrac{3}{5}\\) for \\(\\dfrac{3\\pi}{2}\\le\\theta\\le2\\pi\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-e1-q11ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\sin2\\theta=-\\dfrac{24}{25}\\).",
+              "hint": "Find sin θ first, with the correct sign.",
+              "steps": [
+                {
+                  "explain": "θ is in the fourth quadrant, where cosine is positive and sine is negative.",
+                  "work": "\\(\\sin\\theta<0\\)"
+                },
+                {
+                  "explain": "Draw the reference triangle: adjacent 3, hypotenuse 5, so the opposite side is 4 (shown as −4).",
+                  "work": "\\(5^2-3^2=4^2\\)\n\\(\\sin\\theta=-\\dfrac{4}{5}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"140\" r=\"100\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"25.0\" y1=\"140.0\" x2=\"279.4\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"285.0,140.0 278.0,142.8 278.0,137.2\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"265.0\" x2=\"150.0\" y2=\"25.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"150.0,20.0 152.8,27.0 147.2,27.0\" fill=\"#1e293b\"/><text x=\"294.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"140.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><line x1=\"150.0\" y1=\"140.0\" x2=\"210.0\" y2=\"220.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"140.0\" x2=\"210.0\" y2=\"220.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"210.0\" y2=\"140.0\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"220.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"133.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#059669\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"227.0\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"166.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><polyline points=\"178.0,140.0 178.0,141.5 177.8,142.9 177.7,144.4 177.4,145.8 177.0,147.2 176.6,148.7 176.1,150.0 175.6,151.4 174.9,152.7 174.2,154.0 173.5,155.2 172.7,156.5 171.8,157.6 170.8,158.7 169.8,159.8 168.7,160.8 167.6,161.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the double angle formula for sine.",
+                  "work": "\\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Substitute both values.",
+                  "work": "\\(2\\times\\left(-\\dfrac{4}{5}\\right)\\times\\dfrac{3}{5}=-\\dfrac{24}{25}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Quadrant gives the sign."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "answer": "In the fourth quadrant \\(\\sin\\theta=-\\dfrac45\\), so \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta=-\\dfrac{24}{25}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-e1-q11aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By considering \\(3\\theta=\\theta+2\\theta\\), show that \\(\\cos3\\theta=-\\dfrac{117}{125}\\).",
+              "hint": "Use the compound angle formula for cos(θ + 2θ).",
+              "steps": [
+                {
+                  "explain": "Expand with the compound angle formula.",
+                  "work": "\\(\\cos3\\theta=\\cos\\theta\\cos2\\theta-\\sin\\theta\\sin2\\theta\\)"
+                },
+                {
+                  "explain": "Find cos 2θ from the two ratios.",
+                  "work": "\\(\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=\\dfrac{9}{25}-\\dfrac{16}{25}=-\\dfrac{7}{25}\\)"
+                },
+                {
+                  "explain": "Substitute all four values. sin 2θ comes from part (i).",
+                  "work": "\\(\\cos3\\theta=\\dfrac{3}{5}\\left(-\\dfrac{7}{25}\\right)-\\left(-\\dfrac{4}{5}\\right)\\left(-\\dfrac{24}{25}\\right)\\)"
+                },
+                {
+                  "explain": "Multiply and add.",
+                  "work": "\\(-\\dfrac{21}{125}-\\dfrac{96}{125}=-\\dfrac{117}{125}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "By considering",
+                  "note": "Split the angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos2\\theta=\\dfrac9{25}-\\dfrac{16}{25}=-\\dfrac{7}{25}\\), so \\(\\cos3\\theta=\\cos\\theta\\cos2\\theta-\\sin\\theta\\sin2\\theta=-\\dfrac{21}{125}-\\dfrac{96}{125}=-\\dfrac{117}{125}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },

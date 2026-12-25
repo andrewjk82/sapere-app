@@ -6623,6 +6623,57 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions is a primitive of \\(\\dfrac{1}{x^2+6x+13}\\)?",
+          "hint": "Complete the square in the denominator.",
+          "steps": [
+            {
+              "explain": "A primitive is an antiderivative. The denominator has no real zeros, so complete the square.",
+              "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
+            },
+            {
+              "explain": "This has the form f′(x) over a² + f(x)², with a = 2 and f(x) = x + 3.",
+              "work": "\\(\\int\\dfrac{f'(x)}{a^2+[f(x)]^2}\\,dx=\\dfrac{1}{a}\\tan^{-1}\\dfrac{f(x)}{a}\\)"
+            },
+            {
+              "explain": "f′(x) = 1, which is already the numerator.",
+              "work": "\\(\\int\\dfrac{1}{2^2+(x+3)^2}\\,dx\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is the derivative, not a primitive. B treats it like a logarithm. D has the wrong constant in front."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{2x+6}{(x^2+6x+13)^2}\\)",
+            "\\(\\dfrac{1}{|2x+6|}\\ln(x^2+6x+13)\\)",
+            "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)\\)",
+            "\\(\\dfrac{1}{3}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -11982,6 +12033,61 @@
             "\\(1\\)",
             "\\(4\\)",
             "\\(10\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By letting \\(x+5=x+6-1\\), or otherwise, find \\(\\displaystyle\\int\\dfrac{x+5}{\\sqrt{x+6}}\\,dx\\).",
+          "hint": "Split the fraction into two powers of x + 6.",
+          "steps": [
+            {
+              "explain": "Rewrite the top so that it contains x + 6.",
+              "work": "\\(\\dfrac{x+6-1}{\\sqrt{x+6}}\\)"
+            },
+            {
+              "explain": "Divide each term by the root.",
+              "work": "\\((x+6)^{\\frac{1}{2}}-(x+6)^{-\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Integrate the first term: raise the power by 1 and divide by the new power.",
+              "work": "\\(\\int(x+6)^{\\frac{1}{2}}dx=\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "Integrate the second term the same way.",
+              "work": "\\(\\int(x+6)^{-\\frac{1}{2}}dx=2(x+6)^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Combine and add the constant.",
+              "work": "\\(\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}-2\\sqrt{x+6}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C multiplies by the new power instead of dividing. D loses the factor 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Split the numerator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}-2\\sqrt{x+6}+C\\)",
+            "\\(\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}+2\\sqrt{x+6}+C\\)",
+            "\\(\\dfrac{3}{2}(x+6)^{\\frac{3}{2}}-\\dfrac{1}{2}\\sqrt{x+6}+C\\)",
+            "\\(\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}-\\sqrt{x+6}+C\\)"
           ],
           "answer": 0
         }

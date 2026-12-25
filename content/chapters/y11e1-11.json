@@ -6992,6 +6992,153 @@
             "number": "1a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-e1-q11d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "When a polynomial, \\(p(x)\\), with rational coefficients is divided by \\((x-\\alpha)^2\\) the remainder is \\(R_2(x-\\alpha)+R_1\\), where \\(R_1,R_2\\in\\mathbb{R}\\) i.e. \\(p(x)=(x-\\alpha)^2Q(x)+R_2(x-\\alpha)+R_1\\), where \\(Q(x)\\) is a polynomial.",
+          "parts": [
+            {
+              "id": "sydneyboys2022-e1-q11di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(R_1=p(\\alpha)\\) and \\(R_2=p'(\\alpha)\\).",
+              "hint": "Substitute x = α, then differentiate and substitute again.",
+              "steps": [
+                {
+                  "explain": "Substitute x = α. Every term containing (x − α) becomes zero.",
+                  "work": "\\(p(\\alpha)=0+0+R_1\\)\n\\(R_1=p(\\alpha)\\)"
+                },
+                {
+                  "explain": "Differentiate the identity, using the product rule on the first term.",
+                  "work": "\\(p'(x)=2(x-\\alpha)Q(x)+(x-\\alpha)^2Q'(x)+R_2\\)"
+                },
+                {
+                  "explain": "Substitute x = α again.",
+                  "work": "\\(p'(\\alpha)=0+0+R_2\\)"
+                },
+                {
+                  "explain": "So the second constant is the derivative at α.",
+                  "work": "\\(R_2=p'(\\alpha)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute and differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "answer": "\\(p(\\alpha)=R_1\\). \\(p'(x)=2(x-\\alpha)Q(x)+(x-\\alpha)^2Q'(x)+R_2\\), so \\(p'(\\alpha)=R_2\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-e1-q11dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "For \\(n>1\\), \\(n\\in\\mathbb{Z}\\), show that \\(x^n-n(x-1)-1\\) is divisible by \\((x-1)^2\\).",
+              "hint": "Use part (i) with α = 1.",
+              "steps": [
+                {
+                  "explain": "Name the polynomial.",
+                  "work": "\\(p(x)=x^n-n(x-1)-1\\)"
+                },
+                {
+                  "explain": "By part (i) the remainder on division by (x − 1)² is found from p(1) and p′(1). First p(1).",
+                  "work": "\\(p(1)=1-0-1=0\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(p'(x)=nx^{n-1}-n\\)"
+                },
+                {
+                  "explain": "Evaluate at 1.",
+                  "work": "\\(p'(1)=n-n=0\\)"
+                },
+                {
+                  "explain": "Both parts of the remainder vanish, so the division is exact.",
+                  "work": "\\(R_2(x-1)+R_1=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "divisible by",
+                  "note": "Remainder is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "answer": "With \\(p(x)=x^n-n(x-1)-1\\): \\(p(1)=0\\) and \\(p'(1)=n-n=0\\), so the remainder \\(p'(1)(x-1)+p(1)\\) is 0.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-e1-q11diii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "For \\(n>1\\), \\(n\\in\\mathbb{Z}\\), deduce that \\(2^{4n}-15n-1\\) is divisible by \\(225\\).",
+              "hint": "Choose x so that (x − 1)² = 225.",
+              "steps": [
+                {
+                  "explain": "Since 225 = 15², we need x − 1 = 15.",
+                  "work": "\\(x=16\\)"
+                },
+                {
+                  "explain": "Rewrite the power.",
+                  "work": "\\(2^{4n}=(2^4)^n=16^n\\)"
+                },
+                {
+                  "explain": "So the expression is the polynomial of part (ii) at x = 16.",
+                  "work": "\\(16^n-n(16-1)-1=2^{4n}-15n-1\\)"
+                },
+                {
+                  "explain": "p(x) = (x − 1)²Q(x), and Q(16) is an integer because the coefficients are integers.",
+                  "work": "\\(2^{4n}-15n-1=225\\,Q(16)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "deduce",
+                  "note": "Substitute x = 16."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(x=16\\) in part (ii): \\(16^n-15n-1\\) is divisible by \\((16-1)^2=225\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12164,6 +12311,57 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the sum of the zeroes of \\(Q(x)=4x^5+8x^3-2x^2+5x-2\\)?",
+          "hint": "Look at the coefficient of x⁴.",
+          "steps": [
+            {
+              "explain": "For a polynomial with leading coefficient a and next coefficient b, the sum of all the zeroes is −b/a.",
+              "work": "\\(\\text{sum}=-\\dfrac{b}{a}\\)"
+            },
+            {
+              "explain": "The leading term is 4x⁵, so a = 4.",
+              "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "The next power down is x⁴. There is no x⁴ term, so its coefficient is 0.",
+              "work": "\\(Q(x)=4x^5+0x^4+8x^3-2x^2+5x-2\\)\n\\(b=0\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(-\\dfrac{0}{4}=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and D use the coefficient 8 of x³, which is not the term next to the leading one."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum of the zeroes",
+              "note": "Use −b/a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-8\\)",
+            "\\(-2\\)",
+            "\\(0\\)",
+            "\\(2\\)"
+          ],
+          "answer": 2
         }
       ]
     }

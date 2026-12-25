@@ -2240,6 +2240,57 @@
             "\\(-2\\le m\\le6\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What are the values of \\(x\\) for which \\((x+3)(x-1)(2-x)>0\\)?",
+          "hint": "Sketch the cubic and watch the sign of the leading term.",
+          "steps": [
+            {
+              "explain": "The zeros of the cubic are where each bracket is zero.",
+              "work": "\\(x=-3,\\ 1,\\ 2\\)"
+            },
+            {
+              "explain": "The factor (2 − x) makes the leading term negative, so the graph starts high on the left and ends low on the right.",
+              "work": "\\(y=-x^3+\\dots\\)"
+            },
+            {
+              "explain": "So the graph is above the x-axis for x < −3, below for −3 < x < 1, above for 1 < x < 2 and below for x > 2.",
+              "work": "\\(+,\\ -,\\ +,\\ -\\)"
+            },
+            {
+              "explain": "Check with x = 0: 3 × (−1) × 2 = −6, which is negative, as expected.",
+              "work": "\\(x<-3\\ \\text{or}\\ 1<x<2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B includes −3 < x < 1. C is where the expression is negative. D is one negative interval."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "values of \\(x\\)",
+              "note": "Sign of a cubic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x<-3\\) or \\(1<x<2\\)",
+            "\\(x>-3\\) or \\(1<x<2\\)",
+            "\\(-3<x<1\\) or \\(x>2\\)",
+            "\\(-3<x<1\\)"
+          ],
+          "answer": 0
         }
       ]
     },

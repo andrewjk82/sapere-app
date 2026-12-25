@@ -2960,6 +2960,67 @@
             "35 m·s\\(^{-2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Three coplanar forces of magnitude 100 N, 50 N and 50 N act at a point \\(A\\), as shown in the diagram below. The angle \\(\\alpha\\) is such that \\(\\cos\\alpha=\\dfrac{4}{5}\\). Find the magnitude of the resultant of the three forces and state its direction.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"250.0\" y1=\"100.0\" x2=\"78.8\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,100.0 81.0,95.6 81.0,104.4\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"331.0\" y2=\"39.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"338.0,34.0 331.8,44.1 326.6,37.1\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"331.0\" y2=\"160.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"338.0,166.0 326.6,162.9 331.8,155.9\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"272.4,116.9 273.5,115.2 274.5,113.6 275.4,111.8 276.1,110.0 276.8,108.2 277.3,106.3 277.7,104.4 277.9,102.4 278.0,100.5 278.0,98.5 277.8,96.6 277.5,94.7 277.0,92.8 276.5,90.9 275.8,89.1 274.9,87.3 274.0,85.6 272.9,83.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"292.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"245.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"36.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">100 N</text><text x=\"365.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">50 N</text><text x=\"365.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">50 N</text></svg>"
+          },
+          "hint": "Resolve along and perpendicular to the 100 N force.",
+          "steps": [
+            {
+              "explain": "Take the direction opposite to the 100 N force (to the right) as positive.",
+              "work": "\\(100\\ \\text{N}\\to-100\\)"
+            },
+            {
+              "explain": "The vertical parts of the two 50 N forces are equal and opposite, so they cancel.",
+              "work": "\\(50\\sin\\alpha-50\\sin\\alpha=0\\)"
+            },
+            {
+              "explain": "Each 50 N force has a horizontal part 50 cos α to the right.",
+              "work": "\\(50\\times\\dfrac{4}{5}=40\\ \\text{N}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"250.0\" y1=\"100.0\" x2=\"78.8\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,100.0 81.0,95.6 81.0,104.4\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"331.0\" y2=\"39.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"338.0,34.0 331.8,44.1 326.6,37.1\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"331.0\" y2=\"160.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"338.0,166.0 326.6,162.9 331.8,155.9\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"272.4,116.9 273.5,115.2 274.5,113.6 275.4,111.8 276.1,110.0 276.8,108.2 277.3,106.3 277.7,104.4 277.9,102.4 278.0,100.5 278.0,98.5 277.8,96.6 277.5,94.7 277.0,92.8 276.5,90.9 275.8,89.1 274.9,87.3 274.0,85.6 272.9,83.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"292.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"292.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"245.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"36.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">100 N</text><text x=\"365.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">50 N</text><text x=\"365.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">50 N</text><line x1=\"250.0\" y1=\"100.0\" x2=\"330.8\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"338.0,100.0 329.0,103.6 329.0,96.4\" fill=\"#2563eb\"/><text x=\"322.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">40 N each, to the right</text><line x1=\"250.0\" y1=\"128.0\" x2=\"221.2\" y2=\"128.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"214.0,128.0 223.0,124.4 223.0,131.6\" fill=\"#dc2626\"/><text x=\"212.0\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">20 N</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the horizontal parts.",
+              "work": "\\(40+40-100=-20\\)"
+            },
+            {
+              "explain": "The negative sign means the resultant points to the left, like the 100 N force.",
+              "work": "\\(20\\ \\text{N to the left}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the direction reversed. C adds 100 and 80. D uses only one 50 N force."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "resultant",
+              "note": "Add components."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(20\\) N in the direction of the 100 N force",
+            "\\(20\\) N opposite to the 100 N force",
+            "\\(180\\) N in the direction of the 100 N force",
+            "\\(40\\) N in the direction of the 100 N force"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9146,6 +9207,116 @@
             "number": "4d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is projected from the origin with initial velocity \\(60\\) m/s at an angle \\(30^\\circ\\) to the horizontal. The acceleration vector is given by \\(\\underset{\\sim}{\\ddot r}(t)=\\begin{pmatrix}0\\\\ -10\\end{pmatrix}\\), where \\(r(t)=\\begin{pmatrix}x(t)\\\\ y(t)\\end{pmatrix}\\) is the position vector. What are the initial conditions?",
+          "hint": "Split the speed into horizontal and vertical parts.",
+          "steps": [
+            {
+              "explain": "Gravity acts only downwards, so the horizontal acceleration is 0 and the vertical one is −10.",
+              "work": "\\(\\ddot x=0,\\quad\\ddot y=-10\\)"
+            },
+            {
+              "explain": "The horizontal component of the velocity uses cosine.",
+              "work": "\\(\\dot x=60\\cos30^\\circ=30\\sqrt3\\)"
+            },
+            {
+              "explain": "The vertical component uses sine.",
+              "work": "\\(\\dot y=60\\sin30^\\circ=30\\)"
+            },
+            {
+              "explain": "Put the four values together.",
+              "work": "\\(\\dot x=30\\sqrt3,\\ \\ddot x=0,\\ \\dot y=30,\\ \\ddot y=-10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B put the gravity in the x-direction. C swaps sine and cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initial conditions",
+              "note": "Resolve the velocity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dot x=30\\sqrt3,\\ \\ddot x=-10,\\ \\dot y=30\\) and \\(\\ddot y=0\\)",
+            "\\(\\dot x=30,\\ \\ddot x=-10,\\ \\dot y=30\\sqrt3\\) and \\(\\ddot y=0\\)",
+            "\\(\\dot x=30,\\ \\ddot x=0,\\ \\dot y=30\\sqrt3\\) and \\(\\ddot y=-10\\)",
+            "\\(\\dot x=30\\sqrt3,\\ \\ddot x=0,\\ \\dot y=30\\) and \\(\\ddot y=-10\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-e1-q14a",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A golfer hits a golf ball from a point \\(O\\) with speed \\(V\\) m/s at an angle of \\(30^\\circ\\) above the horizontal and moves freely under gravity. The ball reaches its greatest height at time \\(T\\) seconds after projection. The position vector, \\(\\underset{\\sim}{r}\\), at any time, \\(t\\) seconds, is given by \\(\\underset{\\sim}{r}(t)=\\begin{pmatrix}\\dfrac{\\sqrt3}{2}Vt\\\\ \\dfrac{1}{2}Vt-5t^2\\end{pmatrix}\\) (Do NOT prove). Find, in terms of \\(V\\), the speed of the ball at time \\(\\dfrac{2}{3}T\\) seconds after projection.",
+          "hint": "Differentiate to get the velocity, then find T.",
+          "steps": [
+            {
+              "explain": "Velocity is the derivative of position.",
+              "work": "\\(\\underset{\\sim}{v}=\\begin{pmatrix}\\dfrac{\\sqrt3}{2}V\\\\ \\dfrac{1}{2}V-10t\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "At the greatest height the vertical velocity is zero.",
+              "work": "\\(\\dfrac{V}{2}-10T=0\\)\n\\(T=\\dfrac{V}{20}\\)"
+            },
+            {
+              "explain": "Find the required time.",
+              "work": "\\(\\dfrac{2}{3}T=\\dfrac{V}{30}\\)"
+            },
+            {
+              "explain": "Put this time into the vertical velocity. The horizontal velocity does not change.",
+              "work": "\\(\\dot y=\\dfrac{V}{2}-\\dfrac{V}{3}=\\dfrac{V}{6}\\)"
+            },
+            {
+              "explain": "Speed is the magnitude of the velocity.",
+              "work": "\\(|\\underset{\\sim}{v}|^2=\\dfrac{3V^2}{4}+\\dfrac{V^2}{36}=\\dfrac{28V^2}{36}\\)"
+            },
+            {
+              "explain": "Take the square root.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\dfrac{\\sqrt7\\,V}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B takes the square root of the top but not of 36. C is only the vertical part and D only the horizontal part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "speed",
+              "note": "Magnitude of velocity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt7\\,V}{3}\\) m/s",
+            "\\(\\dfrac{\\sqrt7\\,V}{9}\\) m/s",
+            "\\(\\dfrac{V}{6}\\) m/s",
+            "\\(\\dfrac{\\sqrt3\\,V}{2}\\) m/s"
+          ],
+          "answer": 0
         }
       ]
     },

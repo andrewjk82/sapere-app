@@ -4878,6 +4878,57 @@
             "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of \\(y=\\dfrac{1}{2}\\arcsin(1-5x)\\)?",
+          "hint": "The input of arcsin must lie from −1 to 1.",
+          "steps": [
+            {
+              "explain": "Inverse sine only accepts inputs from −1 to 1, so put the whole input in that interval.",
+              "work": "\\(-1\\le1-5x\\le1\\)"
+            },
+            {
+              "explain": "Subtract 1 from all three parts.",
+              "work": "\\(-2\\le-5x\\le0\\)"
+            },
+            {
+              "explain": "Divide by −5. Dividing by a negative number reverses the inequality signs.",
+              "work": "\\(\\dfrac{2}{5}\\ge x\\ge0\\)"
+            },
+            {
+              "explain": "Write it in the usual order. The factor ½ changes only the range.",
+              "work": "\\(0\\le x\\le\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and D are ranges of inverse trig functions. C forgets to reverse the signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Restrict the input."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\pi}{2}\\le x\\le\\dfrac{\\pi}{2}\\)",
+            "\\(0\\le x\\le\\dfrac{2}{5}\\)",
+            "\\(-\\dfrac{2}{5}\\le x\\le0\\)",
+            "\\(0\\le x\\le\\pi\\)"
+          ],
+          "answer": 1
         }
       ]
     }

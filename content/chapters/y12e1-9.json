@@ -6499,6 +6499,60 @@
             "\\(1\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sydneyboys2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Vector \\(\\overrightarrow{AB}\\) has a magnitude of \\(2\\sqrt3\\) and makes an angle of \\(150^\\circ\\) with the positive \\(y\\)-axis, measuring anticlockwise from the positive \\(y\\)-axis. Write a unit vector in the direction of \\(\\overrightarrow{AB}\\) in the form \\(a\\underset{\\sim}{i}+b\\underset{\\sim}{j}\\), where \\(a\\) and \\(b\\) are constants written in simplest exact form.",
+          "hint": "Change the angle so it is measured from the positive x-axis.",
+          "steps": [
+            {
+              "explain": "The positive y-axis is at 90° from the positive x-axis, so add 90° to the given angle.",
+              "work": "\\(90^\\circ+150^\\circ=240^\\circ\\)"
+            },
+            {
+              "explain": "240° is in the third quadrant, 60° below the negative x-axis, so both components are negative.",
+              "work": "\\(240^\\circ=180^\\circ+60^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"80.0\" x2=\"294.4\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"300.0,80.0 293.0,82.8 293.0,77.2\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"230.0\" x2=\"190.0\" y2=\"20.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"190.0,15.0 192.8,22.0 187.2,22.0\" fill=\"#1e293b\"/><text x=\"310.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"180.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><line x1=\"190.0\" y1=\"80.0\" x2=\"124.0\" y2=\"194.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"120.0,201.2 121.5,190.6 128.5,194.6\" fill=\"#2563eb\"/><line x1=\"120.0\" y1=\"80.0\" x2=\"120.0\" y2=\"201.2\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"190.0,46.0 187.0,46.1 184.1,46.5 181.2,47.2 178.4,48.1 175.6,49.2 173.0,50.6 170.5,52.1 168.1,54.0 166.0,56.0 164.0,58.1 162.1,60.5 160.6,63.0 159.2,65.6 158.1,68.4 157.2,71.2 156.5,74.1 156.1,77.0 156.0,80.0 156.1,83.0 156.5,85.9 157.2,88.8 158.1,91.6 159.2,94.4 160.6,97.0 162.1,99.5 164.0,101.9 166.0,104.0 168.1,106.0 170.5,107.9 173.0,109.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">150°</text><polyline points=\"138.0,80.0 138.1,83.6 138.5,87.2 139.1,90.8 140.0,94.3 141.1,97.8 142.5,101.2 144.1,104.4 145.9,107.6 147.9,110.6 150.2,113.4 152.6,116.1 155.2,118.6 158.0,121.0 160.9,123.1 164.0,125.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><text x=\"145.0\" y=\"150.0\" text-anchor=\"start\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">unit vector</text></svg>"
+              }
+            },
+            {
+              "explain": "A unit vector has length 1, so the length 2√3 is not used.",
+              "work": "\\(\\underset{\\sim}{u}=\\cos240^\\circ\\,\\underset{\\sim}{i}+\\sin240^\\circ\\,\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Use the exact values.",
+              "work": "\\(\\underset{\\sim}{u}=-\\dfrac{1}{2}\\underset{\\sim}{i}-\\dfrac{\\sqrt3}{2}\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B measures from the x-axis. C is the vector AB itself, not a unit vector. D has the wrong sign for a."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Length 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{2}\\underset{\\sim}{i}-\\dfrac{\\sqrt3}{2}\\underset{\\sim}{j}\\)",
+            "\\(-\\dfrac{\\sqrt3}{2}\\underset{\\sim}{i}+\\dfrac{1}{2}\\underset{\\sim}{j}\\)",
+            "\\(-\\sqrt3\\underset{\\sim}{i}-3\\underset{\\sim}{j}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{i}-\\dfrac{\\sqrt3}{2}\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16717,6 +16771,57 @@
             "\\(100\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-e1-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the projection of the force \\(\\underset{\\sim}{F}=a\\underset{\\sim}{i}+b\\underset{\\sim}{j}\\), where \\(a\\) and \\(b\\) are real constants, in the direction of \\(\\underset{\\sim}{w}=\\underset{\\sim}{i}+\\underset{\\sim}{j}\\)?",
+          "hint": "Use (F·w / w·w) w.",
+          "steps": [
+            {
+              "explain": "The vector projection of F onto w is a multiple of w.",
+              "work": "\\(\\text{proj}_{\\underset{\\sim}{w}}\\underset{\\sim}{F}=\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{w}}{\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}}\\underset{\\sim}{w}\\)"
+            },
+            {
+              "explain": "Work out the dot product with w = (1, 1).",
+              "work": "\\(\\underset{\\sim}{F}\\cdot\\underset{\\sim}{w}=a+b\\)"
+            },
+            {
+              "explain": "Work out the length of w squared.",
+              "work": "\\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}=1^2+1^2=2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\left(\\dfrac{a+b}{2}\\right)\\underset{\\sim}{w}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B point along F, not w. D divides by the length instead of its square."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the direction of",
+              "note": "Projection onto w."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\underset{\\sim}{F}}{a+b}\\)",
+            "\\(\\left(\\dfrac{a+b}{a^2+b^2}\\right)\\underset{\\sim}{F}\\)",
+            "\\(\\left(\\dfrac{a+b}{2}\\right)\\underset{\\sim}{w}\\)",
+            "\\(\\left(\\dfrac{a+b}{\\sqrt2}\\right)\\underset{\\sim}{w}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

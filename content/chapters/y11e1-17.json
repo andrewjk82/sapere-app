@@ -7075,6 +7075,116 @@
             "\\(2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A bag contains 2 red, 5 blue, 6 white, 11 green and 14 yellow marbles. What is the minimum number of marbles that need to be chosen randomly from the bag to ensure that 6 marbles of the same colour have been chosen?",
+          "hint": "Think of the unluckiest draw.",
+          "steps": [
+            {
+              "explain": "To ensure the result we consider the worst case: draw as many marbles as possible without getting 6 of one colour.",
+              "work": "\\(\\text{at most 5 of each colour}\\)"
+            },
+            {
+              "explain": "There are only 2 red and 5 blue, so all of them can be taken.",
+              "work": "\\(2+5\\)"
+            },
+            {
+              "explain": "For white, green and yellow we can take 5 each.",
+              "work": "\\(5+5+5\\)"
+            },
+            {
+              "explain": "The largest unlucky draw is 22 marbles.",
+              "work": "\\(2+5+5+5+5=22\\)"
+            },
+            {
+              "explain": "One more marble must make 6 of white, green or yellow.",
+              "work": "\\(22+1=23\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B are too small to guarantee it. D is more than needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum number",
+              "note": "Worst case plus one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(16\\)",
+            "\\(17\\)",
+            "\\(23\\)",
+            "\\(34\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sydneyboys2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Six identical chairs are equally spaced around a circular table. What is the number of ways that three men and three women can be seated at the table so that no two men are opposite each other?",
+          "hint": "Seat one man to remove the rotations, then place the other men.",
+          "steps": [
+            {
+              "explain": "The chairs are identical and the table is circular, so rotations are the same. Seat the first man anywhere to fix the position.",
+              "work": "\\(1\\ \\text{way}\\)"
+            },
+            {
+              "explain": "The second man cannot sit opposite the first, so of the 5 remaining chairs he has 4.",
+              "work": "\\(4\\ \\text{ways}\\)"
+            },
+            {
+              "explain": "The third man cannot sit opposite either of them. Two chairs are taken and two are blocked.",
+              "work": "\\(6-2-2=2\\ \\text{ways}\\)"
+            },
+            {
+              "explain": "The three women fill the three remaining chairs in any order.",
+              "work": "\\(3!=6\\)"
+            },
+            {
+              "explain": "Multiply the stages.",
+              "work": "\\(1\\times4\\times2\\times6=48\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A leaves out part of the count. C is half of 144. D counts rotations as different."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "opposite each other",
+              "note": "Place restricted people first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(12\\)",
+            "\\(48\\)",
+            "\\(72\\)",
+            "\\(288\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -14124,6 +14234,61 @@
             "\\(\\dfrac1{56}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneyboys2022-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A fireworks technician is testing fireworks for an upcoming display. He has 20 fireworks, of which 13 are red and 7 are yellow. He launches 8 of them in a random order. What is the probability that 5 of the launched fireworks are red?",
+          "hint": "Choose 5 red and 3 yellow out of all groups of 8.",
+          "steps": [
+            {
+              "explain": "Only which fireworks are launched matters, so count groups with combinations.",
+              "work": "\\(\\text{total}={}^{20}C_8=125970\\)"
+            },
+            {
+              "explain": "Choose the 5 red from 13.",
+              "work": "\\({}^{13}C_5=1287\\)"
+            },
+            {
+              "explain": "The other 3 must be yellow, from 7.",
+              "work": "\\({}^{7}C_3=35\\)"
+            },
+            {
+              "explain": "Multiply to count favourable groups.",
+              "work": "\\(1287\\times35=45045\\)"
+            },
+            {
+              "explain": "Divide and simplify.",
+              "work": "\\(\\dfrac{45045}{125970}=\\dfrac{231}{646}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is just 5 out of 8. C and D come from counting errors. The draws are without replacement, so a binomial model does not apply."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "probability",
+              "note": "Use combinations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{231}{646}\\)",
+            "\\(\\dfrac{5}{8}\\)",
+            "\\(\\dfrac{33}{323}\\)",
+            "\\(\\dfrac{415}{646}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

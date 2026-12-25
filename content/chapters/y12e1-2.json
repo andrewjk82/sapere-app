@@ -2834,6 +2834,165 @@
           },
           "answer": "True for n = 1. Assuming n = k, adding k + 1 gives (k+1)(k+2)/2.",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2022-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (i), (ii) and (iii).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-e1-q13ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Prove, by mathematical induction that \\(\\cos\\theta+\\cos3\\theta+\\cos5\\theta+\\ldots+\\cos(2n-1)\\theta=\\dfrac{\\sin2n\\theta}{2\\sin\\theta}\\) where \\(\\sin\\theta\\ne0\\) and \\(n\\in\\mathbb{Z}^+\\).",
+              "hint": "Use 2 cos A sin B = sin(A + B) − sin(A − B).",
+              "steps": [
+                {
+                  "explain": "Check n = 1.",
+                  "work": "\\(\\dfrac{\\sin2\\theta}{2\\sin\\theta}=\\dfrac{2\\sin\\theta\\cos\\theta}{2\\sin\\theta}=\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Assume the result is true for n = k.",
+                  "work": "\\(\\cos\\theta+\\dots+\\cos(2k-1)\\theta=\\dfrac{\\sin2k\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "For n = k + 1 add the next term to both sides.",
+                  "work": "\\(\\dfrac{\\sin2k\\theta}{2\\sin\\theta}+\\cos(2k+1)\\theta\\)"
+                },
+                {
+                  "explain": "Use a common denominator.",
+                  "work": "\\(\\dfrac{\\sin2k\\theta+2\\sin\\theta\\cos(2k+1)\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "Apply the product to sum formula.",
+                  "work": "\\(2\\cos(2k+1)\\theta\\sin\\theta=\\sin(2k+2)\\theta-\\sin2k\\theta\\)"
+                },
+                {
+                  "explain": "The sin 2kθ terms cancel.",
+                  "work": "\\(\\dfrac{\\sin2(k+1)\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "So truth for k gives truth for k + 1. By induction it holds for all positive integers n.",
+                  "work": "\\(\\therefore\\ \\text{true for all}\\ n\\ge1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "by mathematical induction",
+                  "note": "Add the next term."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "n = 1: RHS \\(=\\dfrac{\\sin2\\theta}{2\\sin\\theta}=\\cos\\theta\\). Assume true for k. Then the sum to k+1 is \\(\\dfrac{\\sin2k\\theta+2\\sin\\theta\\cos(2k+1)\\theta}{2\\sin\\theta}=\\dfrac{\\sin(2k+2)\\theta}{2\\sin\\theta}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-e1-q13cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Using part (i) and the substitution \\(\\theta=\\dfrac{\\pi}{2}-x\\), or otherwise, show that \\(\\sin x-\\sin3x+\\sin5x=\\dfrac{\\sin6x}{2\\cos x}\\).",
+              "hint": "Take n = 3 in part (i).",
+              "steps": [
+                {
+                  "explain": "The left side has three terms, so use n = 3.",
+                  "work": "\\(\\cos\\theta+\\cos3\\theta+\\cos5\\theta=\\dfrac{\\sin6\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "Put θ = π/2 − x into each term on the left.",
+                  "work": "\\(\\cos\\theta=\\sin x\\)\n\\(\\cos3\\theta=\\cos\\left(\\dfrac{3\\pi}{2}-3x\\right)=-\\sin3x\\)\n\\(\\cos5\\theta=\\cos\\left(\\dfrac{5\\pi}{2}-5x\\right)=\\sin5x\\)"
+                },
+                {
+                  "explain": "Do the same on the right.",
+                  "work": "\\(\\sin6\\theta=\\sin(3\\pi-6x)=\\sin6x\\)\n\\(\\sin\\theta=\\cos x\\)"
+                },
+                {
+                  "explain": "Substituting gives the result.",
+                  "work": "\\(\\sin x-\\sin3x+\\sin5x=\\dfrac{\\sin6x}{2\\cos x}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Substitute carefully."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "With n = 3 and \\(\\theta=\\dfrac\\pi2-x\\): \\(\\cos\\theta=\\sin x\\), \\(\\cos3\\theta=-\\sin3x\\), \\(\\cos5\\theta=\\sin5x\\), \\(\\sin6\\theta=\\sin6x\\), \\(\\sin\\theta=\\cos x\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-e1-q13ciii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\left(\\dfrac{\\sin x-\\sin3x+\\sin5x}{\\cos x+\\cos3x+\\cos5x}\\right)^2dx=\\sqrt3-\\dfrac{\\pi}{3}\\).",
+              "hint": "Simplify the fraction before integrating.",
+              "steps": [
+                {
+                  "explain": "The numerator was found in part (ii).",
+                  "work": "\\(\\dfrac{\\sin6x}{2\\cos x}\\)"
+                },
+                {
+                  "explain": "The denominator is part (i) with θ = x and n = 3.",
+                  "work": "\\(\\dfrac{\\sin6x}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Divide: sin 6x and 2 cancel.",
+                  "work": "\\(\\dfrac{\\sin x}{\\cos x}=\\tan x\\)"
+                },
+                {
+                  "explain": "Rewrite tan²x so it can be integrated.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{3}}(\\sec^2x-1)\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate and substitute the limits.",
+                  "work": "\\(\\left[\\tan x-x\\right]_0^{\\frac{\\pi}{3}}=\\sqrt3-\\dfrac{\\pi}{3}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Reduce to tan²x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Boys",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "answer": "The numerator is \\(\\dfrac{\\sin6x}{2\\cos x}\\) and the denominator is \\(\\dfrac{\\sin6x}{2\\sin x}\\), so the fraction is \\(\\tan x\\). \\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}(\\sec^2x-1)\\,dx=\\sqrt3-\\dfrac{\\pi}{3}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Boys",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },
