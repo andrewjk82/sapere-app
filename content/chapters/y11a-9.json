@@ -7120,15 +7120,15 @@
           "hint": "The tangent gradient at \\(x=0\\) is \\(a\\).",
           "steps": [
             {
-              "explain": "The curve passes through (0, 5).",
+              "explain": "Substitute the point on the curve to find \\(b\\).",
               "work": "\\(b=5\\)"
             },
             {
-              "explain": "The gradient of the tangent is found from the two points.",
+              "explain": "The tangent passes through two known points, so find its gradient.",
               "work": "\\(m=\\dfrac{20-5}{5-0}=3\\)"
             },
             {
-              "explain": "The derivative at 0 equals this.",
+              "explain": "Set the derivative at \\(x=0\\) equal to that gradient.",
               "work": "\\(y'=2x+a\\Rightarrow a=3\\)"
             },
             {

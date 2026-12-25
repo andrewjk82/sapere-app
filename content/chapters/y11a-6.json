@@ -24424,15 +24424,15 @@
           "hint": "Which quadrant has both negative?",
           "steps": [
             {
-              "explain": "Cosine and sine are both negative, so \\(\\alpha\\) is in the third quadrant.",
+              "explain": "Both cosine and sine are negative only in the third quadrant.",
               "work": "\\(\\text{Quadrant III}\\)"
             },
             {
-              "explain": "Find sine from Pythagoras.",
+              "explain": "Use Pythagoras to find sine and attach the sign.",
               "work": "\\(\\sin\\alpha=-\\dfrac35\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Tangent is sine over cosine.",
               "work": "\\(\\tan\\alpha=\\left(-\\dfrac{3}{5}\\right)\\div\\left(-\\dfrac{4}{5}\\right)=\\dfrac34\\)"
             },
             {
