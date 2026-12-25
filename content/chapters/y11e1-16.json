@@ -6288,6 +6288,65 @@
             "\\(\\sqrt3+1\\) cm"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(\\cos x=-\\dfrac13\\) and \\(\\sin x>0\\) find the exact value of \\(\\sin 2x\\).",
+          "hint": "Find sin x with the Pythagorean identity, then use the double-angle formula.",
+          "steps": [
+            {
+              "explain": "Cosine is negative and sine positive, so x is in the second quadrant.",
+              "work": "\\(\\text{Quadrant 2}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\sin^2x=1-\\left(-\\dfrac13\\right)^2=\\dfrac89\\)"
+            },
+            {
+              "explain": "Take the positive root.",
+              "work": "\\(\\sin x=\\dfrac{2\\sqrt2}{3}\\)"
+            },
+            {
+              "explain": "Write the double-angle formula.",
+              "work": "\\(\\sin2x=2\\sin x\\cos x\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2\\times\\dfrac{2\\sqrt2}{3}\\times\\left(-\\dfrac13\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\sin2x=-\\dfrac{4\\sqrt2}{9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the negative sign. C forgets the factor 2. D is just −sin x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Check the sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{4\\sqrt2}{9}\\)",
+            "\\(\\dfrac{4\\sqrt2}{9}\\)",
+            "\\(-\\dfrac{2\\sqrt2}{9}\\)",
+            "\\(-\\dfrac{2\\sqrt2}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9603,6 +9662,128 @@
             "\\(x=\\dfrac{(2k+1)\\pi}{4}\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-e1-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "",
+          "parts": [
+            {
+              "id": "manly2021-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show \\(\\sin(x-y)\\sin(x+y)=\\sin^2x-\\sin^2y\\).",
+              "hint": "Expand both factors and notice the difference of two squares.",
+              "steps": [
+                {
+                  "explain": "Expand the first factor.",
+                  "work": "\\(\\sin(x-y)=\\sin x\\cos y-\\cos x\\sin y\\)"
+                },
+                {
+                  "explain": "Expand the second factor.",
+                  "work": "\\(\\sin(x+y)=\\sin x\\cos y+\\cos x\\sin y\\)"
+                },
+                {
+                  "explain": "Multiply them as a difference of squares.",
+                  "work": "\\(\\sin^2x\\cos^2y-\\cos^2x\\sin^2y\\)"
+                },
+                {
+                  "explain": "Replace each cos² by 1 − sin².",
+                  "work": "\\(\\sin^2x(1-\\sin^2y)-(1-\\sin^2x)\\sin^2y\\)"
+                },
+                {
+                  "explain": "Expand. The terms sin²x sin²y cancel.",
+                  "work": "\\(\\sin^2x-\\sin^2y\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Difference of squares."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "Expand both compound angles, multiply as a difference of squares, then use cos² = 1 − sin²; the result is sin²x − sin²y.",
+              "manual": true
+            },
+            {
+              "id": "manly2021-e1-q14aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Solve \\(\\sin^23x-\\sin^2x=\\sin4x\\) for \\(0\\le x\\le\\pi\\).",
+              "hint": "Use part (i) to turn the left side into a product.",
+              "steps": [
+                {
+                  "explain": "Apply part (i) with angles 3x and x.",
+                  "work": "\\(\\sin^23x-\\sin^2x=\\sin2x\\sin4x\\)"
+                },
+                {
+                  "explain": "Bring everything to one side.",
+                  "work": "\\(\\sin2x\\sin4x-\\sin4x=0\\)"
+                },
+                {
+                  "explain": "Factorise. Do not divide by sin 4x.",
+                  "work": "\\(\\sin4x(\\sin2x-1)=0\\)"
+                },
+                {
+                  "explain": "Solve the first factor for 0 ≤ 4x ≤ 4π.",
+                  "work": "\\(4x=0,\\pi,2\\pi,3\\pi,4\\pi\\)\n\\(x=0,\\dfrac{\\pi}{4},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4},\\pi\\)"
+                },
+                {
+                  "explain": "Solve the second factor.",
+                  "work": "\\(\\sin2x=1\\Rightarrow x=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "This is already in the list, so collect the solutions.",
+                  "work": "\\(x=0,\\dfrac{\\pi}{4},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4},\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B only solves sin 2x = 1. C and D miss solutions of sin 4x = 0."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Solve",
+                  "note": "Factorise, do not divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0,\\dfrac{\\pi}{4},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4},\\pi\\)",
+                "\\(\\dfrac{\\pi}{4}\\) only",
+                "\\(0,\\dfrac{\\pi}{2},\\pi\\)",
+                "\\(\\dfrac{\\pi}{4},\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14954,6 +15135,61 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions is equivalent to \\(3\\cos x-\\sqrt3\\sin x\\)?",
+          "hint": "Write it as R cos(x + α) and compare coefficients.",
+          "steps": [
+            {
+              "explain": "Write the target form and expand it.",
+              "work": "\\(R\\cos(x+\\alpha)=R\\cos x\\cos\\alpha-R\\sin x\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match the coefficients of cos x and sin x.",
+              "work": "\\(R\\cos\\alpha=3,\\quad R\\sin\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Square and add to find R.",
+              "work": "\\(R^2=3^2+(\\sqrt3)^2=12\\)\n\\(R=2\\sqrt3\\)"
+            },
+            {
+              "explain": "Divide the two equations to find α.",
+              "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt3}{3}=\\dfrac{1}{\\sqrt3}\\)\n\\(\\alpha=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "State the result.",
+              "work": "\\(2\\sqrt3\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C have a minus inside, which would give + √3 sin x. B uses α = π/3, which gives the wrong coefficients."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sqrt3\\cos\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x-\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(2\\sqrt3\\cos\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
+          ],
+          "answer": 3
         }
       ]
     }

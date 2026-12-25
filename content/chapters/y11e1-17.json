@@ -2215,6 +2215,56 @@
             "−489888"
           ],
           "answer": 0
+        },
+        {
+          "id": "manly2021-e1-q14d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Using the expansion of \\((1+x)^{2n}\\) and given that \\({}^{2n}C_1+2({}^{2n}C_2)+3({}^{2n}C_3)+\\ldots+2n({}^{2n}C_{2n})=n\\times2^{2n}\\), show that \\(2({}^{2n}C_1)+3({}^{2n}C_2)+4({}^{2n}C_3)+\\ldots+(2n+1)({}^{2n}C_{2n})=(n+1)\\times2^{2n}-1\\).",
+          "hint": "Write each multiplier k + 1 as k plus 1.",
+          "steps": [
+            {
+              "explain": "Write the expansion.",
+              "work": "\\((1+x)^{2n}={}^{2n}C_0+{}^{2n}C_1x+\\ldots+{}^{2n}C_{2n}x^{2n}\\)"
+            },
+            {
+              "explain": "Put x = 1.",
+              "work": "\\(2^{2n}={}^{2n}C_0+{}^{2n}C_1+\\ldots+{}^{2n}C_{2n}\\)"
+            },
+            {
+              "explain": "Subtract the first term, which is 1.",
+              "work": "\\({}^{2n}C_1+\\ldots+{}^{2n}C_{2n}=2^{2n}-1\\)"
+            },
+            {
+              "explain": "Split each multiplier in the required sum.",
+              "work": "\\(\\sum_{k=1}^{2n}(k+1)\\,{}^{2n}C_k=\\sum_{k=1}^{2n}k\\,{}^{2n}C_k+\\sum_{k=1}^{2n}{}^{2n}C_k\\)"
+            },
+            {
+              "explain": "Use the given result and the line above.",
+              "work": "\\(=n\\times2^{2n}+2^{2n}-1\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(=(n+1)\\times2^{2n}-1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Split k + 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "answer": "Split each coefficient k+1 into k + 1: the sum is n·2^(2n) plus (2^(2n) − 1), which equals (n+1)·2^(2n) − 1.",
+          "manual": true
         }
       ]
     },
@@ -6338,6 +6388,124 @@
             "25"
           ],
           "answer": 2
+        },
+        {
+          "id": "manly2021-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The ten members of a sporting team have the numbers 1 to 10 on the back of their jumpers.",
+          "parts": [
+            {
+              "id": "manly2021-e1-q11ei",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why, if six players are randomly chosen there must be at least one pair of players whose numbers add to \\(11\\).",
+              "hint": "Group the numbers into pairs with the required sum.",
+              "steps": [
+                {
+                  "explain": "List all pairs from 1 to 10 that add to 11.",
+                  "work": "\\((1,10),(2,9),(3,8),(4,7),(5,6)\\)"
+                },
+                {
+                  "explain": "These five pairs use every number exactly once.",
+                  "work": "\\(5\\ \\text{pairs}=\\text{5 boxes}\\)"
+                },
+                {
+                  "explain": "Choose six players, putting each in the box of their number.",
+                  "work": "\\(6\\ \\text{players},\\ 5\\ \\text{boxes}\\)"
+                },
+                {
+                  "explain": "By the pigeonhole principle some box holds two players.",
+                  "work": "\\(6>5\\)"
+                },
+                {
+                  "explain": "Those two numbers add to 11.",
+                  "work": "So there is at least one pair adding to 11."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "add to",
+                  "note": "Pigeonhole principle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "answer": "The numbers split into the five pairs (1,10), (2,9), (3,8), (4,7), (5,6), each adding to 11. Six players in five pairs means two of them come from the same pair, so their numbers add to 11.",
+              "manual": true
+            },
+            {
+              "id": "manly2021-e1-q11eii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "What is the minimum number of players that need to be chosen to ensure that at least one pair of players have numbers that add to \\(12\\)?",
+              "hint": "Some numbers have no partner. Count the largest group with no pair adding to 12.",
+              "steps": [
+                {
+                  "explain": "List the pairs of different numbers from 1 to 10 that add to 12.",
+                  "work": "\\((2,10),(3,9),(4,8),(5,7)\\)"
+                },
+                {
+                  "explain": "The numbers 1 and 6 have no partner: 11 is not a jumper and 6 would need a second 6.",
+                  "work": "\\(1,\\ 6\\ \\text{are unpaired}\\)"
+                },
+                {
+                  "explain": "To avoid a sum of 12, take both unpaired numbers and only one from each pair.",
+                  "work": "\\(2+4=6\\)"
+                },
+                {
+                  "explain": "So six players can be chosen with no pair adding to 12, for example 1, 6, 2, 3, 4, 5.",
+                  "work": "\\(\\{1,2,3,4,5,6\\}\\)"
+                },
+                {
+                  "explain": "The seventh player must complete one of the four pairs.",
+                  "work": "\\(6+1=7\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "A can fail, as the example shows. C and D are more than needed. The school solution answers 8 by counting a pair (1, 11), but there is no jumper numbered 11."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum number",
+                  "note": "Count the worst case and add one."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "answer": 1
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },

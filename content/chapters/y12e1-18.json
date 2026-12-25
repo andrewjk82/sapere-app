@@ -1612,6 +1612,65 @@
             "\\(\\dbinom{12}{5}\\left(\\dfrac5{29}\\right)^5\\left(\\dfrac{24}{29}\\right)^{7}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "manly2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Shares in a company X are particularly volatile. On any given trading day the probability that the share price will increase by \\(\\$1\\) is \\(\\dfrac35\\) and the probability that the share price will fall by \\(\\$1\\) is \\(\\dfrac25\\). If the share price is now \\(\\$6\\) find the probability that it will be less than \\(\\$6\\) after 5 trading days.",
+          "hint": "The price ends below $6 when there are more falls than rises.",
+          "steps": [
+            {
+              "explain": "After 5 days the price is lower only if it fell on at least 3 days.",
+              "work": "\\(\\text{falls}\\ge3\\)"
+            },
+            {
+              "explain": "Let D be the number of falls.",
+              "work": "\\(D\\sim\\text{Bin}\\left(5,\\dfrac25\\right)\\)"
+            },
+            {
+              "explain": "Exactly 3 falls.",
+              "work": "\\(\\dbinom{5}{3}\\left(\\dfrac25\\right)^3\\left(\\dfrac35\\right)^2=\\dfrac{720}{3125}\\)"
+            },
+            {
+              "explain": "Exactly 4 falls.",
+              "work": "\\(\\dbinom{5}{4}\\left(\\dfrac25\\right)^4\\dfrac35=\\dfrac{240}{3125}\\)"
+            },
+            {
+              "explain": "Exactly 5 falls.",
+              "work": "\\(\\left(\\dfrac25\\right)^5=\\dfrac{32}{3125}\\)"
+            },
+            {
+              "explain": "Add the three cases.",
+              "work": "\\(\\dfrac{720+240+32}{3125}=\\dfrac{992}{3125}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the probability of a higher price. C is only 3 falls. D is only 5 falls."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "less than",
+              "note": "At least 3 falls."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{992}{3125}\\)",
+            "\\(\\dfrac{2133}{3125}\\)",
+            "\\(\\dfrac{720}{3125}\\)",
+            "\\(\\dfrac{32}{3125}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3480,6 +3539,230 @@
             "16"
           ],
           "answer": 3
+        },
+        {
+          "id": "manly2021-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The variance of a Bernoulli distribution is \\(\\dfrac{3}{16}\\). What is a possible value for the mean of the distribution?",
+          "hint": "A Bernoulli variable has mean p and variance p(1 − p).",
+          "steps": [
+            {
+              "explain": "Write the variance of a Bernoulli variable.",
+              "work": "\\(\\mathrm{Var}(X)=p(1-p)\\)"
+            },
+            {
+              "explain": "Set it equal to 3/16.",
+              "work": "\\(p-p^2=\\dfrac{3}{16}\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic with whole numbers.",
+              "work": "\\(16p^2-16p+3=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((4p-1)(4p-3)=0\\)"
+            },
+            {
+              "explain": "Solve. The mean equals p.",
+              "work": "\\(p=\\dfrac14\\ \\text{or}\\ \\dfrac34\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is greater than 1, which is impossible for a probability. C is the variance itself. D does not satisfy the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "possible value",
+              "note": "Mean = p."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac54\\)",
+            "\\(\\dfrac34\\)",
+            "\\(\\dfrac{3}{16}\\)",
+            "\\(\\dfrac{5}{16}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "manly2021-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a dice game five dice are rolled simultaneously. One point is scored for each six showing face-up on the dice. Let \\(X\\) represent the score.",
+          "parts": [
+            {
+              "id": "manly2021-e1-q12bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why \\(X\\) can be considered as a Bernoulli variable.",
+              "hint": "Think about one die first.",
+              "steps": [
+                {
+                  "explain": "For one die there are only two outcomes: a six or not a six.",
+                  "work": "\\(P(\\text{six})=\\dfrac16,\\quad P(\\text{not six})=\\dfrac56\\)"
+                },
+                {
+                  "explain": "The five dice do not affect each other and have the same probability.",
+                  "work": "\\(\\text{independent, same }p\\)"
+                },
+                {
+                  "explain": "So each die gives a Bernoulli variable, equal to 1 for a six and 0 otherwise.",
+                  "work": "\\(X_i\\in\\{0,1\\}\\)"
+                },
+                {
+                  "explain": "The score adds these five variables.",
+                  "work": "\\(X=X_1+X_2+X_3+X_4+X_5\\)"
+                },
+                {
+                  "explain": "So X is binomial. The word Bernoulli in the question is loose: X is a sum of Bernoulli variables.",
+                  "work": "\\(X\\sim\\text{Bin}\\left(5,\\dfrac16\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Bernoulli",
+                  "note": "Five Bernoulli trials."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "Each die is a Bernoulli trial (six or not six, p = 1/6, independent). X is the sum of five independent Bernoulli variables, so it is binomial, X ~ Bin(5, 1/6). Strictly, X itself takes the values 0 to 5, so it is not a single Bernoulli variable.",
+              "manual": true
+            },
+            {
+              "id": "manly2021-e1-q12bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the expected value and variance of \\(X\\).",
+              "hint": "Use np and np(1 − p).",
+              "steps": [
+                {
+                  "explain": "Identify n and p.",
+                  "work": "\\(n=5,\\ p=\\dfrac16\\)"
+                },
+                {
+                  "explain": "Expected value is np.",
+                  "work": "\\(E(X)=5\\times\\dfrac16=\\dfrac56\\)"
+                },
+                {
+                  "explain": "Variance is np(1 − p).",
+                  "work": "\\(\\mathrm{Var}(X)=5\\times\\dfrac16\\times\\dfrac56\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\mathrm{Var}(X)=\\dfrac{25}{36}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is for one die. C forgets to multiply the variance by 5. D swaps the two."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "np and np(1 − p)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(E(X)=\\dfrac56\\), \\(\\mathrm{Var}(X)=\\dfrac{25}{36}\\)",
+                "\\(E(X)=\\dfrac16\\), \\(\\mathrm{Var}(X)=\\dfrac{5}{36}\\)",
+                "\\(E(X)=\\dfrac56\\), \\(\\mathrm{Var}(X)=\\dfrac{5}{36}\\)",
+                "\\(E(X)=\\dfrac{25}{36}\\), \\(\\mathrm{Var}(X)=\\dfrac56\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "manly2021-e1-q12biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(P(X>3)\\), correct to four decimal places.",
+              "hint": "X > 3 means exactly 4 or exactly 5 sixes.",
+              "steps": [
+                {
+                  "explain": "List the values greater than 3.",
+                  "work": "\\(P(X>3)=P(X=4)+P(X=5)\\)"
+                },
+                {
+                  "explain": "Find the probability of exactly 4 sixes.",
+                  "work": "\\(\\dbinom{5}{4}\\left(\\dfrac16\\right)^4\\dfrac56=\\dfrac{25}{7776}\\)"
+                },
+                {
+                  "explain": "Find the probability of 5 sixes.",
+                  "work": "\\(\\left(\\dfrac16\\right)^5=\\dfrac{1}{7776}\\)"
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(\\dfrac{26}{7776}\\)"
+                },
+                {
+                  "explain": "Convert to four decimal places.",
+                  "work": "\\(0.0033\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B leaves out X = 5. C includes X = 3. D is P(X ≤ 3)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "four decimal places",
+                  "note": "Add two terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+                "school": "Manly Selective",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0033",
+                "0.0032",
+                "0.0355",
+                "0.9967"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },

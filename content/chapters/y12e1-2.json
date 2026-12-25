@@ -2227,6 +2227,68 @@
           },
           "answer": "True for \\(n=3\\). Assume for \\(n=k\\); adding \\(\\log\\dfrac{k+1}{k}\\) gives \\(\\log\\dfrac{k+1}{2}\\). Hence true for all integers \\(n\\ge3\\).",
           "manual": true
+        },
+        {
+          "id": "manly2021-e1-q11f",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove \\(\\dfrac12+\\dfrac{2}{2^2}+\\dfrac{3}{2^3}+\\ldots+\\dfrac{n}{2^n}=2-\\dfrac{n+2}{2^n}\\) for integers \\(n\\ge1\\).",
+          "hint": "Add the next term to the assumed result and put over the denominator 2^(k+1).",
+          "steps": [
+            {
+              "explain": "Check n = 1. Find the left side.",
+              "work": "\\(\\text{LHS}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Find the right side.",
+              "work": "\\(\\text{RHS}=2-\\dfrac{3}{2}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Assume the statement is true for n = k.",
+              "work": "\\(\\dfrac12+\\ldots+\\dfrac{k}{2^k}=2-\\dfrac{k+2}{2^k}\\)"
+            },
+            {
+              "explain": "State what must be shown for n = k + 1.",
+              "work": "\\(\\dfrac12+\\ldots+\\dfrac{k+1}{2^{k+1}}=2-\\dfrac{k+3}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Use the assumption on the first k terms and add the new term.",
+              "work": "\\(\\text{LHS}=2-\\dfrac{k+2}{2^k}+\\dfrac{k+1}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Write the first fraction over 2 to the power k + 1.",
+              "work": "\\(=2-\\dfrac{2(k+2)}{2^{k+1}}+\\dfrac{k+1}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Combine the fractions.",
+              "work": "\\(=2-\\dfrac{2k+4-k-1}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Simplify to the required right side.",
+              "work": "\\(=2-\\dfrac{k+3}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "The statement is true for n = 1, and truth for n = k gives truth for n = k + 1, so by induction it is true for all integers n ≥ 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Base case, assumption, step, conclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1. Assuming true for n = k, adding (k+1)/2^(k+1) gives 2 − (k+3)/2^(k+1), so true for n = k+1. By induction true for all n ≥ 1.",
+          "manual": true
         }
       ]
     },

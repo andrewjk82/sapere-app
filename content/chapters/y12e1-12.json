@@ -5494,6 +5494,61 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-e1-q13c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine the equation to the tangent to the curve \\(y=3\\sin^{-1}\\left(\\dfrac{x}{2}\\right)\\) at \\(x=1\\).",
+          "hint": "Find the point and the gradient at x = 1.",
+          "steps": [
+            {
+              "explain": "Find the y-value at x = 1.",
+              "work": "\\(y=3\\sin^{-1}\\dfrac12=3\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{3}{\\sqrt{4-x^2}}\\)"
+            },
+            {
+              "explain": "Substitute x = 1.",
+              "work": "\\(m=\\dfrac{3}{\\sqrt3}=\\sqrt3\\)"
+            },
+            {
+              "explain": "Use point-gradient form.",
+              "work": "\\(y-\\dfrac{\\pi}{2}=\\sqrt3(x-1)\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(y=\\sqrt3\\,x+\\dfrac{\\pi}{2}-\\sqrt3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the −√3. C and D use a wrong derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Point and gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\sqrt3\\,x+\\dfrac{\\pi}{2}-\\sqrt3\\)",
+            "\\(y=\\sqrt3\\,x+\\dfrac{\\pi}{2}\\)",
+            "\\(y=\\dfrac{3}{2}x+\\dfrac{\\pi}{2}-\\dfrac32\\)",
+            "\\(y=\\dfrac{\\sqrt3}{2}x+\\dfrac{\\pi}{2}-\\dfrac{\\sqrt3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10101,6 +10156,116 @@
             "number": "14d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following shows the correct substitution of the variable \\(u\\) into the integral \\(\\int x\\sqrt{3x-2}\\,dx\\) using \\(u=3x-2\\)?",
+          "hint": "Replace x, the square root and dx, all in terms of u.",
+          "steps": [
+            {
+              "explain": "Write x in terms of u.",
+              "work": "\\(u=3x-2\\ \\Rightarrow\\ x=\\dfrac{u+2}{3}\\)"
+            },
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(\\dfrac{du}{dx}=3\\ \\Rightarrow\\ dx=\\dfrac{du}{3}\\)"
+            },
+            {
+              "explain": "Replace every part of the integral.",
+              "work": "\\(\\int\\dfrac{u+2}{3}\\,u^{\\frac12}\\,\\dfrac{du}{3}\\)"
+            },
+            {
+              "explain": "Take the constants outside.",
+              "work": "\\(\\dfrac19\\int(u+2)\\,u^{\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A still contains x and dx. B forgets dx = du/3. D has x written wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct substitution",
+              "note": "Do not forget dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\int x\\left(u^{\\frac12}\\right)dx\\)",
+            "\\(\\int\\left(\\dfrac{u+2}{3}\\right)u^{\\frac12}\\,du\\)",
+            "\\(\\dfrac19\\int(u+2)\\,u^{\\frac12}\\,du\\)",
+            "\\(\\dfrac13\\int\\left(\\dfrac{u}{3}+2\\right)u^{\\frac12}\\,du\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "manly2021-e1-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(x=2\\sin\\theta\\) where \\(-\\dfrac{\\pi}{2}\\le\\theta\\le\\dfrac{\\pi}{2}\\), determine the exact value of \\(\\int_0^1\\dfrac{1}{\\sqrt{4-x^2}}\\,dx\\).",
+          "hint": "Change dx and both limits into θ.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(x=2\\sin\\theta\\ \\Rightarrow\\ dx=2\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow\\theta=0,\\qquad x=1\\Rightarrow\\sin\\theta=\\dfrac12\\Rightarrow\\theta=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Simplify the square root.",
+              "work": "\\(\\sqrt{4-4\\sin^2\\theta}=2\\cos\\theta\\)"
+            },
+            {
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{6}}\\dfrac{2\\cos\\theta}{2\\cos\\theta}\\,d\\theta\\)"
+            },
+            {
+              "explain": "Cancel and integrate.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{6}}1\\,d\\theta=\\left[\\theta\\right]_0^{\\frac{\\pi}{6}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses the wrong upper limit. C halves the answer. D is the upper value of sin θ."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac12\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15530,6 +15695,65 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "manly2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\sin^2 2x\\,dx\\) in simplest exact form.",
+          "hint": "Rewrite sin² 2x using cos 4x before integrating.",
+          "steps": [
+            {
+              "explain": "Use the double-angle identity with angle 2x.",
+              "work": "\\(\\sin^22x=\\dfrac12(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\left[x-\\dfrac14\\sin4x\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit.",
+              "work": "\\(\\dfrac{\\pi}{3}-\\dfrac14\\sin\\dfrac{4\\pi}{3}=\\dfrac{\\pi}{3}+\\dfrac{\\sqrt3}{8}\\)"
+            },
+            {
+              "explain": "Substitute the lower limit.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac14\\sin\\pi=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{8}\\)"
+            },
+            {
+              "explain": "Multiply by one half.",
+              "work": "\\(\\dfrac{\\pi}{24}+\\dfrac{\\sqrt3}{16}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign of sin(4π/3) wrong. C and D forget to halve part or all of the result."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact form",
+              "note": "Use the cos 4x identity."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Manly Selective 2021 Trial HSC Mathematics Extension 1",
+            "school": "Manly Selective",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{24}+\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{24}-\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{8}\\)"
+          ],
+          "answer": 0
         }
       ]
     }
