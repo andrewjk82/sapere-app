@@ -5485,6 +5485,61 @@
             "\\(z^2-6z+5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "When \\(P(z)=2z^3+3iz^2+kz-3i\\) is divided by \\(z^2+1\\), the remainder is \\(6z-6i\\). What is the value of \\(k\\)?",
+          "hint": "Substitute a zero of the divisor.",
+          "steps": [
+            {
+              "explain": "Write the division.",
+              "work": "\\(P(z)=(z^2+1)Q(z)+6z-6i\\)"
+            },
+            {
+              "explain": "At z equals i the divisor is zero.",
+              "work": "\\(P(i)=6i-6i=0\\)"
+            },
+            {
+              "explain": "Evaluate the polynomial there.",
+              "work": "\\(P(i)=-2i-3i+ki-3i\\)"
+            },
+            {
+              "explain": "Set equal to zero.",
+              "work": "\\((k-8)i=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(k=8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values leave a non-zero value at i."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "remainder",
+              "note": "Use z = i."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=5\\)",
+            "\\(k=6\\)",
+            "\\(k=7\\)",
+            "\\(k=8\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -13440,6 +13495,57 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\omega\\ne1\\) is a cube root of unity, what is \\(\\left(1+\\omega^2\\right)^3\\) equal to?",
+          "hint": "Use the sum of the three cube roots.",
+          "steps": [
+            {
+              "explain": "Factorise the cube equation.",
+              "work": "\\(\\omega^3-1=(\\omega-1)(\\omega^2+\\omega+1)=0\\)"
+            },
+            {
+              "explain": "Omega is not one, so",
+              "work": "\\(1+\\omega+\\omega^2=0\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(1+\\omega^2=-\\omega\\)"
+            },
+            {
+              "explain": "Cube.",
+              "work": "\\((-\\omega)^3=-\\omega^3=-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget the minus sign or stop before cubing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cube root of unity",
+              "note": "Sum of roots is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(\\omega\\)",
+            "\\(-1\\)",
+            "\\(-\\omega\\)"
+          ],
+          "answer": 2
         }
       ]
     },

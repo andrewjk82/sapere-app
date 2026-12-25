@@ -362,6 +362,61 @@
           },
           "answer": "As printed no option is positive: A and D are zero (odd integrands), and B and C are undefined because \\(\\sin^{-1}x\\) and \\(\\cos^{-1}x\\) only exist for \\(-1\\le x\\le1\\). The intended answer (school key) is C, which is positive when the limits lie inside \\([-1,1]\\).",
           "manual": true
+        },
+        {
+          "id": "sydneygirls2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\dfrac{-1}{\\sqrt{1-9x^2}}\\,dx\\)?",
+          "hint": "Rewrite 9x² as a square and remember the chain rule.",
+          "steps": [
+            {
+              "explain": "Write the denominator as one minus a square.",
+              "work": "\\(\\sqrt{1-9x^2}=\\sqrt{1-(3x)^2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=3x,\\quad du=3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\dfrac13\\int\\dfrac{-du}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "This is the standard inverse cosine form.",
+              "work": "\\(\\dfrac13\\cos^{-1}u+C\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(\\dfrac13\\cos^{-1}3x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss the factor one third or divide x by three."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal",
+              "note": "Chain rule factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\cos^{-1}3x+C\\)",
+            "\\(\\dfrac13\\cos^{-1}\\dfrac x3+C\\)",
+            "\\(\\cos^{-1}3x+C\\)",
+            "\\(\\cos^{-1}\\dfrac x3+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -975,6 +1030,53 @@
             "\\(\\dfrac{x^2}{2}+x+\\ln|x+1|+c\\)",
             "\\(\\dfrac{x^2}{2}-x-\\ln|x+1|+c\\)",
             "\\(x-1+\\ln|x+1|+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^4+x^2+1}{x^2+1}\\,dx\\).",
+          "hint": "Split the top using the bottom.",
+          "steps": [
+            {
+              "explain": "Rewrite the numerator.",
+              "work": "\\(x^4+x^2+1=x^2(x^2+1)+1\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\int\\left(x^2+\\dfrac{1}{x^2+1}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac{x^3}{3}+\\tan^{-1}x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use a logarithm without the derivative, or add a spare term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Divide first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^3}{3}+\\tan^{-1}x+C\\)",
+            "\\(\\dfrac{x^3}{3}+\\ln(x^2+1)+C\\)",
+            "\\(x^2+\\tan^{-1}x+C\\)",
+            "\\(\\dfrac{x^3}{3}+x+\\tan^{-1}x+C\\)"
           ],
           "answer": 0
         }
@@ -8596,6 +8698,53 @@
             "\\(\\dfrac12\\ln\\left|\\dfrac{\\sqrt{1+\\sin x}-1}{\\sqrt{1+\\sin x}+1}\\right|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of the integral \\(\\displaystyle\\int_0^4\\dfrac{1}{x+\\sqrt x}\\,dx\\) after making the substitution \\(u=\\sqrt x\\)?",
+          "hint": "Change the limits and dx.",
+          "steps": [
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=0,\\quad x=4\\Rightarrow u=2\\)"
+            },
+            {
+              "explain": "Write x in terms of u.",
+              "work": "\\(x=u^2,\\quad dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_0^2\\dfrac{2u\\,du}{u^2+u}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have wrong limits or divide by two instead of multiplying."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Limits first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^{16}\\dfrac{2u}{u^2+u}\\,du\\)",
+            "\\(\\displaystyle\\int_0^{16}\\dfrac{u}{2(u^2+u)}\\,du\\)",
+            "\\(\\displaystyle\\int_0^2\\dfrac{2u}{u^2+u}\\,du\\)",
+            "\\(\\displaystyle\\int_0^2\\dfrac{u}{2(u^2+u)}\\,du\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -16971,6 +17120,61 @@
             "\\(\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Recall the standard integral \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{x^2-a^2}}=\\ln\\left(x+\\sqrt{x^2-a^2}\\right)+C\\). Using this standard integral, find \\(\\displaystyle\\int\\sqrt{\\dfrac{x+1}{x-1}}\\,dx\\).",
+          "hint": "Multiply top and bottom so the bottom becomes one square root.",
+          "steps": [
+            {
+              "explain": "Multiply inside the root by the numerator, with x greater than one.",
+              "work": "\\(\\sqrt{\\dfrac{x+1}{x-1}}=\\dfrac{x+1}{\\sqrt{x^2-1}}\\)"
+            },
+            {
+              "explain": "Split the fraction.",
+              "work": "\\(\\dfrac{x}{\\sqrt{x^2-1}}+\\dfrac{1}{\\sqrt{x^2-1}}\\)"
+            },
+            {
+              "explain": "The first term is a reverse chain rule.",
+              "work": "\\(\\int\\dfrac{x}{\\sqrt{x^2-1}}\\,dx=\\sqrt{x^2-1}\\)"
+            },
+            {
+              "explain": "The second is the standard integral.",
+              "work": "\\(\\ln\\left(x+\\sqrt{x^2-1}\\right)\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\sqrt{x^2-1}+\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign or factor error or lose a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "standard integral",
+              "note": "Rationalise the top."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{x^2-1}+\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)",
+            "\\(\\sqrt{x^2-1}-\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)",
+            "\\(2\\sqrt{x^2-1}+\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)",
+            "\\(\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -21156,6 +21360,61 @@
             "\\(\\dfrac{e^{\\frac{\\pi}{2}}-e^{-\\frac{\\pi}{2}}}{2}\\)",
             "\\(e^{\\frac{\\pi}{2}}+e^{-\\frac{\\pi}{2}}\\)",
             "\\(0\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\sin^{-1}x\\,dx\\).",
+          "hint": "Treat the integrand as itself times one and integrate by parts.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=\\sin^{-1}x,\\quad dv=dx\\)"
+            },
+            {
+              "explain": "Differentiate and integrate.",
+              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(x\\sin^{-1}x-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "The remaining integral is a reverse chain rule.",
+              "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x\\sin^{-1}x+\\sqrt{1-x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign or factor error, or differentiate instead."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\sin^{-1}x+\\sqrt{1-x^2}+C\\)",
+            "\\(x\\sin^{-1}x-\\sqrt{1-x^2}+C\\)",
+            "\\(\\dfrac{1}{\\sqrt{1-x^2}}+C\\)",
+            "\\(x\\sin^{-1}x+\\dfrac12\\sqrt{1-x^2}+C\\)"
           ],
           "answer": 0
         }

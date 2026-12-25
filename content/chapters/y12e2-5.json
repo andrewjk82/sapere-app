@@ -924,6 +924,65 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac x2\\), or otherwise, evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\dfrac{1}{1+\\sin x}\\,dx\\).",
+          "hint": "The denominator becomes a perfect square.",
+          "steps": [
+            {
+              "explain": "Change variable.",
+              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\sin x=\\dfrac{2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow t=\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Simplify the integrand.",
+              "work": "\\(\\int_0^{\\frac{1}{\\sqrt3}}\\dfrac{2\\,dt}{(1+t)^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\dfrac{2}{1+t}\\right]_0^{\\frac{1}{\\sqrt3}}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2-\\dfrac{2\\sqrt3}{\\sqrt3+1}\\)"
+            },
+            {
+              "explain": "Rationalise.",
+              "work": "\\(2-\\sqrt3(\\sqrt3-1)=\\sqrt3-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others slip on the limits or rationalising."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Perfect square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt3-1\\)",
+            "\\(\\sqrt3+1\\)",
+            "\\(1-\\dfrac{\\sqrt3}{3}\\)",
+            "\\(2-\\dfrac{\\sqrt3}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

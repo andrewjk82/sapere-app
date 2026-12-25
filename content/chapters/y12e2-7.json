@@ -683,6 +683,69 @@
             "\\(\\left(5,\\dfrac{2\\pi}{3}\\right)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sydneygirls2021-ext2-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle of mass 5 kg moves in a straight line subject to a force \\(F\\). The particle was initially at rest at the origin. If \\(F=15-10e^{-t}\\), determine the displacement of the particle at time \\(t\\).",
+          "hint": "Find acceleration, then integrate twice.",
+          "steps": [
+            {
+              "explain": "Newton's second law.",
+              "work": "\\(5a=15-10e^{-t}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(a=3-2e^{-t}\\)"
+            },
+            {
+              "explain": "Integrate for velocity.",
+              "work": "\\(v=3t+2e^{-t}+C\\)"
+            },
+            {
+              "explain": "At rest at the start.",
+              "work": "\\(0=2+C\\Rightarrow C=-2\\)"
+            },
+            {
+              "explain": "Integrate again.",
+              "work": "\\(x=\\dfrac{3t^2}{2}-2e^{-t}-2t+D\\)"
+            },
+            {
+              "explain": "It starts at the origin.",
+              "work": "\\(0=-2+D\\Rightarrow D=2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x=\\dfrac{3t^2}{2}-2e^{-t}-2t+2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others fail an initial condition or forget to divide by the mass."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initially at rest",
+              "note": "Two constants."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{3t^2}{2}-2e^{-t}-2t+2\\)",
+            "\\(x=\\dfrac{3t^2}{2}+2e^{-t}-2t-2\\)",
+            "\\(x=\\dfrac{3t^2}{2}-2e^{-t}+2\\)",
+            "\\(x=\\dfrac{15t^2}{2}-10e^{-t}-10t+10\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5816,6 +5879,57 @@
             "\\(x=-2\\ln(1-t)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The acceleration of a particle is given by \\(\\ddot x=-\\dfrac{1}{v}\\). What is the displacement of the particle as a function of \\(v\\)?",
+          "hint": "Use the form of acceleration that links v and x.",
+          "steps": [
+            {
+              "explain": "Write the acceleration as",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{v}\\)"
+            },
+            {
+              "explain": "Divide by v.",
+              "work": "\\(\\dfrac{dv}{dx}=-\\dfrac{1}{v^2}\\)"
+            },
+            {
+              "explain": "Turn it upside down.",
+              "work": "\\(\\dfrac{dx}{dv}=-v^2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(x=-\\dfrac{v^3}{3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not differentiate back to negative v squared."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "function of",
+              "note": "Invert dv/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 2",
+            "school": "Sydney Girls High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{1}{v}+C\\)",
+            "\\(x=-\\dfrac{v^3}{3}+C\\)",
+            "\\(x=-\\ln|v|+C\\)",
+            "\\(x=e^{-\\frac12v^2+C}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
