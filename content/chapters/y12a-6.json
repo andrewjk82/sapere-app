@@ -9717,22 +9717,22 @@
           "hint": "Read the period and the value at \\(x=0\\).",
           "steps": [
             {
-              "explain": "Read the graph at \\(x = 0\\).",
+              "explain": "The midline gives the vertical shift.",
               "work": "\\(y=-2\\)"
             },
             {
-              "explain": "Peaks are at \\(\\pm 4\\pi\\), so the period is \\(8\\pi\\).",
+              "explain": "The horizontal length of one cycle gives \\(b\\).",
               "work": "\\(\\dfrac{2\\pi}{b}=8\\pi\\Rightarrow b=\\dfrac14\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 240\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"18.4\" y1=\"115.0\" x2=\"415.2\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"421.6,115.0 413.6,118.2 413.6,111.8\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"213.0\" x2=\"220.0\" y2=\"17.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"220.0,11.4 223.2,19.4 216.8,19.4\" fill=\"#1e293b\"/><text x=\"431.6\" y=\"119.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"208.0\" y=\"19.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"31.5\" y1=\"117.2\" x2=\"31.5\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"31.5\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5π</text><line x1=\"69.2\" y1=\"117.2\" x2=\"69.2\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"69.2\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4π</text><line x1=\"106.9\" y1=\"117.2\" x2=\"106.9\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"106.9\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3π</text><line x1=\"144.6\" y1=\"117.2\" x2=\"144.6\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"144.6\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2π</text><line x1=\"182.3\" y1=\"117.2\" x2=\"182.3\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"182.3\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"257.7\" y1=\"117.2\" x2=\"257.7\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"257.7\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"295.4\" y1=\"117.2\" x2=\"295.4\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"295.4\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"333.1\" y1=\"117.2\" x2=\"333.1\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"333.1\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"370.8\" y1=\"117.2\" x2=\"370.8\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"370.8\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4π</text><line x1=\"408.5\" y1=\"117.2\" x2=\"408.5\" y2=\"112.8\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"408.5\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"217.0\" y1=\"199.0\" x2=\"223.0\" y2=\"199.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"203.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-3</text><line x1=\"217.0\" y1=\"171.0\" x2=\"223.0\" y2=\"171.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-2</text><line x1=\"217.0\" y1=\"143.0\" x2=\"223.0\" y2=\"143.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"147.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">-1</text><line x1=\"217.0\" y1=\"87.0\" x2=\"223.0\" y2=\"87.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"91.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"217.0\" y1=\"59.0\" x2=\"223.0\" y2=\"59.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"217.0\" y1=\"31.0\" x2=\"223.0\" y2=\"31.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"35.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"10\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polyline points=\"24.0,82.1 25.3,80.9 26.6,79.7 27.9,78.5 29.2,77.4 30.5,76.2 31.8,75.2 33.1,74.1 34.4,73.1 35.7,72.1 37.0,71.1 38.3,70.2 39.6,69.3 41.0,68.4 42.3,67.6 43.6,66.8 44.9,66.0 46.2,65.3 47.5,64.6 48.8,64.0 50.1,63.4 51.4,62.8 52.7,62.3 54.0,61.8 55.3,61.3 56.6,60.9 57.9,60.5 59.3,60.2 60.6,59.9 61.9,59.7 63.2,59.4 64.5,59.3 65.8,59.1 67.1,59.1 68.4,59.0 69.7,59.0 71.0,59.0 72.3,59.1 73.6,59.2 74.9,59.4 76.2,59.6 77.5,59.8 78.9,60.1 80.2,60.5 81.5,60.8 82.8,61.2 84.1,61.7 85.4,62.2 86.7,62.7 88.0,63.2 89.3,63.8 90.6,64.5 91.9,65.2 93.2,65.9 94.5,66.6 95.8,67.4 97.2,68.2 98.5,69.1 99.8,70.0 101.1,70.9 102.4,71.9 103.7,72.8 105.0,73.9 106.3,74.9 107.6,76.0 108.9,77.1 110.2,78.2 111.5,79.4 112.8,80.6 114.1,81.8 115.4,83.0 116.8,84.3 118.1,85.6 119.4,86.9 120.7,88.2 122.0,89.6 123.3,90.9 124.6,92.3 125.9,93.7 127.2,95.2 128.5,96.6 129.8,98.0 131.1,99.5 132.4,101.0 133.7,102.4 135.1,103.9 136.4,105.4 137.7,106.9 139.0,108.4 140.3,110.0 141.6,111.5 142.9,113.0 144.2,114.5 145.5,116.1 146.8,117.6 148.1,119.1 149.4,120.6 150.7,122.1 152.0,123.6 153.3,125.1 154.7,126.6 156.0,128.1 157.3,129.6 158.6,131.1 159.9,132.5 161.2,134.0 162.5,135.4 163.8,136.8 165.1,138.2 166.4,139.6 167.7,140.9 169.0,142.3 170.3,143.6 171.6,144.9 173.0,146.2 174.3,147.4 175.6,148.7 176.9,149.9 178.2,151.1 179.5,152.2 180.8,153.3 182.1,154.4 183.4,155.5 184.7,156.5 186.0,157.5 187.3,158.5 188.6,159.5 189.9,160.4 191.2,161.3 192.6,162.1 193.9,162.9 195.2,163.7 196.5,164.4 197.8,165.1 199.1,165.8 200.4,166.4 201.7,167.0 203.0,167.5 204.3,168.0 205.6,168.5 206.9,168.9 208.2,169.3 209.5,169.7 210.9,170.0 212.2,170.3 213.5,170.5 214.8,170.7 216.1,170.8 217.4,170.9 218.7,171.0 220.0,171.0 221.3,171.0 222.6,170.9 223.9,170.8 225.2,170.7 226.5,170.5 227.8,170.3 229.1,170.0 230.5,169.7 231.8,169.3 233.1,168.9 234.4,168.5 235.7,168.0 237.0,167.5 238.3,167.0 239.6,166.4 240.9,165.8 242.2,165.1 243.5,164.4 244.8,163.7 246.1,162.9 247.4,162.1 248.8,161.3 250.1,160.4 251.4,159.5 252.7,158.5 254.0,157.5 255.3,156.5 256.6,155.5 257.9,154.4 259.2,153.3 260.5,152.2 261.8,151.1 263.1,149.9 264.4,148.7 265.7,147.4 267.0,146.2 268.4,144.9 269.7,143.6 271.0,142.3 272.3,140.9 273.6,139.6 274.9,138.2 276.2,136.8 277.5,135.4 278.8,134.0 280.1,132.5 281.4,131.1 282.7,129.6 284.0,128.1 285.3,126.6 286.7,125.1 288.0,123.6 289.3,122.1 290.6,120.6 291.9,119.1 293.2,117.6 294.5,116.1 295.8,114.5 297.1,113.0 298.4,111.5 299.7,110.0 301.0,108.4 302.3,106.9 303.6,105.4 304.9,103.9 306.3,102.4 307.6,101.0 308.9,99.5 310.2,98.0 311.5,96.6 312.8,95.2 314.1,93.7 315.4,92.3 316.7,90.9 318.0,89.6 319.3,88.2 320.6,86.9 321.9,85.6 323.2,84.3 324.6,83.0 325.9,81.8 327.2,80.6 328.5,79.4 329.8,78.2 331.1,77.1 332.4,76.0 333.7,74.9 335.0,73.9 336.3,72.8 337.6,71.9 338.9,70.9 340.2,70.0 341.5,69.1 342.8,68.2 344.2,67.4 345.5,66.6 346.8,65.9 348.1,65.2 349.4,64.5 350.7,63.8 352.0,63.2 353.3,62.7 354.6,62.2 355.9,61.7 357.2,61.2 358.5,60.8 359.8,60.5 361.1,60.1 362.5,59.8 363.8,59.6 365.1,59.4 366.4,59.2 367.7,59.1 369.0,59.0 370.3,59.0 371.6,59.0 372.9,59.1 374.2,59.1 375.5,59.3 376.8,59.4 378.1,59.7 379.4,59.9 380.7,60.2 382.1,60.5 383.4,60.9 384.7,61.3 386.0,61.8 387.3,62.3 388.6,62.8 389.9,63.4 391.2,64.0 392.5,64.6 393.8,65.3 395.1,66.0 396.4,66.8 397.7,67.6 399.0,68.4 400.4,69.3 401.7,70.2 403.0,71.1 404.3,72.1 405.6,73.1 406.9,74.1 408.2,75.2 409.5,76.2 410.8,77.4 412.1,78.5 413.4,79.7 414.7,80.9 416.0,82.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"171.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"370.8\" cy=\"59.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"69.2\" cy=\"59.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"69.2\" y1=\"36.6\" x2=\"364.4\" y2=\"36.6\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"370.8,36.6 362.8,39.8 362.8,33.4\" fill=\"#dc2626\"/><line x1=\"370.8\" y1=\"36.6\" x2=\"75.6\" y2=\"36.6\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"69.2,36.6 77.2,33.4 77.2,39.8\" fill=\"#dc2626\"/><text x=\"295.4\" y=\"26.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">period 8π</text></svg>"
               }
             },
             {
-              "explain": "Test A at \\(x = 0\\).",
+              "explain": "Check the value at a known point.",
               "work": "\\(-2\\sin\\dfrac{\\pi}{2}=-2\\)"
             },
             {
-              "explain": "A fits both facts.",
+              "explain": "State amplitude and period.",
               "work": "Amplitude 2, period \\(8\\pi\\)."
             },
             {
@@ -9777,19 +9777,19 @@
               "hint": "Sine lies between \\(-1\\) and \\(1\\).",
               "steps": [
                 {
-                  "explain": "Maximum when sine is 1.",
+                  "explain": "Sine is at most 1.",
                   "work": "\\(N=3.6+5.1=8.7\\)"
                 },
                 {
-                  "explain": "Minimum when sine is −1.",
+                  "explain": "Sine is at least −1.",
                   "work": "\\(N=-3.6+5.1=1.5\\)"
                 },
                 {
-                  "explain": "N is in hundreds.",
+                  "explain": "Convert to the number of animals.",
                   "work": "\\(8.7\\times100=870\\)"
                 },
                 {
-                  "explain": "And.",
+                  "explain": "Do the same for the minimum.",
                   "work": "\\(1.5\\times100=150\\)"
                 },
                 {
@@ -9828,19 +9828,19 @@
               "hint": "Find the period.",
               "steps": [
                 {
-                  "explain": "Period formula.",
+                  "explain": "State the period formula.",
                   "work": "\\(T=\\dfrac{2\\pi}{b}\\)"
                 },
                 {
-                  "explain": "Here b.",
+                  "explain": "Read the coefficient of \\(t\\).",
                   "work": "\\(b=\\dfrac{5\\pi}{28}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Divide.",
                   "work": "\\(T=\\dfrac{56}{5}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Write as a decimal.",
                   "work": "\\(11.2\\)"
                 },
                 {
@@ -9879,7 +9879,7 @@
               "hint": "Solve \\(\\sin\\theta=-\\dfrac12\\).",
               "steps": [
                 {
-                  "explain": "330 applications means \\(N = 3.3\\).",
+                  "explain": "Set the model equal to the level.",
                   "work": "\\(3.6\\sin\\theta+5.1=3.3\\)"
                 },
                 {
@@ -9887,15 +9887,15 @@
                   "work": "\\(\\sin\\theta=-\\dfrac12\\)"
                 },
                 {
-                  "explain": "Below this level.",
+                  "explain": "Find the interval where sine is below this.",
                   "work": "\\(\\dfrac{7\\pi}{6}<\\theta<\\dfrac{11\\pi}{6}\\)"
                 },
                 {
-                  "explain": "That is one third of a cycle.",
+                  "explain": "It is a fraction of the cycle.",
                   "work": "\\(\\dfrac13\\times11.2\\)"
                 },
                 {
-                  "explain": "At least 330 is the other two thirds.",
+                  "explain": "The rest of the cycle is the time above.",
                   "work": "\\(\\dfrac23\\times11.2=7\\dfrac7{15}\\)"
                 },
                 {
@@ -31114,19 +31114,19 @@
           "hint": "\\(\\int\\sin ax\\,dx=-\\dfrac1a\\cos ax\\).",
           "steps": [
             {
-              "explain": "First term.",
+              "explain": "Integrate the power term.",
               "work": "\\(6x^2\\to2x^3\\)"
             },
             {
-              "explain": "Integral of sine.",
+              "explain": "Integrate sine of \\(x\\) over 3: divide by one third.",
               "work": "\\(\\int\\sin\\dfrac x3dx=-3\\cos\\dfrac x3\\)"
             },
             {
-              "explain": "Subtracting a negative gives plus.",
+              "explain": "The minus signs combine.",
               "work": "\\(+3\\cos\\dfrac x3\\)"
             },
             {
-              "explain": "Result.",
+              "explain": "Add the constant.",
               "work": "\\(2x^3+3\\cos\\dfrac x3+C\\)"
             },
             {

@@ -15395,7 +15395,7 @@
               "hint": "Total area is 1.",
               "steps": [
                 {
-                  "explain": "Total probability is 1.",
+                  "explain": "The total area under a density is 1.",
                   "work": "\\(k\\int_0^{30}(30x^3-x^4)\\,dx=1\\)"
                 },
                 {
@@ -15403,7 +15403,7 @@
                   "work": "\\(k\\left[\\dfrac{15x^4}{2}-\\dfrac{x^5}{5}\\right]_0^{30}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the limit.",
                   "work": "\\(k(6\\,075\\,000-4\\,860\\,000)\\)"
                 },
                 {
@@ -15411,7 +15411,7 @@
                   "work": "\\(1\\,215\\,000k=1\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=\\dfrac1{1215000}\\)"
                 }
               ],
@@ -15441,19 +15441,19 @@
               "hint": "Show the area up to 20.586 is one half.",
               "steps": [
                 {
-                  "explain": "The median splits the area in half.",
+                  "explain": "The median has half the probability below it.",
                   "work": "\\(F(m)=0.5\\)"
                 },
                 {
-                  "explain": "Write F.",
+                  "explain": "Write the cumulative function.",
                   "work": "\\(F(x)=\\dfrac{1}{1215000}\\left(\\dfrac{15x^4}{2}-\\dfrac{x^5}{5}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute 20.586.",
+                  "explain": "Check the given value.",
                   "work": "\\(F(20.586)\\approx0.5000\\)"
                 },
                 {
-                  "explain": "So the median is about this value.",
+                  "explain": "So this is the median.",
                   "work": "\\(m\\approx20.586\\)"
                 }
               ],
@@ -15483,19 +15483,19 @@
               "hint": "Use \\(1-F(10)\\).",
               "steps": [
                 {
-                  "explain": "Since 30 is the top.",
+                  "explain": "Use the complement.",
                   "work": "\\(P(10<X<30)=1-F(10)\\)"
                 },
                 {
-                  "explain": "Find \\(F(10)\\).",
+                  "explain": "Evaluate the cumulative function at 10.",
                   "work": "\\(F(10)=\\dfrac{75\\,000-20\\,000}{1\\,215\\,000}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Simplify.",
                   "work": "\\(F(10)\\approx0.0453\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract from 1.",
                   "work": "\\(0.9547\\approx0.95\\)"
                 },
                 {
@@ -25397,23 +25397,23 @@
           "hint": "Count standard deviations from the mean.",
           "steps": [
             {
-              "explain": "Lower score.",
+              "explain": "Turn the lower score into a z-score.",
               "work": "\\(z=\\dfrac{53-61}{8}=-1\\)"
             },
             {
-              "explain": "Upper score.",
+              "explain": "Turn the upper score into a z-score.",
               "work": "\\(z=\\dfrac{85-61}{8}=3\\)"
             },
             {
-              "explain": "From −1 to 0 is half of 68%.",
+              "explain": "The part below the mean is from one standard deviation below.",
               "work": "\\(34\\%\\)"
             },
             {
-              "explain": "From 0 to 3 is half of 99.7%.",
+              "explain": "The part above the mean is up to three standard deviations.",
               "work": "\\(49.85\\%\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the two parts.",
               "work": "\\(83.85\\%\\)"
             },
             {
@@ -25458,7 +25458,7 @@
               "hint": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
               "steps": [
                 {
-                  "explain": "Formula.",
+                  "explain": "Write the z-score formula.",
                   "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
                 },
                 {
@@ -25470,7 +25470,7 @@
                   "work": "\\(z=-1.2\\)"
                 },
                 {
-                  "explain": "Below the mean, so negative.",
+                  "explain": "A negative value means below the mean.",
                   "work": "Correct sign."
                 },
                 {
@@ -25509,7 +25509,7 @@
               "hint": "Find the mass first.",
               "steps": [
                 {
-                  "explain": "Mass from the z-score.",
+                  "explain": "Find the mass for the given z-score.",
                   "work": "\\(x=34+1.8\\times5\\)"
                 },
                 {
@@ -25517,11 +25517,11 @@
                   "work": "\\(x=43\\ \\text{kg}\\)"
                 },
                 {
-                  "explain": "The top of the range is 34 kg.",
+                  "explain": "Compare with the other mass.",
                   "work": "\\(43-34\\)"
                 },
                 {
-                  "explain": "Mass to lose.",
+                  "explain": "State the difference.",
                   "work": "\\(9\\ \\text{kg}\\)"
                 },
                 {
@@ -25560,19 +25560,19 @@
               "hint": "Use symmetry.",
               "steps": [
                 {
-                  "explain": "38 kg is 0.8 above, 30 kg is 0.8 below.",
+                  "explain": "The bounds are symmetric z-scores.",
                   "work": "\\(z=\\pm0.8\\)"
                 },
                 {
-                  "explain": "From the mean to 38 kg.",
+                  "explain": "Use the information given for this value.",
                   "work": "\\(79-50=29\\%\\)"
                 },
                 {
-                  "explain": "So from 30 kg to the mean is also.",
+                  "explain": "Take the lower part.",
                   "work": "\\(29\\%\\)"
                 },
                 {
-                  "explain": "44 kg is \\(z = 2\\).",
+                  "explain": "Add the part from the empirical rule.",
                   "work": "\\(47.5\\%\\)"
                 },
                 {

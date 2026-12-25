@@ -8043,11 +8043,11 @@
               "hint": "Put \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Substitute \\(t = 0\\).",
+                  "explain": "Substitute the time.",
                   "work": "\\(v=\\dfrac{6}{\\sqrt4}\\)"
                 },
                 {
-                  "explain": "Square root.",
+                  "explain": "Simplify the root.",
                   "work": "\\(\\sqrt4=2\\)"
                 },
                 {
@@ -8055,7 +8055,7 @@
                   "work": "\\(v=3\\)"
                 },
                 {
-                  "explain": "Units.",
+                  "explain": "State units.",
                   "work": "\\(3\\ \\text{ms}^{-1}\\)"
                 },
                 {
@@ -8094,7 +8094,7 @@
               "hint": "Differentiate \\(v\\).",
               "steps": [
                 {
-                  "explain": "Write with a power.",
+                  "explain": "Write velocity with a negative power.",
                   "work": "\\(v=6(5t+4)^{-\\frac12}\\)"
                 },
                 {
@@ -8102,7 +8102,7 @@
                   "work": "\\(a=-15(5t+4)^{-\\frac32}\\)"
                 },
                 {
-                  "explain": "\\(At t = 9\\).",
+                  "explain": "Evaluate the inside.",
                   "work": "\\(5(9)+4=49\\)"
                 },
                 {
@@ -8145,7 +8145,7 @@
               "hint": "Integrate and use \\(x(0)=0\\).",
               "steps": [
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate velocity.",
                   "work": "\\(x=\\dfrac{6(5t+4)^{\\frac12}}{\\dfrac12\\times5}+C\\)"
                 },
                 {
@@ -8153,11 +8153,11 @@
                   "work": "\\(x=\\dfrac{12}{5}\\sqrt{5t+4}+C\\)"
                 },
                 {
-                  "explain": "\\(At t = 0\\), \\(x = 0\\).",
+                  "explain": "Use the starting position.",
                   "work": "\\(0=\\dfrac{24}{5}+C\\)"
                 },
                 {
-                  "explain": "So C.",
+                  "explain": "Solve for the constant.",
                   "work": "\\(C=-\\dfrac{24}{5}\\)"
                 },
                 {
@@ -19242,11 +19242,11 @@
               "hint": "Substitute \\(t=7\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the time into the model.",
                   "work": "\\(V=375e^{0.35}\\)"
                 },
                 {
-                  "explain": "Evaluate the power.",
+                  "explain": "Evaluate the exponential.",
                   "work": "\\(e^{0.35}\\approx1.4191\\)"
                 },
                 {
@@ -19254,7 +19254,7 @@
                   "work": "\\(V\\approx532.15\\)"
                 },
                 {
-                  "explain": "Round.",
+                  "explain": "Round to dollars.",
                   "work": "\\(\\$532\\)"
                 },
                 {
@@ -19293,19 +19293,19 @@
               "hint": "Solve using logs.",
               "steps": [
                 {
-                  "explain": "Set \\(V = 1200\\).",
+                  "explain": "Set the value to the target.",
                   "work": "\\(1200=375e^{0.05t}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by 375.",
                   "work": "\\(3.2=e^{0.05t}\\)"
                 },
                 {
-                  "explain": "Take logs.",
+                  "explain": "Take logarithms.",
                   "work": "\\(\\ln3.2=0.05t\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Solve for \\(t\\).",
                   "work": "\\(t\\approx23.3\\)"
                 },
                 {
@@ -19344,11 +19344,11 @@
               "hint": "Differentiate.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate the model.",
                   "work": "\\(\\dfrac{dV}{dt}=18.75e^{0.05t}\\)"
                 },
                 {
-                  "explain": "Substitute \\(t = 7\\).",
+                  "explain": "Substitute the time.",
                   "work": "\\(18.75e^{0.35}\\)"
                 },
                 {
@@ -19356,7 +19356,7 @@
                   "work": "\\(\\approx26.6\\)"
                 },
                 {
-                  "explain": "Units.",
+                  "explain": "Add units.",
                   "work": "\\(26.6\\ \\text{dollars per year}\\)"
                 },
                 {

@@ -6896,19 +6896,19 @@
           "hint": "Differentiate, then take the negative reciprocal.",
           "steps": [
             {
-              "explain": "Write as a product.",
+              "explain": "Write the function as a product.",
               "work": "\\(y=(4-x^2)e^{-3x}\\)"
             },
             {
-              "explain": "Product rule.",
+              "explain": "Differentiate with the product rule.",
               "work": "\\(y'=-2xe^{-3x}-3(4-x^2)e^{-3x}\\)"
             },
             {
-              "explain": "\\(At x = 0\\).",
+              "explain": "Substitute \\(x=0\\).",
               "work": "\\(y'=0-12=-12\\)"
             },
             {
-              "explain": "Normal gradient.",
+              "explain": "The normal gradient is the negative reciprocal.",
               "work": "\\(m=-\\dfrac{1}{-12}=\\dfrac1{12}\\)"
             },
             {

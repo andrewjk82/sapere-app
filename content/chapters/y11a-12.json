@@ -14163,19 +14163,19 @@
           "hint": "The first sock can be anything.",
           "steps": [
             {
-              "explain": "There are 12 socks.",
+              "explain": "Count the possible ordered outcomes for the first condition.",
               "work": "\\(6\\times2=12\\)"
             },
             {
-              "explain": "The first sock can be any sock.",
+              "explain": "The first selection is certain to satisfy it.",
               "work": "\\(P=1\\)"
             },
             {
-              "explain": "Only one of the remaining socks matches it.",
+              "explain": "Then only one of the remaining choices works.",
               "work": "\\(\\dfrac{1}{11}\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the two probabilities.",
               "work": "\\(1\\times\\dfrac1{11}=\\dfrac1{11}\\)"
             },
             {
@@ -19928,11 +19928,11 @@
               "hint": "The results are independent.",
               "steps": [
                 {
-                  "explain": "Multiply for both passing.",
+                  "explain": "Both passing is the product for independent events.",
                   "work": "\\(P(J)\\times0.65=0.533\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by the known probability.",
                   "work": "\\(P(J)=\\dfrac{0.533}{0.65}\\)"
                 },
                 {
@@ -19940,7 +19940,7 @@
                   "work": "\\(0.82\\)"
                 },
                 {
-                  "explain": "Check.",
+                  "explain": "Check the product.",
                   "work": "\\(0.82\\times0.65=0.533\\)"
                 },
                 {
@@ -19979,11 +19979,11 @@
               "hint": "Multiply the failing probabilities.",
               "steps": [
                 {
-                  "explain": "Jordan fails.",
+                  "explain": "Find the chance of not passing for the first.",
                   "work": "\\(1-0.82=0.18\\)"
                 },
                 {
-                  "explain": "Riley fails.",
+                  "explain": "Find it for the second.",
                   "work": "\\(1-0.65=0.35\\)"
                 },
                 {
@@ -19991,7 +19991,7 @@
                   "work": "\\(0.18\\times0.35\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "State the result.",
                   "work": "\\(0.063\\)"
                 },
                 {
@@ -20030,7 +20030,7 @@
               "hint": "Complement of both passing.",
               "steps": [
                 {
-                  "explain": "At least one fails is not both pass.",
+                  "explain": "At least one failing is the complement of both passing.",
                   "work": "\\(1-P(\\text{both pass})\\)"
                 },
                 {
@@ -20042,7 +20042,7 @@
                   "work": "\\(0.467\\)"
                 },
                 {
-                  "explain": "Makes sense.",
+                  "explain": "Check that it makes sense.",
                   "work": "Larger than both failing."
                 },
                 {

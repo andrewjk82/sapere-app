@@ -11927,19 +11927,19 @@
               "hint": "Use the calculator.",
               "steps": [
                 {
-                  "explain": "Enter the data in statistics mode.",
+                  "explain": "Enter mass and length in regression mode.",
                   "work": "m as x and l as y."
                 },
                 {
-                  "explain": "Read r.",
+                  "explain": "Read the coefficient.",
                   "work": "\\(r\\approx0.9908\\)"
                 },
                 {
-                  "explain": "Two significant figures.",
+                  "explain": "Round.",
                   "work": "\\(r\\approx0.99\\)"
                 },
                 {
-                  "explain": "Describe.",
+                  "explain": "Interpret its size and sign.",
                   "work": "Close to +1: strong positive."
                 },
                 {
@@ -11986,11 +11986,11 @@
                   "work": "\\(B=0.1526\\)"
                 },
                 {
-                  "explain": "Two significant figures.",
+                  "explain": "Round.",
                   "work": "\\(A=210,\\ B=0.15\\)"
                 },
                 {
-                  "explain": "Equation.",
+                  "explain": "Write the line.",
                   "work": "\\(l=210+0.15m\\)"
                 },
                 {
@@ -12029,7 +12029,7 @@
               "hint": "Solve for \\(m\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the length.",
                   "work": "\\(275=210+0.15m\\)"
                 },
                 {
@@ -12037,7 +12037,7 @@
                   "work": "\\(65=0.15m\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by 0.15.",
                   "work": "\\(m=433.3\\)"
                 },
                 {

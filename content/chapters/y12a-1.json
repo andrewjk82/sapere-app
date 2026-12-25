@@ -14589,11 +14589,11 @@
               "hint": "\\(a+12d\\).",
               "steps": [
                 {
-                  "explain": "First term and difference.",
+                  "explain": "Note the first term and common difference.",
                   "work": "\\(a=6,\\ d=11\\)"
                 },
                 {
-                  "explain": "Formula.",
+                  "explain": "Write the term formula.",
                   "work": "\\(T_{13}=a+12d\\)"
                 },
                 {
@@ -14640,19 +14640,19 @@
               "hint": "Use \\(S_n=\\dfrac n2(2a+(n-1)d)\\).",
               "steps": [
                 {
-                  "explain": "Formula.",
+                  "explain": "Write the sum formula.",
                   "work": "\\(S_{21}=\\dfrac{21}{2}(2a+20d)\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the values.",
                   "work": "\\(\\dfrac{21}{2}(12+220)\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Simplify.",
                   "work": "\\(\\dfrac{21}{2}\\times232\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Multiply.",
                   "work": "\\(2436\\)"
                 },
                 {
@@ -21736,19 +21736,19 @@
           "hint": "Divide the two terms.",
           "steps": [
             {
-              "explain": "Write both terms.",
+              "explain": "Write both given terms using \\(a\\) and \\(r\\).",
               "work": "\\(ar^2=21.6,\\quad ar^4=31.104\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide to eliminate \\(a\\).",
               "work": "\\(r^2=1.44\\)"
             },
             {
-              "explain": "Square root.",
+              "explain": "Take both square roots.",
               "work": "\\(r=\\pm1.2\\)"
             },
             {
-              "explain": "Find a.",
+              "explain": "Find \\(a\\).",
               "work": "\\(a=\\dfrac{21.6}{1.44}=15\\)"
             },
             {
@@ -46433,11 +46433,11 @@
               "hint": "\\(32\\times0.95^3\\).",
               "steps": [
                 {
-                  "explain": "Geometric with ratio 0.95.",
+                  "explain": "Each recharge is a fixed fraction of the one before.",
                   "work": "\\(a=32,\\ r=0.95\\)"
                 },
                 {
-                  "explain": "After the third recharge.",
+                  "explain": "The fourth term uses three factors.",
                   "work": "\\(32\\times0.95^3\\)"
                 },
                 {
@@ -46484,11 +46484,11 @@
               "hint": "Limiting sum.",
               "steps": [
                 {
-                  "explain": "All the charges form a series.",
+                  "explain": "Total time is a geometric series.",
                   "work": "\\(32+30.4+28.88+\\ldots\\)"
                 },
                 {
-                  "explain": "Limiting sum.",
+                  "explain": "Use the limiting sum.",
                   "work": "\\(S=\\dfrac{a}{1-r}\\)"
                 },
                 {
@@ -46535,15 +46535,15 @@
               "hint": "Solve \\(32\\times0.95^n<2\\).",
               "steps": [
                 {
-                  "explain": "Set up.",
+                  "explain": "Set the term below 2.",
                   "work": "\\(32\\times0.95^n<2\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by 32.",
                   "work": "\\(0.95^n<\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "Take logs; the sign flips.",
+                  "explain": "Take logarithms; the sign flips because the log is negative.",
                   "work": "\\(n>\\dfrac{\\ln\\dfrac{1}{16}}{\\ln0.95}\\)"
                 },
                 {
@@ -46551,7 +46551,7 @@
                   "work": "\\(n>54.05\\)"
                 },
                 {
-                  "explain": "First whole number.",
+                  "explain": "Round up.",
                   "work": "\\(n=55\\)"
                 },
                 {
@@ -55043,19 +55043,19 @@
           "hint": "Use \\(S=\\dfrac{a}{1-r}\\).",
           "steps": [
             {
-              "explain": "Limiting sum formula.",
+              "explain": "State the limiting sum formula.",
               "work": "\\(S=\\dfrac{a}{1-r}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the sum and first term.",
               "work": "\\(10.5=\\dfrac{15}{1-r}\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Make the bracket the subject.",
               "work": "\\(1-r=\\dfrac{15}{10.5}=\\dfrac{10}{7}\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for the ratio; its size is less than 1.",
               "work": "\\(r=-\\dfrac37\\)"
             },
             {

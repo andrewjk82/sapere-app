@@ -15250,23 +15250,23 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Factor out 3.",
+              "explain": "Take 3 out of the terms in \\(x\\).",
               "work": "\\(y=3(x^2+8x)+33\\)"
             },
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square inside.",
               "work": "\\(y=3\\left((x+4)^2-16\\right)+33\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Expand and combine constants.",
               "work": "\\(y=3(x+4)^2-15\\)"
             },
             {
-              "explain": "Read the transformations.",
+              "explain": "Read the values.",
               "work": "\\(k=3,\\ p=-4,\\ q=-15\\)"
             },
             {
-              "explain": "p is negative because the shift is to the left.",
+              "explain": "Translate into words.",
               "work": "4 units left."
             },
             {
@@ -25579,19 +25579,19 @@
           "hint": "Factorise inside the log.",
           "steps": [
             {
-              "explain": "Factorise.",
+              "explain": "Factorise inside the logarithm to see the horizontal changes.",
               "work": "\\(y=\\log_e3(x-1)\\)"
             },
             {
-              "explain": "Replacing x with \\(3x\\) compresses by one third.",
+              "explain": "Start from the basic curve with the factor.",
               "work": "\\(y=\\log_e3x\\)"
             },
             {
-              "explain": "Replacing x with x − 1 shifts right 1.",
+              "explain": "Then replace \\(x\\) with \\(x-1\\).",
               "work": "\\(y=\\log_e3(x-1)\\)"
             },
             {
-              "explain": "So C.",
+              "explain": "Name the transformations in order.",
               "work": "Dilate then translate."
             },
             {
@@ -34683,19 +34683,19 @@
           "hint": "Even: \\(g(-x)=g(x)\\). Odd: \\(f(-x)=-f(x)\\).",
           "steps": [
             {
-              "explain": "g is even.",
+              "explain": "An even function gives the same value for opposite inputs.",
               "work": "\\(g(-3)=g(3)=-5\\)"
             },
             {
-              "explain": "f is odd.",
+              "explain": "An odd function changes sign.",
               "work": "\\(f(-5)=-f(5)=3\\)"
             },
             {
-              "explain": "First term.",
+              "explain": "Work from the inside out.",
               "work": "\\(f(g(-3))=f(-5)=3\\)"
             },
             {
-              "explain": "Second term.",
+              "explain": "Do the same for the other composition.",
               "work": "\\(g(f(-5))=g(3)=-5\\)"
             },
             {

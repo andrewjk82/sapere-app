@@ -7773,11 +7773,11 @@
               "hint": "Use a common denominator.",
               "steps": [
                 {
-                  "explain": "Common denominator.",
+                  "explain": "Write over a common denominator.",
                   "work": "\\(\\dfrac{(\\sin x-1)-(\\sin x+1)}{(\\sin x+1)(\\sin x-1)}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the top.",
                   "work": "\\(\\dfrac{-2}{\\sin^2x-1}\\)"
                 },
                 {
@@ -7785,7 +7785,7 @@
                   "work": "\\(\\sin^2x-1=-\\cos^2x\\)"
                 },
                 {
-                  "explain": "Cancel the signs.",
+                  "explain": "Simplify the signs.",
                   "work": "\\(\\dfrac{2}{\\cos^2x}=2\\sec^2x\\)"
                 }
               ],
@@ -7815,19 +7815,19 @@
               "hint": "Take out \\(\\dfrac13\\).",
               "steps": [
                 {
-                  "explain": "Factor out one third.",
+                  "explain": "Use the result of part (a).",
                   "work": "\\(\\dfrac13\\int_0^{\\frac\\pi4}2\\sec^2x\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate secant squared.",
                   "work": "\\(\\dfrac23\\left[\\tan x\\right]_0^{\\frac\\pi4}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the limits.",
                   "work": "\\(\\dfrac23(1-0)\\)"
                 },
                 {
-                  "explain": "Result.",
+                  "explain": "Evaluate.",
                   "work": "\\(\\dfrac23\\)"
                 },
                 {
