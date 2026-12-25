@@ -6674,6 +6674,179 @@
             "\\(\\dfrac{1}{3}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sgs2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(y=x\\tan^{-1}(2x)\\), find \\(y'\\).",
+          "hint": "This is a product of x and an inverse tangent.",
+          "steps": [
+            {
+              "explain": "y is a product of two functions of x, so use the product rule.",
+              "work": "\\(y'=vu'+uv'\\)"
+            },
+            {
+              "explain": "Name the two factors and differentiate the first.",
+              "work": "\\(u=x\\Rightarrow u'=1\\)"
+            },
+            {
+              "explain": "Differentiate the second with the chain rule. The inside is 2x.",
+              "work": "\\(v=\\tan^{-1}(2x)\\)\n\\(v'=\\dfrac{2}{1+(2x)^2}=\\dfrac{2}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Put the pieces into the product rule.",
+              "work": "\\(y'=\\tan^{-1}(2x)\\times1+x\\times\\dfrac{2}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Tidy up.",
+              "work": "\\(y'=\\tan^{-1}(2x)+\\dfrac{2x}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the 2 from the chain rule. C squares only the x. D differentiates only the inverse tangent."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Product rule plus chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}(2x)+\\dfrac{2x}{1+4x^2}\\)",
+            "\\(\\tan^{-1}(2x)+\\dfrac{x}{1+4x^2}\\)",
+            "\\(\\tan^{-1}(2x)+\\dfrac{2x}{1+2x^2}\\)",
+            "\\(\\dfrac{2}{1+4x^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-e1-q12d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{9+16x^2}\\,dx\\).",
+          "hint": "Write the denominator as a sum of two squares.",
+          "steps": [
+            {
+              "explain": "Write both terms of the denominator as squares to match the inverse tangent form.",
+              "work": "\\(9+16x^2=3^2+(4x)^2\\)"
+            },
+            {
+              "explain": "The reference formula needs the derivative of 4x on top.",
+              "work": "\\(\\displaystyle\\int\\dfrac{f'(x)}{a^2+[f(x)]^2}dx=\\dfrac1a\\tan^{-1}\\dfrac{f(x)}{a}+C\\)"
+            },
+            {
+              "explain": "Put a 4 on top and compensate with one quarter outside.",
+              "work": "\\(\\dfrac14\\displaystyle\\int\\dfrac{4}{3^2+(4x)^2}dx\\)"
+            },
+            {
+              "explain": "Apply the formula with a = 3 and f(x) = 4x.",
+              "work": "\\(\\dfrac14\\times\\dfrac13\\tan^{-1}\\dfrac{4x}{3}+C\\)"
+            },
+            {
+              "explain": "Multiply the fractions.",
+              "work": "\\(\\dfrac1{12}\\tan^{-1}\\dfrac{4x}{3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B misses the one quarter, C misses the one third, D inverts the ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Match the standard form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{12}\\tan^{-1}\\dfrac{4x}{3}+C\\)",
+            "\\(\\dfrac13\\tan^{-1}\\dfrac{4x}{3}+C\\)",
+            "\\(\\dfrac14\\tan^{-1}\\dfrac{4x}{3}+C\\)",
+            "\\(\\dfrac{1}{12}\\tan^{-1}\\dfrac{3x}{4}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\dfrac{d}{dx}\\cos^{-1}\\left(\\dfrac1x-1\\right)\\), expressing your answer in the form \\(\\dfrac{1}{p\\sqrt{q-1}}\\) where \\(p\\) and \\(q\\) are expressions in terms of \\(x\\). You may assume \\(x>\\dfrac12\\).",
+          "hint": "Use the chain rule for inverse cosine, then simplify inside the root.",
+          "steps": [
+            {
+              "explain": "Use the chain rule form of the inverse cosine derivative.",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}f(x)=\\dfrac{-f'(x)}{\\sqrt{1-[f(x)]^2}}\\)"
+            },
+            {
+              "explain": "Differentiate the inside function.",
+              "work": "\\(f(x)=x^{-1}-1\\)\n\\(f'(x)=-\\dfrac{1}{x^2}\\)"
+            },
+            {
+              "explain": "Substitute. The two negatives cancel.",
+              "work": "\\(\\dfrac{\\frac{1}{x^2}}{\\sqrt{1-\\left(\\frac{1-x}{x}\\right)^2}}\\)"
+            },
+            {
+              "explain": "Put the expression under the root over one denominator.",
+              "work": "\\(1-\\dfrac{(1-x)^2}{x^2}=\\dfrac{x^2-(1-x)^2}{x^2}\\)"
+            },
+            {
+              "explain": "Expand and simplify the numerator.",
+              "work": "\\(x^2-(1-2x+x^2)=2x-1\\)"
+            },
+            {
+              "explain": "Take the root. Since x is positive, √(x²) = x.",
+              "work": "\\(\\dfrac{\\sqrt{2x-1}}{x}\\)"
+            },
+            {
+              "explain": "Divide 1/x² by this.",
+              "work": "\\(\\dfrac{1}{x^2}\\times\\dfrac{x}{\\sqrt{2x-1}}=\\dfrac{1}{x\\sqrt{2x-1}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the x from the root. C expands the square wrongly. D adds an extra factor 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expressing your answer in the form",
+              "note": "p = x and q = 2x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{x\\sqrt{2x-1}}\\)",
+            "\\(\\dfrac{1}{x^2\\sqrt{2x-1}}\\)",
+            "\\(\\dfrac{1}{x\\sqrt{x-1}}\\)",
+            "\\(\\dfrac{1}{2x\\sqrt{2x-1}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -18146,6 +18319,65 @@
             "\\(\\dfrac{3}{4}\\)",
             "\\(\\dfrac{4}{3}\\)",
             "\\(\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use double angle formulae to find \\(\\displaystyle\\int\\sin^2x\\cos^2x\\,dx\\).",
+          "hint": "Combine sin x cos x first.",
+          "steps": [
+            {
+              "explain": "Use the sine double angle formula to combine the two functions.",
+              "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(\\sin^2x\\cos^2x=\\dfrac14\\sin^22x\\)"
+            },
+            {
+              "explain": "Use the cosine double angle formula to remove the square.",
+              "work": "\\(\\sin^22x=\\dfrac12(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "So the integrand is",
+              "work": "\\(\\dfrac18(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "Integrate term by term. The integral of cos 4x is one quarter of sin 4x.",
+              "work": "\\(\\dfrac18\\left(x-\\dfrac14\\sin4x\\right)+C\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac x8-\\dfrac{\\sin4x}{32}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C forgets the one quarter. D uses one quarter instead of one eighth."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "double angle formulae",
+              "note": "Lower the powers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x}{8}-\\dfrac{\\sin4x}{32}+C\\)",
+            "\\(\\dfrac{x}{8}+\\dfrac{\\sin4x}{32}+C\\)",
+            "\\(\\dfrac{x}{8}-\\dfrac{\\sin4x}{8}+C\\)",
+            "\\(\\dfrac{x}{4}-\\dfrac{\\sin4x}{16}+C\\)"
           ],
           "answer": 0
         }

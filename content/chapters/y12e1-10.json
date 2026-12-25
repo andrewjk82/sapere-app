@@ -9378,6 +9378,295 @@
             "\\(\\dfrac{\\sqrt3\\,V}{2}\\) m/s"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In this question take upwards as positive, \\(g\\doteqdot10\\,\\mathrm{m\\,s^{-2}}\\) and ignore air resistance. A tennis ball is hit from a point \\(2\\) metres above a level court. The vertical component of the velocity of the ball immediately after being hit is \\(12\\,\\mathrm{m\\,s^{-1}}\\) upwards.",
+          "parts": [
+            {
+              "id": "sgs2021-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write an expression for \\(\\dot{y}\\), the vertical component of the ball's velocity \\(t\\) seconds after being hit.",
+              "hint": "Integrate the acceleration and use the starting velocity.",
+              "steps": [
+                {
+                  "explain": "The only force is gravity, acting downwards, so the vertical acceleration is negative.",
+                  "work": "\\(\\ddot{y}=-10\\)"
+                },
+                {
+                  "explain": "Integrate once with respect to time to get velocity.",
+                  "work": "\\(\\dot{y}=-10t+C\\)"
+                },
+                {
+                  "explain": "Use the initial condition: at t = 0 the vertical velocity is 12.",
+                  "work": "\\(12=0+C\\Rightarrow C=12\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(\\dot{y}=12-10t\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C have the wrong signs. D uses half of g, which belongs to displacement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vertical component",
+                  "note": "Integrate the acceleration."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dot{y}=12-10t\\)",
+                "\\(\\dot{y}=12+10t\\)",
+                "\\(\\dot{y}=10t-12\\)",
+                "\\(\\dot{y}=12-5t\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q11cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence find how long it takes for the ball to reach its maximum height above the court.",
+              "hint": "At the top the vertical velocity is zero.",
+              "steps": [
+                {
+                  "explain": "At the highest point the ball is neither rising nor falling.",
+                  "work": "\\(\\dot{y}=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 240\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.4\" y1=\"200.0\" x2=\"468.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"474.0,200.0 467.0,202.8 467.0,197.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"214.4\" x2=\"45.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,12.8 47.8,19.8 42.2,19.8\" fill=\"#1e293b\"/><text x=\"483.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"45.0\" y=\"5.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"45.0,164.0 46.3,162.2 47.6,160.3 48.9,158.5 50.2,156.7 51.5,155.0 52.8,153.2 54.1,151.4 55.4,149.7 56.7,148.0 58.0,146.2 59.3,144.5 60.6,142.9 61.9,141.2 63.2,139.5 64.5,137.9 65.8,136.2 67.1,134.6 68.4,133.0 69.7,131.4 71.0,129.8 72.3,128.2 73.6,126.7 74.9,125.1 76.2,123.6 77.5,122.1 78.8,120.6 80.1,119.1 81.4,117.6 82.7,116.1 84.0,114.7 85.3,113.2 86.6,111.8 87.9,110.4 89.2,109.0 90.5,107.6 91.8,106.2 93.1,104.8 94.4,103.5 95.7,102.2 97.0,100.8 98.3,99.5 99.6,98.2 100.9,96.9 102.1,95.7 103.4,94.4 104.7,93.2 106.0,91.9 107.3,90.7 108.6,89.5 109.9,88.3 111.2,87.1 112.5,86.0 113.8,84.8 115.1,83.7 116.4,82.5 117.7,81.4 119.0,80.3 120.3,79.2 121.6,78.2 122.9,77.1 124.2,76.0 125.5,75.0 126.8,74.0 128.1,73.0 129.4,72.0 130.7,71.0 132.0,70.0 133.3,69.1 134.6,68.1 135.9,67.2 137.2,66.3 138.5,65.4 139.8,64.5 141.1,63.6 142.4,62.7 143.7,61.9 145.0,61.0 146.3,60.2 147.6,59.4 148.9,58.6 150.2,57.8 151.5,57.0 152.8,56.2 154.1,55.5 155.4,54.8 156.7,54.0 158.0,53.3 159.3,52.6 160.6,51.9 161.9,51.3 163.2,50.6 164.5,50.0 165.8,49.3 167.1,48.7 168.4,48.1 169.7,47.5 171.0,46.9 172.3,46.4 173.6,45.8 174.9,45.3 176.2,44.8 177.5,44.2 178.8,43.7 180.1,43.3 181.4,42.8 182.7,42.3 184.0,41.9 185.3,41.4 186.6,41.0 187.9,40.6 189.2,40.2 190.5,39.8 191.8,39.5 193.1,39.1 194.4,38.8 195.7,38.4 197.0,38.1 198.3,37.8 199.6,37.5 200.9,37.2 202.2,37.0 203.5,36.7 204.8,36.5 206.1,36.2 207.4,36.0 208.7,35.8 210.0,35.6 211.3,35.5 212.6,35.3 213.9,35.2 215.2,35.0 216.4,34.9 217.7,34.8 219.0,34.7 220.3,34.6 221.6,34.6 222.9,34.5 224.2,34.5 225.5,34.4 226.8,34.4 228.1,34.4 229.4,34.4 230.7,34.4 232.0,34.5 233.3,34.5 234.6,34.6 235.9,34.6 237.2,34.7 238.5,34.8 239.8,35.0 241.1,35.1 242.4,35.2 243.7,35.4 245.0,35.5 246.3,35.7 247.6,35.9 248.9,36.1 250.2,36.3 251.5,36.6 252.8,36.8 254.1,37.1 255.4,37.3 256.7,37.6 258.0,37.9 259.3,38.2 260.6,38.5 261.9,38.9 263.2,39.2 264.5,39.6 265.8,40.0 267.1,40.4 268.4,40.8 269.7,41.2 271.0,41.6 272.3,42.0 273.6,42.5 274.9,43.0 276.2,43.4 277.5,43.9 278.8,44.4 280.1,45.0 281.4,45.5 282.7,46.0 284.0,46.6 285.3,47.2 286.6,47.7 287.9,48.3 289.2,48.9 290.5,49.6 291.8,50.2 293.1,50.9 294.4,51.5 295.7,52.2 297.0,52.9 298.3,53.6 299.6,54.3 300.9,55.0 302.2,55.8 303.5,56.5 304.8,57.3 306.1,58.1 307.4,58.9 308.7,59.7 310.0,60.5 311.3,61.3 312.6,62.2 313.9,63.0 315.2,63.9 316.5,64.8 317.8,65.7 319.1,66.6 320.4,67.5 321.7,68.5 323.0,69.4 324.3,70.4 325.6,71.3 326.9,72.3 328.2,73.3 329.5,74.3 330.7,75.4 332.0,76.4 333.3,77.5 334.6,78.5 335.9,79.6 337.2,80.7 338.5,81.8 339.8,82.9 341.1,84.1 342.4,85.2 343.7,86.4 345.0,87.6 346.3,88.7 347.6,89.9 348.9,91.1 350.2,92.4 351.5,93.6 352.8,94.9 354.1,96.1 355.4,97.4 356.7,98.7 358.0,100.0 359.3,101.3 360.6,102.6 361.9,104.0 363.2,105.3 364.5,106.7 365.8,108.1 367.1,109.5 368.4,110.9 369.7,112.3 371.0,113.7 372.3,115.2 373.6,116.6 374.9,118.1 376.2,119.6 377.5,121.1 378.8,122.6 380.1,124.1 381.4,125.7 382.7,127.2 384.0,128.8 385.3,130.4 386.6,132.0 387.9,133.6 389.2,135.2 390.5,136.8 391.8,138.5 393.1,140.1 394.4,141.8 395.7,143.5 397.0,145.2 398.3,146.9 399.6,148.6 400.9,150.3 402.2,152.1 403.5,153.8 404.8,155.6 406.1,157.4 407.4,159.2 408.7,161.0 410.0,162.8 411.3,164.7 412.6,166.5 413.9,168.4 415.2,170.3 416.5,172.2 417.8,174.1 419.1,176.0 420.4,177.9 421.7,179.8 423.0,181.8 424.3,183.8 425.6,185.8 426.9,187.8 428.2,189.8 429.5,191.8 430.8,193.8 432.1,195.9 433.4,197.9 434.7,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"164.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"29.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><line x1=\"227.9\" y1=\"200.0\" x2=\"227.9\" y2=\"34.4\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"227.9\" cy=\"34.4\" r=\"4\" fill=\"#dc2626\"/><text x=\"227.9\" y=\"24.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">vertical velocity 0 at t = 1.2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the velocity from the previous part.",
+                  "work": "\\(12-10t=0\\)"
+                },
+                {
+                  "explain": "Add 10t to both sides.",
+                  "work": "\\(10t=12\\)"
+                },
+                {
+                  "explain": "Divide by 10.",
+                  "work": "\\(t=1.2\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B halves the answer. C doubles it. D rounds wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "Vertical velocity is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.2\\) seconds",
+                "\\(0.6\\) seconds",
+                "\\(2.4\\) seconds",
+                "\\(1.0\\) second"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q11ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write an expression for \\(y\\), the vertical displacement of the ball above the court \\(t\\) seconds after being hit.",
+              "hint": "Integrate the velocity and use the starting height.",
+              "steps": [
+                {
+                  "explain": "Displacement is the integral of velocity.",
+                  "work": "\\(y=\\displaystyle\\int(12-10t)\\,dt\\)"
+                },
+                {
+                  "explain": "Integrate term by term.",
+                  "work": "\\(y=12t-5t^2+D\\)"
+                },
+                {
+                  "explain": "The height is measured from the court and the ball starts 2 m above it.",
+                  "work": "\\(t=0,\\ y=2\\Rightarrow D=2\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(y=-5t^2+12t+2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the starting height. C forgets to halve. D has gravity upwards."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vertical displacement",
+                  "note": "Start height is the constant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=-5t^2+12t+2\\)",
+                "\\(y=-5t^2+12t\\)",
+                "\\(y=-10t^2+12t+2\\)",
+                "\\(y=5t^2+12t+2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q11civ",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find how much time passes between the ball being hit and the ball falling to the court. Give your answer as an exact value in seconds.",
+              "hint": "Set the height to zero and use the quadratic formula.",
+              "steps": [
+                {
+                  "explain": "The ball reaches the court when its height above the court is zero.",
+                  "work": "\\(-5t^2+12t+2=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 240\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.4\" y1=\"200.0\" x2=\"468.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"474.0,200.0 467.0,202.8 467.0,197.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"214.4\" x2=\"45.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,12.8 47.8,19.8 42.2,19.8\" fill=\"#1e293b\"/><text x=\"483.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"45.0\" y=\"5.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"45.0,164.0 46.3,162.2 47.6,160.3 48.9,158.5 50.2,156.7 51.5,155.0 52.8,153.2 54.1,151.4 55.4,149.7 56.7,148.0 58.0,146.2 59.3,144.5 60.6,142.9 61.9,141.2 63.2,139.5 64.5,137.9 65.8,136.2 67.1,134.6 68.4,133.0 69.7,131.4 71.0,129.8 72.3,128.2 73.6,126.7 74.9,125.1 76.2,123.6 77.5,122.1 78.8,120.6 80.1,119.1 81.4,117.6 82.7,116.1 84.0,114.7 85.3,113.2 86.6,111.8 87.9,110.4 89.2,109.0 90.5,107.6 91.8,106.2 93.1,104.8 94.4,103.5 95.7,102.2 97.0,100.8 98.3,99.5 99.6,98.2 100.9,96.9 102.1,95.7 103.4,94.4 104.7,93.2 106.0,91.9 107.3,90.7 108.6,89.5 109.9,88.3 111.2,87.1 112.5,86.0 113.8,84.8 115.1,83.7 116.4,82.5 117.7,81.4 119.0,80.3 120.3,79.2 121.6,78.2 122.9,77.1 124.2,76.0 125.5,75.0 126.8,74.0 128.1,73.0 129.4,72.0 130.7,71.0 132.0,70.0 133.3,69.1 134.6,68.1 135.9,67.2 137.2,66.3 138.5,65.4 139.8,64.5 141.1,63.6 142.4,62.7 143.7,61.9 145.0,61.0 146.3,60.2 147.6,59.4 148.9,58.6 150.2,57.8 151.5,57.0 152.8,56.2 154.1,55.5 155.4,54.8 156.7,54.0 158.0,53.3 159.3,52.6 160.6,51.9 161.9,51.3 163.2,50.6 164.5,50.0 165.8,49.3 167.1,48.7 168.4,48.1 169.7,47.5 171.0,46.9 172.3,46.4 173.6,45.8 174.9,45.3 176.2,44.8 177.5,44.2 178.8,43.7 180.1,43.3 181.4,42.8 182.7,42.3 184.0,41.9 185.3,41.4 186.6,41.0 187.9,40.6 189.2,40.2 190.5,39.8 191.8,39.5 193.1,39.1 194.4,38.8 195.7,38.4 197.0,38.1 198.3,37.8 199.6,37.5 200.9,37.2 202.2,37.0 203.5,36.7 204.8,36.5 206.1,36.2 207.4,36.0 208.7,35.8 210.0,35.6 211.3,35.5 212.6,35.3 213.9,35.2 215.2,35.0 216.4,34.9 217.7,34.8 219.0,34.7 220.3,34.6 221.6,34.6 222.9,34.5 224.2,34.5 225.5,34.4 226.8,34.4 228.1,34.4 229.4,34.4 230.7,34.4 232.0,34.5 233.3,34.5 234.6,34.6 235.9,34.6 237.2,34.7 238.5,34.8 239.8,35.0 241.1,35.1 242.4,35.2 243.7,35.4 245.0,35.5 246.3,35.7 247.6,35.9 248.9,36.1 250.2,36.3 251.5,36.6 252.8,36.8 254.1,37.1 255.4,37.3 256.7,37.6 258.0,37.9 259.3,38.2 260.6,38.5 261.9,38.9 263.2,39.2 264.5,39.6 265.8,40.0 267.1,40.4 268.4,40.8 269.7,41.2 271.0,41.6 272.3,42.0 273.6,42.5 274.9,43.0 276.2,43.4 277.5,43.9 278.8,44.4 280.1,45.0 281.4,45.5 282.7,46.0 284.0,46.6 285.3,47.2 286.6,47.7 287.9,48.3 289.2,48.9 290.5,49.6 291.8,50.2 293.1,50.9 294.4,51.5 295.7,52.2 297.0,52.9 298.3,53.6 299.6,54.3 300.9,55.0 302.2,55.8 303.5,56.5 304.8,57.3 306.1,58.1 307.4,58.9 308.7,59.7 310.0,60.5 311.3,61.3 312.6,62.2 313.9,63.0 315.2,63.9 316.5,64.8 317.8,65.7 319.1,66.6 320.4,67.5 321.7,68.5 323.0,69.4 324.3,70.4 325.6,71.3 326.9,72.3 328.2,73.3 329.5,74.3 330.7,75.4 332.0,76.4 333.3,77.5 334.6,78.5 335.9,79.6 337.2,80.7 338.5,81.8 339.8,82.9 341.1,84.1 342.4,85.2 343.7,86.4 345.0,87.6 346.3,88.7 347.6,89.9 348.9,91.1 350.2,92.4 351.5,93.6 352.8,94.9 354.1,96.1 355.4,97.4 356.7,98.7 358.0,100.0 359.3,101.3 360.6,102.6 361.9,104.0 363.2,105.3 364.5,106.7 365.8,108.1 367.1,109.5 368.4,110.9 369.7,112.3 371.0,113.7 372.3,115.2 373.6,116.6 374.9,118.1 376.2,119.6 377.5,121.1 378.8,122.6 380.1,124.1 381.4,125.7 382.7,127.2 384.0,128.8 385.3,130.4 386.6,132.0 387.9,133.6 389.2,135.2 390.5,136.8 391.8,138.5 393.1,140.1 394.4,141.8 395.7,143.5 397.0,145.2 398.3,146.9 399.6,148.6 400.9,150.3 402.2,152.1 403.5,153.8 404.8,155.6 406.1,157.4 407.4,159.2 408.7,161.0 410.0,162.8 411.3,164.7 412.6,166.5 413.9,168.4 415.2,170.3 416.5,172.2 417.8,174.1 419.1,176.0 420.4,177.9 421.7,179.8 423.0,181.8 424.3,183.8 425.6,185.8 426.9,187.8 428.2,189.8 429.5,191.8 430.8,193.8 432.1,195.9 433.4,197.9 434.7,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"164.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"29.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><circle cx=\"434.7\" cy=\"200.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"400.7\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">lands: y = 0</text><line x1=\"45.0\" y1=\"214.0\" x2=\"434.7\" y2=\"214.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"239.8\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">horizontal distance</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply through by −1 to make the leading coefficient positive.",
+                  "work": "\\(5t^2-12t-2=0\\)"
+                },
+                {
+                  "explain": "Apply the quadratic formula with a = 5, b = −12, c = −2.",
+                  "work": "\\(t=\\dfrac{12\\pm\\sqrt{144+40}}{10}\\)"
+                },
+                {
+                  "explain": "Simplify the surd: 184 = 4 × 46.",
+                  "work": "\\(t=\\dfrac{12\\pm2\\sqrt{46}}{10}=\\dfrac{6\\pm\\sqrt{46}}{5}\\)"
+                },
+                {
+                  "explain": "Time after the hit must be positive, and √46 is greater than 6, so take the plus sign.",
+                  "work": "\\(t=\\dfrac{6+\\sqrt{46}}{5}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has a sign error inside the root. C and D simplify the fraction wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Positive root only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{6+\\sqrt{46}}{5}\\)",
+                "\\(\\dfrac{6+\\sqrt{26}}{5}\\)",
+                "\\(\\dfrac{12+\\sqrt{46}}{5}\\)",
+                "\\(\\dfrac{6+\\sqrt{46}}{10}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q11cv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The ball initially leaves the racket at an angle of \\(60^\\circ\\) to the horizontal. Calculate the horizontal distance travelled by the ball during its flight. Give your answer in metres, correct to the nearest centimetre.",
+              "hint": "Find the horizontal velocity from the angle, then multiply by the time of flight.",
+              "steps": [
+                {
+                  "explain": "The vertical part of the launch velocity is V sin 60°, which equals 12.",
+                  "work": "\\(V\\sin60^\\circ=12\\)"
+                },
+                {
+                  "explain": "Solve for the launch speed.",
+                  "work": "\\(V=\\dfrac{12}{\\sin60^\\circ}=\\dfrac{24}{\\sqrt3}=8\\sqrt3\\)"
+                },
+                {
+                  "explain": "The horizontal part of the velocity is V cos 60° and it stays constant since there is no air resistance.",
+                  "work": "\\(\\dot{x}=8\\sqrt3\\times\\dfrac12=4\\sqrt3\\)"
+                },
+                {
+                  "explain": "Distance is constant speed times the flight time from the previous part.",
+                  "work": "\\(x=4\\sqrt3\\times\\dfrac{6+\\sqrt{46}}{5}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 240\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"27.4\" y1=\"200.0\" x2=\"468.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"474.0,200.0 467.0,202.8 467.0,197.2\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"214.4\" x2=\"45.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"45.0,12.8 47.8,19.8 42.2,19.8\" fill=\"#1e293b\"/><text x=\"483.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"45.0\" y=\"5.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"45.0,164.0 46.3,162.2 47.6,160.3 48.9,158.5 50.2,156.7 51.5,155.0 52.8,153.2 54.1,151.4 55.4,149.7 56.7,148.0 58.0,146.2 59.3,144.5 60.6,142.9 61.9,141.2 63.2,139.5 64.5,137.9 65.8,136.2 67.1,134.6 68.4,133.0 69.7,131.4 71.0,129.8 72.3,128.2 73.6,126.7 74.9,125.1 76.2,123.6 77.5,122.1 78.8,120.6 80.1,119.1 81.4,117.6 82.7,116.1 84.0,114.7 85.3,113.2 86.6,111.8 87.9,110.4 89.2,109.0 90.5,107.6 91.8,106.2 93.1,104.8 94.4,103.5 95.7,102.2 97.0,100.8 98.3,99.5 99.6,98.2 100.9,96.9 102.1,95.7 103.4,94.4 104.7,93.2 106.0,91.9 107.3,90.7 108.6,89.5 109.9,88.3 111.2,87.1 112.5,86.0 113.8,84.8 115.1,83.7 116.4,82.5 117.7,81.4 119.0,80.3 120.3,79.2 121.6,78.2 122.9,77.1 124.2,76.0 125.5,75.0 126.8,74.0 128.1,73.0 129.4,72.0 130.7,71.0 132.0,70.0 133.3,69.1 134.6,68.1 135.9,67.2 137.2,66.3 138.5,65.4 139.8,64.5 141.1,63.6 142.4,62.7 143.7,61.9 145.0,61.0 146.3,60.2 147.6,59.4 148.9,58.6 150.2,57.8 151.5,57.0 152.8,56.2 154.1,55.5 155.4,54.8 156.7,54.0 158.0,53.3 159.3,52.6 160.6,51.9 161.9,51.3 163.2,50.6 164.5,50.0 165.8,49.3 167.1,48.7 168.4,48.1 169.7,47.5 171.0,46.9 172.3,46.4 173.6,45.8 174.9,45.3 176.2,44.8 177.5,44.2 178.8,43.7 180.1,43.3 181.4,42.8 182.7,42.3 184.0,41.9 185.3,41.4 186.6,41.0 187.9,40.6 189.2,40.2 190.5,39.8 191.8,39.5 193.1,39.1 194.4,38.8 195.7,38.4 197.0,38.1 198.3,37.8 199.6,37.5 200.9,37.2 202.2,37.0 203.5,36.7 204.8,36.5 206.1,36.2 207.4,36.0 208.7,35.8 210.0,35.6 211.3,35.5 212.6,35.3 213.9,35.2 215.2,35.0 216.4,34.9 217.7,34.8 219.0,34.7 220.3,34.6 221.6,34.6 222.9,34.5 224.2,34.5 225.5,34.4 226.8,34.4 228.1,34.4 229.4,34.4 230.7,34.4 232.0,34.5 233.3,34.5 234.6,34.6 235.9,34.6 237.2,34.7 238.5,34.8 239.8,35.0 241.1,35.1 242.4,35.2 243.7,35.4 245.0,35.5 246.3,35.7 247.6,35.9 248.9,36.1 250.2,36.3 251.5,36.6 252.8,36.8 254.1,37.1 255.4,37.3 256.7,37.6 258.0,37.9 259.3,38.2 260.6,38.5 261.9,38.9 263.2,39.2 264.5,39.6 265.8,40.0 267.1,40.4 268.4,40.8 269.7,41.2 271.0,41.6 272.3,42.0 273.6,42.5 274.9,43.0 276.2,43.4 277.5,43.9 278.8,44.4 280.1,45.0 281.4,45.5 282.7,46.0 284.0,46.6 285.3,47.2 286.6,47.7 287.9,48.3 289.2,48.9 290.5,49.6 291.8,50.2 293.1,50.9 294.4,51.5 295.7,52.2 297.0,52.9 298.3,53.6 299.6,54.3 300.9,55.0 302.2,55.8 303.5,56.5 304.8,57.3 306.1,58.1 307.4,58.9 308.7,59.7 310.0,60.5 311.3,61.3 312.6,62.2 313.9,63.0 315.2,63.9 316.5,64.8 317.8,65.7 319.1,66.6 320.4,67.5 321.7,68.5 323.0,69.4 324.3,70.4 325.6,71.3 326.9,72.3 328.2,73.3 329.5,74.3 330.7,75.4 332.0,76.4 333.3,77.5 334.6,78.5 335.9,79.6 337.2,80.7 338.5,81.8 339.8,82.9 341.1,84.1 342.4,85.2 343.7,86.4 345.0,87.6 346.3,88.7 347.6,89.9 348.9,91.1 350.2,92.4 351.5,93.6 352.8,94.9 354.1,96.1 355.4,97.4 356.7,98.7 358.0,100.0 359.3,101.3 360.6,102.6 361.9,104.0 363.2,105.3 364.5,106.7 365.8,108.1 367.1,109.5 368.4,110.9 369.7,112.3 371.0,113.7 372.3,115.2 373.6,116.6 374.9,118.1 376.2,119.6 377.5,121.1 378.8,122.6 380.1,124.1 381.4,125.7 382.7,127.2 384.0,128.8 385.3,130.4 386.6,132.0 387.9,133.6 389.2,135.2 390.5,136.8 391.8,138.5 393.1,140.1 394.4,141.8 395.7,143.5 397.0,145.2 398.3,146.9 399.6,148.6 400.9,150.3 402.2,152.1 403.5,153.8 404.8,155.6 406.1,157.4 407.4,159.2 408.7,161.0 410.0,162.8 411.3,164.7 412.6,166.5 413.9,168.4 415.2,170.3 416.5,172.2 417.8,174.1 419.1,176.0 420.4,177.9 421.7,179.8 423.0,181.8 424.3,183.8 425.6,185.8 426.9,187.8 428.2,189.8 429.5,191.8 430.8,193.8 432.1,195.9 433.4,197.9 434.7,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"164.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"29.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><circle cx=\"434.7\" cy=\"200.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"400.7\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">lands: y = 0</text><line x1=\"45.0\" y1=\"214.0\" x2=\"434.7\" y2=\"214.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"239.8\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">horizontal distance</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Evaluate on a calculator and round to two decimal places.",
+                  "work": "\\(x\\approx17.71\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps sine and cosine for the horizontal speed. C and D double or triple the speed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest centimetre",
+                  "note": "Constant horizontal speed."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11cv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(17.71\\) m",
+                "\\(30.68\\) m",
+                "\\(35.43\\) m",
+                "\\(53.14\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },

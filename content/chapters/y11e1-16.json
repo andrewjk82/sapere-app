@@ -3217,6 +3217,191 @@
           },
           "answer": "The expression equals sin(θ − 3θ)/(sin θ cos θ) = −2, a constant.",
           "manual": true
+        },
+        {
+          "id": "sgs2021-e1-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The left diagram above shows two concentric circles with radii \\(R\\) and \\(r\\), \\(R>r>0\\). In the annulus between these circles \\(n\\) unit squares are arranged. One diagonal of each square lies on a radius of the larger circle, and the two circles intersect each square at the two vertices at the ends of this diagonal. Each square subtends an angle of \\(2\\theta\\) at the common centre of the circles. Each adjacent pair of squares intersect precisely once at a common vertex. The case \\(n=17\\) is shown completed to the right.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 300\" width=\"100%\" height=\"auto\" style=\"max-width:600px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"150\" r=\"92.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"150\" cy=\"150\" r=\"134.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"480\" cy=\"150\" r=\"92.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"480\" cy=\"150\" r=\"134.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"480.0\" cy=\"150.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"2\" fill=\"#1e293b\"/><path d=\"M198.6 71.6 L191.7 42.3 L220.9 35.5 L227.8 64.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M167.0 59.3 L150.0 34.6 L174.7 17.6 L191.7 42.3Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M133.0 59.3 L108.3 42.3 L125.3 17.6 L150.0 34.6Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M101.4 71.6 L72.2 64.7 L79.1 35.5 L108.3 42.3Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M76.4 94.4 L46.7 98.5 L42.5 68.8 L72.2 64.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"191.7\" y2=\"42.3\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"34.6\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"108.3\" y2=\"42.3\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"72.2\" y2=\"64.7\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"46.7\" y2=\"98.5\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><path d=\"M93.2 222.7 L96.9 252.5 L67.1 256.1 L63.4 226.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"96.9\" y2=\"252.5\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"63.4\" y2=\"226.4\" stroke=\"#1e293b\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><polyline points=\"118.5,177.8 118.9,178.3 119.4,178.7 119.8,179.2 120.3,179.7 120.7,180.1 121.2,180.6 121.7,181.0 122.2,181.4 122.6,181.9 123.1,182.3 123.6,182.7 124.1,183.1 124.7,183.5 125.2,183.9 125.7,184.3 126.2,184.6 126.8,185.0 127.3,185.3 127.9,185.7 128.4,186.0 129.0,186.4 129.5,186.7 130.1,187.0 130.7,187.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"114.3\" y=\"199.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2θ</text><line x1=\"150.0\" y1=\"150.0\" x2=\"65.0\" y2=\"162.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"58.6,162.8 66.1,158.6 67.0,164.9\" fill=\"#1e293b\"/><text x=\"105.4\" y=\"150.3\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><line x1=\"150.0\" y1=\"150.0\" x2=\"218.0\" y2=\"258.8\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"221.4,264.2 214.4,259.1 219.9,255.7\" fill=\"#1e293b\"/><text x=\"193.7\" y=\"199.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><path d=\"M480.0 57.7 L458.8 36.5 L480.0 15.3 L501.2 36.5Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M446.7 64.0 L419.2 51.8 L431.3 24.4 L458.8 36.5Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M417.8 81.8 L387.9 80.4 L389.3 50.5 L419.2 51.8Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M397.4 108.9 L369.0 118.4 L359.4 90.0 L387.9 80.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M388.1 141.5 L365.0 160.7 L345.9 137.6 L369.0 118.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M391.3 175.3 L376.7 201.5 L350.4 186.9 L365.0 160.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M406.4 205.6 L402.2 235.3 L372.5 231.2 L376.7 201.5Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M431.4 228.4 L438.3 257.7 L409.1 264.5 L402.2 235.3Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M463.0 240.7 L480.0 265.4 L455.3 282.4 L438.3 257.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M497.0 240.7 L521.7 257.7 L504.7 282.4 L480.0 265.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M528.6 228.4 L557.8 235.3 L550.9 264.5 L521.7 257.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M553.6 205.6 L583.3 201.5 L587.5 231.2 L557.8 235.3Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M568.7 175.3 L595.0 160.7 L609.6 186.9 L583.3 201.5Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M571.9 141.5 L591.0 118.4 L614.1 137.6 L595.0 160.7Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M562.6 108.9 L572.1 80.4 L600.6 90.0 L591.0 118.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M542.2 81.8 L540.8 51.8 L570.7 50.5 L572.1 80.4Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M513.3 64.0 L501.2 36.5 L528.7 24.4 L540.8 51.8Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "sgs2021-e1-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\).",
+              "hint": "Use the right triangle from the centre to a side vertex.",
+              "steps": [
+                {
+                  "explain": "A unit square has diagonals of length √2, so each half-diagonal is √2/2. The diagonals cross at right angles.",
+                  "work": "\\(\\text{half diagonal}=\\dfrac{\\sqrt2}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M30.0 110.0 L262.0 110.0 L262.0 48.0Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"324.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"48.0\" x2=\"262.0\" y2=\"172.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><polyline points=\"74.0,110.0 74.0,109.5 74.0,109.0 74.0,108.6 74.0,108.1 73.9,107.6 73.9,107.1 73.9,106.7 73.8,106.2 73.8,105.7 73.7,105.2 73.7,104.7 73.6,104.3 73.6,103.8 73.5,103.3 73.4,102.9 73.3,102.4 73.2,101.9 73.2,101.4 73.1,101.0 73.0,100.5 72.9,100.0 72.7,99.6 72.6,99.1 72.5,98.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"284.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"115.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"231.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"20.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text></svg>"
+                  }
+                },
+                {
+                  "explain": "From the centre O, the diagonal along the radius starts at distance r, so the middle of the square is at distance r + √2/2.",
+                  "work": "\\(\\text{adjacent}=r+\\dfrac{\\sqrt2}{2}\\)"
+                },
+                {
+                  "explain": "The side vertex makes the angle θ (half of 2θ) with that radius. Use tangent in the right triangle.",
+                  "work": "\\(\\tan\\theta=\\dfrac{\\frac{\\sqrt2}{2}}{r+\\frac{\\sqrt2}{2}}\\)"
+                },
+                {
+                  "explain": "Make r + √2/2 the subject.",
+                  "work": "\\(r+\\dfrac{\\sqrt2}{2}=\\dfrac{\\sqrt2}{2\\tan\\theta}\\)"
+                },
+                {
+                  "explain": "Subtract √2/2 and take out the common factor.",
+                  "work": "\\(r=\\dfrac{\\sqrt2}{2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\)"
+                },
+                {
+                  "explain": "Since √2/2 equals 1/√2, this is the required result.",
+                  "work": "\\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Right triangle with angle θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "A unit square has half-diagonal \\(\\dfrac{\\sqrt2}{2}\\). So \\(\\tan\\theta=\\dfrac{\\frac{\\sqrt2}{2}}{r+\\frac{\\sqrt2}{2}}\\), giving \\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-e1-q14dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Find a similar expression for \\(R\\) and hence show that \\(\\dfrac{R}{r}=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\).",
+              "hint": "The outer vertex is one diagonal further out than the inner one.",
+              "steps": [
+                {
+                  "explain": "The two ends of the radial diagonal are on the two circles, so R is one diagonal longer than r.",
+                  "work": "\\(R=r+\\sqrt2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 225\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M30.0 110.0 L262.0 110.0 L262.0 48.0Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"324.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"48.0\" x2=\"262.0\" y2=\"172.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><polyline points=\"74.0,110.0 74.0,109.5 74.0,109.0 74.0,108.6 74.0,108.1 73.9,107.6 73.9,107.1 73.9,106.7 73.8,106.2 73.8,105.7 73.7,105.2 73.7,104.7 73.6,104.3 73.6,103.8 73.5,103.3 73.4,102.9 73.3,102.4 73.2,101.9 73.2,101.4 73.1,101.0 73.0,100.5 72.9,100.0 72.7,99.6 72.6,99.1 72.5,98.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"284.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"115.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"231.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"20.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><line x1=\"30.0\" y1=\"196.0\" x2=\"324.0\" y2=\"196.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"190.0\" x2=\"30.0\" y2=\"202.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"324.0\" y1=\"190.0\" x2=\"324.0\" y2=\"202.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"177.0\" y=\"214.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R = r + √2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute the expression for r and write √2 as 2/√2.",
+                  "work": "\\(R=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)+\\dfrac{2}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Combine inside one bracket.",
+                  "work": "\\(R=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}+1\\right)\\)"
+                },
+                {
+                  "explain": "Divide R by r. The factor 1/√2 cancels.",
+                  "work": "\\(\\dfrac Rr=\\dfrac{\\frac{1}{\\tan\\theta}+1}{\\frac{1}{\\tan\\theta}-1}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by tan θ.",
+                  "work": "\\(\\dfrac Rr=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "similar expression",
+                  "note": "Add the diagonal."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(R=r+\\sqrt2=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}+1\\right)\\), so \\(\\dfrac{R}{r}=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-e1-q14diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Show that this ratio is an increasing function of \\(\\theta\\) and hence find its maximum value over all possible values of \\(n\\).",
+              "hint": "Differentiate, then find the largest θ that keeps r positive.",
+              "steps": [
+                {
+                  "explain": "Differentiate the ratio with the quotient rule.",
+                  "work": "\\(\\dfrac{d}{d\\theta}\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}=\\dfrac{\\sec^2\\theta(1-\\tan\\theta)+\\sec^2\\theta(1+\\tan\\theta)}{(1-\\tan\\theta)^2}\\)"
+                },
+                {
+                  "explain": "Simplify the numerator.",
+                  "work": "\\(\\dfrac{2\\sec^2\\theta}{(1-\\tan\\theta)^2}\\)"
+                },
+                {
+                  "explain": "Both squares are positive, so the derivative is positive and the ratio increases with θ.",
+                  "work": "\\(\\dfrac{d}{d\\theta}\\left(\\dfrac Rr\\right)>0\\)"
+                },
+                {
+                  "explain": "The n squares go once around the centre, each using an angle 2θ.",
+                  "work": "\\(2\\theta n=2\\pi\\Rightarrow\\theta=\\dfrac{\\pi}{n}\\)"
+                },
+                {
+                  "explain": "We need r > 0, so the reciprocal of tan θ must exceed 1.",
+                  "work": "\\(\\tan\\theta<1\\Rightarrow\\dfrac{\\pi}{n}<\\dfrac{\\pi}{4}\\Rightarrow n>4\\)"
+                },
+                {
+                  "explain": "The largest θ comes from the smallest whole number n.",
+                  "work": "\\(n=5,\\ \\theta=36^\\circ\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac Rr=\\dfrac{1+\\tan36^\\circ}{1-\\tan36^\\circ}\\approx6.31\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B allows r = 0. C uses n = 6. D uses the drawn case n = 17, which is not the largest ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum value",
+                  "note": "Smallest n gives largest angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1+\\tan36^\\circ}{1-\\tan36^\\circ}\\approx6.31\\)",
+                "\\(\\dfrac{1+\\tan45^\\circ}{1-\\tan45^\\circ}\\), which is unbounded",
+                "\\(\\dfrac{1+\\tan30^\\circ}{1-\\tan30^\\circ}\\approx3.73\\)",
+                "\\(\\dfrac{1+\\tan\\frac{180^\\circ}{17}}{1-\\tan\\frac{180^\\circ}{17}}\\approx1.46\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11011,6 +11196,61 @@
             "\\(x=0,\\ \\dfrac\\pi3,\\ \\dfrac{2\\pi}3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\sin2x\\cos\\dfrac{\\pi}{3}+\\cos2x\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\), for \\(0\\le x\\le2\\pi\\).",
+          "hint": "The left side is a compound angle expansion.",
+          "steps": [
+            {
+              "explain": "The left side has the pattern sin A cos B + cos A sin B, which is sin(A + B).",
+              "work": "\\(\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Change the domain to fit the new angle.",
+              "work": "\\(\\dfrac{\\pi}{3}\\le2x+\\dfrac{\\pi}{3}\\le\\dfrac{13\\pi}{3}\\)"
+            },
+            {
+              "explain": "List every angle in that interval whose sine is √3/2: first and second quadrant angles over two revolutions, plus one more.",
+              "work": "\\(2x+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{7\\pi}{3},\\dfrac{8\\pi}{3},\\dfrac{13\\pi}{3}\\)"
+            },
+            {
+              "explain": "Subtract π/3 from each.",
+              "work": "\\(2x=0,\\dfrac{\\pi}{3},2\\pi,\\dfrac{7\\pi}{3},4\\pi\\)"
+            },
+            {
+              "explain": "Halve each value.",
+              "work": "\\(x=0,\\dfrac{\\pi}{6},\\pi,\\dfrac{7\\pi}{6},2\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C each give only part of the solution set. D forgets to halve correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve the equation",
+              "note": "Change the domain too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac{\\pi}{6},\\ \\pi,\\ \\dfrac{7\\pi}{6},\\ 2\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6}\\)",
+            "\\(x=0,\\ \\pi,\\ 2\\pi\\)",
+            "\\(x=0,\\ \\dfrac{\\pi}{3},\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ 2\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17298,6 +17538,137 @@
             "school": "Sydney Girls",
             "grade": "12",
             "number": "13a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs2021-e1-q12e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "sgs2021-e1-q12ei",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(3\\cos x+2\\sin x\\) in the form \\(R\\cos(x-\\alpha)\\), where \\(R>0\\) and \\(0^\\circ<\\alpha<90^\\circ\\).",
+              "hint": "Expand R cos(x − α) and compare coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand the target form so it can be compared with the given expression.",
+                  "work": "\\(R\\cos(x-\\alpha)=R\\cos\\alpha\\cos x+R\\sin\\alpha\\sin x\\)"
+                },
+                {
+                  "explain": "Match the coefficients of cos x and sin x.",
+                  "work": "\\(R\\cos\\alpha=3\\)\n\\(R\\sin\\alpha=2\\)"
+                },
+                {
+                  "explain": "Square and add, using cos² + sin² = 1.",
+                  "work": "\\(R^2=3^2+2^2=13\\)\n\\(R=\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Divide the two equations to get the tangent of α.",
+                  "work": "\\(\\tan\\alpha=\\dfrac23\\)"
+                },
+                {
+                  "explain": "Both sine and cosine are positive, so α is acute.",
+                  "work": "\\(\\alpha\\approx33.69^\\circ\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(\\sqrt{13}\\cos(x-33.69^\\circ)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the coefficients. C subtracts the squares. D forgets the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{13}\\cos(x-33.69^\\circ)\\)",
+                "\\(\\sqrt{13}\\cos(x-56.31^\\circ)\\)",
+                "\\(\\sqrt5\\cos(x-33.69^\\circ)\\)",
+                "\\(13\\cos(x-33.69^\\circ)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q12eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, solve \\(3\\cos x+2\\sin x=\\sqrt{13}\\), for \\(0^\\circ\\le x\\le360^\\circ\\). Give your answer in degrees correct to two decimal places.",
+              "hint": "Use the form found in part (i).",
+              "steps": [
+                {
+                  "explain": "Replace the left side using the previous part.",
+                  "work": "\\(\\sqrt{13}\\cos(x-33.69^\\circ)=\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Divide both sides by √13.",
+                  "work": "\\(\\cos(x-33.69^\\circ)=1\\)"
+                },
+                {
+                  "explain": "Shift the domain to match the angle inside the cosine.",
+                  "work": "\\(-33.69^\\circ\\le x-33.69^\\circ\\le326.31^\\circ\\)"
+                },
+                {
+                  "explain": "Cosine equals 1 only at 0° and 360°. Only 0° lies in this interval.",
+                  "work": "\\(x-33.69^\\circ=0^\\circ\\)"
+                },
+                {
+                  "explain": "Add 33.69° to both sides.",
+                  "work": "\\(x=33.69^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses the wrong α. C adds a second value outside the shifted interval. D adds 90°."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence, or otherwise",
+                  "note": "Shift the domain."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=33.69^\\circ\\)",
+                "\\(x=56.31^\\circ\\)",
+                "\\(x=33.69^\\circ,\\ 326.31^\\circ\\)",
+                "\\(x=123.69^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12e",
             "origin": "teacher"
           }
         }

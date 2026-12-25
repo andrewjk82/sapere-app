@@ -7249,6 +7249,61 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let \\(P(x)=(x-a)Q(x)+r\\) for some polynomial \\(Q(x)\\) and some constant \\(r\\). It is also known that \\(x=a\\) is a double root of \\(P(x)\\). Which of the following statements is NOT true?",
+          "hint": "A double root means (x − a)² is a factor of P(x).",
+          "steps": [
+            {
+              "explain": "A root makes the polynomial zero, so statement A is true.",
+              "work": "\\(P(a)=0\\)"
+            },
+            {
+              "explain": "Put x = a into the given form. The first term vanishes, leaving r.",
+              "work": "\\(P(a)=0\\times Q(a)+r=r\\)\n\\(r=0\\)"
+            },
+            {
+              "explain": "Multiplying Q(x) by a linear factor raises the degree by one, so statement C is true.",
+              "work": "\\(\\deg Q=\\deg P-1\\)"
+            },
+            {
+              "explain": "Since x = a is a double root, (x − a)² divides P(x), so one more factor x − a must be inside Q(x).",
+              "work": "\\(P(x)=(x-a)Q(x)=(x-a)^2S(x)\\)\n\\(Q(x)=(x-a)S(x)\\)"
+            },
+            {
+              "explain": "Therefore Q(a) is zero, and the statement Q(a) ≠ 0 is false.",
+              "work": "\\(Q(a)=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C all follow from the form of P(x) and the double root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "double root",
+              "note": "The factor appears twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(P(a)=0\\)",
+            "\\(r=0\\)",
+            "\\(\\deg Q(x)=\\deg P(x)-1\\)",
+            "\\(Q(a)\\ne0\\)"
+          ],
+          "answer": 3
         }
       ]
     },

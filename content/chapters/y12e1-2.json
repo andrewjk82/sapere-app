@@ -2993,6 +2993,140 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "sgs2021-e1-q14ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Given \\(P(-1)=0\\), factorise \\(P(x)=8x^3+30x^2+37x+15\\).",
+              "hint": "x + 1 is a factor. Divide it out.",
+              "steps": [
+                {
+                  "explain": "Since P(−1) = 0, the factor theorem says x + 1 is a factor.",
+                  "work": "\\(P(x)=(x+1)(ax^2+bx+c)\\)"
+                },
+                {
+                  "explain": "Match the leading and constant terms.",
+                  "work": "\\(a=8\\)\n\\(c=15\\)"
+                },
+                {
+                  "explain": "Compare the x² coefficients.",
+                  "work": "\\(a+b=30\\Rightarrow b=22\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic by finding two numbers with product 120 and sum 22.",
+                  "work": "\\(8x^2+10x+12x+15\\)"
+                },
+                {
+                  "explain": "Group in pairs.",
+                  "work": "\\((2x+3)(4x+5)\\)"
+                },
+                {
+                  "explain": "Write the full factorisation.",
+                  "work": "\\(P(x)=(x+1)(2x+3)(4x+5)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and D do not expand to the given middle terms. C has the wrong sign for the first factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "factorise",
+                  "note": "Factor theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x+1)(2x+3)(4x+5)\\)",
+                "\\((x+1)(2x+5)(4x+3)\\)",
+                "\\((x-1)(2x+3)(4x+5)\\)",
+                "\\((x+1)(8x+3)(x+5)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-e1-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Prove by the method of mathematical induction that for all \\(n\\ge1\\), the sum of the squares of the first \\(2n\\) positive integers is given by \\(1^2+2^2+3^2+\\cdots+(2n)^2=\\dfrac{n(2n+1)(4n+1)}{3}\\).",
+              "hint": "Going from k to k + 1 adds two squares.",
+              "steps": [
+                {
+                  "explain": "Step 1: test n = 1. The left side has the first two squares.",
+                  "work": "\\(LHS=1^2+2^2=5\\)\n\\(RHS=\\dfrac{1\\times3\\times5}{3}=5\\)"
+                },
+                {
+                  "explain": "Step 2: assume the formula holds for n = k.",
+                  "work": "\\(1^2+\\cdots+(2k)^2=\\dfrac{k(2k+1)(4k+1)}{3}\\)"
+                },
+                {
+                  "explain": "Step 3: for n = k + 1 the sum runs up to 2k + 2, so two new terms appear.",
+                  "work": "\\(LHS=\\dfrac{k(2k+1)(4k+1)}{3}+(2k+1)^2+(2k+2)^2\\)"
+                },
+                {
+                  "explain": "Put everything over 3 and expand each part.",
+                  "work": "\\(k(2k+1)(4k+1)=8k^3+6k^2+k\\)\n\\(3(2k+1)^2=12k^2+12k+3\\)\n\\(3(2k+2)^2=12k^2+24k+12\\)"
+                },
+                {
+                  "explain": "Add the three expansions.",
+                  "work": "\\(\\dfrac{8k^3+30k^2+37k+15}{3}\\)"
+                },
+                {
+                  "explain": "This is P(k) from part (i), so use its factors.",
+                  "work": "\\(\\dfrac{(k+1)(2k+3)(4k+5)}{3}\\)"
+                },
+                {
+                  "explain": "This is the formula with n replaced by k + 1.",
+                  "work": "\\(\\dfrac{(k+1)\\big(2(k+1)+1\\big)\\big(4(k+1)+1\\big)}{3}\\)"
+                },
+                {
+                  "explain": "So by induction the formula is true for all n ≥ 1.",
+                  "work": "The statement is proved."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mathematical induction",
+                  "note": "Add two terms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(n=1\\): \\(1+4=5=\\dfrac{1\\times3\\times5}{3}\\). Assume true for \\(n=k\\). Adding \\((2k+1)^2+(2k+2)^2\\) gives \\(\\dfrac{8k^3+30k^2+37k+15}{3}=\\dfrac{(k+1)(2k+3)(4k+5)}{3}\\), the formula for \\(n=k+1\\). Hence true for all \\(n\\ge1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5007,6 +5141,60 @@
             "origin": "teacher"
           },
           "answer": "Base case n = 1: 9 + 7 = 16 = 8 × 2. Assume \\(9^k+7=8p\\). Then \\(9^{k+1}+7=9(8p-7)+7=8(9p-7)\\), divisible by 8. So it is true for all \\(n\\ge1\\) by induction.",
+          "manual": true
+        },
+        {
+          "id": "sgs2021-e1-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\(6^n-1\\) is divisible by \\(5\\) for all positive integers \\(n\\).",
+          "hint": "Write the assumption as 6^k = 5m + 1.",
+          "steps": [
+            {
+              "explain": "Step 1: show the statement is true for the smallest value, n = 1.",
+              "work": "\\(6^1-1=5\\)\nwhich is divisible by 5"
+            },
+            {
+              "explain": "Step 2: assume it is true for n = k. Writing it with an integer m gives something we can substitute.",
+              "work": "\\(6^k-1=5m\\)\n\\(6^k=5m+1\\)"
+            },
+            {
+              "explain": "Step 3: state what must be shown for n = k + 1.",
+              "work": "6 to the power k + 1, minus 1, is divisible by 5"
+            },
+            {
+              "explain": "Split the power so that the assumption can be used.",
+              "work": "\\(6^{k+1}-1=6\\times6^k-1\\)"
+            },
+            {
+              "explain": "Substitute the assumption and expand.",
+              "work": "\\(6(5m+1)-1=30m+5\\)"
+            },
+            {
+              "explain": "Take out the factor 5. Since 6m + 1 is an integer, the expression is divisible by 5.",
+              "work": "\\(5(6m+1)\\)"
+            },
+            {
+              "explain": "Conclude: true for n = 1, and true for k + 1 whenever true for k, so true for all positive integers by induction.",
+              "work": "The statement is proved."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by",
+              "note": "Show a factor of 5."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(6-1=5\\). Assume \\(6^k-1=5m\\). Then \\(6^{k+1}-1=6(5m+1)-1=5(6m+1)\\), divisible by 5. Hence true for all positive integers \\(n\\) by induction.",
           "manual": true
         }
       ]
