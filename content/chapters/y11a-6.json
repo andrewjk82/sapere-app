@@ -24255,20 +24255,24 @@
               "hint": "Use a Pythagorean identity.",
               "steps": [
                 {
-                  "explain": "Write \\(\\cot^2\\theta\\) or the given term so that one over \\(\\sin^2\\theta\\) appears.",
-                  "work": "\\(\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)\\sin^2\\theta\\)"
+                  "explain": "Cosecant is the reciprocal of sine, so rewrite it that way.",
+                  "work": "\\(LHS=\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)\\sin^2\\theta\\)"
                 },
                 {
-                  "explain": "Multiply out the bracket.",
-                  "work": "\\(1-\\sin^2\\theta\\)"
+                  "explain": "Multiply each term inside the bracket by the squared sine.",
+                  "work": "\\(LHS=\\dfrac{\\sin^2\\theta}{\\sin^2\\theta}-\\sin^2\\theta\\)"
                 },
                 {
-                  "explain": "Use the Pythagorean identity.",
-                  "work": "\\(\\cos^2\\theta\\)"
+                  "explain": "The first fraction cancels to leave the number one.",
+                  "work": "\\(LHS=1-\\sin^2\\theta\\)"
                 },
                 {
-                  "explain": "This is the right side.",
-                  "work": "Proved."
+                  "explain": "Use the Pythagorean identity to rewrite this difference.",
+                  "work": "\\(LHS=\\cos^2\\theta\\)"
+                },
+                {
+                  "explain": "The left side now matches the right side exactly.",
+                  "work": "\\(LHS=RHS\\)"
                 }
               ],
               "keyPoints": [
@@ -24297,23 +24301,23 @@
               "hint": "Use part (a), and keep both square roots.",
               "steps": [
                 {
-                  "explain": "Make \\(\\cos^2\\theta\\) the subject.",
+                  "explain": "Use the identity from part a to replace the left side.",
                   "work": "\\(\\cos^2\\theta=\\dfrac34\\)"
                 },
                 {
-                  "explain": "Take the square root and keep both signs.",
+                  "explain": "Take the square root of both sides, keeping both signs.",
                   "work": "\\(\\cos\\theta=\\pm\\dfrac{\\sqrt3}{2}\\)"
                 },
                 {
-                  "explain": "Find the reference angle.",
+                  "explain": "Find the reference angle for this cosine value.",
                   "work": "\\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\)"
                 },
                 {
-                  "explain": "Positive cosine gives angles on both sides of zero.",
+                  "explain": "Positive cosine gives angles in the first and fourth quadrants.",
                   "work": "\\(\\theta=\\pm\\dfrac{\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Negative cosine gives the other two angles.",
+                  "explain": "Negative cosine gives angles in the second and third quadrants.",
                   "work": "\\(\\theta=\\pm\\dfrac{5\\pi}{6}\\)"
                 },
                 {
