@@ -6389,6 +6389,61 @@
             "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-1\\cr 3\\cr -2\\end{pmatrix}+\\lambda\\begin{pmatrix}7\\cr -1\\cr 3\\end{pmatrix}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the Cartesian equation of the line joining \\((1,-1,2)\\) and \\((-1,1,0)\\)?",
+          "hint": "Test both points, and remember that a Cartesian equation has no parameter.",
+          "steps": [
+            {
+              "explain": "Find the direction by subtracting the points.",
+              "work": "\\(\\underset{\\sim}{d}=\\begin{pmatrix}2\\cr -2\\cr 2\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "It is parallel to the simpler vector below.",
+              "work": "\\(\\begin{pmatrix}1\\cr -1\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Test the first point in option A.",
+              "work": "\\(1=-(-1)=2-1\\)"
+            },
+            {
+              "explain": "Test the second point.",
+              "work": "\\(-1=-(1)=0-1\\)"
+            },
+            {
+              "explain": "Both points satisfy A.",
+              "work": "\\(x=-y=z-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C have the wrong direction, and D is a vector equation with the wrong direction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Cartesian equation",
+              "note": "Test the points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-y=z-1\\)",
+            "\\(x-1=y+1=z-2\\)",
+            "\\(\\dfrac{x+1}{2}=\\dfrac{y-1}{2}=\\dfrac{z-2}{2}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr -1\\cr 2\\end{pmatrix}+\\lambda\\begin{pmatrix}-1\\cr 1\\cr 0\\end{pmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10982,6 +11037,225 @@
           },
           "answer": "\\(r(1)=w(0)=(1,1,1)\\), so the paths meet. At equal times the \\(x\\) parts give \\(t=\\dfrac13\\), where the \\(y\\) parts differ, so no collision.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The lines \\(l_1\\) and \\(l_2\\) have vector equations as follows: \\(l_1=\\begin{pmatrix}1\\cr 0\\cr 2\\end{pmatrix}+\\lambda_1\\begin{pmatrix}2\\cr 2\\cr -3\\end{pmatrix}\\), \\(l_2=\\begin{pmatrix}4\\cr -2\\cr 9\\end{pmatrix}+\\lambda_2\\begin{pmatrix}1\\cr 2\\cr -2\\end{pmatrix}\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(l_1\\) and \\(l_2\\) DO NOT intersect.",
+              "hint": "Solve two components and test the third.",
+              "steps": [
+                {
+                  "explain": "Set the first components equal.",
+                  "work": "\\(1+2\\lambda_1=4+\\lambda_2\\)"
+                },
+                {
+                  "explain": "Set the second components equal.",
+                  "work": "\\(2\\lambda_1=-2+2\\lambda_2\\)"
+                },
+                {
+                  "explain": "Substitute the second into the first.",
+                  "work": "\\(1-2+2\\lambda_2=4+\\lambda_2\\Rightarrow\\lambda_2=5\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(\\lambda_1=4\\)"
+                },
+                {
+                  "explain": "Test the third components.",
+                  "work": "\\(2-12=-10,\\quad9-10=-1\\)"
+                },
+                {
+                  "explain": "They differ, so the lines do not intersect.",
+                  "work": "\\(-10\\ne-1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "DO NOT",
+                  "note": "Test the third equation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(x\\) and \\(y\\) give \\(\\lambda_1=4\\), \\(\\lambda_2=5\\), but then \\(z\\) is \\(-10\\) and \\(-1\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "It can be shown that \\(a^2+b^2+c^2\\equiv(a+b+c)^2-2(ab+ac+bc)\\) for \\(a,b,c\\in\\mathbb{R}\\). DO NOT PROVE THIS. Using this identity, or otherwise, show that the distance \\(d\\) between a point on \\(l_1\\) and a point on \\(l_2\\) is given by \\(d=\\sqrt{(3\\lambda_2-4\\lambda_1-5)^2+(\\lambda_1-1)^2+36}\\)",
+              "hint": "Subtract the points and expand both sides.",
+              "steps": [
+                {
+                  "explain": "Subtract a point on the first line from a point on the second.",
+                  "work": "\\(\\begin{pmatrix}3+\\lambda_2-2\\lambda_1\\cr -2+2\\lambda_2-2\\lambda_1\\cr 7-2\\lambda_2+3\\lambda_1\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Square the first component.",
+                  "work": "\\(9+\\lambda_2^2+4\\lambda_1^2+6\\lambda_2-12\\lambda_1-4\\lambda_1\\lambda_2\\)"
+                },
+                {
+                  "explain": "Square the second.",
+                  "work": "\\(4+4\\lambda_2^2+4\\lambda_1^2-8\\lambda_2+8\\lambda_1-8\\lambda_1\\lambda_2\\)"
+                },
+                {
+                  "explain": "Square the third.",
+                  "work": "\\(49+4\\lambda_2^2+9\\lambda_1^2-28\\lambda_2+42\\lambda_1-12\\lambda_1\\lambda_2\\)"
+                },
+                {
+                  "explain": "Add all three.",
+                  "work": "\\(d^2=17\\lambda_1^2+9\\lambda_2^2-24\\lambda_1\\lambda_2+38\\lambda_1-30\\lambda_2+62\\)"
+                },
+                {
+                  "explain": "Now expand the required expression.",
+                  "work": "\\(9\\lambda_2^2+16\\lambda_1^2+25-24\\lambda_1\\lambda_2-30\\lambda_2+40\\lambda_1\\)"
+                },
+                {
+                  "explain": "Adding the other two terms gives the same result.",
+                  "work": "\\(+\\lambda_1^2-2\\lambda_1+37\\)"
+                },
+                {
+                  "explain": "So the formula holds.",
+                  "work": "\\(d=\\sqrt{(3\\lambda_2-4\\lambda_1-5)^2+(\\lambda_1-1)^2+36}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that the distance",
+                  "note": "Expand both sides."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "Expand the sum of squares of the component differences: \\(17\\lambda_1^2+9\\lambda_2^2-24\\lambda_1\\lambda_2+38\\lambda_1-30\\lambda_2+62\\), which equals the right side.",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q15biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence determine the minimum distance between \\(l_1\\) and \\(l_2\\).",
+              "hint": "Squares are smallest when zero.",
+              "steps": [
+                {
+                  "explain": "Both squared brackets are never negative.",
+                  "work": "\\(d\\ge\\sqrt{36}\\)"
+                },
+                {
+                  "explain": "Both can be zero at once.",
+                  "work": "\\(d_{\\min}=6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Thirty-six is the square of the distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum",
+                  "note": "Set squares to zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(6\\)",
+                "\\(36\\)",
+                "\\(\\sqrt{62}\\)",
+                "\\(5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q15biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the coordinates of the points on the two lines that are the minimum distance apart.",
+              "hint": "Make both brackets zero.",
+              "steps": [
+                {
+                  "explain": "The second bracket gives",
+                  "work": "\\(\\lambda_1=1\\)"
+                },
+                {
+                  "explain": "The first bracket then gives",
+                  "work": "\\(3\\lambda_2-9=0\\Rightarrow\\lambda_2=3\\)"
+                },
+                {
+                  "explain": "Point on the first line.",
+                  "work": "\\((3,2,-1)\\)"
+                },
+                {
+                  "explain": "Point on the second line.",
+                  "work": "\\((7,4,3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others come from different parameter values."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "coordinates",
+                  "note": "Zero the brackets."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((3,2,-1)\\) and \\((7,4,3)\\)",
+                "\\((3,2,-1)\\) and \\((5,0,7)\\)",
+                "\\((1,0,2)\\) and \\((4,-2,9)\\)",
+                "\\((9,8,-10)\\) and \\((9,8,-1)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16693,6 +16967,57 @@
             "\\((1,-5,0)\\) and \\((4,1,-3)\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A sphere has equation \\((x-k)^2+(y-2k)^2+(z-3k)^2=49\\). For what value of \\(k\\) does the sphere pass through the origin?",
+          "hint": "Substitute the origin into the equation.",
+          "steps": [
+            {
+              "explain": "The origin lies on the sphere, so its coordinates satisfy the equation.",
+              "work": "\\(x=0,\\ y=0,\\ z=0\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(k^2+4k^2+9k^2=49\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(14k^2=49\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(k^2=\\dfrac72\\)\n\\(k=\\sqrt{\\dfrac72}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not give fourteen k squared equal to forty-nine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "origin",
+              "note": "Substitute."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7\\)",
+            "\\(\\sqrt7\\)",
+            "\\(\\dfrac{\\sqrt7}{2}\\)",
+            "\\(\\sqrt{\\dfrac72}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -17492,6 +17817,102 @@
             "\\(y=x\\sqrt{1-x^2}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q13d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A curve is defined parametrically as \\(\\underset{\\sim}{r}=(\\cos t)\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\left(\\sin^2t\\right)\\underset{\\sim}{k}\\), for parameter \\(t\\), \\(0\\le t\\le2\\pi\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q13di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Explain why this curve is two-dimensional.",
+              "hint": "Look at each component.",
+              "steps": [
+                {
+                  "explain": "The second component does not depend on the parameter.",
+                  "work": "\\(y=1\\ \\text{for all }t\\)"
+                },
+                {
+                  "explain": "So every point lies in one flat plane, and the curve is two-dimensional.",
+                  "work": "\\(\\text{plane }y=1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two-dimensional",
+                  "note": "Constant component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "Its \\(y\\)-component is always \\(1\\), so the curve lies in the plane \\(y=1\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q13dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Sketch the curve, clearly labelling all important features, including the coordinate axes.",
+              "hint": "Eliminate t.",
+              "steps": [
+                {
+                  "explain": "Write the other two components.",
+                  "work": "\\(x=\\cos t,\\quad z=\\sin^2t\\)"
+                },
+                {
+                  "explain": "Use the Pythagorean identity.",
+                  "work": "\\(z=1-\\cos^2t=1-x^2\\)"
+                },
+                {
+                  "explain": "Find the limits of x.",
+                  "work": "\\(-1\\le x\\le1\\)"
+                },
+                {
+                  "explain": "Draw the arc of the parabola in the plane, marking the ends and the vertex.",
+                  "work": "\\((-1,0),\\ (0,1),\\ (1,0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"190.0\" x2=\"292.8\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,190.0 291.0,193.6 291.0,186.4\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"240.0\" x2=\"160.0\" y2=\"32.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"160.0,25.0 163.6,34.0 156.4,34.0\" fill=\"#1e293b\"/><polyline points=\"60.0,190.0 65.0,179.3 70.0,169.1 75.0,159.5 80.0,150.4 85.0,141.9 90.0,133.9 95.0,126.5 100.0,119.6 105.0,113.3 110.0,107.5 115.0,102.3 120.0,97.6 125.0,93.5 130.0,89.9 135.0,86.9 140.0,84.4 145.0,82.5 150.0,81.1 155.0,80.3 160.0,80.0 165.0,80.3 170.0,81.1 175.0,82.5 180.0,84.4 185.0,86.9 190.0,89.9 195.0,93.5 200.0,97.6 205.0,102.3 210.0,107.5 215.0,113.3 220.0,119.6 225.0,126.5 230.0,133.9 235.0,141.9 240.0,150.4 245.0,159.5 250.0,169.1 255.0,179.3 260.0,190.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"190.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"190.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"80.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"60.0\" y=\"210.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"260.0\" y=\"210.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"174.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"302.0\" y=\"182.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"146.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"245.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">plane y = 1</text><text x=\"148.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Parabolic arc."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "In the plane \\(y=1\\): the parabola \\(z=1-x^2\\) for \\(-1\\le x\\le1\\), vertex \\((0,1,1)\\), ends \\((\\pm1,1,0)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24684,6 +25105,269 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{u}=4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vector \\(\\underset{\\sim}{w}=\\underset{\\sim}{u}+\\underset{\\sim}{v}\\).",
+              "hint": "Add matching components.",
+              "steps": [
+                {
+                  "explain": "Add the first components.",
+                  "work": "\\(4+1=5\\)"
+                },
+                {
+                  "explain": "Add the second components.",
+                  "work": "\\(-2+2=0\\)"
+                },
+                {
+                  "explain": "Add the third components.",
+                  "work": "\\(3-2=1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\underset{\\sim}{w}=5\\underset{\\sim}{i}+\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others subtract or keep the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Add components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\underset{\\sim}{i}+\\underset{\\sim}{k}\\)",
+                "\\(5\\underset{\\sim}{i}+4\\underset{\\sim}{j}+\\underset{\\sim}{k}\\)",
+                "\\(3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+                "\\(5\\underset{\\sim}{i}+5\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the exact value of \\(|\\underset{\\sim}{u}|\\).",
+              "hint": "Square, add, take the root.",
+              "steps": [
+                {
+                  "explain": "Square each component.",
+                  "work": "\\(16,\\ 4,\\ 9\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(16+4+9=29\\)"
+                },
+                {
+                  "explain": "Take the root.",
+                  "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{29}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others forget the root or mishandle the negative component."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Magnitude."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{29}\\)",
+                "\\(\\sqrt{21}\\)",
+                "\\(9\\)",
+                "\\(29\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the vector \\(\\underset{\\sim}{t}\\) with magnitude \\(4\\), in the direction opposite to \\(\\underset{\\sim}{u}\\).",
+              "hint": "Make a unit vector first.",
+              "steps": [
+                {
+                  "explain": "Divide by the length from the previous part to get a unit vector.",
+                  "work": "\\(\\hat{u}=\\dfrac{1}{\\sqrt{29}}\\,\\underset{\\sim}{u}\\)"
+                },
+                {
+                  "explain": "Opposite direction needs a negative multiplier of size four.",
+                  "work": "\\(\\underset{\\sim}{t}=-4\\hat{u}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(-\\dfrac{4}{\\sqrt{29}}\\left(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others divide by the wrong number or point the wrong way."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "opposite",
+                  "note": "Negative unit vector."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{4}{\\sqrt{29}}\\left(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\)",
+                "\\(-\\dfrac{4}{29}\\left(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\)",
+                "\\(\\dfrac{4}{\\sqrt{29}}\\left(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\)",
+                "\\(-4\\left(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the angle between \\(\\underset{\\sim}{u}=\\underset{\\sim}{i}-2\\underset{\\sim}{j}+3\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=\\underset{\\sim}{i}+2\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\), correct to the nearest degree.",
+          "hint": "Use the scalar product and keep its sign.",
+          "steps": [
+            {
+              "explain": "Scalar product.",
+              "work": "\\(1-4-9=-12\\)"
+            },
+            {
+              "explain": "Both lengths are the same.",
+              "work": "\\(|\\underset{\\sim}{u}|=|\\underset{\\sim}{v}|=\\sqrt{14}\\)"
+            },
+            {
+              "explain": "Cosine of the angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{-12}{14}=-\\dfrac67\\)"
+            },
+            {
+              "explain": "A negative cosine means an obtuse angle.",
+              "work": "\\(\\theta\\approx149^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The acute angle ignores the negative sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Negative cosine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(149^\\circ\\)",
+            "\\(31^\\circ\\)",
+            "\\(120^\\circ\\)",
+            "\\(59^\\circ\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q14c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that the following three vectors CANNOT be the three sides of a triangle: \\(\\underset{\\sim}{t}=4\\underset{\\sim}{i}-\\underset{\\sim}{k}-2\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{u}=5\\underset{\\sim}{i}-2\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\), and \\(\\underset{\\sim}{v}=\\underset{\\sim}{i}+3\\underset{\\sim}{k}-2\\underset{\\sim}{j}\\)",
+          "hint": "Compare the lengths.",
+          "steps": [
+            {
+              "explain": "Length of t, taking care that the components are listed out of order.",
+              "work": "\\(|\\underset{\\sim}{t}|=\\sqrt{16+4+1}=\\sqrt{21}\\)"
+            },
+            {
+              "explain": "Length of u.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{25+4+49}=\\sqrt{78}\\)"
+            },
+            {
+              "explain": "Length of v.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{1+4+9}=\\sqrt{14}\\)"
+            },
+            {
+              "explain": "In a triangle the two shorter sides together exceed the longest.",
+              "work": "\\(\\sqrt{21}+\\sqrt{14}\\approx8.32\\)"
+            },
+            {
+              "explain": "But the longest is larger than that.",
+              "work": "\\(\\sqrt{78}\\approx8.83>8.32\\)"
+            },
+            {
+              "explain": "So the three vectors can not form a triangle.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "CANNOT",
+              "note": "Triangle inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "\\(|t|+|v|=\\sqrt{21}+\\sqrt{14}\\approx8.32<\\sqrt{78}=|u|\\), so the triangle inequality fails.",
+          "manual": true
         }
       ]
     },
@@ -32105,6 +32789,59 @@
           },
           "answer": "\\(M\\) is \\(O\\). \\(\\cos\\angle AMB=\\dfrac{\\frac{x^2}{12}}{\\frac{\\sqrt3}{2}x\\cdot\\frac{\\sqrt3}{6}x}=\\dfrac13\\), so the angle is about \\(70.5^\\circ\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The vectors \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\), and \\(\\underset{\\sim}{z}\\) are shown below. Which of the following could be equivalent to \\(\\underset{\\sim}{z}\\), where \\(\\lambda_1,\\lambda_2\\in\\mathbb{R}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255 230\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"110.0\" x2=\"227.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"235.0,110.0 226.0,113.6 226.0,106.4\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"22.2\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"15.0,110.0 24.0,106.4 24.0,113.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"15.2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,8.0 43.6,17.0 36.4,17.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"212.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,220.0 36.4,211.0 43.6,211.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"90.7\" y2=\"31.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"95.0,25.0 92.9,35.6 86.2,31.2\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"157.2\" y2=\"86.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,85.0 156.0,90.9 154.4,83.0\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"158.6\" y2=\"198.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,203.0 154.6,200.2 159.4,193.8\" fill=\"#2563eb\"/><text x=\"80.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"150.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"166.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text></svg>"
+          },
+          "hint": "Are a and b parallel?",
+          "steps": [
+            {
+              "explain": "The two vectors point in different directions, so they are not parallel.",
+              "work": "\\(\\underset{\\sim}{a}\\nparallel\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 265\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><g transform=\"translate(50,0)\"><line x1=\"40.0\" y1=\"110.0\" x2=\"227.8\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"235.0,110.0 226.0,113.6 226.0,106.4\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"22.2\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"15.0,110.0 24.0,106.4 24.0,113.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"15.2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,8.0 43.6,17.0 36.4,17.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"40.0\" y2=\"212.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,220.0 36.4,211.0 43.6,211.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"-47.5\" y2=\"245.2\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"-47.5\" y1=\"245.2\" x2=\"157.9\" y2=\"204.4\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"165.0,203.0 156.9,208.3 155.5,201.2\" fill=\"#7c3aed\"/><text x=\"-24.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ₁a</text><text x=\"68.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">λ₂b</text><line x1=\"40.0\" y1=\"110.0\" x2=\"90.7\" y2=\"31.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"95.0,25.0 92.9,35.6 86.2,31.2\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"157.2\" y2=\"86.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,85.0 156.0,90.9 154.4,83.0\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"158.6\" y2=\"198.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,203.0 154.6,200.2 159.4,193.8\" fill=\"#2563eb\"/><text x=\"80.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"150.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"166.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Two non-parallel vectors in a plane can be combined to make every vector in that plane.",
+              "work": "\\(\\underset{\\sim}{z}=\\lambda_1\\underset{\\sim}{a}+\\lambda_2\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Option B only reaches the line through the tip of a parallel to b, and option C the line through the tip of b parallel to a. Neither line passes through the tip of z in the diagram.",
+              "work": "\\(\\text{B and C: one line only}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C fix one of the two multipliers at one."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "could be equivalent",
+              "note": "Span of two vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\lambda_1\\underset{\\sim}{a}+\\lambda_2\\underset{\\sim}{b}\\)",
+            "\\(\\underset{\\sim}{a}+\\lambda_2\\underset{\\sim}{b}\\)",
+            "\\(\\lambda_1\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+            "None of the above"
+          ],
+          "answer": 0
         }
       ]
     },

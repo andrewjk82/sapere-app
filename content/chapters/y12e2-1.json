@@ -7071,6 +7071,133 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the complex number \\(7-24i\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the square root(s) of \\(7-24i\\), in the form \\(x+iy\\), where \\(x,y\\in\\mathbb{R}\\).",
+              "hint": "Square x + iy and compare parts.",
+              "steps": [
+                {
+                  "explain": "Let the root be x plus iy and square it.",
+                  "work": "\\(x^2-y^2+2xyi=7-24i\\)"
+                },
+                {
+                  "explain": "Compare the real and imaginary parts.",
+                  "work": "\\(x^2-y^2=7,\\quad xy=-12\\)"
+                },
+                {
+                  "explain": "The modulus gives a third equation.",
+                  "work": "\\(x^2+y^2=25\\)"
+                },
+                {
+                  "explain": "Add and subtract.",
+                  "work": "\\(x^2=16,\\quad y^2=9\\)"
+                },
+                {
+                  "explain": "The product is negative, so the signs differ.",
+                  "work": "\\(\\pm(4-3i)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not square to the given number, or give only one root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "square root",
+                  "note": "Compare parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pm(4-3i)\\)",
+                "\\(\\pm(4+3i)\\)",
+                "\\(\\pm(3-4i)\\)",
+                "\\(4-3i\\) only"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence or otherwise solve \\(2z^2+6z+(1+12i)=0\\), for \\(z\\in\\mathbb{C}\\).",
+              "hint": "Use the quadratic formula and the previous part.",
+              "steps": [
+                {
+                  "explain": "Find the discriminant.",
+                  "work": "\\(36-8(1+12i)=28-96i\\)"
+                },
+                {
+                  "explain": "Take out four.",
+                  "work": "\\(\\Delta=4(7-24i)\\)"
+                },
+                {
+                  "explain": "Use the root from the previous part.",
+                  "work": "\\(\\sqrt{\\Delta}=\\pm2(4-3i)\\)"
+                },
+                {
+                  "explain": "Apply the formula.",
+                  "work": "\\(z=\\dfrac{-6\\pm2(4-3i)}{4}=\\dfrac{-3\\pm(4-3i)}{2}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(z=\\dfrac{1-3i}{2},\\ \\dfrac{-7+3i}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have sign errors or forget to divide."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Quadratic formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(z=\\dfrac{1-3i}{2},\\ \\dfrac{-7+3i}{2}\\)",
+                "\\(z=\\dfrac{1+3i}{2},\\ \\dfrac{-7-3i}{2}\\)",
+                "\\(z=1-3i,\\ -7+3i\\)",
+                "\\(z=\\dfrac{-1-3i}{2},\\ \\dfrac{7+3i}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8478,6 +8605,59 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the argand diagram, where \\(z=a+ib\\). Which of the following pairs of points in the complex plane could represent the square roots of \\(z\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"130.0\" x2=\"262.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"269.6,130.0 260.6,133.6 260.6,126.4\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"222.0\" x2=\"150.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,28.8 153.6,37.8 146.4,37.8\" fill=\"#1e293b\"/><circle cx=\"212.1\" cy=\"102.4\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"93.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"212.1\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"212.1\" cy=\"155.3\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"174.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"83.3\" cy=\"155.3\" r=\"4\" fill=\"#1e293b\"/><text x=\"83.3\" y=\"146.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"150.0\" cy=\"185.2\" r=\"4\" fill=\"#1e293b\"/><text x=\"165.0\" y=\"189.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"140.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"128.0\" y=\"33.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im z</text><text x=\"262.7\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re z</text></svg>"
+          },
+          "hint": "How are the two square roots of a number placed relative to the origin?",
+          "steps": [
+            {
+              "explain": "A complex number has two square roots and one is the negative of the other.",
+              "work": "\\(w_2=-w_1\\)"
+            },
+            {
+              "explain": "Negating a number turns it half a turn about the origin.",
+              "work": "\\(w_1\\ \\text{and}\\ w_2\\ \\text{are opposite through}\\ O\\)"
+            },
+            {
+              "explain": "Look for two points on a straight line through O, on opposite sides and the same distance away. These are C and E.",
+              "work": "\\(C\\ \\text{and}\\ E\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"35.0\" y1=\"130.0\" x2=\"262.4\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"269.6,130.0 260.6,133.6 260.6,126.4\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"222.0\" x2=\"150.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,28.8 153.6,37.8 146.4,37.8\" fill=\"#1e293b\"/><line x1=\"83.3\" y1=\"157.6\" x2=\"212.1\" y2=\"102.4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"212.1\" cy=\"102.4\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"93.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"212.1\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"212.1\" cy=\"155.3\" r=\"4\" fill=\"#1e293b\"/><text x=\"212.1\" y=\"174.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"83.3\" cy=\"155.3\" r=\"4\" fill=\"#1e293b\"/><text x=\"83.3\" y=\"146.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"150.0\" cy=\"185.2\" r=\"4\" fill=\"#1e293b\"/><text x=\"165.0\" y=\"189.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"140.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"128.0\" y=\"33.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im z</text><text x=\"262.7\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re z</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "In the other pairs the two points are not opposite each other through the origin."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "square roots",
+              "note": "Opposite points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(A\\) and \\(D\\)",
+            "\\(B\\) and \\(C\\)",
+            "\\(B\\) and \\(E\\)",
+            "\\(C\\) and \\(E\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -17719,6 +17899,307 @@
             "\\(2\\cos2\\theta\\,e^{i\\theta}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q6",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "For a certain complex number \\(z\\), it is known that \\(|z|=1\\). Which of the following statements must also be true? A. \\(z^{-1}=\\bar z\\) B. \\(Arg\\left(z^{-1}\\right)=Arg\\left(\\bar z\\right)\\) C. \\(\\left|z^{-1}\\right|>\\left|\\bar z\\right|\\) D. \\(z^{-1}=i\\bar z\\)",
+          "hint": "Multiply z by its conjugate.",
+          "steps": [
+            {
+              "explain": "The product of a number and its conjugate is the square of the modulus.",
+              "work": "\\(z\\bar z=|z|^2=1\\)"
+            },
+            {
+              "explain": "So the inverse equals the conjugate. A is true.",
+              "work": "\\(z^{-1}=\\bar z\\)"
+            },
+            {
+              "explain": "Equal numbers have equal arguments, so B is also true.",
+              "work": "\\(Arg(z^{-1})=Arg(\\bar z)\\)"
+            },
+            {
+              "explain": "Both moduli are one, so C is false.",
+              "work": "\\(|z^{-1}|=|\\bar z|=1\\)"
+            },
+            {
+              "explain": "D would need i to equal one, so it is false.",
+              "work": "\\(\\bar z\\ne i\\bar z\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "must also be true",
+              "note": "Inverse and conjugate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "answer": "A is the intended answer. B is also true, so the question has two correct choices. C and D are false.",
+          "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the complex number \\(z=1-\\sqrt3\\,i\\)",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Evaluate \\(z^{-1}\\).",
+              "hint": "Multiply by the conjugate.",
+              "steps": [
+                {
+                  "explain": "Write as a fraction.",
+                  "work": "\\(z^{-1}=\\dfrac{1}{1-\\sqrt3\\,i}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by the conjugate.",
+                  "work": "\\(\\dfrac{1+\\sqrt3\\,i}{(1)^2+(\\sqrt3)^2}\\)"
+                },
+                {
+                  "explain": "The bottom is four.",
+                  "work": "\\(\\dfrac14+\\dfrac{\\sqrt3}{4}i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others forget to divide by four or change a sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Conjugate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac14+\\dfrac{\\sqrt3}{4}i\\)",
+                "\\(\\dfrac14-\\dfrac{\\sqrt3}{4}i\\)",
+                "\\(1+\\sqrt3\\,i\\)",
+                "\\(-\\dfrac12+\\dfrac{\\sqrt3}{2}i\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(z\\) in the form \\(e^{i\\theta}\\).",
+              "hint": "Find the modulus and the argument.",
+              "steps": [
+                {
+                  "explain": "Modulus.",
+                  "work": "\\(|z|=\\sqrt{1+3}=2\\)"
+                },
+                {
+                  "explain": "The point is in the fourth quadrant.",
+                  "work": "\\(\\tan\\alpha=\\sqrt3\\Rightarrow\\alpha=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "So the argument is negative.",
+                  "work": "\\(\\theta=-\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "The number has modulus two, so that factor stays in front.",
+                  "work": "\\(z=2e^{-\\frac{\\pi}{3}i}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong modulus or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Modulus and argument."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2e^{-\\frac{\\pi}{3}i}\\)",
+                "\\(2e^{\\frac{\\pi}{3}i}\\)",
+                "\\(2e^{-\\frac{\\pi}{6}i}\\)",
+                "\\(4e^{-\\frac{\\pi}{3}i}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence, or otherwise, evaluate \\(z^9\\).",
+              "hint": "Raise the modulus and multiply the argument.",
+              "steps": [
+                {
+                  "explain": "Use de Moivre's theorem.",
+                  "work": "\\(z^9=2^9e^{-3\\pi i}\\)"
+                },
+                {
+                  "explain": "The power of two is",
+                  "work": "\\(2^9=512\\)"
+                },
+                {
+                  "explain": "An angle of negative three pi points to the negative real axis.",
+                  "work": "\\(e^{-3\\pi i}=-1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(z^9=-512\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong direction or multiply instead of raising to a power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "de Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-512\\)",
+                "\\(512\\)",
+                "\\(-512i\\)",
+                "\\(-18\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11civ",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\ln z\\), in the form \\(a+ib\\), where \\(a,b\\in\\mathbb{R}\\).",
+              "hint": "Take the logarithm of the exponential form.",
+              "steps": [
+                {
+                  "explain": "Use the exponential form.",
+                  "work": "\\(\\ln z=\\ln\\left(2e^{-\\frac{\\pi}{3}i}\\right)\\)"
+                },
+                {
+                  "explain": "The logarithm of a product is a sum.",
+                  "work": "\\(\\ln2+\\ln e^{-\\frac{\\pi}{3}i}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\ln2-\\dfrac{\\pi}{3}i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong modulus or sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Log of a product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln2-\\dfrac{\\pi}{3}i\\)",
+                "\\(\\ln2+\\dfrac{\\pi}{3}i\\)",
+                "\\(\\ln4-\\dfrac{\\pi}{3}i\\)",
+                "\\(2-\\dfrac{\\pi}{3}i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q16b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "By evaluation or otherwise, prove that \\(i^i\\) is a real number.",
+          "hint": "Write i in exponential form.",
+          "steps": [
+            {
+              "explain": "Write the base in exponential form.",
+              "work": "\\(i=e^{\\frac{\\pi}{2}i}\\)"
+            },
+            {
+              "explain": "Raise to the power i.",
+              "work": "\\(i^i=\\left(e^{\\frac{\\pi}{2}i}\\right)^i=e^{\\frac{\\pi}{2}i^2}\\)"
+            },
+            {
+              "explain": "Use the square of i.",
+              "work": "\\(i^i=e^{-\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "This is a real number, about 0.208.",
+              "work": "\\(\\text{real}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "real number",
+              "note": "Exponential form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "answer": "\\(i=e^{\\frac{\\pi}{2}i}\\) so \\(i^i=e^{-\\frac{\\pi}{2}}\\), which is real.",
+          "manual": true
         }
       ]
     },
@@ -30167,6 +30648,170 @@
           },
           "answer": "The half-plane \\(2x+4y<3\\), below the dashed line through \\((1.5,0)\\) and \\((0,0.75)\\).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A subset of the complex plane is defined by the relation \\(|z-(4-3i)|\\le3\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q13ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Draw a sketch of this relation.",
+              "hint": "Read off the centre and radius.",
+              "steps": [
+                {
+                  "explain": "The relation gives all points within a fixed distance of one point.",
+                  "work": "\\(\\text{centre }(4,-3),\\ \\text{radius }3\\)"
+                },
+                {
+                  "explain": "The boundary is included, so draw it solid and shade inside. The disc touches the real axis at four.",
+                  "work": "\\((x-4)^2+(y+3)^2\\le9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"130.0\" r=\"90\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"15.0\" y1=\"40.0\" x2=\"278.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,40.0 277.0,43.2 277.0,36.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −3)</text><text x=\"280.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"28.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"160.0\" y1=\"130.0\" x2=\"160.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"172.0\" y=\"185.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sketch",
+                  "note": "Disc."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "The closed disc with centre \\(4-3i\\) and radius \\(3\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Given that \\(z\\) is a complex number that satisfies the relation, find the minimum and maximum values of \\(|z|\\).",
+              "hint": "Draw the line from the origin through the centre.",
+              "steps": [
+                {
+                  "explain": "The modulus is the distance from the origin.",
+                  "work": "\\(|z|=\\text{distance from }O\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"130.0\" r=\"90\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"15.0\" y1=\"40.0\" x2=\"278.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,40.0 277.0,43.2 277.0,36.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −3)</text><text x=\"280.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"28.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"184.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"88.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"232.0\" cy=\"184.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">near</text><text x=\"250.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">far</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Distance to the centre.",
+                  "work": "\\(\\sqrt{4^2+3^2}=5\\)"
+                },
+                {
+                  "explain": "The nearest and farthest points lie on the line through O and the centre.",
+                  "work": "\\(5-3=2,\\quad5+3=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"130.0\" r=\"90\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"15.0\" y1=\"40.0\" x2=\"278.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,40.0 277.0,43.2 277.0,36.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −3)</text><text x=\"280.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"28.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"184.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"88.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"232.0\" cy=\"184.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">near</text><text x=\"250.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">far</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the coordinates instead of the distance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "minimum and maximum",
+                  "note": "Centre distance ± radius."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "minimum \\(2\\), maximum \\(8\\)",
+                "minimum \\(3\\), maximum \\(5\\)",
+                "minimum \\(1\\), maximum \\(7\\)",
+                "minimum \\(4\\), maximum \\(8\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q13ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Given that \\(z\\) is a complex number that satisfies the relation, find the minimum and maximum values of Arg(\\(z\\)).",
+              "hint": "Draw the two tangents from the origin.",
+              "steps": [
+                {
+                  "explain": "The extreme arguments are along the tangents from the origin.",
+                  "work": "\\(\\text{two tangents from }O\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"130.0\" r=\"90\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"15.0\" y1=\"40.0\" x2=\"278.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,40.0 277.0,43.2 277.0,36.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −3)</text><text x=\"280.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"28.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"40.0\" x2=\"310.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"80.6\" y2=\"179.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"160.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"73.6\" y2=\"155.2\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"73.6\" cy=\"155.2\" r=\"4\" fill=\"#1e293b\"/><text x=\"57.6\" y=\"159.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"116.8\" y=\"160.6\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"112.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The real axis is one tangent, because the centre is three below it.",
+                  "work": "\\(\\max\\mathrm{Arg}(z)=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 260\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"160.0\" cy=\"130.0\" r=\"90\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"15.0\" y1=\"40.0\" x2=\"278.6\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"285.0,40.0 277.0,43.2 277.0,36.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −3)</text><text x=\"280.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"28.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"40.0\" x2=\"310.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"80.6\" y2=\"179.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"160.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"73.6\" y2=\"155.2\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"73.6\" cy=\"155.2\" r=\"4\" fill=\"#1e293b\"/><text x=\"57.6\" y=\"159.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"116.8\" y=\"160.6\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"112.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The centre is below the axis at this angle.",
+                  "work": "\\(\\alpha=\\tan^{-1}\\dfrac34\\)"
+                },
+                {
+                  "explain": "The line to the centre bisects the angle between the tangents.",
+                  "work": "\\(\\min\\mathrm{Arg}(z)=-2\\alpha=-2\\tan^{-1}\\dfrac34\\approx-74^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use only half the angle or the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Arg",
+                  "note": "Tangents from O."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "minimum \\(-2\\tan^{-1}\\dfrac34\\), maximum \\(0\\)",
+                "minimum \\(-\\tan^{-1}\\dfrac34\\), maximum \\(0\\)",
+                "minimum \\(0\\), maximum \\(2\\tan^{-1}\\dfrac34\\)",
+                "minimum \\(-\\dfrac{\\pi}{2}\\), maximum \\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },

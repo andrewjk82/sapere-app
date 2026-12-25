@@ -5379,6 +5379,61 @@
             "\\(-4<p<4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many distinct roots has the equation \\(\\left(z^4-1\\right)\\left(z^2-3iz-2\\right)=0\\), where \\(z\\in\\mathbb{C}\\)?",
+          "hint": "Factorise both brackets and look for a repeat.",
+          "steps": [
+            {
+              "explain": "Roots of the first bracket.",
+              "work": "\\(z^4=1\\Rightarrow z=1,-1,i,-i\\)"
+            },
+            {
+              "explain": "Factorise the second bracket.",
+              "work": "\\(z^2-3iz-2=(z-i)(z-2i)\\)"
+            },
+            {
+              "explain": "Its roots are",
+              "work": "\\(z=i,\\ 2i\\)"
+            },
+            {
+              "explain": "The root i appears twice, so count it once.",
+              "work": "\\(1,-1,i,-i,2i\\)"
+            },
+            {
+              "explain": "There are five distinct roots.",
+              "work": "\\(5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Six counts the repeated root twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distinct",
+              "note": "Watch for repeats."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -13033,6 +13088,108 @@
             "school": "Smiths Hill High School",
             "grade": "12",
             "number": "14d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the equation \\(\\omega^6=-64\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q12ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\omega=2i\\) is a solution to \\(\\omega^6=-64\\).",
+              "hint": "Substitute and use powers of i.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\((2i)^6=2^6i^6\\)"
+                },
+                {
+                  "explain": "Six is four plus two.",
+                  "work": "\\(i^6=i^4\\cdot i^2=-1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\((2i)^6=-64\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solution",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "\\((2i)^6=64i^6=-64\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the other distinct solutions to \\(\\omega^6=-64\\), where \\(\\omega\\in\\mathbb{C}\\).",
+              "hint": "The six roots are equally spaced on a circle.",
+              "steps": [
+                {
+                  "explain": "All six roots lie on the circle of radius two, sixty degrees apart.",
+                  "work": "\\(\\Delta\\theta=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Start at the known root, with argument a quarter turn, and step round.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{2},\\dfrac{5\\pi}{6},-\\dfrac{5\\pi}{6},-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6},\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Change to Cartesian form.",
+                  "work": "\\(-2i,\\ \\pm\\sqrt3+i,\\ \\pm\\sqrt3-i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others start from the wrong axis or miss a root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "other",
+                  "note": "Equal spacing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-2i,\\ \\sqrt3+i,\\ \\sqrt3-i,\\ -\\sqrt3+i,\\ -\\sqrt3-i\\)",
+                "\\(-2i,\\ 1+\\sqrt3\\,i,\\ 1-\\sqrt3\\,i,\\ -1+\\sqrt3\\,i,\\ -1-\\sqrt3\\,i\\)",
+                "\\(-2i,\\ 2,\\ -2,\\ \\sqrt3+i,\\ -\\sqrt3-i\\)",
+                "\\(\\sqrt3+i,\\ \\sqrt3-i,\\ -\\sqrt3+i,\\ -\\sqrt3-i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12c",
             "origin": "teacher"
           }
         }

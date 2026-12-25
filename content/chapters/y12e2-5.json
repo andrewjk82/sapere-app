@@ -496,6 +496,262 @@
             "\\(\\dfrac{\\pi}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(t=\\tan\\dfrac x2\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q16ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^2}\\).",
+              "hint": "Differentiate t with respect to x.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac12\\sec^2\\dfrac x2\\)"
+                },
+                {
+                  "explain": "Use the identity for the secant.",
+                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac12(1+t^2)\\)"
+                },
+                {
+                  "explain": "Take the reciprocal.",
+                  "work": "\\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Reciprocal."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dt}{dx}=\\dfrac12\\sec^2\\dfrac x2=\\dfrac{1+t^2}{2}\\), then invert.",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q16cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\dfrac{2\\tan\\frac x2}{1+\\tan^2\\frac x2}=\\sin x\\).",
+              "hint": "Turn the denominator into a secant.",
+              "steps": [
+                {
+                  "explain": "Use the identity below.",
+                  "work": "\\(1+\\tan^2\\dfrac x2=\\sec^2\\dfrac x2\\)"
+                },
+                {
+                  "explain": "Dividing by it multiplies by cosine squared.",
+                  "work": "\\(2\\tan\\dfrac x2\\cos^2\\dfrac x2\\)"
+                },
+                {
+                  "explain": "Write the tangent as sine over cosine.",
+                  "work": "\\(2\\sin\\dfrac x2\\cos\\dfrac x2\\)"
+                },
+                {
+                  "explain": "Double angle formula.",
+                  "work": "\\(=\\sin x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Double angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{2\\tan\\frac x2}{\\sec^2\\frac x2}=2\\sin\\dfrac x2\\cos\\dfrac x2=\\sin x\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q16ciii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence, show that \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{1}{1+k\\sin x}\\,dx=\\dfrac{2}{\\sqrt{1-k^2}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\) where \\(0<k<1\\).",
+              "hint": "Substitute, then complete the square.",
+              "steps": [
+                {
+                  "explain": "Substitute, changing the limits to zero and one.",
+                  "work": "\\(\\int_0^1\\dfrac{1}{1+\\frac{2kt}{1+t^2}}\\cdot\\dfrac{2\\,dt}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(2\\int_0^1\\dfrac{dt}{t^2+2kt+1}\\)"
+                },
+                {
+                  "explain": "Complete the square.",
+                  "work": "\\(2\\int_0^1\\dfrac{dt}{(t+k)^2+(1-k^2)}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{2}{\\sqrt{1-k^2}}\\left[\\tan^{-1}\\dfrac{t+k}{\\sqrt{1-k^2}}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Call the two angles A and B.",
+                  "work": "\\(\\tan A=\\dfrac{1+k}{\\sqrt{1-k^2}},\\quad\\tan B=\\dfrac{k}{\\sqrt{1-k^2}}\\)"
+                },
+                {
+                  "explain": "Use the tangent of a difference. The numerator is",
+                  "work": "\\(\\tan A-\\tan B=\\dfrac{1}{\\sqrt{1-k^2}}\\)"
+                },
+                {
+                  "explain": "The denominator is",
+                  "work": "\\(1+\\tan A\\tan B=\\dfrac{1+k}{1-k^2}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\tan(A-B)=\\dfrac{\\sqrt{1-k^2}}{1+k}=\\sqrt{\\dfrac{1-k}{1+k}}\\)"
+                },
+                {
+                  "explain": "Both angles are acute, so the difference is this inverse tangent, which gives the result.",
+                  "work": "\\(\\text{shown}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Complete the square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16ciii",
+                "origin": "teacher"
+              },
+              "answer": "With \\(t=\\tan\\dfrac x2\\) the integral is \\(2\\int_0^1\\dfrac{dt}{(t+k)^2+1-k^2}\\); combine the two inverse tangents.",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q16civ",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Let \\(I_n=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^nx}{2+\\sin x}\\,dx\\), where \\(n=0,1,2,\\ldots\\). Show that \\(I_{n+1}+2I_n=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\).",
+              "hint": "Add the integrands.",
+              "steps": [
+                {
+                  "explain": "Put both under one integral.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^nx}{2+\\sin x}\\,dx\\)"
+                },
+                {
+                  "explain": "Factorise the top.",
+                  "work": "\\(\\sin^nx(\\sin x+2)\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16civ",
+                "origin": "teacher"
+              },
+              "answer": "Add the integrands: \\(\\dfrac{\\sin^nx(\\sin x+2)}{2+\\sin x}=\\sin^nx\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q16cv",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence, or otherwise, find the value of \\(I_2\\). Give your answer in the form \\(m\\pi+1\\), where \\(m\\) is irrational.",
+              "hint": "Find the first integral using the third part with k one half.",
+              "steps": [
+                {
+                  "explain": "Take out a factor two so the third part applies.",
+                  "work": "\\(I_0=\\dfrac12\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\frac12\\sin x}\\)"
+                },
+                {
+                  "explain": "Use k equal to one half.",
+                  "work": "\\(I_0=\\dfrac12\\cdot\\dfrac{4}{\\sqrt3}\\tan^{-1}\\dfrac{1}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(I_0=\\dfrac{\\pi}{3\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Use the previous part with n zero.",
+                  "work": "\\(I_1=\\dfrac{\\pi}{2}-\\dfrac{2\\pi}{3\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Use it with n one.",
+                  "work": "\\(I_2=\\int_0^{\\frac{\\pi}{2}}\\sin x\\,dx-2I_1=1-2I_1\\)"
+                },
+                {
+                  "explain": "Substitute and rationalise.",
+                  "work": "\\(I_2=\\left(\\dfrac{4\\sqrt3-9}{9}\\right)\\pi+1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have an arithmetic or sign slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find the value",
+                  "note": "Climb from I₀."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "16cv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{4\\sqrt3-9}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{4\\sqrt3-3}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{2\\sqrt3-9}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{9-4\\sqrt3}{9}\\right)\\pi+1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },

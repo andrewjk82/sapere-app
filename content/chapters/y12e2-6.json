@@ -8282,6 +8282,65 @@
             "\\(\\dfrac{\\sin x}{x}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q14d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "It can be shown that \\(\\displaystyle\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx\\). DO NOT PROVE THIS. Use this property to find the exact value of \\(\\displaystyle\\int_0^{\\pi}\\dfrac{x\\sin x}{1+\\cos^2x}\\,dx\\).",
+          "hint": "Replace x with π − x and add the two forms.",
+          "steps": [
+            {
+              "explain": "Apply the property. The sine and the squared cosine do not change.",
+              "work": "\\(I=\\int_0^{\\pi}\\dfrac{(\\pi-x)\\sin x}{1+\\cos^2x}\\,dx\\)"
+            },
+            {
+              "explain": "Split it.",
+              "work": "\\(I=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx-I\\)"
+            },
+            {
+              "explain": "Add I to both sides.",
+              "work": "\\(2I=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
+            },
+            {
+              "explain": "The integrand is the derivative of an inverse tangent.",
+              "work": "\\(2I=\\pi\\left[-\\tan^{-1}(\\cos x)\\right]_0^{\\pi}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(2I=\\pi\\left(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi^2}{2}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(I=\\dfrac{\\pi^2}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget to halve or lose a factor of pi."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "x → π − x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi^2}{4}\\)",
+            "\\(\\dfrac{\\pi^2}{2}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi^2}{8}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13382,6 +13441,121 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the fraction \\(\\dfrac{9x-2}{(2x+1)(x-6)}\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q11bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find values of \\(a\\) and \\(b\\) such that \\(\\dfrac{9x-2}{(2x+1)(x-6)}=\\dfrac{a}{(2x+1)}+\\dfrac{b}{(x-6)}\\).",
+              "hint": "Clear denominators and substitute.",
+              "steps": [
+                {
+                  "explain": "Multiply through by both denominators.",
+                  "work": "\\(9x-2=a(x-6)+b(2x+1)\\)"
+                },
+                {
+                  "explain": "Put x equal to six.",
+                  "work": "\\(52=13b\\Rightarrow b=4\\)"
+                },
+                {
+                  "explain": "Compare the coefficients of x.",
+                  "work": "\\(9=a+2b\\Rightarrow a=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not satisfy both equations."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "values",
+                  "note": "Substitute the root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=1,\\ b=4\\)",
+                "\\(a=4,\\ b=1\\)",
+                "\\(a=-1,\\ b=5\\)",
+                "\\(a=2,\\ b=4\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q11bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence or otherwise find \\(\\displaystyle\\int\\dfrac{9x-2}{(2x+1)(x-6)}\\,dx\\).",
+              "hint": "Integrate each fraction; watch the coefficient of x.",
+              "steps": [
+                {
+                  "explain": "Use the values found.",
+                  "work": "\\(\\int\\left(\\dfrac{1}{2x+1}+\\dfrac{4}{x-6}\\right)dx\\)"
+                },
+                {
+                  "explain": "The first term needs a half because the coefficient of x is two.",
+                  "work": "\\(\\dfrac12\\ln|2x+1|\\)"
+                },
+                {
+                  "explain": "Integrate the second term.",
+                  "work": "\\(4\\ln|x-6|\\)"
+                },
+                {
+                  "explain": "Add the constant.",
+                  "work": "\\(\\dfrac12\\ln|2x+1|+4\\ln|x-6|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others drop or invert the factor of a half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Log integrals."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln|2x+1|+4\\ln|x-6|+C\\)",
+                "\\(\\ln|2x+1|+4\\ln|x-6|+C\\)",
+                "\\(2\\ln|2x+1|+4\\ln|x-6|+C\\)",
+                "\\(4\\ln|2x+1|+\\dfrac12\\ln|x-6|+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16320,6 +16494,69 @@
             "\\(\\dfrac{\\pi}{3}\\)",
             "\\(\\dfrac{\\pi}{4}\\)",
             "\\(\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^2}{x^2+2x+10}\\,dx\\).",
+          "hint": "Rewrite the top to include the bottom and its derivative.",
+          "steps": [
+            {
+              "explain": "The top has the same degree as the bottom, so split off one.",
+              "work": "\\(\\dfrac{x^2}{x^2+2x+10}=1-\\dfrac{2x+10}{x^2+2x+10}\\)"
+            },
+            {
+              "explain": "Write the new top as the derivative of the bottom plus a number.",
+              "work": "\\(2x+10=(2x+2)+8\\)"
+            },
+            {
+              "explain": "Integrate the one.",
+              "work": "\\(\\int1\\,dx=x\\)"
+            },
+            {
+              "explain": "The derivative part gives a logarithm.",
+              "work": "\\(\\int\\dfrac{2x+2}{x^2+2x+10}\\,dx=\\ln(x^2+2x+10)\\)"
+            },
+            {
+              "explain": "Complete the square for the last part.",
+              "work": "\\(x^2+2x+10=(x+1)^2+9\\)"
+            },
+            {
+              "explain": "It gives an inverse tangent.",
+              "work": "\\(\\int\\dfrac{8\\,dx}{(x+1)^2+9}=\\dfrac83\\tan^{-1}\\dfrac{x+1}{3}\\)"
+            },
+            {
+              "explain": "Combine with the minus signs.",
+              "work": "\\(x-\\ln(x^2+2x+10)-\\dfrac83\\tan^{-1}\\dfrac{x+1}{3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose the factor one third or a sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Split, log, inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x-\\ln\\left(x^2+2x+10\\right)-\\dfrac83\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)",
+            "\\(x-\\ln\\left(x^2+2x+10\\right)-8\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)",
+            "\\(x+\\ln\\left(x^2+2x+10\\right)-\\dfrac83\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)",
+            "\\(x-2\\ln\\left(x^2+2x+10\\right)+\\dfrac83\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)"
           ],
           "answer": 0
         }
@@ -20340,6 +20577,116 @@
             "\\(e^x-xe^x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int xe^{\\frac x2}\\,dx\\)?",
+          "hint": "Integrate by parts and differentiate x.",
+          "steps": [
+            {
+              "explain": "Choose the parts so that x is differentiated.",
+              "work": "\\(u=x,\\quad dv=e^{\\frac x2}\\,dx\\)"
+            },
+            {
+              "explain": "Differentiate and integrate. Integrating this exponential multiplies by two.",
+              "work": "\\(du=dx,\\quad v=2e^{\\frac x2}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(2xe^{\\frac x2}-\\int2e^{\\frac x2}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate the remaining term.",
+              "work": "\\(2xe^{\\frac x2}-4e^{\\frac x2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others halve instead of double, or lose a factor of two in the second term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12xe^{\\frac x2}-\\dfrac14e^{\\frac x2}+C\\)",
+            "\\(\\dfrac12xe^{\\frac x2}-\\dfrac12e^{\\frac x2}+C\\)",
+            "\\(2xe^{\\frac x2}-2e^{\\frac x2}+C\\)",
+            "\\(2xe^{\\frac x2}-4e^{\\frac x2}+C\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q12e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_0^1\\sin^{-1}x\\,dx\\).",
+          "hint": "Integrate by parts with 1 as the second factor.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=\\sin^{-1}x,\\quad dv=dx\\)"
+            },
+            {
+              "explain": "Differentiate and integrate.",
+              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(\\left[x\\sin^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "The first term.",
+              "work": "\\(\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "The integral is found by reversing the chain rule.",
+              "work": "\\(\\int_0^1\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=\\left[-\\sqrt{1-x^2}\\right]_0^1=1\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{\\pi}{2}-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign error or use a wrong value of inverse sine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(\\dfrac{\\pi}{2}+1\\)",
+            "\\(1-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22887,6 +23234,129 @@
             "\\(\\tan x+2\\tan^3x+\\tan^5x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(\\sec x\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q14bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the constants \\(A\\) and \\(B\\) such that \\(\\dfrac{1}{\\cos x}=\\dfrac{A\\cos x}{1-\\sin x}+\\dfrac{B\\cos x}{1+\\sin x}\\)",
+              "hint": "Put the right side over one denominator.",
+              "steps": [
+                {
+                  "explain": "The common denominator is",
+                  "work": "\\((1-\\sin x)(1+\\sin x)=\\cos^2x\\)"
+                },
+                {
+                  "explain": "Multiply through by it.",
+                  "work": "\\(\\cos x=A\\cos x(1+\\sin x)+B\\cos x(1-\\sin x)\\)"
+                },
+                {
+                  "explain": "Cancel the cosine.",
+                  "work": "\\(1=(A+B)+(A-B)\\sin x\\)"
+                },
+                {
+                  "explain": "Match both sides.",
+                  "work": "\\(A+B=1,\\quad A-B=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(A=B=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not satisfy both equations."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "constants",
+                  "note": "Common denominator."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=\\dfrac12,\\ B=\\dfrac12\\)",
+                "\\(A=1,\\ B=1\\)",
+                "\\(A=\\dfrac12,\\ B=-\\dfrac12\\)",
+                "\\(A=2,\\ B=2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the exact value of \\(\\displaystyle\\int_0^{\\frac{\\pi}{6}}\\sec x\\,dx\\).",
+              "hint": "Each fraction is a logarithmic integral; one has a minus sign.",
+              "steps": [
+                {
+                  "explain": "Use the split form.",
+                  "work": "\\(\\dfrac12\\int_0^{\\frac{\\pi}{6}}\\left(\\dfrac{\\cos x}{1-\\sin x}+\\dfrac{\\cos x}{1+\\sin x}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac12\\left[\\ln(1+\\sin x)-\\ln(1-\\sin x)\\right]_0^{\\frac{\\pi}{6}}\\)"
+                },
+                {
+                  "explain": "Upper limit, where the sine is one half.",
+                  "work": "\\(\\dfrac12\\left(\\ln\\dfrac32-\\ln\\dfrac12\\right)\\)"
+                },
+                {
+                  "explain": "The lower limit gives zero. Simplify.",
+                  "work": "\\(\\dfrac12\\ln3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others drop the half or a logarithm."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Log integrals."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln3\\)",
+                "\\(\\ln3\\)",
+                "\\(\\dfrac12\\ln2\\)",
+                "\\(\\ln\\dfrac32\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -30853,6 +31323,116 @@
           "meta": {
             "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
             "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2021-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(I_n=\\displaystyle\\int x(\\ln x)^n\\,dx\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(I_n=\\dfrac12x^2(\\ln x)^n-\\dfrac12nI_{n-1}\\).",
+              "hint": "Differentiate the logarithm.",
+              "steps": [
+                {
+                  "explain": "Choose the parts.",
+                  "work": "\\(u=(\\ln x)^n,\\quad dv=x\\,dx\\)"
+                },
+                {
+                  "explain": "Differentiate with the chain rule and integrate.",
+                  "work": "\\(du=\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx,\\quad v=\\dfrac12x^2\\)"
+                },
+                {
+                  "explain": "Apply the formula.",
+                  "work": "\\(I_n=\\dfrac12x^2(\\ln x)^n-\\int\\dfrac12x^2\\cdot\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx\\)"
+                },
+                {
+                  "explain": "Cancel one power of x.",
+                  "work": "\\(I_n=\\dfrac12x^2(\\ln x)^n-\\dfrac12nI_{n-1}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "By parts with \\(u=(\\ln x)^n\\), \\(dv=x\\,dx\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-ext2-q15aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence evaluate \\(\\displaystyle\\int_1^3x(\\ln x)^2\\,dx\\).",
+              "hint": "Start from the integral with no logarithm.",
+              "steps": [
+                {
+                  "explain": "The starting integral.",
+                  "work": "\\(I_0=\\int_1^3x\\,dx=4\\)"
+                },
+                {
+                  "explain": "One step up.",
+                  "work": "\\(I_1=\\dfrac92\\ln3-\\dfrac12(4)=\\dfrac92\\ln3-2\\)"
+                },
+                {
+                  "explain": "Another step.",
+                  "work": "\\(I_2=\\dfrac92(\\ln3)^2-I_1\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac92(\\ln3)^2-\\dfrac92\\ln3+2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error or miss a half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Work up from n = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+                "school": "St George Girls High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac92(\\ln3)^2-\\dfrac92\\ln3+2\\)",
+                "\\(\\dfrac92(\\ln3)^2-\\dfrac92\\ln3-2\\)",
+                "\\(\\dfrac92(\\ln3)^2-9\\ln3+4\\)",
+                "\\(\\dfrac92(\\ln3)^2+\\dfrac92\\ln3-2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 2",
+            "school": "St George Girls High School",
             "grade": "12",
             "number": "15a",
             "origin": "teacher"
