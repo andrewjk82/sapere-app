@@ -7389,16 +7389,24 @@
               "hint": "Add the degrees.",
               "steps": [
                 {
-                  "explain": "Read the inner function.",
-                  "work": "\\(f(x)=x^2-1\\)"
+                  "explain": "Multiply out the two brackets of the first function.",
+                  "work": "\\(f(x)=(x+1)(x-1)=x^2-1\\)"
                 },
                 {
-                  "explain": "Substitute it into the outer function and expand.",
-                  "work": "\\((x^2-1)x^3=x^5-x^3\\)"
+                  "explain": "Write the product of the two functions.",
+                  "work": "\\(f(x)g(x)=(x^2-1)x^3\\)"
                 },
                 {
-                  "explain": "The degree is the highest power.",
-                  "work": "Degree 5."
+                  "explain": "Multiply each term inside the bracket.",
+                  "work": "\\(f(x)g(x)=x^5-x^3\\)"
+                },
+                {
+                  "explain": "The degree is the highest power of the variable.",
+                  "work": "\\(x^5\\)"
+                },
+                {
+                  "explain": "State the degree of the product.",
+                  "work": "\\(\\text{degree}=5\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -7436,19 +7444,23 @@
               "hint": "Find \\(F(-x)\\).",
               "steps": [
                 {
-                  "explain": "Write the composite function.",
+                  "explain": "Name the product so that it can be tested.",
                   "work": "\\(F(x)=x^5-x^3\\)"
                 },
                 {
-                  "explain": "Replace \\(x\\) with \\(-x\\).",
-                  "work": "\\(F(-x)=(-x)^5-(-x)^3=-x^5+x^3\\)"
+                  "explain": "Replace the variable with its negative.",
+                  "work": "\\(F(-x)=(-x)^5-(-x)^3\\)"
                 },
                 {
-                  "explain": "Take out the negative sign.",
+                  "explain": "Odd powers of a negative number stay negative.",
+                  "work": "\\(F(-x)=-x^5+x^3\\)"
+                },
+                {
+                  "explain": "Take a negative sign out as a factor.",
                   "work": "\\(F(-x)=-(x^5-x^3)=-F(x)\\)"
                 },
                 {
-                  "explain": "\\(F(-x)=-F(x)\\) is the test for an odd function.",
+                  "explain": "This property shows that the function is odd.",
                   "work": "The function is odd."
                 }
               ],

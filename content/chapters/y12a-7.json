@@ -8469,26 +8469,39 @@
           "hint": "Find when the particle turns around.",
           "steps": [
             {
-              "explain": "Find when the velocity is zero, where the direction changes.",
-              "work": "\\(8-4t=0\\Rightarrow t=2\\)"
+              "explain": "The particle turns around when its velocity is zero.",
+              "work": "\\(8-4t=0\\Rightarrow t=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 90.0 L40.0 34.0 L160.0 90.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><path d=\"M160.0 90.0 L280.0 90.0 L280.0 146.0Z\" fill=\"#fde68a\" fill-opacity=\"0.8\"/><line x1=\"16.0\" y1=\"90.0\" x2=\"321.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"328.0,90.0 320.0,93.2 320.0,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,13.0 43.2,21.0 36.8,21.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"30.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"34.0\" x2=\"280.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"25.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><text x=\"168.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"280.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><text x=\"248.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text></svg>"
+              }
             },
             {
-              "explain": "Find the area of the first triangle.",
+              "explain": "Find the area under the velocity graph before turning.",
               "work": "\\(\\dfrac12\\times2\\times8=8\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 90.0 L40.0 34.0 L160.0 90.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><path d=\"M160.0 90.0 L280.0 90.0 L280.0 146.0Z\" fill=\"#fde68a\" fill-opacity=\"0.8\"/><line x1=\"16.0\" y1=\"90.0\" x2=\"321.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"328.0,90.0 320.0,93.2 320.0,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,13.0 43.2,21.0 36.8,21.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"30.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"34.0\" x2=\"280.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"25.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><text x=\"168.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"280.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><text x=\"248.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text></svg>"
               }
             },
             {
-              "explain": "Find the area of the second.",
+              "explain": "The velocity is negative afterwards, giving a second triangle.",
+              "work": "\\(v(4)=8-16=-8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 90.0 L40.0 34.0 L160.0 90.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><path d=\"M160.0 90.0 L280.0 90.0 L280.0 146.0Z\" fill=\"#fde68a\" fill-opacity=\"0.8\"/><line x1=\"16.0\" y1=\"90.0\" x2=\"321.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"328.0,90.0 320.0,93.2 320.0,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,13.0 43.2,21.0 36.8,21.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"30.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"34.0\" x2=\"280.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"25.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><text x=\"168.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"280.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><text x=\"248.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the size of this second area.",
               "work": "\\(\\dfrac12\\times2\\times8=8\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 90.0 L40.0 34.0 L160.0 90.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><path d=\"M160.0 90.0 L280.0 90.0 L280.0 146.0Z\" fill=\"#fde68a\" fill-opacity=\"0.8\"/><line x1=\"16.0\" y1=\"90.0\" x2=\"321.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"328.0,90.0 320.0,93.2 320.0,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,13.0 43.2,21.0 36.8,21.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"30.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"34.0\" x2=\"280.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"25.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><text x=\"168.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"280.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><text x=\"248.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text></svg>"
               }
             },
             {
-              "explain": "Distance adds the two sizes.",
-              "work": "\\(8+8=16\\)"
+              "explain": "Distance adds both areas as positive amounts.",
+              "work": "\\(8+8=16\\ \\text{m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 90.0 L40.0 34.0 L160.0 90.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><path d=\"M160.0 90.0 L280.0 90.0 L280.0 146.0Z\" fill=\"#fde68a\" fill-opacity=\"0.8\"/><line x1=\"16.0\" y1=\"90.0\" x2=\"321.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"328.0,90.0 320.0,93.2 320.0,86.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"19.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,13.0 43.2,21.0 36.8,21.0\" fill=\"#1e293b\"/><text x=\"338.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"21.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"30.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"40.0\" y1=\"34.0\" x2=\"280.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"25.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−8</text><text x=\"168.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"280.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text><text x=\"248.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 m</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8529,19 +8542,36 @@
           "hint": "Direction changes when \\(v\\) changes sign.",
           "steps": [
             {
-              "explain": "Look at the \\(x\\) intercepts of the graph.",
-              "work": "Look at where the graph crosses the axis."
-            },
-            {
-              "explain": "Check whether the sign changes there.",
-              "work": "No change of sign.",
+              "explain": "Direction changes when the velocity changes its sign.",
+              "work": "\\(v\\ \\text{changes sign}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 175\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"90.0\" x2=\"343.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,90.0 342.0,93.2 342.0,86.8\" fill=\"#1e293b\"/><line x1=\"35.0\" y1=\"160.0\" x2=\"35.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.0,12.0 38.2,20.0 31.8,20.0\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"23.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"27.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M35 45 C48 70 58 90 68 88 C80 86 78 30 98 30 C118 30 135 70 155 90 C175 115 195 135 215 135 C245 135 255 95 320 95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"155.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sign change</text><circle cx=\"68.0\" cy=\"88.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches only</text></svg>"
               }
             },
             {
-              "explain": "Count the changes of direction.",
-              "work": "One change of direction.",
+              "explain": "Look for places where the graph meets the time axis.",
+              "work": "\\(v=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 175\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"90.0\" x2=\"343.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,90.0 342.0,93.2 342.0,86.8\" fill=\"#1e293b\"/><line x1=\"35.0\" y1=\"160.0\" x2=\"35.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.0,12.0 38.2,20.0 31.8,20.0\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"23.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"27.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M35 45 C48 70 58 90 68 88 C80 86 78 30 98 30 C118 30 135 70 155 90 C175 115 195 135 215 135 C245 135 255 95 320 95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"155.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sign change</text><circle cx=\"68.0\" cy=\"88.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches only</text></svg>"
+              }
+            },
+            {
+              "explain": "Crossing through the axis gives a change of direction.",
+              "work": "Count only real crossings.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 175\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"90.0\" x2=\"343.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,90.0 342.0,93.2 342.0,86.8\" fill=\"#1e293b\"/><line x1=\"35.0\" y1=\"160.0\" x2=\"35.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.0,12.0 38.2,20.0 31.8,20.0\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"23.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"27.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M35 45 C48 70 58 90 68 88 C80 86 78 30 98 30 C118 30 135 70 155 90 C175 115 195 135 215 135 C245 135 255 95 320 95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"155.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sign change</text><circle cx=\"68.0\" cy=\"88.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches only</text></svg>"
+              }
+            },
+            {
+              "explain": "Touching the axis and turning back is not a change.",
+              "work": "No change of sign at a touch point.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 175\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"90.0\" x2=\"343.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,90.0 342.0,93.2 342.0,86.8\" fill=\"#1e293b\"/><line x1=\"35.0\" y1=\"160.0\" x2=\"35.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.0,12.0 38.2,20.0 31.8,20.0\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"23.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"27.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M35 45 C48 70 58 90 68 88 C80 86 78 30 98 30 C118 30 135 70 155 90 C175 115 195 135 215 135 C245 135 255 95 320 95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"155.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sign change</text><circle cx=\"68.0\" cy=\"88.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches only</text></svg>"
+              }
+            },
+            {
+              "explain": "Count the crossings on the graph shown.",
+              "work": "\\(1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 175\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"90.0\" x2=\"343.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,90.0 342.0,93.2 342.0,86.8\" fill=\"#1e293b\"/><line x1=\"35.0\" y1=\"160.0\" x2=\"35.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"35.0,12.0 38.2,20.0 31.8,20.0\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"23.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"27.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M35 45 C48 70 58 90 68 88 C80 86 78 30 98 30 C118 30 135 70 155 90 C175 115 195 135 215 135 C245 135 255 95 320 95\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"155.0\" cy=\"90.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"178.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sign change</text><circle cx=\"68.0\" cy=\"88.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"115.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches only</text></svg>"
               }
@@ -8588,12 +8618,24 @@
               "hint": "Put \\(t=12\\).",
               "steps": [
                 {
-                  "explain": "Substitute the time into the acceleration.",
+                  "explain": "Substitute the given time into the acceleration formula.",
                   "work": "\\(a=\\sqrt{4(12)+16}\\)"
                 },
                 {
-                  "explain": "Simplify the root.",
-                  "work": "\\(a=\\sqrt{64}=8\\)"
+                  "explain": "Multiply four by the number of seconds.",
+                  "work": "\\(a=\\sqrt{48+16}\\)"
+                },
+                {
+                  "explain": "Add the numbers under the square root.",
+                  "work": "\\(a=\\sqrt{64}\\)"
+                },
+                {
+                  "explain": "Take the positive square root of the number.",
+                  "work": "\\(a=8\\)"
+                },
+                {
+                  "explain": "State the acceleration with the correct units.",
+                  "work": "\\(a=8\\ \\text{metres per second squared}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8631,20 +8673,28 @@
               "hint": "Integrate, then use \\(v=0\\) at \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Integrate the acceleration.",
+                  "explain": "Velocity is found by integrating the acceleration.",
+                  "work": "\\(v=\\int(4t+16)^{\\frac12}\\,dt\\)"
+                },
+                {
+                  "explain": "Raise the power and divide by the coefficient.",
                   "work": "\\(v=\\dfrac{(4t+16)^{\\frac32}}{6}+C\\)"
                 },
                 {
-                  "explain": "Use the initial velocity to find the constant.",
-                  "work": "\\(0=\\dfrac{64}{6}+C\\Rightarrow C=-\\dfrac{32}{3}\\)"
+                  "explain": "Starting from rest means zero velocity at zero time.",
+                  "work": "\\(0=\\dfrac{64}{6}+C\\)"
                 },
                 {
-                  "explain": "Substitute the required time.",
+                  "explain": "Solve this for the constant of integration.",
+                  "work": "\\(C=-\\dfrac{32}{3}\\)"
+                },
+                {
+                  "explain": "Substitute twelve seconds into the velocity formula.",
                   "work": "\\(v=\\dfrac{512}{6}-\\dfrac{32}{3}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(v=\\dfrac{224}{3}\\)"
+                  "explain": "Simplify the fractions to get the velocity.",
+                  "work": "\\(v=\\dfrac{224}{3}\\ \\text{metres per second}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8682,16 +8732,24 @@
               "hint": "Compare the signs of \\(v\\) and \\(a\\).",
               "steps": [
                 {
-                  "explain": "Look at the sign of the velocity.",
+                  "explain": "Use the velocity found in the previous part.",
                   "work": "\\(v=\\dfrac{224}{3}>0\\)"
                 },
                 {
-                  "explain": "Look at the sign of the acceleration.",
+                  "explain": "Use the acceleration found in part a.",
                   "work": "\\(a=8>0\\)"
                 },
                 {
-                  "explain": "The same sign means speeding up.",
-                  "work": "Speeding up."
+                  "explain": "Compare the signs of velocity and acceleration.",
+                  "work": "\\(v>0,\\quad a>0\\)"
+                },
+                {
+                  "explain": "Matching signs mean the speed is increasing.",
+                  "work": "\\(va>0\\)"
+                },
+                {
+                  "explain": "State the conclusion about the particle's speed.",
+                  "work": "The particle is speeding up."
                 }
               ],
               "keyPoints": [
@@ -21913,16 +21971,24 @@
               "hint": "Put \\(t=40\\).",
               "steps": [
                 {
-                  "explain": "Substitute the time into the model.",
+                  "explain": "Time is counted in years from the start date.",
+                  "work": "\\(t=40\\)"
+                },
+                {
+                  "explain": "Substitute this time into the population model.",
+                  "work": "\\(P=350-10e^{0.05\\times40}\\)"
+                },
+                {
+                  "explain": "Multiply out the number in the exponent.",
                   "work": "\\(P=350-10e^{2}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the expression on the calculator.",
                   "work": "\\(P\\approx276.1\\)"
                 },
                 {
-                  "explain": "Round to a whole number.",
-                  "work": "\\(276\\)"
+                  "explain": "Whales are counted in whole numbers.",
+                  "work": "\\(P\\approx276\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21960,15 +22026,23 @@
               "hint": "Differentiate \\(P\\).",
               "steps": [
                 {
-                  "explain": "Differentiate to get the rate of change.",
+                  "explain": "The rate of change is the derivative of the population.",
+                  "work": "\\(\\dfrac{dP}{dt}=-10\\times0.05e^{0.05t}\\)"
+                },
+                {
+                  "explain": "Multiply the two numbers in front.",
                   "work": "\\(\\dfrac{dP}{dt}=-0.5e^{0.05t}\\)"
                 },
                 {
-                  "explain": "Substitute the time.",
+                  "explain": "Substitute the time of forty years.",
+                  "work": "\\(\\dfrac{dP}{dt}=-0.5e^{2}\\)"
+                },
+                {
+                  "explain": "Evaluate the derivative on the calculator.",
                   "work": "\\(-0.5e^2\\approx-3.69\\)"
                 },
                 {
-                  "explain": "State the rate with units.",
+                  "explain": "A negative rate means a decrease of this size.",
                   "work": "\\(\\approx4\\ \\text{whales per year}\\)"
                 },
                 {
@@ -22007,19 +22081,23 @@
               "hint": "Set \\(P=0\\).",
               "steps": [
                 {
-                  "explain": "Set the exponential term to the required value.",
+                  "explain": "Extinction means that the population has reached zero.",
+                  "work": "\\(350-10e^{0.05t}=0\\)"
+                },
+                {
+                  "explain": "Move the exponential term to the other side.",
                   "work": "\\(10e^{0.05t}=350\\)"
                 },
                 {
-                  "explain": "Divide by 10.",
+                  "explain": "Divide both sides of the equation by ten.",
                   "work": "\\(e^{0.05t}=35\\)"
                 },
                 {
-                  "explain": "Take logarithms and solve.",
+                  "explain": "Take logarithms and divide by the coefficient.",
                   "work": "\\(t=\\dfrac{\\ln35}{0.05}\\approx71.1\\)"
                 },
                 {
-                  "explain": "Count on from the starting year.",
+                  "explain": "Add this time to the starting year.",
                   "work": "\\(2022+71.1\\Rightarrow\\text{during }2093\\)"
                 },
                 {

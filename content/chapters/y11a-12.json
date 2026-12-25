@@ -4651,19 +4651,39 @@
           "hint": "Find how many subscribed to at least one.",
           "steps": [
             {
-              "explain": "Count how many are in at least one group.",
-              "work": "\\(24+38-12=50\\)"
+              "explain": "Add the two groups and remove the overlap once.",
+              "work": "\\(n(S\\cup N)=n(S)+n(N)-n(S\\cap N)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              }
             },
             {
-              "explain": "Subtract from the total to get those in neither.",
+              "explain": "Substitute the three counts that were given.",
+              "work": "\\(24+38-12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              }
+            },
+            {
+              "explain": "Work out the number subscribed to at least one.",
+              "work": "\\(50\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract from the total to find those with neither.",
               "work": "\\(60-50=10\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
               }
             },
             {
-              "explain": "Write as a fraction.",
-              "work": "\\(\\dfrac{10}{60}=\\dfrac16\\)"
+              "explain": "Write this count as a probability and simplify.",
+              "work": "\\(\\dfrac{10}{60}=\\dfrac16\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6090,16 +6110,24 @@
               "hint": "Matt must fail first.",
               "steps": [
                 {
-                  "explain": "Find the probability of winning on one turn.",
-                  "work": "\\(P(W)=\\dfrac1{16}\\)"
+                  "explain": "A double four is one outcome out of sixteen.",
+                  "work": "\\(P(W)=\\dfrac14\\times\\dfrac14=\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "Find the probability of not winning.",
-                  "work": "\\(\\dfrac{15}{16}\\)"
+                  "explain": "The chance of failing on a turn is the complement.",
+                  "work": "\\(1-\\dfrac1{16}=\\dfrac{15}{16}\\)"
                 },
                 {
-                  "explain": "Multiply: miss once, then win.",
-                  "work": "\\(\\dfrac{15}{16}\\times\\dfrac1{16}=\\dfrac{15}{256}\\)"
+                  "explain": "For Ingrid to win, Matt must fail first.",
+                  "work": "\\(P=P(\\text{Matt fails})\\times P(W)\\)"
+                },
+                {
+                  "explain": "Substitute both of these probabilities into it.",
+                  "work": "\\(P=\\dfrac{15}{16}\\times\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "Multiply the fractions to reach the result.",
+                  "work": "\\(P=\\dfrac{15}{256}\\)"
                 }
               ],
               "keyPoints": [
@@ -6128,15 +6156,23 @@
               "hint": "For his second throw, both must fail first.",
               "steps": [
                 {
-                  "explain": "Winning on the first turn.",
-                  "work": "\\(\\dfrac1{16}\\)"
+                  "explain": "Matt may win immediately on the first throw.",
+                  "work": "\\(P_1=\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "Winning on the third turn after two misses.",
-                  "work": "\\(\\left(\\dfrac{15}{16}\\right)^2\\times\\dfrac1{16}=\\dfrac{225}{4096}\\)"
+                  "explain": "For a second throw both players must fail first.",
+                  "work": "\\(\\left(\\dfrac{15}{16}\\right)^2\\)"
                 },
                 {
-                  "explain": "Add the two.",
+                  "explain": "Then Matt must throw the double four.",
+                  "work": "\\(P_2=\\left(\\dfrac{15}{16}\\right)^2\\times\\dfrac1{16}=\\dfrac{225}{4096}\\)"
+                },
+                {
+                  "explain": "Write the first probability with the same denominator.",
+                  "work": "\\(P_1=\\dfrac{256}{4096}\\)"
+                },
+                {
+                  "explain": "Add the two separate ways of winning.",
                   "work": "\\(\\dfrac{256+225}{4096}=\\dfrac{481}{4096}\\)"
                 },
                 {
@@ -6175,20 +6211,24 @@
               "hint": "Sum an infinite geometric series.",
               "steps": [
                 {
-                  "explain": "Write the infinite series of winning chances.",
+                  "explain": "Matt can win on any of his turns.",
                   "work": "\\(\\dfrac1{16}+\\left(\\dfrac{15}{16}\\right)^2\\dfrac1{16}+\\ldots\\)"
                 },
                 {
-                  "explain": "Read the first term and ratio.",
-                  "work": "\\(a=\\dfrac1{16},\\ r=\\dfrac{225}{256}\\)"
+                  "explain": "These terms form an infinite geometric series.",
+                  "work": "\\(a=\\dfrac1{16},\\quad r=\\dfrac{225}{256}\\)"
                 },
                 {
-                  "explain": "Use the limiting sum.",
-                  "work": "\\(S=\\dfrac{a}{1-r}=\\dfrac1{16}\\times\\dfrac{256}{31}\\)"
+                  "explain": "The ratio is below one, so a limit exists.",
+                  "work": "\\(S=\\dfrac{a}{1-r}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(S=\\dfrac{16}{31}\\)"
+                  "explain": "Work out the denominator of this formula.",
+                  "work": "\\(1-r=\\dfrac{31}{256}\\)"
+                },
+                {
+                  "explain": "Divide the first term by this value.",
+                  "work": "\\(S=\\dfrac1{16}\\times\\dfrac{256}{31}=\\dfrac{16}{31}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15990,20 +16030,39 @@
               "hint": "List the 8 outcomes.",
               "steps": [
                 {
-                  "explain": "Count all outcomes of three tosses.",
-                  "work": "\\(2^3=8\\)"
+                  "explain": "Three coins give this many equally likely outcomes.",
+                  "work": "\\(2^3=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><rect x=\"10\" y=\"76\" width=\"320\" height=\"32\" fill=\"#fde68a\"/><line x1=\"10\" y1=\"12\" x2=\"330\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"44\" x2=\"330\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"12\" x2=\"10\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"12\" x2=\"270\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"12\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">heads</text><text x=\"120\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"180\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"240\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"300\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0</text><text x=\"50\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">X ($)</text><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"180\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"240\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"50\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">ways of 8</text><text x=\"120\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"180\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"240\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"300\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Group them by the number of heads.",
-                  "work": "\\(1\\ \\text{and}\\ 3\\)"
+                  "explain": "Three heads and no heads each happen once.",
+                  "work": "\\(1\\ \\text{way each}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><rect x=\"10\" y=\"76\" width=\"320\" height=\"32\" fill=\"#fde68a\"/><line x1=\"10\" y1=\"12\" x2=\"330\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"44\" x2=\"330\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"12\" x2=\"10\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"12\" x2=\"270\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"12\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">heads</text><text x=\"120\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"180\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"240\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"300\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0</text><text x=\"50\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">X ($)</text><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"180\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"240\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"50\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">ways of 8</text><text x=\"120\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"180\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"240\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"300\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Note the matching pairs.",
-                  "work": "\\(3\\ \\text{and}\\ 1\\)"
+                  "explain": "Two heads and one head each happen three times.",
+                  "work": "\\(3\\ \\text{ways each}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><rect x=\"10\" y=\"76\" width=\"320\" height=\"32\" fill=\"#fde68a\"/><line x1=\"10\" y1=\"12\" x2=\"330\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"44\" x2=\"330\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"12\" x2=\"10\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"12\" x2=\"270\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"12\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">heads</text><text x=\"120\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"180\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"240\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"300\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0</text><text x=\"50\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">X ($)</text><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"180\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"240\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"50\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">ways of 8</text><text x=\"120\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"180\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"240\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"300\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Write the probabilities.",
-                  "work": "\\(\\dfrac18,\\ \\dfrac38,\\ \\dfrac38,\\ \\dfrac18\\)"
+                  "explain": "Match each winning amount with its number of heads.",
+                  "work": "\\(X=-4,\\,-2,\\,2,\\,3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><rect x=\"10\" y=\"44\" width=\"320\" height=\"32\" fill=\"#fde68a\"/><line x1=\"10\" y1=\"12\" x2=\"330\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"44\" x2=\"330\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"12\" x2=\"10\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"12\" x2=\"270\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"12\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">heads</text><text x=\"120\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"180\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"240\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"300\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0</text><text x=\"50\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">X ($)</text><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"180\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"240\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"50\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">ways of 8</text><text x=\"120\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"180\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"240\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"300\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide the ways by the total for each probability.",
+                  "work": "\\(\\dfrac18,\\ \\dfrac38,\\ \\dfrac38,\\ \\dfrac18\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><rect x=\"10\" y=\"76\" width=\"320\" height=\"32\" fill=\"#fde68a\"/><line x1=\"10\" y1=\"12\" x2=\"330\" y2=\"12\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"44\" x2=\"330\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"76\" x2=\"330\" y2=\"76\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"12\" x2=\"10\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"12\" x2=\"270\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"12\" x2=\"330\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">heads</text><text x=\"120\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"180\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"240\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"300\" y=\"33\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">0</text><text x=\"50\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">X ($)</text><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"180\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"240\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"50\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">ways of 8</text><text x=\"120\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"180\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"240\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"300\" y=\"97\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text></svg>"
+                  }
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -16041,20 +16100,24 @@
               "hint": "\\(E(X)=\\sum xP(x)\\).",
               "steps": [
                 {
-                  "explain": "Multiply each value by its probability.",
+                  "explain": "The expected value weights each amount by its probability.",
+                  "work": "\\(E(X)=\\sum x\\,P(X=x)\\)"
+                },
+                {
+                  "explain": "Substitute the four amounts with their probabilities.",
                   "work": "\\(E(X)=\\dfrac{-4-6+6+3}{8}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Add the numbers in the numerator.",
                   "work": "\\(E(X)=-\\dfrac18\\)"
                 },
                 {
-                  "explain": "Multiply by the number of games.",
+                  "explain": "Multiply by the number of games played.",
                   "work": "\\(500\\times\\left(-\\dfrac18\\right)=-62.5\\)"
                 },
                 {
-                  "explain": "A negative result is a loss.",
-                  "work": "Loss of $62.50."
+                  "explain": "A negative result means money is lost.",
+                  "work": "Expected loss of $62.50."
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -16092,16 +16155,24 @@
               "hint": "Conditional probability.",
               "steps": [
                 {
-                  "explain": "Find the probability of the condition.",
-                  "work": "\\(P(X\\le-2)=\\dfrac12\\)"
+                  "explain": "Write the conditional probability formula for this case.",
+                  "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)"
                 },
                 {
-                  "explain": "Find the probability of both events.",
-                  "work": "\\(P(X=-4)=\\dfrac18\\)"
+                  "explain": "Find the chance of losing at least two dollars.",
+                  "work": "\\(P(X\\le-2)=\\dfrac18+\\dfrac38=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Divide.",
-                  "work": "\\(\\dfrac{1}{8}\\div\\dfrac12=\\dfrac14\\)"
+                  "explain": "Only the loss of four is below negative two.",
+                  "work": "\\(P(X<-2)=\\dfrac18\\)"
+                },
+                {
+                  "explain": "Divide the smaller probability by the larger one.",
+                  "work": "\\(\\dfrac18\\div\\dfrac12\\)"
+                },
+                {
+                  "explain": "Simplify the result of the division.",
+                  "work": "\\(\\dfrac14\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

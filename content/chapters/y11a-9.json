@@ -7065,27 +7065,27 @@
           "hint": "Normal gradient is the negative reciprocal.",
           "steps": [
             {
-              "explain": "Find the \\(y\\) coordinate.",
+              "explain": "Find the height of the point on the curve.",
               "work": "\\(y=2\\sqrt4=4\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the curve to get its gradient.",
               "work": "\\(y'=x^{-\\frac12}\\)"
             },
             {
-              "explain": "Substitute for the tangent gradient.",
-              "work": "\\(m_T=\\dfrac12\\)"
+              "explain": "Substitute the horizontal value for the tangent gradient.",
+              "work": "\\(m_T=\\dfrac{1}{\\sqrt4}=\\dfrac12\\)"
             },
             {
-              "explain": "Take the negative reciprocal for the normal.",
+              "explain": "The normal is perpendicular, so use the negative reciprocal.",
               "work": "\\(m_N=-2\\)"
             },
             {
-              "explain": "Use point-gradient form.",
+              "explain": "Use the point-gradient form of a line.",
               "work": "\\(y-4=-2(x-4)\\)"
             },
             {
-              "explain": "Write in general form.",
+              "explain": "Collect every term on one side.",
               "work": "\\(2x+y-12=0\\)"
             },
             {

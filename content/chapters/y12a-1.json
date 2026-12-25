@@ -14989,23 +14989,23 @@
           "hint": "\\(T_n=S_n-S_{n-1}\\).",
           "steps": [
             {
-              "explain": "The first term equals the first sum.",
-              "work": "\\(T_1=S_1=5\\)"
+              "explain": "The first term equals the sum of one term.",
+              "work": "\\(T_1=S_1=2+3=5\\)"
             },
             {
-              "explain": "Read the sum of two terms.",
-              "work": "\\(S_2=14\\)"
+              "explain": "Find the sum of the first two terms.",
+              "work": "\\(S_2=2(4)+3(2)=14\\)"
             },
             {
-              "explain": "Subtract to get the second term.",
-              "work": "\\(T_2=14-5=9\\)"
+              "explain": "The second term is the difference of the sums.",
+              "work": "\\(T_2=S_2-S_1=14-5=9\\)"
             },
             {
-              "explain": "Find the difference.",
-              "work": "\\(d=4\\)"
+              "explain": "Subtract the first two terms for the common difference.",
+              "work": "\\(d=9-5=4\\)"
             },
             {
-              "explain": "Use the term formula.",
+              "explain": "Use the term formula for the tenth term.",
               "work": "\\(T_{10}=5+9\\times4=41\\)"
             },
             {
@@ -22509,24 +22509,28 @@
           "hint": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\).",
           "steps": [
             {
-              "explain": "Read the first term and ratio.",
-              "work": "\\(a=4,\\ r=2\\)"
+              "explain": "Identify the first term and ratio of the series.",
+              "work": "\\(a=4,\\quad r=2\\)"
             },
             {
-              "explain": "Use the sum formula.",
+              "explain": "Write the sum formula for a geometric series.",
+              "work": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\)"
+            },
+            {
+              "explain": "Substitute the values and the known sum.",
               "work": "\\(508=\\dfrac{4(2^n-1)}{2-1}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Divide both sides of the equation by four.",
               "work": "\\(127=2^n-1\\)"
             },
             {
-              "explain": "Add 1.",
+              "explain": "Add one to both sides of the equation.",
               "work": "\\(2^n=128\\)"
             },
             {
-              "explain": "Write as a power of 2.",
-              "work": "\\(n=7\\)"
+              "explain": "Write the number as a power of two.",
+              "work": "\\(2^n=2^7\\Rightarrow n=7\\)"
             },
             {
               "explain": "Why are the other options wrong?",
