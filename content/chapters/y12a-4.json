@@ -2990,27 +2990,27 @@
           "hint": "Factor out \\(e^x\\).",
           "steps": [
             {
-              "explain": "Both terms share a factor of e to the x.",
+              "explain": "Take out the common factor eˣ so the equation becomes a product equal to zero.",
               "work": "\\(e^x(2e^x-1)=0\\)"
             },
             {
-              "explain": "A product is zero when one factor is zero.",
+              "explain": "A product is zero only if one of its factors is zero.",
               "work": "\\(e^x=0\\quad\\text{or}\\quad2e^x-1=0\\)"
             },
             {
-              "explain": "An exponential is never zero, so reject the first.",
+              "explain": "An exponential is always positive, so the first factor can never be zero.",
               "work": "\\(e^x>0\\)"
             },
             {
-              "explain": "Solve the second.",
+              "explain": "Solve the remaining factor for eˣ.",
               "work": "\\(e^x=\\dfrac12\\)"
             },
             {
-              "explain": "Take the natural logarithm.",
+              "explain": "Take the natural logarithm of both sides. ln of one half is the same as −ln 2.",
               "work": "\\(x=\\ln\\dfrac12=-\\ln2\\)"
             },
             {
-              "explain": "Check by substituting.",
+              "explain": "Check by substituting eˣ = ½ into the original equation, where e²ˣ = ¼.",
               "work": "\\(2\\times\\dfrac14-\\dfrac12=0\\)"
             },
             {

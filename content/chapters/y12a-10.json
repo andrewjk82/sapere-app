@@ -6806,31 +6806,31 @@
           "hint": "Find \\(Q_1\\), \\(Q_3\\) and the two fences.",
           "steps": [
             {
-              "explain": "The scores are already in order. There are 12, so each half has 6 scores.",
+              "explain": "There are 10 scores in order, so split them into two halves of 5 to find the quartiles.",
               "work": "Lower half: 25, 85, 96, 104, 110, 122\nUpper half: 124, 129, 144, 144, 160, 205"
             },
             {
-              "explain": "\\(Q_1\\) is the median of the lower half.",
+              "explain": "The lower quartile is the median of the lower half. Read the value the working uses as the middle of that half.",
               "work": "\\(Q_1=\\dfrac{96+104}{2}=100\\)"
             },
             {
-              "explain": "Q₃ is the median of the upper half.",
+              "explain": "The upper quartile is the median of the upper half.",
               "work": "\\(Q_3=\\dfrac{144+144}{2}=144\\)"
             },
             {
-              "explain": "The interquartile range is the difference.",
+              "explain": "The interquartile range measures the spread of the middle half: subtract the lower quartile from the upper quartile.",
               "work": "\\(IQR=Q_3-Q_1=144-100=44\\)"
             },
             {
-              "explain": "A low outlier is below the lower fence.",
+              "explain": "An outlier lies more than 1.5 IQR below the lower quartile. 1.5 × 44 = 66, so this is the lower fence.",
               "work": "\\(Q_1-1.5\\times IQR=100-66=34\\)"
             },
             {
-              "explain": "A high outlier is above the upper fence.",
+              "explain": "Work out the upper fence in the same way, by adding 66 to the upper quartile.",
               "work": "\\(Q_3+1.5\\times IQR=144+66=210\\)"
             },
             {
-              "explain": "Compare the smallest and largest scores with the fences.",
+              "explain": "Compare the smallest and largest scores with the two fences. A score is an outlier only if it is outside them.",
               "work": "\\(25<34\\quad\\text{(outlier)}\\)\n\\(205<210\\quad\\text{(not an outlier)}\\)"
             },
             {
@@ -15686,31 +15686,31 @@
               "hint": "Check two conditions: never negative, and total area 1.",
               "steps": [
                 {
-                  "explain": "The function decreases on the interval, so its smallest value is at \\(x = 6\\).",
+                  "explain": "A density function must never be negative. Check the lowest value, at the right end.",
                   "work": "\\(f(6)=\\dfrac45-\\dfrac{36}{45}=0\\)"
                 },
                 {
-                  "explain": "So it is never negative on the domain.",
+                  "explain": "The function decreases on the interval, so it is zero or positive throughout.",
                   "work": "\\(f(x)\\ge0\\)"
                 },
                 {
-                  "explain": "Integrate over the domain.",
+                  "explain": "The second condition is that the total area equals 1, so integrate over the whole domain.",
                   "work": "\\(\\int_3^6\\left(\\dfrac45-\\dfrac{x^2}{45}\\right)dx=\\left[\\dfrac{4x}{5}-\\dfrac{x^3}{135}\\right]_3^6\\)"
                 },
                 {
-                  "explain": "Substitute 6.",
+                  "explain": "Substitute the upper limit.",
                   "work": "\\(\\dfrac{24}{5}-\\dfrac{216}{135}=\\dfrac{16}{5}\\)"
                 },
                 {
-                  "explain": "Substitute 3.",
+                  "explain": "Substitute the lower limit.",
                   "work": "\\(\\dfrac{12}{5}-\\dfrac{27}{135}=\\dfrac{11}{5}\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract: the area is exactly 1.",
                   "work": "\\(\\dfrac{16}{5}-\\dfrac{11}{5}=1\\)"
                 },
                 {
-                  "explain": "Both conditions hold.",
+                  "explain": "Both conditions are satisfied.",
                   "work": "\\(f(x)\\) is a probability density function."
                 }
               ],
@@ -15740,23 +15740,23 @@
               "hint": "Integrate from 3 up to \\(x\\).",
               "steps": [
                 {
-                  "explain": "The CDF is the area from the start of the domain up to x.",
+                  "explain": "The cumulative distribution function gives the area from the start of the domain up to x.",
                   "work": "\\(F(x)=\\int_3^x\\left(\\dfrac45-\\dfrac{t^2}{45}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate term by term.",
                   "work": "\\(\\left[\\dfrac{4t}{5}-\\dfrac{t^3}{135}\\right]_3^x\\)"
                 },
                 {
-                  "explain": "Subtract the value at 3.",
+                  "explain": "Substitute x and subtract the value at the lower limit 3.",
                   "work": "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}-\\dfrac{11}{5}\\)"
                 },
                 {
-                  "explain": "Check the end values.",
+                  "explain": "Check the ends: no area at the start and all of it at the end.",
                   "work": "\\(F(3)=0,\\quad F(6)=1\\)"
                 },
                 {
-                  "explain": "State the outside values.",
+                  "explain": "State the values outside the domain to complete the function.",
                   "work": "\\(F = 0\\) for \\(x < 3\\) and \\(F = 1\\) for \\(x > 6\\)."
                 },
                 {
@@ -15795,23 +15795,23 @@
               "hint": "Integrate \\(x\\,f(x)\\).",
               "steps": [
                 {
-                  "explain": "The mean is the integral of x times the density.",
+                  "explain": "The mean of a continuous variable is the integral of x times the density.",
                   "work": "\\(\\mu=\\int_3^6\\left(\\dfrac{4x}{5}-\\dfrac{x^3}{45}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate each term.",
                   "work": "\\(\\left[\\dfrac{2x^2}{5}-\\dfrac{x^4}{180}\\right]_3^6\\)"
                 },
                 {
-                  "explain": "Substitute 6.",
+                  "explain": "Substitute the upper limit.",
                   "work": "\\(14.4-7.2=7.2\\)"
                 },
                 {
-                  "explain": "Substitute 3.",
+                  "explain": "Substitute the lower limit.",
                   "work": "\\(3.6-0.45=3.15\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract to get the mean.",
                   "work": "\\(\\mu=4.05\\)"
                 },
                 {
@@ -28811,19 +28811,19 @@
           "hint": "Find the z-score of 100 g and use the empirical rule.",
           "steps": [
             {
-              "explain": "Turn 100 g into a z-score.",
+              "explain": "Convert the value to a z-score to see how many standard deviations it is from the mean.",
               "work": "\\(z=\\dfrac{100-105}{2.5}=-2\\)"
             },
             {
-              "explain": "About 95% of values lie within two standard deviations.",
+              "explain": "By the empirical rule about 95% of values lie within two standard deviations.",
               "work": "\\(P(-2<Z<2)\\approx95\\%\\)"
             },
             {
-              "explain": "The remaining 5% is shared equally by both tails.",
+              "explain": "The remaining 5% is shared equally between the two tails, so take half.",
               "work": "\\(P(Z<-2)\\approx2.5\\%\\)"
             },
             {
-              "explain": "Apply this to 200 bags.",
+              "explain": "Multiply the proportion by the number of items.",
               "work": "\\(0.025\\times200=5\\)"
             },
             {

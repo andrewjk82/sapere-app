@@ -14011,27 +14011,27 @@
               "hint": "Integrate the velocity and use the starting position.",
               "steps": [
                 {
-                  "explain": "Displacement is the integral of velocity.",
+                  "explain": "Position is the integral of velocity.",
                   "work": "\\(x=\\int\\left(3(t+1)^{\\frac12}-9\\right)dt\\)"
                 },
                 {
-                  "explain": "Raise the power by one and divide by the new power.",
+                  "explain": "Integrate the power: add 1 and divide by the new power.",
                   "work": "\\(x=3\\times\\dfrac{(t+1)^{\\frac32}}{\\dfrac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the fraction: dividing by 3/2 multiplies by 2/3.",
                   "work": "\\(x=2(t+1)^{\\frac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Initially \\(x = 0\\).",
+                  "explain": "Use the initial position, x = 0 when t = 0.",
                   "work": "\\(0=2(1)^{\\frac32}-0+C\\)"
                 },
                 {
-                  "explain": "Solve for C.",
+                  "explain": "Solve for the constant.",
                   "work": "\\(C=-2\\)"
                 },
                 {
-                  "explain": "Write the power as a product with a root.",
+                  "explain": "Write the result, using (t + 1) to the power 3/2 = (t + 1)√(t + 1).",
                   "work": "\\(x=2(t+1)\\sqrt{t+1}-9t-2\\)"
                 }
               ],
@@ -14061,7 +14061,7 @@
               "hint": "Set \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "At rest means zero velocity.",
+                  "explain": "The particle is at rest when its velocity is zero.",
                   "work": "\\(3\\sqrt{t+1}-9=0\\)"
                 },
                 {
@@ -14112,27 +14112,27 @@
               "hint": "Split the journey where the particle turns.",
               "steps": [
                 {
-                  "explain": "The particle turns at \\(t = 8\\), so find positions at the start, the turn and the end.",
+                  "explain": "Find the position at the start.",
                   "work": "\\(x(0)=0\\)"
                 },
                 {
-                  "explain": "Position at the turn.",
+                  "explain": "Find the position when it is at rest, because it turns around there.",
                   "work": "\\(x(8)=2\\times9\\times3-72-2=-20\\)"
                 },
                 {
-                  "explain": "Position at the end.",
+                  "explain": "Find the position at the end of the time interval.",
                   "work": "\\(x(24)=2\\times25\\times5-216-2=32\\)"
                 },
                 {
-                  "explain": "First leg: from 0 back to −20.",
+                  "explain": "Distance travelled in the first leg is the size of the change in position.",
                   "work": "\\(|-20-0|=20\\)"
                 },
                 {
-                  "explain": "Second leg: from −20 forward to 32.",
+                  "explain": "Do the same for the second leg, after it turns.",
                   "work": "\\(|32-(-20)|=52\\)"
                 },
                 {
-                  "explain": "Add the two legs.",
+                  "explain": "Add the two legs. Displacement would not count the turn.",
                   "work": "\\(20+52=72\\ \\text{m}\\)"
                 },
                 {
@@ -20968,31 +20968,31 @@
           "hint": "Use \\(t=0\\) for \\(N_0\\), then \\(t=60\\) for \\(k\\).",
           "steps": [
             {
-              "explain": "At the start, \\(t = 0\\), there were 18 koalas.",
+              "explain": "At the start t = 0, so the constant in front is the initial number.",
               "work": "\\(N_0=18\\)"
             },
             {
-              "explain": "In 2002, \\(t = 60\\).",
+              "explain": "Use the second piece of information to write an equation for k.",
               "work": "\\(5000=18e^{60k}\\)"
             },
             {
-              "explain": "Divide by 18.",
+              "explain": "Divide both sides by the initial number.",
               "work": "\\(e^{60k}=\\dfrac{5000}{18}\\)"
             },
             {
-              "explain": "Take logarithms and divide by 60.",
+              "explain": "Take natural logarithms and divide by 60. Keep the full value in the calculator.",
               "work": "\\(k=\\dfrac{1}{60}\\ln\\dfrac{5000}{18}\\approx0.093778\\)"
             },
             {
-              "explain": "In 2022, \\(t = 80\\).",
+              "explain": "Write the model at the required time.",
               "work": "\\(N=18e^{80k}\\)"
             },
             {
-              "explain": "Substitute k without rounding it.",
+              "explain": "Because e⁶⁰ᵏ is known, e⁸⁰ᵏ is that value to the power 80/60, which avoids rounding.",
               "work": "\\(N=18\\times\\left(\\dfrac{5000}{18}\\right)^{\\frac43}\\)"
             },
             {
-              "explain": "Evaluate and round to a whole koala.",
+              "explain": "Evaluate and round to a whole number.",
               "work": "\\(N\\approx32\\,624\\)"
             },
             {

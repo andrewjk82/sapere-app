@@ -1721,33 +1721,33 @@
           "hint": "Work out the three averages from the table.",
           "steps": [
             {
-              "explain": "Count the students by adding the frequencies.",
+              "explain": "Add the frequencies to find how many scores there are.",
               "work": "\\(1+0+3+4+8+4+3+2=25\\)"
             },
             {
-              "explain": "The mode is the score with the highest frequency.",
+              "explain": "The mode is the score with the largest frequency, shown by the tallest column.",
               "work": "\\(\\text{Mode}=7\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 76\" width=\"100%\" height=\"auto\" style=\"max-width:404px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"120\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"66.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Correct Questions</text><rect x=\"126\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"143.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"160\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"177.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"194\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"228\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"245.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"262\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"279.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"296\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"330\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"347.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"364\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"381.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"6\" y=\"38\" width=\"120\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"66.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Frequency</text><rect x=\"126\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"143.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"160\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"177.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"194\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"228\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"245.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"262\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"279.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"296\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"330\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"347.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"364\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"381.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
               }
             },
             {
-              "explain": "The median is the \\(13th\\) of 25 scores. Count cumulative frequencies.",
+              "explain": "The median is the middle score. With 25 scores it is the 13th, so count through the cumulative frequencies until you pass 13.",
               "work": "\\(1,\\ 1,\\ 4,\\ 8,\\ 16,\\ \\ldots\\)\n\\(\\text{the 13th score is }7\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 76\" width=\"100%\" height=\"auto\" style=\"max-width:404px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"120\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"66.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Correct Questions</text><rect x=\"126\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"143.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"160\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"177.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"194\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"228\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"245.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"262\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"279.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"296\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"330\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"347.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><rect x=\"364\" y=\"6\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"381.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"6\" y=\"38\" width=\"120\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"66.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Frequency</text><rect x=\"126\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"143.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"160\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"177.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"194\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"228\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"245.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"262\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"279.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><rect x=\"296\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"330\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"347.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"364\" y=\"38\" width=\"34\" height=\"32\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"381.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
               }
             },
             {
-              "explain": "Multiply each score by its frequency.",
+              "explain": "For the mean, multiply each score by its frequency and add the products.",
               "work": "\\(\\sum fx=3+0+15+24+56+32+27+20=177\\)"
             },
             {
-              "explain": "Divide by the number of students.",
+              "explain": "Divide the total of all scores by the number of scores.",
               "work": "\\(\\text{Mean}=\\dfrac{177}{25}=7.08\\)"
             },
             {
-              "explain": "Compare the three values.",
+              "explain": "Now compare the three measures with each other.",
               "work": "\\(7.08>7\\)\n\\(\\text{Mean}>(\\text{Mode}=\\text{Median})\\)"
             },
             {
@@ -13693,23 +13693,23 @@
               "hint": "Use the calculator's regression mode.",
               "steps": [
                 {
-                  "explain": "Put the training hours in as x and the race minutes as y.",
+                  "explain": "Put the calculator into two-variable statistics mode with the linear model and enter the data pairs.",
                   "work": "Statistics mode, A + Bx."
                 },
                 {
-                  "explain": "Read the gradient.",
+                  "explain": "Read the gradient of the regression line.",
                   "work": "\\(B\\approx-0.438\\)"
                 },
                 {
-                  "explain": "Read the intercept.",
+                  "explain": "Read the y intercept.",
                   "work": "\\(A\\approx59.92\\)"
                 },
                 {
-                  "explain": "Round both to one decimal place.",
+                  "explain": "Round both values to one decimal place.",
                   "work": "\\(B=-0.4,\\quad A=59.9\\)"
                 },
                 {
-                  "explain": "Write the line.",
+                  "explain": "Write the equation of the line with these values.",
                   "work": "\\(y=-0.4x+59.9\\)"
                 },
                 {
@@ -13748,15 +13748,15 @@
               "hint": "Substitute into the line.",
               "steps": [
                 {
-                  "explain": "Use the rounded equation from part (a).",
+                  "explain": "Use the rounded regression line to make the prediction.",
                   "work": "\\(y=-0.4x+59.9\\)"
                 },
                 {
-                  "explain": "Substitute \\(x = 22\\).",
+                  "explain": "Substitute the given x value.",
                   "work": "\\(y=-0.4\\times22+59.9\\)"
                 },
                 {
-                  "explain": "Multiply, then add.",
+                  "explain": "Multiply first, then add.",
                   "work": "\\(y=-8.8+59.9=51.1\\)"
                 },
                 {
@@ -13799,11 +13799,11 @@
               "hint": "Solve for \\(x\\), then ask whether the answer makes sense.",
               "steps": [
                 {
-                  "explain": "Set the predicted time to 80.",
+                  "explain": "Substitute the given value of y into the regression line.",
                   "work": "\\(80=-0.4x+59.9\\)"
                 },
                 {
-                  "explain": "Subtract 59.9.",
+                  "explain": "Subtract 59.9 from both sides.",
                   "work": "\\(20.1=-0.4x\\)"
                 },
                 {
@@ -13811,11 +13811,11 @@
                   "work": "\\(x=-50.25\\)"
                 },
                 {
-                  "explain": "80 minutes is well above every recorded time, so this is extrapolation.",
+                  "explain": "Compare with the range of the data used to build the line.",
                   "work": "\\(39\\le y\\le65\\)"
                 },
                 {
-                  "explain": "A negative number of hours is impossible.",
+                  "explain": "A negative x value is impossible and lies far outside the data, so this is unreliable extrapolation.",
                   "work": "The prediction is not valid."
                 }
               ],

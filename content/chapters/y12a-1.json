@@ -22418,31 +22418,31 @@
           "hint": "In a geometric series the ratios are equal.",
           "steps": [
             {
-              "explain": "The ratio of the second to the first equals the ratio of the third to the second.",
+              "explain": "In a geometric sequence each term divided by the one before gives the same ratio, so set the two ratios equal.",
               "work": "\\(\\dfrac{x+4}{x}=\\dfrac{9x}{x+4}\\)"
             },
             {
-              "explain": "Cross-multiply.",
+              "explain": "Cross-multiply to clear the fractions.",
               "work": "\\((x+4)^2=9x^2\\)"
             },
             {
-              "explain": "Expand the left side.",
+              "explain": "Expand the square on the left side.",
               "work": "\\(x^2+8x+16=9x^2\\)"
             },
             {
-              "explain": "Move everything to one side and divide by 8.",
+              "explain": "Bring every term to one side and divide by the common factor 8.",
               "work": "\\(8x^2-8x-16=0\\)\n\\(x^2-x-2=0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the quadratic and set each factor to zero.",
               "work": "\\((x-2)(x+1)=0\\)\n\\(x=2\\ \\text{or}\\ x=-1\\)"
             },
             {
-              "explain": "Substitute \\(x = 2\\).",
+              "explain": "Substitute the first value of x back into the three terms and check the ratio.",
               "work": "\\(2,\\ 6,\\ 18\\quad(r=3)\\)"
             },
             {
-              "explain": "Substitute \\(x = -1\\).",
+              "explain": "Do the same for the second value of x.",
               "work": "\\(-1,\\ 3,\\ -9\\quad(r=-3)\\)"
             },
             {
@@ -27413,26 +27413,26 @@
               "hint": "The distances to the apples form an arithmetic sequence.",
               "steps": [
                 {
-                  "explain": "The distance from P to the first apple is 6 m, and each next apple is 4 m further.",
+                  "explain": "Read the first term and the common difference from the distances to the flags.",
                   "work": "\\(a=6,\\ d=4\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 128\" width=\"100%\" height=\"auto\" style=\"max-width:455px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M22 30 L70 30 L62 76 L30 76 Z\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"1.6\"/><polyline points=\"22.0,32.0 28.0,12.0 46.0,6.0 64.0,12.0 70.0,32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"70.0\" x2=\"345.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"100.0\" cy=\"70.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"101.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"150\" cy=\"42\" r=\"11\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"31.0\" x2=\"154.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"66.0\" x2=\"150.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"206\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206.0\" y1=\"31.0\" x2=\"210.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"66.0\" x2=\"206.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"262.0\" y1=\"31.0\" x2=\"266.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"66.0\" x2=\"262.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"318\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"318.0\" y1=\"31.0\" x2=\"322.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"318.0\" y1=\"66.0\" x2=\"318.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 m</text><text x=\"178.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"234.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"290.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"400.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"150.0\" y1=\"104.0\" x2=\"106.4\" y2=\"104.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"100.0,104.0 108.0,100.8 108.0,107.2\" fill=\"#dc2626\"/><line x1=\"100.0\" y1=\"104.0\" x2=\"143.6\" y2=\"104.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"150.0,104.0 142.0,107.2 142.0,100.8\" fill=\"#dc2626\"/><text x=\"125.0\" y=\"120.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 m</text><line x1=\"150.0\" y1=\"104.0\" x2=\"199.6\" y2=\"104.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,104.0 198.0,107.2 198.0,100.8\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"120.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+4 m each apple</text></svg>"
                   }
                 },
                 {
-                  "explain": "Write the distance to the nth apple.",
+                  "explain": "Write the formula for the nth term of an arithmetic series and substitute a and d.",
                   "work": "\\(T_n=a+(n-1)d=6+4(n-1)\\)"
                 },
                 {
-                  "explain": "Set this equal to 130.",
+                  "explain": "The last flag is 130 m away, so set the nth term equal to 130.",
                   "work": "\\(6+4(n-1)=130\\)"
                 },
                 {
-                  "explain": "Subtract 6.",
+                  "explain": "Subtract 6 from both sides.",
                   "work": "\\(4(n-1)=124\\)"
                 },
                 {
-                  "explain": "Divide by 4 and add 1.",
+                  "explain": "Divide by 4, then add 1 to get the number of flags.",
                   "work": "\\(n-1=31,\\quad n=32\\)"
                 },
                 {
@@ -27471,30 +27471,30 @@
               "hint": "Each apple needs a trip out and back.",
               "steps": [
                 {
-                  "explain": "For each apple she runs out and back, so double the distance.",
+                  "explain": "Each flag needs a run out and a run back, so the first trip is twice the distance to the first flag.",
                   "work": "Trip \\(1 = 2 \\times 6 = 12 m\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 128\" width=\"100%\" height=\"auto\" style=\"max-width:455px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M22 30 L70 30 L62 76 L30 76 Z\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"1.6\"/><polyline points=\"22.0,32.0 28.0,12.0 46.0,6.0 64.0,12.0 70.0,32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"70.0\" x2=\"345.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"100.0\" cy=\"70.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"101.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"150\" cy=\"42\" r=\"11\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"31.0\" x2=\"154.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"66.0\" x2=\"150.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"206\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"206.0\" y1=\"31.0\" x2=\"210.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"66.0\" x2=\"206.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"262.0\" y1=\"31.0\" x2=\"266.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"66.0\" x2=\"262.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"318\" cy=\"42\" r=\"11\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"318.0\" y1=\"31.0\" x2=\"322.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"318.0\" y1=\"66.0\" x2=\"318.0\" y2=\"74.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6 m</text><text x=\"178.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"234.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"290.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m</text><text x=\"400.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"100.0\" y1=\"100.0\" x2=\"199.6\" y2=\"100.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,100.0 198.0,103.2 198.0,96.8\" fill=\"#dc2626\"/><line x1=\"206.0\" y1=\"112.0\" x2=\"106.4\" y2=\"112.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"100.0,112.0 108.0,108.8 108.0,115.2\" fill=\"#2563eb\"/><text x=\"215.0\" y=\"104.0\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">out</text><text x=\"215.0\" y=\"118.0\" text-anchor=\"start\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">back to P</text></svg>"
                   }
                 },
                 {
-                  "explain": "Each next trip is \\(2 \\times 4 = 8 m\\) longer.",
+                  "explain": "The trip distances form an arithmetic series: the difference is also doubled.",
                   "work": "\\(a=12,\\ d=8\\)"
                 },
                 {
-                  "explain": "Use the sum of an arithmetic series.",
+                  "explain": "We need the total of all trips, so use the sum formula.",
                   "work": "\\(S_n=\\dfrac n2\\left[2a+(n-1)d\\right]\\)"
                 },
                 {
-                  "explain": "Substitute \\(n = 41\\).",
+                  "explain": "Substitute n = 41, the number of flags.",
                   "work": "\\(S_{41}=\\dfrac{41}{2}\\left[24+40\\times8\\right]\\)"
                 },
                 {
-                  "explain": "Simplify the bracket.",
+                  "explain": "Simplify inside the bracket: 40 × 8 = 320, plus 24.",
                   "work": "\\(=\\dfrac{41}{2}\\times344\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Multiply to find the total distance in metres.",
                   "work": "\\(=7052\\)"
                 },
                 {
@@ -27533,15 +27533,15 @@
               "hint": "Set the sum equal to 42 432 and solve the quadratic.",
               "steps": [
                 {
-                  "explain": "Use the same series of round trips.",
+                  "explain": "Set the sum of the first n trips equal to the total distance run.",
                   "work": "\\(\\dfrac n2\\left[24+8(n-1)\\right]=42\\,432\\)"
                 },
                 {
-                  "explain": "Simplify the left side.",
+                  "explain": "Simplify: half of 24 + 8(n − 1) is 8 + 4n.",
                   "work": "\\(n(8+4n)=42\\,432\\)"
                 },
                 {
-                  "explain": "Divide by 4.",
+                  "explain": "Expand and divide every term by 4.",
                   "work": "\\(n^2+2n=10\\,608\\)"
                 },
                 {
@@ -27549,15 +27549,15 @@
                   "work": "\\(n^2+2n-10\\,608=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise by finding two numbers with product −10608 and sum 2.",
                   "work": "\\((n+104)(n-102)=0\\)"
                 },
                 {
-                  "explain": "The number of apples is positive.",
+                  "explain": "The number of flags must be positive, so reject n = −104.",
                   "work": "\\(n=102\\)"
                 },
                 {
-                  "explain": "Check by substituting.",
+                  "explain": "Check by substituting n = 102 back into the sum.",
                   "work": "\\(51\\times832=42\\,432\\)"
                 },
                 {
@@ -27613,23 +27613,23 @@
               "hint": "Each year keeps 92% of the year before.",
               "steps": [
                 {
-                  "explain": "Losing 8% means keeping 92% each year.",
+                  "explain": "Losing 8% each year leaves 92%, so each year's amount is 0.92 times the one before.",
                   "work": "\\(r=0.92\\)"
                 },
                 {
-                  "explain": "The profits are a geometric sequence starting in 2013.",
+                  "explain": "Read the first term: the amount extracted in the first year.",
                   "work": "\\(a=100\\,000\\)"
                 },
                 {
-                  "explain": "2022 is the \\(10th\\) year, so there are 9 factors of the ratio.",
+                  "explain": "The amount in the 10th year is the 10th term, which uses 9 factors of the ratio.",
                   "work": "\\(T_{10}=ar^9\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the values.",
                   "work": "\\(100\\,000\\times0.92^9\\)"
                 },
                 {
-                  "explain": "Evaluate to the nearest dollar.",
+                  "explain": "Evaluate and round to the nearest whole unit.",
                   "work": "\\(\\approx47\\,216\\)"
                 },
                 {
@@ -27668,23 +27668,23 @@
               "hint": "Sum a geometric series.",
               "steps": [
                 {
-                  "explain": "Ten years inclusive means ten terms.",
+                  "explain": "The total over ten years is the sum of the first ten terms.",
                   "work": "\\(n=10\\)"
                 },
                 {
-                  "explain": "Use the sum formula for a ratio less than 1.",
+                  "explain": "Use the sum formula for a geometric series with ratio less than 1.",
                   "work": "\\(S_n=\\dfrac{a(1-r^n)}{1-r}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute a, r and n. The denominator is 1 − 0.92.",
                   "work": "\\(S_{10}=\\dfrac{100\\,000(1-0.92^{10})}{0.08}\\)"
                 },
                 {
-                  "explain": "Evaluate the power.",
+                  "explain": "Evaluate the power first.",
                   "work": "\\(0.92^{10}\\approx0.434388\\)"
                 },
                 {
-                  "explain": "Finish the calculation.",
+                  "explain": "Complete the calculation.",
                   "work": "\\(S_{10}\\approx707\\,014\\)"
                 },
                 {
@@ -27723,19 +27723,19 @@
               "hint": "Use the limiting sum.",
               "steps": [
                 {
-                  "explain": "Continuing for ever means adding all the terms.",
+                  "explain": "The total over all time is the limiting sum of the series.",
                   "work": "\\(S=\\dfrac{a}{1-r}\\)"
                 },
                 {
-                  "explain": "The ratio is less than 1, so the sum exists.",
+                  "explain": "A limiting sum exists because the size of the ratio is less than 1.",
                   "work": "\\(|0.92|<1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute a and 1 − r.",
                   "work": "\\(S=\\dfrac{100\\,000}{0.08}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Divide to get the total.",
                   "work": "\\(S=1\\,250\\,000\\)"
                 },
                 {
@@ -56863,31 +56863,31 @@
           "hint": "Find \\(a\\) and \\(r\\), then use \\(S=\\dfrac{a}{1-r}\\).",
           "steps": [
             {
-              "explain": "The first term is the first number in the series.",
+              "explain": "The first term of a geometric series is the first number written.",
               "work": "\\(a=t\\)"
             },
             {
-              "explain": "Divide the second term by the first to find the common ratio.",
+              "explain": "The common ratio is found by dividing the second term by the first term.",
               "work": "\\(r=\\dfrac{1}{1+t^2}\\)"
             },
             {
-              "explain": "Check the ratio: since t is not zero, the bottom is more than 1.",
+              "explain": "A limiting sum exists only when the ratio is between −1 and 1. Here 1 + t² is bigger than 1, so its reciprocal is a fraction less than 1.",
               "work": "\\(0<r<1\\)\n\\(\\text{so a limiting sum exists}\\)"
             },
             {
-              "explain": "Write the limiting sum formula and substitute.",
+              "explain": "Substitute a and r into the limiting sum formula.",
               "work": "\\(S=\\dfrac{a}{1-r}=\\dfrac{t}{1-\\dfrac{1}{1+t^2}}\\)"
             },
             {
-              "explain": "Combine the bottom into one fraction.",
+              "explain": "Simplify the denominator first: write 1 as a fraction with denominator 1 + t², then subtract.",
               "work": "\\(1-\\dfrac{1}{1+t^2}=\\dfrac{t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Dividing by a fraction is multiplying by its reciprocal.",
+              "explain": "Dividing by a fraction is the same as multiplying by its reciprocal.",
               "work": "\\(S=t\\times\\dfrac{1+t^2}{t^2}\\)"
             },
             {
-              "explain": "Cancel one factor of t.",
+              "explain": "Cancel one factor of t from the top and bottom.",
               "work": "\\(S=\\dfrac{1+t^2}{t}\\)"
             },
             {
