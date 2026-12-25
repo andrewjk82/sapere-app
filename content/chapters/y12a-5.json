@@ -14292,11 +14292,11 @@
               "hint": "Use the quotient rule.",
               "steps": [
                 {
-                  "explain": "Velocity is the derivative of displacement.",
+                  "explain": "Velocity is the derivative of position.",
                   "work": "\\(v=\\dfrac{dx}{dt}\\)"
                 },
                 {
-                  "explain": "Name the top and bottom.",
+                  "explain": "Name the top and bottom for the quotient rule.",
                   "work": "\\(u=20\\ln(1+t),\\quad w=(1+t)^2\\)"
                 },
                 {
@@ -14304,11 +14304,11 @@
                   "work": "\\(u'=\\dfrac{20}{1+t},\\quad w'=2(1+t)\\)"
                 },
                 {
-                  "explain": "Apply the quotient rule.",
+                  "explain": "Substitute into the rule.",
                   "work": "\\(v=\\dfrac{20(1+t)-40(1+t)\\ln(1+t)}{(1+t)^4}\\)"
                 },
                 {
-                  "explain": "Cancel one factor of 1 + t.",
+                  "explain": "Cancel a factor of \\(1+t\\).",
                   "work": "\\(v=\\dfrac{20(1-2\\ln(1+t))}{(1+t)^3}\\)"
                 }
               ],
@@ -14338,23 +14338,23 @@
               "hint": "Let \\(t\\) become very large.",
               "steps": [
                 {
-                  "explain": "In x, the square grows much faster than the logarithm.",
+                  "explain": "Look at what position approaches for large \\(t\\).",
                   "work": "\\(x\\to0\\ \\text{as}\\ t\\to\\infty\\)"
                 },
                 {
-                  "explain": "The displacement is always positive for \\(t > 0\\).",
+                  "explain": "The position stays positive.",
                   "work": "\\(x\\to0^+\\)"
                 },
                 {
-                  "explain": "In v, the cube grows much faster than the logarithm too.",
+                  "explain": "The velocity also approaches zero.",
                   "work": "\\(v\\to0\\)"
                 },
                 {
-                  "explain": "For large t the top is negative.",
+                  "explain": "Find the sign of the velocity for large \\(t\\).",
                   "work": "\\(1-2\\ln(1+t)<0,\\ v\\to0^-\\)"
                 },
                 {
-                  "explain": "Put this into words.",
+                  "explain": "Describe the motion using both facts.",
                   "work": "The particle approaches the origin again, moving ever more slowly."
                 }
               ],
@@ -20756,15 +20756,15 @@
               "hint": "Make the top the derivative of the bottom.",
               "steps": [
                 {
-                  "explain": "The derivative of \\(2x + 3\\) is 2.",
+                  "explain": "The derivative of the denominator is 2.",
                   "work": "\\(\\dfrac{d}{dx}(2x+3)=2\\)"
                 },
                 {
-                  "explain": "Put 2 on top and one half in front.",
+                  "explain": "Multiply and divide by 2 so the numerator is that derivative.",
                   "work": "\\(\\dfrac12\\int\\dfrac{2}{2x+3}\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate to a logarithm.",
+                  "explain": "Use the logarithm rule and add the constant.",
                   "work": "\\(\\dfrac12\\ln|2x+3|+C\\)"
                 },
                 {
@@ -20803,23 +20803,23 @@
               "hint": "Evaluate the integral and write it as the log of a square root.",
               "steps": [
                 {
-                  "explain": "Use the result of part (a) with limits 0 and 3.",
+                  "explain": "Substitute the limits into the primitive from part (a).",
                   "work": "\\(\\dfrac12\\Big[\\ln(2x+3)\\Big]_0^3\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Evaluate at both ends: at \\(x=3\\) the inside is 9, at \\(x=0\\) it is 3.",
                   "work": "\\(\\dfrac12(\\ln9-\\ln3)\\)"
                 },
                 {
-                  "explain": "Combine the logs.",
+                  "explain": "Use \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
                   "work": "\\(\\dfrac12\\ln3\\)"
                 },
                 {
-                  "explain": "Move the half inside as a power.",
+                  "explain": "Move the half into the logarithm as a square root.",
                   "work": "\\(\\ln\\sqrt3\\)"
                 },
                 {
-                  "explain": "Compare with the given form.",
+                  "explain": "Compare with the given form to find \\(P\\).",
                   "work": "\\(\\sqrt P=\\sqrt3\\Rightarrow P=3\\)"
                 },
                 {

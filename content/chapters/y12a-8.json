@@ -26751,23 +26751,23 @@
               "hint": "Write \\(A_1\\) first, then \\(A_2\\).",
               "steps": [
                 {
-                  "explain": "Find the monthly rate.",
+                  "explain": "Find the monthly rate and the multiplier.",
                   "work": "\\(\\dfrac{3.6\\%}{12}=0.3\\%,\\quad\\text{multiplier }1.003\\)"
                 },
                 {
-                  "explain": "Month 1: deposit, add interest, withdraw.",
+                  "explain": "After one month: add interest to the loan, then subtract the repayment.",
                   "work": "\\(A_1=M(1.003)-1950\\)"
                 },
                 {
-                  "explain": "Month 2: add another deposit, then interest, then withdraw.",
+                  "explain": "For the second month, include the extra amount borrowed before adding interest.",
                   "work": "\\(A_2=(A_1+M)(1.003)-1950\\)"
                 },
                 {
-                  "explain": "Substitute for \\(A_1\\).",
+                  "explain": "Substitute \\(A_1\\).",
                   "work": "\\(A_2=(1.003M-1950+M)(1.003)-1950\\)"
                 },
                 {
-                  "explain": "Expand and group.",
+                  "explain": "Group the terms with \\(M\\) and the terms with the repayment.",
                   "work": "\\(A_2=M\\left[(1.003)^2+1.003\\right]-1950(1.003+1)\\)"
                 }
               ],
@@ -26797,27 +26797,27 @@
               "hint": "Extend the pattern to \\(n=60\\).",
               "steps": [
                 {
-                  "explain": "Five years of months.",
+                  "explain": "Five years is 60 months.",
                   "work": "\\(n=60\\)"
                 },
                 {
-                  "explain": "Extend the pattern.",
+                  "explain": "Extend the pattern to 60 months.",
                   "work": "\\(A_{60}=M(1.003+\\cdots+1.003^{60})-1950(1+\\cdots+1.003^{59})\\)"
                 },
                 {
-                  "explain": "Sum the geometric series.",
+                  "explain": "Sum the geometric series with the formula.",
                   "work": "\\(1+\\cdots+1.003^{59}=\\dfrac{1.003^{60}-1}{0.003}\\approx65.631\\)"
                 },
                 {
-                  "explain": "The deposit series is 1.003 times as large.",
+                  "explain": "Substitute the sums.",
                   "work": "\\(A_{60}=65.828M-1950\\times65.631\\)"
                 },
                 {
-                  "explain": "Set the balance to 70 000.",
+                  "explain": "Set the balance to the required value and rearrange.",
                   "work": "\\(65.828M=70000+127981\\)"
                 },
                 {
-                  "explain": "Solve and round.",
+                  "explain": "Solve for \\(M\\).",
                   "work": "\\(M\\approx3008\\)"
                 },
                 {
@@ -29399,18 +29399,18 @@
               "hint": "Read the factor for \\(N=5\\) and \\(r=0.02\\).",
               "steps": [
                 {
-                  "explain": "The interest is 2% per year and there are 5 yearly withdrawals.",
+                  "explain": "Read the rate per period and the number of periods.",
                   "work": "\\(r=0.02,\\quad N=5\\)"
                 },
                 {
-                  "explain": "Read the factor from the table.",
+                  "explain": "Read the factor from the annuity table.",
                   "work": "\\(4.7135\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"70.0\" height=\"108.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"80.0\" y=\"10.0\" width=\"260.0\" height=\"36.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Number</text><text x=\"45.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">of</text><text x=\"45.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">interest</text><text x=\"45.0\" y=\"79.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">periods</text><text x=\"45.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(N)</text><text x=\"210.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Interest rate per period as a decimal</text><rect x=\"80.0\" y=\"46.0\" width=\"260.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><rect x=\"80.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.01</text><rect x=\"145.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.015</text><rect x=\"210.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><rect x=\"275.0\" y=\"86.0\" width=\"65.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.025</text><rect x=\"10.0\" y=\"118.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"80.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.8534</text><rect x=\"145.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7826</text><rect x=\"210.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.7135</text><rect x=\"275.0\" y=\"118.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.6458</text><rect x=\"10.0\" y=\"146.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><rect x=\"80.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.4713</text><rect x=\"145.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.2222</text><rect x=\"210.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.9826</text><rect x=\"275.0\" y=\"146.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8.7521</text><rect x=\"10.0\" y=\"174.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><rect x=\"80.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.8651</text><rect x=\"145.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.3432</text><rect x=\"210.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.8493</text><rect x=\"275.0\" y=\"174.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"193.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12.3814</text><rect x=\"10.0\" y=\"202.0\" width=\"70.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><rect x=\"80.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"112.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18.0456</text><rect x=\"145.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"177.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">17.1686</text><rect x=\"210.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"242.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16.3514</text><rect x=\"275.0\" y=\"202.0\" width=\"65.0\" height=\"28.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15.5892</text></svg>"
                   }
                 },
                 {
-                  "explain": "Multiply by the yearly withdrawal.",
+                  "explain": "Multiply the payment by the factor.",
                   "work": "\\(36000\\times4.7135=169686\\)"
                 }
               ],
@@ -29440,27 +29440,27 @@
               "hint": "Find the present value today of the later withdrawals.",
               "steps": [
                 {
-                  "explain": "Imagine 15 years of $20 000 withdrawals, starting now.",
+                  "explain": "Find the factor for the longer time and multiply by its payment.",
                   "work": "\\(20000\\times12.8493=256986\\)"
                 },
                 {
-                  "explain": "Remove the first 5 years, which are not part of the second plan.",
+                  "explain": "Do the same for the shorter time.",
                   "work": "\\(20000\\times4.7135=94270\\)"
                 },
                 {
-                  "explain": "The difference is the present value of years 6 to 15.",
+                  "explain": "Subtract to leave only the later payments.",
                   "work": "\\(256986-94270=162716\\)"
                 },
                 {
-                  "explain": "Add the value needed for the first 5 years.",
+                  "explain": "Add the result of part (a).",
                   "work": "\\(169686+162716=332402\\)"
                 },
                 {
-                  "explain": "Compare with the deposit.",
+                  "explain": "Compare with the target.",
                   "work": "\\(332402<340000\\)"
                 },
                 {
-                  "explain": "So he can make all the planned withdrawals.",
+                  "explain": "State the conclusion.",
                   "work": "Yes."
                 }
               ],

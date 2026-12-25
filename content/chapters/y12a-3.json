@@ -4054,7 +4054,7 @@
               "hint": "Take the constant out, then reverse the limits.",
               "steps": [
                 {
-                  "explain": "A constant can be taken outside an integral.",
+                  "explain": "A constant factor can be taken outside the integral.",
                   "work": "\\(3\\int_1^5f(x)\\,dx=12\\)"
                 },
                 {
@@ -4062,11 +4062,11 @@
                   "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
                 },
                 {
-                  "explain": "Swapping the limits changes the sign.",
+                  "explain": "Reversing the limits changes the sign.",
                   "work": "\\(\\int_5^1f(x)\\,dx=-\\int_1^5f(x)\\,dx\\)"
                 },
                 {
-                  "explain": "State the result.",
+                  "explain": "So state the value.",
                   "work": "\\(\\int_5^1f(x)\\,dx=-4\\)"
                 }
               ],
@@ -4096,23 +4096,23 @@
               "hint": "The two integrals join into one from 1 to 5.",
               "steps": [
                 {
-                  "explain": "The limits meet at 2, so the integrals join.",
+                  "explain": "Write the integral of the sum as asked.",
                   "work": "\\(\\int_1^5\\big(x+f(x)\\big)dx\\)"
                 },
                 {
-                  "explain": "Split into two integrals.",
+                  "explain": "Split it into two integrals.",
                   "work": "\\(\\int_1^5x\\,dx+\\int_1^5f(x)\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate x.",
+                  "explain": "Evaluate the first by integrating \\(x\\).",
                   "work": "\\(\\left[\\dfrac{x^2}{2}\\right]_1^5=\\dfrac{25-1}{2}=12\\)"
                 },
                 {
-                  "explain": "Use the known value for f.",
+                  "explain": "Use the value found in part (a).",
                   "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add the two results.",
                   "work": "\\(12+4=16\\)"
                 },
                 {
@@ -22768,23 +22768,23 @@
               "hint": "Seven function values make six strips.",
               "steps": [
                 {
-                  "explain": "Six strips between 2 and 6.",
+                  "explain": "Find the width of each strip.",
                   "work": "\\(h=\\dfrac{6-2}{6}=\\dfrac23\\)"
                 },
                 {
-                  "explain": "The x values go up in steps of h.",
+                  "explain": "List the \\(x\\) values from 2 to 6.",
                   "work": "\\(x=2,\\ \\dfrac83,\\ \\dfrac{10}3,\\ 4,\\ \\dfrac{14}3,\\ \\dfrac{16}3,\\ 6\\)"
                 },
                 {
-                  "explain": "Find the heights.",
+                  "explain": "Find the function value at each.",
                   "work": "\\(y=\\dfrac12,\\ \\dfrac38,\\ \\dfrac3{10},\\ \\dfrac14,\\ \\dfrac3{14},\\ \\dfrac3{16},\\ \\dfrac16\\)"
                 },
                 {
-                  "explain": "Write the rule.",
+                  "explain": "Write the trapezoidal rule.",
                   "work": "\\(A\\approx\\dfrac h2\\left[\\text{first}+\\text{last}+2\\times\\text{others}\\right]\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the values.",
                   "work": "\\(A\\approx\\dfrac13\\left[0.66667+2\\times1.32679\\right]\\)"
                 },
                 {
@@ -22827,7 +22827,7 @@
               "hint": "The integral of \\(1\\div x\\) is \\(\\ln x\\).",
               "steps": [
                 {
-                  "explain": "Integrate.",
+                  "explain": "The integral of one over \\(x\\) is \\(\\ln x\\).",
                   "work": "\\(\\Big[\\ln x\\Big]_2^6\\)"
                 },
                 {
@@ -22835,11 +22835,11 @@
                   "work": "\\(\\ln6-\\ln2\\)"
                 },
                 {
-                  "explain": "Combine.",
+                  "explain": "Combine with the log law.",
                   "work": "\\(\\ln3\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Write as a decimal.",
                   "work": "\\(1.099\\)"
                 },
                 {
@@ -22878,7 +22878,7 @@
               "hint": "Think about the shape of the curve.",
               "steps": [
                 {
-                  "explain": "Find the second derivative to test concavity.",
+                  "explain": "The second derivative shows the concavity.",
                   "work": "\\(y''=\\dfrac{2}{x^3}>0\\ \\text{for}\\ x>0\\)"
                 },
                 {
@@ -22886,11 +22886,11 @@
                   "work": "It bends upwards."
                 },
                 {
-                  "explain": "The straight top of each trapezium is a chord, which lies above a concave up curve.",
+                  "explain": "Each straight top of a trapezium lies above the curve.",
                   "work": "Each strip includes extra area."
                 },
                 {
-                  "explain": "So the estimate is larger than the true area.",
+                  "explain": "Therefore the estimate is larger than the exact value.",
                   "work": "\\(1.107>1.099\\)"
                 }
               ],
@@ -25065,19 +25065,19 @@
           "hint": "\\(x^2\\) is a multiple of the derivative of the bracket.",
           "steps": [
             {
-              "explain": "Differentiate the inside of the bracket.",
+              "explain": "The derivative of the bracket is \\(12x^2\\), close to the factor outside.",
               "work": "\\(\\dfrac{d}{dx}(4x^3-5)=12x^2\\)"
             },
             {
-              "explain": "Our integrand has \\(6x^{2}\\), which is half of this.",
+              "explain": "Multiply and divide by 2 so the exact derivative appears.",
               "work": "\\(\\dfrac12\\int12x^2(4x^3-5)^3\\,dx\\)"
             },
             {
-              "explain": "Use the reverse chain rule.",
+              "explain": "Use the reverse chain rule: raise the power by 1 and divide.",
               "work": "\\(\\dfrac12\\times\\dfrac{(4x^3-5)^4}{4}+C\\)"
             },
             {
-              "explain": "Multiply the constants.",
+              "explain": "Simplify and add the constant.",
               "work": "\\(\\dfrac{(4x^3-5)^4}{8}+C\\)"
             },
             {

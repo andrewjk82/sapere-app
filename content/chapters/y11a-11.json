@@ -8062,23 +8062,23 @@
           "hint": "Take both the positive and negative square root.",
           "steps": [
             {
-              "explain": "Take the square root of both sides, keeping both signs.",
+              "explain": "Take the square root of both sides, remembering both signs.",
               "work": "\\(\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\pm\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Let u be the angle and find its domain.",
+              "explain": "Let \\(u=x+\\dfrac{\\pi}{6}\\) and change the range of \\(x\\) into a range for \\(u\\).",
               "work": "\\(u=x+\\dfrac{\\pi}{6},\\quad\\dfrac{\\pi}{6}\\le u\\le\\dfrac{13\\pi}{6}\\)"
             },
             {
-              "explain": "All four quadrants give a solution.",
+              "explain": "List all angles in that range with sine of the required size.",
               "work": "\\(u=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
             },
             {
-              "explain": "Subtract \\(\\pi \\div 6\\) from each.",
+              "explain": "Change back to \\(x\\).",
               "work": "\\(x=u-\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Calculate using twelfths.",
+              "explain": "Subtract from each value.",
               "work": "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{19\\pi}{12}\\)"
             },
             {

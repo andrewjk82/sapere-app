@@ -33252,15 +33252,15 @@
           "hint": "Complete the square, then reflect the centre.",
           "steps": [
             {
-              "explain": "Group the x and y terms.",
+              "explain": "Group the \\(x\\) terms and the \\(y\\) terms.",
               "work": "\\((x^2-2x)+(y^2+8y)=-8\\)"
             },
             {
-              "explain": "Complete both squares, adding the same amounts to the right.",
+              "explain": "Complete both squares, adding the same numbers to the right side.",
               "work": "\\((x-1)^2+(y+4)^2=-8+1+16\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the right side.",
               "work": "\\((x-1)^2+(y+4)^2=9\\)"
             },
             {
@@ -33268,7 +33268,7 @@
               "work": "\\(\\text{centre}(1,-4),\\quad r=3\\)"
             },
             {
-              "explain": "Reflecting in the x-axis changes the sign of y only.",
+              "explain": "Change the sign of the centre's \\(y\\) coordinate for the reflection asked for.",
               "work": "\\(\\text{centre}(1,4),\\quad r=3\\)"
             },
             {

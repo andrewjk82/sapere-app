@@ -7002,27 +7002,27 @@
           "hint": "Find the point, the tangent gradient, then the perpendicular gradient.",
           "steps": [
             {
-              "explain": "Find the y value at \\(x = 1\\).",
+              "explain": "Find the \\(y\\) coordinate at \\(x=1\\).",
               "work": "\\(y=1+3=4\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate to get the gradient function.",
               "work": "\\(y'=2x+3\\)"
             },
             {
-              "explain": "Gradient of the tangent at \\(x = 1\\).",
+              "explain": "Substitute \\(x=1\\) for the gradient of the tangent.",
               "work": "\\(m_T=5\\)"
             },
             {
-              "explain": "The normal is perpendicular.",
+              "explain": "The normal gradient is the negative reciprocal.",
               "work": "\\(m_N=-\\dfrac15\\)"
             },
             {
-              "explain": "Use point–gradient form.",
+              "explain": "Use point-gradient form.",
               "work": "\\(y-4=-\\dfrac15(x-1)\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Write in general form.",
               "work": "\\(x+5y-21=0\\)"
             },
             {
@@ -10045,23 +10045,23 @@
           "hint": "Expand and write with powers before differentiating.",
           "steps": [
             {
-              "explain": "Multiply out the bracket.",
+              "explain": "Write the roots so that each term is a single power of \\(x\\).",
               "work": "\\(f(x)=3x\\sqrt x-\\dfrac{2\\sqrt x}{x\\sqrt x}\\)"
             },
             {
-              "explain": "Simplify each term to a power.",
+              "explain": "Simplify using index laws.",
               "work": "\\(f(x)=3x^{\\frac32}-2x^{-1}\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate each term.",
               "work": "\\(f'(x)=\\dfrac92x^{\\frac12}+2x^{-2}\\)"
             },
             {
-              "explain": "Substitute \\(x = 4\\).",
+              "explain": "Substitute \\(x=4\\).",
               "work": "\\(f'(4)=\\dfrac92\\times2+\\dfrac{2}{16}\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the fractions.",
               "work": "\\(f'(4)=9+\\dfrac18=\\dfrac{73}{8}\\)"
             },
             {
