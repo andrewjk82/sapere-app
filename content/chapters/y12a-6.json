@@ -21092,15 +21092,23 @@
           "hint": "Differentiate first, then substitute.",
           "steps": [
             {
-              "explain": "Differentiate each term with the chain rule.",
+              "explain": "Differentiate the sine term using the chain rule.",
+              "work": "\\(\\dfrac{d}{dx}2\\sin3x=6\\cos3x\\)"
+            },
+            {
+              "explain": "The derivative of tangent is secant squared.",
+              "work": "\\(\\dfrac{d}{dx}3\\tan x=3\\sec^2x\\)"
+            },
+            {
+              "explain": "Subtract to form the whole derivative.",
               "work": "\\(y'=6\\cos3x-3\\sec^2x\\)"
             },
             {
-              "explain": "Substitute \\(x=0\\), where cosine and secant are both 1.",
-              "work": "\\(6(1)-3(1)\\)"
+              "explain": "Substitute zero, where cosine and secant are one.",
+              "work": "\\(y'=6(1)-3(1)\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Subtract to find the value of the derivative.",
               "work": "\\(3\\)"
             },
             {
@@ -21139,16 +21147,24 @@
           "hint": "Quotient rule.",
           "steps": [
             {
-              "explain": "Name the top and bottom.",
-              "work": "\\(u=\\sin x,\\ v=x\\)"
+              "explain": "Name the numerator and the denominator.",
+              "work": "\\(u=\\sin x,\\quad v=x\\)"
             },
             {
-              "explain": "Differentiate each.",
-              "work": "\\(u'=\\cos x,\\ v'=1\\)"
+              "explain": "Differentiate each of these functions separately.",
+              "work": "\\(u'=\\cos x,\\quad v'=1\\)"
             },
             {
-              "explain": "Apply the quotient rule.",
-              "work": "\\(\\dfrac{x\\cos x-\\sin x}{x^2}\\)"
+              "explain": "Write the quotient rule in general form.",
+              "work": "\\(y'=\\dfrac{u'v-uv'}{v^2}\\)"
+            },
+            {
+              "explain": "Substitute the four expressions into the rule.",
+              "work": "\\(y'=\\dfrac{\\cos x\\times x-\\sin x\\times1}{x^2}\\)"
+            },
+            {
+              "explain": "Tidy up the order of the terms on top.",
+              "work": "\\(y'=\\dfrac{x\\cos x-\\sin x}{x^2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -38147,12 +38163,24 @@
           "hint": "Use the index law first.",
           "steps": [
             {
-              "explain": "Use the index law to write it as one exponential.",
-              "work": "\\(y=e^{6x+3}\\)"
+              "explain": "Use the power of a power law before differentiating.",
+              "work": "\\(y=(e^{2x+1})^3=e^{6x+3}\\)"
             },
             {
-              "explain": "Differentiate; the coefficient of \\(x\\) comes down.",
+              "explain": "An exponential keeps its form when differentiated.",
+              "work": "\\(\\dfrac{d}{dx}e^{f(x)}=f'(x)e^{f(x)}\\)"
+            },
+            {
+              "explain": "Differentiate the exponent with respect to the variable.",
+              "work": "\\(f'(x)=6\\)"
+            },
+            {
+              "explain": "Substitute both parts into the rule.",
               "work": "\\(y'=6e^{6x+3}\\)"
+            },
+            {
+              "explain": "Compare with the options to select the answer.",
+              "work": "\\(6\\left(e^{6x+3}\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -38190,20 +38218,24 @@
           "hint": "Differentiate \\(x\\) with respect to \\(y\\).",
           "steps": [
             {
-              "explain": "Write as a logarithm and change to base \\(e\\).",
-              "work": "\\(x=\\log_7y=\\dfrac{\\ln y}{\\ln7}\\)"
+              "explain": "Rewrite the exponential equation in logarithmic form.",
+              "work": "\\(x=\\log_7y\\)"
             },
             {
-              "explain": "Differentiate \\(x\\) with respect to \\(y\\).",
+              "explain": "Change to natural logarithms using the base rule.",
+              "work": "\\(x=\\dfrac{\\ln y}{\\ln7}\\)"
+            },
+            {
+              "explain": "Differentiate the variable with respect to the other.",
               "work": "\\(\\dfrac{dx}{dy}=\\dfrac{1}{y\\ln7}\\)"
             },
             {
-              "explain": "Take the reciprocal.",
+              "explain": "Take the reciprocal to reverse the derivative.",
               "work": "\\(\\dfrac{dy}{dx}=y\\ln7\\)"
             },
             {
-              "explain": "Replace \\(y\\) with \\(7^x\\).",
-              "work": "\\(7^x\\ln7\\)"
+              "explain": "Replace with the original expression to finish.",
+              "work": "\\(\\dfrac{dy}{dx}=7^x\\ln7\\)"
             }
           ],
           "keyPoints": [
@@ -38232,15 +38264,23 @@
           "hint": "Product rule.",
           "steps": [
             {
-              "explain": "Differentiate with the product rule.",
+              "explain": "The function is a product of two factors.",
+              "work": "\\(u=x,\\quad v=e^x\\)"
+            },
+            {
+              "explain": "Apply the product rule to differentiate it.",
+              "work": "\\(y'=e^x+xe^x\\)"
+            },
+            {
+              "explain": "Take out the common exponential factor.",
               "work": "\\(y'=e^x(x+1)\\)"
             },
             {
-              "explain": "Substitute \\(x=\\ln2\\).",
-              "work": "\\(e^{\\ln2}(\\ln2+1)\\)"
+              "explain": "Substitute the given value of the variable.",
+              "work": "\\(y'=e^{\\ln2}(\\ln2+1)\\)"
             },
             {
-              "explain": "Use \\(e^{\\ln2}=2\\).",
+              "explain": "The exponential of this logarithm equals two.",
               "work": "\\(2(1+\\ln2)\\)"
             },
             {
