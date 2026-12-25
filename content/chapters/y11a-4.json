@@ -9620,6 +9620,61 @@
             "\\(-3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2023-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the quadratic equations has 2 distinct real and rational roots?",
+          "hint": "The discriminant must be a positive perfect square.",
+          "steps": [
+            {
+              "explain": "The roots are real and different when the discriminant is positive, and rational when it is a perfect square.",
+              "work": "\\(\\Delta=b^2-4ac\\)"
+            },
+            {
+              "explain": "Test option A.",
+              "work": "\\(\\Delta=9+20=29\\)"
+            },
+            {
+              "explain": "29 is not a square, so A has irrational roots. Test option B.",
+              "work": "\\(\\Delta=1+80=81=9^2\\)"
+            },
+            {
+              "explain": "Test option C: a negative value means no real roots.",
+              "work": "\\(\\Delta=0-16=-16\\)"
+            },
+            {
+              "explain": "Test option D: zero means one repeated root.",
+              "work": "\\(\\Delta=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Only B gives a positive perfect square."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distinct real and rational",
+              "note": "Δ positive and a perfect square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-x^2-3x+5\\)",
+            "\\(y=4x^2-x-5\\)",
+            "\\(y=-x^2-4\\)",
+            "\\(y=2x^2\\)"
+          ],
+          "answer": 1
         }
       ]
     },

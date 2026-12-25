@@ -23852,6 +23852,52 @@
             "\\(\\tan^2x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "ascham2023-adv-q21",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\dfrac{1-\\tan^2x}{1+\\tan^2x}=1-2\\sin^2x\\).",
+          "hint": "Replace \\(1+\\tan^2x\\) first.",
+          "steps": [
+            {
+              "explain": "Start with the left side. The denominator is a Pythagorean identity.",
+              "work": "\\(1+\\tan^2x=\\sec^2x\\)"
+            },
+            {
+              "explain": "Split the fraction.",
+              "work": "\\(LHS=\\dfrac{1}{\\sec^2x}-\\dfrac{\\tan^2x}{\\sec^2x}\\)"
+            },
+            {
+              "explain": "Change to sine and cosine.",
+              "work": "\\(=\\cos^2x-\\dfrac{\\sin^2x}{\\cos^2x}\\times\\cos^2x\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\cos^2x-\\sin^2x\\)"
+            },
+            {
+              "explain": "Replace cosine squared.",
+              "work": "\\(=(1-\\sin^2x)-\\sin^2x=1-2\\sin^2x=RHS\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use \\(\\sec ^{2}x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{1-\\tan^2x}{\\sec^2x}=\\cos^2x-\\sin^2x=1-2\\sin^2x\\).",
+          "manual": true
         }
       ]
     },

@@ -6650,6 +6650,133 @@
             "\\(y=-\\dfrac{1}{2}x+\\dfrac{9}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2023-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the curve \\(y=-x^2+4x-1\\).",
+          "parts": [
+            {
+              "id": "ascham2023-adv-q20a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the equation of the normal to the curve \\(y=-x^2+4x-1\\) at the point \\((1,2)\\).",
+              "hint": "Normal gradient is \\(-1\\) divided by the tangent gradient.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dy}{dx}=-2x+4\\)"
+                },
+                {
+                  "explain": "Find the tangent gradient at \\(x = 1\\).",
+                  "work": "\\(m_T=2\\)"
+                },
+                {
+                  "explain": "The normal is perpendicular.",
+                  "work": "\\(m_N=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Use point-gradient form.",
+                  "work": "\\(y-2=-\\dfrac12(x-1)\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(y=-\\dfrac12x+\\dfrac52\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the tangent. C has the wrong sign. D uses the negated gradient without the reciprocal."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "normal",
+                  "note": "Perpendicular to the tangent."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=-\\dfrac12x+\\dfrac52\\)",
+                "\\(y=2x\\)",
+                "\\(y=\\dfrac12x+\\dfrac32\\)",
+                "\\(y=-2x+4\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2023-adv-q20b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The normal intersects \\(y=-x^2+4x-1\\) again at point \\(P\\). Find the coordinates of point \\(P\\).",
+              "hint": "Solve the line and the parabola together.",
+              "steps": [
+                {
+                  "explain": "Set the line equal to the curve.",
+                  "work": "\\(-\\dfrac12x+\\dfrac52=-x^2+4x-1\\)"
+                },
+                {
+                  "explain": "Multiply by 2 and collect.",
+                  "work": "\\(2x^2-9x+7=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x-1)(2x-7)=0\\)"
+                },
+                {
+                  "explain": "\\(x = 1\\) is the starting point, so take the other root.",
+                  "work": "\\(x=\\dfrac72\\)"
+                },
+                {
+                  "explain": "Substitute into the line.",
+                  "work": "\\(y=-\\dfrac74+\\dfrac52=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "(1, 2) is the given point. The other points are not on both graphs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "again",
+                  "note": "Reject \\(x = 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac72,\\dfrac34\\right)\\)",
+                "\\(\\left(\\dfrac72,\\dfrac38\\right)\\)",
+                "\\(\\left(\\dfrac52,\\dfrac54\\right)\\)",
+                "\\((1,2)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },

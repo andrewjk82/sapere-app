@@ -7624,6 +7624,232 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "ascham2023-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A ball is thrown upwards from the edge of a cliff and hits the ground below. Its vertical height (\\(h\\)) in metres above the ground is given by the formula \\(h=-t^2+2t+3\\) where \\(t\\) is the time in seconds.",
+          "parts": [
+            {
+              "id": "ascham2023-adv-q24a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "At what time does the ball hit the ground?",
+              "hint": "Set \\(h=0\\).",
+              "steps": [
+                {
+                  "explain": "At ground level the height is zero.",
+                  "work": "\\(-t^2+2t+3=0\\)"
+                },
+                {
+                  "explain": "Multiply by −1.",
+                  "work": "\\(t^2-2t-3=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((t-3)(t+1)=0\\)"
+                },
+                {
+                  "explain": "Time cannot be negative.",
+                  "work": "\\(t=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1 is when the ball is highest. 4 is the greatest height. 2 is when it returns to the start height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "hit the ground",
+                  "note": "\\(h = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "options": [
+                "3 seconds",
+                "1 second",
+                "4 seconds",
+                "2 seconds"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2023-adv-q24b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "At what time is the ball stationary?",
+              "hint": "Velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Differentiate the height to get velocity.",
+                  "work": "\\(v=-2t+2\\)"
+                },
+                {
+                  "explain": "Stationary means zero velocity.",
+                  "work": "\\(-2t+2=0\\)"
+                },
+                {
+                  "explain": "Subtract 2.",
+                  "work": "\\(-2t=-2\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(t=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "At the other times the velocity is not zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "stationary",
+                  "note": "\\(v = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1 second",
+                "3 seconds",
+                "0 seconds",
+                "2 seconds"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2023-adv-q24c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Graph the velocity function of the ball from the time it is launched until it hits the ground.",
+              "hint": "Velocity is linear.",
+              "steps": [
+                {
+                  "explain": "The velocity is the derivative of the height.",
+                  "work": "\\(v=2-2t\\)"
+                },
+                {
+                  "explain": "The domain runs from launch to landing.",
+                  "work": "\\(0\\le t\\le3\\)"
+                },
+                {
+                  "explain": "Find the end values.",
+                  "work": "\\(v(0)=2,\\quad v(3)=-4\\)"
+                },
+                {
+                  "explain": "Mark the intercept on the time axis.",
+                  "work": "\\(v=0\\ \\text{at}\\ t=1\\)"
+                },
+                {
+                  "explain": "Join with a straight line.",
+                  "work": "From (0, 2) to (3, −4).",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"100.0\" x2=\"322.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"329.0,100.0 321.0,103.2 321.0,96.8\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"234.4\" x2=\"70.0\" y2=\"22.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,16.0 73.2,24.0 66.8,24.0\" fill=\"#1e293b\"/><text x=\"339.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"70.0,44.0 71.0,44.8 72.1,45.7 73.2,46.5 74.2,47.4 75.2,48.2 76.3,49.0 77.3,49.9 78.4,50.7 79.5,51.6 80.5,52.4 81.5,53.2 82.6,54.1 83.7,54.9 84.7,55.8 85.8,56.6 86.8,57.4 87.8,58.3 88.9,59.1 90.0,60.0 91.0,60.8 92.0,61.6 93.1,62.5 94.2,63.3 95.2,64.2 96.2,65.0 97.3,65.8 98.3,66.7 99.4,67.5 100.5,68.4 101.5,69.2 102.6,70.0 103.6,70.9 104.7,71.7 105.7,72.6 106.8,73.4 107.8,74.2 108.8,75.1 109.9,75.9 110.9,76.8 112.0,77.6 113.0,78.4 114.1,79.3 115.2,80.1 116.2,81.0 117.2,81.8 118.3,82.6 119.3,83.5 120.4,84.3 121.4,85.2 122.5,86.0 123.6,86.8 124.6,87.7 125.7,88.5 126.7,89.4 127.8,90.2 128.8,91.0 129.8,91.9 130.9,92.7 131.9,93.6 133.0,94.4 134.1,95.2 135.1,96.1 136.1,96.9 137.2,97.8 138.2,98.6 139.3,99.4 140.3,100.3 141.4,101.1 142.4,102.0 143.5,102.8 144.6,103.6 145.6,104.5 146.6,105.3 147.7,106.2 148.8,107.0 149.8,107.8 150.9,108.7 151.9,109.5 152.9,110.4 154.0,111.2 155.1,112.0 156.1,112.9 157.2,113.7 158.2,114.6 159.2,115.4 160.3,116.2 161.3,117.1 162.4,117.9 163.4,118.8 164.5,119.6 165.6,120.4 166.6,121.3 167.7,122.1 168.7,123.0 169.8,123.8 170.8,124.6 171.9,125.5 172.9,126.3 173.9,127.2 175.0,128.0 176.1,128.8 177.1,129.7 178.1,130.5 179.2,131.4 180.2,132.2 181.3,133.0 182.3,133.9 183.4,134.7 184.4,135.6 185.5,136.4 186.6,137.2 187.6,138.1 188.7,138.9 189.7,139.8 190.8,140.6 191.8,141.4 192.8,142.3 193.9,143.1 194.9,144.0 196.0,144.8 197.1,145.6 198.1,146.5 199.2,147.3 200.2,148.2 201.2,149.0 202.3,149.8 203.3,150.7 204.4,151.5 205.5,152.4 206.5,153.2 207.6,154.0 208.6,154.9 209.7,155.7 210.7,156.6 211.8,157.4 212.8,158.2 213.9,159.1 214.9,159.9 215.9,160.8 217.0,161.6 218.1,162.4 219.1,163.3 220.2,164.1 221.2,165.0 222.2,165.8 223.3,166.6 224.3,167.5 225.4,168.3 226.4,169.2 227.5,170.0 228.6,170.8 229.6,171.7 230.7,172.5 231.7,173.4 232.8,174.2 233.8,175.0 234.8,175.9 235.9,176.7 236.9,177.6 238.0,178.4 239.1,179.2 240.1,180.1 241.1,180.9 242.2,181.8 243.2,182.6 244.3,183.4 245.3,184.3 246.4,185.1 247.5,186.0 248.5,186.8 249.5,187.6 250.6,188.5 251.7,189.3 252.7,190.2 253.8,191.0 254.8,191.8 255.8,192.7 256.9,193.5 258.0,194.4 259.0,195.2 260.0,196.0 261.1,196.9 262.1,197.7 263.2,198.6 264.2,199.4 265.3,200.2 266.4,201.1 267.4,201.9 268.4,202.8 269.5,203.6 270.6,204.4 271.6,205.3 272.6,206.1 273.7,207.0 274.8,207.8 275.8,208.6 276.9,209.5 277.9,210.3 278.9,211.2 280.0,212.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"44.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"280.0\" cy=\"212.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"140.0\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"58.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"56.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"66.0\" y1=\"212.0\" x2=\"74.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"280.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"280.0\" y1=\"100.0\" x2=\"280.0\" y2=\"212.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Graph",
+                  "note": "End points and intercept."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "24c",
+                "origin": "teacher"
+              },
+              "answer": "Straight line \\(v=2-2t\\) for \\(0\\le t\\le3\\), from \\((0,2)\\) through \\((1,0)\\) to \\((3,-4)\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2023-adv-q24d",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the total vertical distance travelled by the ball.",
+              "hint": "Add the distance up and the distance down.",
+              "steps": [
+                {
+                  "explain": "Start height.",
+                  "work": "\\(h(0)=3\\)"
+                },
+                {
+                  "explain": "Greatest height at \\(t = 1\\).",
+                  "work": "\\(h(1)=4\\)"
+                },
+                {
+                  "explain": "Distance going up.",
+                  "work": "\\(4-3=1\\)"
+                },
+                {
+                  "explain": "Distance coming down to the ground.",
+                  "work": "\\(4-0=4\\)"
+                },
+                {
+                  "explain": "Add; these are the two triangle areas under the velocity graph.",
+                  "work": "\\(1+4=5\\ \\text{m}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"100.0\" x2=\"322.6\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"329.0,100.0 321.0,103.2 321.0,96.8\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"234.4\" x2=\"70.0\" y2=\"22.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,16.0 73.2,24.0 66.8,24.0\" fill=\"#1e293b\"/><text x=\"339.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"70.0,44.0 71.0,44.8 72.1,45.7 73.2,46.5 74.2,47.4 75.2,48.2 76.3,49.0 77.3,49.9 78.4,50.7 79.5,51.6 80.5,52.4 81.5,53.2 82.6,54.1 83.7,54.9 84.7,55.8 85.8,56.6 86.8,57.4 87.8,58.3 88.9,59.1 90.0,60.0 91.0,60.8 92.0,61.6 93.1,62.5 94.2,63.3 95.2,64.2 96.2,65.0 97.3,65.8 98.3,66.7 99.4,67.5 100.5,68.4 101.5,69.2 102.6,70.0 103.6,70.9 104.7,71.7 105.7,72.6 106.8,73.4 107.8,74.2 108.8,75.1 109.9,75.9 110.9,76.8 112.0,77.6 113.0,78.4 114.1,79.3 115.2,80.1 116.2,81.0 117.2,81.8 118.3,82.6 119.3,83.5 120.4,84.3 121.4,85.2 122.5,86.0 123.6,86.8 124.6,87.7 125.7,88.5 126.7,89.4 127.8,90.2 128.8,91.0 129.8,91.9 130.9,92.7 131.9,93.6 133.0,94.4 134.1,95.2 135.1,96.1 136.1,96.9 137.2,97.8 138.2,98.6 139.3,99.4 140.3,100.3 141.4,101.1 142.4,102.0 143.5,102.8 144.6,103.6 145.6,104.5 146.6,105.3 147.7,106.2 148.8,107.0 149.8,107.8 150.9,108.7 151.9,109.5 152.9,110.4 154.0,111.2 155.1,112.0 156.1,112.9 157.2,113.7 158.2,114.6 159.2,115.4 160.3,116.2 161.3,117.1 162.4,117.9 163.4,118.8 164.5,119.6 165.6,120.4 166.6,121.3 167.7,122.1 168.7,123.0 169.8,123.8 170.8,124.6 171.9,125.5 172.9,126.3 173.9,127.2 175.0,128.0 176.1,128.8 177.1,129.7 178.1,130.5 179.2,131.4 180.2,132.2 181.3,133.0 182.3,133.9 183.4,134.7 184.4,135.6 185.5,136.4 186.6,137.2 187.6,138.1 188.7,138.9 189.7,139.8 190.8,140.6 191.8,141.4 192.8,142.3 193.9,143.1 194.9,144.0 196.0,144.8 197.1,145.6 198.1,146.5 199.2,147.3 200.2,148.2 201.2,149.0 202.3,149.8 203.3,150.7 204.4,151.5 205.5,152.4 206.5,153.2 207.6,154.0 208.6,154.9 209.7,155.7 210.7,156.6 211.8,157.4 212.8,158.2 213.9,159.1 214.9,159.9 215.9,160.8 217.0,161.6 218.1,162.4 219.1,163.3 220.2,164.1 221.2,165.0 222.2,165.8 223.3,166.6 224.3,167.5 225.4,168.3 226.4,169.2 227.5,170.0 228.6,170.8 229.6,171.7 230.7,172.5 231.7,173.4 232.8,174.2 233.8,175.0 234.8,175.9 235.9,176.7 236.9,177.6 238.0,178.4 239.1,179.2 240.1,180.1 241.1,180.9 242.2,181.8 243.2,182.6 244.3,183.4 245.3,184.3 246.4,185.1 247.5,186.0 248.5,186.8 249.5,187.6 250.6,188.5 251.7,189.3 252.7,190.2 253.8,191.0 254.8,191.8 255.8,192.7 256.9,193.5 258.0,194.4 259.0,195.2 260.0,196.0 261.1,196.9 262.1,197.7 263.2,198.6 264.2,199.4 265.3,200.2 266.4,201.1 267.4,201.9 268.4,202.8 269.5,203.6 270.6,204.4 271.6,205.3 272.6,206.1 273.7,207.0 274.8,207.8 275.8,208.6 276.9,209.5 277.9,210.3 278.9,211.2 280.0,212.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"44.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"280.0\" cy=\"212.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"140.0\" cy=\"100.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"58.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"56.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"66.0\" y1=\"212.0\" x2=\"74.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"280.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"280.0\" y1=\"100.0\" x2=\"280.0\" y2=\"212.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M70.0 100.0 L70.0 44.0 L140.0 100.0Z\" fill=\"#fde68a\" fill-opacity=\"0.7\"/><path d=\"M140.0 100.0 L280.0 100.0 L280.0 212.0Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\"/><text x=\"91.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"245.0\" y=\"136.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3 is only the displacement. 4 is only the fall. 1 is only the rise."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total vertical distance",
+                  "note": "Up plus down."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "24d",
+                "origin": "teacher"
+              },
+              "options": [
+                "5 m",
+                "3 m",
+                "4 m",
+                "1 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18034,6 +18260,165 @@
             "school": "Abbotsleigh",
             "grade": "12",
             "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "ascham2023-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The population (\\(P\\)) of sea turtles over time (\\(t\\)) in years can be modeled using the equation \\(P=30000e^{-kt}+8000\\). After 10 years, the population has decreased to 26196 turtles.",
+          "parts": [
+            {
+              "id": "ascham2023-adv-q23a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the initial population of sea turtles?",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "The initial time is zero.",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(P=30000e^0+8000\\)"
+                },
+                {
+                  "explain": "Since e to the zero is 1.",
+                  "work": "\\(P=30000+8000\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(P=38\\,000\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "30 000 forgets 8000. 8000 is the long-term value. 26 196 is after 10 years."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial",
+                  "note": "\\(t = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "options": [
+                "38 000",
+                "30 000",
+                "8000",
+                "26 196"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "ascham2023-adv-q23b",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the value of \\(k\\) is 0.05 rounded correct to two decimal places.",
+              "hint": "Use the point \\(t=10\\).",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t = 10\\) and \\(P = 26196\\).",
+                  "work": "\\(26196=30000e^{-10k}+8000\\)"
+                },
+                {
+                  "explain": "Subtract 8000.",
+                  "work": "\\(18196=30000e^{-10k}\\)"
+                },
+                {
+                  "explain": "Divide by 30000.",
+                  "work": "\\(e^{-10k}=\\dfrac{18196}{30000}\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(-10k=\\ln\\dfrac{18196}{30000}\\)"
+                },
+                {
+                  "explain": "Solve and round.",
+                  "work": "\\(k=0.0500\\ldots\\approx0.05\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Take ln."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "answer": "\\(26196=30000e^{-10k}+8000 \\Rightarrow k=-\\dfrac1{10}\\ln\\dfrac{18196}{30000}\\approx0.0500\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2023-adv-q23c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Sketch the population of sea turtles over time.",
+              "hint": "Find the start and the long-term value.",
+              "steps": [
+                {
+                  "explain": "The curve starts at the initial population.",
+                  "work": "\\((0,38\\,000)\\)"
+                },
+                {
+                  "explain": "As time grows the exponential dies away.",
+                  "work": "\\(P\\to8000\\)"
+                },
+                {
+                  "explain": "Mark the given point.",
+                  "work": "\\((10,26\\,196)\\)"
+                },
+                {
+                  "explain": "Draw a decreasing curve that flattens towards 8000.",
+                  "work": "Only \\(t \\ge 0\\) is needed.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 230\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"210.0\" x2=\"373.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"380.0,210.0 372.0,213.2 372.0,206.8\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"70.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,12.0 73.2,20.0 66.8,20.0\" fill=\"#1e293b\"/><text x=\"390.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"70.0\" y1=\"174.0\" x2=\"370.0\" y2=\"174.0\" stroke=\"#059669\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"40.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8000</text><text x=\"38.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">38 000</text><polyline points=\"70.0,39.0 71.5,41.0 73.0,43.0 74.5,44.9 76.0,46.9 77.5,48.8 79.0,50.6 80.5,52.5 82.0,54.3 83.5,56.0 85.0,57.8 86.5,59.5 88.0,61.2 89.5,62.9 91.0,64.6 92.5,66.2 94.0,67.8 95.5,69.4 97.0,70.9 98.5,72.5 100.0,74.0 101.5,75.5 103.0,76.9 104.5,78.4 106.0,79.8 107.5,81.2 109.0,82.6 110.5,84.0 112.0,85.3 113.5,86.6 115.0,87.9 116.5,89.2 118.0,90.5 119.5,91.7 121.0,92.9 122.5,94.1 124.0,95.3 125.5,96.5 127.0,97.7 128.5,98.8 130.0,99.9 131.5,101.0 133.0,102.1 134.5,103.2 136.0,104.2 137.5,105.3 139.0,106.3 140.5,107.3 142.0,108.3 143.5,109.3 145.0,110.2 146.5,111.2 148.0,112.1 149.5,113.0 151.0,113.9 152.5,114.8 154.0,115.7 155.5,116.6 157.0,117.4 158.5,118.3 160.0,119.1 161.5,119.9 163.0,120.7 164.5,121.5 166.0,122.3 167.5,123.1 169.0,123.8 170.5,124.6 172.0,125.3 173.5,126.0 175.0,126.8 176.5,127.5 178.0,128.2 179.5,128.8 181.0,129.5 182.5,130.2 184.0,130.8 185.5,131.5 187.0,132.1 188.5,132.7 190.0,133.3 191.5,133.9 193.0,134.5 194.5,135.1 196.0,135.7 197.5,136.3 199.0,136.8 200.5,137.4 202.0,137.9 203.5,138.5 205.0,139.0 206.5,139.5 208.0,140.0 209.5,140.5 211.0,141.0 212.5,141.5 214.0,142.0 215.5,142.5 217.0,143.0 218.5,143.4 220.0,143.9 221.5,144.3 223.0,144.8 224.5,145.2 226.0,145.6 227.5,146.1 229.0,146.5 230.5,146.9 232.0,147.3 233.5,147.7 235.0,148.1 236.5,148.5 238.0,148.8 239.5,149.2 241.0,149.6 242.5,149.9 244.0,150.3 245.5,150.7 247.0,151.0 248.5,151.3 250.0,151.7 251.5,152.0 253.0,152.3 254.5,152.7 256.0,153.0 257.5,153.3 259.0,153.6 260.5,153.9 262.0,154.2 263.5,154.5 265.0,154.8 266.5,155.1 268.0,155.4 269.5,155.6 271.0,155.9 272.5,156.2 274.0,156.4 275.5,156.7 277.0,157.0 278.5,157.2 280.0,157.5 281.5,157.7 283.0,158.0 284.5,158.2 286.0,158.4 287.5,158.7 289.0,158.9 290.5,159.1 292.0,159.3 293.5,159.6 295.0,159.8 296.5,160.0 298.0,160.2 299.5,160.4 301.0,160.6 302.5,160.8 304.0,161.0 305.5,161.2 307.0,161.4 308.5,161.6 310.0,161.8 311.5,161.9 313.0,162.1 314.5,162.3 316.0,162.5 317.5,162.6 319.0,162.8 320.5,163.0 322.0,163.1 323.5,163.3 325.0,163.5 326.5,163.6 328.0,163.8 329.5,163.9 331.0,164.1 332.5,164.2 334.0,164.4 335.5,164.5 337.0,164.7 338.5,164.8 340.0,164.9 341.5,165.1 343.0,165.2 344.5,165.3 346.0,165.5 347.5,165.6 349.0,165.7 350.5,165.8 352.0,166.0 353.5,166.1 355.0,166.2 356.5,166.3 358.0,166.4 359.5,166.5 361.0,166.6 362.5,166.8 364.0,166.9 365.5,167.0 367.0,167.1 368.5,167.2 370.0,167.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70.0\" cy=\"39.0\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"120.0\" cy=\"92.1\" r=\"4\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"88.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(10, 26 196)</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Start, point, asymptote."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "23c",
+                "origin": "teacher"
+              },
+              "answer": "A decreasing exponential from \\((0,38000)\\) through \\((10,26196)\\) approaching the asymptote \\(P=8000\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "23",
             "origin": "teacher"
           }
         }

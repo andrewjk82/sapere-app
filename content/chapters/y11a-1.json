@@ -23207,6 +23207,61 @@
             "\\(\\dfrac{1}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "ascham2023-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(\\dfrac{3x}{x+2}=4\\).",
+          "hint": "Multiply both sides by the denominator.",
+          "steps": [
+            {
+              "explain": "Note that x cannot be −2. Multiply both sides by x + 2.",
+              "work": "\\(3x=4(x+2)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(3x=4x+8\\)"
+            },
+            {
+              "explain": "Subtract \\(4x\\) from both sides.",
+              "work": "\\(-x=8\\)"
+            },
+            {
+              "explain": "Multiply by −1.",
+              "work": "\\(x=-8\\)"
+            },
+            {
+              "explain": "Check in the original equation.",
+              "work": "\\(\\dfrac{-24}{-6}=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "8 has the wrong sign. −2 makes the denominator zero. \\(-\\dfrac{8}{7}\\) moves \\(4x\\) the wrong way."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Multiply by x + 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-8\\)",
+            "\\(x=8\\)",
+            "\\(x=-2\\)",
+            "\\(x=-\\dfrac{8}{7}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

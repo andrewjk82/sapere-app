@@ -21222,6 +21222,61 @@
             "3"
           ],
           "answer": 2
+        },
+        {
+          "id": "ascham2023-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of \\(x\\) is the function \\(f(x)=x^4-4x^3-48x^2\\) concave down?",
+          "hint": "Concave down where \\(f''(x)<0\\).",
+          "steps": [
+            {
+              "explain": "Differentiate once.",
+              "work": "\\(f'(x)=4x^3-12x^2-96x\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(f''(x)=12x^2-24x-96\\)"
+            },
+            {
+              "explain": "Concave down needs a negative second derivative.",
+              "work": "\\(12x^2-24x-96<0\\)"
+            },
+            {
+              "explain": "Divide by 12 and factorise.",
+              "work": "\\(x^2-2x-8<0\\)\n\\((x-4)(x+2)<0\\)"
+            },
+            {
+              "explain": "The parabola is below the axis between its roots.",
+              "work": "\\(-2<x<4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is concave up. C has the signs of the roots swapped. D starts at the wrong point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "concave down",
+              "note": "f″ \\(< 0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2<x<4\\)",
+            "\\(x<-2\\) or \\(x>4\\)",
+            "\\(-4<x<2\\)",
+            "\\(0<x<4\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -41964,6 +42019,136 @@
             "school": "Amity College",
             "grade": "12",
             "number": "28",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "ascham2023-adv-q26",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The cross section of a treasure chest is in the shape of a rectangle and a semicircle. The total perimeter of the cross section is 250 cm.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"90.0,110.0 90.1,106.9 90.3,103.7 90.7,100.6 91.3,97.5 92.0,94.5 92.9,91.5 94.0,88.5 95.2,85.6 96.5,82.8 98.0,80.0 99.7,77.3 101.5,74.7 103.4,72.2 105.4,69.9 107.6,67.6 109.9,65.4 112.2,63.4 114.7,61.5 117.3,59.7 120.0,58.0 122.8,56.5 125.6,55.2 128.5,54.0 131.5,52.9 134.5,52.0 137.5,51.3 140.6,50.7 143.7,50.3 146.9,50.1 150.0,50.0 153.1,50.1 156.3,50.3 159.4,50.7 162.5,51.3 165.5,52.0 168.5,52.9 171.5,54.0 174.4,55.2 177.2,56.5 180.0,58.0 182.7,59.7 185.3,61.5 187.8,63.4 190.1,65.4 192.4,67.6 194.6,69.9 196.6,72.2 198.5,74.7 200.3,77.3 202.0,80.0 203.5,82.8 204.8,85.6 206.0,88.5 207.1,91.5 208.0,94.5 208.7,97.5 209.3,100.6 209.7,103.7 209.9,106.9 210.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"228.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"150.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "ascham2023-adv-q26a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the area of the of the cross section is given by: \\(A=125x-x^2\\left(\\dfrac{\\pi+4}{8}\\right)\\).",
+              "hint": "Use the perimeter to remove \\(y\\).",
+              "steps": [
+                {
+                  "explain": "The boundary is the base, two sides and the semicircle arc.",
+                  "work": "\\(x+2y+\\dfrac{\\pi x}{2}=250\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"90.0,110.0 90.1,106.9 90.3,103.7 90.7,100.6 91.3,97.5 92.0,94.5 92.9,91.5 94.0,88.5 95.2,85.6 96.5,82.8 98.0,80.0 99.7,77.3 101.5,74.7 103.4,72.2 105.4,69.9 107.6,67.6 109.9,65.4 112.2,63.4 114.7,61.5 117.3,59.7 120.0,58.0 122.8,56.5 125.6,55.2 128.5,54.0 131.5,52.9 134.5,52.0 137.5,51.3 140.6,50.7 143.7,50.3 146.9,50.1 150.0,50.0 153.1,50.1 156.3,50.3 159.4,50.7 162.5,51.3 165.5,52.0 168.5,52.9 171.5,54.0 174.4,55.2 177.2,56.5 180.0,58.0 182.7,59.7 185.3,61.5 187.8,63.4 190.1,65.4 192.4,67.6 194.6,69.9 196.6,72.2 198.5,74.7 200.3,77.3 202.0,80.0 203.5,82.8 204.8,85.6 206.0,88.5 207.1,91.5 208.0,94.5 208.7,97.5 209.3,100.6 209.7,103.7 209.9,106.9 210.0,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"228.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"150.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Make y the subject.",
+                  "work": "\\(y=125-\\dfrac x2-\\dfrac{\\pi x}{4}\\)"
+                },
+                {
+                  "explain": "The area is the rectangle plus a semicircle of radius half x.",
+                  "work": "\\(A=xy+\\dfrac12\\pi\\left(\\dfrac x2\\right)^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90.0 110.0 L90.2 105.3 L90.7 100.6 L91.7 96.0 L92.9 91.5 L94.6 87.0 L96.5 82.8 L98.8 78.7 L101.5 74.7 L104.4 71.0 L107.6 67.6 L111.0 64.4 L114.7 61.5 L118.7 58.8 L122.8 56.5 L127.0 54.6 L131.5 52.9 L136.0 51.7 L140.6 50.7 L145.3 50.2 L150.0 50.0 L154.7 50.2 L159.4 50.7 L164.0 51.7 L168.5 52.9 L173.0 54.6 L177.2 56.5 L181.3 58.8 L185.3 61.5 L189.0 64.4 L192.4 67.6 L195.6 71.0 L198.5 74.7 L201.2 78.7 L203.5 82.8 L205.4 87.0 L207.1 91.5 L208.3 96.0 L209.3 100.6 L209.8 105.3 L210.0 110.0Z\" fill=\"#fde68a\" fill-opacity=\"0.9\"/><polyline points=\"90.0,110.0 90.1,106.9 90.3,103.7 90.7,100.6 91.3,97.5 92.0,94.5 92.9,91.5 94.0,88.5 95.2,85.6 96.5,82.8 98.0,80.0 99.7,77.3 101.5,74.7 103.4,72.2 105.4,69.9 107.6,67.6 109.9,65.4 112.2,63.4 114.7,61.5 117.3,59.7 120.0,58.0 122.8,56.5 125.6,55.2 128.5,54.0 131.5,52.9 134.5,52.0 137.5,51.3 140.6,50.7 143.7,50.3 146.9,50.1 150.0,50.0 153.1,50.1 156.3,50.3 159.4,50.7 162.5,51.3 165.5,52.0 168.5,52.9 171.5,54.0 174.4,55.2 177.2,56.5 180.0,58.0 182.7,59.7 185.3,61.5 187.8,63.4 190.1,65.4 192.4,67.6 194.6,69.9 196.6,72.2 198.5,74.7 200.3,77.3 202.0,80.0 203.5,82.8 204.8,85.6 206.0,88.5 207.1,91.5 208.0,94.5 208.7,97.5 209.3,100.6 209.7,103.7 209.9,106.9 210.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"228.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"150.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute for y.",
+                  "work": "\\(A=125x-\\dfrac{x^2}{2}-\\dfrac{\\pi x^2}{4}+\\dfrac{\\pi x^2}{8}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"90\" y=\"110\" width=\"120\" height=\"100\" fill=\"#fde68a\" stroke=\"none\" stroke-width=\"1.2\"/><polyline points=\"90.0,110.0 90.1,106.9 90.3,103.7 90.7,100.6 91.3,97.5 92.0,94.5 92.9,91.5 94.0,88.5 95.2,85.6 96.5,82.8 98.0,80.0 99.7,77.3 101.5,74.7 103.4,72.2 105.4,69.9 107.6,67.6 109.9,65.4 112.2,63.4 114.7,61.5 117.3,59.7 120.0,58.0 122.8,56.5 125.6,55.2 128.5,54.0 131.5,52.9 134.5,52.0 137.5,51.3 140.6,50.7 143.7,50.3 146.9,50.1 150.0,50.0 153.1,50.1 156.3,50.3 159.4,50.7 162.5,51.3 165.5,52.0 168.5,52.9 171.5,54.0 174.4,55.2 177.2,56.5 180.0,58.0 182.7,59.7 185.3,61.5 187.8,63.4 190.1,65.4 192.4,67.6 194.6,69.9 196.6,72.2 198.5,74.7 200.3,77.3 202.0,80.0 203.5,82.8 204.8,85.6 206.0,88.5 207.1,91.5 208.0,94.5 208.7,97.5 209.3,100.6 209.7,103.7 209.9,106.9 210.0,110.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"228.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"150.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Collect the squared terms.",
+                  "work": "\\(A=125x-x^2\\left(\\dfrac{\\pi+4}{8}\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Eliminate y."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "answer": "\\(250=x+2y+\\dfrac{\\pi x}{2}\\), so \\(y=125-\\dfrac x2-\\dfrac{\\pi x}{4}\\) and \\(A=xy+\\dfrac{\\pi x^2}{8}=125x-x^2\\left(\\dfrac{\\pi+4}{8}\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "ascham2023-adv-q26b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the maximum area of the cross-section of the treasure chest giving your answer correct to one decimal place.",
+              "hint": "Differentiate and set to zero.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(A'=125-\\dfrac{(\\pi+4)x}{4}\\)"
+                },
+                {
+                  "explain": "Set it to zero.",
+                  "work": "\\(x=\\dfrac{500}{\\pi+4}\\approx70.01\\)"
+                },
+                {
+                  "explain": "Check it is a maximum.",
+                  "work": "\\(A''=-\\dfrac{\\pi+4}{4}<0\\)"
+                },
+                {
+                  "explain": "At this point the area simplifies.",
+                  "work": "\\(A=\\dfrac{125x}{2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(A\\approx4375.8\\ \\text{cm}^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "8751.5 is \\(125x\\). 70.0 is the value of x. 3979.0 is not the stationary value."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum area",
+                  "note": "Second derivative test."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+                "school": "Ascham School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4375.8\\ \\text{cm}^2\\)",
+                "\\(8751.5\\ \\text{cm}^2\\)",
+                "\\(70.0\\ \\text{cm}^2\\)",
+                "\\(3979.0\\ \\text{cm}^2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Ascham School 2023 Trial HSC Mathematics Advanced",
+            "school": "Ascham School",
+            "grade": "12",
+            "number": "26",
             "origin": "teacher"
           }
         }
