@@ -8108,7 +8108,7 @@
         {
           "id": "5f",
           "type": "mc",
-          "stem": "Simplify: $\\frac{2x^2 - 7x - 15}{4x^2 - 25}$",
+          "stem": "Simplify: $\\dfrac{2x^2 - 7x - 15}{4x^2 - 4x - 15}$",
           "options": [
             "$\\frac{x - 5}{2x - 5}$",
             "$\\frac{x + 5}{2x + 5}$",
@@ -8118,7 +8118,29 @@
           "answer": 0,
           "hint": "Factor both numerator and denominator.",
           "solution": "$\\frac{(2x+3)(x-5)}{(2x-5)(2x+3)} = \\frac{x-5}{2x-5}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Factorise the numerator by splitting the middle term.",
+              "work": "\\(2x^2-7x-15=(2x+3)(x-5)\\)"
+            },
+            {
+              "explain": "Factorise the denominator in the same way.",
+              "work": "\\(4x^2-4x-15=(2x-5)(2x+3)\\)"
+            },
+            {
+              "explain": "Write the fraction using both factorised forms.",
+              "work": "\\(\\dfrac{(2x+3)(x-5)}{(2x-5)(2x+3)}\\)"
+            },
+            {
+              "explain": "Cancel the factor common to both parts.",
+              "work": "\\(\\dfrac{x-5}{2x-5}\\)"
+            },
+            {
+              "explain": "State where the original expression is defined.",
+              "work": "\\(x\\ne\\dfrac52,\\ x\\ne-\\dfrac32\\)"
+            }
+          ]
         },
         {
           "id": "7a",
