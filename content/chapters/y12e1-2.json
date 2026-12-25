@@ -2620,6 +2620,56 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q13d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by induction that for all integers \\(n\\ge1\\), \\(\\sum_{r=1}^{n}r\\times2^{r-1}=(n-1)\\times2^n+1\\)",
+          "hint": "Add the next term to the assumption.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=1,\\quad\\text{RHS}=0+1=1\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k.",
+              "work": "\\(S_k=(k-1)2^k+1\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=(k-1)2^k+1+(k+1)2^k\\)"
+            },
+            {
+              "explain": "Collect the powers.",
+              "work": "\\(2k\\times2^k+1\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(k\\times2^{k+1}+1\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "This is the formula with n = k + 1, so by induction it is true for all n ≥ 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Use the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1. Assuming n = k, adding (k+1)2^k gives (k−1)2^k + 1 + (k+1)2^k = k·2^(k+1) + 1, the result for n = k + 1.",
+          "manual": true
         }
       ]
     },

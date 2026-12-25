@@ -3111,6 +3111,62 @@
             "\\(x=\\dfrac\\pi3,\\ \\dfrac{2\\pi}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram below shows the velocity-time graph of an object that moves over a 10 second interval. For what percentage of the time is the speed of the object decreasing?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.8\" y1=\"140.0\" x2=\"428.4\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"434.0,140.0 427.0,142.8 427.0,137.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"212.2\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"443.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,26.0 128.0,26.0 196.0,140.0 366.0,197.0 400.0,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"136.0\" x2=\"128.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"136.0\" x2=\"196.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"366.0\" y1=\"136.0\" x2=\"366.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">9</text><line x1=\"400.0\" y1=\"136.0\" x2=\"400.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"406.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"56.0\" y1=\"26.0\" x2=\"64.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"56.0\" y1=\"83.0\" x2=\"64.0\" y2=\"83.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"87.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"56.0\" y1=\"197.0\" x2=\"64.0\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"201.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"46.0\" y=\"5.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">v</text></svg>"
+          },
+          "hint": "Speed is the size of velocity: find where the graph moves towards the t-axis.",
+          "steps": [
+            {
+              "explain": "Speed decreases when the graph moves towards v = 0.",
+              "work": "\\(\\text{speed}=|v|\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.8\" y1=\"140.0\" x2=\"428.4\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"434.0,140.0 427.0,142.8 427.0,137.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"212.2\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"443.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,26.0 128.0,26.0 196.0,140.0 366.0,197.0 400.0,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"136.0\" x2=\"128.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"136.0\" x2=\"196.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"366.0\" y1=\"136.0\" x2=\"366.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">9</text><line x1=\"400.0\" y1=\"136.0\" x2=\"400.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"406.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"56.0\" y1=\"26.0\" x2=\"64.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"56.0\" y1=\"83.0\" x2=\"64.0\" y2=\"83.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"87.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"56.0\" y1=\"197.0\" x2=\"64.0\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"201.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"46.0\" y=\"5.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">v</text><line x1=\"128.0\" y1=\"26.0\" x2=\"196.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"366.0\" y1=\"197.0\" x2=\"400.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"182.4\" y=\"64.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 s</text><text x=\"352.4\" y=\"189.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1 s</text></svg>"
+              }
+            },
+            {
+              "explain": "This happens from 2 to 4 seconds and from 9 to 10 seconds.",
+              "work": "\\(2+1=3\\ \\text{s}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.8\" y1=\"140.0\" x2=\"428.4\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"434.0,140.0 427.0,142.8 427.0,137.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"212.2\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"443.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,26.0 128.0,26.0 196.0,140.0 366.0,197.0 400.0,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"136.0\" x2=\"128.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"136.0\" x2=\"196.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"366.0\" y1=\"136.0\" x2=\"366.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">9</text><line x1=\"400.0\" y1=\"136.0\" x2=\"400.0\" y2=\"144.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"406.0\" y=\"157.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"56.0\" y1=\"26.0\" x2=\"64.0\" y2=\"26.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"56.0\" y1=\"83.0\" x2=\"64.0\" y2=\"83.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"87.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"56.0\" y1=\"197.0\" x2=\"64.0\" y2=\"197.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"201.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"46.0\" y=\"5.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">v</text><line x1=\"128.0\" y1=\"26.0\" x2=\"196.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"366.0\" y1=\"197.0\" x2=\"400.0\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"182.4\" y=\"64.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 s</text><text x=\"352.4\" y=\"189.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the percentage.",
+              "work": "\\(\\dfrac{3}{10}=30\\%\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C count times when the speed is increasing or constant. D is wrong since the graph shows it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "speed of the object decreasing",
+              "note": "Speed is |v|."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "30 %",
+            "60 %",
+            "70 %",
+            "cannot tell from the graph"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10350,6 +10406,57 @@
             "\\(x=0,\\ \\dfrac\\pi3,\\ \\dfrac{2\\pi}{3},\\ \\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-e1-q13c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using sums to products of trigonometric ratios, solve the equation \\(\\cos x+\\cos2x+\\cos3x=0\\), \\(0\\le x\\le2\\pi\\)",
+          "hint": "Pair cos x with cos 3x.",
+          "steps": [
+            {
+              "explain": "Combine the outer terms.",
+              "work": "\\(\\cos x+\\cos3x=2\\cos2x\\cos x\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\cos2x(2\\cos x+1)=0\\)"
+            },
+            {
+              "explain": "Solve cos 2x = 0.",
+              "work": "\\(x=\\dfrac\\pi4,\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Solve cos x = −½.",
+              "work": "\\(x=\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B drops the second factor. C uses cos x = 0. D uses cos x = ½."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve the equation",
+              "note": "Sum to product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac\\pi4,\\dfrac{2\\pi}{3},\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{4\\pi}{3},\\dfrac{7\\pi}{4}\\)",
+            "\\(\\dfrac\\pi4,\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)",
+            "\\(\\dfrac\\pi2,\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3},\\dfrac{3\\pi}{2}\\)",
+            "\\(\\dfrac\\pi4,\\dfrac\\pi3,\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{5\\pi}{3},\\dfrac{7\\pi}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16045,6 +16152,121 @@
             "school": "Normanhurst Boys",
             "grade": "12",
             "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An auxiliary angle and an inequality.",
+          "parts": [
+            {
+              "id": "northsydneyboys2021-e1-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\sin x+\\sqrt3\\cos x\\) in the form \\(R\\sin(x+\\alpha)\\) where \\(R>0\\) and \\(0\\le\\alpha\\le2\\pi\\).",
+              "hint": "Expand R sin(x + α).",
+              "steps": [
+                {
+                  "explain": "Compare coefficients.",
+                  "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Find R.",
+                  "work": "\\(R=\\sqrt{1+3}=2\\)"
+                },
+                {
+                  "explain": "Find α.",
+                  "work": "\\(\\tan\\alpha=\\sqrt3\\ \\Rightarrow\\ \\alpha=\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the ratio. C uses R². D has the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "R sin(x + α)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\sin\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(2\\sin\\left(x+\\dfrac\\pi6\\right)\\)",
+                "\\(4\\sin\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(2\\sin\\left(x-\\dfrac\\pi3\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-e1-q12bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve the inequality \\(\\sin x+\\sqrt3\\cos x\\ge1\\) in the domain \\([0,2\\pi]\\).",
+              "hint": "Solve sin(x + π/3) ≥ ½.",
+              "steps": [
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\sin\\left(x+\\dfrac\\pi3\\right)\\ge\\dfrac12\\)"
+                },
+                {
+                  "explain": "Let u = x + π/3.",
+                  "work": "\\(\\dfrac\\pi3\\le u\\le\\dfrac{7\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Sine is at least ½ on these parts.",
+                  "work": "\\(u\\le\\dfrac{5\\pi}{6}\\ \\text{or}\\ u\\ge\\dfrac{13\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Subtract π/3.",
+                  "work": "\\(0\\le x\\le\\dfrac\\pi2\\ \\text{or}\\ \\dfrac{11\\pi}{6}\\le x\\le2\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the opposite set. C misses the second part. D forgets to subtract π/3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence solve",
+                  "note": "Shift the angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left[0,\\dfrac\\pi2\\right]\\cup\\left[\\dfrac{11\\pi}{6},2\\pi\\right]\\)",
+                "\\(\\left[\\dfrac\\pi2,\\dfrac{11\\pi}{6}\\right]\\)",
+                "\\(\\left[0,\\dfrac\\pi2\\right]\\)",
+                "\\(\\left[0,\\dfrac{5\\pi}{6}\\right]\\cup\\left[\\dfrac{11\\pi}{6},2\\pi\\right]\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "12b",
             "origin": "teacher"
           }
         }

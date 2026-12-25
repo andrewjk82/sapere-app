@@ -6102,6 +6102,57 @@
             "\\(\\dfrac12\\sin2x-\\dfrac18\\sin8x+c\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int\\dfrac{4}{25+16x^2}\\,dx\\)",
+          "hint": "Write 16x² as (4x)².",
+          "steps": [
+            {
+              "explain": "Let u = 4x so the bottom looks like 25 + u².",
+              "work": "\\(du=4\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\dfrac{du}{5^2+u^2}\\)"
+            },
+            {
+              "explain": "Use the standard inverse tan result.",
+              "work": "\\(\\dfrac15\\tan^{-1}\\dfrac u5+C\\)"
+            },
+            {
+              "explain": "Replace u.",
+              "work": "\\(\\dfrac15\\tan^{-1}\\dfrac{4x}{5}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C invert the ratio. D multiplies by 5 instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Inverse tan form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac15\\tan^{-1}\\dfrac{5x}{4}+C\\)",
+            "\\(\\dfrac15\\tan^{-1}\\dfrac{4x}{5}+C\\)",
+            "\\(5\\tan^{-1}\\dfrac{5x}{4}+C\\)",
+            "\\(5\\tan^{-1}\\dfrac{4x}{5}+C\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -11084,6 +11135,163 @@
             "\\(-\\dfrac54\\int_{-5}^{3}\\dfrac{1}{u^4}\\,du\\)",
             "\\(\\dfrac{5}{\\sqrt2}\\int_{-5}^{3}\\dfrac{\\sqrt{3-u}}{u^4}\\,du\\)",
             "\\(-\\dfrac{5}{\\sqrt2}\\int_{-5}^{3}\\dfrac{\\sqrt{3-u}}{u^4}\\,du\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the integral \\(\\int_0^{\\frac12}\\dfrac{\\sin^{-1}x}{\\sqrt{1-x^2}}\\,dx\\)",
+          "hint": "Let u = inverse sine of x.",
+          "steps": [
+            {
+              "explain": "Substitute u = sin⁻¹x.",
+              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=0,\\quad x=\\dfrac12\\Rightarrow u=\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int_0^{\\frac\\pi6}u\\,du=\\dfrac{u^2}{2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{\\pi^2}{72}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B integrates 1/u. C forgets to halve. D is unrelated."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate the integral",
+              "note": "Substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi^2}{72}\\)",
+            "\\(\\ln6-\\ln\\pi\\)",
+            "\\(\\dfrac{\\pi^2}{36}\\)",
+            "\\(\\dfrac{\\pi}{\\sqrt2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the integral \\(\\int_0^{\\sqrt5}\\dfrac{2x^3}{\\sqrt{x^2+4}}\\,dx\\) using the substitution \\(u=x^2+4\\).",
+          "hint": "Note 2x³ dx = (u − 4) du.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=2x\\,dx,\\quad x^2=u-4\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=4,\\quad x=\\sqrt5\\Rightarrow u=9\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int_4^9\\left(u^{\\frac12}-4u^{-\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac23u^{\\frac32}-8u^{\\frac12}\\right]_4^9\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\((18-24)-\\left(\\dfrac{16}{3}-16\\right)=\\dfrac{14}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B drops the second term. C halves. D is an arithmetic slip."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "x² = u − 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{14}{3}\\)",
+            "\\(\\dfrac{38}{3}\\)",
+            "\\(\\dfrac{7}{3}\\)",
+            "\\(\\dfrac{20}{3}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "northsydneyboys2021-e1-q14e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The function \\(y=f(x)\\) is odd, and \\(f(x)\\ge0\\) for \\(x\\ge0\\). \\(\\int_0^af(x)\\,dx=e^a+\\dfrac{1}{e^a}-2\\) if \\(a>0\\). Find the area bounded by \\(y=f(x+4)\\) and the straight lines \\(x=5\\), \\(x=-5\\), and the \\(x\\)-axis. (Leave answer in exact form).",
+          "hint": "Shift with u = x + 4, then split at zero.",
+          "steps": [
+            {
+              "explain": "Let u = x + 4.",
+              "work": "\\(\\text{limits: }-1\\ \\text{to}\\ 9\\)"
+            },
+            {
+              "explain": "Below zero the curve is under the axis, so take its size.",
+              "work": "\\(\\text{Area}=\\int_{-1}^{0}|f(u)|\\,du+\\int_0^9f(u)\\,du\\)"
+            },
+            {
+              "explain": "Because f is odd the first part equals the integral from 0 to 1.",
+              "work": "\\(\\int_0^1f(u)\\,du+\\int_0^9f(u)\\,du\\)"
+            },
+            {
+              "explain": "Use the given formula twice.",
+              "work": "\\((e+e^{-1}-2)+(e^9+e^{-9}-2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B subtracts the left part, which gives the signed integral. C ignores the shift. D leaves out the left part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the area",
+              "note": "Odd symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^9+e^{-9}+e+e^{-1}-4\\)",
+            "\\(e^9+e^{-9}-e-e^{-1}\\)",
+            "\\(e^5+e^{-5}-2\\)",
+            "\\(e^9+e^{-9}-2\\)"
           ],
           "answer": 0
         }
@@ -16789,6 +16997,53 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int\\dfrac{2\\tan5\\theta}{\\sec^25\\theta}\\,d\\theta\\)",
+          "hint": "Rewrite in sine and cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite the integrand.",
+              "work": "\\(2\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\cos^25\\theta\\)"
+            },
+            {
+              "explain": "Use the double angle.",
+              "work": "\\(2\\sin5\\theta\\cos5\\theta=\\sin10\\theta\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac1{10}\\cos10\\theta+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C multiplies by 10. D divides by 5."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac1{10}\\cos10\\theta+C\\)",
+            "\\(\\dfrac1{10}\\cos10\\theta+C\\)",
+            "\\(-10\\cos10\\theta+C\\)",
+            "\\(-\\dfrac15\\cos10\\theta+C\\)"
+          ],
+          "answer": 0
         }
       ]
     }

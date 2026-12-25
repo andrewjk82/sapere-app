@@ -2844,6 +2844,62 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a mass being acted upon by a number of forces whose magnitudes are labelled. All forces are in newtons, and the system is in equilibrium. The value of \\(F_2\\) is",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"270.0\" y1=\"135.0\" x2=\"432.8\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"440.0,135.0 431.0,138.6 431.0,131.4\" fill=\"#1e293b\"/><circle cx=\"440.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"456.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"270.0\" y1=\"135.0\" x2=\"117.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,135.0 119.0,131.4 119.0,138.6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"94.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₁</text><line x1=\"270.0\" y1=\"135.0\" x2=\"193.8\" y2=\"58.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"188.7,53.7 197.6,57.5 192.5,62.6\" fill=\"#1e293b\"/><circle cx=\"188.7\" cy=\"53.7\" r=\"4\" fill=\"#1e293b\"/><text x=\"178.7\" y=\"44.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₂</text><line x1=\"270.0\" y1=\"135.0\" x2=\"211.3\" y2=\"168.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"205.0,172.5 211.0,164.9 214.6,171.1\" fill=\"#1e293b\"/><circle cx=\"205.0\" cy=\"172.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"199.0\" y=\"191.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"270.0\" y1=\"135.0\" x2=\"270.0\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,225.0 266.4,216.0 273.6,216.0\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"225.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"270.0\" y=\"245.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><circle cx=\"270.0\" cy=\"135.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"232.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><text x=\"212.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text></svg>"
+          },
+          "hint": "Balance the vertical components.",
+          "steps": [
+            {
+              "explain": "Only F₂ points upward. The 3 N and 4 N forces have downward parts.",
+              "work": "\\(F_2\\sin45^\\circ=3\\sin30^\\circ+4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"270.0\" y1=\"135.0\" x2=\"432.8\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"440.0,135.0 431.0,138.6 431.0,131.4\" fill=\"#1e293b\"/><circle cx=\"440.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"456.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"270.0\" y1=\"135.0\" x2=\"117.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,135.0 119.0,131.4 119.0,138.6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"94.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₁</text><line x1=\"270.0\" y1=\"135.0\" x2=\"193.8\" y2=\"58.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"188.7,53.7 197.6,57.5 192.5,62.6\" fill=\"#1e293b\"/><circle cx=\"188.7\" cy=\"53.7\" r=\"4\" fill=\"#1e293b\"/><text x=\"178.7\" y=\"44.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₂</text><line x1=\"270.0\" y1=\"135.0\" x2=\"211.3\" y2=\"168.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"205.0,172.5 211.0,164.9 214.6,171.1\" fill=\"#1e293b\"/><circle cx=\"205.0\" cy=\"172.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"199.0\" y=\"191.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"270.0\" y1=\"135.0\" x2=\"270.0\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,225.0 266.4,216.0 273.6,216.0\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"225.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"270.0\" y=\"245.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><circle cx=\"270.0\" cy=\"135.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"232.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><text x=\"212.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><line x1=\"270.0\" y1=\"135.0\" x2=\"194.3\" y2=\"59.3\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"188.7,53.7 198.6,57.9 192.9,63.6\" fill=\"#dc2626\"/><line x1=\"270.0\" y1=\"135.0\" x2=\"212.0\" y2=\"168.5\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"205.0,172.5 211.7,164.0 215.7,171.0\" fill=\"#dc2626\"/><line x1=\"270.0\" y1=\"135.0\" x2=\"270.0\" y2=\"217.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,225.0 266.0,215.0 274.0,215.0\" fill=\"#dc2626\"/><text x=\"330.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">vertical parts</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the right side.",
+              "work": "\\(\\dfrac{F_2}{\\sqrt2}=\\dfrac{11}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"270.0\" y1=\"135.0\" x2=\"432.8\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"440.0,135.0 431.0,138.6 431.0,131.4\" fill=\"#1e293b\"/><circle cx=\"440.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"456.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10</text><line x1=\"270.0\" y1=\"135.0\" x2=\"117.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,135.0 119.0,131.4 119.0,138.6\" fill=\"#1e293b\"/><circle cx=\"110.0\" cy=\"135.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"94.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₁</text><line x1=\"270.0\" y1=\"135.0\" x2=\"193.8\" y2=\"58.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"188.7,53.7 197.6,57.5 192.5,62.6\" fill=\"#1e293b\"/><circle cx=\"188.7\" cy=\"53.7\" r=\"4\" fill=\"#1e293b\"/><text x=\"178.7\" y=\"44.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F₂</text><line x1=\"270.0\" y1=\"135.0\" x2=\"211.3\" y2=\"168.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"205.0,172.5 211.0,164.9 214.6,171.1\" fill=\"#1e293b\"/><circle cx=\"205.0\" cy=\"172.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"199.0\" y=\"191.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"270.0\" y1=\"135.0\" x2=\"270.0\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,225.0 266.4,216.0 273.6,216.0\" fill=\"#1e293b\"/><circle cx=\"270.0\" cy=\"225.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"270.0\" y=\"245.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><circle cx=\"270.0\" cy=\"135.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"232.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><text x=\"212.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><line x1=\"270.0\" y1=\"135.0\" x2=\"194.3\" y2=\"59.3\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"188.7,53.7 198.6,57.9 192.9,63.6\" fill=\"#dc2626\"/><line x1=\"270.0\" y1=\"135.0\" x2=\"212.0\" y2=\"168.5\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"205.0,172.5 211.7,164.0 215.7,171.0\" fill=\"#dc2626\"/><line x1=\"270.0\" y1=\"135.0\" x2=\"270.0\" y2=\"217.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"270.0,225.0 266.0,215.0 274.0,215.0\" fill=\"#dc2626\"/><text x=\"330.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">vertical parts</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(F_2=\\dfrac{11\\sqrt2}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A uses the horizontal parts. C leaves out the 4 N force. D adds 3 and 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in equilibrium",
+              "note": "Vertical balance."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt2}{2}(8+3\\sqrt3)\\)",
+            "\\(\\dfrac{11\\sqrt2}{2}\\)",
+            "\\(\\dfrac{3\\sqrt2}{2}\\)",
+            "7"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -8368,6 +8424,180 @@
             "school": "Normanhurst Boys",
             "grade": "12",
             "number": "14a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A ball is thrown uphill from the base of a hill inclined at 45 degrees to the horizontal. The initial velocity was 20 metres per second at 60 degrees to the horizontal. The position vector of the centre of the ball at \\(t\\) seconds after release is given by \\(\\underset{\\sim}{s}(t)=10t\\,\\underset{\\sim}{i}+(10t\\sqrt3-5t^2)\\,\\underset{\\sim}{j}\\) where \\(\\underset{\\sim}{i}\\) is a unit vector in the horizontal direction of motion of the ball, and \\(\\underset{\\sim}{j}\\) is a unit vector vertically upward.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.6\" y1=\"230.0\" x2=\"412.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"418.0,230.0 411.0,232.8 411.0,227.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"241.0\" x2=\"40.0\" y2=\"26.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,21.0 42.8,28.0 37.2,28.0\" fill=\"#1e293b\"/><text x=\"427.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"230.0\" x2=\"364.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"40.0,230.0 43.3,226.5 46.6,223.1 49.9,219.7 53.2,216.3 56.5,213.0 59.8,209.7 63.1,206.5 66.4,203.3 69.6,200.1 72.9,197.0 76.2,193.9 79.5,190.8 82.8,187.8 86.1,184.8 89.4,181.8 92.7,178.9 96.0,176.0 99.3,173.2 102.6,170.4 105.9,167.6 109.2,164.9 112.5,162.2 115.8,159.5 119.1,156.9 122.4,154.3 125.6,151.8 128.9,149.3 132.2,146.8 135.5,144.4 138.8,142.0 142.1,139.6 145.4,137.3 148.7,135.0 152.0,132.7 155.3,130.5 158.6,128.3 161.9,126.2 165.2,124.1 168.5,122.0 171.8,120.0 175.1,118.0 178.4,116.0 181.7,114.1 184.9,112.2 188.2,110.4 191.5,108.6 194.8,106.8 198.1,105.1 201.4,103.4 204.7,101.7 208.0,100.1 211.3,98.5 214.6,96.9 217.9,95.4 221.2,93.9 224.5,92.5 227.8,91.1 231.1,89.7 234.4,88.4 237.7,87.1 240.9,85.8 244.2,84.6 247.5,83.4 250.8,82.3 254.1,81.2 257.4,80.1 260.7,79.1 264.0,78.1 267.3,77.1 270.6,76.2 273.9,75.3 277.2,74.4 280.5,73.6 283.8,72.8 287.1,72.1 290.4,71.4 293.7,70.7 296.9,70.1 300.2,69.5 303.5,68.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"27.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x</text><text x=\"101.2\" y=\"217.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><polyline points=\"72.0,230.0 71.9,228.7 71.7,227.5 71.4,226.2 70.9,224.9 70.3,223.7 69.6,222.5 68.7,221.4 67.7,220.2 66.6,219.2 65.4,218.1 64.1,217.1 62.6,216.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneyboys2021-e1-q14di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the Cartesian equation of the ball's path.",
+              "hint": "Make t the subject from x.",
+              "steps": [
+                {
+                  "explain": "Use x = 10t.",
+                  "work": "\\(t=\\dfrac x{10}\\)"
+                },
+                {
+                  "explain": "Substitute into y.",
+                  "work": "\\(y=10\\sqrt3\\dfrac{x}{10}-5\\dfrac{x^2}{100}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y=\\sqrt3x-\\dfrac{x^2}{20}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C do not replace t correctly. D inverts √3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Cartesian equation",
+                  "note": "Eliminate t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=\\sqrt3x-\\dfrac{x^2}{20}\\)",
+                "\\(y=\\sqrt3x-\\dfrac{x^2}{2}\\)",
+                "\\(y=10\\sqrt3x-5x^2\\)",
+                "\\(y=\\dfrac{x}{\\sqrt3}-\\dfrac{x^2}{20}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-e1-q14dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find its time of flight.",
+              "hint": "The hill is the line y = x.",
+              "steps": [
+                {
+                  "explain": "The hill at 45° is y = x.",
+                  "work": "\\(x=\\sqrt3x-\\dfrac{x^2}{20}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.6\" y1=\"230.0\" x2=\"412.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"418.0,230.0 411.0,232.8 411.0,227.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"241.0\" x2=\"40.0\" y2=\"26.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,21.0 42.8,28.0 37.2,28.0\" fill=\"#1e293b\"/><text x=\"427.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"230.0\" x2=\"364.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"40.0,230.0 43.3,226.5 46.6,223.1 49.9,219.7 53.2,216.3 56.5,213.0 59.8,209.7 63.1,206.5 66.4,203.3 69.6,200.1 72.9,197.0 76.2,193.9 79.5,190.8 82.8,187.8 86.1,184.8 89.4,181.8 92.7,178.9 96.0,176.0 99.3,173.2 102.6,170.4 105.9,167.6 109.2,164.9 112.5,162.2 115.8,159.5 119.1,156.9 122.4,154.3 125.6,151.8 128.9,149.3 132.2,146.8 135.5,144.4 138.8,142.0 142.1,139.6 145.4,137.3 148.7,135.0 152.0,132.7 155.3,130.5 158.6,128.3 161.9,126.2 165.2,124.1 168.5,122.0 171.8,120.0 175.1,118.0 178.4,116.0 181.7,114.1 184.9,112.2 188.2,110.4 191.5,108.6 194.8,106.8 198.1,105.1 201.4,103.4 204.7,101.7 208.0,100.1 211.3,98.5 214.6,96.9 217.9,95.4 221.2,93.9 224.5,92.5 227.8,91.1 231.1,89.7 234.4,88.4 237.7,87.1 240.9,85.8 244.2,84.6 247.5,83.4 250.8,82.3 254.1,81.2 257.4,80.1 260.7,79.1 264.0,78.1 267.3,77.1 270.6,76.2 273.9,75.3 277.2,74.4 280.5,73.6 283.8,72.8 287.1,72.1 290.4,71.4 293.7,70.7 296.9,70.1 300.2,69.5 303.5,68.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"27.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x</text><text x=\"101.2\" y=\"217.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><polyline points=\"72.0,230.0 71.9,228.7 71.7,227.5 71.4,226.2 70.9,224.9 70.3,223.7 69.6,222.5 68.7,221.4 67.7,220.2 66.6,219.2 65.4,218.1 64.1,217.1 62.6,216.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"303.5\" cy=\"68.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"343.5\" y=\"78.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">strikes hill</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for the non-zero x.",
+                  "work": "\\(x=20(\\sqrt3-1)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.6\" y1=\"230.0\" x2=\"412.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"418.0,230.0 411.0,232.8 411.0,227.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"241.0\" x2=\"40.0\" y2=\"26.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,21.0 42.8,28.0 37.2,28.0\" fill=\"#1e293b\"/><text x=\"427.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"230.0\" x2=\"364.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"40.0,230.0 43.3,226.5 46.6,223.1 49.9,219.7 53.2,216.3 56.5,213.0 59.8,209.7 63.1,206.5 66.4,203.3 69.6,200.1 72.9,197.0 76.2,193.9 79.5,190.8 82.8,187.8 86.1,184.8 89.4,181.8 92.7,178.9 96.0,176.0 99.3,173.2 102.6,170.4 105.9,167.6 109.2,164.9 112.5,162.2 115.8,159.5 119.1,156.9 122.4,154.3 125.6,151.8 128.9,149.3 132.2,146.8 135.5,144.4 138.8,142.0 142.1,139.6 145.4,137.3 148.7,135.0 152.0,132.7 155.3,130.5 158.6,128.3 161.9,126.2 165.2,124.1 168.5,122.0 171.8,120.0 175.1,118.0 178.4,116.0 181.7,114.1 184.9,112.2 188.2,110.4 191.5,108.6 194.8,106.8 198.1,105.1 201.4,103.4 204.7,101.7 208.0,100.1 211.3,98.5 214.6,96.9 217.9,95.4 221.2,93.9 224.5,92.5 227.8,91.1 231.1,89.7 234.4,88.4 237.7,87.1 240.9,85.8 244.2,84.6 247.5,83.4 250.8,82.3 254.1,81.2 257.4,80.1 260.7,79.1 264.0,78.1 267.3,77.1 270.6,76.2 273.9,75.3 277.2,74.4 280.5,73.6 283.8,72.8 287.1,72.1 290.4,71.4 293.7,70.7 296.9,70.1 300.2,69.5 303.5,68.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"27.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x</text><text x=\"101.2\" y=\"217.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><polyline points=\"72.0,230.0 71.9,228.7 71.7,227.5 71.4,226.2 70.9,224.9 70.3,223.7 69.6,222.5 68.7,221.4 67.7,220.2 66.6,219.2 65.4,218.1 64.1,217.1 62.6,216.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"303.5\" cy=\"68.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"343.5\" y=\"78.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">strikes hill</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by 10.",
+                  "work": "\\(t=2(\\sqrt3-1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the flight time on level ground. C is the distance x. D halves."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "time of flight",
+                  "note": "Meet y = x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2(\\sqrt3-1)\\) s",
+                "\\(2\\sqrt3\\) s",
+                "\\(20(\\sqrt3-1)\\) s",
+                "\\(\\sqrt3-1\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneyboys2021-e1-q14diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Calculate the ball's speed when it strikes the hill.",
+              "hint": "Find both velocity components at that time.",
+              "steps": [
+                {
+                  "explain": "The horizontal velocity is constant.",
+                  "work": "\\(\\dot x=10\\)"
+                },
+                {
+                  "explain": "Find the vertical velocity.",
+                  "work": "\\(\\dot y=10\\sqrt3-10t=20-10\\sqrt3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.6\" y1=\"230.0\" x2=\"412.4\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"418.0,230.0 411.0,232.8 411.0,227.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"241.0\" x2=\"40.0\" y2=\"26.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"40.0,21.0 42.8,28.0 37.2,28.0\" fill=\"#1e293b\"/><text x=\"427.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"40.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"230.0\" x2=\"364.0\" y2=\"32.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"40.0,230.0 43.3,226.5 46.6,223.1 49.9,219.7 53.2,216.3 56.5,213.0 59.8,209.7 63.1,206.5 66.4,203.3 69.6,200.1 72.9,197.0 76.2,193.9 79.5,190.8 82.8,187.8 86.1,184.8 89.4,181.8 92.7,178.9 96.0,176.0 99.3,173.2 102.6,170.4 105.9,167.6 109.2,164.9 112.5,162.2 115.8,159.5 119.1,156.9 122.4,154.3 125.6,151.8 128.9,149.3 132.2,146.8 135.5,144.4 138.8,142.0 142.1,139.6 145.4,137.3 148.7,135.0 152.0,132.7 155.3,130.5 158.6,128.3 161.9,126.2 165.2,124.1 168.5,122.0 171.8,120.0 175.1,118.0 178.4,116.0 181.7,114.1 184.9,112.2 188.2,110.4 191.5,108.6 194.8,106.8 198.1,105.1 201.4,103.4 204.7,101.7 208.0,100.1 211.3,98.5 214.6,96.9 217.9,95.4 221.2,93.9 224.5,92.5 227.8,91.1 231.1,89.7 234.4,88.4 237.7,87.1 240.9,85.8 244.2,84.6 247.5,83.4 250.8,82.3 254.1,81.2 257.4,80.1 260.7,79.1 264.0,78.1 267.3,77.1 270.6,76.2 273.9,75.3 277.2,74.4 280.5,73.6 283.8,72.8 287.1,72.1 290.4,71.4 293.7,70.7 296.9,70.1 300.2,69.5 303.5,68.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"27.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x</text><text x=\"101.2\" y=\"217.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">45°</text><polyline points=\"72.0,230.0 71.9,228.7 71.7,227.5 71.4,226.2 70.9,224.9 70.3,223.7 69.6,222.5 68.7,221.4 67.7,220.2 66.6,219.2 65.4,218.1 64.1,217.1 62.6,216.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"303.5\" cy=\"68.9\" r=\"5\" fill=\"#dc2626\"/><line x1=\"303.5\" y1=\"68.9\" x2=\"351.6\" y2=\"82.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"358.5,83.9 348.9,85.1 350.8,78.1\" fill=\"#dc2626\"/><text x=\"343.5\" y=\"102.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">velocity</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Combine with Pythagoras.",
+                  "work": "\\(v=\\sqrt{100+(20-10\\sqrt3)^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(v=10\\sqrt{8-4\\sqrt3}=20\\sqrt{2-\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the launch speed. C halves. D ignores the vertical part."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "speed",
+                  "note": "Both components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+                "school": "North Sydney Boys",
+                "grade": "12",
+                "number": "14diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(20\\sqrt{2-\\sqrt3}\\approx10.35\\) m/s",
+                "\\(20\\) m/s",
+                "\\(10\\sqrt{2-\\sqrt3}\\approx5.18\\) m/s",
+                "\\(10\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14d",
             "origin": "teacher"
           }
         }

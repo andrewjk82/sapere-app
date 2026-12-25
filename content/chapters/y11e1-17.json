@@ -2429,6 +2429,57 @@
           },
           "answer": "The general term is C(9, r) (−1)^r p^(9−r) q^r x^(27−5r). The x²⁷ term has r = 0 and the x¹⁷ term has r = 2, so p⁹ = 36p⁷q², giving p² = 36q² and, as p and q are positive, p = 6q.",
           "manual": true
+        },
+        {
+          "id": "northsydneyboys2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the coefficient of \\(x^8\\) in the expansion of \\(\\left(\\dfrac x4-\\dfrac4x\\right)^{14}\\)",
+          "hint": "Write the general term and find k.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(\\dbinom{14}{k}\\left(\\dfrac x4\\right)^{14-k}\\left(-\\dfrac4x\\right)^k\\)"
+            },
+            {
+              "explain": "The power of x is 14 − 2k.",
+              "work": "\\(14-2k=8\\ \\Rightarrow\\ k=3\\)"
+            },
+            {
+              "explain": "Write the coefficient.",
+              "work": "\\(\\dbinom{14}{3}(-1)^3 4^3\\,4^{-11}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac{364}{4^8}=-\\dfrac{91}{16384}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B misses the sign. C uses the wrong power of 4. D leaves out the powers of 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{91}{16384}\\)",
+            "\\(\\dfrac{91}{16384}\\)",
+            "\\(-\\dfrac{91}{4096}\\)",
+            "\\(-364\\)"
+          ],
+          "answer": 0
         }
       ]
     },

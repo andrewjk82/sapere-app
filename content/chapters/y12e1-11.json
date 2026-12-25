@@ -4580,6 +4580,104 @@
             "number": "12a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The domain and range of the function \\(f(x)=4\\sin^{-1}(3x+1)\\) are respectively",
+          "hint": "The input of inverse sine lies between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Set up the inequality.",
+              "work": "\\(-1\\le3x+1\\le1\\)"
+            },
+            {
+              "explain": "Solve for x.",
+              "work": "\\(-\\dfrac23\\le x\\le0\\)"
+            },
+            {
+              "explain": "Inverse sine lies between −π/2 and π/2; multiply by 4.",
+              "work": "\\(-2\\pi\\le y\\le2\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and D have the wrong domain. C and D have the wrong range."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Inverse sine limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0\\le x\\le\\dfrac23\\) and \\(-2\\pi\\le y\\le2\\pi\\)",
+            "\\(-\\dfrac23\\le x\\le0\\) and \\(-2\\pi\\le y\\le2\\pi\\)",
+            "\\(-\\dfrac23\\le x\\le0\\) and \\(\\pi\\le y\\le2\\pi\\)",
+            "\\(0\\le x\\le\\dfrac23\\) and \\(\\pi\\le y\\le2\\pi\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneyboys2021-e1-q14c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=x^3+2x\\) and its inverse function \\(g(x)\\). Use the derivative of \\(f[g(x)]\\) to find the gradient of the tangent to \\(y=g(x)\\) at the point where \\(x=3\\).",
+          "hint": "f(g(x)) = x; differentiate both sides.",
+          "steps": [
+            {
+              "explain": "Differentiate f(g(x)) = x.",
+              "work": "\\(f'(g(x))\\,g'(x)=1\\)"
+            },
+            {
+              "explain": "Find g(3) by solving x³ + 2x = 3.",
+              "work": "\\(g(3)=1\\)"
+            },
+            {
+              "explain": "Find f′(1).",
+              "work": "\\(3(1)^2+2=5\\)"
+            },
+            {
+              "explain": "So the gradient is the reciprocal.",
+              "work": "\\(g'(3)=\\dfrac15\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the reciprocal. C and D use f′(3)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient",
+              "note": "Reciprocal of f′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac15\\)",
+            "5",
+            "\\(\\dfrac1{29}\\)",
+            "29"
+          ],
+          "answer": 0
         }
       ]
     }

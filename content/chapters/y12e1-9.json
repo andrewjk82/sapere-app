@@ -13351,6 +13351,112 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2021-e1-q9",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Consider the vectors given by \\(\\underset{\\sim}{a}=m\\underset{\\sim}{i}+\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=\\underset{\\sim}{i}+m\\underset{\\sim}{j}\\), where \\(m\\in\\mathbb{R}\\). If the acute angle between \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) is \\(30^\\circ\\), then \\(m\\) equals",
+          "hint": "Use the dot product formula.",
+          "steps": [
+            {
+              "explain": "Find the dot product.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=2m\\)"
+            },
+            {
+              "explain": "Both vectors have the same length.",
+              "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|=\\sqrt{m^2+1}\\)"
+            },
+            {
+              "explain": "Use cos 30°.",
+              "work": "\\(\\dfrac{2m}{m^2+1}=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Form a quadratic.",
+              "work": "\\(\\sqrt3m^2-4m+\\sqrt3=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(m=\\sqrt3\\ \\text{or}\\ \\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and D do not satisfy the quadratic."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acute angle",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt2\\pm1\\)",
+            "\\(2\\pm\\sqrt3\\)",
+            "\\(\\sqrt3\\), \\(\\dfrac{1}{\\sqrt3}\\)",
+            "\\(\\dfrac{\\sqrt3}{4-\\sqrt3}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-e1-q14a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) are such that \\(|\\underset{\\sim}{u}|=4\\) and \\(|\\underset{\\sim}{v}|=5\\). If \\(\\underset{\\sim}{u}\\cdot(\\underset{\\sim}{u}+\\underset{\\sim}{v})=21\\), determine the size of the angle between the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\).",
+          "hint": "Expand the dot product.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(|\\underset{\\sim}{u}|^2+\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=21\\)"
+            },
+            {
+              "explain": "Substitute the length.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=5\\)"
+            },
+            {
+              "explain": "Use the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{5}{20}=\\dfrac14\\)"
+            },
+            {
+              "explain": "Find the angle.",
+              "work": "\\(\\theta\\approx75^\\circ31'\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the sine value. C has the wrong sign. D is a guess from a half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "determine the size",
+              "note": "Expand first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(75^\\circ31'\\)",
+            "\\(14^\\circ29'\\)",
+            "\\(104^\\circ29'\\)",
+            "\\(60^\\circ\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15800,6 +15906,53 @@
             "\\(4\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "northsydneyboys2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given the vectors \\(\\underset{\\sim}{c}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{d}=9\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), find the projection of \\(\\underset{\\sim}{c}\\) onto \\(\\underset{\\sim}{d}\\).",
+          "hint": "Use (c · d)/(d · d) times d.",
+          "steps": [
+            {
+              "explain": "Find c · d.",
+              "work": "\\(2(9)+3(1)=21\\)"
+            },
+            {
+              "explain": "Find d · d.",
+              "work": "\\(81+1=82\\)"
+            },
+            {
+              "explain": "Multiply by d.",
+              "work": "\\(\\dfrac{21}{82}(9\\underset{\\sim}{i}+\\underset{\\sim}{j})\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B projects the other way. C does not square the length. D uses the wrong direction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projection of",
+              "note": "Along d."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys 2021 Task 3 Mathematics Extension 1",
+            "school": "North Sydney Boys",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{21}{82}(9\\underset{\\sim}{i}+\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac{21}{13}(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac{21}{\\sqrt{82}}(9\\underset{\\sim}{i}+\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac{21}{82}(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)"
+          ],
+          "answer": 0
         }
       ]
     }
