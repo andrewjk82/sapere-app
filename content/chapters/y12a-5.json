@@ -10222,6 +10222,61 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2022-adv-q17",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(y=x^2\\log_ex\\).",
+          "hint": "This is a product, so use the product rule.",
+          "steps": [
+            {
+              "explain": "The function is a product of two separate functions.",
+              "work": "\\(u=x^2,\\quad v=\\log_ex\\)"
+            },
+            {
+              "explain": "Differentiate each of the two functions separately.",
+              "work": "\\(u'=2x,\\quad v'=\\dfrac1x\\)"
+            },
+            {
+              "explain": "Write the product rule in its general form.",
+              "work": "\\(y'=u'v+uv'\\)"
+            },
+            {
+              "explain": "Substitute the four expressions into this rule.",
+              "work": "\\(y'=2x\\log_ex+x^2\\times\\dfrac1x\\)"
+            },
+            {
+              "explain": "Cancel one factor of the variable in the last term.",
+              "work": "\\(y'=2x\\log_ex+x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(2x\\log_ex\\) misses the second term. \\(2\\) multiplies the two derivatives. The last option does not differentiate the logarithm."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Two functions multiplied together."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x\\log_ex\\)",
+            "\\(2x\\log_ex+x\\)",
+            "\\(2\\)",
+            "\\(2x\\log_ex+x^2\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -21331,6 +21386,61 @@
             "\\(3\\ln|x-4|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2022-adv-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\displaystyle\\int_e^{e^3}\\dfrac5x\\,dx\\).",
+          "hint": "The integral of \\(\\dfrac1x\\) is \\(\\ln x\\).",
+          "steps": [
+            {
+              "explain": "Take the constant factor outside of the integral sign.",
+              "work": "\\(5\\int_e^{e^3}\\dfrac1x\\,dx\\)"
+            },
+            {
+              "explain": "The primitive of this reciprocal is a natural logarithm.",
+              "work": "\\(5\\left[\\ln x\\right]_e^{e^3}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit and then the lower limit.",
+              "work": "\\(5\\left(\\ln e^3-\\ln e\\right)\\)"
+            },
+            {
+              "explain": "A logarithm to base e undoes the exponential.",
+              "work": "\\(5(3-1)\\)"
+            },
+            {
+              "explain": "Subtract inside the bracket and then multiply.",
+              "work": "\\(5\\times2=10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "15 ignores the lower limit. 5 uses a difference of 1. 20 adds the two logarithms."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Use the logarithm primitive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "10",
+            "15",
+            "5",
+            "20"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -24454,6 +24564,93 @@
             "\\(e^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2022-adv-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the exact area of the shaded region in the diagram below enclosed by the curves \\(y=x^2\\), \\(y=\\dfrac1x\\) and the line \\(x=\\dfrac12\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#cbd5e1\" fill-opacity=\"0.9\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+          },
+          "hint": "Find where the curves meet, then integrate top minus bottom from \\(\\dfrac12\\).",
+          "steps": [
+            {
+              "explain": "The curves meet where the two expressions are equal.",
+              "work": "\\(x^2=\\dfrac1x\\Rightarrow x^3=1\\Rightarrow x=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text><circle cx=\"230\" cy=\"130\" r=\"4\" fill=\"#dc2626\"/><text x=\"257\" y=\"134\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">(1, 1)</text></svg>"
+              }
+            },
+            {
+              "explain": "Between the limits the reciprocal curve lies on top.",
+              "work": "\\(A=\\int_{\\frac12}^1\\left(\\dfrac1x-x^2\\right)dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Integrate each term, using a logarithm for the first.",
+              "work": "\\(A=\\left[\\ln x-\\dfrac{x^3}{3}\\right]_{\\frac12}^1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,210.0 190.0,210.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute the upper limit into the primitive.",
+              "work": "\\(\\ln1-\\dfrac13=-\\dfrac13\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,210.0 190.0,210.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute the lower limit into the primitive.",
+              "work": "\\(\\ln\\dfrac12-\\dfrac{1}{24}=-\\ln2-\\dfrac{1}{24}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,190.0 191.6,188.4 193.2,186.7 194.8,184.9 196.4,183.1 198.0,181.2 199.6,179.2 201.2,177.2 202.8,175.2 204.4,173.0 206.0,170.8 207.6,168.5 209.2,166.2 210.8,163.8 212.4,161.3 214.0,158.8 215.6,156.2 217.2,153.6 218.8,150.8 220.4,148.0 222.0,145.2 223.6,142.3 225.2,139.3 226.8,136.3 228.4,133.2 230.0,130.0 230.0,210.0 190.0,210.0\" fill=\"#fecaca\" fill-opacity=\"0.9\" stroke=\"none\"/><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#fde68a\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the lower value from the upper value.",
+              "work": "\\(A=-\\dfrac13+\\ln2+\\dfrac{1}{24}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine the fractions to write the exact area.",
+              "work": "\\(A=\\ln2-\\dfrac{7}{24}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><polygon points=\"190.0,50.0 191.6,56.2 193.2,61.9 194.8,67.1 196.4,72.1 198.0,76.7 199.6,81.0 201.2,85.0 202.8,88.8 204.4,92.4 206.0,95.7 207.6,98.9 209.2,101.9 210.8,104.7 212.4,107.4 214.0,110.0 215.6,112.4 217.2,114.8 218.8,117.0 220.4,119.1 222.0,121.1 223.6,123.0 225.2,124.9 226.8,126.7 228.4,128.4 230.0,130.0 230.0,130.0 228.4,133.2 226.8,136.3 225.2,139.3 223.6,142.3 222.0,145.2 220.4,148.0 218.8,150.8 217.2,153.6 215.6,156.2 214.0,158.8 212.4,161.3 210.8,163.8 209.2,166.2 207.6,168.5 206.0,170.8 204.4,173.0 202.8,175.2 201.2,177.2 199.6,179.2 198.0,181.2 196.4,183.1 194.8,184.9 193.2,186.7 191.6,188.4 190.0,190.0\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"none\"/><line x1=\"20\" y1=\"210\" x2=\"345\" y2=\"210\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"22.0\" x2=\"150\" y2=\"235\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"345\" y=\"203\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"140\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M54.0,94.8 L58.0,104.2 L62.0,113.2 L66.0,121.8 L70.0,130.0 L74.0,137.8 L78.0,145.2 L82.0,152.2 L86.0,158.8 L90.0,165.0 L94.0,170.8 L98.0,176.2 L102.0,181.2 L106.0,185.8 L110.0,190.0 L114.0,193.8 L118.0,197.2 L122.0,200.2 L126.0,202.8 L130.0,205.0 L134.0,206.8 L138.0,208.2 L142.0,209.2 L146.0,209.8 L150.0,210.0 L154.0,209.8 L158.0,209.2 L162.0,208.2 L166.0,206.8 L170.0,205.0 L174.0,202.8 L178.0,200.2 L182.0,197.2 L186.0,193.8 L190.0,190.0 L194.0,185.8 L198.0,181.2 L202.0,176.2 L206.0,170.8 L210.0,165.0 L214.0,158.8 L218.0,152.2 L222.0,145.2 L226.0,137.8 L230.0,130.0 L234.0,121.8 L238.0,113.2 L242.0,104.2 L246.0,94.8 L250.0,85.0 L254.0,74.8 L258.0,64.2 L262.0,53.2 L266.0,41.8 L270.0,30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M186.0,32.2 L190.0,50.0 L194.0,64.5 L198.0,76.7 L202.0,86.9 L206.0,95.7 L210.0,103.3 L214.0,110.0 L218.0,115.9 L222.0,121.1 L226.0,125.8 L230.0,130.0 L234.0,133.8 L238.0,137.3 L242.0,140.4 L246.0,143.3 L250.0,146.0 L254.0,148.5 L258.0,150.7 L262.0,152.9 L266.0,154.8 L270.0,156.7 L274.0,158.4 L278.0,160.0 L282.0,161.5 L286.0,162.9 L290.0,164.3 L294.0,165.6 L298.0,166.8 L302.0,167.9 L306.0,169.0 L310.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"146\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><line x1=\"146\" y1=\"50\" x2=\"154\" y2=\"50\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2</text><line x1=\"190.0\" y1=\"206\" x2=\"190.0\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">½</text><line x1=\"230\" y1=\"206\" x2=\"230\" y2=\"214\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"230\" y=\"227\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"302.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = x²</text><text x=\"306.0\" y=\"152.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y = 1⁄x</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first option has the wrong sign on the fraction. The second ignores the lower limit of \\(x^2\\). \\(\\dfrac{11}{24}\\) treats the region as a polynomial only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "shaded region",
+              "note": "Upper curve minus lower curve."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln2+\\dfrac{7}{24}\\)",
+            "\\(\\ln2-\\dfrac13\\)",
+            "\\(\\ln2-\\dfrac{7}{24}\\)",
+            "\\(\\dfrac{11}{24}\\)"
+          ],
+          "answer": 2
         }
       ]
     },

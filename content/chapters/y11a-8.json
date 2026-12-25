@@ -6398,6 +6398,61 @@
             "D"
           ],
           "answer": 1
+        },
+        {
+          "id": "girraween2022-adv-q32",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\ln3\\) correct to three significant figures.",
+          "hint": "\\(\\ln\\) means the logarithm to base \\(e\\).",
+          "steps": [
+            {
+              "explain": "The natural logarithm uses the number e as base.",
+              "work": "\\(\\ln3=\\log_e3\\)"
+            },
+            {
+              "explain": "It asks what power of e gives this number.",
+              "work": "\\(e^{x}=3\\)"
+            },
+            {
+              "explain": "Use the calculator key for the natural logarithm.",
+              "work": "\\(\\ln3\\approx1.098612\\ldots\\)"
+            },
+            {
+              "explain": "Keep three figures and look at the next digit.",
+              "work": "\\(1.09\\,|\\,86\\)"
+            },
+            {
+              "explain": "The next digit is large, so round the last one up.",
+              "work": "\\(\\ln3\\approx1.10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.477 is the base ten logarithm. 1.09 is cut off without rounding. 1.099 has four significant figures."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three significant figures",
+              "note": "Count from the first non-zero digit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "32",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.477",
+            "1.10",
+            "1.09",
+            "1.099"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -12066,6 +12121,128 @@
             "(0, 4)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2022-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\log_e(2x+1)-\\log_e3=3\\).",
+          "hint": "Combine the two logarithms into one, then change to index form.",
+          "steps": [
+            {
+              "explain": "A difference of logarithms becomes the logarithm of a quotient.",
+              "work": "\\(\\log_e a-\\log_e b=\\log_e\\dfrac ab\\)"
+            },
+            {
+              "explain": "Apply this law to the left side of the equation.",
+              "work": "\\(\\log_e\\dfrac{2x+1}{3}=3\\)"
+            },
+            {
+              "explain": "Change from logarithm form into exponential form.",
+              "work": "\\(\\dfrac{2x+1}{3}=e^3\\)"
+            },
+            {
+              "explain": "Multiply both sides of the equation by three.",
+              "work": "\\(2x+1=3e^3\\)"
+            },
+            {
+              "explain": "Subtract one and divide by two to solve.",
+              "work": "\\(x=\\dfrac{3e^3-1}{2}\\)"
+            },
+            {
+              "explain": "Check that the logarithm has a positive input here.",
+              "work": "\\(2x+1=3e^3>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first option divides by 3 instead of multiplying. The second subtracts wrongly. \\(x=4\\) treats the logarithms as if they cancel."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Use the quotient law before removing the logarithm."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{e^3}{6}-\\dfrac12\\)",
+            "\\(x=\\dfrac{e^3+2}{2}\\)",
+            "\\(x=4\\)",
+            "\\(x=\\dfrac{3e^3-1}{2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "girraween2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(3^{2x-1}=5^x\\), giving your answer to 2 d.p.",
+          "hint": "Take logarithms of both sides so the powers come down.",
+          "steps": [
+            {
+              "explain": "Take the natural logarithm of both sides of the equation.",
+              "work": "\\(\\ln3^{2x-1}=\\ln5^x\\)"
+            },
+            {
+              "explain": "The power law brings each index to the front.",
+              "work": "\\((2x-1)\\ln3=x\\ln5\\)"
+            },
+            {
+              "explain": "Expand the bracket on the left side of the equation.",
+              "work": "\\(2x\\ln3-\\ln3=x\\ln5\\)"
+            },
+            {
+              "explain": "Move every term containing the variable to one side.",
+              "work": "\\(2x\\ln3-x\\ln5=\\ln3\\)"
+            },
+            {
+              "explain": "Factorise out the variable from both of these terms.",
+              "work": "\\(x(2\\ln3-\\ln5)=\\ln3\\)"
+            },
+            {
+              "explain": "Divide by the bracket to make the variable alone.",
+              "work": "\\(x=\\dfrac{\\ln3}{2\\ln3-\\ln5}\\)"
+            },
+            {
+              "explain": "Evaluate on the calculator and round the answer.",
+              "work": "\\(x\\approx1.87\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.68 adds \\(\\ln5\\) instead of subtracting. 2.15 and 0.29 come from wrong expansion of the bracket."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "2 d.p.",
+              "note": "Round only at the last step."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.68",
+            "1.87",
+            "2.15",
+            "0.29"
+          ],
+          "answer": 1
         }
       ]
     },

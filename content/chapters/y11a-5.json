@@ -27014,6 +27014,61 @@
             "5"
           ],
           "answer": 3
+        },
+        {
+          "id": "fortst2022-adv-q13",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(f(x)=(x-5)^2\\) and \\(g(x)=\\sqrt{x}-5\\), find \\(g\\left(f(x)\\right)\\).",
+          "hint": "Put all of \\(f(x)\\) under the square root, then remember what \\(\\sqrt{a^2}\\) equals.",
+          "steps": [
+            {
+              "explain": "A composite function puts the inner function into the outer.",
+              "work": "\\(g(f(x))=\\sqrt{f(x)}-5\\)"
+            },
+            {
+              "explain": "Replace the inner function with its rule inside the root.",
+              "work": "\\(g(f(x))=\\sqrt{(x-5)^2}-5\\)"
+            },
+            {
+              "explain": "The square root of a square is the absolute value.",
+              "work": "\\(\\sqrt{a^2}=|a|\\)"
+            },
+            {
+              "explain": "Apply this rule to the bracket under the root.",
+              "work": "\\(g(f(x))=|x-5|-5\\)"
+            },
+            {
+              "explain": "Check with a small input where the bracket is negative.",
+              "work": "\\(g(f(0))=\\sqrt{25}-5=0=|0-5|-5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(x-10\\) drops the absolute value and fails at \\(x=0\\). \\(x\\) ignores the second \\(-5\\). The last option is \\(f(g(x))\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find",
+              "note": "Substitute the inner function into the outer one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x-10\\)",
+            "\\(x\\)",
+            "\\(|x-5|-5\\)",
+            "\\(\\left(\\sqrt{x}-10\\right)^2\\)"
+          ],
+          "answer": 2
         }
       ]
     },

@@ -23431,6 +23431,61 @@
             "\\(\\dfrac{3x+2}{(x-2)(x+2)}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2022-adv-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify fully: \\(\\dfrac{3}{x+2}\\times\\dfrac{x^2+2x}{6x-3}\\)",
+          "hint": "Factorise every numerator and denominator before cancelling.",
+          "steps": [
+            {
+              "explain": "Take out the common factor in the second numerator.",
+              "work": "\\(x^2+2x=x(x+2)\\)"
+            },
+            {
+              "explain": "Take out the common factor in the second denominator.",
+              "work": "\\(6x-3=3(2x-1)\\)"
+            },
+            {
+              "explain": "Write the whole product with these factorised forms.",
+              "work": "\\(\\dfrac{3}{x+2}\\times\\dfrac{x(x+2)}{3(2x-1)}\\)"
+            },
+            {
+              "explain": "Cancel the bracket that appears on the top and bottom.",
+              "work": "\\(\\dfrac{3x}{3(2x-1)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor of three to finish.",
+              "work": "\\(\\dfrac{x}{2x-1}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{3x}{2x-1}\\) forgets to cancel the 3. \\(\\dfrac{x}{2x+1}\\) has a sign error. \\(\\dfrac{x}{6x-3}\\) cancels the 3 twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Factorise first, then cancel common factors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x}{2x-1}\\)",
+            "\\(\\dfrac{3x}{2x-1}\\)",
+            "\\(\\dfrac{x}{2x+1}\\)",
+            "\\(\\dfrac{x}{6x-3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

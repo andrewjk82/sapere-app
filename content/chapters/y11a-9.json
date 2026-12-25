@@ -7170,6 +7170,136 @@
             "\\(a=4\\), \\(b=5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2022-adv-q21",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A normal to the graph of \\(y=2\\sqrt{x}\\) has the equation \\(y=-3x+b\\). Find the value of \\(b\\).",
+          "hint": "The tangent gradient is the negative reciprocal of \\(-3\\). Where does the curve have it?",
+          "steps": [
+            {
+              "explain": "Write the root as a power so it can be differentiated.",
+              "work": "\\(y=2x^{\\frac12}\\)"
+            },
+            {
+              "explain": "Differentiate to get the gradient of the tangent.",
+              "work": "\\(y'=x^{-\\frac12}=\\dfrac{1}{\\sqrt x}\\)"
+            },
+            {
+              "explain": "The normal is perpendicular to the tangent at that point.",
+              "work": "\\(m_T=-\\dfrac{1}{m_N}=\\dfrac13\\)"
+            },
+            {
+              "explain": "Set the derivative equal to this tangent gradient.",
+              "work": "\\(\\dfrac{1}{\\sqrt x}=\\dfrac13\\Rightarrow x=9\\)"
+            },
+            {
+              "explain": "Find the height of the curve at this value.",
+              "work": "\\(y=2\\sqrt9=6\\)"
+            },
+            {
+              "explain": "Substitute the point into the equation of the normal.",
+              "work": "\\(6=-3(9)+b\\)"
+            },
+            {
+              "explain": "Solve for the constant in the line equation.",
+              "work": "\\(b=33\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "15 and 39 come from arithmetic slips with the point. 27 forgets to add the height 6."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "A normal",
+              "note": "A normal is perpendicular to the tangent."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          },
+          "options": [
+            "15",
+            "27",
+            "33",
+            "39"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "girraween2022-adv-q33",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "By considering the equation of the tangent to \\(y=x^2-1\\) at the point \\((a,a^2-1)\\), find the equations of the two tangents to \\(y=x^2-1\\) which pass through \\((3,-8)\\).",
+          "hint": "Write the tangent at \\(x=a\\), then force it through \\((3,-8)\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the curve to get the gradient function.",
+              "work": "\\(y'=2x\\)"
+            },
+            {
+              "explain": "At the chosen point the tangent gradient is this.",
+              "work": "\\(m=2a\\)"
+            },
+            {
+              "explain": "Use the point-gradient form of a straight line.",
+              "work": "\\(y-(a^2-1)=2a(x-a)\\)"
+            },
+            {
+              "explain": "Expand and simplify the equation of the tangent.",
+              "work": "\\(y=2ax-a^2-1\\)"
+            },
+            {
+              "explain": "Substitute the outside point into the tangent equation.",
+              "work": "\\(-8=6a-a^2-1\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic and then factorise it.",
+              "work": "\\(a^2-6a-7=(a-7)(a+1)=0\\)"
+            },
+            {
+              "explain": "Substitute both solutions back into the tangent equation.",
+              "work": "\\(a=7:\\ y=14x-50,\\quad a=-1:\\ y=-2x-2\\)"
+            },
+            {
+              "explain": "Check that both of the lines pass through the point.",
+              "work": "\\(14(3)-50=-8,\\quad-2(3)-2=-8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(y=14x-34\\) does not pass through \\((3,-8)\\). The third uses gradient \\(a\\) instead of \\(2a\\). The last has the gradients with reversed signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "pass through",
+              "note": "The point is on the tangent, not on the curve."
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "33",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=14x-50\\) and \\(y=-2x-2\\)",
+            "\\(y=14x-34\\) and \\(y=-2x-2\\)",
+            "\\(y=7x-29\\) and \\(y=-x-5\\)",
+            "\\(y=-14x+34\\) and \\(y=2x-14\\)"
+          ],
+          "answer": 0
         }
       ]
     },

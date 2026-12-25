@@ -15297,6 +15297,69 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2022-adv-q24",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A town planning committee notes that the rate of growth of the town's population since 1980 has followed the formula: \\(\\dfrac{dp}{dt}=(1500+200t)\\) people per year, where \\(t\\) is the number of years since 1st January 1985. On 1st January 1992 the population was \\(25\\,000\\). Find the formula for the city's population from 1985 onwards.",
+          "hint": "Integrate the rate, then use the 1992 population to find the constant.",
+          "steps": [
+            {
+              "explain": "The population is the integral of its rate of growth.",
+              "work": "\\(p=\\int(1500+200t)\\,dt\\)"
+            },
+            {
+              "explain": "Integrate each term and include a constant.",
+              "work": "\\(p=1500t+100t^2+C\\)"
+            },
+            {
+              "explain": "Count the years from the start of 1985 to 1992.",
+              "work": "\\(t=1992-1985=7\\)"
+            },
+            {
+              "explain": "Substitute this time and the known population.",
+              "work": "\\(25\\,000=1500(7)+100(7)^2+C\\)"
+            },
+            {
+              "explain": "Evaluate both of the terms on the right side.",
+              "work": "\\(25\\,000=10\\,500+4900+C\\)"
+            },
+            {
+              "explain": "Subtract to find the constant of integration.",
+              "work": "\\(C=9600\\)"
+            },
+            {
+              "explain": "Write the formula with the constant in place.",
+              "work": "\\(p=1500t+100t^2+9600\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first uses 25 000 as the starting value. The second does not halve 200. The third is not the integral."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "since 1st January 1985",
+              "note": "So 1992 means a time of seven years."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=1500t+100t^2+25\\,000\\)",
+            "\\(p=1500t+200t^2+4700\\)",
+            "\\(p=200+9600t\\)",
+            "\\(p=1500t+100t^2+9600\\)"
+          ],
+          "answer": 3
         }
       ]
     },

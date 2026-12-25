@@ -39263,6 +39263,132 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2022-adv-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The first term of an arithmetic series is 4. The fifth term is four times the third term. Find the sum of the first 10 terms.",
+          "hint": "Write \\(T_5\\) and \\(T_3\\) using \\(a=4\\) and \\(d\\), then solve for \\(d\\).",
+          "steps": [
+            {
+              "explain": "Write the general term of an arithmetic series.",
+              "work": "\\(T_n=a+(n-1)d\\)"
+            },
+            {
+              "explain": "Use the first term to write the third and fifth terms.",
+              "work": "\\(T_3=4+2d,\\quad T_5=4+4d\\)"
+            },
+            {
+              "explain": "The fifth term is four times as large as the third.",
+              "work": "\\(4+4d=4(4+2d)\\)"
+            },
+            {
+              "explain": "Expand the bracket and collect the difference terms.",
+              "work": "\\(4+4d=16+8d\\Rightarrow -4d=12\\)"
+            },
+            {
+              "explain": "Divide to find the common difference of the series.",
+              "work": "\\(d=-3\\)"
+            },
+            {
+              "explain": "Write the sum formula and substitute ten terms.",
+              "work": "\\(S_{10}=\\dfrac{10}{2}\\left(2(4)+9(-3)\\right)\\)"
+            },
+            {
+              "explain": "Simplify the bracket and multiply to find the sum.",
+              "work": "\\(S_{10}=5\\times(-19)=-95\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "95 loses the negative sign. \\(-23\\) is the tenth term, not the sum. 175 uses \\(d=+3\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "four times the third term",
+              "note": "This gives an equation in the common difference."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          },
+          "options": [
+            "95",
+            "−95",
+            "−23",
+            "175"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "girraween2022-adv-q30",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The sum of the series \\(1+8+15+\\ldots\\) is 396. How many terms does the series contain?",
+          "hint": "Use \\(S_n=\\dfrac n2\\left(2a+(n-1)d\\right)\\) and solve the quadratic.",
+          "steps": [
+            {
+              "explain": "Read the first term and difference from the series.",
+              "work": "\\(a=1,\\quad d=7\\)"
+            },
+            {
+              "explain": "Write the sum formula for an arithmetic series.",
+              "work": "\\(S_n=\\dfrac n2\\left(2a+(n-1)d\\right)\\)"
+            },
+            {
+              "explain": "Substitute the values and the given total sum.",
+              "work": "\\(\\dfrac n2\\left(2+7(n-1)\\right)=396\\)"
+            },
+            {
+              "explain": "Multiply by two and simplify the bracket.",
+              "work": "\\(n(7n-5)=792\\)"
+            },
+            {
+              "explain": "Rearrange into a standard quadratic equation.",
+              "work": "\\(7n^2-5n-792=0\\)"
+            },
+            {
+              "explain": "Solve with the quadratic formula for the number.",
+              "work": "\\(n=\\dfrac{5\\pm149}{14}\\)"
+            },
+            {
+              "explain": "The number of terms must be a positive whole number.",
+              "work": "\\(n=11\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "12 and 10 do not give a total of 396. 57 divides the sum by the difference only."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many terms",
+              "note": "The unknown is the number of terms."
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          },
+          "options": [
+            "12",
+            "10",
+            "11",
+            "57"
+          ],
+          "answer": 2
         }
       ]
     },
