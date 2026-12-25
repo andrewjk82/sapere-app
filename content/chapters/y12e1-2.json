@@ -1921,6 +1921,64 @@
             "number": "2a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-e1-q12c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that \\((1^2+1)1!+(2^2+1)2!+(3^2+1)3!+\\ldots+(n^2+1)n!=n(n+1)!\\) for all positive integers \\(n\\ge1\\).",
+          "hint": "Take out the factor (k + 1)!.",
+          "steps": [
+            {
+              "explain": "Test n = 1.",
+              "work": "\\(\\text{LHS}=(1+1)1!=2,\\quad\\text{RHS}=1\\times2!=2\\)"
+            },
+            {
+              "explain": "Assume true for n = k.",
+              "work": "\\((1^2+1)1!+\\ldots+(k^2+1)k!=k(k+1)!\\)"
+            },
+            {
+              "explain": "State what must be shown for n = k + 1.",
+              "work": "\\(\\text{sum to }k+1=(k+1)(k+2)!\\)"
+            },
+            {
+              "explain": "Replace the first k terms using the assumption.",
+              "work": "\\(k(k+1)!+((k+1)^2+1)(k+1)!\\)"
+            },
+            {
+              "explain": "Take out the common factorial.",
+              "work": "\\((k+1)!\\left(k+k^2+2k+2\\right)\\)"
+            },
+            {
+              "explain": "Factorise the quadratic.",
+              "work": "\\((k+1)!(k+1)(k+2)\\)"
+            },
+            {
+              "explain": "Combine (k + 2) with (k + 1)!.",
+              "work": "\\((k+1)(k+2)!\\)"
+            },
+            {
+              "explain": "So it is true for k + 1, and by induction for all n ≥ 1.",
+              "work": "\\(\\therefore\\ \\text{true for all }n\\ge1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Common factorial."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\) (\\(2=2\\)). Adding \\(((k+1)^2+1)(k+1)!\\) to \\(k(k+1)!\\) gives \\((k+1)!(k^2+3k+2)=(k+1)(k+2)!\\).",
+          "manual": true
         }
       ]
     },

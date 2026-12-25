@@ -1731,6 +1731,120 @@
           },
           "answer": "\\(T_{r+1}=\\dbinom{11}{r}x^{11-r}\\left(-\\dfrac1x\\right)^r=(-1)^r\\dbinom{11}{r}x^{11-2r}\\). Then \\(11-2r=5\\) gives \\(r=3\\), so the coefficient is \\(-\\dbinom{11}{3}=-165\\).",
           "manual": true
+        },
+        {
+          "id": "girraween2021-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the expansion of \\((2x+k)^6\\), the coefficients of \\(x\\) and \\(x^2\\) are equal. What is the value of \\(k\\)?",
+          "hint": "Write both coefficients with the general term.",
+          "steps": [
+            {
+              "explain": "Write the general term of the expansion.",
+              "work": "\\(T_{r+1}=\\dbinom{6}{r}(2x)^r k^{6-r}\\)"
+            },
+            {
+              "explain": "Coefficient of x: take r = 1.",
+              "work": "\\(\\dbinom{6}{1}\\times2\\times k^5=12k^5\\)"
+            },
+            {
+              "explain": "Coefficient of x²: take r = 2.",
+              "work": "\\(\\dbinom{6}{2}\\times2^2\\times k^4=60k^4\\)"
+            },
+            {
+              "explain": "Set them equal.",
+              "work": "\\(12k^5=60k^4\\)"
+            },
+            {
+              "explain": "Divide both sides by 12k⁴, since k is not zero.",
+              "work": "\\(k=5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not make the two coefficients equal."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficients",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "5",
+            "6",
+            "11",
+            "12"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The coefficient of \\(x^{-5}\\) in the expansion of \\(\\left(2x^2-\\dfrac1x\\right)^{20}\\) is",
+          "hint": "Find the term whose power of x is −5.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_{r+1}=\\dbinom{20}{r}(2x^2)^{20-r}\\left(-\\dfrac1x\\right)^r\\)"
+            },
+            {
+              "explain": "Collect the powers of x.",
+              "work": "\\(x^{2(20-r)}x^{-r}=x^{40-3r}\\)"
+            },
+            {
+              "explain": "Set the power equal to −5.",
+              "work": "\\(40-3r=-5\\Rightarrow r=15\\)"
+            },
+            {
+              "explain": "Write the coefficient.",
+              "work": "\\((-1)^{15}\\dbinom{20}{15}2^{5}\\)"
+            },
+            {
+              "explain": "Evaluate the two numbers.",
+              "work": "\\(\\dbinom{20}{15}=15504,\\quad2^5=32\\)"
+            },
+            {
+              "explain": "Multiply and keep the negative sign.",
+              "work": "\\(-496128\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The smaller answers use a smaller power of 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-77520\\)",
+            "\\(-155040\\)",
+            "\\(-248064\\)",
+            "\\(-496128\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -5210,6 +5324,160 @@
             "9"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Six people attend a dinner party.",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "In how many different ways can they be arranged around a round table?",
+              "hint": "Rotations give the same seating.",
+              "steps": [
+                {
+                  "explain": "Around a circle, fix one person to remove rotations.",
+                  "work": "\\((6-1)!\\)"
+                },
+                {
+                  "explain": "Arrange the other five.",
+                  "work": "\\(5!=120\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "720 counts rotations as different. 60 treats reflections as the same."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "round table",
+                  "note": "(n − 1)!."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "120",
+                "720",
+                "60",
+                "24"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-e1-q12bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "In how many different ways can they be arranged if a particular couple must sit together?",
+              "hint": "Treat the couple as one unit.",
+              "steps": [
+                {
+                  "explain": "Glue the couple into one unit, giving five units.",
+                  "work": "\\(5\\ \\text{units}\\)"
+                },
+                {
+                  "explain": "Arrange five units around the circle.",
+                  "work": "\\((5-1)!=24\\)"
+                },
+                {
+                  "explain": "The couple can swap places.",
+                  "work": "\\(24\\times2=48\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "24 forgets the swap, 240 treats the table as a row."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sit together",
+                  "note": "Glue them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "48",
+                "24",
+                "120",
+                "240"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-e1-q12biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the probability that, if the people are seated at random, the couple are sitting apart from each other?",
+              "hint": "Use the complement.",
+              "steps": [
+                {
+                  "explain": "Count seatings with the couple apart by subtracting.",
+                  "work": "\\(120-48=72\\)"
+                },
+                {
+                  "explain": "Divide by the total.",
+                  "work": "\\(\\dfrac{72}{120}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac35\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the probability of sitting together."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "apart",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac35\\)",
+                "\\(\\dfrac25\\)",
+                "\\(\\dfrac15\\)",
+                "\\(\\dfrac45\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },

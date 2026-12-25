@@ -2441,6 +2441,48 @@
             "\\(\\dfrac{\\sqrt5}{5}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q11b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\cot2x+\\cot x=\\dfrac{\\sin3x}{\\sin2x\\sin x}\\)",
+          "hint": "Write both cotangents as cos over sin.",
+          "steps": [
+            {
+              "explain": "Write each cotangent as a ratio.",
+              "work": "\\(\\dfrac{\\cos2x}{\\sin2x}+\\dfrac{\\cos x}{\\sin x}\\)"
+            },
+            {
+              "explain": "Use a common denominator.",
+              "work": "\\(\\dfrac{\\cos2x\\sin x+\\cos x\\sin2x}{\\sin2x\\sin x}\\)"
+            },
+            {
+              "explain": "The numerator matches the compound angle formula sin(A + B).",
+              "work": "\\(\\sin2x\\cos x+\\cos2x\\sin x=\\sin(2x+x)\\)"
+            },
+            {
+              "explain": "Simplify, which gives the right side.",
+              "work": "\\(\\dfrac{\\sin3x}{\\sin2x\\sin x}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Compound angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "answer": "LHS \\(=\\dfrac{\\cos2x\\sin x+\\sin2x\\cos x}{\\sin2x\\sin x}=\\dfrac{\\sin3x}{\\sin2x\\sin x}\\).",
+          "manual": true
         }
       ]
     },
@@ -12529,6 +12571,133 @@
             "school": "Fort Street High School",
             "grade": "12",
             "number": "1b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2021-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(5\\sin x+12\\cos x\\) in the form \\(A\\sin(x+\\alpha)\\) where \\(0\\le\\alpha\\le\\dfrac\\pi2\\) (Give the value of \\(\\alpha\\) in radians, correct to 2 decimal places)",
+              "hint": "Expand A sin(x + α) and match.",
+              "steps": [
+                {
+                  "explain": "Expand the target form.",
+                  "work": "\\(A\\sin x\\cos\\alpha+A\\cos x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match coefficients.",
+                  "work": "\\(A\\cos\\alpha=5,\\quad A\\sin\\alpha=12\\)"
+                },
+                {
+                  "explain": "Square and add.",
+                  "work": "\\(A=\\sqrt{25+144}=13\\)"
+                },
+                {
+                  "explain": "Divide to find tan α.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{12}{5}\\Rightarrow\\alpha\\approx1.18\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the ratio, C adds instead of using Pythagoras."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(13\\sin(x+1.18)\\)",
+                "\\(13\\sin(x+0.39)\\)",
+                "\\(17\\sin(x+1.18)\\)",
+                "\\(13\\sin(x+0.42)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve \\(5\\sin x+12\\cos x=8\\) for \\(0\\le x\\le\\pi\\) (Give the value or values of \\(x\\) in radians correct to 2 decimal places)",
+              "hint": "Watch the range of x + α.",
+              "steps": [
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(13\\sin(x+1.18)=8\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\sin(x+1.18)=\\dfrac{8}{13}\\)"
+                },
+                {
+                  "explain": "The new angle lies in this range.",
+                  "work": "\\(1.18\\le x+1.18\\le4.32\\)"
+                },
+                {
+                  "explain": "The reference angle is 0.66.",
+                  "work": "\\(\\sin^{-1}\\dfrac{8}{13}\\approx0.663\\)"
+                },
+                {
+                  "explain": "0.66 is below the range, so use π − 0.66.",
+                  "work": "\\(x+1.176=2.479\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(x\\approx1.30\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets to subtract α correctly, C includes a value outside the range and D is outside 0 to π."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=1.30\\)",
+                "\\(x=0.66\\)",
+                "\\(x=1.30\\) and \\(2.48\\)",
+                "\\(x=5.77\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "12a",
             "origin": "teacher"
           }
         }

@@ -2018,6 +2018,65 @@
             "\\(x\\le2\\) or \\(x\\ge5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q11a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\dfrac{6}{5x-2}\\le2\\)",
+          "hint": "Multiply by the square of the denominator.",
+          "steps": [
+            {
+              "explain": "The denominator cannot be zero.",
+              "work": "\\(x\\ne\\dfrac25\\)"
+            },
+            {
+              "explain": "Multiply both sides by (5x − 2)², which is positive, so the sign stays.",
+              "work": "\\(6(5x-2)\\le2(5x-2)^2\\)"
+            },
+            {
+              "explain": "Divide by 2 and bring everything to one side.",
+              "work": "\\((5x-2)^2-3(5x-2)\\ge0\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\((5x-2)(5x-5)\\ge0\\)"
+            },
+            {
+              "explain": "The parabola is positive outside its roots 2/5 and 1.",
+              "work": "\\(x\\le\\dfrac25\\ \\text{or}\\ x\\ge1\\)"
+            },
+            {
+              "explain": "Remove the value that makes the denominator zero.",
+              "work": "\\(x<\\dfrac25\\ \\text{or}\\ x\\ge1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the region where the inequality fails. C includes the undefined value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Square the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x<\\dfrac25\\) or \\(x\\ge1\\)",
+            "\\(\\dfrac25<x\\le1\\)",
+            "\\(x\\le\\dfrac25\\) or \\(x\\ge1\\)",
+            "\\(x\\ge1\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14512,6 +14571,61 @@
             "\\(y=\\dfrac{3x^2}{4}\\)",
             "\\(y=\\dfrac2x\\)",
             "\\(y=12x^2\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "girraween2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the parametric equation \\(x=5\\cos\\theta-2\\) and \\(y=5\\sin\\theta+3\\). Which of these is the corresponding cartesian equation?",
+          "hint": "Use cos² θ + sin² θ = 1.",
+          "steps": [
+            {
+              "explain": "Make cos θ and sin θ the subjects.",
+              "work": "\\(\\cos\\theta=\\dfrac{x+2}{5},\\quad\\sin\\theta=\\dfrac{y-3}{5}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\dfrac{(x+2)^2}{25}+\\dfrac{(y-3)^2}{25}=1\\)"
+            },
+            {
+              "explain": "Multiply by 25.",
+              "work": "\\((x+2)^2+(y-3)^2=25\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(x^2+4x+4+y^2-6y+9=25\\)"
+            },
+            {
+              "explain": "Collect the constants.",
+              "work": "\\(x^2+4x+y^2-6y=12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign wrong for the centre (−2, 3)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cartesian equation",
+              "note": "Eliminate θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x^2-4x+y^2-6y=12\\)",
+            "\\(x^2+4x+y^2+6y=12\\)",
+            "\\(x^2-4x+y^2+6y=12\\)",
+            "\\(x^2+4x+y^2-6y=12\\)"
           ],
           "answer": 3
         }

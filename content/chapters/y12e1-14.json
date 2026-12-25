@@ -12367,6 +12367,120 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A bottle of medicine which is initially at a temperature of \\(10^\\circ\\)C is placed into a room which has a constant temperature of \\(25^\\circ\\)C. The medicine warms at a rate proportional to the difference between the temperature of the room and the temperature \\((T)\\) of the medicine. That is, \\(T\\) satisfies the equation \\(\\dfrac{dT}{dt}=-k(T-25)\\)",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q14ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(T=25+Ae^{-kt}\\) is a solution of this equation.",
+              "hint": "Differentiate and compare.",
+              "steps": [
+                {
+                  "explain": "Differentiate the proposed solution.",
+                  "work": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}\\)"
+                },
+                {
+                  "explain": "From the solution, the exponential part is T − 25.",
+                  "work": "\\(Ae^{-kt}=T-25\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{dT}{dt}=-k(T-25)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}=-k(T-25)\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-e1-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If the temperature of the medicine after 10 minutes is \\(16^\\circ\\)C, find its temperature after 40 minutes.",
+              "hint": "Find A first, then the factor for 10 minutes.",
+              "steps": [
+                {
+                  "explain": "At t = 0, T = 10.",
+                  "work": "\\(10=25+A\\Rightarrow A=-15\\)"
+                },
+                {
+                  "explain": "At t = 10, T = 16.",
+                  "work": "\\(16=25-15e^{-10k}\\)"
+                },
+                {
+                  "explain": "Solve for the exponential.",
+                  "work": "\\(e^{-10k}=\\dfrac{9}{15}=\\dfrac35\\)"
+                },
+                {
+                  "explain": "For t = 40, raise it to the fourth power.",
+                  "work": "\\(e^{-40k}=\\left(\\dfrac35\\right)^4\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(T=25-15\\times\\dfrac{81}{625}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(T\\approx23.1^\\circ\\text{C}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values use the wrong power or sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "40 minutes",
+                  "note": "Power of 3/5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(23.1^\\circ\\)C",
+                "\\(21.6^\\circ\\)C",
+                "\\(24.2^\\circ\\)C",
+                "\\(34.0^\\circ\\)C"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     }

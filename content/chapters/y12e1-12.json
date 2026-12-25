@@ -4278,6 +4278,235 @@
             "Domain \\([0,3\\pi]\\), Range \\(\\left[-\\dfrac13,\\dfrac13\\right]\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(y=\\cos^{-1}\\left(\\dfrac x4\\right)\\)",
+          "hint": "Use the chain rule with u = x/4.",
+          "steps": [
+            {
+              "explain": "Recall the derivative of inverse cosine.",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Here u = x/4.",
+              "work": "\\(u'=\\dfrac14\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-\\dfrac{\\dfrac14}{\\sqrt{1-\\dfrac{x^2}{16}}}\\)"
+            },
+            {
+              "explain": "Simplify the root.",
+              "work": "\\(\\sqrt{1-\\dfrac{x^2}{16}}=\\dfrac{\\sqrt{16-x^2}}{4}\\)"
+            },
+            {
+              "explain": "The quarters cancel.",
+              "work": "\\(-\\dfrac{1}{\\sqrt{16-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others leave an extra factor in the numerator."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{16-x^2}}\\)",
+            "\\(-\\dfrac{2}{\\sqrt{16-x^2}}\\)",
+            "\\(-\\dfrac{4}{\\sqrt{16-x^2}}\\)",
+            "\\(-\\dfrac{6}{\\sqrt{16-x^2}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the value of \\(k\\) such that \\(\\displaystyle\\int_0^k\\dfrac{dx}{1+(x-1)^2}=\\dfrac\\pi2\\)",
+          "hint": "The integral is an inverse tangent.",
+          "steps": [
+            {
+              "explain": "Recognise the standard form.",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{1+(x-1)^2}=\\tan^{-1}(x-1)+C\\)"
+            },
+            {
+              "explain": "Apply the limits.",
+              "work": "\\(\\tan^{-1}(k-1)-\\tan^{-1}(-1)=\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Use the value of inverse tan of −1.",
+              "work": "\\(\\tan^{-1}(k-1)+\\dfrac\\pi4=\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Solve for the inverse tan.",
+              "work": "\\(\\tan^{-1}(k-1)=\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Take tan of both sides.",
+              "work": "\\(k-1=1\\Rightarrow k=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values give an area that is not π/2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of \\(k\\)",
+              "note": "Use both limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sqrt3\\)",
+            "\\(\\sqrt3\\)",
+            "2",
+            "1"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "girraween2021-e1-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q14ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Differentiate \\(y=x\\cos^{-1}x-\\sqrt{1-x^2}\\).",
+              "hint": "Use the product rule and the chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate the product x cos⁻¹x.",
+                  "work": "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Differentiate the root with the chain rule.",
+                  "work": "\\(\\dfrac{d}{dx}\\sqrt{1-x^2}=-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Subtract it.",
+                  "work": "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}+\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "The fractions cancel.",
+                  "work": "\\(\\cos^{-1}x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C has the sign of the root part wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos^{-1}x\\)",
+                "\\(\\sin^{-1}x\\)",
+                "\\(\\cos^{-1}x-\\dfrac{2x}{\\sqrt{1-x^2}}\\)",
+                "\\(-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-e1-q14aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence calculate the exact value of \\(\\displaystyle\\int_0^{\\frac12}\\cos^{-1}x\\,dx\\)",
+              "hint": "Part (i) gives the primitive.",
+              "steps": [
+                {
+                  "explain": "Part (i) shows the primitive of cos⁻¹x.",
+                  "work": "\\(\\left[x\\cos^{-1}x-\\sqrt{1-x^2}\\right]_0^{\\frac12}\\)"
+                },
+                {
+                  "explain": "Upper limit.",
+                  "work": "\\(\\dfrac12\\cdot\\dfrac\\pi3-\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Lower limit.",
+                  "work": "\\(0-1=-1\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\dfrac\\pi6-\\dfrac{\\sqrt3}{2}+1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the lower limit sign wrong, C forgets the factor one half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac\\pi6-\\dfrac{\\sqrt3}{2}+1\\)",
+                "\\(\\dfrac\\pi6-\\dfrac{\\sqrt3}{2}-1\\)",
+                "\\(\\dfrac\\pi3-\\dfrac{\\sqrt3}{2}+1\\)",
+                "\\(\\dfrac\\pi6+\\dfrac{\\sqrt3}{2}-1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8219,6 +8448,184 @@
             "\\(f(x)=-\\sin^{-1}\\dfrac{4x}{3}-\\dfrac\\pi2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=\\ln3x\\), to find \\(\\displaystyle\\int\\dfrac{dx}{x\\,(\\ln3x)^2}\\)",
+          "hint": "Differentiate u first.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution. The 3 cancels.",
+              "work": "\\(\\dfrac{du}{dx}=\\dfrac{3}{3x}=\\dfrac1x\\)"
+            },
+            {
+              "explain": "So the dx/x part is du.",
+              "work": "\\(du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\displaystyle\\int u^{-2}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-u^{-1}+C\\)"
+            },
+            {
+              "explain": "Replace u.",
+              "work": "\\(-\\dfrac{1}{\\ln3x}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign, C keeps a 3 that cancels and D is the integral of 1/u."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "du = dx/x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{\\ln3x}+C\\)",
+            "\\(\\dfrac{1}{\\ln3x}+C\\)",
+            "\\(-\\dfrac{3}{\\ln3x}+C\\)",
+            "\\(\\ln(\\ln3x)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(f(x)=\\dfrac{2x}{\\sqrt{1-x^2}}\\)",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "For what values of \\(x\\) is \\(f(x)\\) undefined?",
+              "hint": "The square root needs a positive value under it.",
+              "steps": [
+                {
+                  "explain": "The root is defined for non-negative values, and it cannot be zero because it is in the denominator.",
+                  "work": "\\(1-x^2>0\\)"
+                },
+                {
+                  "explain": "So f is undefined when this fails.",
+                  "work": "\\(1-x^2\\le0\\)"
+                },
+                {
+                  "explain": "Factorise and solve.",
+                  "work": "\\(x\\le-1\\ \\text{or}\\ x\\ge1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C forget part of the set. D is where f is defined."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "undefined",
+                  "note": "Check the root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\le-1\\) or \\(x\\ge1\\)",
+                "\\(x<-1\\) or \\(x>1\\)",
+                "\\(x=\\pm1\\) only",
+                "\\(-1<x<1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2021-e1-q11dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\displaystyle\\int_0^{\\frac12}\\dfrac{2x\\,dx}{\\sqrt{1-x^2}}\\) using the substitution \\(x=\\sin u\\).",
+              "hint": "Change dx and the limits.",
+              "steps": [
+                {
+                  "explain": "Differentiate the substitution.",
+                  "work": "\\(dx=\\cos u\\,du\\)"
+                },
+                {
+                  "explain": "Change the limits.",
+                  "work": "\\(x=0\\Rightarrow u=0,\\quad x=\\dfrac12\\Rightarrow u=\\dfrac\\pi6\\)"
+                },
+                {
+                  "explain": "The root becomes cos u.",
+                  "work": "\\(\\sqrt{1-\\sin^2u}=\\cos u\\)"
+                },
+                {
+                  "explain": "Substitute and cancel.",
+                  "work": "\\(\\displaystyle\\int_0^{\\frac\\pi6}2\\sin u\\,du\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[-2\\cos u\\right]_0^{\\frac\\pi6}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(-\\sqrt3+2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the sign reversed, C forgets the 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Change limits."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2-\\sqrt3\\)",
+                "\\(\\sqrt3-2\\)",
+                "\\(1-\\dfrac{\\sqrt3}{2}\\)",
+                "\\(2+\\sqrt3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12861,6 +13268,57 @@
             "number": "4b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(\\displaystyle\\int\\sin^23x\\,dx\\) is equal to which of the following?",
+          "hint": "Use the double angle identity to remove the square.",
+          "steps": [
+            {
+              "explain": "Rewrite the square using cos 2θ = 1 − 2 sin² θ.",
+              "work": "\\(\\sin^23x=\\dfrac{1-\\cos6x}{2}\\)"
+            },
+            {
+              "explain": "Write the integral.",
+              "work": "\\(\\dfrac12\\displaystyle\\int(1-\\cos6x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate each term. Divide by 6 for the cosine.",
+              "work": "\\(\\dfrac12\\left(x-\\dfrac{\\sin6x}{6}\\right)+C\\)"
+            },
+            {
+              "explain": "Multiply out.",
+              "work": "\\(\\dfrac x2-\\dfrac{\\sin6x}{12}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong denominator."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac x2-\\dfrac{\\sin6x}{3}+C\\)",
+            "\\(\\dfrac x2-\\dfrac{\\sin6x}{6}+C\\)",
+            "\\(\\dfrac x2-\\dfrac{\\sin6x}{9}+C\\)",
+            "\\(\\dfrac x2-\\dfrac{\\sin6x}{12}+C\\)"
+          ],
+          "answer": 3
         }
       ]
     }

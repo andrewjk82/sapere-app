@@ -8140,6 +8140,174 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2021-e1-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A particle is projected from a point \\(O\\) with velocity \\(V\\) m/s at an angle \\(\\theta\\) to the horizontal. At any time \\(t\\) seconds the horizontal and vertical components of displacement are given by \\(x=Vt\\cos\\theta\\) and \\(y=Vt\\sin\\theta-\\dfrac12gt^2\\) where \\(g\\) is the acceleration due to gravity. Show that the cartesian equation of the path is given by \\(y=x\\tan\\theta-\\dfrac{gx^2}{2V^2}(1+\\tan^2\\theta)\\)",
+          "hint": "Eliminate t.",
+          "steps": [
+            {
+              "explain": "Make t the subject of the x equation.",
+              "work": "\\(t=\\dfrac{x}{V\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Substitute into y.",
+              "work": "\\(y=V\\sin\\theta\\cdot\\dfrac{x}{V\\cos\\theta}-\\dfrac12g\\left(\\dfrac{x}{V\\cos\\theta}\\right)^2\\)"
+            },
+            {
+              "explain": "Cancel V and use tan.",
+              "work": "\\(y=x\\tan\\theta-\\dfrac{gx^2}{2V^2\\cos^2\\theta}\\)"
+            },
+            {
+              "explain": "One over cos² is sec².",
+              "work": "\\(y=x\\tan\\theta-\\dfrac{gx^2}{2V^2}\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Use the identity sec² θ = 1 + tan² θ.",
+              "work": "\\(y=x\\tan\\theta-\\dfrac{gx^2}{2V^2}(1+\\tan^2\\theta)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show",
+              "note": "Eliminate t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "\\(t=\\dfrac{x}{V\\cos\\theta}\\); substituting gives \\(y=x\\tan\\theta-\\dfrac{gx^2}{2V^2}\\sec^2\\theta\\) and \\(\\sec^2\\theta=1+\\tan^2\\theta\\).",
+          "manual": true
+        },
+        {
+          "id": "girraween2021-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is projected from \\(O\\) with velocity \\(60\\) m/s at an angle \\(\\alpha\\) to the horizontal. \\(T\\) seconds later, another particle is projected from \\(O\\) with velocity \\(60\\) m/s at an angle \\(\\beta\\) to the horizontal where \\(\\beta<\\alpha\\). The two particles collide 240 metres horizontally from \\(O\\) and at a height of 80 metres above \\(O\\). Taking \\(g=10\\) m/s\\(^2\\) and using results from (a)",
+          "parts": [
+            {
+              "id": "girraween2021-e1-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\tan\\alpha=2\\) and \\(\\tan\\beta=1\\).",
+              "hint": "Both particles pass through (240, 80).",
+              "steps": [
+                {
+                  "explain": "Both paths go through (240, 80), so use the path equation with x = 240, y = 80, V = 60.",
+                  "work": "\\(80=240\\tan\\theta-\\dfrac{10\\times240^2}{2\\times60^2}(1+\\tan^2\\theta)\\)"
+                },
+                {
+                  "explain": "Simplify the coefficient.",
+                  "work": "\\(80=240\\tan\\theta-80(1+\\tan^2\\theta)\\)"
+                },
+                {
+                  "explain": "Divide by 80.",
+                  "work": "\\(1=3\\tan\\theta-1-\\tan^2\\theta\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\tan^2\\theta-3\\tan\\theta+2=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\tan\\theta-1)(\\tan\\theta-2)=0\\)"
+                },
+                {
+                  "explain": "Since β is smaller than α, take the smaller value for β.",
+                  "work": "\\(\\tan\\beta=1,\\quad\\tan\\alpha=2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Substitute the point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "Substituting gives \\(\\tan^2\\theta-3\\tan\\theta+2=0\\), so \\(\\tan\\theta=1\\) or \\(2\\); \\(\\beta<\\alpha\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-e1-q13cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the value of \\(T\\) in simplest exact form.",
+              "hint": "Find each flight time to x = 240.",
+              "steps": [
+                {
+                  "explain": "The horizontal motion gives the time to reach x = 240.",
+                  "work": "\\(t=\\dfrac{240}{60\\cos\\theta}=4\\sec\\theta\\)"
+                },
+                {
+                  "explain": "Find sec α from tan α = 2.",
+                  "work": "\\(\\sec\\alpha=\\sqrt{1+4}=\\sqrt5\\)"
+                },
+                {
+                  "explain": "Find sec β from tan β = 1.",
+                  "work": "\\(\\sec\\beta=\\sqrt2\\)"
+                },
+                {
+                  "explain": "The first particle flies longer by T seconds.",
+                  "work": "\\(T=4\\sec\\alpha-4\\sec\\beta\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(T=4(\\sqrt5-\\sqrt2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses the wrong sec values, C drops the factor 4, D adds the times."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact",
+                  "note": "Use sec."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4(\\sqrt5-\\sqrt2)\\)",
+                "\\(4(\\sqrt2-1)\\)",
+                "\\(\\sqrt5-\\sqrt2\\)",
+                "\\(4(\\sqrt5+\\sqrt2)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     }

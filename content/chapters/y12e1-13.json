@@ -7459,6 +7459,130 @@
             "\\(4\\pi\\) units\\(^3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The region in the first quadrant bounded by the curve \\(y=\\tan^{-1}(x-1)\\) and the \\(y\\)-axis between the lines \\(y=0\\) and \\(y=\\dfrac\\pi4\\) is rotated through one complete revolution about the \\(y\\)-axis.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"70.8\" x2=\"400.0\" y2=\"70.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"30.0\" y1=\"259.2\" x2=\"400.0\" y2=\"259.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"30.0\" y1=\"165.0\" x2=\"407.8\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"415.0,165.0 406.0,168.6 406.0,161.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"310.0\" x2=\"200.0\" y2=\"27.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,20.0 203.6,29.0 196.4,29.0\" fill=\"#1e293b\"/><polyline points=\"62.5,242.5 65.2,242.3 68.0,242.1 70.8,241.8 73.5,241.6 76.2,241.3 79.0,241.1 81.8,240.8 84.5,240.5 87.3,240.2 90.0,239.9 92.8,239.6 95.5,239.3 98.2,239.0 101.0,238.7 103.8,238.3 106.5,238.0 109.2,237.6 112.0,237.2 114.8,236.8 117.5,236.4 120.2,236.0 123.0,235.6 125.8,235.1 128.5,234.6 131.2,234.2 134.0,233.7 136.8,233.1 139.5,232.6 142.2,232.0 145.0,231.4 147.8,230.8 150.5,230.2 153.2,229.5 156.0,228.8 158.8,228.1 161.5,227.3 164.2,226.6 167.0,225.7 169.8,224.9 172.5,224.0 175.2,223.0 178.0,222.0 180.8,221.0 183.5,219.9 186.2,218.8 189.0,217.6 191.8,216.3 194.5,215.0 197.2,213.6 200.0,212.1 202.8,210.6 205.5,209.0 208.2,207.3 211.0,205.5 213.8,203.6 216.5,201.6 219.2,199.6 222.0,197.4 224.8,195.2 227.5,192.8 230.2,190.4 233.0,187.8 235.8,185.2 238.5,182.5 241.2,179.7 244.0,176.8 246.8,173.9 249.5,171.0 252.2,168.0 255.0,165.0 257.8,162.0 260.5,159.0 263.2,156.1 266.0,153.2 268.8,150.3 271.5,147.5 274.2,144.8 277.0,142.2 279.8,139.6 282.5,137.2 285.2,134.8 288.0,132.6 290.8,130.4 293.5,128.4 296.2,126.4 299.0,124.5 301.8,122.7 304.5,121.0 307.2,119.4 310.0,117.9 312.8,116.4 315.5,115.0 318.2,113.7 321.0,112.4 323.8,111.2 326.5,110.1 329.2,109.0 332.0,108.0 334.8,107.0 337.5,106.0 340.2,105.1 343.0,104.3 345.8,103.4 348.5,102.7 351.2,101.9 354.0,101.2 356.8,100.5 359.5,99.8 362.2,99.2 365.0,98.6 367.8,98.0 370.5,97.4 373.2,96.9 376.0,96.3 378.8,95.8 381.5,95.4 384.2,94.9 387.0,94.4 389.8,94.0 392.5,93.6 395.2,93.2 398.0,92.8 400.8,92.4 403.5,92.0 406.2,91.7 409.0,91.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"359.5\" y=\"60.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = π/2</text><text x=\"354.0\" y=\"279.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −π/2</text><text x=\"365.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = tan⁻¹(x − 1)</text><text x=\"188.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"263.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"220.0\" y=\"220.1\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−π/4</text><text x=\"184.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"410.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "girraween2021-e1-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the volume \\(V\\) of the solid of revolution is given by \\(V=\\pi\\displaystyle\\int_0^{\\frac\\pi4}(1+\\tan y)^2\\,dy\\).",
+              "hint": "Make x the subject.",
+              "steps": [
+                {
+                  "explain": "Rotating about the y-axis, the radius of each slice is x.",
+                  "work": "\\(V=\\pi\\displaystyle\\int_0^{\\frac\\pi4}x^2\\,dy\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M200.0 165.0 L255.0 165.0 L256.1 163.8 L257.2 162.6 L258.2 161.5 L259.3 160.3 L260.4 159.1 L261.5 157.9 L262.6 156.8 L263.7 155.6 L264.8 154.4 L265.9 153.2 L267.1 152.0 L268.2 150.9 L269.4 149.7 L270.5 148.5 L271.7 147.3 L272.9 146.2 L274.1 145.0 L275.3 143.8 L276.5 142.6 L277.8 141.4 L279.1 140.3 L280.4 139.1 L281.7 137.9 L283.0 136.7 L284.4 135.5 L285.8 134.4 L287.2 133.2 L288.7 132.0 L290.2 130.8 L291.7 129.7 L293.3 128.5 L295.0 127.3 L296.6 126.1 L298.4 124.9 L300.1 123.8 L302.0 122.6 L303.9 121.4 L305.8 120.2 L307.9 119.1 L310.0 117.9 L200.0 117.9Z\" fill=\"#fca5a5\" fill-opacity=\"0.7\"/><line x1=\"200.0\" y1=\"117.9\" x2=\"310.0\" y2=\"117.9\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"200.0\" y1=\"138.0\" x2=\"281.6\" y2=\"138.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"241.2\" y=\"130.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">radius x</text><text x=\"184.0\" y=\"121.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">π/4</text><line x1=\"30.0\" y1=\"70.8\" x2=\"400.0\" y2=\"70.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"30.0\" y1=\"259.2\" x2=\"400.0\" y2=\"259.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"30.0\" y1=\"165.0\" x2=\"407.8\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"415.0,165.0 406.0,168.6 406.0,161.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"310.0\" x2=\"200.0\" y2=\"27.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,20.0 203.6,29.0 196.4,29.0\" fill=\"#1e293b\"/><polyline points=\"62.5,242.5 65.2,242.3 68.0,242.1 70.8,241.8 73.5,241.6 76.2,241.3 79.0,241.1 81.8,240.8 84.5,240.5 87.3,240.2 90.0,239.9 92.8,239.6 95.5,239.3 98.2,239.0 101.0,238.7 103.8,238.3 106.5,238.0 109.2,237.6 112.0,237.2 114.8,236.8 117.5,236.4 120.2,236.0 123.0,235.6 125.8,235.1 128.5,234.6 131.2,234.2 134.0,233.7 136.8,233.1 139.5,232.6 142.2,232.0 145.0,231.4 147.8,230.8 150.5,230.2 153.2,229.5 156.0,228.8 158.8,228.1 161.5,227.3 164.2,226.6 167.0,225.7 169.8,224.9 172.5,224.0 175.2,223.0 178.0,222.0 180.8,221.0 183.5,219.9 186.2,218.8 189.0,217.6 191.8,216.3 194.5,215.0 197.2,213.6 200.0,212.1 202.8,210.6 205.5,209.0 208.2,207.3 211.0,205.5 213.8,203.6 216.5,201.6 219.2,199.6 222.0,197.4 224.8,195.2 227.5,192.8 230.2,190.4 233.0,187.8 235.8,185.2 238.5,182.5 241.2,179.7 244.0,176.8 246.8,173.9 249.5,171.0 252.2,168.0 255.0,165.0 257.8,162.0 260.5,159.0 263.2,156.1 266.0,153.2 268.8,150.3 271.5,147.5 274.2,144.8 277.0,142.2 279.8,139.6 282.5,137.2 285.2,134.8 288.0,132.6 290.8,130.4 293.5,128.4 296.2,126.4 299.0,124.5 301.8,122.7 304.5,121.0 307.2,119.4 310.0,117.9 312.8,116.4 315.5,115.0 318.2,113.7 321.0,112.4 323.8,111.2 326.5,110.1 329.2,109.0 332.0,108.0 334.8,107.0 337.5,106.0 340.2,105.1 343.0,104.3 345.8,103.4 348.5,102.7 351.2,101.9 354.0,101.2 356.8,100.5 359.5,99.8 362.2,99.2 365.0,98.6 367.8,98.0 370.5,97.4 373.2,96.9 376.0,96.3 378.8,95.8 381.5,95.4 384.2,94.9 387.0,94.4 389.8,94.0 392.5,93.6 395.2,93.2 398.0,92.8 400.8,92.4 403.5,92.0 406.2,91.7 409.0,91.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"359.5\" y=\"60.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = π/2</text><text x=\"354.0\" y=\"279.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −π/2</text><text x=\"365.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = tan⁻¹(x − 1)</text><text x=\"188.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"263.0\" y=\"181.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"220.0\" y=\"220.1\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−π/4</text><text x=\"184.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"410.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Make x the subject of y = tan⁻¹(x − 1).",
+                  "work": "\\(\\tan y=x-1\\Rightarrow x=1+\\tan y\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(V=\\pi\\displaystyle\\int_0^{\\frac\\pi4}(1+\\tan y)^2\\,dy\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "x in terms of y."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=1+\\tan y\\) and \\(V=\\pi\\int x^2\\,dy\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2021-e1-q13aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence find the value of \\(V\\) in simplest exact form.",
+              "hint": "Expand and use 1 + tan² y = sec² y.",
+              "steps": [
+                {
+                  "explain": "Expand the square.",
+                  "work": "\\(1+2\\tan y+\\tan^2y\\)"
+                },
+                {
+                  "explain": "Group 1 + tan² y as sec² y.",
+                  "work": "\\(\\sec^2y+2\\tan y\\)"
+                },
+                {
+                  "explain": "Integrate each part.",
+                  "work": "\\(\\displaystyle\\int\\left(\\sec^2y+2\\tan y\\right)dy=\\tan y-2\\ln(\\cos y)\\)"
+                },
+                {
+                  "explain": "Evaluate at π/4.",
+                  "work": "\\(1-2\\ln\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "The lower limit gives zero.",
+                  "work": "\\(\\tan0-2\\ln(\\cos0)=0\\)"
+                },
+                {
+                  "explain": "Simplify the log.",
+                  "work": "\\(-2\\ln2^{-\\frac12}=\\ln2\\)"
+                },
+                {
+                  "explain": "Multiply by π.",
+                  "work": "\\(V=\\pi(1+\\ln2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the sign wrong, C forgets the half power and D drops π."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Expand first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Girraween High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\pi(1+\\ln2)\\)",
+                "\\(\\pi(1-\\ln2)\\)",
+                "\\(\\pi(1+2\\ln2)\\)",
+                "\\(1+\\ln2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Girraween High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     }
