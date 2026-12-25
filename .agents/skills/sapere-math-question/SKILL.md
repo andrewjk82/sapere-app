@@ -117,7 +117,10 @@ calculations, LaTeX rendering, hints, and layout. When the user specifies a
 standing preference that differs from another checklist, the user's explicit
 preference takes precedence.
 
-### Structure: 3~5 Steps
+### Structure: full detail, minimum 5 steps
+
+Follow CLAUDE.md "Step-by-step solutions are always written in full detail": one idea / one algebra line per step, never skip,
+minimum 5 steps (excluding "Why not the others"). `npm run content:validate` fails short new solutions.
 
 Each step is an object (canonical field names — see `content/schema.js` / CLAUDE.md's field
 mapping table; legacy `explanation`/`workingOut`/`graphData` are display-only names produced by
@@ -126,7 +129,7 @@ mapping table; legacy `explanation`/`workingOut`/`graphData` are display-only na
 {
   "explain": "Explain what is happening in this step and why (English only)",
   "work": "LaTeX mathematical working",
-  "figure": null  // or { "svg": "<svg>...</svg>" } (only in the final step)
+  "figure": null  // or { "svg": "<svg>...</svg>" } — on EVERY step that uses a side, angle, region or point
 }
 ```
 
@@ -229,8 +232,8 @@ See `references/jsxgraph_patterns.md` for code patterns.
 
 | Scenario | Root `figure` (canonical field) | Solution Step `figure` |
 |----------|------------------|--------------------------|
-| 문제에 참고용 그래프 필요 (sketch 문제) | ✅ 원본 그래프 | ✅ 마지막 Step에 비교 그래프 |
-| 문제에 그래프 불필요 (계산 문제) | `null` | ✅ 필요시 마지막 Step |
+| 문제에 참고용 그래프 필요 (sketch 문제) | ✅ 원본 그래프 | ✅ 그래프를 쓰는 모든 Step에 하이라이트 그림 |
+| 문제에 그래프 불필요 (계산 문제) | `null` | ✅ 그림이 도움 되는 모든 Step |
 | 객관식 변환 후 | `null` (제거) | ✅ 필요시 |
 
 ### JSXGraph Script String — Escape 규칙 (매우 중요!)
@@ -383,8 +386,8 @@ When the user says "문제들 객관식으로 바꿔":
   - [ ] 3b. 정답 위치 골고루 분배 (A/B/C/D)
   - [ ] 3c. `type: 'mc'`, `options`, `answer:number` (0-based 인덱스) 설정
   - [ ] 3d. `manual` 필요 없으면 생략 (수동 채점 필요할 때만 true)
-- [ ] 4. `steps: [{explain, work, figure?}]` 3~5단계 작성 (교육적 설명 + 흔한 실수 경고)
-- [ ] 5. 그래프 문제의 경우 마지막 step의 `figure`에 비교 그래프 삽입
+- [ ] 4. `steps: [{explain, work, figure?}]` 최소 5단계, 단계 생략 금지 (교육적 설명 + 흔한 실수 경고)
+- [ ] 5. 그래프/도형 문제는 그 그림을 쓰는 모든 step에 하이라이트 `figure` 삽입
 - [ ] 6. `npm run content:validate` — 스키마 + KaTeX + MC 정답키 검사 (신규 결함만 fail)
 - [ ] 7. `git commit && git push` — Vercel이 validate → publish → build 자동 실행, ~2분 내 반영
 

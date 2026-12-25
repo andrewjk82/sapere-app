@@ -292,13 +292,22 @@ applies to that specific workflow.
 
 Standing rule for EVERY question you add or edit, never needs to be repeated. `steps` must let a student follow alone:
 
-- Never skip a step. One idea / one line of algebra per step (usually 5 or more steps; fewer only for a truly one-line question).
+- Never skip a step. One idea / one line of algebra per step. **Minimum 5 steps** (not counting "Why not the others"); a truly one-line question goes in `tools/content/steps-exceptions.json` with a reason.
 - Each `explain` says WHAT is done and WHY (which rule or formula, why it applies, where each number comes from), in plain English. Not a bare heading like "Differentiate." or "Solve.".
 - `work` shows that line of calculation, including the substitution before the result. Name a formula in general form before substituting.
 - End with a check or the final statement; keep the "Why not the others" step on MC.
 - Diagrams/graphs: put a highlighted step figure wherever a side, angle, region or point is used.
+- `npm run content:validate` runs `tools/content/stepsCheck.mjs`: new questions with under 5 steps, a bare `explain` (under 6 words) or, when the question has a figure, no step figure **fail**. Never pad steps to pass, never add ids to `content/steps-baseline.json`.
+- Big batches do not lower the bar: one paper at a time, check passes, then push. If all of it cannot be done at this level, do fewer papers and say so; never ship short versions and call it a limitation.
+- "Response style" below is for chat replies only. It never applies to `steps`, `hint` or any question content.
+
+Too short (never): `explain` "Factorise and solve." / `work` `x=2,\ 3`
+
+Right (one step each): general formula or method with why → factorise, saying which two numbers and why → set each factor to zero → solve each → check by substitution / state the answer.
 
 ## Response style
+
+**Chat replies only** — never for question content (stems, hints, steps).
 
 Reply in the most concise form possible. Skip pleasantries, preambles, and recaps of the user's question. No phrases like "I'd be happy to", "Great question", or "Let me explain".
 

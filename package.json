@@ -41,7 +41,7 @@
     "test:lesson-topics": "node scripts/testLessonTopics.mjs",
     "test:sprint": "node scripts/testSprintQuestions.mjs && node scripts/testSprintSettlement.mjs",
     "test:chapter-seeder-sub-ismanual": "node --import ./scripts/extResolve.mjs scripts/testChapterSeederSubIsManual.mjs",
-    "content:validate": "node --no-warnings --import ./scripts/extResolve.mjs tools/content/validate.mjs && node tools/content/paperMarks.mjs --warn",
+    "content:validate": "node --no-warnings --import ./scripts/extResolve.mjs tools/content/validate.mjs && node tools/content/paperMarks.mjs --warn && node tools/content/stepsCheck.mjs",
     "content:validate:report": "node --no-warnings --import ./scripts/extResolve.mjs tools/content/validate.mjs --report",
     "content:publish": "node tools/content/publish.mjs",
     "content:paper-marks": "node tools/content/paperMarks.mjs",
