@@ -7,6 +7,8 @@ const newest = (docs, field, from) => docs.reduce((max, d) => Math.max(max, d[fi
 
 /**
  * io: { readAll, readSaved, readChanged(field, sinceMs), count } → documents ({ id, ...data }) or a number.
+ * Optional io.baseline() → { changed, submitted }: the newest times among ALL lessons. Needed for a list that holds only
+ * some of them (one student): its own newest time can be weeks old, and every later change would be read each time.
  * Resolves to { docs, state }; state is null when nothing should be saved (offline: the saved copy was used).
  */
 export async function syncChanged({ state, today, io }) {
@@ -26,8 +28,9 @@ export async function syncChanged({ state, today, io }) {
     } catch { /* read everything, or fall back to the saved copy, below */ }
   }
   try {
+    const from = (await io.baseline?.()) || { changed: 0, submitted: 0 };   // before the read, so nothing falls in between
     const docs = await io.readAll();
-    return { docs, state: { day: today, changed: newest(docs, 'changedAt', 0), submitted: newest(docs, 'homeworkSubmittedAt', 0) } };
+    return { docs, state: { day: today, changed: newest(docs, 'changedAt', from.changed), submitted: newest(docs, 'homeworkSubmittedAt', from.submitted) } };
   } catch (err) {
     const docs = await io.readSaved().catch(() => []);
     if (!docs.length) throw err;

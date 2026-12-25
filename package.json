@@ -32,6 +32,7 @@
     "test:picture-retention": "node scripts/testPictureRetention.mjs",
     "test:extra-homework": "node --import ./scripts/extResolve.mjs scripts/testExtraHomework.mjs",
     "test:lesson-sync": "node scripts/testLessonSync.mjs",
+    "test:saved-lists": "node scripts/testSavedLists.mjs",
     "test:topic-history": "node scripts/testTopicHistory.mjs",
     "test:lesson-brief": "node scripts/testLessonBrief.mjs",
     "test:lesson-records": "node scripts/testLessonRecords.mjs",
