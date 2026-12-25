@@ -5261,6 +5261,104 @@
             "\\(n\\) is not divisible by 4 and \\(n\\) is divisible by 8."
           ],
           "answer": 2
+        },
+        {
+          "id": "sgs2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the statement: If you like to play board games then you are cool. Which of the statements listed below is a correct version of the contrapositive?",
+          "hint": "Swap the two parts and negate both.",
+          "steps": [
+            {
+              "explain": "The contrapositive of an implication is",
+              "work": "\\(P\\Rightarrow Q\\ \\ \\text{becomes}\\ \\ \\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negate the conclusion and put it first.",
+              "work": "\\(\\text{you are not cool}\\)"
+            },
+            {
+              "explain": "Negate the condition and put it second.",
+              "work": "\\(\\text{you do not like board games}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the converse, and A and C negate only one part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "If you like to play board games then you are not cool.",
+            "If you are cool then you like to play board games.",
+            "If you do not like to play board games then you are cool.",
+            "If you are not cool then you do not like to play board games."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sgs2021-ext2-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "James makes the false claim that \\(n^2-n+1\\) is a prime number, for all positive integers \\(n\\). Which of the following could NOT be used as a counter-example to disprove his conjecture?",
+          "hint": "A counterexample must give a number that is not prime.",
+          "steps": [
+            {
+              "explain": "First value.",
+              "work": "\\(1-1+1=1\\ \\text{(not prime)}\\)"
+            },
+            {
+              "explain": "Second value.",
+              "work": "\\(9-3+1=7\\ \\text{(prime)}\\)"
+            },
+            {
+              "explain": "Third value.",
+              "work": "\\(25-5+1=21=3\\times7\\)"
+            },
+            {
+              "explain": "Fourth value.",
+              "work": "\\(64-8+1=57=3\\times19\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Only the value giving a prime cannot disprove the claim."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT",
+              "note": "Find the prime."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(n=1\\)",
+            "\\(n=3\\)",
+            "\\(n=5\\)",
+            "\\(n=8\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -8232,6 +8330,48 @@
             "origin": "teacher"
           },
           "answer": "\\(n^3-n=(n-1)n(n+1)\\) has a factor of 3; \\(n-1\\) and \\(n+1\\) are both even so it has a factor of 4.",
+          "manual": true
+        },
+        {
+          "id": "sgs2021-ext2-q11e",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "By expressing an odd integer as \\(2n-1\\) where \\(n\\) is a positive integer, prove that if we subtract one from the square of an odd number the result is a multiple of eight.",
+          "hint": "Factorise and look at consecutive integers.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\((2n-1)^2-1=4n^2-4n\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(4n(n-1)\\)"
+            },
+            {
+              "explain": "One of two consecutive integers is even.",
+              "work": "\\(n(n-1)=2m\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(4n(n-1)=8m\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "multiple of eight",
+              "note": "Consecutive integers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "\\((2n-1)^2-1=4n(n-1)\\) and \\(n(n-1)\\) is even, so the result is a multiple of \\(8\\).",
           "manual": true
         }
       ]
@@ -12710,6 +12850,150 @@
             "school": "Sydney Girls High School",
             "grade": "12",
             "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs2021-ext2-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by contradiction that if \\(p\\) and \\(q\\) are positive integers, then \\(\\dfrac{p}{q}+\\dfrac{q}{p}\\ge2\\).",
+          "hint": "Assume the opposite and clear the fractions.",
+          "steps": [
+            {
+              "explain": "Assume the opposite.",
+              "work": "\\(\\dfrac{p}{q}+\\dfrac{q}{p}<2\\)"
+            },
+            {
+              "explain": "Multiply by the positive product.",
+              "work": "\\(p^2+q^2<2pq\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\((p-q)^2<0\\)"
+            },
+            {
+              "explain": "A square cannot be negative, so the assumption is false.",
+              "work": "\\(\\dfrac{p}{q}+\\dfrac{q}{p}\\ge2\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Perfect square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "Assume \\(\\dfrac{p}{q}+\\dfrac{q}{p}<2\\). Multiplying by \\(pq>0\\) gives \\((p-q)^2<0\\), which is impossible.",
+          "manual": true
+        },
+        {
+          "id": "sgs2021-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "It is proposed, for all integers \\(x\\), that: if \\(x^2-6x+5\\) is even, then \\(x\\) is odd.",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write down a contrapositive statement.",
+              "hint": "Swap and negate.",
+              "steps": [
+                {
+                  "explain": "Negate the conclusion.",
+                  "work": "\\(x\\ \\text{is even}\\)"
+                },
+                {
+                  "explain": "Negate the condition.",
+                  "work": "\\(x^2-6x+5\\ \\text{is odd}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are the converse or inverse."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contrapositive",
+                  "note": "Swap and negate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "If \\(x\\) is even then \\(x^2-6x+5\\) is odd.",
+                "If \\(x\\) is odd then \\(x^2-6x+5\\) is even.",
+                "If \\(x^2-6x+5\\) is odd then \\(x\\) is even.",
+                "If \\(x\\) is even then \\(x^2-6x+5\\) is even."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q13bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Use contraposition to prove the original conjecture.",
+              "hint": "Substitute an even number.",
+              "steps": [
+                {
+                  "explain": "Let the number be even.",
+                  "work": "\\(x=2n\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(4n^2-12n+5\\)"
+                },
+                {
+                  "explain": "Write as one more than an even number.",
+                  "work": "\\(2(2n^2-6n+2)+1\\)"
+                },
+                {
+                  "explain": "The contrapositive is true, so the original is true.",
+                  "work": "\\(\\text{proved}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "contraposition",
+                  "note": "Even case."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(x=2n\\): \\(x^2-6x+5=4n^2-12n+5=2(2n^2-6n+2)+1\\), which is odd.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13b",
             "origin": "teacher"
           }
         }
@@ -25734,6 +26018,56 @@
             "origin": "teacher"
           },
           "answer": "\\(T_1=3-2=1\\). If \\(T_k=3^k-2\\) then \\(T_{k+1}=3(3^k-2)+4=3^{k+1}-2\\).",
+          "manual": true
+        },
+        {
+          "id": "sgs2021-ext2-q15a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Bernouilli's inequality famously states that, if \\(x\\ge-1\\) then \\((1+x)^n\\ge1+nx\\), for all positive integers \\(n\\). Prove this inequality using mathematical induction.",
+          "hint": "Multiply the assumption by a non-negative factor.",
+          "steps": [
+            {
+              "explain": "First case.",
+              "work": "\\((1+x)^1=1+x\\)"
+            },
+            {
+              "explain": "Assume for k.",
+              "work": "\\((1+x)^k\\ge1+kx\\)"
+            },
+            {
+              "explain": "Multiply by one plus x, which is not negative.",
+              "work": "\\((1+x)^{k+1}\\ge(1+kx)(1+x)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(1+(k+1)x+kx^2\\)"
+            },
+            {
+              "explain": "The last term is not negative.",
+              "work": "\\(\\ge1+(k+1)x\\)"
+            },
+            {
+              "explain": "By induction it holds for all positive integers.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "1 + x ≥ 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "answer": "Equality at \\(n=1\\). Multiply the case \\(k\\) by \\(1+x\\ge0\\): \\((1+x)^{k+1}\\ge1+(k+1)x+kx^2\\ge1+(k+1)x\\).",
           "manual": true
         }
       ]

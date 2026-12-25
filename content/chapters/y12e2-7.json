@@ -5930,6 +5930,168 @@
             "\\(x=e^{-\\frac12v^2+C}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sgs2021-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle which was initially at rest, subsequently moves in a straight line along the \\(x\\)-axis. Its acceleration is given by \\(\\ddot x=(2v+1)\\) m s\\(^{-2}\\), where \\(v\\) m s\\(^{-1}\\) is the velocity of the particle after \\(t\\) seconds. By expressing \\(\\ddot x\\) as \\(\\dfrac{dv}{dt}\\), find an expression for \\(v(t)\\).",
+          "hint": "Separate the variables.",
+          "steps": [
+            {
+              "explain": "Write the equation.",
+              "work": "\\(\\dfrac{dv}{dt}=2v+1\\)"
+            },
+            {
+              "explain": "Turn it over and integrate.",
+              "work": "\\(t=\\dfrac12\\ln(2v+1)+C\\)"
+            },
+            {
+              "explain": "At rest at the start.",
+              "work": "\\(C=0\\)"
+            },
+            {
+              "explain": "Solve for v.",
+              "work": "\\(v=\\dfrac12(e^{2t}-1)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others fail the start or the differential equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initially at rest",
+              "note": "v(0) = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(v=\\dfrac12\\left(e^{2t}-1\\right)\\)",
+            "\\(v=e^{2t}-1\\)",
+            "\\(v=\\dfrac12\\left(e^{t}-1\\right)\\)",
+            "\\(v=\\dfrac12\\left(e^{2t}+1\\right)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider partial fractions and a differential equation.",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q13ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine constants \\(A\\) and \\(B\\) such that \\(\\dfrac{5}{(x-1)(3x+2)}=\\dfrac{A}{x-1}+\\dfrac{B}{3x+2}\\).",
+              "hint": "Use the cover-up method.",
+              "steps": [
+                {
+                  "explain": "Cover one factor at a time.",
+                  "work": "\\(A=\\dfrac{5}{5}=1\\)"
+                },
+                {
+                  "explain": "Second.",
+                  "work": "\\(B=\\dfrac{5}{-\\frac23-1}=-3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "constants",
+                  "note": "Cover-up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=1,\\ B=-3\\)",
+                "\\(A=1,\\ B=3\\)",
+                "\\(A=-1,\\ B=3\\)",
+                "\\(A=5,\\ B=-3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q13cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence find the particular solution of the differential equation \\(v\\dfrac{dv}{dx}=\\dfrac{5v^2}{(x-1)(3x+2)}\\) for \\(x>1\\), for which \\(v(2)=8\\). Give your answer in the form \\(v=f(x)\\).",
+              "hint": "Cancel one v and separate.",
+              "steps": [
+                {
+                  "explain": "Cancel v.",
+                  "work": "\\(\\dfrac{dv}{v}=\\left(\\dfrac{1}{x-1}-\\dfrac{3}{3x+2}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\ln v=\\ln(x-1)-\\ln(3x+2)+C\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(v=\\dfrac{K(x-1)}{3x+2}\\)"
+                },
+                {
+                  "explain": "Use the given value.",
+                  "work": "\\(8=\\dfrac{K}{8}\\Rightarrow K=64\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others fail the condition or the integration."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "particular solution",
+                  "note": "Separate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(v=\\dfrac{64(x-1)}{3x+2}\\)",
+                "\\(v=\\dfrac{8(3x+2)}{x-1}\\)",
+                "\\(v=\\dfrac{64(x-1)}{(3x+2)^3}\\)",
+                "\\(v=\\dfrac{8(x-1)}{3x+2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10321,6 +10483,210 @@
             "\\(x=3\\sin\\left(3t+\\dfrac{\\pi}{2}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The displacement of a particle performing simple harmonic motion is given by \\(x=4\\cos\\left(\\pi t-\\dfrac\\pi4\\right)+2\\), where \\(x\\) is measured in metres and time \\(t\\) in seconds. What is the acceleration of the particle as it passes through the origin?",
+          "hint": "Write acceleration in terms of displacement.",
+          "steps": [
+            {
+              "explain": "Read the frequency and the centre.",
+              "work": "\\(n=\\pi,\\quad c=2\\)"
+            },
+            {
+              "explain": "Use the defining equation.",
+              "work": "\\(\\ddot x=-\\pi^2(x-2)\\)"
+            },
+            {
+              "explain": "At the origin the displacement is zero.",
+              "work": "\\(\\ddot x=-\\pi^2(0-2)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(2\\pi^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the amplitude or a wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "through the origin",
+              "note": "Set x = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\pi^2\\)",
+            "\\(-4\\pi^2\\)",
+            "\\(2\\pi^2\\)",
+            "\\(-2\\pi^2\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sgs2021-ext2-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An object moves so that its displacement \\(x\\) metres at time \\(t\\) seconds is given by: \\(x=\\cos3t+2\\sin3t\\).",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the motion is simple harmonic by showing that it satisfies the differential equation \\(\\ddot x=-n^2x\\), for some \\(n>0\\).",
+              "hint": "Differentiate twice.",
+              "steps": [
+                {
+                  "explain": "First derivative.",
+                  "work": "\\(\\dot x=-3\\sin3t+6\\cos3t\\)"
+                },
+                {
+                  "explain": "Second derivative.",
+                  "work": "\\(\\ddot x=-9\\cos3t-18\\sin3t\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(\\ddot x=-9x,\\ n=3\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simple harmonic",
+                  "note": "Twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\ddot x=-9\\cos3t-18\\sin3t=-9x\\), so \\(n=3\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q13aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(x\\) in the form \\(R\\sin(3t+\\alpha)\\), where \\(R>0\\) and \\(0\\le\\alpha<\\dfrac\\pi2\\).",
+              "hint": "Expand the sine and match coefficients.",
+              "steps": [
+                {
+                  "explain": "Match.",
+                  "work": "\\(R\\cos\\alpha=2,\\quad R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Square and add.",
+                  "work": "\\(R=\\sqrt5\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\tan\\alpha=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others swap the ratio or slip on R."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Match coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt5\\sin\\left(3t+\\tan^{-1}\\dfrac12\\right)\\)",
+                "\\(\\sqrt5\\sin\\left(3t+\\tan^{-1}2\\right)\\)",
+                "\\(\\sqrt3\\sin\\left(3t+\\tan^{-1}\\dfrac12\\right)\\)",
+                "\\(5\\sin\\left(3t+\\tan^{-1}\\dfrac12\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q13aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find at what time, to the nearest hundredth of a second, the object first passes through \\(x=2\\).",
+              "hint": "Solve for the whole angle first.",
+              "steps": [
+                {
+                  "explain": "Set equal to two.",
+                  "work": "\\(\\sin(3t+\\alpha)=\\dfrac{2}{\\sqrt5}\\)"
+                },
+                {
+                  "explain": "First solution of the angle.",
+                  "work": "\\(3t+\\alpha=1.1071\\)"
+                },
+                {
+                  "explain": "Subtract the phase.",
+                  "work": "\\(3t=1.1071-0.4636=0.6435\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(t\\approx0.21\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss a step."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first passes",
+                  "note": "Smallest positive t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "13aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.21\\) s",
+                "\\(0.55\\) s",
+                "\\(0.37\\) s",
+                "\\(0.64\\) s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17136,6 +17502,69 @@
             "\\(\\dfrac{\\pi}{2}\\)",
             "\\(2\\pi\\)",
             "\\(\\dfrac{5\\pi}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q14c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The sea level in a harbour is assumed to rise and fall with simple harmonic motion. On a certain day low tide occurs at 1500 hours when the depth of the water will fall to 8 metres. The next high tide will occur at 0330 hours with a depth of 18 metres. A ship wishes to enter the harbour that evening and needs a minimum depth of 12 metres of water to do so safely. Calculate, to the nearest minute, the earliest time it can enter the harbour that evening and the time by which it must leave the following morning.",
+          "hint": "Model the depth with a negative cosine from low tide.",
+          "steps": [
+            {
+              "explain": "Centre and amplitude.",
+              "work": "\\(c=13,\\quad a=5\\)"
+            },
+            {
+              "explain": "Low to high is half a period.",
+              "work": "\\(\\dfrac{T}{2}=12.5,\\quad n=\\dfrac{2\\pi}{25}\\)"
+            },
+            {
+              "explain": "Depth t hours after 1500.",
+              "work": "\\(x=13-5\\cos\\dfrac{2\\pi t}{25}\\)"
+            },
+            {
+              "explain": "Require twelve metres or more.",
+              "work": "\\(\\cos\\dfrac{2\\pi t}{25}\\le\\dfrac15\\)"
+            },
+            {
+              "explain": "Boundary angle.",
+              "work": "\\(\\cos^{-1}\\dfrac15=1.3694\\)"
+            },
+            {
+              "explain": "Solve both ends.",
+              "work": "\\(5.449\\le t\\le19.551\\)"
+            },
+            {
+              "explain": "Convert.",
+              "work": "\\(5\\ \\text{h}\\ 27\\ \\text{min to}\\ 19\\ \\text{h}\\ 33\\ \\text{min}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use a wrong period or add the times wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "Count from 1500."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "Enter at 20:27 and leave by 10:33",
+            "Enter at 19:33 and leave by 11:27",
+            "Enter at 20:27 and leave by 03:30",
+            "Enter at 21:15 and leave by 09:45"
           ],
           "answer": 0
         }
@@ -25726,6 +26155,146 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle of mass \\(m\\) is projected vertically upwards with initial speed \\(u\\) metres per second and experiences a resistance proportional to its speed \\(v\\). That is, a resistive force of \\(mkv\\) Newtons acts in an opposite direction to its motion, where \\(k\\) is a positive constant. After \\(T\\) seconds the particle attains its maximum height \\(H\\) metres. Let the acceleration due to gravity be \\(g\\) m/s\\(^2\\). Define the origin as the point of projection and upwards as the positive direction for the motion. The acceleration of the particle can thus be given by the differential equation \\(\\ddot y=-(g+kv)\\), where \\(y\\) is the height of the particle \\(t\\) seconds after the launch.",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q15ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove that \\(T=\\dfrac{1}{k}\\ln\\left(\\dfrac{g+ku}{g}\\right)\\).",
+              "hint": "Use dv/dt.",
+              "steps": [
+                {
+                  "explain": "Separate.",
+                  "work": "\\(T=\\int_0^u\\dfrac{dv}{g+kv}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+kv)\\right]_0^u\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{1}{k}\\ln\\dfrac{g+ku}{g}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "v = 0 at the top."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(T=\\displaystyle\\int_0^u\\dfrac{dv}{g+kv}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q15cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(H=\\dfrac{u-gT}{k}\\).",
+              "hint": "Use v dv/dy.",
+              "steps": [
+                {
+                  "explain": "Separate.",
+                  "work": "\\(H=\\int_0^u\\dfrac{v\\,dv}{g+kv}\\)"
+                },
+                {
+                  "explain": "Split the fraction.",
+                  "work": "\\(\\dfrac{v}{g+kv}=\\dfrac{1}{k}\\left(1-\\dfrac{g}{g+kv}\\right)\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(H=\\dfrac{1}{k}\\left(u-\\dfrac{g}{k}\\ln\\dfrac{g+ku}{g}\\right)\\)"
+                },
+                {
+                  "explain": "Use the time result.",
+                  "work": "\\(H=\\dfrac{u-gT}{k}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Split the fraction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(H=\\displaystyle\\int_0^u\\dfrac{v\\,dv}{g+kv}=\\dfrac{u}{k}-\\dfrac{g}{k^2}\\ln\\dfrac{g+ku}{g}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q15ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Before considering the downward journey we will define a new origin as the point reached when the particle is at its maximum height. Also define downwards as the new positive direction for the motion. Using this revised coordinate system, write down the new differential equation for the acceleration of the particle during its downward journey.",
+              "hint": "Mark the direction of each force.",
+              "steps": [
+                {
+                  "explain": "Gravity now acts in the positive direction and resistance against the motion.",
+                  "work": "\\(m\\ddot y=mg-mkv\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\ddot y=g-kv\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a force in the wrong direction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "downwards",
+                  "note": "Signs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ddot y=g-kv\\)",
+                "\\(\\ddot y=g+kv\\)",
+                "\\(\\ddot y=-g-kv\\)",
+                "\\(\\ddot y=kv-g\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -28224,6 +28793,71 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2021-ext2-q16b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Two cricketers are trying to film a ‘trick’ by simultaneously each hitting a cricket ball and making the balls collide in mid-air. The first cricketer is at point \\(O\\), at ground level, while the second is at the top of a nearby building at point \\(A\\). The point \\(A\\) is a horizontal distance \\(d\\) metres away from point \\(O\\) and at a height \\(h\\) metres above the horizontal ground, as shown in the diagram above. The ball hit from \\(O\\) has an initial speed of 40 m/s and is given an angle of projection of \\(\\tan^{-1}\\left(\\dfrac34\\right)\\). Define the origin at \\(O\\) with right and upwards as the positive directions for \\(x\\) and \\(y\\) respectively, as shown in the diagram above. It then follows that the six equations describing the motion of the ball hit by the first cricketer, \\(t\\) seconds after release are: \\(\\ddot x=0\\), \\(\\dot x=32\\), \\(x=32t\\), \\(\\ddot y=-g\\), \\(\\dot y=24-gt\\), \\(y=24t-\\dfrac12gt^2\\). The other cricketer hits the second ball at the same instant, from point \\(A\\) towards \\(O\\), with an initial speed of 20 m/s and an angle of projection of \\(\\tan^{-1}\\left(\\dfrac43\\right)\\). Assume that the motion of the two balls takes place in the same vertical plane, they behave as particles, experience no air resistance and that the cricketers are successful in making the two balls collide during their flights. Find the comparable set of six equations for the motion of the second cricket ball and hence find the ratio of the two lengths \\(d\\) and \\(h\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 545 215\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"190\" width=\"490\" height=\"18\" fill=\"#9ca3af\"/><rect x=\"455\" y=\"120\" width=\"55\" height=\"70\" fill=\"#9ca3af\"/><line x1=\"15.0\" y1=\"190.0\" x2=\"523.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"530.0,190.0 522.0,193.2 522.0,186.8\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"192.0\" x2=\"75.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,15.0 78.2,23.0 71.8,23.0\" fill=\"#1e293b\"/><path d=\"M75 190 Q205 75 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><path d=\"M455 120 Q400 45 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><circle cx=\"345.0\" cy=\"152.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"48.0\" cy=\"152.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"158.0\" x2=\"44.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"57.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"180.0\" x2=\"57.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"35.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"47.0\" y1=\"162.0\" x2=\"60.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"166.0\" x2=\"76.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"482.0\" cy=\"82.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"482.0\" y1=\"88.0\" x2=\"486.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"473.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"473.0\" y1=\"110.0\" x2=\"473.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"495.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"483.0\" y1=\"92.0\" x2=\"470.0\" y2=\"96.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"471.0\" y1=\"96.0\" x2=\"454.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"75.0\" y1=\"190.0\" x2=\"116.3\" y2=\"157.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"122.0,153.0 117.2,161.4 112.7,155.7\" fill=\"#1e293b\"/><line x1=\"455.0\" y1=\"120.0\" x2=\"437.9\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"433.0,96.0 441.7,100.2 436.4,105.1\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m/s</text><text x=\"402.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m/s</text><line x1=\"264.0\" y1=\"199.0\" x2=\"81.4\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,199.0 83.0,195.8 83.0,202.2\" fill=\"#1e293b\"/><line x1=\"264.0\" y1=\"199.0\" x2=\"448.6\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"455.0,199.0 447.0,202.2 447.0,195.8\" fill=\"#1e293b\"/><rect x=\"255\" y=\"191\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"264.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"126.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,121.0 466.8,128.0 461.2,128.0\" fill=\"#1e293b\"/><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"183.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,189.0 461.2,182.0 466.8,182.0\" fill=\"#1e293b\"/><text x=\"478.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"447.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"66.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"525.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "Write the second ball's components, then set positions equal.",
+          "steps": [
+            {
+              "explain": "Components of the second launch, moving left and up.",
+              "work": "\\(\\cos\\theta=\\dfrac35,\\quad\\sin\\theta=\\dfrac45\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 545 215\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"190\" width=\"490\" height=\"18\" fill=\"#9ca3af\"/><rect x=\"455\" y=\"120\" width=\"55\" height=\"70\" fill=\"#9ca3af\"/><line x1=\"15.0\" y1=\"190.0\" x2=\"523.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"530.0,190.0 522.0,193.2 522.0,186.8\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"192.0\" x2=\"75.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,15.0 78.2,23.0 71.8,23.0\" fill=\"#1e293b\"/><path d=\"M75 190 Q205 75 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><path d=\"M455 120 Q400 45 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><circle cx=\"345.0\" cy=\"152.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"48.0\" cy=\"152.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"158.0\" x2=\"44.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"57.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"180.0\" x2=\"57.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"35.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"47.0\" y1=\"162.0\" x2=\"60.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"166.0\" x2=\"76.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"482.0\" cy=\"82.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"482.0\" y1=\"88.0\" x2=\"486.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"473.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"473.0\" y1=\"110.0\" x2=\"473.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"495.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"483.0\" y1=\"92.0\" x2=\"470.0\" y2=\"96.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"471.0\" y1=\"96.0\" x2=\"454.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"75.0\" y1=\"190.0\" x2=\"116.3\" y2=\"157.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"122.0,153.0 117.2,161.4 112.7,155.7\" fill=\"#1e293b\"/><line x1=\"455.0\" y1=\"120.0\" x2=\"437.9\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"433.0,96.0 441.7,100.2 436.4,105.1\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m/s</text><text x=\"402.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m/s</text><line x1=\"264.0\" y1=\"199.0\" x2=\"81.4\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,199.0 83.0,195.8 83.0,202.2\" fill=\"#1e293b\"/><line x1=\"264.0\" y1=\"199.0\" x2=\"448.6\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"455.0,199.0 447.0,202.2 447.0,195.8\" fill=\"#1e293b\"/><rect x=\"255\" y=\"191\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"264.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"126.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,121.0 466.8,128.0 461.2,128.0\" fill=\"#1e293b\"/><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"183.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,189.0 461.2,182.0 466.8,182.0\" fill=\"#1e293b\"/><text x=\"478.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"447.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"66.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"525.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"75.0\" y1=\"190.0\" x2=\"345.0\" y2=\"152.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"455.0\" y1=\"120.0\" x2=\"345.0\" y2=\"152.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"345.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">collision</text></svg>"
+              }
+            },
+            {
+              "explain": "Horizontal equations.",
+              "work": "\\(\\ddot x=0,\\quad\\dot x=-12,\\quad x=d-12t\\)"
+            },
+            {
+              "explain": "Vertical equations.",
+              "work": "\\(\\ddot y=-g,\\quad\\dot y=16-gt,\\quad y=h+16t-\\dfrac12gt^2\\)"
+            },
+            {
+              "explain": "Equal horizontal positions.",
+              "work": "\\(32t=d-12t\\Rightarrow d=44t\\)"
+            },
+            {
+              "explain": "Equal heights.",
+              "work": "\\(24t=h+16t\\Rightarrow h=8t\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(d:h=44:8=11:2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others reverse the ratio or use wrong components."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ratio",
+              "note": "Same time, same point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(d:h=11:2\\)",
+            "\\(d:h=2:11\\)",
+            "\\(d:h=11:10\\)",
+            "\\(d:h=5:1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -31233,6 +31867,53 @@
             "\\(x=t\\sin(2t),\\ y=t\\cos(2t),\\ T=4\\pi\\)",
             "\\(x=t\\sin t,\\ y=t\\cos t,\\ T=2\\pi\\)",
             "\\(x=\\dfrac{t}{2}\\sin t,\\ y=-\\dfrac{t}{2}\\cos t,\\ T=4\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider a projectile being fired through a resistive medium. The following statements are made to describe the motion at the instant when the projectile reaches the highest point of its trajectory. Statement I: The horizontal displacement of the projectile is half of the final range. Statement II: The speed of the projectile is zero. Statement III: The projectile experiences zero acceleration. Which of the following options is correct?",
+          "hint": "Think about each statement at the top of a resisted path.",
+          "steps": [
+            {
+              "explain": "Resistance makes the path lopsided, so the top is not halfway along.",
+              "work": "\\(\\text{I is false}\\)"
+            },
+            {
+              "explain": "The horizontal velocity is still there at the top.",
+              "work": "\\(\\text{II is false}\\)"
+            },
+            {
+              "explain": "Gravity and resistance still act.",
+              "work": "\\(\\text{III is false}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Each of the other options needs one statement to be true."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "highest point",
+              "note": "Vertical velocity only is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "None are true.",
+            "Only I is true.",
+            "Only II is true.",
+            "Only III is true."
           ],
           "answer": 0
         }

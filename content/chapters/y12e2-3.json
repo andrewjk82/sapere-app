@@ -5540,6 +5540,104 @@
             "\\(k=8\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sgs2021-ext2-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The polynomial \\(P(z)=z^4-6z^3+14z^2-24z+40\\) has four complex zeroes, two of which are \\(2i\\) and \\(3-i\\).",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q11di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Write down the other two zeroes, giving a clear justification for your answer.",
+              "hint": "Look at the coefficients.",
+              "steps": [
+                {
+                  "explain": "All coefficients are real.",
+                  "work": "\\(\\text{conjugate pairs}\\)"
+                },
+                {
+                  "explain": "Take the conjugate of each given zero.",
+                  "work": "\\(-2i,\\quad3+i\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "justification",
+                  "note": "Conjugate pairs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "answer": "\\(-2i\\) and \\(3+i\\), because the coefficients are real so non-real zeroes occur in conjugate pairs.",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence write \\(P(z)\\) as a product of two quadratic factors with real coefficients.",
+              "hint": "Pair each zero with its conjugate.",
+              "steps": [
+                {
+                  "explain": "First pair.",
+                  "work": "\\((z-2i)(z+2i)=z^2+4\\)"
+                },
+                {
+                  "explain": "Second pair.",
+                  "work": "\\((z-3+i)(z-3-i)=z^2-6z+10\\)"
+                },
+                {
+                  "explain": "Check the constant.",
+                  "work": "\\(4\\times10=40\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a wrong sign or constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Pair conjugates."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((z^2+4)(z^2-6z+10)\\)",
+                "\\((z^2-4)(z^2-6z+10)\\)",
+                "\\((z^2+4)(z^2+6z+10)\\)",
+                "\\((z^2+4)(z^2-6z+8)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13546,6 +13644,180 @@
             "\\(-\\omega\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sgs2021-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider de Moivres theorem and a cubic equation.",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "By applying de Moivres theorem to \\((\\cos\\theta+i\\sin\\theta)^3\\), show that \\(\\cos3\\theta=\\cos^3\\theta-3\\cos\\theta\\sin^2\\theta\\).",
+              "hint": "Expand and take real parts.",
+              "steps": [
+                {
+                  "explain": "Expand.",
+                  "work": "\\(c^3+3ic^2s-3cs^2-is^3\\)"
+                },
+                {
+                  "explain": "Equate real parts with the theorem.",
+                  "work": "\\(\\cos3\\theta=\\cos^3\\theta-3\\cos\\theta\\sin^2\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Real parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Equate real parts of the binomial expansion.",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q15bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, find an expression for \\(\\tan3\\theta\\) in terms of \\(\\tan\\theta\\).",
+              "hint": "Divide sine by cosine.",
+              "steps": [
+                {
+                  "explain": "Imaginary parts.",
+                  "work": "\\(\\sin3\\theta=3c^2s-s^3\\)"
+                },
+                {
+                  "explain": "Divide by the cosine expression.",
+                  "work": "\\(\\tan3\\theta=\\dfrac{3c^2s-s^3}{c^3-3cs^2}\\)"
+                },
+                {
+                  "explain": "Divide top and bottom by cosine cubed.",
+                  "work": "\\(\\dfrac{3t-t^3}{1-3t^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have sign errors or are upside down."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\)",
+                "\\(\\dfrac{3\\tan\\theta+\\tan^3\\theta}{1+3\\tan^2\\theta}\\)",
+                "\\(\\dfrac{1-3\\tan^2\\theta}{3\\tan\\theta-\\tan^3\\theta}\\)",
+                "\\(\\dfrac{\\tan^3\\theta-3\\tan\\theta}{1-3\\tan^2\\theta}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q15biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\tan\\dfrac{\\pi}{12}\\) is a root of the cubic equation \\(x^3-3x^2-3x+1=0\\) and find two other values of \\(\\theta\\) for which \\(\\tan\\theta\\) is a root of this equation, where \\(0<\\theta<\\pi\\).",
+              "hint": "Set tan 3θ equal to one.",
+              "steps": [
+                {
+                  "explain": "Set the triple angle tangent to one.",
+                  "work": "\\(3x-x^3=1-3x^2\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(x^3-3x^2-3x+1=0\\)"
+                },
+                {
+                  "explain": "Solve the angle.",
+                  "work": "\\(3\\theta=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
+                },
+                {
+                  "explain": "So the other two values are",
+                  "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two other values",
+                  "note": "tan 3θ = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan3\\theta=1\\) gives the cubic; \\(\\theta=\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{3\\pi}{4}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q15biv",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Hence show that \\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}=4\\).",
+              "hint": "Sum of roots.",
+              "steps": [
+                {
+                  "explain": "Sum of the roots.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}+\\tan\\dfrac{3\\pi}{4}=3\\)"
+                },
+                {
+                  "explain": "The third tangent is negative one.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}=4\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Sum of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "answer": "Sum of roots is \\(3\\) and \\(\\tan\\dfrac{3\\pi}{4}=-1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },

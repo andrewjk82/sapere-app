@@ -11358,6 +11358,194 @@
           },
           "answer": "\\(\\overrightarrow{OX}=\\dfrac34\\overrightarrow{OG}\\) and \\(\\overrightarrow{OX}=\\overrightarrow{OA}+\\dfrac34\\overrightarrow{AH}\\), so \\(X\\) lies on both.",
           "manual": true
+        },
+        {
+          "id": "sgs2021-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A flight controller is monitoring the progress of three helicopters as they move along straight flight paths through Sydney airspace. Let the origin \\(O\\) be the control tower of Kingsford-Smith Airport. All distances are measured in kilometres with the Cartesian axes \\(Ox,Oy\\) and \\(Oz\\) oriented due east, due north and vertically upwards respectively. The positions of the three helicopters are represented by the points \\(P\\left(3t-2,5-t,\\dfrac32+\\dfrac{t}{4}\\right)\\), \\(Q\\left(t-1,2t-7,1+\\dfrac{t}{5}\\right)\\) and \\(R\\left(8-2t,t+1,3-\\dfrac{t}{2}\\right)\\) respectively, where \\(t\\) represents the time in minutes after midday.",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Describe the location of the first helicopter relative to the airport control tower at midday.",
+              "hint": "Put t equal to zero.",
+              "steps": [
+                {
+                  "explain": "At midday.",
+                  "work": "\\(P\\left(-2,5,\\dfrac32\\right)\\)"
+                },
+                {
+                  "explain": "A negative first coordinate means west.",
+                  "work": "\\(2\\ \\text{km west},\\ 5\\ \\text{km north},\\ 1.5\\ \\text{km up}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others mix up directions."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at midday",
+                  "note": "t = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "2 km west, 5 km north, at an altitude of 1.5 km",
+                "2 km east, 5 km north, at an altitude of 1.5 km",
+                "2 km west, 5 km south, at an altitude of 1.5 km",
+                "5 km west, 2 km north, at an altitude of 1.5 km"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the direction vectors of the flight paths of each of the three helicopters.",
+              "hint": "Take the coefficients of t.",
+              "steps": [
+                {
+                  "explain": "Read the coefficients of time for each.",
+                  "work": "\\(\\left(3,-1,\\dfrac14\\right),\\ \\left(1,2,\\dfrac15\\right),\\ \\left(-2,1,-\\dfrac12\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are positions, or have sign and fraction slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "direction vectors",
+                  "note": "Coefficients of t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(P:\\left(3,-1,\\dfrac14\\right),\\ Q:\\left(1,2,\\dfrac15\\right),\\ R:\\left(-2,1,-\\dfrac12\\right)\\)",
+                "\\(P:\\left(-2,5,\\dfrac32\\right),\\ Q:\\left(-1,-7,1\\right),\\ R:\\left(8,1,3\\right)\\)",
+                "\\(P:\\left(3,1,\\dfrac14\\right),\\ Q:\\left(1,2,\\dfrac15\\right),\\ R:\\left(2,1,\\dfrac12\\right)\\)",
+                "\\(P:\\left(3,-1,4\\right),\\ Q:\\left(1,2,5\\right),\\ R:\\left(-2,1,-2\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q12ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Helicopters \\(P\\) and \\(Q\\) pass through a common point \\(A\\) in space, but at different times. Find the coordinates of this point and the time each pilot reaches this location.",
+              "hint": "Use a different parameter for each helicopter.",
+              "steps": [
+                {
+                  "explain": "Match the first two coordinates.",
+                  "work": "\\(3\\lambda-2=\\mu-1,\\quad5-\\lambda=2\\mu-7\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\lambda=2,\\ \\mu=5\\)"
+                },
+                {
+                  "explain": "Check the heights.",
+                  "work": "\\(\\dfrac32+\\dfrac24=2=1+\\dfrac55\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(A(4,3,2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not lie on both paths or swap the times."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "different times",
+                  "note": "Two parameters."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A(4,3,2)\\); \\(P\\) at 12:02 pm, \\(Q\\) at 12:05 pm",
+                "\\(A(4,3,2)\\); \\(P\\) at 12:05 pm, \\(Q\\) at 12:02 pm",
+                "\\(A(1,4,2)\\); \\(P\\) at 12:01 pm, \\(Q\\) at 12:02 pm",
+                "\\(A(7,2,2)\\); \\(P\\) at 12:03 pm, \\(Q\\) at 12:08 pm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2021-ext2-q12civ",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the third helicopter \\(R\\) is also on course to pass through point \\(A\\) and identify which of the other two helicopters it will collide with, unless the pilots are instructed to alter their courses.",
+              "hint": "Find the time R reaches A.",
+              "steps": [
+                {
+                  "explain": "Solve the first coordinate.",
+                  "work": "\\(8-2t=4\\Rightarrow t=2\\)"
+                },
+                {
+                  "explain": "Check the other two.",
+                  "work": "\\(t+1=3,\\quad3-\\dfrac{t}{2}=2\\)"
+                },
+                {
+                  "explain": "The same time as the first helicopter.",
+                  "work": "\\(R\\ \\text{meets}\\ P\\ \\text{at 12:02 pm}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Same time, same point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12civ",
+                "origin": "teacher"
+              },
+              "answer": "\\(R(2)=(4,3,2)=A\\). \\(P\\) is also at \\(A\\) when \\(t=2\\), so \\(R\\) would collide with \\(P\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25531,6 +25719,108 @@
             "\\(36\\left(-\\underset{\\sim}{i}+7\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The two lines with the vector equations given below intersect at the point \\((-1,3,4)\\). What is the exact value of the acute angle between these two lines? \\(\\underset{\\sim}{r}_1=\\begin{bmatrix}1\\\\ 7\\\\ 0\\end{bmatrix}+\\lambda\\begin{bmatrix}-1\\\\ -2\\\\ 2\\end{bmatrix}\\quad\\text{and}\\quad\\underset{\\sim}{r}_2=\\begin{bmatrix}1\\\\ 2\\\\ 2\\end{bmatrix}+\\mu\\begin{bmatrix}-2\\\\ 1\\\\ 2\\end{bmatrix}\\)",
+          "hint": "Only the direction vectors matter.",
+          "steps": [
+            {
+              "explain": "Dot the direction vectors.",
+              "work": "\\((-1)(-2)+(-2)(1)+(2)(2)=4\\)"
+            },
+            {
+              "explain": "Find both lengths.",
+              "work": "\\(\\sqrt{1+4+4}=3,\\quad\\sqrt{4+1+4}=3\\)"
+            },
+            {
+              "explain": "Use the angle formula.",
+              "work": "\\(\\cos\\theta=\\dfrac49\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\theta=\\cos^{-1}\\dfrac49\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use position vectors or wrong lengths."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acute angle",
+              "note": "Direction vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos^{-1}\\left(\\dfrac{1}{\\sqrt{26}}\\right)\\)",
+            "\\(\\cos^{-1}\\left(\\dfrac{1}{\\sqrt2}\\right)\\)",
+            "\\(\\cos^{-1}\\left(\\dfrac49\\right)\\)",
+            "\\(\\cos^{-1}\\left(\\dfrac{\\sqrt{26}}{6}\\right)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sgs2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The vectors \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\) are such that \\(|\\underset{\\sim}{p}|=4\\), \\(|\\underset{\\sim}{q}|=5\\) and \\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=7\\). What is the value of \\(|\\underset{\\sim}{p}-\\underset{\\sim}{q}|\\)?",
+          "hint": "Square the length and expand with dot products.",
+          "steps": [
+            {
+              "explain": "Write the square as a dot product.",
+              "work": "\\(|p-q|^2=(p-q)\\cdot(p-q)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(|p|^2+|q|^2-2\\,p\\cdot q\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(16+25-14=27\\)"
+            },
+            {
+              "explain": "Take the root.",
+              "work": "\\(3\\sqrt3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop a term or use the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Square it."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(2\\sqrt2\\)",
+            "\\(3\\)",
+            "\\(3\\sqrt3\\)"
+          ],
+          "answer": 3
         }
       ]
     },

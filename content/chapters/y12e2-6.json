@@ -8745,6 +8745,100 @@
             "\\(\\displaystyle\\int_0^2\\dfrac{u}{2(u^2+u)}\\,du\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sgs2021-ext2-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{4x^3}{1+x^8}\\,dx\\).",
+          "hint": "The top is the derivative of a fourth power.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=x^4,\\quad du=4x^3\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\tan^{-1}(x^4)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "No extra quarter is needed because the four is already on top."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = x⁴."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^{-1}\\left(x^4\\right)+C\\)",
+            "\\(\\dfrac14\\tan^{-1}\\left(x^4\\right)+C\\)",
+            "\\(\\ln\\left(1+x^8\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(x^8\\right)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q14a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Use a suitable substitution to evaluate \\(\\displaystyle\\int_1^4\\dfrac{e^{\\sqrt x}}{\\sqrt x}\\,dx\\).",
+          "hint": "Substitute for the square root.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=\\sqrt x,\\quad2\\,du=\\dfrac{dx}{\\sqrt x}\\)"
+            },
+            {
+              "explain": "Change limits.",
+              "work": "\\(u:1\\to2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[2e^u\\right]_1^2=2e^2-2e\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong factor or limits."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "u = √x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2e(e-1)\\)",
+            "\\(e(e-1)\\)",
+            "\\(2\\left(e^4-e\\right)\\)",
+            "\\(\\dfrac12e(e-1)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14011,6 +14105,120 @@
             "\\(\\ln|(x-3)(x+2)|+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the improper integral \\(I=\\displaystyle\\int_1^{\\infty}\\dfrac{1}{1+x^3}\\,dx\\).",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q16ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Use the substitution \\(u=\\dfrac{1}{x}\\) to show that \\(I=\\displaystyle\\int_0^1\\dfrac{u}{1+u^3}\\,du\\).",
+              "hint": "Change limits and dx.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(x=\\dfrac{1}{u},\\quad dx=-\\dfrac{du}{u^2}\\)"
+                },
+                {
+                  "explain": "Limits reverse.",
+                  "work": "\\(x:1\\to\\infty,\\quad u:1\\to0\\)"
+                },
+                {
+                  "explain": "Integrand.",
+                  "work": "\\(\\dfrac{u^3}{u^3+1}\\cdot\\dfrac{1}{u^2}=\\dfrac{u}{1+u^3}\\)"
+                },
+                {
+                  "explain": "The minus sign swaps the limits back.",
+                  "work": "\\(I=\\int_0^1\\dfrac{u}{1+u^3}\\,du\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Reverse limits."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(dx=-\\dfrac{du}{u^2}\\) and \\(\\dfrac{1}{1+x^3}=\\dfrac{u^3}{u^3+1}\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q16cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence or otherwise evaluate \\(\\displaystyle\\int_0^{\\infty}\\dfrac{1}{1+x^3}\\,dx\\).",
+              "hint": "Split at 1 and add the integrands.",
+              "steps": [
+                {
+                  "explain": "Split the range.",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{1+x^3}+\\int_0^1\\dfrac{u\\,du}{1+u^3}\\)"
+                },
+                {
+                  "explain": "Add and cancel.",
+                  "work": "\\(\\int_0^1\\dfrac{1+x}{1+x^3}\\,dx=\\int_0^1\\dfrac{dx}{x^2-x+1}\\)"
+                },
+                {
+                  "explain": "Complete the square.",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{\\left(x-\\frac12\\right)^2+\\frac34}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{2x-1}{\\sqrt3}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{2}{\\sqrt3}\\cdot\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others lose a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Add the two halves."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2\\pi}{3\\sqrt3}\\)",
+                "\\(\\dfrac{\\pi}{3\\sqrt3}\\)",
+                "\\(\\dfrac{2\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{\\sqrt3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21417,6 +21625,53 @@
             "\\(x\\sin^{-1}x+\\dfrac12\\sqrt{1-x^2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equivalent to \\(\\displaystyle\\int2\\sin^{-1}x\\,dx\\)?",
+          "hint": "Differentiate the inverse sine and integrate the two.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=\\sin^{-1}x,\\quad dv=2\\,dx\\)"
+            },
+            {
+              "explain": "Find the others.",
+              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=2x\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(2x\\sin^{-1}x-\\int\\dfrac{2x}{\\sqrt{1-x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose the factor x or swap which part is differentiated."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sin^{-1}x-\\displaystyle\\int\\dfrac{2}{\\sqrt{1-x^2}}\\,dx\\)",
+            "\\(\\dfrac{2}{\\sqrt{1-x^2}}-\\displaystyle\\int2\\sin^{-1}x\\,dx\\)",
+            "\\(2x\\sin^{-1}x-\\displaystyle\\int\\dfrac{2x}{\\sqrt{1-x^2}}\\,dx\\)",
+            "\\(\\dfrac{2x}{\\sqrt{1-x^2}}-\\displaystyle\\int2x\\sin^{-1}x\\,dx\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -24134,6 +24389,53 @@
             "\\(\\dfrac13\\tan^3x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the three definite integral statements given below. Statement I: \\(\\displaystyle\\int_{-1}^{1}e^{-\\frac12x^2}\\,dx=0\\) Statement II: \\(\\displaystyle\\int_{-\\frac\\pi4}^{\\frac\\pi4}\\tan^3x\\sec^3x\\,dx=0\\) Statement III: \\(\\displaystyle\\int_0^{\\pi}\\cos^3x\\,dx=0\\) Use your knowledge of the properties of definite integrals to determine which of the following options is correct.",
+          "hint": "Look for positivity and symmetry.",
+          "steps": [
+            {
+              "explain": "The first integrand is always positive, so the integral is positive.",
+              "work": "\\(\\text{I is false}\\)"
+            },
+            {
+              "explain": "The second integrand is odd on a symmetric interval.",
+              "work": "\\(\\text{II is true}\\)"
+            },
+            {
+              "explain": "The third integrand changes sign about the midpoint of the interval.",
+              "work": "\\(\\cos^3(\\pi-x)=-\\cos^3x\\ \\Rightarrow\\ \\text{III is true}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others misjudge one of the three."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "properties",
+              "note": "Symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "All three are true.",
+            "I is false but II and III are true.",
+            "I and III are false but II is true.",
+            "All three are false."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -32404,6 +32706,145 @@
             "school": "Sydney Boys High School",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs2021-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(I_n=\\displaystyle\\int_0^{\\frac\\pi4}\\sec^nx\\,dx\\).",
+          "parts": [
+            {
+              "id": "sgs2021-ext2-q14di",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Use integration by parts to show that for \\(n>2\\), \\(I_n=\\dfrac{1}{n-1}\\left(\\left(\\sqrt2\\right)^{n-2}+(n-2)I_{n-2}\\right)\\).",
+              "hint": "Split off two powers of secant.",
+              "steps": [
+                {
+                  "explain": "Choose parts.",
+                  "work": "\\(u=\\sec^{n-2}x,\\quad dv=\\sec^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(du=(n-2)\\sec^{n-2}x\\tan x\\,dx,\\quad v=\\tan x\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_n=\\left[\\sec^{n-2}x\\tan x\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}x\\tan^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Replace the tangent square.",
+                  "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\((n-1)I_n=(\\sqrt2)^{n-2}+(n-2)I_{n-2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "by parts",
+                  "note": "Keep sec² for dv."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "With \\(u=\\sec^{n-2}x\\), \\(dv=\\sec^2x\\,dx\\) and \\(\\tan^2x=\\sec^2x-1\\): \\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q14dii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{d}{dx}\\Big(\\ln(\\sec x+\\tan x)\\Big)=\\sec x\\).",
+              "hint": "Chain rule.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}\\)"
+                },
+                {
+                  "explain": "Factorise and cancel.",
+                  "work": "\\(\\sec x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}=\\sec x\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2021-ext2-q14diii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence show that \\(\\displaystyle\\int_0^{\\frac\\pi4}\\sec x\\,dx=\\ln\\left(\\sqrt2+1\\right)\\) and find a simplified expression for \\(I_5\\).",
+              "hint": "Step from one to three to five.",
+              "steps": [
+                {
+                  "explain": "Use the previous part.",
+                  "work": "\\(I_1=\\left[\\ln(\\sec x+\\tan x)\\right]_0^{\\frac{\\pi}{4}}=\\ln(\\sqrt2+1)\\)"
+                },
+                {
+                  "explain": "Recurrence with three.",
+                  "work": "\\(I_3=\\dfrac12\\left(\\sqrt2+I_1\\right)\\)"
+                },
+                {
+                  "explain": "Recurrence with five.",
+                  "work": "\\(I_5=\\dfrac14\\left(2\\sqrt2+3I_3\\right)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(I_5=\\dfrac18\\left(7\\sqrt2+3\\ln(\\sqrt2+1)\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Climb the recurrence."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14diii",
+                "origin": "teacher"
+              },
+              "answer": "\\(I_1=\\ln(\\sqrt2+1)\\), \\(I_3=\\dfrac12(\\sqrt2+I_1)\\), \\(I_5=\\dfrac18\\left(7\\sqrt2+3\\ln(\\sqrt2+1)\\right)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Grammar School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14d",
             "origin": "teacher"
           }
         }
