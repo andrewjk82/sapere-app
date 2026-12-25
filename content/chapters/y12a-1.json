@@ -38721,19 +38721,19 @@
               "hint": "The numbers 4, 7, 10 increase by the same amount.",
               "steps": [
                 {
-                  "explain": "List the sticks in the first three rows.",
+                  "explain": "List the number of items in the first three patterns.",
                   "work": "\\(4,\\ 7,\\ 10\\)"
                 },
                 {
-                  "explain": "Each new square adds 3 sticks, so this is an arithmetic sequence.",
+                  "explain": "The difference between neighbouring terms is constant, so it is arithmetic.",
                   "work": "\\(a=4,\\quad d=3\\)"
                 },
                 {
-                  "explain": "Use the nth term formula.",
+                  "explain": "Write the formula for the \\(n\\)th term.",
                   "work": "\\(T_n=a+(n-1)d\\)"
                 },
                 {
-                  "explain": "Substitute and simplify.",
+                  "explain": "Substitute \\(a\\) and \\(d\\) and simplify.",
                   "work": "\\(T_n=4+3(n-1)=3n+1\\)"
                 },
                 {
@@ -38772,15 +38772,15 @@
               "hint": "Add the first 10 terms of the arithmetic series.",
               "steps": [
                 {
-                  "explain": "We need the sum of 10 rows, not just the \\(10th\\) row.",
+                  "explain": "The total for the first ten patterns is the sum of an arithmetic series.",
                   "work": "\\(S_n=\\dfrac n2\\left[2a+(n-1)d\\right]\\)"
                 },
                 {
-                  "explain": "Substitute \\(n = 10\\), \\(a = 4\\) and \\(d = 3\\).",
+                  "explain": "Substitute \\(n=10\\).",
                   "work": "\\(S_{10}=\\dfrac{10}{2}\\left[8+9\\times3\\right]\\)"
                 },
                 {
-                  "explain": "Work inside the bracket.",
+                  "explain": "Simplify inside the bracket.",
                   "work": "\\(8+27=35\\)"
                 },
                 {
@@ -38823,15 +38823,15 @@
               "hint": "Write the sum of \\(k\\) rows and compare it with 1750.",
               "steps": [
                 {
-                  "explain": "The sticks used in k rows is the sum of the series.",
+                  "explain": "Write the sum of the first \\(k\\) terms.",
                   "work": "\\(S_k=\\dfrac k2\\left[8+3(k-1)\\right]\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the bracket.",
                   "work": "\\(S_k=\\dfrac k2(3k+5)\\)"
                 },
                 {
-                  "explain": "He cannot use more than he has. Since 1750 does not equal any such sum, the inequality is strict.",
+                  "explain": "The total must be less than 1750.",
                   "work": "\\(\\dfrac k2(3k+5)<1750\\)"
                 },
                 {
@@ -38839,11 +38839,11 @@
                   "work": "\\(3k^2+5k-3500<0\\)"
                 },
                 {
-                  "explain": "Expand the required factors to check they match.",
+                  "explain": "Factorise the quadratic and check that it expands back correctly.",
                   "work": "\\((3k-100)(k+35)=3k^2+5k-3500\\)"
                 },
                 {
-                  "explain": "So k satisfies the inequality.",
+                  "explain": "So the product of the two factors must be negative.",
                   "work": "\\((3k-100)(k+35)<0\\)"
                 }
               ],
@@ -38873,19 +38873,19 @@
               "hint": "Solve the inequality and take the largest whole number.",
               "steps": [
                 {
-                  "explain": "The expression is a parabola opening upwards, so it is negative between its zeros.",
+                  "explain": "A product is negative between the two roots.",
                   "work": "\\(-35<k<\\dfrac{100}{3}\\)"
                 },
                 {
-                  "explain": "Write the upper limit as a decimal.",
+                  "explain": "Change the upper limit to a decimal.",
                   "work": "\\(\\dfrac{100}{3}\\approx33.3\\)"
                 },
                 {
-                  "explain": "k counts complete rows, so take the largest whole number below this.",
+                  "explain": "\\(k\\) counts patterns, so take the largest whole number below the limit.",
                   "work": "\\(k=33\\)"
                 },
                 {
-                  "explain": "Check: 33 rows fit but 34 do not.",
+                  "explain": "Check the totals on both sides of the answer.",
                   "work": "\\(S_{33}=1716,\\quad S_{34}=1819\\)"
                 },
                 {
@@ -56930,15 +56930,15 @@
               "work": "\\(r=\\dfrac{2a}{1}=2a\\)"
             },
             {
-              "explain": "A geometric series has a limiting sum when the ratio is between −1 and 1.",
+              "explain": "A limiting sum exists only if the ratio is between \\(-1\\) and 1.",
               "work": "\\(-1<2a<1\\)"
             },
             {
-              "explain": "Divide all parts by 2.",
+              "explain": "Divide all three parts by 2.",
               "work": "\\(-\\dfrac12<a<\\dfrac12\\)"
             },
             {
-              "explain": "Negative values are allowed, because the ratio may be negative.",
+              "explain": "Choose a value in this range to see that the ratio is valid.",
               "work": "\\(a=-0.25\\Rightarrow r=-0.5\\)"
             },
             {

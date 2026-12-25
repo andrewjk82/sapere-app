@@ -14182,23 +14182,23 @@
           "hint": "Integrate the rate, use the starting volume, then set \\(V=0\\).",
           "steps": [
             {
-              "explain": "The volume is the integral of its rate of change.",
+              "explain": "The volume is found by integrating its rate of change.",
               "work": "\\(V=\\int-100t\\,dt\\)"
             },
             {
-              "explain": "Integrate, adding a constant.",
+              "explain": "Integrate and include a constant.",
               "work": "\\(V=-50t^2+C\\)"
             },
             {
-              "explain": "\\(At t = 0\\) the tank holds 800 litres.",
+              "explain": "Use the starting volume, 800 at \\(t=0\\), to find the constant.",
               "work": "\\(800=C\\)\n\\(V=800-50t^2\\)"
             },
             {
-              "explain": "The tank is empty when \\(V = 0\\).",
+              "explain": "The tank is empty when the volume is zero.",
               "work": "\\(800-50t^2=0\\)"
             },
             {
-              "explain": "Solve, keeping the positive time.",
+              "explain": "Solve for \\(t\\) and keep the positive time.",
               "work": "\\(t^2=16\\)\n\\(t=4\\ \\text{minutes}\\)"
             },
             {
@@ -14247,23 +14247,23 @@
                   "work": "\\(v=\\sin\\pi t-\\cos\\pi t+C\\)"
                 },
                 {
-                  "explain": "Moving left at 1 cm per minute means \\(v = -1\\) at \\(t = 0\\).",
+                  "explain": "Use \\(v=-1\\) at \\(t=0\\) to find the constant.",
                   "work": "\\(-1=0-1+C\\)\n\\(C=0\\)"
                 },
                 {
-                  "explain": "A change of direction needs zero velocity.",
+                  "explain": "The particle is at rest when the velocity is zero.",
                   "work": "\\(\\sin\\pi t=\\cos\\pi t\\)"
                 },
                 {
-                  "explain": "Divide by the cosine.",
+                  "explain": "Divide by \\(\\cos\\pi t\\).",
                   "work": "\\(\\tan\\pi t=1\\)"
                 },
                 {
-                  "explain": "Take the first positive solution.",
+                  "explain": "Find the first positive angle whose tangent is 1.",
                   "work": "\\(\\pi t=\\dfrac{\\pi}{4}\\)\n\\(t=\\dfrac14\\)"
                 },
                 {
-                  "explain": "Check that the sign changes: negative before, positive after.",
+                  "explain": "Check the velocity on each side to see that it changes direction.",
                   "work": "\\(v(0)=-1,\\quad v\\left(\\dfrac12\\right)=1\\)"
                 },
                 {
@@ -14302,27 +14302,27 @@
               "hint": "The particle turns at \\(t=\\dfrac14\\), so add the two distances separately.",
               "steps": [
                 {
-                  "explain": "Integrate the velocity to get displacement.",
+                  "explain": "Position is the integral of velocity.",
                   "work": "\\(x=-\\dfrac{\\cos\\pi t}{\\pi}-\\dfrac{\\sin\\pi t}{\\pi}+D\\)"
                 },
                 {
-                  "explain": "Distances do not depend on D, so take \\(D = 0\\). Find the position at the start.",
+                  "explain": "Find the position at the start.",
                   "work": "\\(x(0)=-\\dfrac1\\pi\\)"
                 },
                 {
-                  "explain": "Position at the turning time.",
+                  "explain": "Find the position when the particle is at rest.",
                   "work": "\\(x\\left(\\dfrac14\\right)=-\\dfrac{\\sqrt2}{\\pi}\\)"
                 },
                 {
-                  "explain": "Position at half a minute.",
+                  "explain": "Find the position at the end of the interval.",
                   "work": "\\(x\\left(\\dfrac12\\right)=-\\dfrac1\\pi\\)"
                 },
                 {
-                  "explain": "Add the two distances, each taken as positive.",
+                  "explain": "Add the sizes of the two changes in position, before and after the turn.",
                   "work": "\\(\\dfrac{\\sqrt2-1}{\\pi}+\\dfrac{\\sqrt2-1}{\\pi}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify to one fraction.",
                   "work": "\\(\\dfrac{2(\\sqrt2-1)}{\\pi}\\ \\text{cm}\\)"
                 },
                 {
@@ -14378,19 +14378,19 @@
               "hint": "Integrate the rate and use the starting height.",
               "steps": [
                 {
-                  "explain": "Height is the integral of its rate of change.",
+                  "explain": "Integrate the rate to get the height.",
                   "work": "\\(H=\\int\\left(1-\\dfrac{t}{20}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate each term.",
+                  "explain": "Integrate term by term and add a constant.",
                   "work": "\\(H=t-\\dfrac{t^2}{40}+C\\)"
                 },
                 {
-                  "explain": "\\(At t = 0\\) the height is 5.",
+                  "explain": "Use the starting height to find the constant.",
                   "work": "\\(5=0-0+C\\)\n\\(C=5\\)"
                 },
                 {
-                  "explain": "Write the formula.",
+                  "explain": "Write the function.",
                   "work": "\\(H=-\\dfrac{t^2}{40}+t+5\\)"
                 }
               ],
@@ -14420,23 +14420,23 @@
               "hint": "The height is greatest when the rate is zero.",
               "steps": [
                 {
-                  "explain": "A maximum needs a zero rate of change.",
+                  "explain": "The maximum occurs when the rate is zero.",
                   "work": "\\(1-\\dfrac{t}{20}=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(t\\).",
                   "work": "\\(t=20\\)"
                 },
                 {
-                  "explain": "The rate changes from positive to negative, so it is a maximum.",
+                  "explain": "Check that the rate changes from positive to negative.",
                   "work": "\\(+\\to0\\to-\\)"
                 },
                 {
-                  "explain": "Substitute into H.",
+                  "explain": "Substitute that time into the height function.",
                   "work": "\\(H=-\\dfrac{400}{40}+20+5\\)"
                 },
                 {
-                  "explain": "Calculate.",
+                  "explain": "Evaluate.",
                   "work": "\\(H=15\\ \\text{m}\\)"
                 },
                 {
@@ -14475,11 +14475,11 @@
               "hint": "Solve \\(H=12.5\\) for both values of \\(t\\).",
               "steps": [
                 {
-                  "explain": "Set the height equal to 12.5.",
+                  "explain": "Set the height equal to the required value.",
                   "work": "\\(-\\dfrac{t^2}{40}+t+5=12.5\\)"
                 },
                 {
-                  "explain": "Multiply by −40 and collect.",
+                  "explain": "Multiply by \\(-40\\) and rearrange into standard form.",
                   "work": "\\(t^2-40t+300=0\\)"
                 },
                 {
@@ -14487,15 +14487,15 @@
                   "work": "\\((t-10)(t-30)=0\\)"
                 },
                 {
-                  "explain": "The river reaches the bridge at the first time and drops below it at the second.",
+                  "explain": "Read both solutions.",
                   "work": "\\(t=10,\\quad t=30\\)"
                 },
                 {
-                  "explain": "Add 10 hours to 10 am Sunday.",
+                  "explain": "Convert the first time into a day and clock time.",
                   "work": "8 pm Sunday"
                 },
                 {
-                  "explain": "Add 30 hours to 10 am Sunday.",
+                  "explain": "Convert the second time in the same way.",
                   "work": "4 pm Monday"
                 },
                 {
@@ -21037,7 +21037,7 @@
               "hint": "Put \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "At the start \\(t = 0\\).",
+                  "explain": "Use the initial value: substitute \\(t=0\\).",
                   "work": "\\(1800=Ae^{0}\\)"
                 },
                 {
@@ -21045,7 +21045,7 @@
                   "work": "\\(e^0=1\\)"
                 },
                 {
-                  "explain": "So A is the starting number.",
+                  "explain": "So the constant equals the initial amount.",
                   "work": "\\(A=1800\\)"
                 },
                 {
@@ -21084,7 +21084,7 @@
               "hint": "Use \\(N=550\\) when \\(t=10\\).",
               "steps": [
                 {
-                  "explain": "Substitute the second reading.",
+                  "explain": "Substitute the second data point into the model.",
                   "work": "\\(550=1800e^{-10k}\\)"
                 },
                 {
@@ -21092,15 +21092,15 @@
                   "work": "\\(e^{-10k}=\\dfrac{550}{1800}\\)"
                 },
                 {
-                  "explain": "Take natural logs of both sides.",
+                  "explain": "Take the natural logarithm of both sides.",
                   "work": "\\(-10k=\\ln\\dfrac{11}{36}\\)"
                 },
                 {
-                  "explain": "Divide by −10.",
+                  "explain": "Divide by \\(-10\\).",
                   "work": "\\(k=-\\dfrac1{10}\\ln\\dfrac{11}{36}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate as a decimal.",
                   "work": "\\(k\\approx0.1186\\)"
                 },
                 {
@@ -21139,7 +21139,7 @@
               "hint": "Solve \\(1800e^{-kt}\\le100\\).",
               "steps": [
                 {
-                  "explain": "Set up the condition.",
+                  "explain": "Set up the inequality for the amount to be at most 100.",
                   "work": "\\(1800e^{-0.1186t}\\le100\\)"
                 },
                 {
@@ -21147,19 +21147,19 @@
                   "work": "\\(e^{-0.1186t}\\le\\dfrac1{18}\\)"
                 },
                 {
-                  "explain": "Take logs.",
+                  "explain": "Take logarithms of both sides.",
                   "work": "\\(-0.1186t\\le-\\ln18\\)"
                 },
                 {
-                  "explain": "Divide by a negative number and reverse the sign.",
+                  "explain": "Divide by a negative number, so reverse the sign.",
                   "work": "\\(t\\ge\\dfrac{\\ln18}{0.1186}\\approx24.37\\)"
                 },
                 {
-                  "explain": "24 minutes is not long enough, so give the next whole minute.",
+                  "explain": "Round up to the next whole minute.",
                   "work": "\\(t=25\\ \\text{minutes}\\)"
                 },
                 {
-                  "explain": "Check.",
+                  "explain": "Check the values on both sides of the answer.",
                   "work": "\\(N(24)\\approx104,\\quad N(25)\\approx93\\)"
                 },
                 {

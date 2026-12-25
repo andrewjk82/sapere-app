@@ -9975,7 +9975,7 @@
           "hint": "Real roots need \\(\\Delta\\ge0\\).",
           "steps": [
             {
-              "explain": "Identify the coefficients.",
+              "explain": "Identify \\(a\\), \\(b\\) and \\(c\\) in the quadratic.",
               "work": "\\(a=5,\\ b=-2,\\ c=8k-15\\)"
             },
             {
@@ -9983,15 +9983,15 @@
               "work": "\\(b^2-4ac\\ge0\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute into the discriminant.",
               "work": "\\(4-20(8k-15)\\ge0\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand and simplify.",
               "work": "\\(304-160k\\ge0\\)"
             },
             {
-              "explain": "Solve for k.",
+              "explain": "Solve the inequality, reversing the sign when dividing by a negative number.",
               "work": "\\(k\\le\\dfrac{19}{10}\\)"
             },
             {

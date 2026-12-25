@@ -10840,15 +10840,15 @@
               "hint": "Use the complement: nobody has green eyes.",
               "steps": [
                 {
-                  "explain": "‘At least one’ is the opposite of ‘none’.",
+                  "explain": "'At least one' is the complement of 'none'.",
                   "work": "\\(P(\\text{at least one})=1-P(\\text{none})\\)"
                 },
                 {
-                  "explain": "One person does not have green eyes with probability 1 − 0.04.",
+                  "explain": "Find the chance that one item is not faulty.",
                   "work": "\\(0.96\\)"
                 },
                 {
-                  "explain": "The two people are independent, so multiply.",
+                  "explain": "Multiply for two independent items.",
                   "work": "\\(P(\\text{none})=0.96^2=0.9216\\)"
                 },
                 {
@@ -10891,27 +10891,27 @@
               "hint": "Solve \\(1-0.96^n>0.4\\).",
               "steps": [
                 {
-                  "explain": "For n people, the chance that none has green eyes is 0.96 to the power n.",
+                  "explain": "Use the same complement idea for \\(n\\) items.",
                   "work": "\\(P(\\text{at least one})=1-0.96^n\\)"
                 },
                 {
-                  "explain": "Set up the inequality.",
+                  "explain": "Set the probability to be more than 0.4.",
                   "work": "\\(1-0.96^n>0.4\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Rearrange to isolate the power.",
                   "work": "\\(0.96^n<0.6\\)"
                 },
                 {
-                  "explain": "Take logarithms. Dividing by \\(\\ln 0.96\\), which is negative, reverses the sign.",
+                  "explain": "Take logarithms; dividing by a negative logarithm reverses the sign.",
                   "work": "\\(n>\\dfrac{\\ln0.6}{\\ln0.96}\\approx12.51\\)"
                 },
                 {
-                  "explain": "n must be a whole number, so round up.",
+                  "explain": "Choose the smallest whole number larger than this.",
                   "work": "\\(n=13\\)"
                 },
                 {
-                  "explain": "Check both sides.",
+                  "explain": "Check the values on each side.",
                   "work": "\\(1-0.96^{12}\\approx0.387,\\quad1-0.96^{13}\\approx0.412\\)"
                 },
                 {

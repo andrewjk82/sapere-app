@@ -23009,27 +23009,27 @@
           "hint": "A modulus at least 11 means the inside is at least 11 or at most −11.",
           "steps": [
             {
-              "explain": "\\(|A| \\ge 11\\) means A is 11 or more units from zero, so there are two cases.",
+              "explain": "An absolute value of at least 11 means the inside is at least 11 or at most \\(-11\\).",
               "work": "\\(5-3x\\ge11\\quad\\text{or}\\quad5-3x\\le-11\\)"
             },
             {
-              "explain": "First case: subtract 5.",
+              "explain": "Solve the first inequality: subtract 5 from both sides.",
               "work": "\\(-3x\\ge6\\)"
             },
             {
-              "explain": "Divide by −3. Dividing by a negative reverses the sign.",
+              "explain": "Divide by \\(-3\\) and reverse the inequality sign.",
               "work": "\\(x\\le-2\\)"
             },
             {
-              "explain": "Second case: subtract 5.",
+              "explain": "Solve the second inequality: subtract 5 from both sides.",
               "work": "\\(-3x\\le-16\\)"
             },
             {
-              "explain": "Divide by −3 and reverse the sign again.",
+              "explain": "Divide by \\(-3\\) and reverse the sign again.",
               "work": "\\(x\\ge\\dfrac{16}{3}\\)"
             },
             {
-              "explain": "The two regions are separate, so join them with ‘or’.",
+              "explain": "Combine the two solution sets.",
               "work": "\\(x\\le-2\\ \\text{or}\\ x\\ge\\dfrac{16}{3}\\)"
             },
             {
@@ -26660,19 +26660,19 @@
           "hint": "Write out \\(f(g(x))\\), then ask when the bottom is zero.",
           "steps": [
             {
-              "explain": "A composite function puts the inner function into the outer one. Here \\(g(x)\\) goes into f.",
+              "explain": "\\(f(g(x))\\) means apply \\(g\\) first, so put \\(g(x)=x+2\\) into \\(f\\).",
               "work": "\\(f(g(x))=f(x+2)\\)"
             },
             {
-              "explain": "f takes the reciprocal of whatever it is given.",
+              "explain": "\\(f\\) takes the reciprocal of its input, so write one over \\(x+2\\).",
               "work": "\\(f(x+2)=\\dfrac{1}{x+2}\\)"
             },
             {
-              "explain": "A fraction is undefined when its denominator is zero, so find that value.",
+              "explain": "A fraction is undefined when its denominator is zero, so find that value of \\(x\\).",
               "work": "\\(x+2=0\\)\n\\(x=-2\\)"
             },
             {
-              "explain": "Every other real number is allowed.",
+              "explain": "Exclude that value from the domain.",
               "work": "\\(x\\ne-2\\)"
             },
             {
@@ -34325,23 +34325,23 @@
           "hint": "Deal with the inside (x) and the outside (y) separately.",
           "steps": [
             {
-              "explain": "We know \\(f(8) = -3\\) from the point P.",
+              "explain": "Read the value of the function at the given point.",
               "work": "\\(f(8)=-3\\)"
             },
             {
-              "explain": "For the new graph, the input of f must again be 8 so that we can use this value.",
+              "explain": "Find which \\(x\\) makes the input of \\(f\\) in \\(g\\) equal to that point.",
               "work": "\\(x+7=8\\)\n\\(x=1\\)"
             },
             {
-              "explain": "Now work out the new height by putting this into g.",
+              "explain": "Substitute that \\(x\\) into the rule for \\(g\\).",
               "work": "\\(g(1)=-2f(8)+5\\)"
             },
             {
-              "explain": "Substitute \\(f(8) = -3\\).",
+              "explain": "Use the known value of \\(f(8)\\) and simplify.",
               "work": "\\(g(1)=-2\\times(-3)+5=11\\)"
             },
             {
-              "explain": "State the image point.",
+              "explain": "Write the image point.",
               "work": "\\(P'=(1,11)\\)"
             },
             {

@@ -27575,19 +27575,19 @@
           "hint": "The square is smallest (zero) on the axis of symmetry.",
           "steps": [
             {
-              "explain": "This is vertex form: \\(y = a(x - h)^{2} + k\\) has its axis at \\(x = h\\).",
+              "explain": "Use the turning point form of a parabola that opens downwards.",
               "work": "\\(y=-k(x+b)^2+c\\)"
             },
             {
-              "explain": "Write x + b as x minus something.",
+              "explain": "Write \\(x+b\\) as \\(x\\) minus something to read the turning point.",
               "work": "\\(x+b=x-(-b)\\)"
             },
             {
-              "explain": "So the vertex has x-coordinate −b.",
+              "explain": "So the \\(x\\) coordinate of the vertex is \\(-b\\).",
               "work": "\\(h=-b\\)"
             },
             {
-              "explain": "The axis of symmetry is the vertical line through the vertex.",
+              "explain": "The axis of symmetry passes through the vertex.",
               "work": "\\(x=-b\\)"
             },
             {

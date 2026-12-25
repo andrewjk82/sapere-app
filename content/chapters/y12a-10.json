@@ -15867,23 +15867,23 @@
               "hint": "The total probability is 1.",
               "steps": [
                 {
-                  "explain": "For a probability density function the total area is 1.",
+                  "explain": "The total probability over the domain must equal 1.",
                   "work": "\\(\\int_1^{14}\\dfrac{k}{2t-1}\\,dt=1\\)"
                 },
                 {
-                  "explain": "The derivative of \\(2t - 1\\) is 2, so the integral is half a logarithm.",
+                  "explain": "Integrate: the derivative of \\(2t-1\\) is 2, so a factor of one half appears.",
                   "work": "\\(k\\left[\\dfrac12\\ln(2t-1)\\right]_1^{14}=1\\)"
                 },
                 {
-                  "explain": "Substitute the upper and lower limits.",
+                  "explain": "Substitute the limits.",
                   "work": "\\(\\dfrac k2\\left(\\ln27-\\ln1\\right)=1\\)"
                 },
                 {
-                  "explain": "\\(\\ln 1 = 0\\).",
+                  "explain": "Since \\(\\ln1=0\\), the expression simplifies.",
                   "work": "\\(\\dfrac k2\\ln27=1\\)"
                 },
                 {
-                  "explain": "Make k the subject.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=\\dfrac{2}{\\ln27}\\)"
                 }
               ],
@@ -15913,23 +15913,23 @@
               "hint": "Set the cumulative probability from 1 to \\(T\\) equal to 0.75.",
               "steps": [
                 {
-                  "explain": "A 75% chance of showing symptoms by day T means the area from 1 to T is 0.75.",
+                  "explain": "We need the time by which the cumulative probability is 0.75.",
                   "work": "\\(\\int_1^{T}\\dfrac{k}{2t-1}\\,dt=0.75\\)"
                 },
                 {
-                  "explain": "Integrate and substitute k.",
+                  "explain": "Evaluate the integral from 1 to \\(T\\) and substitute \\(k\\).",
                   "work": "\\(\\dfrac k2\\ln(2T-1)=\\dfrac{\\ln(2T-1)}{\\ln27}\\)"
                 },
                 {
-                  "explain": "Set this equal to 0.75.",
+                  "explain": "Multiply both sides by \\(\\ln27\\).",
                   "work": "\\(\\ln(2T-1)=0.75\\ln27\\)"
                 },
                 {
-                  "explain": "Use the log law to move 0.75 to a power.",
+                  "explain": "Remove the logarithm from both sides using the log law \\(a\\ln b=\\ln b^a\\).",
                   "work": "\\(2T-1=27^{0.75}\\approx11.845\\)"
                 },
                 {
-                  "explain": "Solve for T.",
+                  "explain": "Add 1 and divide by 2.",
                   "work": "\\(T\\approx\\dfrac{12.845}{2}\\approx6.4\\ \\text{days}\\)"
                 },
                 {

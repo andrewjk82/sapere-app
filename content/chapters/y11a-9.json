@@ -6947,23 +6947,23 @@
           "hint": "The normal is perpendicular to the tangent.",
           "steps": [
             {
-              "explain": "Differentiate to get the gradient of the tangent.",
+              "explain": "Differentiate to get the gradient function.",
               "work": "\\(\\dfrac{dy}{dx}=2x+4\\)"
             },
             {
-              "explain": "Substitute \\(x = 1\\).",
+              "explain": "Substitute \\(x=1\\) for the gradient of the tangent.",
               "work": "\\(m_T=2(1)+4=6\\)"
             },
             {
-              "explain": "Perpendicular gradients multiply to −1.",
+              "explain": "The normal is perpendicular, so take the negative reciprocal.",
               "work": "\\(m_N=-\\dfrac16\\)"
             },
             {
-              "explain": "Use point–gradient form at (1, −2).",
+              "explain": "Use point-gradient form with the given point.",
               "work": "\\(y+2=-\\dfrac16(x-1)\\)"
             },
             {
-              "explain": "Multiply by 6 and collect the terms on one side.",
+              "explain": "Multiply by 6 and write in general form.",
               "work": "\\(6y+12=-x+1\\)\n\\(x+6y+11=0\\)"
             },
             {
