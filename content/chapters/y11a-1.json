@@ -23376,6 +23376,61 @@
             "\\(\\dfrac{3x+2}{x^2-4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2022-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Express \\(\\dfrac{2x}{x^2-4}-\\dfrac{x+1}{x^2-x-2}\\) as a single algebraic fraction, in simplest form.",
+          "hint": "Factorise both denominators first.",
+          "steps": [
+            {
+              "explain": "Factorise the two denominators.",
+              "work": "\\(x^2-4=(x-2)(x+2),\\quad x^2-x-2=(x-2)(x+1)\\)"
+            },
+            {
+              "explain": "Cancel the common factor x + 1 in the second fraction.",
+              "work": "\\(\\dfrac{2x}{(x-2)(x+2)}-\\dfrac{1}{x-2}\\)"
+            },
+            {
+              "explain": "Write both over the common denominator.",
+              "work": "\\(\\dfrac{2x-(x+2)}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Simplify the numerator.",
+              "work": "\\(\\dfrac{x-2}{(x-2)(x+2)}\\)"
+            },
+            {
+              "explain": "Cancel x − 2.",
+              "work": "\\(\\dfrac{1}{x+2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others come from a sign slip when subtracting or from not cancelling."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "single algebraic fraction",
+              "note": "Factorise, then cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+            "school": "Glenwood",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{x+2}\\)",
+            "\\(\\dfrac{1}{x-2}\\)",
+            "\\(\\dfrac{x-1}{(x-2)(x+2)}\\)",
+            "\\(\\dfrac{3x+2}{(x-2)(x+2)}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -25124,6 +25124,116 @@
             "\\(\\dfrac{8^{5x-2}}{5x-2}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "glenwood2022-adv-q27a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\dfrac{d}{dx}(3x^2e^{2x+1})=6xe^{2x+1}(x+1)\\)",
+              "hint": "Use the product rule.",
+              "steps": [
+                {
+                  "explain": "Name the two factors.",
+                  "work": "\\(u=3x^2,\\quad v=e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Differentiate each.",
+                  "work": "\\(u'=6x,\\quad v'=2e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Apply the product rule.",
+                  "work": "\\(u'v+uv'=6xe^{2x+1}+6x^2e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(6xe^{2x+1}(x+1)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+                "school": "Glenwood",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{d}{dx}(3x^2e^{2x+1})=6xe^{2x+1}+6x^2e^{2x+1}=6xe^{2x+1}(x+1)\\)",
+              "manual": true
+            },
+            {
+              "id": "glenwood2022-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence evaluate \\(\\displaystyle\\int_1^2x(x+1)e^{2x+1}\\,dx\\).",
+              "hint": "Reverse part (a) and divide by \\(6\\).",
+              "steps": [
+                {
+                  "explain": "Reverse the derivative from part (a).",
+                  "work": "\\(\\int6x(x+1)e^{2x+1}\\,dx=3x^2e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Divide both sides by 6.",
+                  "work": "\\(\\int x(x+1)e^{2x+1}\\,dx=\\dfrac12x^2e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Substitute the upper limit.",
+                  "work": "\\(\\dfrac12\\times4\\times e^5=2e^5\\)"
+                },
+                {
+                  "explain": "Substitute the lower limit and subtract.",
+                  "work": "\\(2e^5-\\dfrac12e^3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others forget to divide by 6, multiply by 6, or add the limits."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by 6."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+                "school": "Glenwood",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2e^5-\\dfrac12e^3\\)",
+                "\\(12e^5-3e^3\\)",
+                "\\(72e^5-18e^3\\)",
+                "\\(2e^5+\\dfrac12e^3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+            "school": "Glenwood",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },

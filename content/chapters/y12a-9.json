@@ -14120,6 +14120,124 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2022-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The table below shows the probability distribution of a random variable \\(X\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 84\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><rect x=\"70.0\" y=\"10.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"130.0\" y=\"10.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"190.0\" y=\"10.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"250.0\" y=\"10.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"10.0\" y=\"42.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X)</text><rect x=\"70.0\" y=\"42.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"100.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.4</text><rect x=\"130.0\" y=\"42.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"190.0\" y=\"42.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.27</text><rect x=\"250.0\" y=\"42.0\" width=\"60.0\" height=\"32.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.23</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "glenwood2022-adv-q19a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Calculate \\(E(X)\\).",
+              "hint": "Multiply each value by its probability and add.",
+              "steps": [
+                {
+                  "explain": "Use the formula for the expected value.",
+                  "work": "\\(E(X)=\\sum xP(x)\\)"
+                },
+                {
+                  "explain": "Multiply each value by its probability.",
+                  "work": "\\(0.8+0.3+1.08+1.15\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(E(X)=3.33\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3.5 is the plain average of the values. 1.00 is the total probability."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Calculate",
+                  "note": "Sum of \\(x\\cdot P(x)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+                "school": "Glenwood",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "3.33",
+                "3.5",
+                "1.00",
+                "2.80"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2022-adv-q19b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate \\(Var(X)\\).",
+              "hint": "Use \\(E(X^2)-[E(X)]^2\\).",
+              "steps": [
+                {
+                  "explain": "Find the expected value of X squared.",
+                  "work": "\\(E(X^2)=4(0.4)+9(0.1)+16(0.27)+25(0.23)\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(E(X^2)=12.57\\)"
+                },
+                {
+                  "explain": "Subtract the square of the mean.",
+                  "work": "\\(Var(X)=12.57-3.33^2\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(Var(X)\\approx1.48\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "12.57 forgets to subtract. 1.22 is the standard deviation. 9.24 subtracts the mean, not its square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Calculate",
+                  "note": "\\(E(X^{2}) -\\) μ²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+                "school": "Glenwood",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.48",
+                "12.57",
+                "1.22",
+                "9.24"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood 2022 Trial HSC Mathematics Advanced",
+            "school": "Glenwood",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     }
