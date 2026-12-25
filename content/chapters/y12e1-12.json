@@ -6304,26 +6304,26 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "What is the value of \\(k\\) such that \\(\\displaystyle\\int_0^k\\dfrac{1}{\\sqrt{4-9x^2}}\\,dx=\\dfrac{\\pi}{18}\\)?",
-          "hint": "Use the inverse sine integral with f(x) = 3x.",
+          "hint": "Use the inverse sine integral with \\(f(x) = 3x\\).",
           "steps": [
             {
               "explain": "The integrand looks like the inverse sine form. Write the root as a difference of squares.",
               "work": "\\(4-9x^2=2^2-(3x)^2\\)"
             },
             {
-              "explain": "The reference sheet gives the integral of f′(x) over the root of a² − f(x)². Here a = 2 and f(x) = 3x.",
+              "explain": "The reference sheet gives the integral of f′(x) over the root of \\(a^2 -\\) f(x)². Here \\(a = 2\\) and \\(f(x) = 3x\\).",
               "work": "\\(\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
             },
             {
-              "explain": "f′(x) = 3 is missing from the numerator, so put in a 3 and balance it with one third.",
+              "explain": "f′(x) \\(= 3\\) is missing from the numerator, so put in a 3 and balance it with one third.",
               "work": "\\(\\dfrac{1}{3}\\int_0^k\\dfrac{3}{\\sqrt{4-9x^2}}\\,dx\\)"
             },
             {
-              "explain": "Multiplying by \\(\\frac13\\) and by 3 together does not change the value.",
+              "explain": "Multiplying by \\(\\dfrac13\\) and by 3 together does not change the value.",
               "work": "\\(\\dfrac13\\times3=1\\)"
             },
             {
-              "explain": "Integrate and apply the limits. The lower limit gives sin⁻¹0 = 0.",
+              "explain": "Integrate and apply the limits. The lower limit gives sin⁻¹0 \\(= 0\\).",
               "work": "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{3k}{2}\\)"
             },
             {
@@ -6331,7 +6331,7 @@
               "work": "\\(\\dfrac13\\left[\\sin^{-1}\\dfrac{3x}{2}\\right]_0^k\\)"
             },
             {
-              "explain": "Set this equal to π/18 and multiply by 3.",
+              "explain": "Set this equal to \\(\\dfrac{\\pi }{18}\\) and multiply by 3.",
               "work": "\\(\\sin^{-1}\\dfrac{3k}{2}=\\dfrac{\\pi}{6}\\)"
             },
             {
@@ -6389,7 +6389,7 @@
               "type": "review",
               "difficulty": "easy",
               "stem": "Prove that \\(\\text{cosec}^{-1}x=\\sin^{-1}\\dfrac{1}{x}\\)",
-              "hint": "Name the angle and use cosec = 1/sin.",
+              "hint": "Name the angle and use cosec \\(=\\) 1/sin.",
               "steps": [
                 {
                   "explain": "We must show two inverse functions give the same angle. Start by naming the angle from one side.",
@@ -6408,7 +6408,7 @@
                   "work": "\\(\\sin m=\\dfrac{1}{\\text{cosec}\\,m}\\)"
                 },
                 {
-                  "explain": "For x ≥ 1 the angle m is between 0 and π/2, which is inside the range of inverse sine.",
+                  "explain": "For \\(x \\ge 1\\) the angle m is between 0 and \\(\\dfrac{\\pi }{2}\\), which is inside the range of inverse sine.",
                   "work": "\\(0<m\\le\\dfrac{\\pi}{2}\\)"
                 },
                 {
@@ -6454,7 +6454,7 @@
                   "work": "\\(u=x^{-1}\\Rightarrow u'=-x^{-2}\\)"
                 },
                 {
-                  "explain": "Let u = 1/x. Its derivative is needed for the chain rule.",
+                  "explain": "Let \\(u =\\) 1/x. Its derivative is needed for the chain rule.",
                   "work": "\\(u'=-\\dfrac{1}{x^2}\\)"
                 },
                 {
@@ -6471,10 +6471,10 @@
                 },
                 {
                   "explain": "Add the two derivatives.",
-                  "work": "\\(f'(x)=\\dfrac{1}{x^2\\sqrt{1-\\frac{1}{x^2}}}-\\dfrac{1}{x^2\\sqrt{1-\\frac{1}{x^2}}}\\)"
+                  "work": "\\(f'(x)=\\dfrac{1}{x^2\\sqrt{1-x^{-2}}}-\\dfrac{1}{x^2\\sqrt{1-x^{-2}}}\\)"
                 },
                 {
-                  "explain": "The two results are opposites, so their sum is zero for every x > 1.",
+                  "explain": "The two results are opposites, so their sum is zero for every \\(x > 1\\).",
                   "work": "\\(f'(x)=0\\)"
                 }
               ],
@@ -6504,7 +6504,7 @@
               "hint": "A function with zero derivative is constant.",
               "steps": [
                 {
-                  "explain": "From part (ii) the gradient is zero, and f is continuous for x ≥ 1, so f is constant there.",
+                  "explain": "From part (ii) the gradient is zero, and f is continuous for \\(x \\ge 1\\), so f is constant there.",
                   "work": "\\(f(x)=C\\)"
                 },
                 {
@@ -6512,7 +6512,7 @@
                   "work": "\\(f'(x)=0,\\ x>1\\)"
                 },
                 {
-                  "explain": "A constant can be found from any value. Choose x = 1.",
+                  "explain": "A constant can be found from any value. Choose \\(x = 1\\).",
                   "work": "\\(C=f(1)=\\cos^{-1}1+\\sin^{-1}1\\)"
                 },
                 {
@@ -6524,7 +6524,7 @@
                   "work": "\\(\\cos^{-1}1=0,\\quad\\sin^{-1}1=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Therefore the identity holds for all x ≥ 1.",
+                  "explain": "Therefore the identity holds for all \\(x \\ge 1\\).",
                   "work": "\\(\\cos^{-1}\\dfrac{1}{x}+\\text{cosec}^{-1}x=\\dfrac{\\pi}{2}\\)"
                 }
               ],
@@ -6575,7 +6575,7 @@
                   "work": "\\(y=x\\times\\cos^{-1}x\\)"
                 },
                 {
-                  "explain": "The function is a product, so use (uv)′ = u′v + uv′.",
+                  "explain": "The function is a product, so use (uv)′ \\(=\\) u′v \\(+\\) uv′.",
                   "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
                 },
                 {
@@ -6642,7 +6642,7 @@
                   "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
                 },
                 {
-                  "explain": "Let u = 1 − x².",
+                  "explain": "Let \\(u = 1 - x^2\\).",
                   "work": "\\(du=-2x\\,dx\\)"
                 },
                 {
@@ -12545,7 +12545,7 @@
             },
             {
               "explain": "Add one to the power, then divide by the new power.",
-              "work": "\\(\\dfrac{u^{\\frac12}}{\\frac12}=2\\sqrt u\\)"
+              "work": "\\(2u^{\\frac12}=2\\sqrt u\\)"
             },
             {
               "explain": "Substitute the limits.",
@@ -18594,7 +18594,7 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Find \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^2x\\cos x\\,dx\\).",
-          "hint": "Let u = sin x.",
+          "hint": "Let \\(u = \\sin x\\).",
           "steps": [
             {
               "explain": "The integrand is a power of \\(\\sin x\\) multiplied by its derivative.",
@@ -18626,7 +18626,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B has the sign wrong. C forgets to divide by 3. D integrates u instead of u²."
+              "work": "B has the sign wrong. C forgets to divide by 3. D integrates u instead of \\(u^2\\)."
             }
           ],
           "keyPoints": [

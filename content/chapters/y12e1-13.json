@@ -10994,7 +10994,7 @@
                   "work": "\\(x^2=e^y+2e^{\\frac{y}{2}}+1\\)"
                 },
                 {
-                  "explain": "Recall that \\(\\int e^{ky}dy=\\frac1ke^{ky}\\). With \\(k=\\frac12\\) the factor is 2.",
+                  "explain": "Recall that \\(\\int e^{ky}dy=\\dfrac1ke^{ky}\\). With \\(k=\\dfrac12\\) the factor is 2.",
                   "work": "\\(\\int2e^{\\frac y2}dy=4e^{\\frac y2}\\)"
                 },
                 {
@@ -11006,14 +11006,14 @@
                   "work": "\\(e^p+4e^{\\frac p2}+p\\)"
                 },
                 {
-                  "explain": "Subtract the value at y = 0, which is 1 + 4 + 0 = 5.",
+                  "explain": "Subtract the value at \\(y = 0\\), which is \\(1 + 4 + 0 = 5\\).",
                   "work": "\\(V=\\pi\\left(e^p+4e^{\\frac{p}{2}}+p-5\\right)\\)"
                 }
               ],
               "keyPoints": [
                 {
                   "text": "about the \\(y\\)-axis",
-                  "note": "Integrate x² dy."
+                  "note": "Integrate \\(x^2\\) dy."
                 }
               ],
               "timeLimit": 60,
@@ -11033,7 +11033,7 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "It is given that the point \\(P\\) is moving in the positive direction along the \\(y\\)-axis at a constant rate of \\(0.2\\) cm/min. Find the rate at which the volume of the solid is increasing at the instant when \\(p=4\\), giving your answer correct to 2 significant figures.",
-              "hint": "Use the chain rule dV/dt = dV/dp × dp/dt.",
+              "hint": "Use the chain rule dV/dt \\(=\\) dV/dp \\(\\times\\) dp/dt.",
               "steps": [
                 {
                   "explain": "List what is given and what is wanted.",
@@ -11052,7 +11052,7 @@
                   "work": "\\(\\dfrac{d}{dp}4e^{\\frac p2}=2e^{\\frac p2}\\)"
                 },
                 {
-                  "explain": "Put p = 4.",
+                  "explain": "Put \\(p = 4\\).",
                   "work": "\\(\\dfrac{dV}{dp}=\\pi\\left(e^4+2e^2+1\\right)\\approx221.1\\)"
                 },
                 {
@@ -11060,7 +11060,7 @@
                   "work": "\\(e^4\\approx54.598,\\quad e^2\\approx7.389\\)"
                 },
                 {
-                  "explain": "Multiply by dp/dt = 0.2.",
+                  "explain": "Multiply by dp/dt \\(= 0.2\\).",
                   "work": "\\(\\dfrac{dV}{dt}=0.2\\times221.1\\approx44.2\\)"
                 },
                 {
@@ -11069,7 +11069,7 @@
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "B forgets to multiply by 0.2. C leaves out π. D leaves out most of the last two terms."
+                  "work": "B forgets to multiply by 0.2. C leaves out \\(\\pi\\). D leaves out most of the last two terms."
                 }
               ],
               "keyPoints": [

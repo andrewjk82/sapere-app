@@ -5163,11 +5163,11 @@
               "work": "\\(P(n):\\ 9^n+7=8M\\)"
             },
             {
-              "explain": "Prove the first case n = 1.",
+              "explain": "Prove the first case \\(n = 1\\).",
               "work": "\\(9^1+7=16=8\\times2\\)"
             },
             {
-              "explain": "Assume the statement is true for n = k, where p is an integer.",
+              "explain": "Assume the statement is true for \\(n = k\\), where p is an integer.",
               "work": "\\(9^k+7=8p\\)\n\\(9^k=8p-7\\)"
             },
             {
@@ -5175,7 +5175,7 @@
               "work": "\\(p\\ \\text{is an integer}\\)"
             },
             {
-              "explain": "Write the expression for n = k + 1 and split the power so that 9ᵏ appears.",
+              "explain": "Write the expression for \\(n = k + 1\\) and split the power so that 9ᵏ appears.",
               "work": "\\(9^{k+1}+7=9\\times9^k+7\\)"
             },
             {
@@ -5195,11 +5195,11 @@
               "work": "\\(9\\times8p=72p,\\quad9\\times7=63\\)"
             },
             {
-              "explain": "Take out the factor 8. Since 9p − 7 is an integer, the result is divisible by 8.",
+              "explain": "Take out the factor 8. Since \\(9p - 7\\) is an integer, the result is divisible by 8.",
               "work": "\\(=8(9p-7)\\)"
             },
             {
-              "explain": "Conclude: true for n = 1, and truth for k gives truth for k + 1, so it is true for all integers n ≥ 1.",
+              "explain": "Conclude: true for \\(n = 1\\), and truth for k gives truth for \\(k + 1\\), so it is true for all integers \\(n \\ge 1\\).",
               "work": "\\(\\therefore\\ 8\\mid 9^n+7\\)"
             }
           ],

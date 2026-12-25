@@ -4768,15 +4768,15 @@
               "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{1}{2\\times(-1)}\\)"
             },
             {
-              "explain": "At (−1, 1) the gradient is positive. This removes any graph whose segment there goes down.",
+              "explain": "At \\((-1\\), 1) the gradient is positive. This removes any graph whose segment there goes down.",
               "work": "\\(-\\dfrac{1}{2(-1)}=\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "At (1, 4) the gradient is −2, fairly steep and downwards.",
+              "explain": "At (1, 4) the gradient is \\(-2\\), fairly steep and downwards.",
               "work": "\\(-\\dfrac{4}{2(1)}=-2\\)"
             },
             {
-              "explain": "At (4, 4) the gradient is gentle: −½. Field D has −1 there and field C has −¼.",
+              "explain": "At (4, 4) the gradient is gentle: −½. Field D has \\(-1\\) there and field C has −¼.",
               "work": "\\(-\\dfrac{4}{2(4)}=-\\dfrac{1}{2}\\)"
             },
             {
@@ -4829,7 +4829,7 @@
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{3x^2+4}{2y}\\)"
             },
             {
-              "explain": "On the x-axis y = 0, so the gradient is undefined: each curve crosses the axis vertically.",
+              "explain": "On the x-axis \\(y = 0\\), so the gradient is undefined: each curve crosses the axis vertically.",
               "work": "\\(y=0\\Rightarrow\\dfrac{dy}{dx}\\ \\text{undefined}\\)"
             },
             {
@@ -8137,11 +8137,11 @@
               "work": "\\(\\int y^2dy=\\dfrac{y^3}{3},\\quad\\int x\\,dx=\\dfrac{x^2}{2}\\)"
             },
             {
-              "explain": "Use the condition y = 1 when x = −1 to find C.",
+              "explain": "Use the condition \\(y = 1\\) when \\(x = -1\\) to find C.",
               "work": "\\(1+\\dfrac{1}{3}=-\\dfrac{1}{2}+C\\)\n\\(C=\\dfrac{11}{6}\\)"
             },
             {
-              "explain": "Add \\(\\frac12\\) to both sides, using sixths.",
+              "explain": "Add \\(\\dfrac12\\) to both sides, using sixths.",
               "work": "\\(C=\\dfrac86+\\dfrac36\\)"
             },
             {
@@ -8153,7 +8153,7 @@
               "work": "\\(2y^3+3x^2+6y-11=0\\)"
             },
             {
-              "explain": "Check the point (−1, 1): 2 + 3 + 6 − 11 = 0.",
+              "explain": "Check the point \\((-1\\), 1): \\(2 + 3 + 6 - 11 = 0\\).",
               "work": "\\(0=0\\)"
             },
             {
@@ -8189,7 +8189,7 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Find the general solution of the differential equation \\(\\dfrac{dy}{dx}=\\dfrac{4x^3}{\\sin^2y}\\). You may leave your answer in terms of \\(y\\), \\(\\sin2y\\) and \\(x^4\\).",
-          "hint": "Separate, then use the double angle formula for sin²y.",
+          "hint": "Separate, then use the double angle formula for \\(\\sin ^2y\\).",
           "steps": [
             {
               "explain": "Multiply both sides by \\(\\sin^2y\\,dx\\) so each variable is on its own side.",
@@ -8200,7 +8200,7 @@
               "work": "\\(\\sin^2y\\,dy=4x^3\\,dx\\)"
             },
             {
-              "explain": "sin²y cannot be integrated directly, so rewrite it with cos 2y = 1 − 2 sin²y.",
+              "explain": "\\(\\sin ^2y\\) cannot be integrated directly, so rewrite it with \\(\\cos 2y = 1 - 2 \\sin ^2y\\).",
               "work": "\\(\\sin^2y=\\dfrac{1}{2}(1-\\cos2y)\\)"
             },
             {
@@ -8208,7 +8208,7 @@
               "work": "\\(\\int\\dfrac{1}{2}(1-\\cos2y)\\,dy=\\dfrac{y}{2}-\\dfrac{\\sin2y}{4}\\)"
             },
             {
-              "explain": "The integral of \\(\\cos2y\\) is \\(\\frac12\\sin2y\\).",
+              "explain": "The integral of \\(\\cos2y\\) is \\(\\dfrac12\\sin2y\\).",
               "work": "\\(\\dfrac12\\left(y-\\dfrac12\\sin2y\\right)\\)"
             },
             {
@@ -8225,7 +8225,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B has the sign wrong. C is twice the left side without doubling the right. D treats sin²y like a power of y."
+              "work": "B has the sign wrong. C is twice the left side without doubling the right. D treats \\(\\sin ^2y\\) like a power of y."
             }
           ],
           "keyPoints": [
@@ -12601,7 +12601,7 @@
                   "work": "\\(\\dfrac{1}{A}=\\dfrac{50-A}{A(50-A)}\\)\n\\(\\dfrac{1}{50-A}=\\dfrac{A}{A(50-A)}\\)"
                 },
                 {
-                  "explain": "Use the common denominator A(50 − A).",
+                  "explain": "Use the common denominator \\(A(50 - A)\\).",
                   "work": "\\(=\\dfrac{1}{50}\\times\\dfrac{(50-A)+A}{A(50-A)}\\)"
                 },
                 {
@@ -12639,7 +12639,7 @@
               "hint": "Separate variables and use part (i).",
               "steps": [
                 {
-                  "explain": "Turn the equation upside down to get \\(\\frac{dt}{dA}\\).",
+                  "explain": "Turn the equation upside down to get \\(\\dfrac{dt}{dA}\\).",
                   "work": "\\(\\dfrac{dt}{dA}=\\dfrac{25}{A(50-A)}\\)"
                 },
                 {
@@ -12647,15 +12647,15 @@
                   "work": "\\(dt=\\dfrac{25}{A(50-A)}\\,dA\\)"
                 },
                 {
-                  "explain": "Use part (i) to split the fraction. 25 × 1/50 = ½.",
+                  "explain": "Use part (i) to split the fraction. \\(25\\times\\dfrac{1}{50}=\\dfrac{1}{2}\\).",
                   "work": "\\(t=\\dfrac{1}{2}\\int\\left(\\dfrac{1}{A}+\\dfrac{1}{50-A}\\right)dA\\)"
                 },
                 {
-                  "explain": "Integrate. The second term gives a minus sign because of the −A.",
+                  "explain": "Integrate. The second term gives a minus sign because of the \\(-A\\).",
                   "work": "\\(t=\\dfrac{1}{2}\\ln\\left|\\dfrac{A}{50-A}\\right|+c\\)"
                 },
                 {
-                  "explain": "Use the log law \\(\\ln a-\\ln b=\\ln\\frac ab\\).",
+                  "explain": "Use the log law \\(\\ln a-\\ln b=\\ln\\dfrac ab\\).",
                   "work": "\\(\\ln A-\\ln(50-A)=\\ln\\dfrac{A}{50-A}\\)"
                 },
                 {
@@ -12671,11 +12671,11 @@
                   "work": "\\(A_0=\\dfrac{A(0)}{50-A(0)}\\)"
                 },
                 {
-                  "explain": "Use A = ½ when t = 0.",
-                  "work": "\\(A_0=\\dfrac{\\frac{1}{2}}{\\frac{99}{2}}=\\dfrac{1}{99}\\)"
+                  "explain": "Use \\(A =\\) ½ when \\(t = 0\\).",
+                  "work": "\\(A_0=\\dfrac{1}{2}\\div\\dfrac{99}{2}=\\dfrac{1}{99}\\)"
                 },
                 {
-                  "explain": "Cross multiply using \\(A_0=\\frac1{99}\\).",
+                  "explain": "Cross multiply using \\(A_0=\\dfrac1{99}\\).",
                   "work": "\\(\\dfrac{A}{50-A}=\\dfrac{e^{2t}}{99}\\)"
                 },
                 {
@@ -12687,7 +12687,7 @@
                   "work": "\\(99A+Ae^{2t}=50e^{2t}\\)"
                 },
                 {
-                  "explain": "Divide the top and bottom by e^(2t).",
+                  "explain": "Divide the top and bottom by \\(e^{2t}\\).",
                   "work": "\\(A=\\dfrac{50}{1+99e^{-2t}}\\)"
                 }
               ],
@@ -17641,18 +17641,18 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "A piece of hot metal is placed in a room with a surrounding air temperature of \\(15^\\circ\\)C and allowed to cool. It loses heat according to Newton’s law of cooling: \\(\\dfrac{dT}{dt}=-k(T-A)\\) where \\(T\\) is the temperature of the metal in degrees Celsius at time \\(t\\) minutes, \\(A\\) is the surrounding air temperature and \\(k\\) is a positive constant. After 5 minutes the temperature of the metal is \\(75^\\circ\\)C, and after a further 3 minutes it is \\(45^\\circ\\)C. What is the value of \\(k\\) in the above equation?",
-          "hint": "Compare the temperature excess above 15° at t = 5 and t = 8.",
+          "hint": "Compare the temperature excess above 15° at \\(t = 5\\) and \\(t = 8\\).",
           "steps": [
             {
               "explain": "Note the given values. The room temperature is the value the metal cools towards.",
               "work": "\\(A=15\\)"
             },
             {
-              "explain": "Newton’s law of cooling has the solution T = A + Be^(−kt). The air temperature A is 15.",
+              "explain": "Newton’s law of cooling has the solution \\(T=A+Be^{-kt}\\). The air temperature A is 15.",
               "work": "\\(T=15+Be^{-kt}\\)"
             },
             {
-              "explain": "At t = 5 the temperature is 75, so substitute these values.",
+              "explain": "At \\(t = 5\\) the temperature is 75, so substitute these values.",
               "work": "\\(75=15+Be^{-5k}\\)\n\\(Be^{-5k}=60\\)"
             },
             {
@@ -17660,7 +17660,7 @@
               "work": "\\(75-15=60\\)"
             },
             {
-              "explain": "“A further 3 minutes” means t = 5 + 3 = 8, not t = 3.",
+              "explain": "“A further 3 minutes” means \\(t = 5 + 3 = 8\\), not \\(t = 3\\).",
               "work": "\\(45=15+Be^{-8k}\\)\n\\(Be^{-8k}=30\\)"
             },
             {
@@ -17687,7 +17687,7 @@
           "keyPoints": [
             {
               "text": "further 3 minutes",
-              "note": "The second time is t = 8."
+              "note": "The second time is \\(t = 8\\)."
             }
           ],
           "timeLimit": 60,

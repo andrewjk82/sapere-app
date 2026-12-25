@@ -7304,7 +7304,7 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "By using \\(\\cos4\\theta=2\\cos^22\\theta-1\\), show that: \\(8\\cos^4\\theta-8\\cos^2\\theta+1-\\cos4\\theta=0\\).",
-              "hint": "Replace cos 2θ with 2cos²θ − 1.",
+              "hint": "Replace \\(\\cos 2\\theta\\) with \\(2cos^2\\theta - 1\\).",
               "steps": [
                 {
                   "explain": "The target contains only \\(\\cos\\theta\\) and \\(\\cos4\\theta\\). So rewrite \\(\\cos4\\theta\\) in terms of \\(\\cos\\theta\\) by using the double angle rule twice.",
@@ -7319,7 +7319,7 @@
                   "work": "\\(\\cos2\\theta=2\\cos^2\\theta-1\\)"
                 },
                 {
-                  "explain": "Replace cos 2θ using the double angle formula.",
+                  "explain": "Replace \\(\\cos 2\\theta\\) using the double angle formula.",
                   "work": "\\(\\cos4\\theta=2\\left(2\\cos^2\\theta-1\\right)^2-1\\)"
                 },
                 {
@@ -7339,7 +7339,7 @@
                   "work": "\\(=8\\cos^4\\theta-8\\cos^2\\theta+1\\)"
                 },
                 {
-                  "explain": "Subtract cos 4θ from both sides.",
+                  "explain": "Subtract \\(\\cos 4\\theta\\) from both sides.",
                   "work": "\\(8\\cos^4\\theta-8\\cos^2\\theta+1-\\cos4\\theta=0\\)"
                 }
               ],
@@ -7373,7 +7373,7 @@
                   "work": "\\(x^4=\\cos^4\\theta,\\quad x^2=\\cos^2\\theta\\)"
                 },
                 {
-                  "explain": "Substitute x = cos θ.",
+                  "explain": "Substitute \\(x = \\cos \\theta\\).",
                   "work": "\\(16\\cos^4\\theta-16\\cos^2\\theta+2-\\sqrt2=0\\)"
                 },
                 {
@@ -7397,7 +7397,7 @@
                   "work": "\\(2\\cos4\\theta=\\sqrt2\\)"
                 },
                 {
-                  "explain": "Solve for cos 4θ.",
+                  "explain": "Solve for \\(\\cos 4\\theta\\).",
                   "work": "\\(\\cos4\\theta=\\dfrac{\\sqrt2}{2}\\)"
                 }
               ],
@@ -7424,10 +7424,10 @@
               "type": "review",
               "difficulty": "hard",
               "stem": "Hence, prove that \\(\\cos^2\\dfrac{\\pi}{16}\\cos^2\\dfrac{7\\pi}{16}=\\dfrac{2-\\sqrt2}{16}\\).",
-              "hint": "Treat the equation as a quadratic in x².",
+              "hint": "Treat the equation as a quadratic in \\(x^2\\).",
               "steps": [
                 {
-                  "explain": "The angles \\(\\frac{\\pi}{16}\\) in the target suggest solving \\(\\cos4\\theta=\\frac{\\sqrt2}{2}\\) from part (ii).",
+                  "explain": "The angles \\(\\dfrac{\\pi}{16}\\) in the target suggest solving \\(\\cos4\\theta=\\dfrac{\\sqrt2}{2}\\) from part (ii).",
                   "work": "\\(\\cos4\\theta=\\cos\\dfrac{\\pi}{4}\\)"
                 },
                 {
@@ -7443,7 +7443,7 @@
                   "work": "\\(\\theta=\\dfrac{\\pi}{16},\\ \\dfrac{7\\pi}{16},\\ \\dfrac{9\\pi}{16},\\ \\dfrac{15\\pi}{16}\\)"
                 },
                 {
-                  "explain": "Let m = x². The equation becomes a quadratic.",
+                  "explain": "Let \\(m = x^2\\). The equation becomes a quadratic.",
                   "work": "\\(16m^2-16m+2-\\sqrt2=0\\)"
                 },
                 {
@@ -7451,7 +7451,7 @@
                   "work": "\\(16x^4-16x^2+2-\\sqrt2=0\\)"
                 },
                 {
-                  "explain": "Its roots are the values of cos²θ. The angles π/16 and 7π/16 give two different values, so they are the two roots.",
+                  "explain": "Its roots are the values of \\(\\cos ^2\\theta\\). The angles \\(\\dfrac{\\pi }{16}\\) and \\(\\dfrac{7\\pi }{16}\\) give two different values, so they are the two roots.",
                   "work": "\\(m=\\cos^2\\dfrac{\\pi}{16},\\quad m=\\cos^2\\dfrac{7\\pi}{16}\\)"
                 },
                 {
@@ -7463,7 +7463,7 @@
                   "work": "\\(a=16,\\quad c=2-\\sqrt2\\)"
                 },
                 {
-                  "explain": "The product of the roots of am² + bm + c = 0 is c/a.",
+                  "explain": "The product of the roots of am² \\(+\\) bm \\(+ c = 0\\) is c/a.",
                   "work": "\\(\\cos^2\\dfrac{\\pi}{16}\\cos^2\\dfrac{7\\pi}{16}=\\dfrac{2-\\sqrt2}{16}\\)"
                 },
                 {
@@ -17595,14 +17595,14 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Which of the following is equal to \\(\\sin x+\\sqrt3\\cos x\\)?",
-          "hint": "Expand R sin(x + α) and match coefficients.",
+          "hint": "Expand \\(R \\sin (x + \\alpha )\\) and match coefficients.",
           "steps": [
             {
               "explain": "Every option is a single sine wave, so combine the two terms. The compound angle formula is:",
               "work": "\\(\\sin(x+\\alpha)=\\sin x\\cos\\alpha+\\cos x\\sin\\alpha\\)"
             },
             {
-              "explain": "We want one sine wave, so write the expression as R sin(x + α) and expand it with the compound angle formula.",
+              "explain": "We want one sine wave, so write the expression as \\(R \\sin (x + \\alpha )\\) and expand it with the compound angle formula.",
               "work": "\\(R\\sin(x+\\alpha)=R\\cos\\alpha\\sin x+R\\sin\\alpha\\cos x\\)"
             },
             {
@@ -17614,7 +17614,7 @@
               "work": "\\(a=1,\\quad b=\\sqrt3\\)"
             },
             {
-              "explain": "Square and add the two equations. Since cos²α + sin²α = 1, this gives R.",
+              "explain": "Square and add the two equations. Since \\(\\cos ^2\\alpha + \\sin ^2\\alpha = 1\\), this gives R.",
               "work": "\\(R^2=1^2+(\\sqrt3)^2=4\\)\n\\(R=2\\)"
             },
             {
@@ -17622,7 +17622,7 @@
               "work": "\\(R^2(\\cos^2\\alpha+\\sin^2\\alpha)=1+3\\)"
             },
             {
-              "explain": "Divide the second equation by the first to find α. Both sine and cosine are positive, so α is in the first quadrant.",
+              "explain": "Divide the second equation by the first to find \\(\\alpha\\). Both sine and cosine are positive, so \\(\\alpha\\) is in the first quadrant.",
               "work": "\\(\\tan\\alpha=\\sqrt3\\)\n\\(\\alpha=\\dfrac{\\pi}{3}\\)"
             },
             {
@@ -17630,7 +17630,7 @@
               "work": "\\(\\dfrac{R\\sin\\alpha}{R\\cos\\alpha}=\\dfrac{\\sqrt3}{1}\\)"
             },
             {
-              "explain": "Write the final form and check at x = 0: both sides equal √3.",
+              "explain": "Write the final form and check at \\(x = 0\\): both sides equal \\(\\sqrt{3}\\).",
               "work": "\\(2\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
             },
             {

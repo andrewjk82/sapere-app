@@ -2908,11 +2908,11 @@
                   "work": "\\(f(x)=x^3+x^2+px+q\\)"
                 },
                 {
-                  "explain": "The factor theorem says that if (x − a) is a factor then f(a) = 0.",
+                  "explain": "The factor theorem says that if \\((x - a)\\) is a factor then \\(f(a) = 0\\).",
                   "work": "\\(f(3)=0,\\quad f(-2)=0\\)"
                 },
                 {
-                  "explain": "Substitute x = 3.",
+                  "explain": "Substitute \\(x = 3\\).",
                   "work": "\\(27+9+3p+q=0\\)\n\\(3p+q=-36\\)"
                 },
                 {
@@ -2920,7 +2920,7 @@
                   "work": "\\(36+3p+q=0\\)"
                 },
                 {
-                  "explain": "Substitute x = −2.",
+                  "explain": "Substitute \\(x = -2\\).",
                   "work": "\\(-8+4-2p+q=0\\)\n\\(-2p+q=4\\)"
                 },
                 {
@@ -2945,7 +2945,7 @@
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "B has the signs reversed. C swaps p and q. D does not give f(−2) = 0."
+                  "work": "B has the signs reversed. C swaps p and q. D does not give \\(f(-2) = 0\\)."
                 }
               ],
               "keyPoints": [
@@ -2999,11 +2999,11 @@
                   "work": "\\((x^2-x-6)(x+c)=x^3+x^2-8x-12\\)"
                 },
                 {
-                  "explain": "The polynomial is a monic cubic, so the remaining factor is (x + c). Compare the constant terms.",
+                  "explain": "The polynomial is a monic cubic, so the remaining factor is \\((x + c)\\). Compare the constant terms.",
                   "work": "\\(-6c=-12\\)\n\\(c=2\\)"
                 },
                 {
-                  "explain": "So (x + 2) appears twice. Check the x² term: −3 + 2 + 2 = 1, which is correct.",
+                  "explain": "So \\((x + 2)\\) appears twice. Check the \\(x^2\\) term: \\(-3 + 2 + 2 = 1\\), which is correct.",
                   "work": "\\(f(x)=(x-3)(x+2)^2\\)"
                 },
                 {
