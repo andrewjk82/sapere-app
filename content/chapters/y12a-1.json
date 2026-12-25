@@ -37660,6 +37660,229 @@
             "1311"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "James has some sticks that are all of the same length. He arranges them in squares and has made the following 3 rows of patterns. He notices that 4 sticks are required to make the single square in the first row, 7 sticks in the second row and in the third row he needs 10 sticks to make 3 squares.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"80.0\" y=\"20.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"215.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Row 1</text><rect x=\"60.0\" y=\"60.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"100.0\" y=\"60.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"215.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Row 2</text><rect x=\"40.0\" y=\"100.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"80.0\" y=\"100.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"120.0\" y=\"100.0\" width=\"40.0\" height=\"40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"215.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Row 3</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q17a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find an expression, in terms of \\(n\\), for the number of sticks required to make a similar arrangement of \\(n\\) squares in the \\(n\\)th row.",
+              "hint": "The numbers 4, 7, 10 increase by the same amount.",
+              "steps": [
+                {
+                  "explain": "List the sticks in the first three rows.",
+                  "work": "\\(4,\\ 7,\\ 10\\)"
+                },
+                {
+                  "explain": "Each new square adds 3 sticks, so this is an arithmetic sequence.",
+                  "work": "\\(a=4,\\quad d=3\\)"
+                },
+                {
+                  "explain": "Use the nth term formula.",
+                  "work": "\\(T_n=a+(n-1)d\\)"
+                },
+                {
+                  "explain": "Substitute and simplify.",
+                  "work": "\\(T_n=4+3(n-1)=3n+1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(4n\\) ignores the shared sides. \\(3n + 4\\) and \\(4n - 1\\) do not give 4 when \\(n = 1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Check with \\(n = 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3n+1\\)",
+                "\\(4n\\)",
+                "\\(3n+4\\)",
+                "\\(4n-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q17b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "James continues to make squares following the same pattern. He makes 4 squares in the fourth row and so on until he has completed 10 rows. Find the total number of sticks James uses in making these 10 rows.",
+              "hint": "Add the first 10 terms of the arithmetic series.",
+              "steps": [
+                {
+                  "explain": "We need the sum of 10 rows, not just the \\(10th\\) row.",
+                  "work": "\\(S_n=\\dfrac n2\\left[2a+(n-1)d\\right]\\)"
+                },
+                {
+                  "explain": "Substitute \\(n = 10\\), \\(a = 4\\) and \\(d = 3\\).",
+                  "work": "\\(S_{10}=\\dfrac{10}{2}\\left[8+9\\times3\\right]\\)"
+                },
+                {
+                  "explain": "Work inside the bracket.",
+                  "work": "\\(8+27=35\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(S_{10}=5\\times35=175\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "31 is only the tenth row. 350 forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total",
+                  "note": "A total means a series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "175",
+                "31",
+                "160",
+                "350"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q17c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "James started with 1750 sticks. Given that James continues the pattern to complete \\(k\\) rows but does not have sufficient sticks to complete the \\((k+1)\\)th row. Show that \\(k\\) satisfies \\((3k-100)(k+35)<0\\).",
+              "hint": "Write the sum of \\(k\\) rows and compare it with 1750.",
+              "steps": [
+                {
+                  "explain": "The sticks used in k rows is the sum of the series.",
+                  "work": "\\(S_k=\\dfrac k2\\left[8+3(k-1)\\right]\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(S_k=\\dfrac k2(3k+5)\\)"
+                },
+                {
+                  "explain": "He cannot use more than he has. Since 1750 does not equal any such sum, the inequality is strict.",
+                  "work": "\\(\\dfrac k2(3k+5)<1750\\)"
+                },
+                {
+                  "explain": "Multiply by 2 and bring everything to one side.",
+                  "work": "\\(3k^2+5k-3500<0\\)"
+                },
+                {
+                  "explain": "Expand the required factors to check they match.",
+                  "work": "\\((3k-100)(k+35)=3k^2+5k-3500\\)"
+                },
+                {
+                  "explain": "So k satisfies the inequality.",
+                  "work": "\\((3k-100)(k+35)<0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use the sum formula."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "17c",
+                "origin": "teacher"
+              },
+              "answer": "\\(S_k=\\dfrac k2(3k+5)<1750\\Rightarrow3k^2+5k-3500<0\\Rightarrow(3k-100)(k+35)<0\\).",
+              "manual": true
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q17d",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the value of \\(k\\)?",
+              "hint": "Solve the inequality and take the largest whole number.",
+              "steps": [
+                {
+                  "explain": "The expression is a parabola opening upwards, so it is negative between its zeros.",
+                  "work": "\\(-35<k<\\dfrac{100}{3}\\)"
+                },
+                {
+                  "explain": "Write the upper limit as a decimal.",
+                  "work": "\\(\\dfrac{100}{3}\\approx33.3\\)"
+                },
+                {
+                  "explain": "k counts complete rows, so take the largest whole number below this.",
+                  "work": "\\(k=33\\)"
+                },
+                {
+                  "explain": "Check: 33 rows fit but 34 do not.",
+                  "work": "\\(S_{33}=1716,\\quad S_{34}=1819\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "34 needs 1819 sticks. 35 and 100 are far too many rows."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value",
+                  "note": "Whole rows only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "17d",
+                "origin": "teacher"
+              },
+              "options": [
+                "33",
+                "34",
+                "35",
+                "100"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -55592,6 +55815,57 @@
             "\\(\\dfrac{1+t^2}{t^2}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q13b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What are the possible values of \\(a\\) if \\(1+2a+4a^2+8a^3+\\cdots\\) is to have a limiting sum?",
+          "hint": "A limiting sum exists only when \\(-1<r<1\\).",
+          "steps": [
+            {
+              "explain": "Find the common ratio by dividing the second term by the first.",
+              "work": "\\(r=\\dfrac{2a}{1}=2a\\)"
+            },
+            {
+              "explain": "A geometric series has a limiting sum when the ratio is between −1 and 1.",
+              "work": "\\(-1<2a<1\\)"
+            },
+            {
+              "explain": "Divide all parts by 2.",
+              "work": "\\(-\\dfrac12<a<\\dfrac12\\)"
+            },
+            {
+              "explain": "Negative values are allowed, because the ratio may be negative.",
+              "work": "\\(a=-0.25\\Rightarrow r=-0.5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses a as the ratio. C multiplies by 2 instead of dividing. D leaves out negative ratios."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "\\(|r| < 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac12<a<\\dfrac12\\)",
+            "\\(-1<a<1\\)",
+            "\\(-2<a<2\\)",
+            "\\(0<a<\\dfrac12\\)"
+          ],
+          "answer": 0
         }
       ]
     },

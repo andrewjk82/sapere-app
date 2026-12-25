@@ -13641,6 +13641,369 @@
             "number": "36",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Initially, a water tank holds 800 litres of water. Water drains from the bottom of the tank at a rate of \\(\\dfrac{dV}{dt}\\) litres per minute where \\(\\dfrac{dV}{dt}=-100t\\) after \\(t\\) minutes. How long does it take the tank to empty?",
+          "hint": "Integrate the rate, use the starting volume, then set \\(V=0\\).",
+          "steps": [
+            {
+              "explain": "The volume is the integral of its rate of change.",
+              "work": "\\(V=\\int-100t\\,dt\\)"
+            },
+            {
+              "explain": "Integrate, adding a constant.",
+              "work": "\\(V=-50t^2+C\\)"
+            },
+            {
+              "explain": "\\(At t = 0\\) the tank holds 800 litres.",
+              "work": "\\(800=C\\)\n\\(V=800-50t^2\\)"
+            },
+            {
+              "explain": "The tank is empty when \\(V = 0\\).",
+              "work": "\\(800-50t^2=0\\)"
+            },
+            {
+              "explain": "Solve, keeping the positive time.",
+              "work": "\\(t^2=16\\)\n\\(t=4\\ \\text{minutes}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "8 comes from treating the rate as a constant 100. 2 and 6 do not make V zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tank to empty",
+              "note": "Empty means \\(V = 0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "2 minutes",
+            "4 minutes",
+            "6 minutes",
+            "8 minutes"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q21",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is moving in a straight line. Initially, it is travelling to the left at 1 cm/min. Its acceleration as a function of time \\((t)\\) is given by \\(a=\\pi\\cos\\pi t+\\pi\\sin\\pi t\\) for \\(0\\le t\\le2\\) where time and displacement are measured in minutes and cm respectively.",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q21a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find when the particle changes its direction for the first time.",
+              "hint": "Integrate to get velocity, then solve \\(v=0\\).",
+              "steps": [
+                {
+                  "explain": "Velocity is the integral of acceleration.",
+                  "work": "\\(v=\\sin\\pi t-\\cos\\pi t+C\\)"
+                },
+                {
+                  "explain": "Moving left at 1 cm per minute means \\(v = -1\\) at \\(t = 0\\).",
+                  "work": "\\(-1=0-1+C\\)\n\\(C=0\\)"
+                },
+                {
+                  "explain": "A change of direction needs zero velocity.",
+                  "work": "\\(\\sin\\pi t=\\cos\\pi t\\)"
+                },
+                {
+                  "explain": "Divide by the cosine.",
+                  "work": "\\(\\tan\\pi t=1\\)"
+                },
+                {
+                  "explain": "Take the first positive solution.",
+                  "work": "\\(\\pi t=\\dfrac{\\pi}{4}\\)\n\\(t=\\dfrac14\\)"
+                },
+                {
+                  "explain": "Check that the sign changes: negative before, positive after.",
+                  "work": "\\(v(0)=-1,\\quad v\\left(\\dfrac12\\right)=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "At the other times the velocity is not zero for the first time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "changes its direction",
+                  "note": "\\(v = 0\\) with a sign change."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac14\\) min",
+                "\\(t=\\dfrac12\\) min",
+                "\\(t=\\dfrac34\\) min",
+                "\\(t=1\\) min"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q21b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the exact total distance travelled in the first half a minute.",
+              "hint": "The particle turns at \\(t=\\dfrac14\\), so add the two distances separately.",
+              "steps": [
+                {
+                  "explain": "Integrate the velocity to get displacement.",
+                  "work": "\\(x=-\\dfrac{\\cos\\pi t}{\\pi}-\\dfrac{\\sin\\pi t}{\\pi}+D\\)"
+                },
+                {
+                  "explain": "Distances do not depend on D, so take \\(D = 0\\). Find the position at the start.",
+                  "work": "\\(x(0)=-\\dfrac1\\pi\\)"
+                },
+                {
+                  "explain": "Position at the turning time.",
+                  "work": "\\(x\\left(\\dfrac14\\right)=-\\dfrac{\\sqrt2}{\\pi}\\)"
+                },
+                {
+                  "explain": "Position at half a minute.",
+                  "work": "\\(x\\left(\\dfrac12\\right)=-\\dfrac1\\pi\\)"
+                },
+                {
+                  "explain": "Add the two distances, each taken as positive.",
+                  "work": "\\(\\dfrac{\\sqrt2-1}{\\pi}+\\dfrac{\\sqrt2-1}{\\pi}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{2(\\sqrt2-1)}{\\pi}\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0 is the displacement, not the distance. The last option counts only one leg."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Split at the turning point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2(\\sqrt2-1)}{\\pi}\\) cm",
+                "\\(0\\) cm",
+                "\\(\\dfrac{2\\sqrt2}{\\pi}\\) cm",
+                "\\(\\dfrac{\\sqrt2-1}{\\pi}\\) cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "21",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "After a week of heavy rain, the local dam starts to fill until at 10am on Sunday the dam overflows into the river. At time \\(t\\) (hours after the dam begins spilling), the height \\((H)\\) of the river changes at the rate of \\(\\left[1-\\dfrac{t}{20}\\right]\\) metres per hour. Initially the height of the river is 5 metres.",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q31a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the height of the river is given by the formula \\(H=-\\dfrac{t^2}{40}+t+5\\).",
+              "hint": "Integrate the rate and use the starting height.",
+              "steps": [
+                {
+                  "explain": "Height is the integral of its rate of change.",
+                  "work": "\\(H=\\int\\left(1-\\dfrac{t}{20}\\right)dt\\)"
+                },
+                {
+                  "explain": "Integrate each term.",
+                  "work": "\\(H=t-\\dfrac{t^2}{40}+C\\)"
+                },
+                {
+                  "explain": "\\(At t = 0\\) the height is 5.",
+                  "work": "\\(5=0-0+C\\)\n\\(C=5\\)"
+                },
+                {
+                  "explain": "Write the formula.",
+                  "work": "\\(H=-\\dfrac{t^2}{40}+t+5\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Do not forget the constant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(H=\\int\\left(1-\\dfrac t{20}\\right)dt=t-\\dfrac{t^2}{40}+C\\) and \\(H(0)=5\\) gives \\(C=5\\).",
+              "manual": true
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the maximum height of the river during this flood.",
+              "hint": "The height is greatest when the rate is zero.",
+              "steps": [
+                {
+                  "explain": "A maximum needs a zero rate of change.",
+                  "work": "\\(1-\\dfrac{t}{20}=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=20\\)"
+                },
+                {
+                  "explain": "The rate changes from positive to negative, so it is a maximum.",
+                  "work": "\\(+\\to0\\to-\\)"
+                },
+                {
+                  "explain": "Substitute into H.",
+                  "work": "\\(H=-\\dfrac{400}{40}+20+5\\)"
+                },
+                {
+                  "explain": "Calculate.",
+                  "work": "\\(H=15\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "20 is the time, not the height. The others do not use the formula correctly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "Rate \\(= 0\\), then substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "15 m",
+                "20 m",
+                "10 m",
+                "25 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q31c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "A bridge over this river will be flooded and closed once the height of the river reaches 12.5 metres. At what time(s) and day(s) will the bridge be closed and reopened?",
+              "hint": "Solve \\(H=12.5\\) for both values of \\(t\\).",
+              "steps": [
+                {
+                  "explain": "Set the height equal to 12.5.",
+                  "work": "\\(-\\dfrac{t^2}{40}+t+5=12.5\\)"
+                },
+                {
+                  "explain": "Multiply by −40 and collect.",
+                  "work": "\\(t^2-40t+300=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((t-10)(t-30)=0\\)"
+                },
+                {
+                  "explain": "The river reaches the bridge at the first time and drops below it at the second.",
+                  "work": "\\(t=10,\\quad t=30\\)"
+                },
+                {
+                  "explain": "Add 10 hours to 10 am Sunday.",
+                  "work": "8 pm Sunday"
+                },
+                {
+                  "explain": "Add 30 hours to 10 am Sunday.",
+                  "work": "4 pm Monday"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other answers count the hours from the wrong start time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "closed and reopened",
+                  "note": "t counts from 10 am Sunday."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "Closed 8 pm Sunday, reopened 4 pm Monday",
+                "Closed 8 pm Sunday, reopened 8 am Monday",
+                "Closed 10 pm Sunday, reopened 6 pm Monday",
+                "Closed 8 am Sunday, reopened 4 am Monday"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "31",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19637,6 +20000,184 @@
             "36 290"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a laboratory, a food product is heated in an oven at 210° C in an effort to kill harmful bacteria. The number of bacteria recorded when the food product is first placed in the oven is 1800. After ten minutes the number of bacteria recorded is 550. It is found that \\(N\\), the number of bacteria remaining \\(t\\) minutes after being in the oven is given by \\(N=Ae^{-kt}\\) where \\(A\\) and \\(k\\) are constants.",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q30a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the value of \\(A\\).",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "At the start \\(t = 0\\).",
+                  "work": "\\(1800=Ae^{0}\\)"
+                },
+                {
+                  "explain": "Any number to the power zero is 1.",
+                  "work": "\\(e^0=1\\)"
+                },
+                {
+                  "explain": "So A is the starting number.",
+                  "work": "\\(A=1800\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "550 is the count at 10 minutes, 210 is the oven temperature and 1250 is the number killed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value",
+                  "note": "A is the initial amount."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "1800",
+                "550",
+                "210",
+                "1250"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate the value of \\(k\\) correct to 4 decimal places.",
+              "hint": "Use \\(N=550\\) when \\(t=10\\).",
+              "steps": [
+                {
+                  "explain": "Substitute the second reading.",
+                  "work": "\\(550=1800e^{-10k}\\)"
+                },
+                {
+                  "explain": "Divide by 1800.",
+                  "work": "\\(e^{-10k}=\\dfrac{550}{1800}\\)"
+                },
+                {
+                  "explain": "Take natural logs of both sides.",
+                  "work": "\\(-10k=\\ln\\dfrac{11}{36}\\)"
+                },
+                {
+                  "explain": "Divide by −10.",
+                  "work": "\\(k=-\\dfrac1{10}\\ln\\dfrac{11}{36}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(k\\approx0.1186\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The sign is already in the formula, so k is positive. 0.0515 uses log base 10. 0.3056 is the fraction left."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "4 decimal places",
+                  "note": "Keep the sign of the exponent."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.1186",
+                "−0.1186",
+                "0.0515",
+                "0.3056"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q30c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If an acceptable number of bacteria present is 100 or less, For how long should the food product to be in the oven? Express your answer to the nearest minute.",
+              "hint": "Solve \\(1800e^{-kt}\\le100\\).",
+              "steps": [
+                {
+                  "explain": "Set up the condition.",
+                  "work": "\\(1800e^{-0.1186t}\\le100\\)"
+                },
+                {
+                  "explain": "Divide by 1800.",
+                  "work": "\\(e^{-0.1186t}\\le\\dfrac1{18}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(-0.1186t\\le-\\ln18\\)"
+                },
+                {
+                  "explain": "Divide by a negative number and reverse the sign.",
+                  "work": "\\(t\\ge\\dfrac{\\ln18}{0.1186}\\approx24.37\\)"
+                },
+                {
+                  "explain": "24 minutes is not long enough, so give the next whole minute.",
+                  "work": "\\(t=25\\ \\text{minutes}\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\(N(24)\\approx104,\\quad N(25)\\approx93\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "After 24 minutes there are still more than 100 bacteria. 18 and 30 do not come from the equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "100 or less",
+                  "note": "Round up to be safe."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "options": [
+                "25 minutes",
+                "24 minutes",
+                "18 minutes",
+                "30 minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     }

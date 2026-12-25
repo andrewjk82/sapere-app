@@ -15780,6 +15780,124 @@
             "number": "33",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q12",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A continuous random variable, \\(T\\), represents the time taken in days to show symptoms after contracting a virus. It has the following probability density function. \\(f(x)=\\dfrac{k}{2t-1}\\) for \\(1\\le t\\le14\\), and \\(f(x)=0\\) for \\(0\\le t<1\\) or \\(t>14\\).",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q12a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(k=\\dfrac{2}{\\ln27}\\).",
+              "hint": "The total probability is 1.",
+              "steps": [
+                {
+                  "explain": "For a probability density function the total area is 1.",
+                  "work": "\\(\\int_1^{14}\\dfrac{k}{2t-1}\\,dt=1\\)"
+                },
+                {
+                  "explain": "The derivative of \\(2t - 1\\) is 2, so the integral is half a logarithm.",
+                  "work": "\\(k\\left[\\dfrac12\\ln(2t-1)\\right]_1^{14}=1\\)"
+                },
+                {
+                  "explain": "Substitute the upper and lower limits.",
+                  "work": "\\(\\dfrac k2\\left(\\ln27-\\ln1\\right)=1\\)"
+                },
+                {
+                  "explain": "\\(\\ln 1 = 0\\).",
+                  "work": "\\(\\dfrac k2\\ln27=1\\)"
+                },
+                {
+                  "explain": "Make k the subject.",
+                  "work": "\\(k=\\dfrac{2}{\\ln27}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Total area equals 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "12a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\displaystyle\\int_1^{14}\\dfrac{k}{2t-1}dt=\\dfrac k2\\ln27=1\\), so \\(k=\\dfrac{2}{\\ln27}\\).",
+              "manual": true
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q12b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "After how many days will a person have a 75% chance of showing symptoms after they have contracted the virus?",
+              "hint": "Set the cumulative probability from 1 to \\(T\\) equal to 0.75.",
+              "steps": [
+                {
+                  "explain": "A 75% chance of showing symptoms by day T means the area from 1 to T is 0.75.",
+                  "work": "\\(\\int_1^{T}\\dfrac{k}{2t-1}\\,dt=0.75\\)"
+                },
+                {
+                  "explain": "Integrate and substitute k.",
+                  "work": "\\(\\dfrac k2\\ln(2T-1)=\\dfrac{\\ln(2T-1)}{\\ln27}\\)"
+                },
+                {
+                  "explain": "Set this equal to 0.75.",
+                  "work": "\\(\\ln(2T-1)=0.75\\ln27\\)"
+                },
+                {
+                  "explain": "Use the log law to move 0.75 to a power.",
+                  "work": "\\(2T-1=27^{0.75}\\approx11.845\\)"
+                },
+                {
+                  "explain": "Solve for T.",
+                  "work": "\\(T\\approx\\dfrac{12.845}{2}\\approx6.4\\ \\text{days}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "10.5 is about 75% of 14, which assumes the density is uniform. The other values do not give an area of 0.75."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "75% chance",
+                  "note": "Use the area from 1 to T."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "12b",
+                "origin": "teacher"
+              },
+              "options": [
+                "About 6.4 days",
+                "About 10.5 days",
+                "About 7.8 days",
+                "About 3.2 days"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

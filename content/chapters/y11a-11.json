@@ -7868,6 +7868,65 @@
             "number": "21",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q25",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve \\(2\\cos\\left[2\\left(x-\\dfrac{\\pi}{6}\\right)\\right]=1\\) in the domain \\([0,2\\pi]\\).",
+          "hint": "Let \\(u=2x-\\dfrac{\\pi}{3}\\) and find the domain of \\(u\\).",
+          "steps": [
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(\\cos\\left(2x-\\dfrac{\\pi}{3}\\right)=\\dfrac12\\)"
+            },
+            {
+              "explain": "Change the domain to match the new angle \\(u = 2x - \\pi \\div 3\\).",
+              "work": "\\(-\\dfrac{\\pi}{3}\\le u\\le\\dfrac{11\\pi}{3}\\)"
+            },
+            {
+              "explain": "Cosine is one half at \\(\\pi \\div 3\\), and also in the fourth quadrant.",
+              "work": "\\(u=\\pm\\dfrac{\\pi}{3}+2n\\pi\\)"
+            },
+            {
+              "explain": "List every solution inside the new domain.",
+              "work": "\\(u=-\\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3},\\ \\dfrac{7\\pi}{3},\\ \\dfrac{11\\pi}{3}\\)"
+            },
+            {
+              "explain": "Turn each back into x.",
+              "work": "\\(x=\\dfrac{u+\\dfrac{\\pi}{3}}{2}\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(x=0,\\ \\dfrac{\\pi}{3},\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ 2\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C miss solutions from a second turn. D forgets the shift."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Include both endpoints."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac{\\pi}{3},\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ 2\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)",
+            "\\(x=0,\\ \\dfrac{\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{2},\\ \\dfrac{7\\pi}{6},\\ \\dfrac{3\\pi}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14128,6 +14187,70 @@
             "number": "35",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q18b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The sign for ‘Pizza \\(\\pi\\)’ restaurant is in the shape of a circle with a sector cut out of it. The sector has an angle \\(\\dfrac{\\pi}{3}\\). If the area of the sign is \\(30\\pi\\), what is the radius of the circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M120.0 115.0 L208.6 130.6 L209.5 124.8 L209.9 118.9 L210.0 113.0 L209.7 107.2 L209.0 101.3 L207.9 95.5 L206.4 89.8 L204.6 84.2 L202.4 78.8 L199.8 73.4 L196.9 68.3 L193.7 63.4 L190.2 58.7 L186.4 54.2 L182.2 50.0 L177.9 46.1 L173.2 42.4 L168.4 39.1 L163.3 36.1 L158.0 33.4 L152.6 31.1 L147.1 29.2 L141.4 27.6 L135.6 26.4 L129.8 25.5 L123.9 25.1 L118.0 25.0 L112.2 25.3 L106.3 26.0 L100.5 27.1 L94.8 28.6 L89.2 30.4 L83.8 32.6 L78.4 35.2 L73.3 38.1 L68.4 41.3 L63.7 44.8 L59.2 48.6 L55.0 52.8 L51.1 57.1 L47.4 61.8 L44.1 66.6 L41.1 71.7 L38.4 77.0 L36.1 82.4 L34.2 87.9 L32.6 93.6 L31.4 99.4 L30.5 105.2 L30.1 111.1 L30.0 117.0 L30.3 122.8 L31.0 128.7 L32.1 134.5 L33.6 140.2 L35.4 145.8 L37.6 151.2 L40.2 156.6 L43.1 161.7 L46.3 166.6 L49.8 171.3 L53.6 175.8 L57.8 180.0 L62.1 183.9 L66.8 187.6 L71.6 190.9 L76.7 193.9 L82.0 196.6 L87.4 198.9 L92.9 200.8 L98.6 202.4 L104.4 203.6 L110.2 204.5 L116.1 204.9 L122.0 205.0 L127.8 204.7 L133.7 204.0 L139.5 202.9 L145.2 201.4 L150.8 199.6Z\" fill=\"#e5e7eb\" fill-opacity=\"1\"/><polyline points=\"120.0,115.0 208.6,130.6 209.5,124.8 209.9,118.9 210.0,113.0 209.7,107.2 209.0,101.3 207.9,95.5 206.4,89.8 204.6,84.2 202.4,78.8 199.8,73.4 196.9,68.3 193.7,63.4 190.2,58.7 186.4,54.2 182.2,50.0 177.9,46.1 173.2,42.4 168.4,39.1 163.3,36.1 158.0,33.4 152.6,31.1 147.1,29.2 141.4,27.6 135.6,26.4 129.8,25.5 123.9,25.1 118.0,25.0 112.2,25.3 106.3,26.0 100.5,27.1 94.8,28.6 89.2,30.4 83.8,32.6 78.4,35.2 73.3,38.1 68.4,41.3 63.7,44.8 59.2,48.6 55.0,52.8 51.1,57.1 47.4,61.8 44.1,66.6 41.1,71.7 38.4,77.0 36.1,82.4 34.2,87.9 32.6,93.6 31.4,99.4 30.5,105.2 30.1,111.1 30.0,117.0 30.3,122.8 31.0,128.7 32.1,134.5 33.6,140.2 35.4,145.8 37.6,151.2 40.2,156.6 43.1,161.7 46.3,166.6 49.8,171.3 53.6,175.8 57.8,180.0 62.1,183.9 66.8,187.6 71.6,190.9 76.7,193.9 82.0,196.6 87.4,198.9 92.9,200.8 98.6,202.4 104.4,203.6 110.2,204.5 116.1,204.9 122.0,205.0 127.8,204.7 133.7,204.0 139.5,202.9 145.2,201.4 150.8,199.6 120.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"rotate(-35 95 100)\"><text x=\"95.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"30\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Pizza</text></g><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"34\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text></svg>"
+          },
+          "hint": "The sign is the circle minus the sector, so it is a sector with angle \\(2\\pi-\\dfrac{\\pi}{3}\\).",
+          "steps": [
+            {
+              "explain": "The part that remains has the reflex angle.",
+              "work": "\\(2\\pi-\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M120.0 115.0 L208.6 130.6 L209.5 124.8 L209.9 118.9 L210.0 113.0 L209.7 107.2 L209.0 101.3 L207.9 95.5 L206.4 89.8 L204.6 84.2 L202.4 78.8 L199.8 73.4 L196.9 68.3 L193.7 63.4 L190.2 58.7 L186.4 54.2 L182.2 50.0 L177.9 46.1 L173.2 42.4 L168.4 39.1 L163.3 36.1 L158.0 33.4 L152.6 31.1 L147.1 29.2 L141.4 27.6 L135.6 26.4 L129.8 25.5 L123.9 25.1 L118.0 25.0 L112.2 25.3 L106.3 26.0 L100.5 27.1 L94.8 28.6 L89.2 30.4 L83.8 32.6 L78.4 35.2 L73.3 38.1 L68.4 41.3 L63.7 44.8 L59.2 48.6 L55.0 52.8 L51.1 57.1 L47.4 61.8 L44.1 66.6 L41.1 71.7 L38.4 77.0 L36.1 82.4 L34.2 87.9 L32.6 93.6 L31.4 99.4 L30.5 105.2 L30.1 111.1 L30.0 117.0 L30.3 122.8 L31.0 128.7 L32.1 134.5 L33.6 140.2 L35.4 145.8 L37.6 151.2 L40.2 156.6 L43.1 161.7 L46.3 166.6 L49.8 171.3 L53.6 175.8 L57.8 180.0 L62.1 183.9 L66.8 187.6 L71.6 190.9 L76.7 193.9 L82.0 196.6 L87.4 198.9 L92.9 200.8 L98.6 202.4 L104.4 203.6 L110.2 204.5 L116.1 204.9 L122.0 205.0 L127.8 204.7 L133.7 204.0 L139.5 202.9 L145.2 201.4 L150.8 199.6Z\" fill=\"#bfdbfe\" fill-opacity=\"1\"/><polyline points=\"120.0,115.0 208.6,130.6 209.5,124.8 209.9,118.9 210.0,113.0 209.7,107.2 209.0,101.3 207.9,95.5 206.4,89.8 204.6,84.2 202.4,78.8 199.8,73.4 196.9,68.3 193.7,63.4 190.2,58.7 186.4,54.2 182.2,50.0 177.9,46.1 173.2,42.4 168.4,39.1 163.3,36.1 158.0,33.4 152.6,31.1 147.1,29.2 141.4,27.6 135.6,26.4 129.8,25.5 123.9,25.1 118.0,25.0 112.2,25.3 106.3,26.0 100.5,27.1 94.8,28.6 89.2,30.4 83.8,32.6 78.4,35.2 73.3,38.1 68.4,41.3 63.7,44.8 59.2,48.6 55.0,52.8 51.1,57.1 47.4,61.8 44.1,66.6 41.1,71.7 38.4,77.0 36.1,82.4 34.2,87.9 32.6,93.6 31.4,99.4 30.5,105.2 30.1,111.1 30.0,117.0 30.3,122.8 31.0,128.7 32.1,134.5 33.6,140.2 35.4,145.8 37.6,151.2 40.2,156.6 43.1,161.7 46.3,166.6 49.8,171.3 53.6,175.8 57.8,180.0 62.1,183.9 66.8,187.6 71.6,190.9 76.7,193.9 82.0,196.6 87.4,198.9 92.9,200.8 98.6,202.4 104.4,203.6 110.2,204.5 116.1,204.9 122.0,205.0 127.8,204.7 133.7,204.0 139.5,202.9 145.2,201.4 150.8,199.6 120.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"rotate(-35 95 100)\"><text x=\"95.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"30\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Pizza</text></g><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"34\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"120.0\" y1=\"115.0\" x2=\"208.6\" y2=\"130.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"150.8\" y2=\"199.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"128.9,139.4 131.0,138.6 133.0,137.5 134.9,136.3 136.7,134.9 138.4,133.4 139.9,131.7 141.3,129.9 142.5,128.0 143.6,126.0 144.4,123.9 145.1,121.7 145.6,119.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"152.0\" y1=\"141.0\" x2=\"168.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"172.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the sector area formula.",
+              "work": "\\(A=\\dfrac12r^2\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M120.0 115.0 L208.6 130.6 L209.5 124.8 L209.9 118.9 L210.0 113.0 L209.7 107.2 L209.0 101.3 L207.9 95.5 L206.4 89.8 L204.6 84.2 L202.4 78.8 L199.8 73.4 L196.9 68.3 L193.7 63.4 L190.2 58.7 L186.4 54.2 L182.2 50.0 L177.9 46.1 L173.2 42.4 L168.4 39.1 L163.3 36.1 L158.0 33.4 L152.6 31.1 L147.1 29.2 L141.4 27.6 L135.6 26.4 L129.8 25.5 L123.9 25.1 L118.0 25.0 L112.2 25.3 L106.3 26.0 L100.5 27.1 L94.8 28.6 L89.2 30.4 L83.8 32.6 L78.4 35.2 L73.3 38.1 L68.4 41.3 L63.7 44.8 L59.2 48.6 L55.0 52.8 L51.1 57.1 L47.4 61.8 L44.1 66.6 L41.1 71.7 L38.4 77.0 L36.1 82.4 L34.2 87.9 L32.6 93.6 L31.4 99.4 L30.5 105.2 L30.1 111.1 L30.0 117.0 L30.3 122.8 L31.0 128.7 L32.1 134.5 L33.6 140.2 L35.4 145.8 L37.6 151.2 L40.2 156.6 L43.1 161.7 L46.3 166.6 L49.8 171.3 L53.6 175.8 L57.8 180.0 L62.1 183.9 L66.8 187.6 L71.6 190.9 L76.7 193.9 L82.0 196.6 L87.4 198.9 L92.9 200.8 L98.6 202.4 L104.4 203.6 L110.2 204.5 L116.1 204.9 L122.0 205.0 L127.8 204.7 L133.7 204.0 L139.5 202.9 L145.2 201.4 L150.8 199.6Z\" fill=\"#bfdbfe\" fill-opacity=\"1\"/><polyline points=\"120.0,115.0 208.6,130.6 209.5,124.8 209.9,118.9 210.0,113.0 209.7,107.2 209.0,101.3 207.9,95.5 206.4,89.8 204.6,84.2 202.4,78.8 199.8,73.4 196.9,68.3 193.7,63.4 190.2,58.7 186.4,54.2 182.2,50.0 177.9,46.1 173.2,42.4 168.4,39.1 163.3,36.1 158.0,33.4 152.6,31.1 147.1,29.2 141.4,27.6 135.6,26.4 129.8,25.5 123.9,25.1 118.0,25.0 112.2,25.3 106.3,26.0 100.5,27.1 94.8,28.6 89.2,30.4 83.8,32.6 78.4,35.2 73.3,38.1 68.4,41.3 63.7,44.8 59.2,48.6 55.0,52.8 51.1,57.1 47.4,61.8 44.1,66.6 41.1,71.7 38.4,77.0 36.1,82.4 34.2,87.9 32.6,93.6 31.4,99.4 30.5,105.2 30.1,111.1 30.0,117.0 30.3,122.8 31.0,128.7 32.1,134.5 33.6,140.2 35.4,145.8 37.6,151.2 40.2,156.6 43.1,161.7 46.3,166.6 49.8,171.3 53.6,175.8 57.8,180.0 62.1,183.9 66.8,187.6 71.6,190.9 76.7,193.9 82.0,196.6 87.4,198.9 92.9,200.8 98.6,202.4 104.4,203.6 110.2,204.5 116.1,204.9 122.0,205.0 127.8,204.7 133.7,204.0 139.5,202.9 145.2,201.4 150.8,199.6 120.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"rotate(-35 95 100)\"><text x=\"95.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"30\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Pizza</text></g><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"34\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"120.0\" y1=\"115.0\" x2=\"208.6\" y2=\"130.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"115.0\" x2=\"150.8\" y2=\"199.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"128.9,139.4 131.0,138.6 133.0,137.5 134.9,136.3 136.7,134.9 138.4,133.4 139.9,131.7 141.3,129.9 142.5,128.0 143.6,126.0 144.4,123.9 145.1,121.7 145.6,119.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"137.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"152.0\" y1=\"141.0\" x2=\"168.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"172.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute the area and angle.",
+              "work": "\\(30\\pi=\\dfrac12r^2\\times\\dfrac{5\\pi}{3}\\)"
+            },
+            {
+              "explain": "Simplify the right side.",
+              "work": "\\(30\\pi=\\dfrac{5\\pi r^2}{6}\\)"
+            },
+            {
+              "explain": "Solve for \\(r^{2}\\), then take the positive root.",
+              "work": "\\(r^2=36\\)\n\\(r=6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\sqrt{180}\\) uses the angle \\(\\pi \\div 3\\) of the missing piece. 5 and \\(6√\\pi\\) come from algebra slips."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the sign",
+              "note": "Use the angle that is left."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "18b",
+            "origin": "teacher"
+          },
+          "options": [
+            "6",
+            "\\(\\sqrt{180}\\)",
+            "5",
+            "\\(6\\sqrt{\\pi}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15181,6 +15304,65 @@
             "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many solutions are there to the equation \\(2-x=4\\cos x\\)? \\((0\\le x\\le2\\pi)\\)",
+          "hint": "Sketch \\(y=2-x\\) and \\(y=4\\cos x\\) on the same axes and count the crossings.",
+          "steps": [
+            {
+              "explain": "Each solution is a crossing of the line \\(y = 2 - x\\) and the curve \\(y = 4\\cos x\\). Compare their heights at key points. \\(At x = 0\\) the line is below the curve.",
+              "work": "\\(2<4\\)"
+            },
+            {
+              "explain": "\\(At x = \\pi \\div 2\\) the line is above the curve, so they crossed once.",
+              "work": "\\(2-\\dfrac{\\pi}{2}\\approx0.43>0\\)"
+            },
+            {
+              "explain": "\\(At x = \\pi\\) the line is still above.",
+              "work": "\\(2-\\pi\\approx-1.14>-4\\)"
+            },
+            {
+              "explain": "\\(At x = 3\\pi \\div 2\\) the line is below, so they crossed again.",
+              "work": "\\(2-\\dfrac{3\\pi}{2}\\approx-2.71<0\\)"
+            },
+            {
+              "explain": "\\(At x = 2\\pi\\) the line is far below and the curve has risen to 4, so there are no more crossings.",
+              "work": "\\(2-2\\pi\\approx-4.28<4\\)"
+            },
+            {
+              "explain": "Count the crossings.",
+              "work": "\\(2\\ \\text{solutions}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The line and the curve change order exactly twice in the interval."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many solutions",
+              "note": "Count intersections, not values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 2
         }
       ]
     }

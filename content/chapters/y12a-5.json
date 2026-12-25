@@ -9928,6 +9928,167 @@
             "\\(-\\cot x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q20b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate with respect to \\(x\\): \\(\\dfrac{x^2}{\\ln(x)}\\).",
+          "hint": "Use the quotient rule.",
+          "steps": [
+            {
+              "explain": "Name the top and bottom.",
+              "work": "\\(u=x^2,\\quad v=\\ln x\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(u'=2x,\\quad v'=\\dfrac1x\\)"
+            },
+            {
+              "explain": "Write the quotient rule.",
+              "work": "\\(\\dfrac{u'v-uv'}{v^2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{2x\\ln x-x^2\\times\\dfrac1x}{(\\ln x)^2}\\)"
+            },
+            {
+              "explain": "Simplify the second term.",
+              "work": "\\(\\dfrac{2x\\ln x-x}{(\\ln x)^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B divides the derivatives. C reverses the order. D does not simplify \\(x^{2}\\) times 1 over x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Order matters in the quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "20b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2x\\ln x-x}{(\\ln x)^2}\\)",
+            "\\(2x^2\\)",
+            "\\(\\dfrac{x-2x\\ln x}{(\\ln x)^2}\\)",
+            "\\(\\dfrac{2x\\ln x-x^2}{(\\ln x)^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q23a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the derivative of \\(\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\) is \\(\\dfrac{6}{9-x^2}\\).",
+              "hint": "Use the log law to split the fraction first.",
+              "steps": [
+                {
+                  "explain": "A log of a quotient is a difference of logs.",
+                  "work": "\\(y=\\ln(3+x)-\\ln(3-x)\\)"
+                },
+                {
+                  "explain": "Differentiate each term. The second has inner derivative −1.",
+                  "work": "\\(y'=\\dfrac{1}{3+x}-\\dfrac{-1}{3-x}\\)"
+                },
+                {
+                  "explain": "The two negatives make a plus.",
+                  "work": "\\(y'=\\dfrac{1}{3+x}+\\dfrac{1}{3-x}\\)"
+                },
+                {
+                  "explain": "Use a common denominator.",
+                  "work": "\\(y'=\\dfrac{(3-x)+(3+x)}{(3+x)(3-x)}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y'=\\dfrac{6}{9-x^2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Split the log first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{d}{dx}\\left[\\ln(3+x)-\\ln(3-x)\\right]=\\dfrac{1}{3+x}+\\dfrac{1}{3-x}=\\dfrac{6}{9-x^2}\\).",
+              "manual": true
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q23b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence or otherwise find \\(\\displaystyle\\int\\dfrac{1}{9-x^2}\\,dx\\).",
+              "hint": "Reverse the result of part (a).",
+              "steps": [
+                {
+                  "explain": "Part (a) says the derivative of the log is 6 over \\(9 - x^{2}\\).",
+                  "work": "\\(\\int\\dfrac{6}{9-x^2}dx=\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)"
+                },
+                {
+                  "explain": "Our integral has 1 on top, so divide both sides by 6.",
+                  "work": "\\(\\int\\dfrac{1}{9-x^2}dx=\\dfrac16\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B multiplies by 6. C ignores the \\(x^{2}\\) derivative. D has the fraction upside down."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by 6."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac16\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)",
+                "\\(6\\ln\\left(\\dfrac{3+x}{3-x}\\right)+C\\)",
+                "\\(\\ln(9-x^2)+C\\)",
+                "\\(\\dfrac16\\ln\\left(\\dfrac{3-x}{3+x}\\right)+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20250,6 +20411,116 @@
             "\\(\\dfrac{x^2}{3x+5}+2x\\ln(3x+5)\\)",
             "\\(\\dfrac{6x}{3x+5}\\)",
             "\\(2x\\ln(3x+5)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q18a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value of \\(k\\) such that \\(\\displaystyle\\int_{-2}^{0}\\dfrac{x^2}{x^3-2}\\,dx=\\ln k\\).",
+          "hint": "The top is a multiple of the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "The derivative of \\(x^{3} - 2\\) is \\(3x^{2}\\), so put a 3 on top and a third in front.",
+              "work": "\\(\\dfrac13\\int_{-2}^{0}\\dfrac{3x^2}{x^3-2}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate to a logarithm, with absolute value because the bottom is negative.",
+              "work": "\\(\\dfrac13\\Big[\\ln|x^3-2|\\Big]_{-2}^{0}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac13\\left(\\ln2-\\ln10\\right)\\)"
+            },
+            {
+              "explain": "Combine the logarithms.",
+              "work": "\\(\\dfrac13\\ln\\dfrac15\\)"
+            },
+            {
+              "explain": "Move the third inside as a power and compare with \\(\\ln k\\).",
+              "work": "\\(\\ln\\left(\\dfrac15\\right)^{\\frac13}=\\ln k\\)\n\\(k=\\dfrac{1}{\\sqrt[3]{5}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the third. C has the limits reversed. D multiplies by the third instead of using it as a power."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Log laws turn the third into a cube root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "18a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k=\\dfrac{1}{\\sqrt[3]{5}}\\)",
+            "\\(k=\\dfrac15\\)",
+            "\\(k=\\sqrt[3]{5}\\)",
+            "\\(k=\\dfrac{1}{15}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q22b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Integrate: \\(\\displaystyle\\int\\left(\\sqrt x-\\dfrac2x+3e^{-x}+1\\right)dx\\).",
+          "hint": "Integrate term by term.",
+          "steps": [
+            {
+              "explain": "Write the root as a power.",
+              "work": "\\(\\sqrt x=x^{\\frac12}\\)"
+            },
+            {
+              "explain": "Add one to the power and divide by the new power.",
+              "work": "\\(\\int x^{\\frac12}dx=\\dfrac23x^{\\frac32}\\)"
+            },
+            {
+              "explain": "The integral of 1 over x is a logarithm.",
+              "work": "\\(\\int-\\dfrac2x\\,dx=-2\\ln|x|\\)"
+            },
+            {
+              "explain": "Divide by the coefficient of x in the power, which is −1.",
+              "work": "\\(\\int3e^{-x}dx=-3e^{-x}\\)"
+            },
+            {
+              "explain": "Integrate the constant and add C.",
+              "work": "\\(\\dfrac23x^{\\frac32}-2\\ln|x|-3e^{-x}+x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign of the exponential wrong. C uses the wrong fraction. D differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Integrate",
+              "note": "One term at a time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "22b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac23x^{\\frac32}-2\\ln|x|-3e^{-x}+x+C\\)",
+            "\\(\\dfrac23x^{\\frac32}-2\\ln|x|+3e^{-x}+x+C\\)",
+            "\\(\\dfrac32x^{\\frac32}-2\\ln|x|-3e^{-x}+x+C\\)",
+            "\\(\\dfrac{1}{2\\sqrt x}+\\dfrac{2}{x^2}-3e^{-x}+C\\)"
           ],
           "answer": 0
         }

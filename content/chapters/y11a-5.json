@@ -22402,6 +22402,65 @@
             "\\(x=-5\\) or \\(x=\\dfrac13\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What are the values of \\(x\\) for which \\(|5-3x|\\ge11\\)?",
+          "hint": "A modulus at least 11 means the inside is at least 11 or at most −11.",
+          "steps": [
+            {
+              "explain": "\\(|A| \\ge 11\\) means A is 11 or more units from zero, so there are two cases.",
+              "work": "\\(5-3x\\ge11\\quad\\text{or}\\quad5-3x\\le-11\\)"
+            },
+            {
+              "explain": "First case: subtract 5.",
+              "work": "\\(-3x\\ge6\\)"
+            },
+            {
+              "explain": "Divide by −3. Dividing by a negative reverses the sign.",
+              "work": "\\(x\\le-2\\)"
+            },
+            {
+              "explain": "Second case: subtract 5.",
+              "work": "\\(-3x\\le-16\\)"
+            },
+            {
+              "explain": "Divide by −3 and reverse the sign again.",
+              "work": "\\(x\\ge\\dfrac{16}{3}\\)"
+            },
+            {
+              "explain": "The two regions are separate, so join them with ‘or’.",
+              "work": "\\(x\\le-2\\ \\text{or}\\ x\\ge\\dfrac{16}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "‘and’ would need a number to be in both regions, which is impossible. A and C have the wrong direction for the second case."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "values of",
+              "note": "Reverse the sign when dividing by a negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le-2\\) or \\(x\\le\\dfrac{16}{3}\\)",
+            "\\(x\\le-2\\) and \\(x\\ge\\dfrac{16}{3}\\)",
+            "\\(x\\le-2\\) and \\(x\\le\\dfrac{16}{3}\\)",
+            "\\(x\\le-2\\) or \\(x\\ge\\dfrac{16}{3}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -25735,6 +25794,57 @@
             "\\(2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(f(x)=\\dfrac1x\\), \\(x\\ne0\\) and \\(g(x)=x+2\\). Find the domain of \\(f(g(x))\\).",
+          "hint": "Write out \\(f(g(x))\\), then ask when the bottom is zero.",
+          "steps": [
+            {
+              "explain": "A composite function puts the inner function into the outer one. Here \\(g(x)\\) goes into f.",
+              "work": "\\(f(g(x))=f(x+2)\\)"
+            },
+            {
+              "explain": "f takes the reciprocal of whatever it is given.",
+              "work": "\\(f(x+2)=\\dfrac{1}{x+2}\\)"
+            },
+            {
+              "explain": "A fraction is undefined when its denominator is zero, so find that value.",
+              "work": "\\(x+2=0\\)\n\\(x=-2\\)"
+            },
+            {
+              "explain": "Every other real number is allowed.",
+              "work": "\\(x\\ne-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(x = 0\\) gives \\(1 \\div 2\\), which is fine. \\(x = -2\\) is the one value that is not allowed, so D is the opposite of the answer."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Look for division by zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "All real \\(x\\)",
+            "\\(x\\ne-2\\)",
+            "\\(x\\ne0\\)",
+            "\\(x=-2\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -33229,6 +33339,61 @@
             "Vertical dilation factor \\(\\dfrac18\\), reflect in \\(x\\)-axis, reflect in \\(y\\)-axis, translate up 6 units",
             "Translate up 6 units, reflect in \\(x\\)-axis, reflect in \\(y\\)-axis, vertical dilation factor 8",
             "Translate up 6 units, reflect in \\(x\\)-axis, reflect in \\(y\\)-axis, vertical dilation factor \\(\\dfrac18\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The point \\(P(8, -3)\\) lies on the graph of \\(f(x)\\). Transformations map the graph of \\(f(x)\\) to the graph of \\(g(x)\\), where \\(g(x)=-2f(x+7)+5\\). The same transformation maps the point \\(P\\) to the point \\(P'\\). What are the coordinates of the point \\(P'\\)?",
+          "hint": "Deal with the inside (x) and the outside (y) separately.",
+          "steps": [
+            {
+              "explain": "We know \\(f(8) = -3\\) from the point P.",
+              "work": "\\(f(8)=-3\\)"
+            },
+            {
+              "explain": "For the new graph, the input of f must again be 8 so that we can use this value.",
+              "work": "\\(x+7=8\\)\n\\(x=1\\)"
+            },
+            {
+              "explain": "Now work out the new height by putting this into g.",
+              "work": "\\(g(1)=-2f(8)+5\\)"
+            },
+            {
+              "explain": "Substitute \\(f(8) = -3\\).",
+              "work": "\\(g(1)=-2\\times(-3)+5=11\\)"
+            },
+            {
+              "explain": "State the image point.",
+              "work": "\\(P'=(1,11)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(x = 15\\) shifts the wrong way. \\(y = -1\\) loses the sign change from multiplying by −2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "same transformation",
+              "note": "x + 7 moves the graph left."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((1, 11)\\)",
+            "\\((1, -1)\\)",
+            "\\((15, 11)\\)",
+            "\\((15, -1)\\)"
           ],
           "answer": 0
         }

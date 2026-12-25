@@ -27076,6 +27076,57 @@
             "school": "Ravenswood",
             "number": "9a"
           }
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the equation of the axis of symmetry of the quadratic function \\(y=-k(x+b)^2+c\\)?",
+          "hint": "The square is smallest (zero) on the axis of symmetry.",
+          "steps": [
+            {
+              "explain": "This is vertex form: \\(y = a(x - h)^{2} + k\\) has its axis at \\(x = h\\).",
+              "work": "\\(y=-k(x+b)^2+c\\)"
+            },
+            {
+              "explain": "Write x + b as x minus something.",
+              "work": "\\(x+b=x-(-b)\\)"
+            },
+            {
+              "explain": "So the vertex has x-coordinate −b.",
+              "work": "\\(h=-b\\)"
+            },
+            {
+              "explain": "The axis of symmetry is the vertical line through the vertex.",
+              "work": "\\(x=-b\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(x = b\\) has the wrong sign. There is no a in this equation, so C and D cannot be right."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "axis of symmetry",
+              "note": "Make the bracket zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-b\\)",
+            "\\(x=b\\)",
+            "\\(x=2a\\)",
+            "\\(x=2ak\\)"
+          ],
+          "answer": 0
         }
       ]
     },

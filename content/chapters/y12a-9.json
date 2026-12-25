@@ -10807,6 +10807,142 @@
             "2.25"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The probability distribution of a discrete random variable X is shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 96\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"80.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"10.0\" y=\"40.0\" width=\"80.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"50.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"90.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"116.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"116.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"142.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"168.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"168.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"194.0\" y=\"10.0\" width=\"56.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"194.0\" y=\"40.0\" width=\"56.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"222.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"222.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><line x1=\"214.0\" y1=\"60.0\" x2=\"230.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"250.0\" y=\"10.0\" width=\"76.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"250.0\" y=\"40.0\" width=\"76.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"288.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"288.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4t + 1</text><line x1=\"266.0\" y1=\"64.0\" x2=\"310.0\" y2=\"64.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the value of \\(t\\)?",
+              "hint": "All the probabilities add to 1.",
+              "steps": [
+                {
+                  "explain": "The probabilities of a distribution add to 1.",
+                  "work": "\\(t^2+t^2+\\dfrac t4+\\dfrac{4t+1}{8}=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 96\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"80.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"10.0\" y=\"40.0\" width=\"80.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"50.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"90.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"116.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"116.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"142.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"168.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"168.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"194.0\" y=\"10.0\" width=\"56.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"194.0\" y=\"40.0\" width=\"56.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"222.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"222.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><line x1=\"214.0\" y1=\"60.0\" x2=\"230.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"250.0\" y=\"10.0\" width=\"76.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"250.0\" y=\"40.0\" width=\"76.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"288.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"288.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4t + 1</text><line x1=\"266.0\" y1=\"64.0\" x2=\"310.0\" y2=\"64.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply every term by 8.",
+                  "work": "\\(16t^2+2t+4t+1=8\\)"
+                },
+                {
+                  "explain": "Collect on one side.",
+                  "work": "\\(16t^2+6t-7=0\\)"
+                },
+                {
+                  "explain": "Use the quadratic formula.",
+                  "work": "\\(t=\\dfrac{-6\\pm\\sqrt{36+448}}{32}=\\dfrac{-6\\pm22}{32}\\)"
+                },
+                {
+                  "explain": "This gives two values.",
+                  "work": "\\(t=\\dfrac12\\ \\text{or}\\ t=-\\dfrac78\\)"
+                },
+                {
+                  "explain": "A negative t would make \\(P(X = 1)\\) negative, so reject it.",
+                  "work": "\\(t=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "−7 over 8 gives a negative probability. The other values do not make the total 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of",
+                  "note": "No probability can be negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac12\\)",
+                "\\(t=-\\dfrac78\\)",
+                "\\(t=\\dfrac14\\)",
+                "\\(t=\\dfrac78\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the expected value of the probability distribution.",
+              "hint": "Multiply each value by its probability and add.",
+              "steps": [
+                {
+                  "explain": "Put \\(t =\\) one half into the table.",
+                  "work": "\\(\\dfrac14,\\ \\dfrac14,\\ \\dfrac18,\\ \\dfrac38\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 96\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"80.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"10.0\" y=\"40.0\" width=\"80.0\" height=\"46.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"50.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"90.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"90.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"116.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"116.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"142.0\" y=\"10.0\" width=\"52.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"40.0\" width=\"52.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"168.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"168.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t²</text><rect x=\"194.0\" y=\"10.0\" width=\"56.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"194.0\" y=\"40.0\" width=\"56.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"222.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"222.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><line x1=\"214.0\" y1=\"60.0\" x2=\"230.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"250.0\" y=\"10.0\" width=\"76.0\" height=\"30.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><rect x=\"250.0\" y=\"40.0\" width=\"76.0\" height=\"46.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"288.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"288.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4t + 1</text><line x1=\"266.0\" y1=\"64.0\" x2=\"310.0\" y2=\"64.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the expected value formula.",
+                  "work": "\\(E(X)=\\sum x\\,P(X=x)\\)"
+                },
+                {
+                  "explain": "Substitute each pair.",
+                  "work": "\\(E(X)=-1\\times\\dfrac14+0\\times\\dfrac14+1\\times\\dfrac18+2\\times\\dfrac38\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(E(X)=-\\dfrac14+\\dfrac18+\\dfrac34=\\dfrac58\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values ignore the negative sign on −1 or add the probabilities wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "Keep the sign of −1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac58\\)",
+                "\\(\\dfrac78\\)",
+                "\\(\\dfrac12\\)",
+                "\\(\\dfrac98\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },

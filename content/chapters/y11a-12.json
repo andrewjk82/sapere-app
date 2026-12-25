@@ -10254,6 +10254,133 @@
             "\\(\\dfrac{2}{3}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The probability that a person chosen at random has green eyes is 0.04. Two people are chosen at random.",
+          "parts": [
+            {
+              "id": "cherrybrooktech2022-adv-q27ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the probability that at least ONE person has green eyes?",
+              "hint": "Use the complement: nobody has green eyes.",
+              "steps": [
+                {
+                  "explain": "‘At least one’ is the opposite of ‘none’.",
+                  "work": "\\(P(\\text{at least one})=1-P(\\text{none})\\)"
+                },
+                {
+                  "explain": "One person does not have green eyes with probability 1 − 0.04.",
+                  "work": "\\(0.96\\)"
+                },
+                {
+                  "explain": "The two people are independent, so multiply.",
+                  "work": "\\(P(\\text{none})=0.96^2=0.9216\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-0.9216=0.0784\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.08 adds and counts both twice. 0.0016 is both having green eyes. 0.9216 is neither."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least ONE",
+                  "note": "Use the complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "27ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0784",
+                "0.08",
+                "0.0016",
+                "0.9216"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cherrybrooktech2022-adv-q27aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the smallest number of people that can be chosen at random so that the probability that at least ONE has green eyes is greater than 0.4?",
+              "hint": "Solve \\(1-0.96^n>0.4\\).",
+              "steps": [
+                {
+                  "explain": "For n people, the chance that none has green eyes is 0.96 to the power n.",
+                  "work": "\\(P(\\text{at least one})=1-0.96^n\\)"
+                },
+                {
+                  "explain": "Set up the inequality.",
+                  "work": "\\(1-0.96^n>0.4\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(0.96^n<0.6\\)"
+                },
+                {
+                  "explain": "Take logarithms. Dividing by \\(\\ln 0.96\\), which is negative, reverses the sign.",
+                  "work": "\\(n>\\dfrac{\\ln0.6}{\\ln0.96}\\approx12.51\\)"
+                },
+                {
+                  "explain": "n must be a whole number, so round up.",
+                  "work": "\\(n=13\\)"
+                },
+                {
+                  "explain": "Check both sides.",
+                  "work": "\\(1-0.96^{12}\\approx0.387,\\quad1-0.96^{13}\\approx0.412\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "12 gives less than 0.4. 10 adds 0.04 each time. 23 solves for a different probability."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "smallest number",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "27aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "13",
+                "12",
+                "10",
+                "23"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },

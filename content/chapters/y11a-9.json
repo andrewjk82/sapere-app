@@ -6938,6 +6938,61 @@
             "\\(\\dfrac14\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cherrybrooktech2022-adv-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the normal to the curve \\(y=x^2+4x-7\\) at the point \\((1,-2)\\).",
+          "hint": "The normal is perpendicular to the tangent.",
+          "steps": [
+            {
+              "explain": "Differentiate to get the gradient of the tangent.",
+              "work": "\\(\\dfrac{dy}{dx}=2x+4\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\).",
+              "work": "\\(m_T=2(1)+4=6\\)"
+            },
+            {
+              "explain": "Perpendicular gradients multiply to −1.",
+              "work": "\\(m_N=-\\dfrac16\\)"
+            },
+            {
+              "explain": "Use point–gradient form at (1, −2).",
+              "work": "\\(y+2=-\\dfrac16(x-1)\\)"
+            },
+            {
+              "explain": "Multiply by 6 and collect the terms on one side.",
+              "work": "\\(6y+12=-x+1\\)\n\\(x+6y+11=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the tangent. C uses gradient positive one sixth. D uses gradient −6."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "Negative reciprocal gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2022 AP4 Mathematics Advanced",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+6y+11=0\\)",
+            "\\(6x-y-8=0\\)",
+            "\\(x-6y-13=0\\)",
+            "\\(6x+y-4=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
