@@ -6827,6 +6827,95 @@
             "3600"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Four female and four male students are to be seated around a circular table. In how many ways can this be done if the males and females must alternate?",
+          "hint": "Seat one group around the circle first.",
+          "steps": [
+            {
+              "explain": "Around a circle, rotations are the same, so the four females can be seated in (4 − 1)! ways.",
+              "work": "\\(3!\\)"
+            },
+            {
+              "explain": "This leaves four separate gaps between them, one for each male.",
+              "work": "\\(4!\\)"
+            },
+            {
+              "explain": "The gaps are now distinct, so multiply.",
+              "work": "\\(3!\\times4!\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A treats the table as a line. C fixes a male as well. D counts an extra reflection."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "circular table",
+              "note": "Fix one group first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4!\\times4!\\)",
+            "\\(3!\\times4!\\)",
+            "\\(3!\\times3!\\)",
+            "\\(2\\times3!\\times3!\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneygirls2022-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A netball team’s record for the 2022 season was 16 wins and 4 losses. None of their games were drawn. Prove that the team must have won at least 4 games in a row somewhere during the season.",
+          "hint": "Use the losses as dividers.",
+          "steps": [
+            {
+              "explain": "Line up the four losses; they create places for wins before, between and after them.",
+              "work": "\\(\\_\\,L\\,\\_\\,L\\,\\_\\,L\\,\\_\\,L\\,\\_\\)"
+            },
+            {
+              "explain": "Count the places.",
+              "work": "\\(\\text{number of blocks}=5\\)"
+            },
+            {
+              "explain": "If every block had at most 3 wins, the total would be at most 15.",
+              "work": "\\(5\\times3=15<16\\)"
+            },
+            {
+              "explain": "That is a contradiction, so one block has at least 4 wins.",
+              "work": "By the pigeonhole principle the team won at least 4 games in a row."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "The 4 losses split the season into 5 blocks of consecutive wins. 16 wins in 5 blocks means some block has at least ⌈16/5⌉ = 4 wins (pigeonhole principle).",
+          "manual": true
         }
       ]
     },
@@ -8361,6 +8450,116 @@
             "5040"
           ],
           "answer": 3
+        },
+        {
+          "id": "northsydneygirls2022-e1-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The letters of the word REORDER are arranged randomly in a line.",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-e1-q13bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Use a combinatorial argument to explain why \\(\\dbinom73\\dbinom42\\dbinom21\\dbinom11=\\dbinom71\\dbinom61\\dbinom52\\dbinom33\\).",
+              "hint": "Count the same arrangements in two orders.",
+              "steps": [
+                {
+                  "explain": "The word has three Rs, two Es, one O and one D, to go in 7 places.",
+                  "work": "\\(3+2+1+1=7\\)"
+                },
+                {
+                  "explain": "Left side: choose places for the Rs, then the Es, then O, then D.",
+                  "work": "\\(\\dbinom73\\dbinom42\\dbinom21\\dbinom11\\)"
+                },
+                {
+                  "explain": "Right side: choose the place for D, then O, then the Es, then the Rs.",
+                  "work": "\\(\\dbinom71\\dbinom61\\dbinom52\\dbinom33\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "Both products count the same set of arrangements, so they are equal."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "combinatorial argument",
+                  "note": "Count two ways."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "Both sides count the arrangements of REORDER: choose places for R, E, O, D in that order, or for D, O, E, R in that order.",
+              "manual": true
+            },
+            {
+              "id": "northsydneygirls2022-e1-q13bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence, or otherwise, find the probability that a random rearrangement has all the consonants grouped together.",
+              "hint": "Treat the consonants as one block.",
+              "steps": [
+                {
+                  "explain": "Count all arrangements from part (i).",
+                  "work": "\\(\\dbinom73\\dbinom42\\dbinom21\\dbinom11=420\\)"
+                },
+                {
+                  "explain": "Treat R, R, R, D as one block, with O, E, E: four objects, two alike.",
+                  "work": "\\(\\dfrac{4!}{2!}=12\\)"
+                },
+                {
+                  "explain": "Arrange the letters inside the block.",
+                  "work": "\\(\\dfrac{4!}{3!}=4\\)"
+                },
+                {
+                  "explain": "Divide favourable by total.",
+                  "work": "\\(\\dfrac{12\\times4}{420}=\\dfrac{4}{35}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores the order inside the block. C and D miscount the repeats."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "grouped together",
+                  "note": "Block method."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4}{35}\\)",
+                "\\(\\dfrac{1}{35}\\)",
+                "\\(\\dfrac{8}{35}\\)",
+                "\\(\\dfrac{2}{7}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
