@@ -5999,6 +5999,77 @@
             "−24, −1, −3, 2"
           ],
           "answer": 1
+        },
+        {
+          "id": "killara2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the values of \\(a\\) and \\(b\\) given that \\(x+1\\) and \\(x-2\\) are factors of \\(ax^3-8x^2+bx-24\\).",
+          "hint": "Use the factor theorem twice.",
+          "steps": [
+            {
+              "explain": "Name the polynomial so we can substitute into it.",
+              "work": "\\(P(x)=ax^3-8x^2+bx-24\\)"
+            },
+            {
+              "explain": "The factor theorem says that if x + 1 is a factor then P(−1) = 0.",
+              "work": "\\(P(-1)=-a-8-b-24=0\\)"
+            },
+            {
+              "explain": "Collect the numbers and tidy the equation.",
+              "work": "\\(a+b=-32\\quad(1)\\)"
+            },
+            {
+              "explain": "Since x − 2 is a factor, P(2) = 0.",
+              "work": "\\(P(2)=8a-32+2b-24=0\\)"
+            },
+            {
+              "explain": "Simplify by collecting the numbers.",
+              "work": "\\(8a+2b=56\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(4a+b=28\\quad(2)\\)"
+            },
+            {
+              "explain": "Subtract equation (1) from equation (2) to remove b.",
+              "work": "\\(3a=60\\)"
+            },
+            {
+              "explain": "Divide by 3.",
+              "work": "\\(a=20\\)"
+            },
+            {
+              "explain": "Put a back into equation (1).",
+              "work": "\\(b=-32-20=-52\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has the signs swapped. B and C do not satisfy P(−1) = 0 and P(2) = 0 together."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "factors",
+              "note": "Factor theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-20,\\ b=52\\)",
+            "\\(a=-\\dfrac{88}{7},\\ b=\\dfrac{312}{7}\\)",
+            "\\(a=\\dfrac{88}{7},\\ b=-\\dfrac{312}{7}\\)",
+            "\\(a=20,\\ b=-52\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -10291,6 +10362,73 @@
             "number": "12a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(x^3+2x^2-5x-6=0\\) given that one of its roots is equal to the sum of the other two roots.",
+          "hint": "Call the roots α, β and α + β.",
+          "steps": [
+            {
+              "explain": "Name the roots so that the condition is built in.",
+              "work": "\\(\\alpha,\\ \\beta,\\ \\alpha+\\beta\\)"
+            },
+            {
+              "explain": "The sum of the roots is minus the x² coefficient.",
+              "work": "\\(2(\\alpha+\\beta)=-2\\)"
+            },
+            {
+              "explain": "So the third root is −1.",
+              "work": "\\(\\alpha+\\beta=-1\\)"
+            },
+            {
+              "explain": "The product of the roots is minus the constant.",
+              "work": "\\(\\alpha\\beta(\\alpha+\\beta)=6\\)"
+            },
+            {
+              "explain": "Substitute α + β = −1.",
+              "work": "\\(\\alpha\\beta=-6\\)"
+            },
+            {
+              "explain": "α and β are the roots of the quadratic with sum −1 and product −6.",
+              "work": "\\(t^2+t-6=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((t+3)(t-2)=0\\)"
+            },
+            {
+              "explain": "So the three roots are 2, −3 and −1.",
+              "work": "\\(x=2,\\ -3,\\ -1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B, C and D do not have a sum of −2 as the equation requires."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Sum and product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=2,\\ -3,\\ -1\\)",
+            "\\(x=-2,\\ 3,\\ 1\\)",
+            "\\(x=2,\\ 3,\\ -1\\)",
+            "\\(x=-2,\\ -3,\\ 1\\)"
+          ],
+          "answer": 0
         }
       ]
     }

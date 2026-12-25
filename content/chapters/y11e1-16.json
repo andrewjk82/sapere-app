@@ -5935,6 +5935,236 @@
             "\\(\\dfrac{\\sqrt6}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\sin\\alpha=\\dfrac23\\) and \\(\\cos\\alpha=\\dfrac{\\sqrt5}{3}\\) evaluate \\(\\cos2\\alpha\\).",
+          "hint": "Choose a double angle formula for cosine.",
+          "steps": [
+            {
+              "explain": "Write the double angle formula.",
+              "work": "\\(\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha\\)"
+            },
+            {
+              "explain": "Square the cosine.",
+              "work": "\\(\\cos^2\\alpha=\\dfrac{5}{9}\\)"
+            },
+            {
+              "explain": "Square the sine.",
+              "work": "\\(\\sin^2\\alpha=\\dfrac49\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\cos2\\alpha=\\dfrac59-\\dfrac49=\\dfrac19\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "D is sin 2α, not cos 2α. A and C come from wrong formulas."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac13\\)",
+            "\\(\\dfrac19\\)",
+            "\\(\\dfrac{4\\sqrt5}{3}\\)",
+            "\\(\\dfrac{4\\sqrt5}{9}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "killara2021-e1-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer all parts.",
+          "parts": [
+            {
+              "id": "killara2021-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\cos3x=4\\cos^3x-3\\cos x\\).",
+              "hint": "Write 3x as 2x + x.",
+              "steps": [
+                {
+                  "explain": "Split the angle.",
+                  "work": "\\(\\cos3x=\\cos(2x+x)\\)"
+                },
+                {
+                  "explain": "Use the cosine of a sum.",
+                  "work": "\\(\\cos2x\\cos x-\\sin2x\\sin x\\)"
+                },
+                {
+                  "explain": "Use double angle formulas.",
+                  "work": "\\((2\\cos^2x-1)\\cos x-2\\sin x\\cos x\\sin x\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(2\\cos^3x-\\cos x-2\\cos x\\sin^2x\\)"
+                },
+                {
+                  "explain": "Replace sine squared.",
+                  "work": "\\(2\\cos^3x-\\cos x-2\\cos x(1-\\cos^2x)\\)"
+                },
+                {
+                  "explain": "Expand and collect.",
+                  "work": "\\(4\\cos^3x-3\\cos x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Triple angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos(2x+x)=\\cos2x\\cos x-\\sin2x\\sin x=4\\cos^3x-3\\cos x\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-e1-q14aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the solution of \\(\\cos3x-\\sin2x=0\\), for \\(0<x<\\dfrac{\\pi}{2}\\) is given by \\(\\sin x=\\dfrac{\\sqrt5-1}{4}\\)",
+              "hint": "Use part (i) and take out cos x.",
+              "steps": [
+                {
+                  "explain": "Substitute part (i) and the double angle for sine.",
+                  "work": "\\(4\\cos^3x-3\\cos x-2\\sin x\\cos x=0\\)"
+                },
+                {
+                  "explain": "Take out cos x.",
+                  "work": "\\(\\cos x(4\\cos^2x-3-2\\sin x)=0\\)"
+                },
+                {
+                  "explain": "For 0 < x < π/2, cos x is not zero, so the bracket is zero.",
+                  "work": "\\(4\\cos^2x-3-2\\sin x=0\\)"
+                },
+                {
+                  "explain": "Write cos² in terms of sine.",
+                  "work": "\\(4(1-\\sin^2x)-3-2\\sin x=0\\)"
+                },
+                {
+                  "explain": "Tidy up.",
+                  "work": "\\(4\\sin^2x+2\\sin x-1=0\\)"
+                },
+                {
+                  "explain": "Use the quadratic formula.",
+                  "work": "\\(\\sin x=\\dfrac{-2\\pm\\sqrt{20}}{8}=\\dfrac{-1\\pm\\sqrt5}{4}\\)"
+                },
+                {
+                  "explain": "x is acute, so sin x is positive.",
+                  "work": "\\(\\sin x=\\dfrac{\\sqrt5-1}{4}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Quadratic in sine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos x(4\\sin^2x+2\\sin x-1)=0\\) up to sign, giving \\(\\sin x=\\dfrac{\\sqrt5-1}{4}\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-e1-q14aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Given that \\(x=\\dfrac{\\pi}{10}\\) is a solution to \\(\\cos3x=\\sin2x\\) and using the results obtained in parts (ii) prove \\(\\sin\\dfrac{\\pi}{5}\\cos\\dfrac{\\pi}{10}=\\dfrac{\\sqrt5}{4}\\)",
+              "hint": "Use the double angle on sin(π/5).",
+              "steps": [
+                {
+                  "explain": "π/10 lies between 0 and π/2, so part (ii) gives its sine.",
+                  "work": "\\(s=\\sin\\dfrac{\\pi}{10}=\\dfrac{\\sqrt5-1}{4}\\)"
+                },
+                {
+                  "explain": "Use the double angle formula.",
+                  "work": "\\(\\sin\\dfrac{\\pi}{5}=2\\sin\\dfrac{\\pi}{10}\\cos\\dfrac{\\pi}{10}\\)"
+                },
+                {
+                  "explain": "Multiply by cos(π/10).",
+                  "work": "\\(\\text{LHS}=2s\\cos^2\\dfrac{\\pi}{10}=2s(1-s^2)\\)"
+                },
+                {
+                  "explain": "Square s.",
+                  "work": "\\(s^2=\\dfrac{6-2\\sqrt5}{16}\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-s^2=\\dfrac{10+2\\sqrt5}{16}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(2\\times\\dfrac{\\sqrt5-1}{4}\\times\\dfrac{10+2\\sqrt5}{16}\\)"
+                },
+                {
+                  "explain": "Expand the brackets.",
+                  "work": "\\((\\sqrt5-1)(10+2\\sqrt5)=8\\sqrt5\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{16\\sqrt5}{64}=\\dfrac{\\sqrt5}{4}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Double angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin\\dfrac{\\pi}{5}\\cos\\dfrac{\\pi}{10}=2\\sin\\dfrac{\\pi}{10}\\left(1-\\sin^2\\dfrac{\\pi}{10}\\right)=\\dfrac{\\sqrt5}{4}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14411,6 +14641,73 @@
             "\\(2\\sin\\left(x-\\dfrac\\pi3\\right)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "killara2021-e1-q11e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Use the \\(t\\)-formulae to find an expression for all possible solutions to the following equation \\(3\\cos x+2\\sin x=-2\\)",
+          "hint": "Let t = tan(x/2), then also check x = π.",
+          "steps": [
+            {
+              "explain": "Use the t-formulae.",
+              "work": "\\(t=\\tan\\dfrac x2,\\ \\cos x=\\dfrac{1-t^2}{1+t^2},\\ \\sin x=\\dfrac{2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
+              "work": "\\(\\dfrac{3(1-t^2)}{1+t^2}+\\dfrac{4t}{1+t^2}=-2\\)"
+            },
+            {
+              "explain": "Multiply by 1 + t², which is never zero.",
+              "work": "\\(3-3t^2+4t=-2-2t^2\\)"
+            },
+            {
+              "explain": "Collect on one side.",
+              "work": "\\(t^2-4t-5=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((t-5)(t+1)=0\\)"
+            },
+            {
+              "explain": "Solve tan(x/2) = 5. Tangent repeats every π, so x/2 adds nπ and x adds 2nπ.",
+              "work": "\\(x=2\\tan^{-1}5+2n\\pi\\)"
+            },
+            {
+              "explain": "Solve tan(x/2) = −1.",
+              "work": "\\(\\dfrac x2=-\\dfrac{\\pi}{4}+n\\pi\\)\n\\(x=-\\dfrac{\\pi}{2}+2n\\pi\\)"
+            },
+            {
+              "explain": "The t-formulae miss x = π, so test it. The left side is −3, not −2, so π is not a solution.",
+              "work": "\\(3\\cos\\pi+2\\sin\\pi=-3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B doubles the period wrongly. C forgets to double. D has wrong signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "t",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=2\\tan^{-1}5+2n\\pi\\) or \\(x=-\\dfrac{\\pi}{2}+2n\\pi\\)",
+            "\\(x=2\\tan^{-1}5+n\\pi\\) or \\(x=-\\dfrac{\\pi}{2}+n\\pi\\)",
+            "\\(x=\\tan^{-1}5+2n\\pi\\) or \\(x=-\\dfrac{\\pi}{4}+2n\\pi\\)",
+            "\\(x=2\\tan^{-1}(-5)+2n\\pi\\) or \\(x=\\dfrac{\\pi}{2}+2n\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     }

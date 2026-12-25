@@ -3307,6 +3307,124 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "An online furniture store claims that 90% of all orders are shipped within 54 hours of a customer placing an order through the store’s website. Ty ordered a total of 150 various pieces of furniture from the store for his company.",
+          "parts": [
+            {
+              "id": "killara2021-e1-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "According to the store’s claim, 135 pieces of furniture should be delivered within 54 hours of Ty’s order being placed through the store’s website. What is the probability that this delivery will occur? Give your answer to three significant figures.",
+              "hint": "Binomial probability with n = 150.",
+              "steps": [
+                {
+                  "explain": "Each piece is shipped on time or not, with the same probability, so use the binomial distribution.",
+                  "work": "\\(X\\sim B(150,\\ 0.9)\\)"
+                },
+                {
+                  "explain": "Write the probability of exactly 135.",
+                  "work": "\\(P(X=135)=\\dbinom{150}{135}(0.9)^{135}(0.1)^{15}\\)"
+                },
+                {
+                  "explain": "Evaluate on a calculator.",
+                  "work": "\\(0.10797\\ldots\\)"
+                },
+                {
+                  "explain": "Round to three significant figures.",
+                  "work": "\\(0.108\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is p. C is the standard deviation of the proportion. D assumes a half chance."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "probability",
+                  "note": "Binomial."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0.108\\)",
+                "\\(0.900\\)",
+                "\\(0.0245\\)",
+                "\\(0.500\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-e1-q12aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the expected value and the standard deviation of the sampling proportion are 0.9 and 0.0245 respectively.",
+              "hint": "Use the formulas for a sample proportion.",
+              "steps": [
+                {
+                  "explain": "Identify p and n.",
+                  "work": "\\(p=0.9,\\ n=150\\)"
+                },
+                {
+                  "explain": "The expected value of the sample proportion equals p.",
+                  "work": "\\(E(\\hat p)=p=0.9\\)"
+                },
+                {
+                  "explain": "The variance of the sample proportion is p(1−p) over n.",
+                  "work": "\\(\\text{Var}(\\hat p)=\\dfrac{0.9\\times0.1}{150}\\)"
+                },
+                {
+                  "explain": "Calculate it.",
+                  "work": "\\(\\text{Var}(\\hat p)=0.0006\\)"
+                },
+                {
+                  "explain": "Take the square root.",
+                  "work": "\\(\\sigma=\\sqrt{0.0006}=0.024494\\ldots\\)"
+                },
+                {
+                  "explain": "Round to four decimal places.",
+                  "work": "\\(\\sigma\\approx0.0245\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Sample proportion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(E(\\hat p)=p=0.9\\) and \\(\\sigma=\\sqrt{\\dfrac{0.9\\times0.1}{150}}=0.0245\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -5939,6 +5939,61 @@
             "\\(\\sqrt2\\,\\pi\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "killara2021-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is equivalent to the vector \\(-\\underset{\\sim}{i}+\\sqrt3\\underset{\\sim}{j}\\), in the form \\((r,\\theta)\\), where \\(r\\) is the magnitude and \\(\\theta\\) is the angle with the positive \\(x\\)-aixs?",
+          "hint": "Magnitude first, then check the quadrant.",
+          "steps": [
+            {
+              "explain": "The magnitude comes from Pythagoras on the two components.",
+              "work": "\\(r=\\sqrt{(-1)^2+(\\sqrt3)^2}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(r=\\sqrt4=2\\)"
+            },
+            {
+              "explain": "The x component is negative and the y component is positive, so the vector is in the second quadrant.",
+              "work": "\\(x<0,\\ y>0\\)"
+            },
+            {
+              "explain": "Find the acute reference angle.",
+              "work": "\\(\\tan\\phi=\\dfrac{\\sqrt3}{1}\\)\n\\(\\phi=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "In the second quadrant subtract it from π.",
+              "work": "\\(\\theta=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A magnitude is never negative, so A and C are out. B points into the first quadrant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "magnitude",
+              "note": "Quadrant check."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(-2,\\ \\dfrac{\\pi}{3}\\right)\\)",
+            "\\(\\left(2,\\ \\dfrac{\\pi}{3}\\right)\\)",
+            "\\(\\left(-2,\\ \\dfrac{2\\pi}{3}\\right)\\)",
+            "\\(\\left(2,\\ \\dfrac{2\\pi}{3}\\right)\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -14213,6 +14268,61 @@
             "\\(\\begin{bmatrix}\\frac34\\\\ \\frac34\\end{bmatrix}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The scalar orthogonal projection \\(\\dbinom{p}{q}\\) on to the unit vector \\(\\dbinom{t}{u}\\) is",
+          "hint": "Scalar projection onto a unit vector is a dot product.",
+          "steps": [
+            {
+              "explain": "The scalar projection of a onto b is the dot product of a with the unit vector along b.",
+              "work": "\\(\\text{proj}=\\underset{\\sim}{a}\\cdot\\hat{\\underset{\\sim}{b}}\\)"
+            },
+            {
+              "explain": "The vector with components t and u is already a unit vector, so no division is needed.",
+              "work": "\\(t^2+u^2=1\\)"
+            },
+            {
+              "explain": "Take the dot product: multiply matching components.",
+              "work": "\\(p\\times t+q\\times u\\)"
+            },
+            {
+              "explain": "So the projection is pt + qu.",
+              "work": "\\(pt+qu\\)"
+            },
+            {
+              "explain": "The paper's solution gives C. That is the projection onto the perpendicular direction, so it does not answer this question.",
+              "work": "\\(\\text{B}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C projects onto the vector (u, −t). A and D mix up signs or components."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(pt-qu\\)",
+            "\\(pt+qu\\)",
+            "\\(pu-qt\\)",
+            "\\(pu+qt\\)"
+          ],
+          "answer": 1
         }
       ]
     }

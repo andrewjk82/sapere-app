@@ -109,6 +109,7 @@ export const PAPERS = [
   ['jamesruse2020-e2', 'James Ruse Agricultural High School', 2020, 12, 'Trial', E2],
   ['killara2020-y12a', 'Killara High School', 2020, 12, 'Trial', A],
   ['killara2020-e1', 'Killara High School', 2020, 12, 'Trial', E1],
+  ['killara2021-e1', 'Killara High School', 2021, 12, 'Trial', E1],
   ['killara2020-e2', 'Killara High School', 2020, 12, 'Trial', E2],
   ['killara2026-adv', 'Killara High School', 2026, 12, 'Task 1', A],
   ['kings2022-y12a', "The King's School", 2022, 12, 'Trial', A],

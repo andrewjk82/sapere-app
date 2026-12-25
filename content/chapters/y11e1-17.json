@@ -2039,6 +2039,119 @@
             "60"
           ],
           "answer": 1
+        },
+        {
+          "id": "killara2021-e1-q13e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Expand \\((1+x)^{2n}+(1-x)^{2n}\\) and hence, evaluate \\(1+{}^{100}C_2+{}^{100}C_4+\\cdots+{}^{100}C_{100}\\)",
+          "hint": "Add the expansions so that odd terms cancel.",
+          "steps": [
+            {
+              "explain": "Expand the first bracket by the binomial theorem.",
+              "work": "\\((1+x)^{2n}=1+\\dbinom{2n}{1}x+\\dbinom{2n}{2}x^2+\\cdots+x^{2n}\\)"
+            },
+            {
+              "explain": "In the second, odd powers have a minus sign.",
+              "work": "\\((1-x)^{2n}=1-\\dbinom{2n}{1}x+\\dbinom{2n}{2}x^2-\\cdots+x^{2n}\\)"
+            },
+            {
+              "explain": "Add them. The odd terms cancel and even terms double.",
+              "work": "\\(2\\left[1+\\dbinom{2n}{2}x^2+\\dbinom{2n}{4}x^4+\\cdots+x^{2n}\\right]\\)"
+            },
+            {
+              "explain": "We need 2n = 100 and powers of x equal to 1.",
+              "work": "\\(n=50,\\ x=1\\)"
+            },
+            {
+              "explain": "Substitute into the left side.",
+              "work": "\\(2^{100}+0^{100}=2^{100}\\)"
+            },
+            {
+              "explain": "The right side is twice the wanted sum.",
+              "work": "\\(2S=2^{100}\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(S=2^{99}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the factor 2. C uses n as the power. D multiplies by 2 instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence",
+              "note": "Even terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2^{99}\\)",
+            "\\(2^{100}\\)",
+            "\\(2^{50}\\)",
+            "\\(2^{101}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q1",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "What is the coefficient of \\(x^9\\) in \\((x+5)^{16}\\)? (A) \\(^{16}P_7\\,5^6\\) (B) \\(^{16}P_9\\,5^9\\) (C) \\(^{16}C_7\\,5^6\\) (D) \\(^{16}C_9\\,5^9\\)",
+          "hint": "Use the general term and match the power of x.",
+          "steps": [
+            {
+              "explain": "Write the general term of the expansion.",
+              "work": "\\(T=\\dbinom{16}{r}x^r\\,5^{16-r}\\)"
+            },
+            {
+              "explain": "We want the power of x to be 9.",
+              "work": "\\(r=9\\)"
+            },
+            {
+              "explain": "Substitute r = 9.",
+              "work": "\\(\\dbinom{16}{9}x^9\\,5^{7}\\)"
+            },
+            {
+              "explain": "So the coefficient is 16C9 times 5 to the 7.",
+              "work": "\\(\\dbinom{16}{9}5^7\\)"
+            },
+            {
+              "explain": "By symmetry 16C9 = 16C7.",
+              "work": "\\(\\dbinom{16}{9}=\\dbinom{16}{7}\\)"
+            },
+            {
+              "explain": "Every printed option has the wrong power of 5 or uses a permutation. The paper's solution also notes this.",
+              "work": "\\(\\text{no correct option}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "answer": "\\(^{16}C_9\\,5^7\\) (equal to \\(^{16}C_7\\,5^7\\)). None of the printed options is correct.",
+          "manual": true
         }
       ]
     },
@@ -6058,6 +6171,59 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-e1-q13d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Five distinct points are placed randomly within a square. Show that there must exist a pair of points that are at most \\(\\dfrac{\\sqrt2}{2}\\) distance apart.",
+          "hint": "Split the square into four equal pieces.",
+          "steps": [
+            {
+              "explain": "The paper says 'a square' but the answer needs side length 1. The solution booklet says 'unit square'.",
+              "work": "\\(\\text{side}=1\\)"
+            },
+            {
+              "explain": "Cut the square into four smaller squares, each of side ½.",
+              "work": "\\(4\\ \\text{pigeonholes}\\)"
+            },
+            {
+              "explain": "Five points go into four squares.",
+              "work": "\\(5>4\\)"
+            },
+            {
+              "explain": "By the pigeonhole principle at least one small square holds two points.",
+              "work": "\\(\\ge2\\ \\text{points}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 250\" width=\"100%\" height=\"auto\" style=\"max-width:290px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"50\" y=\"20\" width=\"200\" height=\"200\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"150.0\" y2=\"220.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"250.0\" y2=\"120.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"120.0\" x2=\"150.0\" y2=\"20.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"120.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"20.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190.0\" cy=\"70.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"90.0\" cy=\"175.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"215.0\" cy=\"190.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"100.0\" y=\"238.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">½</text><text x=\"200.0\" y=\"238.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">½</text><text x=\"34.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">½</text><text x=\"34.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">½</text><text x=\"118.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text></svg>"
+              }
+            },
+            {
+              "explain": "The farthest two points in a square can be is the diagonal.",
+              "work": "\\(d\\le\\sqrt{\\left(\\dfrac12\\right)^2+\\left(\\dfrac12\\right)^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(d\\le\\sqrt{\\dfrac12}=\\dfrac{\\sqrt2}{2}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Five distinct points",
+              "note": "Pigeonhole."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "Taking a unit square, split it into four squares of side \\(\\dfrac12\\). By the pigeonhole principle two points lie in the same small square, whose diagonal is \\(\\dfrac{\\sqrt2}{2}\\).",
+          "manual": true
         }
       ]
     },
@@ -7378,6 +7544,65 @@
             "840",
             "2520",
             "6720"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In how many ways can all of the letters of the word PYTHAGORAS be arranged in a circle so that the consonants stay together?",
+          "hint": "Treat the consonants as one block; the vowel A repeats.",
+          "steps": [
+            {
+              "explain": "Count the letters. There are 10: the vowels A, O, A and the seven consonants P, Y, T, H, G, R, S.",
+              "work": "\\(3\\ \\text{vowels},\\ 7\\ \\text{consonants}\\)"
+            },
+            {
+              "explain": "Glue the consonants into one block. Then we arrange 4 objects: the block, A, O and A.",
+              "work": "\\(4\\ \\text{objects}\\)"
+            },
+            {
+              "explain": "In a circle, 4 distinct objects make (4−1)! arrangements.",
+              "work": "\\((4-1)!=6\\)"
+            },
+            {
+              "explain": "The two A's are identical, so divide by 2!.",
+              "work": "\\(\\dfrac{3!}{2!}=3\\)"
+            },
+            {
+              "explain": "Inside the block the 7 different consonants can be ordered in 7! ways.",
+              "work": "\\(7!=5040\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(3\\times5040=15120\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the repeated A. C forgets the outside arrangements. D is too large."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "circle",
+              "note": "Block then repeats."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "15 120",
+            "30 240",
+            "5040",
+            "60 480"
           ],
           "answer": 0
         }
@@ -10356,6 +10581,69 @@
             "9 979 200"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(^{n-1}C_{k-1}+{}^{n-1}C_k\\)",
+          "hint": "Write both terms with factorials and find a common denominator.",
+          "steps": [
+            {
+              "explain": "Write the first term with factorials.",
+              "work": "\\(^{n-1}C_{k-1}=\\dfrac{(n-1)!}{(k-1)!\\,(n-k)!}\\)"
+            },
+            {
+              "explain": "Write the second term.",
+              "work": "\\(^{n-1}C_{k}=\\dfrac{(n-1)!}{k!\\,(n-1-k)!}\\)"
+            },
+            {
+              "explain": "The common denominator is k!(n−k)!. Multiply the first fraction top and bottom by k.",
+              "work": "\\(\\dfrac{k(n-1)!}{k!\\,(n-k)!}\\)"
+            },
+            {
+              "explain": "Multiply the second fraction top and bottom by n − k.",
+              "work": "\\(\\dfrac{(n-k)(n-1)!}{k!\\,(n-k)!}\\)"
+            },
+            {
+              "explain": "Add the numerators and factor out (n−1)!.",
+              "work": "\\(\\dfrac{(n-1)!\\,(k+n-k)}{k!\\,(n-k)!}\\)"
+            },
+            {
+              "explain": "The bracket is n, and n(n−1)! = n!.",
+              "work": "\\(\\dfrac{n!}{k!\\,(n-k)!}\\)"
+            },
+            {
+              "explain": "This is Pascal's rule, the answer is nCk.",
+              "work": "\\(^nC_k\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C is nC(k−1). A and D miss a factorial in the denominator."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Pascal's rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{n!}{(n-k)!}\\)",
+            "\\(\\dfrac{n!}{k!(n-k)!}\\)",
+            "\\(\\dfrac{n!}{(k-1)!\\left(n-(k-1)\\right)!}\\)",
+            "\\(\\dfrac{n!}{\\left(n-(k-1)\\right)!}\\)"
+          ],
+          "answer": 1
         }
       ]
     },

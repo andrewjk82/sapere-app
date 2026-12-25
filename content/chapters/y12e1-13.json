@@ -3790,6 +3790,196 @@
             "\\(90\\sqrt3\\) cm\\(^2\\)/s"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q13f",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A spotlight is in the centre of a rectangular nightclub which measures 24 m by 16 m. It is spinning at a rate of 20 rev/min. Its beam throws a spot which moves along the walls as it spins.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 280\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40\" y=\"30\" width=\"360\" height=\"210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"143.9\" y2=\"233.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,240.0 141.9,229.6 148.3,234.5\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"220.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"128\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"272.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Spotlight</text><text x=\"220.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">24 m</text><text x=\"426.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">16 m</text><text x=\"207.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"40.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"226.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><line x1=\"180.0\" y1=\"256.0\" x2=\"145.4\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,256.0 147.0,252.8 147.0,259.2\" fill=\"#1e293b\"/><text x=\"189.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><line x1=\"199.0\" y1=\"256.0\" x2=\"215.0\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "killara2021-e1-q13fi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write the rate of rotation \\(\\dfrac{d\\theta}{dt}\\) in radians/second.",
+              "hint": "One revolution is 2π radians.",
+              "steps": [
+                {
+                  "explain": "Convert revolutions to radians.",
+                  "work": "\\(20\\ \\text{rev}=40\\pi\\ \\text{rad}\\)"
+                },
+                {
+                  "explain": "Convert the minute to seconds.",
+                  "work": "\\(1\\ \\text{min}=60\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{d\\theta}{dt}=\\dfrac{40\\pi}{60}=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is per minute. C and D divide wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "radians/second",
+                  "note": "Convert units."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "13fi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2\\pi}{3}\\)",
+                "\\(40\\pi\\)",
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{20\\pi}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "killara2021-e1-q13fii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "The spot moves along the wall from \\(A\\) to \\(B\\) at a velocity of \\(\\dfrac{dx}{dt}\\). Show that \\(\\dfrac{dx}{dt}=\\dfrac{16\\pi}{3}\\left(1+\\dfrac{x^2}{64}\\right)\\)",
+              "hint": "Relate x and θ with tangent.",
+              "steps": [
+                {
+                  "explain": "The spotlight is at the centre, so it is 8 m from the long wall.",
+                  "work": "\\(OA=\\dfrac{16}{2}=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 280\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40\" y=\"30\" width=\"360\" height=\"210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"143.9\" y2=\"233.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,240.0 141.9,229.6 148.3,234.5\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"220.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"128\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"272.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Spotlight</text><text x=\"220.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">24 m</text><text x=\"426.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">16 m</text><text x=\"207.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"40.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"226.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><line x1=\"180.0\" y1=\"256.0\" x2=\"145.4\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,256.0 147.0,252.8 147.0,259.2\" fill=\"#1e293b\"/><text x=\"189.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><line x1=\"199.0\" y1=\"256.0\" x2=\"215.0\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"220.0\" y2=\"240.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"240.0\" x2=\"139.0\" y2=\"240.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"139.0\" y2=\"240.0\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"236.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><text x=\"150.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "In triangle OAS the tangent links x and θ.",
+                  "work": "\\(\\tan\\theta=\\dfrac x8,\\ x=8\\tan\\theta\\)"
+                },
+                {
+                  "explain": "Differentiate with respect to θ.",
+                  "work": "\\(\\dfrac{dx}{d\\theta}=8\\sec^2\\theta\\)"
+                },
+                {
+                  "explain": "Use the identity to return to x.",
+                  "work": "\\(\\sec^2\\theta=1+\\tan^2\\theta=1+\\dfrac{x^2}{64}\\)"
+                },
+                {
+                  "explain": "Apply the chain rule.",
+                  "work": "\\(\\dfrac{dx}{dt}=\\dfrac{dx}{d\\theta}\\times\\dfrac{d\\theta}{dt}\\)"
+                },
+                {
+                  "explain": "Substitute both factors.",
+                  "work": "\\(8\\left(1+\\dfrac{x^2}{64}\\right)\\times\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{dx}{dt}=\\dfrac{16\\pi}{3}\\left(1+\\dfrac{x^2}{64}\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "13fii",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=8\\tan\\theta\\), so \\(\\dfrac{dx}{dt}=8\\sec^2\\theta\\dfrac{d\\theta}{dt}=\\dfrac{16\\pi}{3}\\left(1+\\dfrac{x^2}{64}\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-e1-q13fiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "What is the difference in the velocities at which the spot appears to be moving at the points \\(A\\), nearest to the light and \\(B\\), furthest from the light?",
+              "hint": "Find x at A and at B.",
+              "steps": [
+                {
+                  "explain": "A is the foot of the perpendicular, so x = 0 there. B is the corner, half of 24 m away.",
+                  "work": "\\(x_A=0,\\ x_B=12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 280\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"40\" y=\"30\" width=\"360\" height=\"210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"143.9\" y2=\"233.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,240.0 141.9,229.6 148.3,234.5\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"220.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"128\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"272.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Spotlight</text><text x=\"220.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">24 m</text><text x=\"426.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">16 m</text><text x=\"207.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"40.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"226.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><line x1=\"180.0\" y1=\"256.0\" x2=\"145.4\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"139.0,256.0 147.0,252.8 147.0,259.2\" fill=\"#1e293b\"/><text x=\"189.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><line x1=\"199.0\" y1=\"256.0\" x2=\"215.0\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"220.0\" y2=\"240.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"240.0\" x2=\"139.0\" y2=\"240.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"135.0\" x2=\"139.0\" y2=\"240.0\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"236.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><text x=\"150.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Speed at A.",
+                  "work": "\\(v_A=\\dfrac{16\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Speed at B: substitute x = 12.",
+                  "work": "\\(v_B=\\dfrac{16\\pi}{3}\\left(1+\\dfrac{144}{64}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify the bracket.",
+                  "work": "\\(1+\\dfrac94=\\dfrac{13}{4}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(v_B=\\dfrac{16\\pi}{3}\\times\\dfrac{13}{4}=\\dfrac{52\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(v_B-v_A=\\dfrac{36\\pi}{3}=12\\pi\\)"
+                },
+                {
+                  "explain": "The paper's solution takes v at B as 104π/3, an arithmetic slip, and so writes 88π/3.",
+                  "work": "\\(12\\pi\\ \\text{m/s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the paper's slip. C and D are single speeds, not the difference."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "difference",
+                  "note": "Two positions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "13fiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(12\\pi\\) m/s",
+                "\\(\\dfrac{88\\pi}{3}\\) m/s",
+                "\\(\\dfrac{52\\pi}{3}\\) m/s",
+                "\\(\\dfrac{16\\pi}{3}\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "13f",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8745,6 +8935,75 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2021-e1-q12f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram below shows the graph of \\(x^2+y^2=1\\) and \\(y=2\\sqrt3x^2\\). The two graphs intersect at \\(P\\). Find the volume of the solid of rotation where the shaded area is rotated about the \\(x\\)-axis.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 335\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M170.0 170.0 L170.0 170.0 L171.0 169.9 L172.0 169.8 L173.0 169.5 L174.0 169.1 L175.0 168.6 L176.0 167.9 L177.0 167.2 L178.0 166.3 L179.0 165.3 L180.0 164.2 L181.0 163.0 L182.0 161.7 L183.0 160.2 L184.0 158.7 L185.0 157.0 L186.0 155.2 L187.0 153.3 L188.0 151.3 L189.0 149.2 L190.0 146.9 L191.0 144.5 L192.0 142.1 L193.0 139.5 L194.0 136.7 L195.0 133.9 L196.0 131.0 L197.0 127.9 L198.0 124.7 L199.0 121.4 L200.0 118.0 L200.0 118.0 L199.1 117.5 L198.2 117.0 L197.2 116.5 L196.3 116.1 L195.4 115.6 L194.4 115.2 L193.4 114.8 L192.5 114.4 L191.5 114.0 L190.5 113.6 L189.5 113.3 L188.5 112.9 L187.5 112.6 L186.5 112.3 L185.5 112.0 L184.5 111.8 L183.5 111.5 L182.5 111.3 L181.4 111.1 L180.4 110.9 L179.4 110.7 L178.4 110.6 L177.3 110.4 L176.3 110.3 L175.2 110.2 L174.2 110.1 L173.1 110.1 L172.1 110.0 L171.0 110.0 L170.0 110.0Z\" fill=\"#cbd5e1\" fill-opacity=\"1\"/><line x1=\"14.0\" y1=\"170.0\" x2=\"326.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"332.0,170.0 325.0,172.8 325.0,167.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"326.0\" x2=\"170.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"170.0,8.0 172.8,15.0 167.2,15.0\" fill=\"#1e293b\"/><text x=\"341.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"1.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"170\" cy=\"170\" r=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"117.8,12.7 118.3,15.8 118.8,18.9 119.4,22.0 119.9,25.0 120.4,28.0 120.9,31.0 121.5,33.9 122.0,36.8 122.5,39.7 123.0,42.6 123.5,45.4 124.1,48.2 124.6,50.9 125.1,53.6 125.6,56.3 126.2,59.0 126.7,61.6 127.2,64.2 127.7,66.8 128.2,69.3 128.8,71.8 129.3,74.3 129.8,76.7 130.3,79.1 130.8,81.5 131.4,83.9 131.9,86.2 132.4,88.4 132.9,90.7 133.5,92.9 134.0,95.1 134.5,97.3 135.0,99.4 135.5,101.5 136.1,103.5 136.6,105.6 137.1,107.6 137.6,109.5 138.2,111.5 138.7,113.4 139.2,115.2 139.7,117.1 140.2,118.9 140.8,120.7 141.3,122.4 141.8,124.1 142.3,125.8 142.9,127.5 143.4,129.1 143.9,130.7 144.4,132.2 144.9,133.8 145.5,135.2 146.0,136.7 146.5,138.1 147.0,139.5 147.6,140.9 148.1,142.2 148.6,143.6 149.1,144.8 149.6,146.1 150.2,147.3 150.7,148.5 151.2,149.6 151.7,150.7 152.3,151.8 152.8,152.9 153.3,153.9 153.8,154.9 154.3,155.8 154.9,156.8 155.4,157.7 155.9,158.5 156.4,159.4 156.9,160.2 157.5,160.9 158.0,161.7 158.5,162.4 159.0,163.1 159.6,163.7 160.1,164.3 160.6,164.9 161.1,165.5 161.6,166.0 162.2,166.5 162.7,166.9 163.2,167.3 163.7,167.7 164.3,168.1 164.8,168.4 165.3,168.7 165.8,169.0 166.3,169.2 166.9,169.4 167.4,169.6 167.9,169.7 168.4,169.9 169.0,169.9 169.5,170.0 170.0,170.0 170.5,170.0 171.0,169.9 171.6,169.9 172.1,169.7 172.6,169.6 173.1,169.4 173.7,169.2 174.2,169.0 174.7,168.7 175.2,168.4 175.7,168.1 176.3,167.7 176.8,167.3 177.3,166.9 177.8,166.5 178.4,166.0 178.9,165.5 179.4,164.9 179.9,164.3 180.4,163.7 181.0,163.1 181.5,162.4 182.0,161.7 182.5,160.9 183.0,160.2 183.6,159.4 184.1,158.5 184.6,157.7 185.1,156.8 185.7,155.8 186.2,154.9 186.7,153.9 187.2,152.9 187.7,151.8 188.3,150.7 188.8,149.6 189.3,148.5 189.8,147.3 190.4,146.1 190.9,144.8 191.4,143.6 191.9,142.2 192.4,140.9 193.0,139.5 193.5,138.1 194.0,136.7 194.5,135.2 195.1,133.8 195.6,132.2 196.1,130.7 196.6,129.1 197.1,127.5 197.7,125.8 198.2,124.1 198.7,122.4 199.2,120.7 199.8,118.9 200.3,117.1 200.8,115.2 201.3,113.4 201.8,111.5 202.4,109.5 202.9,107.6 203.4,105.6 203.9,103.5 204.5,101.5 205.0,99.4 205.5,97.3 206.0,95.1 206.5,92.9 207.1,90.7 207.6,88.4 208.1,86.2 208.6,83.9 209.2,81.5 209.7,79.1 210.2,76.7 210.7,74.3 211.2,71.8 211.8,69.3 212.3,66.8 212.8,64.2 213.3,61.6 213.8,59.0 214.4,56.3 214.9,53.6 215.4,50.9 215.9,48.2 216.5,45.4 217.0,42.6 217.5,39.7 218.0,36.8 218.5,33.9 219.1,31.0 219.6,28.0 220.1,25.0 220.6,22.0 221.2,18.9 221.7,15.8 222.2,12.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"167.0\" x2=\"50.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"167.0\" y1=\"290.0\" x2=\"173.0\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"156.0\" y=\"294.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"290.0\" y1=\"167.0\" x2=\"290.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"167.0\" y1=\"50.0\" x2=\"173.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"156.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"100.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"239.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"160.0\" y=\"105.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"157.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"266.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = 2√3x²</text><text x=\"270.0\" y=\"221.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x² + y² = 1</text><circle cx=\"200.0\" cy=\"118.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P(1/2, √3/2)</text></svg>"
+          },
+          "hint": "Outer radius is the circle, inner radius is the parabola.",
+          "steps": [
+            {
+              "explain": "The shaded region runs from x = 0 to x = ½, the x value of P.",
+              "work": "\\(0\\le x\\le\\dfrac12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 335\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M170.0 170.0 L170.0 170.0 L171.0 169.9 L172.0 169.8 L173.0 169.5 L174.0 169.1 L175.0 168.6 L176.0 167.9 L177.0 167.2 L178.0 166.3 L179.0 165.3 L180.0 164.2 L181.0 163.0 L182.0 161.7 L183.0 160.2 L184.0 158.7 L185.0 157.0 L186.0 155.2 L187.0 153.3 L188.0 151.3 L189.0 149.2 L190.0 146.9 L191.0 144.5 L192.0 142.1 L193.0 139.5 L194.0 136.7 L195.0 133.9 L196.0 131.0 L197.0 127.9 L198.0 124.7 L199.0 121.4 L200.0 118.0 L200.0 118.0 L199.1 117.5 L198.2 117.0 L197.2 116.5 L196.3 116.1 L195.4 115.6 L194.4 115.2 L193.4 114.8 L192.5 114.4 L191.5 114.0 L190.5 113.6 L189.5 113.3 L188.5 112.9 L187.5 112.6 L186.5 112.3 L185.5 112.0 L184.5 111.8 L183.5 111.5 L182.5 111.3 L181.4 111.1 L180.4 110.9 L179.4 110.7 L178.4 110.6 L177.3 110.4 L176.3 110.3 L175.2 110.2 L174.2 110.1 L173.1 110.1 L172.1 110.0 L171.0 110.0 L170.0 110.0Z\" fill=\"#fde68a\" fill-opacity=\"1\"/><line x1=\"14.0\" y1=\"170.0\" x2=\"326.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"332.0,170.0 325.0,172.8 325.0,167.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"326.0\" x2=\"170.0\" y2=\"13.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"170.0,8.0 172.8,15.0 167.2,15.0\" fill=\"#1e293b\"/><text x=\"341.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.0\" y=\"1.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"170\" cy=\"170\" r=\"60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polyline points=\"117.8,12.7 118.3,15.8 118.8,18.9 119.4,22.0 119.9,25.0 120.4,28.0 120.9,31.0 121.5,33.9 122.0,36.8 122.5,39.7 123.0,42.6 123.5,45.4 124.1,48.2 124.6,50.9 125.1,53.6 125.6,56.3 126.2,59.0 126.7,61.6 127.2,64.2 127.7,66.8 128.2,69.3 128.8,71.8 129.3,74.3 129.8,76.7 130.3,79.1 130.8,81.5 131.4,83.9 131.9,86.2 132.4,88.4 132.9,90.7 133.5,92.9 134.0,95.1 134.5,97.3 135.0,99.4 135.5,101.5 136.1,103.5 136.6,105.6 137.1,107.6 137.6,109.5 138.2,111.5 138.7,113.4 139.2,115.2 139.7,117.1 140.2,118.9 140.8,120.7 141.3,122.4 141.8,124.1 142.3,125.8 142.9,127.5 143.4,129.1 143.9,130.7 144.4,132.2 144.9,133.8 145.5,135.2 146.0,136.7 146.5,138.1 147.0,139.5 147.6,140.9 148.1,142.2 148.6,143.6 149.1,144.8 149.6,146.1 150.2,147.3 150.7,148.5 151.2,149.6 151.7,150.7 152.3,151.8 152.8,152.9 153.3,153.9 153.8,154.9 154.3,155.8 154.9,156.8 155.4,157.7 155.9,158.5 156.4,159.4 156.9,160.2 157.5,160.9 158.0,161.7 158.5,162.4 159.0,163.1 159.6,163.7 160.1,164.3 160.6,164.9 161.1,165.5 161.6,166.0 162.2,166.5 162.7,166.9 163.2,167.3 163.7,167.7 164.3,168.1 164.8,168.4 165.3,168.7 165.8,169.0 166.3,169.2 166.9,169.4 167.4,169.6 167.9,169.7 168.4,169.9 169.0,169.9 169.5,170.0 170.0,170.0 170.5,170.0 171.0,169.9 171.6,169.9 172.1,169.7 172.6,169.6 173.1,169.4 173.7,169.2 174.2,169.0 174.7,168.7 175.2,168.4 175.7,168.1 176.3,167.7 176.8,167.3 177.3,166.9 177.8,166.5 178.4,166.0 178.9,165.5 179.4,164.9 179.9,164.3 180.4,163.7 181.0,163.1 181.5,162.4 182.0,161.7 182.5,160.9 183.0,160.2 183.6,159.4 184.1,158.5 184.6,157.7 185.1,156.8 185.7,155.8 186.2,154.9 186.7,153.9 187.2,152.9 187.7,151.8 188.3,150.7 188.8,149.6 189.3,148.5 189.8,147.3 190.4,146.1 190.9,144.8 191.4,143.6 191.9,142.2 192.4,140.9 193.0,139.5 193.5,138.1 194.0,136.7 194.5,135.2 195.1,133.8 195.6,132.2 196.1,130.7 196.6,129.1 197.1,127.5 197.7,125.8 198.2,124.1 198.7,122.4 199.2,120.7 199.8,118.9 200.3,117.1 200.8,115.2 201.3,113.4 201.8,111.5 202.4,109.5 202.9,107.6 203.4,105.6 203.9,103.5 204.5,101.5 205.0,99.4 205.5,97.3 206.0,95.1 206.5,92.9 207.1,90.7 207.6,88.4 208.1,86.2 208.6,83.9 209.2,81.5 209.7,79.1 210.2,76.7 210.7,74.3 211.2,71.8 211.8,69.3 212.3,66.8 212.8,64.2 213.3,61.6 213.8,59.0 214.4,56.3 214.9,53.6 215.4,50.9 215.9,48.2 216.5,45.4 217.0,42.6 217.5,39.7 218.0,36.8 218.5,33.9 219.1,31.0 219.6,28.0 220.1,25.0 220.6,22.0 221.2,18.9 221.7,15.8 222.2,12.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"167.0\" x2=\"50.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"167.0\" y1=\"290.0\" x2=\"173.0\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"156.0\" y=\"294.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"290.0\" y1=\"167.0\" x2=\"290.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"167.0\" y1=\"50.0\" x2=\"173.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"156.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"100.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"239.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"160.0\" y=\"105.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"157.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"266.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = 2√3x²</text><text x=\"270.0\" y=\"221.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x² + y² = 1</text><circle cx=\"200.0\" cy=\"118.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"262.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P(1/2, √3/2)</text><line x1=\"185.0\" y1=\"157.0\" x2=\"185.0\" y2=\"111.9\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Rotating about the x axis gives washers: outer radius from the circle, inner from the parabola.",
+              "work": "\\(V=\\pi\\int_0^{\\frac12}\\left(y_{c}^2-y_{p}^2\\right)dx\\)"
+            },
+            {
+              "explain": "Square each curve.",
+              "work": "\\(y_c^2=1-x^2,\\quad y_p^2=12x^4\\)"
+            },
+            {
+              "explain": "Write the integral.",
+              "work": "\\(V=\\pi\\int_0^{\\frac12}\\left(1-x^2-12x^4\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate term by term.",
+              "work": "\\(\\pi\\left[x-\\dfrac{x^3}{3}-\\dfrac{12x^5}{5}\\right]_0^{\\frac12}\\)"
+            },
+            {
+              "explain": "Substitute ½.",
+              "work": "\\(\\pi\\left(\\dfrac12-\\dfrac1{24}-\\dfrac{3}{40}\\right)\\)"
+            },
+            {
+              "explain": "Use the common denominator 120.",
+              "work": "\\(\\pi\\left(\\dfrac{60-5-9}{120}\\right)=\\dfrac{23\\pi}{60}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B ignores the parabola. C forgets π. D is only the parabola part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "shaded area",
+              "note": "Washer."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "12f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{23\\pi}{60}\\)",
+            "\\(\\dfrac{11\\pi}{24}\\)",
+            "\\(\\dfrac{23}{60}\\)",
+            "\\(\\dfrac{3\\pi}{40}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

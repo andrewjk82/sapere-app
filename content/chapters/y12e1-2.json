@@ -2169,6 +2169,64 @@
           },
           "answer": "Proven by induction.",
           "manual": true
+        },
+        {
+          "id": "killara2021-e1-q13b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by Mathematical Induction that \\(\\log\\left(\\dfrac32\\right)+\\log\\left(\\dfrac43\\right)+\\log\\left(\\dfrac54\\right)+\\cdots+\\log\\left(\\dfrac{n}{n-1}\\right)=\\log\\left(\\dfrac n2\\right)\\)",
+          "hint": "Start at n = 3 and add the next term.",
+          "steps": [
+            {
+              "explain": "The first term is log(3/2), so the statement starts at n = 3. (The solution booklet states n ≥ 3.)",
+              "work": "\\(n=3\\)"
+            },
+            {
+              "explain": "Check the base case.",
+              "work": "\\(\\text{LHS}=\\log\\dfrac32=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Assume the statement holds for n = k.",
+              "work": "\\(\\log\\dfrac32+\\cdots+\\log\\dfrac{k}{k-1}=\\log\\dfrac k2\\)"
+            },
+            {
+              "explain": "Write what must be shown for n = k + 1.",
+              "work": "\\(\\log\\dfrac32+\\cdots+\\log\\dfrac{k+1}{k}=\\log\\dfrac{k+1}2\\)"
+            },
+            {
+              "explain": "Use the assumption on all terms but the last.",
+              "work": "\\(\\text{LHS}=\\log\\dfrac k2+\\log\\dfrac{k+1}{k}\\)"
+            },
+            {
+              "explain": "A sum of logs is the log of the product.",
+              "work": "\\(\\log\\left(\\dfrac k2\\times\\dfrac{k+1}{k}\\right)\\)"
+            },
+            {
+              "explain": "Cancel k.",
+              "work": "\\(\\log\\dfrac{k+1}{2}=\\text{RHS}\\)"
+            },
+            {
+              "explain": "Conclude: true for n = 3, and true for k + 1 whenever true for k, so true for all integers n ≥ 3 by induction.",
+              "work": "\\(n\\ge3\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Induction",
+              "note": "Add the next term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=3\\). Assume for \\(n=k\\); adding \\(\\log\\dfrac{k+1}{k}\\) gives \\(\\log\\dfrac{k+1}{2}\\). Hence true for all integers \\(n\\ge3\\).",
+          "manual": true
         }
       ]
     },

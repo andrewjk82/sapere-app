@@ -5254,6 +5254,65 @@
             "\\(6\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "killara2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\sin^{-1}5x\\)?",
+          "hint": "Use the chain rule with inside function 5x.",
+          "steps": [
+            {
+              "explain": "The standard derivative of inverse sine is needed. Here u stands for whatever is inside.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{1}{\\sqrt{1-u^2}}\\times\\dfrac{du}{dx}\\)"
+            },
+            {
+              "explain": "Name the inside function.",
+              "work": "\\(u=5x\\)"
+            },
+            {
+              "explain": "Differentiate the inside.",
+              "work": "\\(\\dfrac{du}{dx}=5\\)"
+            },
+            {
+              "explain": "Substitute u and its derivative into the formula.",
+              "work": "\\(\\dfrac{1}{\\sqrt{1-(5x)^2}}\\times5\\)"
+            },
+            {
+              "explain": "Square the whole of 5x, not just x.",
+              "work": "\\((5x)^2=25x^2\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(\\dfrac{5}{\\sqrt{1-25x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B are negative, which belongs to inverse cosine. B and C divide by 5 instead of multiplying."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-5}{\\sqrt{1-25x^2}}\\)",
+            "\\(\\dfrac{-1}{5\\sqrt{1-25x^2}}\\)",
+            "\\(\\dfrac{1}{5\\sqrt{1-25x^2}}\\)",
+            "\\(\\dfrac{5}{\\sqrt{1-25x^2}}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -9666,6 +9725,73 @@
             "\\(\\dfrac12e^{2e^{2x}}+C\\)",
             "\\(\\dfrac14e^{e^{4x}}+C\\)",
             "\\(\\dfrac13\\left(e^{e^{2x}}\\right)^3+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate the following integral using the substitution \\(u=1-x^4\\): \\(\\int_0^{\\frac{1}{\\sqrt2}}\\dfrac{2x^3}{\\sqrt{1-x^4}}\\,dx\\)",
+          "hint": "Change the limits to u values.",
+          "steps": [
+            {
+              "explain": "Start from the substitution and differentiate it.",
+              "work": "\\(u=1-x^4\\)\n\\(du=-4x^3\\,dx\\)"
+            },
+            {
+              "explain": "The integrand has 2x³ dx, so rearrange.",
+              "work": "\\(2x^3\\,dx=-\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=0:\\ u=1\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\dfrac{1}{\\sqrt2}:\\ u=1-\\dfrac14=\\dfrac34\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral in u.",
+              "work": "\\(\\int_1^{\\frac34}-\\dfrac{du}{2\\sqrt u}\\)"
+            },
+            {
+              "explain": "Swapping the limits removes the minus sign.",
+              "work": "\\(\\int_{\\frac34}^1\\dfrac{du}{2\\sqrt u}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\sqrt u\\right]_{\\frac34}^1\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(1-\\dfrac{\\sqrt3}{2}=\\dfrac{2-\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is only the lower value. C forgets the half. D uses the wrong upper limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2-\\sqrt3}{2}\\)",
+            "\\(\\dfrac{\\sqrt3}{2}\\)",
+            "\\(2-\\sqrt3\\)",
+            "\\(\\dfrac{2-\\sqrt2}{2}\\)"
           ],
           "answer": 0
         }
@@ -14912,6 +15038,128 @@
             "\\(\\dfrac23\\cos^3x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "killara2021-e1-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer both parts.",
+          "parts": [
+            {
+              "id": "killara2021-e1-q11bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\sin3x+\\sin x=2\\sin2x\\cos x\\).",
+              "hint": "Write 3x and x as 2x plus or minus x.",
+              "steps": [
+                {
+                  "explain": "Write each angle as a sum or difference of 2x and x.",
+                  "work": "\\(3x=2x+x,\\quad x=2x-x\\)"
+                },
+                {
+                  "explain": "Expand the first with the sine of a sum.",
+                  "work": "\\(\\sin(2x+x)=\\sin2x\\cos x+\\cos2x\\sin x\\)"
+                },
+                {
+                  "explain": "Expand the second with the sine of a difference.",
+                  "work": "\\(\\sin(2x-x)=\\sin2x\\cos x-\\cos2x\\sin x\\)"
+                },
+                {
+                  "explain": "Add the two lines. The cos 2x sin x terms cancel.",
+                  "work": "\\(\\sin3x+\\sin x=2\\sin2x\\cos x\\)"
+                },
+                {
+                  "explain": "This is the required result.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Sum to product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "answer": "Write \\(3x=2x+x\\) and \\(x=2x-x\\). Then \\(\\sin(2x+x)+\\sin(2x-x)=2\\sin2x\\cos x\\).",
+              "manual": true
+            },
+            {
+              "id": "killara2021-e1-q11bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, evaluate \\(\\int_0^{\\frac{\\pi}{4}}2\\sin2x\\cos x\\,dx\\)",
+              "hint": "Replace the product with the sum from part (i).",
+              "steps": [
+                {
+                  "explain": "Use part (i) to replace the integrand with a sum, which is easy to integrate.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}(\\sin3x+\\sin x)\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate each term. The integral of sin kx is −cos kx over k.",
+                  "work": "\\(\\left[-\\dfrac13\\cos3x-\\cos x\\right]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Put in the upper limit. cos(3π/4) is negative.",
+                  "work": "\\(-\\dfrac13\\left(-\\dfrac{\\sqrt2}{2}\\right)-\\dfrac{\\sqrt2}{2}=-\\dfrac{\\sqrt2}{3}\\)"
+                },
+                {
+                  "explain": "Put in the lower limit, where both cosines equal 1.",
+                  "work": "\\(-\\dfrac13-1=-\\dfrac43\\)"
+                },
+                {
+                  "explain": "Subtract lower from upper.",
+                  "work": "\\(-\\dfrac{\\sqrt2}{3}+\\dfrac43\\)"
+                },
+                {
+                  "explain": "Write as one fraction. The paper's handwritten solution has a sign slip and gets a different value.",
+                  "work": "\\(\\dfrac{4-\\sqrt2}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the paper's sign slip. C and D use a wrong sign or drop a limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use the identity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Killara High School",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{4-\\sqrt2}{3}\\)",
+                "\\(\\dfrac{4+4\\sqrt2}{3\\sqrt2}\\)",
+                "\\(\\dfrac{4+\\sqrt2}{3}\\)",
+                "\\(\\dfrac{\\sqrt2}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Killara High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     }
