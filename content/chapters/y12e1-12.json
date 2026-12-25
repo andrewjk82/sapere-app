@@ -3436,6 +3436,49 @@
             "\\(e^{2x}\\cos^{-1}x-\\dfrac{e^{2x}}{\\sqrt{1-x^2}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(5\\cos^{-1}\\left(\\dfrac x9\\right)\\)?",
+          "hint": "Use the derivative of cos⁻¹(x/a).",
+          "steps": [
+            {
+              "explain": "Use the standard result with a = 9.",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}\\dfrac xa=-\\dfrac{1}{\\sqrt{a^2-x^2}}\\)"
+            },
+            {
+              "explain": "Keep the constant 5.",
+              "work": "\\(-\\dfrac{5}{\\sqrt{81-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop the 5 or use a = 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "a = 9."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{81-x^2}}\\)",
+            "\\(-\\dfrac{5}{\\sqrt{81-x^2}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{9-x^2}}\\)",
+            "\\(-\\dfrac{5}{\\sqrt{9-x^2}}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -6917,6 +6960,61 @@
             "\\(\\dfrac{7}{24}(2-x^4)^6+c\\)",
             "\\(-\\dfrac76(2-x^4)^6+c\\)",
             "\\(-\\dfrac74(2-x^4)^6+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_{-4}^0\\dfrac{x}{\\sqrt{2-x}}\\,dx\\) using the substitution \\(u=2-x\\).",
+          "hint": "Change the limits too.",
+          "steps": [
+            {
+              "explain": "Change variable.",
+              "work": "\\(x=2-u,\\quad dx=-du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=-4\\to u=6,\\quad x=0\\to u=2\\)"
+            },
+            {
+              "explain": "Swap the limits to absorb the minus sign.",
+              "work": "\\(\\int_2^6\\left(2u^{-\\frac12}-u^{\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[4\\sqrt u-\\dfrac23u^{\\frac32}\\right]_2^6\\)"
+            },
+            {
+              "explain": "Substitute. The √6 terms cancel.",
+              "work": "\\(0-\\left(4\\sqrt2-\\dfrac43\\sqrt2\\right)=-\\dfrac{8\\sqrt2}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The integrand is negative on the interval."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "New limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{8\\sqrt2}{3}\\)",
+            "\\(\\dfrac{8\\sqrt2}{3}\\)",
+            "\\(-\\dfrac{4\\sqrt2}{3}\\)",
+            "\\(-8\\sqrt6\\)"
           ],
           "answer": 0
         }
@@ -10842,6 +10940,57 @@
             "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{16}\\)",
             "\\(\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{8}\\)",
             "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_0^\\pi\\sin5x\\cos8x\\,dx\\).",
+          "hint": "Use a products to sums formula.",
+          "steps": [
+            {
+              "explain": "Rewrite the product.",
+              "work": "\\(\\sin5x\\cos8x=\\dfrac12\\left(\\sin13x-\\sin3x\\right)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\left[-\\dfrac{\\cos13x}{13}+\\dfrac{\\cos3x}{3}\\right]_0^\\pi\\)"
+            },
+            {
+              "explain": "At π both cosines are −1, at 0 both are 1.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{2}{13}-\\dfrac23\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-\\dfrac{10}{39}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign or factor error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Products to sums."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{10}{39}\\)",
+            "\\(\\dfrac{10}{39}\\)",
+            "\\(-\\dfrac{20}{39}\\)",
+            "\\(\\dfrac{16}{39}\\)"
           ],
           "answer": 0
         }

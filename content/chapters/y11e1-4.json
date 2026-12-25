@@ -6971,6 +6971,49 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2020-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(|4x-5|\\ge2\\).",
+          "hint": "Split into two inequalities.",
+          "steps": [
+            {
+              "explain": "The distance from zero is at least 2.",
+              "work": "\\(4x-5\\ge2\\ \\text{or}\\ 4x-5\\le-2\\)"
+            },
+            {
+              "explain": "Solve each.",
+              "work": "\\(x\\ge\\dfrac74\\ \\text{or}\\ x\\le\\dfrac34\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The second choice is the opposite region."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le\\dfrac34\\) or \\(x\\ge\\dfrac74\\)",
+            "\\(\\dfrac34\\le x\\le\\dfrac74\\)",
+            "\\(x\\ge\\dfrac74\\)",
+            "\\(x\\le-\\dfrac34\\) or \\(x\\ge\\dfrac74\\)"
+          ],
+          "answer": 0
         }
       ]
     }

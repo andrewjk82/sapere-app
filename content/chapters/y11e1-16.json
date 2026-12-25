@@ -2209,6 +2209,95 @@
             "\\(\\dfrac{6-\\sqrt2}{\\sqrt6+6}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "trinity2020-e1-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(A,B,C\\) be the interior angles of a triangle.",
+          "parts": [
+            {
+              "id": "trinity2020-e1-q14bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Explain why \\(\\tan(A+B)=\\tan(\\pi-C)\\)",
+              "hint": "Use the angle sum.",
+              "steps": [
+                {
+                  "explain": "The angles of a triangle add to π.",
+                  "work": "\\(A+B+C=\\pi\\)"
+                },
+                {
+                  "explain": "Rearrange and take the tangent.",
+                  "work": "\\(A+B=\\pi-C\\Rightarrow\\tan(A+B)=\\tan(\\pi-C)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Angle sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "The angle sum is \\(\\pi\\), so \\(A+B=\\pi-C\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2020-e1-q14bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, show that \\(\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C\\).",
+              "hint": "Expand tan(A + B).",
+              "steps": [
+                {
+                  "explain": "Expand the left side and simplify the right.",
+                  "work": "\\(\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=-\\tan C\\)"
+                },
+                {
+                  "explain": "Multiply by the denominator.",
+                  "work": "\\(\\tan A+\\tan B=-\\tan C+\\tan A\\tan B\\tan C\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Compound angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=-\\tan C\\), then rearrange.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7275,6 +7364,57 @@
             "\\(x=\\dfrac\\pi4,\\ \\dfrac{7\\pi}{4}\\)",
             "\\(x=0,\\ \\dfrac\\pi4,\\ \\pi,\\ \\dfrac{3\\pi}{4},\\ 2\\pi\\)",
             "\\(x=0,\\ \\dfrac\\pi3,\\ \\pi,\\ \\dfrac{5\\pi}{3},\\ 2\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q12d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Given that \\(\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1\\). Find all solutions to the equation \\(8x^4-8x^2+1=0\\).",
+          "hint": "Let x = cos θ.",
+          "steps": [
+            {
+              "explain": "Substitute x = cos θ.",
+              "work": "\\(\\cos4\\theta=0\\)"
+            },
+            {
+              "explain": "Solve with θ from 0 to π.",
+              "work": "\\(4\\theta=\\dfrac\\pi2,\\ \\dfrac{3\\pi}2,\\ \\dfrac{5\\pi}2,\\ \\dfrac{7\\pi}2\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(\\theta=\\dfrac\\pi8,\\ \\dfrac{3\\pi}8,\\ \\dfrac{5\\pi}8,\\ \\dfrac{7\\pi}8\\)"
+            },
+            {
+              "explain": "A quartic has four roots.",
+              "work": "\\(x=\\cos\\theta\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The last choice misses the two negative roots."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "all solutions",
+              "note": "Four roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\cos\\dfrac\\pi8,\\ \\cos\\dfrac{3\\pi}8,\\ \\cos\\dfrac{5\\pi}8,\\ \\cos\\dfrac{7\\pi}8\\)",
+            "\\(x=\\cos\\dfrac\\pi4,\\ \\cos\\dfrac{3\\pi}4\\)",
+            "\\(x=\\cos\\dfrac\\pi2,\\ \\cos\\dfrac{3\\pi}2\\)",
+            "\\(x=\\cos\\dfrac\\pi8,\\ \\cos\\dfrac{3\\pi}8\\)"
           ],
           "answer": 0
         }

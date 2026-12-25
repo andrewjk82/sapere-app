@@ -1511,6 +1511,57 @@
             "\\(-48384\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "trinity2020-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the coefficient of \\(x^4\\) in the expansion \\((1+x+x^2)(1-x)^9\\).",
+          "hint": "Three terms can make x⁴.",
+          "steps": [
+            {
+              "explain": "1 times the x⁴ term.",
+              "work": "\\(\\binom94=126\\)"
+            },
+            {
+              "explain": "x times the x³ term.",
+              "work": "\\(-\\binom93=-84\\)"
+            },
+            {
+              "explain": "x² times the x² term.",
+              "work": "\\(\\binom92=36\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(126-84+36=78\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "246 ignores the negative sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "Three contributions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "78",
+            "246",
+            "126",
+            "\\(-78\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4848,6 +4899,53 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2020-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A group of 75 Trinity Mathematics Extension 1 students were going into 8 different venues to complete their Trial exam due to physical distancing. Which of the following statements are true if all the students were allocated into various venues? Note that all venues have more than enough space to hold everyone.",
+          "hint": "Use the pigeonhole principle.",
+          "steps": [
+            {
+              "explain": "Share 75 students as evenly as possible.",
+              "work": "\\(75=8\\times9+3\\)"
+            },
+            {
+              "explain": "If every venue had at most 9 students the total would be at most 72.",
+              "work": "\\(8\\times9=72<75\\)"
+            },
+            {
+              "explain": "So some venue has at least 10.",
+              "work": "\\(\\lceil 75\\div8\\rceil=10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A fails with venues of 9 and 10. C fails with six venues of 12. D is not forced."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "statements",
+              "note": "Pigeonhole."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "There will be at least one venue with at most 8 students.",
+            "There will be at least one venue with at least 10 students.",
+            "There will be at most three venues with at least 12 students.",
+            "There will always be 1 venue that has no student."
+          ],
+          "answer": 1
         }
       ]
     },
@@ -8474,6 +8572,53 @@
             "600"
           ],
           "answer": 1
+        },
+        {
+          "id": "trinity2020-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "From 8 green and 8 white cards, 4 are chosen at random. If each outcome is equally likely, how many combinations are possible that have at most 1 green card?",
+          "hint": "At most one means zero or one.",
+          "steps": [
+            {
+              "explain": "No green cards.",
+              "work": "\\(\\binom80\\binom84=70\\)"
+            },
+            {
+              "explain": "Exactly one green card.",
+              "work": "\\(\\binom81\\binom83=448\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(518\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "1820 counts every selection."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at most 1",
+              "note": "Cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "518",
+            "930",
+            "1820",
+            "3920"
+          ],
+          "answer": 0
         }
       ]
     },

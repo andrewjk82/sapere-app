@@ -1645,6 +1645,53 @@
             "2"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\((x-2)\\) is a common factor of \\(x^2+(a-3)x-(a+b)\\) and \\(2x^2-(a-1)x+b\\), then which of the following is the value of \\(a\\) and of \\(b\\).",
+          "hint": "Substitute x = 2 into both polynomials.",
+          "steps": [
+            {
+              "explain": "Substitute into the first.",
+              "work": "\\(4+2a-6-a-b=0\\Rightarrow a-b=2\\)"
+            },
+            {
+              "explain": "Substitute into the second.",
+              "work": "\\(8-2a+2+b=0\\Rightarrow 2a-b=10\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(a=8,\\ b=6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others fail one of the equations."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "common factor",
+              "note": "Factor theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-8,\\ b=6\\)",
+            "\\(a=-6,\\ b=8\\)",
+            "\\(a=6,\\ b=8\\)",
+            "\\(a=8,\\ b=6\\)"
+          ],
+          "answer": 3
         }
       ]
     },

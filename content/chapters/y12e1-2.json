@@ -1468,6 +1468,60 @@
           },
           "answer": "True for \\(n=1\\). If true for \\(k\\), adding \\(3^k\\) gives \\(\\dfrac12(3^{k+1}-1)\\).",
           "manual": true
+        },
+        {
+          "id": "trinity2020-e1-q14a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that, for all integers \\(n\\ge1\\), \\(\\dfrac{5}{1\\times2\\times3}+\\dfrac{6}{2\\times3\\times4}+\\dfrac{7}{3\\times4\\times5}+\\ldots+\\dfrac{n+4}{n(n+1)(n+2)}=\\dfrac{n(3n+7)}{2(n+1)(n+2)}\\)",
+          "hint": "Add the next term and use a common denominator.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\dfrac56=\\dfrac{1\\times10}{2\\times2\\times3}\\)"
+            },
+            {
+              "explain": "Assume it is true for n = k.",
+              "work": "\\(S_k=\\dfrac{k(3k+7)}{2(k+1)(k+2)}\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}=S_k+\\dfrac{k+5}{(k+1)(k+2)(k+3)}\\)"
+            },
+            {
+              "explain": "Use a common denominator.",
+              "work": "\\(\\dfrac{k(3k+7)(k+3)+2(k+5)}{2(k+1)(k+2)(k+3)}\\)"
+            },
+            {
+              "explain": "Expand the numerator.",
+              "work": "\\(3k^3+16k^2+23k+10\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((k+1)^2(3k+10)\\)"
+            },
+            {
+              "explain": "Cancel one factor of k + 1. This is the formula with n = k + 1, so it holds for all n ≥ 1.",
+              "work": "\\(\\dfrac{(k+1)(3k+10)}{2(k+2)(k+3)}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Add the next term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\). Adding \\(\\dfrac{k+5}{(k+1)(k+2)(k+3)}\\) to the assumed sum gives \\(\\dfrac{(k+1)(3k+10)}{2(k+2)(k+3)}\\).",
+          "manual": true
         }
       ]
     },

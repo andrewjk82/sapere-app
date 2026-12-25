@@ -2409,6 +2409,105 @@
             "\\(2\\underset{\\sim}{u}-\\underset{\\sim}{v}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2020-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(OACB\\) is a parallelogram. \\(\\overrightarrow{OA}=\\underset{\\sim}{\\mathbf{a}}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{\\mathbf{b}}\\). \\(P\\) and \\(Q\\) are points on \\(AC\\) and \\(BC\\) respectively such that \\(AP:PC=3:1\\) and \\(BQ:QC=3:1\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"160.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"40.0\" x2=\"95.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"40.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"160.0\" x2=\"151.2\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.0,160.0 149.0,164.4 149.0,155.6\" fill=\"#1e293b\"/><line x1=\"62.0\" y1=\"112.0\" x2=\"66.3\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,95.0 69.3,106.8 61.3,103.1\" fill=\"#1e293b\"/><circle cx=\"252.5\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"291.2\" cy=\"70.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"24.0\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"263.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"80.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"319.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"252.5\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"305.2\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"50.0\" y=\"98.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"50.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"150.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"385.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NOT TO SCALE</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "trinity2020-e1-q12bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove that \\(AB\\parallel PQ\\).",
+              "hint": "Write both vectors with a and b.",
+              "steps": [
+                {
+                  "explain": "Write AB.",
+                  "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{\\mathbf{b}}-\\underset{\\sim}{\\mathbf{a}}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"160.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"40.0\" x2=\"95.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"40.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"160.0\" x2=\"151.2\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.0,160.0 149.0,164.4 149.0,155.6\" fill=\"#1e293b\"/><line x1=\"62.0\" y1=\"112.0\" x2=\"66.3\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,95.0 69.3,106.8 61.3,103.1\" fill=\"#1e293b\"/><circle cx=\"252.5\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"291.2\" cy=\"70.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"244.3\" y2=\"155.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"250.0,160.0 240.7,157.3 245.1,151.6\" fill=\"#dc2626\"/><line x1=\"252.5\" y1=\"40.0\" x2=\"285.6\" y2=\"65.6\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"291.2,70.0 281.9,67.3 286.3,61.6\" fill=\"#2563eb\"/><text x=\"24.0\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"263.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"80.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"319.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"252.5\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"305.2\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"50.0\" y=\"98.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"50.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"150.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"385.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NOT TO SCALE</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write PC and CQ.",
+                  "work": "\\(\\overrightarrow{PC}=\\dfrac14\\underset{\\sim}{\\mathbf{b}},\\quad\\overrightarrow{CQ}=-\\dfrac14\\underset{\\sim}{\\mathbf{a}}\\)"
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(\\overrightarrow{PQ}=\\dfrac14(\\underset{\\sim}{\\mathbf{b}}-\\underset{\\sim}{\\mathbf{a}})\\)"
+                },
+                {
+                  "explain": "PQ is a multiple of AB, so they are parallel.",
+                  "work": "\\(AB\\parallel PQ\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Scalar multiple."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{PQ}=\\dfrac14(b-a)\\) and \\(\\overrightarrow{AB}=b-a\\), so they are parallel.",
+              "manual": true
+            },
+            {
+              "id": "trinity2020-e1-q12bii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Hence, show that \\(AB=4PQ\\).",
+              "hint": "Compare the lengths.",
+              "steps": [
+                {
+                  "explain": "From part (i).",
+                  "work": "\\(\\overrightarrow{AB}=4\\,\\overrightarrow{PQ}\\)"
+                },
+                {
+                  "explain": "Take lengths.",
+                  "work": "\\(AB=4PQ\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Take lengths."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(|\\overrightarrow{AB}|=4|\\overrightarrow{PQ}|\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9040,6 +9139,53 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2020-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\underset{\\sim}{\\mathbf{a}}\\) and \\(\\underset{\\sim}{\\mathbf{b}}\\) are vectors with angle \\(\\theta\\) between them such that \\(0<\\theta<90^\\circ\\), which of the following is true?",
+          "hint": "Expand the square of the length of the sum.",
+          "steps": [
+            {
+              "explain": "Expand using the dot product.",
+              "work": "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|^2=|\\underset{\\sim}{\\mathbf{a}}|^2+|\\underset{\\sim}{\\mathbf{b}}|^2+2|\\underset{\\sim}{\\mathbf{a}}||\\underset{\\sim}{\\mathbf{b}}|\\cos\\theta\\)"
+            },
+            {
+              "explain": "The angle is acute, so cosine is between 0 and 1.",
+              "work": "\\(0<\\cos\\theta<1\\)"
+            },
+            {
+              "explain": "So the length is less than the sum of the lengths.",
+              "work": "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|<|\\underset{\\sim}{\\mathbf{a}}|+|\\underset{\\sim}{\\mathbf{b}}|\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "It is greater than the root of the sum of squares, so C and D are false."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle",
+              "note": "Triangle inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|<|\\underset{\\sim}{\\mathbf{a}}|+|\\underset{\\sim}{\\mathbf{b}}|\\)",
+            "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|>|\\underset{\\sim}{\\mathbf{a}}|+|\\underset{\\sim}{\\mathbf{b}}|\\)",
+            "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|<\\sqrt{|\\underset{\\sim}{\\mathbf{a}}|^2+|\\underset{\\sim}{\\mathbf{b}}|^2}\\)",
+            "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|=\\sqrt{|\\underset{\\sim}{\\mathbf{a}}|^2+|\\underset{\\sim}{\\mathbf{b}}|^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10961,6 +11107,113 @@
             "\\(\\begin{bmatrix}\\dfrac45\\\\ -\\dfrac25\\end{bmatrix}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2020-e1-q11c",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{\\mathbf{a}}=2\\underset{\\sim}{\\mathbf{i}}+5\\underset{\\sim}{\\mathbf{j}}\\) and \\(\\underset{\\sim}{\\mathbf{b}}=-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}}\\).",
+          "parts": [
+            {
+              "id": "trinity2020-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine the unit vector in the direction of \\(\\underset{\\sim}{\\mathbf{b}}\\).",
+              "hint": "Divide by the length.",
+              "steps": [
+                {
+                  "explain": "Find the length of b.",
+                  "work": "\\(\\sqrt{9+64}=\\sqrt{73}\\)"
+                },
+                {
+                  "explain": "Divide b by it.",
+                  "work": "\\(\\dfrac{1}{\\sqrt{73}}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong length or vector."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "unit vector",
+                  "note": "b/|b|."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{\\sqrt{73}}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{1}{73}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{1}{\\sqrt{55}}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{1}{\\sqrt{29}}(2\\underset{\\sim}{\\mathbf{i}}+5\\underset{\\sim}{\\mathbf{j}})\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2020-e1-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the vector projection of \\(\\underset{\\sim}{\\mathbf{a}}\\) onto \\(\\underset{\\sim}{\\mathbf{b}}\\).",
+              "hint": "Use (a·b)/|b|² times b.",
+              "steps": [
+                {
+                  "explain": "Find the dot product.",
+                  "work": "\\(-6+40=34\\)"
+                },
+                {
+                  "explain": "Divide by the square of the length of b.",
+                  "work": "\\(\\dfrac{34}{73}\\)"
+                },
+                {
+                  "explain": "Multiply b by this.",
+                  "work": "\\(\\dfrac{34}{73}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others project onto a or miss a square."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "projection",
+                  "note": "onto b."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{34}{73}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{34}{\\sqrt{73}}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{34}{29}(2\\underset{\\sim}{\\mathbf{i}}+5\\underset{\\sim}{\\mathbf{j}})\\)",
+                "\\(\\dfrac{46}{73}(-3\\underset{\\sim}{\\mathbf{i}}+8\\underset{\\sim}{\\mathbf{j}})\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Trinity Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     }
