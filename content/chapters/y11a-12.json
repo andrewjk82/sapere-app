@@ -5240,6 +5240,61 @@
             "\\(\\dfrac{9}{125}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2023-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the two sets \\(A=\\{5,7,9\\}\\) and \\(B=\\{11,12,13\\}\\). A number is chosen at random from each set. What is the probability that the sum of the two numbers selected is greater than or equal to 21?",
+          "hint": "List the pairs that reach 21 out of all 9 equally likely pairs.",
+          "steps": [
+            {
+              "explain": "One number comes from each set, so multiply the numbers of choices to count all outcomes.",
+              "work": "\\(3\\times3=9\\ \\text{equally likely pairs}\\)"
+            },
+            {
+              "explain": "Start with 5 from A. The largest possible sum is with 13, which is still too small.",
+              "work": "\\(5+13=18<21\\)"
+            },
+            {
+              "explain": "Try 7 from A. Again even the largest partner is not enough.",
+              "work": "\\(7+13=20<21\\)"
+            },
+            {
+              "explain": "Try 9 from A and check each partner.",
+              "work": "\\(9+11=20,\\quad 9+12=21,\\quad 9+13=22\\)"
+            },
+            {
+              "explain": "Only two of those three pairs are at least 21. Divide the successful pairs by all pairs.",
+              "work": "\\(P(\\text{sum}\\ge21)=\\dfrac{2}{9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One ninth counts only one pair. One sixth and one third use the wrong totals."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greater than or equal to 21",
+              "note": "Include a sum of exactly 21."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{9}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{2}{9}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -19232,6 +19287,129 @@
             "\\(\\dfrac{31}{38}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "abbotsleigh2023-adv-q12e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(A\\) and \\(B\\) be two events such that \\(P(A)=0.4\\), \\(P(B)=0.55\\) and \\(P(B|A)=0.6\\).",
+          "parts": [
+            {
+              "id": "abbotsleigh2023-adv-q12ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine whether \\(A\\) and \\(B\\) are independent events.",
+              "hint": "Independence means knowing \\(A\\) does not change the chance of \\(B\\).",
+              "steps": [
+                {
+                  "explain": "Events are independent when knowing that A happened does not change the probability of B.",
+                  "work": "\\(P(B|A)=P(B)\\)"
+                },
+                {
+                  "explain": "Write down the two values.",
+                  "work": "\\(P(B|A)=0.6,\\quad P(B)=0.55\\)"
+                },
+                {
+                  "explain": "Compare them.",
+                  "work": "\\(0.6\\ne0.55\\)"
+                },
+                {
+                  "explain": "The condition fails, so the events are not independent.",
+                  "work": "A makes B slightly more likely."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other reasons are not tests for independence."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "independent",
+                  "note": "Compare \\(P(B|A)\\) with \\(P(B)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "Not independent, because \\(P(B|A)\\ne P(B)\\)",
+                "Independent, because \\(P(A)+P(B)<1\\)",
+                "Independent, because \\(P(B|A)>P(A)\\)",
+                "Not independent, because \\(P(A)\\ne P(B)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2023-adv-q12eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(P(A\\cup B)\\).",
+              "hint": "Find \\(P(A\\cap B)\\) from the conditional probability first.",
+              "steps": [
+                {
+                  "explain": "Rearrange the conditional probability formula to find the probability of both.",
+                  "work": "\\(P(A\\cap B)=P(B|A)\\times P(A)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(P(A\\cap B)=0.6\\times0.4=0.24\\)"
+                },
+                {
+                  "explain": "Use the addition rule, which removes the overlap counted twice.",
+                  "work": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)"
+                },
+                {
+                  "explain": "Substitute the values.",
+                  "work": "\\(=0.4+0.55-0.24\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P(A\\cup B)=0.71\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.73 treats the events as independent. 0.95 forgets the overlap. 0.24 is the intersection."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Addition rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.71",
+                "0.73",
+                "0.95",
+                "0.24"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          }
         }
       ]
     }

@@ -28501,6 +28501,65 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2023-adv-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The sum of the first \\(n\\) terms of an arithmetic series is given by the formula \\(S_n=3n^2-17n\\), where \\(n>0\\). Find an expression for the \\(n\\)th term of the series.",
+          "hint": "The \\(n\\)th term is \\(S_n-S_{n-1}\\).",
+          "steps": [
+            {
+              "explain": "The nth term is what is added when going from n − 1 terms to n terms.",
+              "work": "\\(T_n=S_n-S_{n-1}\\)"
+            },
+            {
+              "explain": "Write the sum of n − 1 terms by replacing n with n − 1.",
+              "work": "\\(S_{n-1}=3(n-1)^2-17(n-1)\\)"
+            },
+            {
+              "explain": "Expand carefully.",
+              "work": "\\(S_{n-1}=3n^2-6n+3-17n+17=3n^2-23n+20\\)"
+            },
+            {
+              "explain": "Subtract from the sum of n terms.",
+              "work": "\\(T_n=(3n^2-17n)-(3n^2-23n+20)\\)"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "\\(T_n=6n-20\\)"
+            },
+            {
+              "explain": "Check with the first term.",
+              "work": "\\(S_1=3-17=-14,\\quad T_1=6-20=-14\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B, C and D fail the check for the first term or the second term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first \\(n\\) terms",
+              "note": "Tₙ \\(=\\) Sₙ − Sₙ₋₁."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(T_n=6n-20\\)",
+            "\\(T_n=6n-14\\)",
+            "\\(T_n=3n-17\\)",
+            "\\(T_n=6n-17\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -36247,6 +36306,234 @@
           },
           "answer": "\\(r=\\dfrac{2}{3}\\), \\(a=27\\) or \\(r=-\\dfrac{2}{5}\\), \\(a=75\\).",
           "manual": true
+        },
+        {
+          "id": "abbotsleigh2023-adv-q12b",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Helga is training for a marathon. Her training includes a run every Sunday, starting with a run of 3 km on the first Sunday. Each Sunday she increases the length of her run from the previous Sunday by 2 km.",
+          "parts": [
+            {
+              "id": "abbotsleigh2023-adv-q12bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that on the 5th Sunday of training, she runs 11 km.",
+              "hint": "The runs form an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "The run increases by the same amount each week, so the lengths form an arithmetic sequence.",
+                  "work": "\\(a=3,\\quad d=2\\)"
+                },
+                {
+                  "explain": "Write the general term formula.",
+                  "work": "\\(T_n=a+(n-1)d\\)"
+                },
+                {
+                  "explain": "Substitute \\(n = 5\\).",
+                  "work": "\\(T_5=3+(5-1)\\times2\\)"
+                },
+                {
+                  "explain": "Evaluate, which gives the required distance.",
+                  "work": "\\(T_5=3+8=11\\ \\text{km}\\)"
+                },
+                {
+                  "explain": "Check by listing the runs.",
+                  "work": "3, 5, 7, 9, 11"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "5th Sunday",
+                  "note": "nth term of an AP."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "answer": "The runs form an arithmetic sequence with a = 3 and d = 2, so T₅ = 3 + 4 × 2 = 11 km.",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2023-adv-q12bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find a simplified expression for length of her training run on the \\(n\\)th Sunday.",
+              "hint": "Use \\(a+(n-1)d\\).",
+              "steps": [
+                {
+                  "explain": "Start from the general term of an arithmetic sequence.",
+                  "work": "\\(T_n=a+(n-1)d\\)"
+                },
+                {
+                  "explain": "Substitute the first term and common difference.",
+                  "work": "\\(T_n=3+(n-1)\\times2\\)"
+                },
+                {
+                  "explain": "Expand the bracket.",
+                  "work": "\\(T_n=3+2n-2\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(T_n=2n+1\\)"
+                },
+                {
+                  "explain": "Check with the first Sunday.",
+                  "work": "\\(2\\times1+1=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(2n + 3\\) gives 5 for the first week. \\(3n + 2\\) swaps the numbers. \\(2n - 1\\) gives 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplified",
+                  "note": "a + (n − 1)d."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2n+1\\)",
+                "\\(2n+3\\)",
+                "\\(3n+2\\)",
+                "\\(2n-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2023-adv-q12biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "On the \\(n\\)th Sunday, Helga runs 43 km. Find the value of \\(n\\).",
+              "hint": "Set the \\(n\\)th term equal to 43.",
+              "steps": [
+                {
+                  "explain": "Use the expression for the nth run.",
+                  "work": "\\(T_n=2n+1\\)"
+                },
+                {
+                  "explain": "The run is 43 km, so form an equation.",
+                  "work": "\\(2n+1=43\\)"
+                },
+                {
+                  "explain": "Subtract 1 from both sides.",
+                  "work": "\\(2n=42\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
+                  "work": "\\(n=21\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\(2\\times21+1=43\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "20 gives 41, 22 gives 45 and 23 gives 47."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "43 km",
+                  "note": "Solve Tₙ \\(= 43\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "21",
+                "20",
+                "22",
+                "23"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2023-adv-q12biv",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the total distance she runs on Sundays, in 15 weeks of training.",
+              "hint": "Find the sum of the first 15 terms.",
+              "steps": [
+                {
+                  "explain": "A total over several weeks is the sum of an arithmetic series.",
+                  "work": "\\(S_n=\\dfrac n2\\left(2a+(n-1)d\\right)\\)"
+                },
+                {
+                  "explain": "Substitute \\(n = 15\\), \\(a = 3\\) and \\(d = 2\\).",
+                  "work": "\\(S_{15}=\\dfrac{15}{2}\\left(2\\times3+14\\times2\\right)\\)"
+                },
+                {
+                  "explain": "Simplify inside the bracket.",
+                  "work": "\\(S_{15}=\\dfrac{15}{2}\\times34\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(S_{15}=255\\ \\text{km}\\)"
+                },
+                {
+                  "explain": "Check using first and last terms.",
+                  "work": "\\(\\dfrac{15}{2}(3+31)=255\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "31 km is only the \\(15th\\) run. 240 uses a wrong last term. 510 forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Sum of an AP."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "255 km",
+                "31 km",
+                "240 km",
+                "510 km"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -53494,6 +53781,111 @@
             "\\(\\dfrac{14}{3}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "abbotsleigh2023-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "An infinite geometric series has a first term of 12 and a limiting sum of 36. What is the common ratio?",
+          "hint": "Use \\(S=\\dfrac{a}{1-r}\\) and solve for \\(r\\).",
+          "steps": [
+            {
+              "explain": "A limiting sum exists only when the common ratio has size less than 1. Write its formula.",
+              "work": "\\(S=\\dfrac{a}{1-r},\\quad |r|<1\\)"
+            },
+            {
+              "explain": "Substitute the first term 12 and the limiting sum 36.",
+              "work": "\\(36=\\dfrac{12}{1-r}\\)"
+            },
+            {
+              "explain": "Multiply both sides by 1 − r, then divide by 36.",
+              "work": "\\(36(1-r)=12\\)\n\\(1-r=\\dfrac13\\)"
+            },
+            {
+              "explain": "Solve for r.",
+              "work": "\\(r=\\dfrac23\\)"
+            },
+            {
+              "explain": "Check the answer in the formula.",
+              "work": "\\(\\dfrac{12}{1-\\dfrac23}=36\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "One third is the value of 1 − r, not r. One half gives a sum of 24 and three quarters gives 48."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum of 36",
+              "note": "\\(S = a/(1 - r)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\)",
+            "\\(\\dfrac12\\)",
+            "\\(\\dfrac23\\)",
+            "\\(\\dfrac34\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "abbotsleigh2023-adv-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Consider the geometric series below. \\(\\left(\\dfrac{2}{x+3}\\right)+\\left(\\dfrac{2}{x+3}\\right)^2+\\left(\\dfrac{2}{x+3}\\right)^3+\\ldots\\) Show that the series will have a limiting sum when \\(x=2\\), but not when \\(x=-2\\).",
+          "hint": "Find the common ratio and test its size.",
+          "steps": [
+            {
+              "explain": "The common ratio is any term divided by the one before it.",
+              "work": "\\(r=\\dfrac{2}{x+3}\\)"
+            },
+            {
+              "explain": "A geometric series has a limiting sum only when the ratio has size less than 1.",
+              "work": "\\(|r|<1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\).",
+              "work": "\\(r=\\dfrac{2}{2+3}=\\dfrac25\\)"
+            },
+            {
+              "explain": "This ratio is between −1 and 1, so the limiting sum exists.",
+              "work": "\\(\\left|\\dfrac25\\right|<1\\)"
+            },
+            {
+              "explain": "Substitute \\(x = -2\\).",
+              "work": "\\(r=\\dfrac{2}{-2+3}=2\\)"
+            },
+            {
+              "explain": "This ratio is larger than 1, so the terms grow and there is no limiting sum.",
+              "work": "\\(|2|>1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "Test \\(|r| < 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(r=\\dfrac{2}{x+3}\\). When \\(x=2\\), \\(r=\\dfrac25\\) and \\(|r|<1\\), so a limiting sum exists. When \\(x=-2\\), \\(r=2\\) and \\(|r|>1\\), so there is no limiting sum.",
+          "manual": true
         }
       ]
     },

@@ -7816,6 +7816,60 @@
             "\\(2e^x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2023-adv-q11e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\ln a-\\ln b=\\ln(a-b)\\), where \\(a>b>1\\), show that \\(a=\\dfrac{b^2}{b-1}\\).",
+          "hint": "Combine the left side into one logarithm.",
+          "steps": [
+            {
+              "explain": "Use the log law for a difference to write the left side as one logarithm.",
+              "work": "\\(\\ln a-\\ln b=\\ln\\dfrac ab\\)"
+            },
+            {
+              "explain": "Replace the left side in the equation.",
+              "work": "\\(\\ln\\dfrac ab=\\ln(a-b)\\)"
+            },
+            {
+              "explain": "The logarithm function takes each value only once, so the inputs must be equal.",
+              "work": "\\(\\dfrac ab=a-b\\)"
+            },
+            {
+              "explain": "Multiply both sides by b.",
+              "work": "\\(a=ab-b^2\\)"
+            },
+            {
+              "explain": "Bring the terms containing a to one side.",
+              "work": "\\(ab-a=b^2\\)"
+            },
+            {
+              "explain": "Factorise out a.",
+              "work": "\\(a(b-1)=b^2\\)"
+            },
+            {
+              "explain": "Since b is greater than 1, the factor b − 1 is not zero, so we may divide by it.",
+              "work": "\\(a=\\dfrac{b^2}{b-1}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "One log each side, then drop the logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\ln\\dfrac ab=\\ln(a-b)\\), so \\(\\dfrac ab=a-b\\). Then \\(a=ab-b^2\\), so \\(a(b-1)=b^2\\) and \\(a=\\dfrac{b^2}{b-1}\\).",
+          "manual": true
         }
       ]
     },

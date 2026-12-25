@@ -19926,6 +19926,61 @@
             "\\(f(x)=-3\\ln|3+x|\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "abbotsleigh2023-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the correct expression for the indefinite integral \\(\\int\\dfrac{5x}{x^2-3}\\,dx\\)",
+          "hint": "Make the numerator the derivative of the denominator.",
+          "steps": [
+            {
+              "explain": "Use the rule for a fraction whose top is the derivative of its bottom.",
+              "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C\\)"
+            },
+            {
+              "explain": "Differentiate the denominator to see what is needed on top.",
+              "work": "\\(f(x)=x^2-3,\\quad f'(x)=2x\\)"
+            },
+            {
+              "explain": "We have \\(5x\\) on top. Write it as a number times \\(2x\\).",
+              "work": "\\(5x=\\dfrac52\\times2x\\)"
+            },
+            {
+              "explain": "Take the constant outside the integral.",
+              "work": "\\(\\int\\dfrac{5x}{x^2-3}\\,dx=\\dfrac52\\int\\dfrac{2x}{x^2-3}\\,dx\\)"
+            },
+            {
+              "explain": "Apply the rule.",
+              "work": "\\(=\\dfrac52\\ln|x^2-3|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A turns the constant upside down. C and D use the wrong multiplier."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "indefinite integral",
+              "note": "Adjust the constant to get \\(f'(x)\\) on top."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac25\\ln|x^2-3|+C\\)",
+            "\\(\\dfrac52\\ln|x^2-3|+C\\)",
+            "\\(2\\ln|x^2-3|+C\\)",
+            "\\(\\dfrac15\\ln|x^2-3|+C\\)"
+          ],
+          "answer": 1
         }
       ]
     },

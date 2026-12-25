@@ -7644,6 +7644,65 @@
             "\\(x=\\dfrac{\\pi}{12},\\dfrac{11\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{23\\pi}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2023-adv-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values of \\(x\\), in the interval \\(0\\le x\\le2\\pi\\), does the line \\(y=-1\\) intersect the graph of \\(y=2\\cos3x\\)?",
+          "hint": "Solve \\(\\cos3x=-\\dfrac12\\) and extend the range to \\(0\\le3x\\le6\\pi\\).",
+          "steps": [
+            {
+              "explain": "The graphs meet where their y-values are equal.",
+              "work": "\\(2\\cos3x=-1\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(\\cos3x=-\\dfrac12\\)"
+            },
+            {
+              "explain": "Because the angle is \\(3x\\), the range for \\(3x\\) is three times as long.",
+              "work": "\\(0\\le3x\\le6\\pi\\)"
+            },
+            {
+              "explain": "Cosine is negative in the second and third quadrants, with reference angle \\(\\dfrac{\\pi }{3}\\).",
+              "work": "\\(3x=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Add a full turn twice to cover the three revolutions.",
+              "work": "\\(3x=\\dfrac{8\\pi}{3},\\ \\dfrac{10\\pi}{3},\\ \\dfrac{14\\pi}{3},\\ \\dfrac{16\\pi}{3}\\)"
+            },
+            {
+              "explain": "Divide every value by 3.",
+              "work": "\\(x=\\dfrac{2\\pi}{9},\\ \\dfrac{4\\pi}{9},\\ \\dfrac{8\\pi}{9},\\ \\dfrac{10\\pi}{9},\\ \\dfrac{14\\pi}{9},\\ \\dfrac{16\\pi}{9}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B stops after one revolution. C forgets to divide by 3. D solves \\(\\cos 3x = +\\dfrac{1}{2}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the interval",
+              "note": "Range of \\(3x\\) is 0 to \\(6\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Trial HSC Mathematics Advanced",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2\\pi}{9},\\ \\dfrac{4\\pi}{9},\\ \\dfrac{8\\pi}{9},\\ \\dfrac{10\\pi}{9},\\ \\dfrac{14\\pi}{9},\\ \\dfrac{16\\pi}{9}\\)",
+            "\\(\\dfrac{2\\pi}{9},\\ \\dfrac{4\\pi}{9}\\)",
+            "\\(\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{9},\\ \\dfrac{5\\pi}{9},\\ \\dfrac{7\\pi}{9},\\ \\dfrac{11\\pi}{9},\\ \\dfrac{13\\pi}{9},\\ \\dfrac{17\\pi}{9}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
