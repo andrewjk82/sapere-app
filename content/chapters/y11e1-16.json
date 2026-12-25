@@ -2326,6 +2326,56 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cths2021-e1-q14c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\dfrac{\\cos3x}{\\cos x}-\\dfrac{\\sin3x}{\\sin x}\\) is independent of \\(x\\).",
+          "hint": "Use one common denominator.",
+          "steps": [
+            {
+              "explain": "Write over a common denominator.",
+              "work": "\\(\\dfrac{\\cos3x\\sin x-\\sin3x\\cos x}{\\sin x\\cos x}\\)"
+            },
+            {
+              "explain": "The top is the sine of a difference.",
+              "work": "\\(\\sin x\\cos3x-\\cos x\\sin3x=\\sin(x-3x)\\)"
+            },
+            {
+              "explain": "Simplify the angle.",
+              "work": "\\(\\sin(-2x)=-\\sin2x\\)"
+            },
+            {
+              "explain": "Use the double angle formula on the bottom.",
+              "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{-\\sin2x}{\\frac12\\sin2x}=-2\\)"
+            },
+            {
+              "explain": "The value is −2 for every x where it is defined, so it is independent of x.",
+              "work": "\\(-2\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent",
+              "note": "Constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "Over a common denominator the expression is \\(\\dfrac{-\\sin2x}{\\sin x\\cos x}=-2\\).",
+          "manual": true
         }
       ]
     },
@@ -7584,6 +7634,65 @@
             "\\(x=\\dfrac\\pi4,\\ \\dfrac{3\\pi}4,\\ \\dfrac{5\\pi}4,\\ \\dfrac{7\\pi}4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cths2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the compound angle identities to first simplify and then solve \\(\\cos3x-\\cos2x+\\cos x=0\\) for \\(0\\le\\theta\\le\\pi\\).",
+          "hint": "Combine cos 3x with cos x.",
+          "steps": [
+            {
+              "explain": "Group the first and last terms, because their average angle is 2x.",
+              "work": "\\((\\cos3x+\\cos x)-\\cos2x=0\\)"
+            },
+            {
+              "explain": "Write each as a compound angle of 2x and x.",
+              "work": "\\(\\cos(2x+x)+\\cos(2x-x)\\)"
+            },
+            {
+              "explain": "Expanding, the sine terms cancel.",
+              "work": "\\(\\cos3x+\\cos x=2\\cos2x\\cos x\\)"
+            },
+            {
+              "explain": "Substitute and factorise.",
+              "work": "\\(\\cos2x(2\\cos x-1)=0\\)"
+            },
+            {
+              "explain": "Solve the first factor. Here 2x runs from 0 to 2π.",
+              "work": "\\(2x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\Rightarrow x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Solve the second factor.",
+              "work": "\\(\\cos x=\\dfrac12\\Rightarrow x=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss a solution or use the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{3},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\dfrac{\\pi}{2},\\ \\dfrac{\\pi}{3}\\)",
+            "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{2\\pi}{3},\\ \\dfrac{3\\pi}{4}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11688,6 +11797,137 @@
             "school": "Sydney Technical High School",
             "grade": "12",
             "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cths2021-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In a particular circuit, the current \\(I\\) amperes is given by: \\(I=4\\sin\\theta-3\\cos\\theta\\), where \\(\\theta\\) is an angle related to the voltage and \\(\\theta>0\\).",
+          "parts": [
+            {
+              "id": "cths2021-e1-q12ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(I\\) in the form \\(I=R\\sin(\\theta-\\alpha)\\) where \\(R>0\\) and \\(0^\\circ\\le\\alpha\\le\\dfrac{\\pi}{2}\\).",
+              "hint": "Expand and match the coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand the required form.",
+                  "work": "\\(R\\sin(\\theta-\\alpha)=R\\sin\\theta\\cos\\alpha-R\\cos\\theta\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match the coefficients with 4 sin θ − 3 cos θ.",
+                  "work": "\\(R\\cos\\alpha=4,\\quad R\\sin\\alpha=3\\)"
+                },
+                {
+                  "explain": "Square and add, using the identity for sine and cosine.",
+                  "work": "\\(R^2=4^2+3^2=25\\)"
+                },
+                {
+                  "explain": "R is positive.",
+                  "work": "\\(R=5\\)"
+                },
+                {
+                  "explain": "Divide the two equations.",
+                  "work": "\\(\\tan\\alpha=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Take the inverse tangent.",
+                  "work": "\\(\\alpha\\approx36.87^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others swap the sides, add the coefficients or change the sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "R\\sin",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\sin(\\theta-36.87^\\circ)\\)",
+                "\\(5\\sin(\\theta-53.13^\\circ)\\)",
+                "\\(7\\sin(\\theta-36.87^\\circ)\\)",
+                "\\(5\\sin(\\theta+36.87^\\circ)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the value of \\(\\theta\\) for which the greatest value of \\(I\\) first occurs. Justify your answer mathematically.",
+              "hint": "Sine is largest when its angle is a right angle.",
+              "steps": [
+                {
+                  "explain": "Use the form from part (i).",
+                  "work": "\\(I=5\\sin(\\theta-36.87^\\circ)\\)"
+                },
+                {
+                  "explain": "Sine is never larger than 1, so the greatest current is 5.",
+                  "work": "\\(I_{\\max}=5\\)"
+                },
+                {
+                  "explain": "This happens when the sine equals 1.",
+                  "work": "\\(\\sin(\\theta-36.87^\\circ)=1\\)"
+                },
+                {
+                  "explain": "The first positive angle with this is a right angle.",
+                  "work": "\\(\\theta-36.87^\\circ=90^\\circ\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\theta\\approx126.87^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not make the sine equal to 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "greatest value",
+                  "note": "Maximum of sine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\theta\\approx126.87^\\circ\\)",
+                "\\(\\theta\\approx90^\\circ\\)",
+                "\\(\\theta\\approx53.13^\\circ\\)",
+                "\\(\\theta\\approx36.87^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "12a",
             "origin": "teacher"
           }
         }

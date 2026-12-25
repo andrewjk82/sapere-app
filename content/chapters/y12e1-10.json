@@ -5278,6 +5278,180 @@
             "number": "8d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cths2021-e1-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is projected upwards from the top of a building 12 metres high with an initial velocity of 40 ms\\(^{-1}\\). The particle is launched at an angle of 30 degrees with the horizontal. Take 9.8 ms\\(^{-2}\\) for the acceleration due to gravity.",
+          "parts": [
+            {
+              "id": "cths2021-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "If the origin is at the base of the building, show that the displacement vector of the particle is: \\(\\underset{\\sim}{s}(t)=20\\sqrt3\\,t\\underset{\\sim}{i}+(-4.9t^2+20t+12)\\underset{\\sim}{j}\\).",
+              "hint": "Start from the acceleration.",
+              "steps": [
+                {
+                  "explain": "Split the initial velocity into components.",
+                  "work": "\\(\\underset{\\sim}{v}(0)=40\\cos30^\\circ\\,\\underset{\\sim}{i}+40\\sin30^\\circ\\,\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(20\\sqrt3\\,\\underset{\\sim}{i}+20\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "The only acceleration is gravity.",
+                  "work": "\\(\\underset{\\sim}{a}=-9.8\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Integrate and use the initial velocity.",
+                  "work": "\\(\\underset{\\sim}{v}=20\\sqrt3\\,\\underset{\\sim}{i}+(20-9.8t)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Integrate again and use the starting point, 12 m up.",
+                  "work": "\\(\\underset{\\sim}{s}=20\\sqrt3\\,t\\,\\underset{\\sim}{i}+(-4.9t^2+20t+12)\\underset{\\sim}{j}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 225\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"23.8\" y1=\"200.0\" x2=\"517.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"523.0,200.0 516.0,202.8 516.0,197.2\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"218.4\" x2=\"55.0\" y2=\"21.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"55.0,16.0 57.8,23.0 52.2,23.0\" fill=\"#1e293b\"/><text x=\"533.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"45.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><path d=\"M31.6 200.0 L55.0 200.0 L55.0 144.8 L31.6 144.8Z\" fill=\"#cbd5e1\" fill-opacity=\"0.9\"/><polyline points=\"55.0,144.8 60.2,139.6 65.4,134.5 70.6,129.6 75.8,124.8 81.0,120.2 86.2,115.7 91.4,111.3 96.5,107.2 101.7,103.1 106.9,99.2 112.1,95.5 117.3,91.9 122.5,88.5 127.7,85.2 132.9,82.1 138.1,79.1 143.3,76.3 148.5,73.6 153.7,71.1 158.9,68.7 164.1,66.5 169.2,64.4 174.4,62.4 179.6,60.7 184.8,59.0 190.0,57.5 195.2,56.2 200.4,55.0 205.6,54.0 210.8,53.1 216.0,52.4 221.2,51.8 226.4,51.4 231.6,51.1 236.8,50.9 241.9,50.9 247.1,51.1 252.3,51.4 257.5,51.9 262.7,52.5 267.9,53.3 273.1,54.2 278.3,55.3 283.5,56.5 288.7,57.8 293.9,59.3 299.1,61.0 304.3,62.8 309.5,64.8 314.6,66.9 319.8,69.2 325.0,71.6 330.2,74.1 335.4,76.9 340.6,79.7 345.8,82.7 351.0,85.9 356.2,89.2 361.4,92.7 366.6,96.3 371.8,100.0 377.0,104.0 382.2,108.0 387.3,112.2 392.5,116.6 397.7,121.1 402.9,125.8 408.1,130.6 413.3,135.5 418.5,140.7 423.7,145.9 428.9,151.3 434.1,156.9 439.3,162.6 444.5,168.5 449.7,174.5 454.9,180.6 460.0,186.9 465.2,193.4 470.4,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"144.8\" x2=\"112.4\" y2=\"86.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"117.4,80.9 113.7,89.8 108.5,84.8\" fill=\"#dc2626\"/><line x1=\"55.0\" y1=\"144.8\" x2=\"133.0\" y2=\"144.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"109.6\" y=\"132.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><text x=\"99.2\" y=\"68.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">40 m/s</text><text x=\"43.3\" y=\"133.3\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 m</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Integrate twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "Integrate \\(\\underset{\\sim}{a}=-9.8\\underset{\\sim}{j}\\) twice using the initial velocity and position.",
+              "manual": true
+            },
+            {
+              "id": "cths2021-e1-q14aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the time of flight is 4.61 seconds, correct to 2 decimal places.",
+              "hint": "The height is zero on landing.",
+              "steps": [
+                {
+                  "explain": "The particle lands when its height is zero.",
+                  "work": "\\(-4.9t^2+20t+12=0\\)"
+                },
+                {
+                  "explain": "Use the quadratic formula.",
+                  "work": "\\(t=\\dfrac{-20\\pm\\sqrt{400+4(4.9)(12)}}{-9.8}\\)"
+                },
+                {
+                  "explain": "Simplify the root.",
+                  "work": "\\(\\sqrt{635.2}\\approx25.203\\)"
+                },
+                {
+                  "explain": "Keep the positive time.",
+                  "work": "\\(t=\\dfrac{20+25.203}{9.8}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx4.61\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "time of flight",
+                  "note": "Height zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "answer": "Solving \\(-4.9t^2+20t+12=0\\) with \\(t>0\\) gives \\(t\\approx4.61\\).",
+              "manual": true
+            },
+            {
+              "id": "cths2021-e1-q14aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Determine the speed, correct to 2 decimal places, and the angle, correct to the nearest degree, at which the particle hits the ground.",
+              "hint": "Find both velocity components at landing.",
+              "steps": [
+                {
+                  "explain": "Use the unrounded time of flight.",
+                  "work": "\\(t\\approx4.6126\\)"
+                },
+                {
+                  "explain": "The horizontal velocity never changes.",
+                  "work": "\\(v_x=20\\sqrt3\\approx34.64\\)"
+                },
+                {
+                  "explain": "Find the vertical velocity.",
+                  "work": "\\(v_y=20-9.8(4.6126)\\approx-25.20\\)"
+                },
+                {
+                  "explain": "Speed is the length of the velocity vector.",
+                  "work": "\\(\\sqrt{34.64^2+25.20^2}\\approx42.84\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 225\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"23.8\" y1=\"200.0\" x2=\"517.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"523.0,200.0 516.0,202.8 516.0,197.2\" fill=\"#1e293b\"/><line x1=\"55.0\" y1=\"218.4\" x2=\"55.0\" y2=\"21.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"55.0,16.0 57.8,23.0 52.2,23.0\" fill=\"#1e293b\"/><text x=\"533.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"45.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><path d=\"M31.6 200.0 L55.0 200.0 L55.0 144.8 L31.6 144.8Z\" fill=\"#cbd5e1\" fill-opacity=\"0.9\"/><polyline points=\"55.0,144.8 60.2,139.6 65.4,134.5 70.6,129.6 75.8,124.8 81.0,120.2 86.2,115.7 91.4,111.3 96.5,107.2 101.7,103.1 106.9,99.2 112.1,95.5 117.3,91.9 122.5,88.5 127.7,85.2 132.9,82.1 138.1,79.1 143.3,76.3 148.5,73.6 153.7,71.1 158.9,68.7 164.1,66.5 169.2,64.4 174.4,62.4 179.6,60.7 184.8,59.0 190.0,57.5 195.2,56.2 200.4,55.0 205.6,54.0 210.8,53.1 216.0,52.4 221.2,51.8 226.4,51.4 231.6,51.1 236.8,50.9 241.9,50.9 247.1,51.1 252.3,51.4 257.5,51.9 262.7,52.5 267.9,53.3 273.1,54.2 278.3,55.3 283.5,56.5 288.7,57.8 293.9,59.3 299.1,61.0 304.3,62.8 309.5,64.8 314.6,66.9 319.8,69.2 325.0,71.6 330.2,74.1 335.4,76.9 340.6,79.7 345.8,82.7 351.0,85.9 356.2,89.2 361.4,92.7 366.6,96.3 371.8,100.0 377.0,104.0 382.2,108.0 387.3,112.2 392.5,116.6 397.7,121.1 402.9,125.8 408.1,130.6 413.3,135.5 418.5,140.7 423.7,145.9 428.9,151.3 434.1,156.9 439.3,162.6 444.5,168.5 449.7,174.5 454.9,180.6 460.0,186.9 465.2,193.4 470.4,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"144.8\" x2=\"112.4\" y2=\"86.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"117.4,80.9 113.7,89.8 108.5,84.8\" fill=\"#dc2626\"/><line x1=\"55.0\" y1=\"144.8\" x2=\"133.0\" y2=\"144.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"109.6\" y=\"132.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text><text x=\"99.2\" y=\"68.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">40 m/s</text><text x=\"43.3\" y=\"133.3\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 m</text><line x1=\"434.0\" y1=\"153.1\" x2=\"465.5\" y2=\"193.7\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"470.4,200.0 461.1,194.6 467.5,189.6\" fill=\"#2563eb\"/><text x=\"413.2\" y=\"183.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">36°</text><circle cx=\"470.4\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "The angle with the horizontal uses the ratio of the components.",
+                  "work": "\\(\\tan\\theta=\\dfrac{25.20}{34.64}\\)"
+                },
+                {
+                  "explain": "Evaluate. The negative vertical velocity means below the horizontal.",
+                  "work": "\\(\\theta\\approx36^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others swap the angle or add the components."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "hits the ground",
+                  "note": "Components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(42.84\\) m/s at \\(36^\\circ\\) below the horizontal",
+                "\\(42.84\\) m/s at \\(54^\\circ\\) below the horizontal",
+                "\\(59.85\\) m/s at \\(36^\\circ\\) below the horizontal",
+                "\\(25.20\\) m/s vertically downwards"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },

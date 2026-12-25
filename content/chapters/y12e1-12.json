@@ -3888,6 +3888,188 @@
             "number": "9b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cths2021-e1-q13d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "cths2021-e1-q13di",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\) using the substitution \\(u=1-x^2\\).",
+              "hint": "Replace x dx using du.",
+              "steps": [
+                {
+                  "explain": "Differentiate the substitution.",
+                  "work": "\\(du=-2x\\,dx\\)"
+                },
+                {
+                  "explain": "Make x dx the subject.",
+                  "work": "\\(x\\,dx=-\\dfrac12du\\)"
+                },
+                {
+                  "explain": "Rewrite the integral.",
+                  "work": "\\(-\\dfrac12\\int u^{-\\frac12}\\,du\\)"
+                },
+                {
+                  "explain": "Integrate by raising the power.",
+                  "work": "\\(-\\dfrac12\\times2u^{\\frac12}+C\\)"
+                },
+                {
+                  "explain": "Return to x.",
+                  "work": "\\(-\\sqrt{1-x^2}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others lose the sign or the factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "u = 1 − x²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\sqrt{1-x^2}+C\\)",
+                "\\(\\sqrt{1-x^2}+C\\)",
+                "\\(-\\dfrac12\\sqrt{1-x^2}+C\\)",
+                "\\(\\sin^{-1}x+C\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-e1-q13dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Differentiate \\(x\\cos^{-1}x\\) with respect to \\(x\\).",
+              "hint": "Use the product rule.",
+              "steps": [
+                {
+                  "explain": "The function is a product.",
+                  "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
+                },
+                {
+                  "explain": "Differentiate u.",
+                  "work": "\\(u'=1\\)"
+                },
+                {
+                  "explain": "Differentiate v.",
+                  "work": "\\(v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Apply the product rule.",
+                  "work": "\\((uv)'=u'v+uv'\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error or miss a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)",
+                "\\(\\cos^{-1}x+\\dfrac{x}{\\sqrt{1-x^2}}\\)",
+                "\\(-\\dfrac{1}{\\sqrt{1-x^2}}\\)",
+                "\\(\\cos^{-1}x-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cths2021-e1-q13diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, find \\(\\displaystyle\\int\\cos^{-1}x\\,dx\\).",
+              "hint": "Integrate part (ii) and use part (i).",
+              "steps": [
+                {
+                  "explain": "Integrate both sides of part (ii).",
+                  "work": "\\(x\\cos^{-1}x=\\int\\cos^{-1}x\\,dx-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "Make the wanted integral the subject.",
+                  "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "Use the result of part (i).",
+                  "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)"
+                },
+                {
+                  "explain": "Check by differentiating: the extra fractions cancel.",
+                  "work": "\\(\\dfrac{d}{dx}=\\cos^{-1}x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign or factor error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Rearrange."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "13diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)",
+                "\\(x\\cos^{-1}x+\\sqrt{1-x^2}+C\\)",
+                "\\(-\\dfrac{1}{\\sqrt{1-x^2}}+C\\)",
+                "\\(x\\cos^{-1}x-\\dfrac12\\sqrt{1-x^2}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7532,6 +7714,124 @@
             "\\(\\dfrac{8\\sqrt2}{3}\\)",
             "\\(-\\dfrac{4\\sqrt2}{3}\\)",
             "\\(-8\\sqrt6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cths2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\tan x\\,dx\\)?",
+          "hint": "Write tan x as a quotient.",
+          "steps": [
+            {
+              "explain": "Write tan in terms of sine and cosine.",
+              "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)"
+            },
+            {
+              "explain": "The derivative of the bottom is minus the top, so put in two minus signs.",
+              "work": "\\(-\\int\\dfrac{-\\sin x}{\\cos x}\\,dx\\)"
+            },
+            {
+              "explain": "Use the rule for a derivative over a function.",
+              "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|\\)"
+            },
+            {
+              "explain": "Apply it.",
+              "work": "\\(-\\ln|\\cos x|+c\\)"
+            },
+            {
+              "explain": "Use a log law to move the minus sign inside.",
+              "work": "\\(\\ln|\\cos x|^{-1}+c=\\ln|\\sec x|+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. A and D are not antiderivatives of tan x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression for",
+              "note": "Log integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sec^2x+c\\)",
+            "\\(\\ln|\\cos x|+c\\)",
+            "\\(\\ln|\\sec x|+c\\)",
+            "\\(\\dfrac12\\tan^2x+c\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "cths2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{2}}^{\\frac{3\\pi}{4}}\\cos^22\\theta\\sin2\\theta\\,d\\theta\\). Use the substitution \\(u=\\cos2\\theta\\).",
+          "hint": "Change the limits as well as the variable.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-2\\sin2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Make the part in the integral the subject.",
+              "work": "\\(\\sin2\\theta\\,d\\theta=-\\dfrac12du\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{2}\\Rightarrow u=\\cos\\pi=-1\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(\\theta=\\dfrac{3\\pi}{4}\\Rightarrow u=\\cos\\dfrac{3\\pi}{2}=0\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(-\\dfrac12\\int_{-1}^{0}u^2\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac12\\left[\\dfrac{u^3}{3}\\right]_{-1}^{0}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(-\\dfrac12\\left(0+\\dfrac13\\right)=-\\dfrac16\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose the sign or the factor of one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitute."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac16\\)",
+            "\\(\\dfrac16\\)",
+            "\\(-\\dfrac13\\)",
+            "\\(\\dfrac13\\)"
           ],
           "answer": 0
         }
@@ -11548,6 +11848,61 @@
             "\\(\\dfrac{10}{39}\\)",
             "\\(-\\dfrac{20}{39}\\)",
             "\\(\\dfrac{16}{39}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cths2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\sin^2 4x\\,dx\\)?",
+          "hint": "Use the double angle identity for cosine.",
+          "steps": [
+            {
+              "explain": "A squared sine cannot be integrated directly, so rewrite it.",
+              "work": "\\(\\sin^2\\theta=\\dfrac12(1-\\cos2\\theta)\\)"
+            },
+            {
+              "explain": "Here the angle is 4x, so twice the angle is 8x.",
+              "work": "\\(\\sin^24x=\\dfrac12(1-\\cos8x)\\)"
+            },
+            {
+              "explain": "Put this into the integral and take out the half.",
+              "work": "\\(\\dfrac12\\int(1-\\cos8x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate each term. The integral of cos 8x is one eighth of sin 8x.",
+              "work": "\\(\\dfrac12\\left(x-\\dfrac18\\sin8x\\right)+C\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac{x}{2}-\\dfrac1{16}\\sin8x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C and D forget the factor of one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression for",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x}{2}-\\dfrac{1}{16}\\sin8x+C\\)",
+            "\\(\\dfrac{x}{2}+\\dfrac{1}{16}\\sin8x+C\\)",
+            "\\(x-\\dfrac18\\sin8x+C\\)",
+            "\\(x+\\dfrac18\\sin8x+C\\)"
           ],
           "answer": 0
         }

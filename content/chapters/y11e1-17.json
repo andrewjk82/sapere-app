@@ -8830,6 +8830,233 @@
             "\\(\\dfrac{^{12}P_6}{3!\\,3!}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "cths2021-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A company has a board of twelve directors. Six of these were selected at random to be candidates in the election for the positions of President, Vice-President and Treasurer. In how many ways can these three senior positions be filled?",
+          "hint": "Choose the six candidates, then arrange three of them.",
+          "steps": [
+            {
+              "explain": "There are two stages: choosing the candidates, then filling the positions.",
+              "work": "\\(\\text{stage 1, then stage 2}\\)"
+            },
+            {
+              "explain": "The six candidates form a group, so order does not matter.",
+              "work": "\\(^{12}C_6=\\dfrac{12!}{6!\\,6!}\\)"
+            },
+            {
+              "explain": "The three positions are different, so order matters.",
+              "work": "\\(^{6}P_3=\\dfrac{6!}{3!}\\)"
+            },
+            {
+              "explain": "Multiply the two stages.",
+              "work": "\\(\\dfrac{12!}{6!\\,6!}\\times\\dfrac{6!}{3!}\\)"
+            },
+            {
+              "explain": "Cancel one 6!.",
+              "work": "\\(\\dfrac{12!}{6!\\,3!}\\)"
+            },
+            {
+              "explain": "Since 12! over 6! is a permutation, rewrite.",
+              "work": "\\(\\dfrac{^{12}P_6}{3!}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first choice ignores the step of picking six candidates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three senior positions",
+              "note": "Two stages."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(^{12}P_3\\)",
+            "\\(\\dfrac{12!}{3!}\\)",
+            "\\(\\dfrac{^{12}P_6}{3!}\\)",
+            "\\(\\dfrac{^{12}P_6}{3!\\,3!}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "cths2021-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider a set with \\(n\\) objects without regard to order. The set is to be split into \\(r\\) groups. The first group is of size \\(n_1\\), the second is of size \\(n_2\\), and so forth, with the last group of size \\(n_r\\). Note \\(n_1+n_2+\\cdots+n_r=n\\).",
+          "parts": [
+            {
+              "id": "cths2021-e1-q14bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why the number of ways to split the set into \\(r\\) groups is: \\(\\dbinom{n}{n_1}\\dbinom{n-n_1}{n_2}\\dbinom{n-n_1-n_2}{n_3}\\ldots\\dbinom{n-n_1-n_2-\\cdots-n_{r-1}}{n_r}\\)",
+              "hint": "Fill one group at a time.",
+              "steps": [
+                {
+                  "explain": "Choose the first group from all n objects.",
+                  "work": "\\(\\dbinom{n}{n_1}\\)"
+                },
+                {
+                  "explain": "The second group is chosen from what is left.",
+                  "work": "\\(\\dbinom{n-n_1}{n_2}\\)"
+                },
+                {
+                  "explain": "The third is chosen after removing both groups.",
+                  "work": "\\(\\dbinom{n-n_1-n_2}{n_3}\\)"
+                },
+                {
+                  "explain": "Continue until the last group takes the rest.",
+                  "work": "\\(\\dbinom{n-n_1-\\cdots-n_{r-1}}{n_r}\\)"
+                },
+                {
+                  "explain": "The choices are made one after another, so multiply.",
+                  "work": "\\(\\text{product of the }r\\text{ terms}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Successive choices."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "Choose each group in turn from the objects that remain, then multiply.",
+              "manual": true
+            },
+            {
+              "id": "cths2021-e1-q14bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the expression in part (i) is equal to \\(\\dfrac{n!}{n_1!\\,n_2!\\ldots n_r!}\\)",
+              "hint": "Use the factorial formula and look for cancelling.",
+              "steps": [
+                {
+                  "explain": "Write the first coefficient with factorials.",
+                  "work": "\\(\\dfrac{n!}{n_1!\\,(n-n_1)!}\\)"
+                },
+                {
+                  "explain": "Write the second.",
+                  "work": "\\(\\dfrac{(n-n_1)!}{n_2!\\,(n-n_1-n_2)!}\\)"
+                },
+                {
+                  "explain": "The factorial of n − n₁ cancels, and the pattern continues.",
+                  "work": "\\(\\dfrac{n!}{n_1!\\,n_2!\\,(n-n_1-n_2)!}\\)"
+                },
+                {
+                  "explain": "After the last factor one remainder is left.",
+                  "work": "\\((n-n_1-\\cdots-n_r)!=0!\\)"
+                },
+                {
+                  "explain": "Since 0! equals 1, the result follows.",
+                  "work": "\\(\\dfrac{n!}{n_1!\\,n_2!\\ldots n_r!}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Cancel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "Write each coefficient in factorials; the remainders cancel and \\(0!=1\\).",
+              "manual": true
+            },
+            {
+              "id": "cths2021-e1-q14biii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "A club consisting of four Year 12 students and twelve Year 11 students is randomly divided into groups of four. Find the probability that each group includes a Year 12 student.",
+              "hint": "Count all splits, then those with one Year 12 in each group.",
+              "steps": [
+                {
+                  "explain": "Count all ways to split 16 students into four labelled groups of 4.",
+                  "work": "\\(\\dfrac{16!}{(4!)^4}\\)"
+                },
+                {
+                  "explain": "Place one Year 12 student in each group.",
+                  "work": "\\(4!\\)"
+                },
+                {
+                  "explain": "Split the twelve Year 11 students into four groups of 3.",
+                  "work": "\\(\\dfrac{12!}{(3!)^4}\\)"
+                },
+                {
+                  "explain": "Divide favourable by total.",
+                  "work": "\\(P=4!\\times\\dfrac{12!}{(3!)^4}\\times\\dfrac{(4!)^4}{16!}\\)"
+                },
+                {
+                  "explain": "Simplify the factorials, using 4! over 3! equals 4.",
+                  "work": "\\(P=\\dfrac{24\\times4^4}{16\\times15\\times14\\times13}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P=\\dfrac{64}{455}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others mis-count the placements of the Year 12 students."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "probability",
+                  "note": "Favourable over total."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cherrybrook Technology High School",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{64}{455}\\)",
+                "\\(\\dfrac{8}{455}\\)",
+                "\\(\\dfrac14\\)",
+                "\\(\\dfrac{1}{64}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10311,6 +10538,61 @@
             "40",
             "10",
             "36"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cths2021-e1-q12e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Use the pigeonhole principle to determine how many integers must be selected from the numbers 5, 6, 7, 8, 9 and 10 so that at least 2 of the numbers will have a difference of 3?",
+          "hint": "Group the numbers into pairs that differ by 3.",
+          "steps": [
+            {
+              "explain": "List the pairs with a difference of 3.",
+              "work": "\\((5,8),\\ (6,9),\\ (7,10)\\)"
+            },
+            {
+              "explain": "Every number is in exactly one pair, so the pairs act as pigeonholes.",
+              "work": "\\(3\\ \\text{pigeonholes}\\)"
+            },
+            {
+              "explain": "With 3 numbers we could take one from each pair, for example 5, 6 and 7.",
+              "work": "\\(5,6,7\\)"
+            },
+            {
+              "explain": "A fourth number must go into a pair already used.",
+              "work": "\\(3+1=4\\)"
+            },
+            {
+              "explain": "That completes a pair with difference 3.",
+              "work": "\\(4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Three can fail, and two or five are not the smallest guaranteed number."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "pigeonhole",
+              "note": "Three pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "4",
+            "3",
+            "5",
+            "2"
           ],
           "answer": 0
         }

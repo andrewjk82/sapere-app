@@ -1604,6 +1604,60 @@
           },
           "answer": "True for \\(n=1\\). Adding \\((k+1)^3\\) to \\(\\dfrac{k^2}{4}(k+1)^2\\) gives \\(\\dfrac{(k+1)^2}{4}(k+2)^2\\).",
           "manual": true
+        },
+        {
+          "id": "cths2021-e1-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the principle of mathematical induction to prove that for all \\(n\\ge1\\), \\(\\dfrac12+\\dfrac{2}{2^2}+\\dfrac{3}{2^3}+\\cdots+\\dfrac{n}{2^n}=2-\\dfrac{n+2}{2^n}\\).",
+          "hint": "Add the next term and use a common denominator.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=\\dfrac12,\\quad\\text{RHS}=2-\\dfrac32=\\dfrac12\\)"
+            },
+            {
+              "explain": "Assume the result is true for n = k.",
+              "work": "\\(\\dfrac12+\\ldots+\\dfrac{k}{2^k}=2-\\dfrac{k+2}{2^k}\\)"
+            },
+            {
+              "explain": "State what must be shown for n = k + 1.",
+              "work": "\\(\\dfrac12+\\ldots+\\dfrac{k+1}{2^{k+1}}=2-\\dfrac{k+3}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Replace the first k terms using the assumption.",
+              "work": "\\(\\text{LHS}=2-\\dfrac{k+2}{2^k}+\\dfrac{k+1}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Write both fractions over the same denominator.",
+              "work": "\\(=2-\\dfrac{2k+4}{2^{k+1}}+\\dfrac{k+1}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "Combine them.",
+              "work": "\\(=2-\\dfrac{k+3}{2^{k+1}}\\)"
+            },
+            {
+              "explain": "This is the right side, so by induction the result holds for all n at least 1.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Next term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cherrybrook Technology High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cherrybrook Technology High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\). Adding \\(\\dfrac{k+1}{2^{k+1}}\\) gives \\(2-\\dfrac{k+3}{2^{k+1}}\\).",
+          "manual": true
         }
       ]
     },
