@@ -17680,6 +17680,66 @@
             "\\(8z^6+7z^3-1=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Four roots of the polynomial \\(P(x)\\) lie on the unit circle on a complex plane, as shown below. There may be other roots. Which statement about \\(P(x)\\) MUST be True.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 415 290\" width=\"100%\" height=\"auto\" style=\"max-width:415px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"150.0\" x2=\"308.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"315.0,150.0 307.0,153.2 307.0,146.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"275.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><circle cx=\"170\" cy=\"150\" r=\"85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"73.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"130.1\" cy=\"74.9\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.1\" y=\"71.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><circle cx=\"245.7\" cy=\"111.4\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"259.7\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text><circle cx=\"245.7\" cy=\"188.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"258.7\" y=\"198.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ̄</text><text x=\"263.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"315.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"137.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"375.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"375.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "With real coefficients, non-real roots come in conjugate pairs.",
+          "steps": [
+            {
+              "explain": "The roots shown are these.",
+              "work": "\\(\\alpha=-1,\\ \\ \\beta,\\ \\ \\gamma,\\ \\ \\overline{\\gamma}\\)"
+            },
+            {
+              "explain": "If the coefficients are real, the conjugate of every non-real root is also a root.",
+              "work": "\\(\\overline{\\beta}\\ \\text{is a root}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 415 290\" width=\"100%\" height=\"auto\" style=\"max-width:415px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"150.0\" x2=\"308.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"315.0,150.0 307.0,153.2 307.0,146.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"275.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><circle cx=\"170\" cy=\"150\" r=\"85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"73.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"130.1\" cy=\"74.9\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.1\" y=\"71.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><circle cx=\"245.7\" cy=\"111.4\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"259.7\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text><circle cx=\"245.7\" cy=\"188.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"258.7\" y=\"198.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ̄</text><text x=\"263.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"315.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"137.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"375.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"375.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><circle cx=\"130.09491716319928\" cy=\"225.0505453930088\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"118.1\" y=\"241.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β̄</text></svg>"
+              }
+            },
+            {
+              "explain": "The picture does not show the conjugate of the second root, so it is an extra root.",
+              "work": "\\(\\alpha,\\ \\beta,\\ \\overline{\\beta},\\ \\gamma,\\ \\overline{\\gamma}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 415 290\" width=\"100%\" height=\"auto\" style=\"max-width:415px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"150.0\" x2=\"308.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"315.0,150.0 307.0,153.2 307.0,146.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"275.0\" x2=\"170.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,18.0 173.2,26.0 166.8,26.0\" fill=\"#1e293b\"/><circle cx=\"170\" cy=\"150\" r=\"85\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"85.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"73.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><circle cx=\"130.1\" cy=\"74.9\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.1\" y=\"71.9\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><circle cx=\"245.7\" cy=\"111.4\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"259.7\" y=\"111.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text><circle cx=\"245.7\" cy=\"188.6\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"258.7\" y=\"198.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ̄</text><text x=\"263.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"315.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"137.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"375.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"375.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><circle cx=\"130.09491716319928\" cy=\"225.0505453930088\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"118.1\" y=\"241.1\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β̄</text></svg>"
+              }
+            },
+            {
+              "explain": "That makes at least five roots.",
+              "work": "\\(\\deg P\\ge5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A quartic with these four roots is not forced to have any real coefficient, and D could be true but does not have to be."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "MUST",
+              "note": "Conjugate pairs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "If \\(P(x)\\) is a quartic then all its coefficients are real.",
+            "If \\(P(x)\\) is a quartic then at least one of its coefficients is real.",
+            "If all of the coefficients of \\(P(x)\\) are real then its degree is at least 5.",
+            "\\(P(x)\\) is in the form \\(z^n+1=0\\) where \\(n\\) is odd and at least 5."
+          ],
+          "answer": 2
         }
       ]
     },

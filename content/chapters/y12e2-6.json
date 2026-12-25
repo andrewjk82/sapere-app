@@ -930,6 +930,53 @@
             "\\(\\ln\\left|x\\sqrt{1+x^2}\\right|+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q14d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x^2}{x+1}\\,dx\\).",
+          "hint": "Divide first.",
+          "steps": [
+            {
+              "explain": "Rewrite the numerator.",
+              "work": "\\(x^2=(x+1)(x-1)+1\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{x^2}{x+1}=x-1+\\dfrac{1}{x+1}\\)"
+            },
+            {
+              "explain": "Integrate term by term.",
+              "work": "\\(\\dfrac{x^2}{2}-x+\\ln|x+1|+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiate to check the signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Polynomial division."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x^2}{2}-x+\\ln|x+1|+c\\)",
+            "\\(\\dfrac{x^2}{2}+x+\\ln|x+1|+c\\)",
+            "\\(\\dfrac{x^2}{2}-x-\\ln|x+1|+c\\)",
+            "\\(x-1+\\ln|x+1|+c\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12874,6 +12921,65 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2025-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use partial fraction to find \\(\\displaystyle\\int\\dfrac{x^2+8x+11}{(x-3)(x^2+2)}\\,dx\\).",
+          "hint": "Use A over the linear factor and Bx+C over the quadratic factor.",
+          "steps": [
+            {
+              "explain": "Write the form.",
+              "work": "\\(x^2+8x+11=A(x^2+2)+(B\\,x+C)(x-3)\\)"
+            },
+            {
+              "explain": "Put \\(x=3\\).",
+              "work": "\\(44=11A\\Rightarrow A=4\\)"
+            },
+            {
+              "explain": "Put \\(x=0\\).",
+              "work": "\\(11=8-3C\\Rightarrow C=-1\\)"
+            },
+            {
+              "explain": "Compare the squared terms.",
+              "work": "\\(1=A+B\\Rightarrow B=-3\\)"
+            },
+            {
+              "explain": "Split the integral.",
+              "work": "\\(\\int\\dfrac{4}{x-3}\\,dx-\\dfrac32\\int\\dfrac{2x}{x^2+2}\\,dx-\\int\\dfrac{dx}{x^2+2}\\)"
+            },
+            {
+              "explain": "Integrate each part.",
+              "work": "\\(4\\ln|x-3|-\\dfrac32\\ln(x^2+2)-\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss the factors from the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "partial fraction",
+              "note": "A/(x−3) + (Bx+C)/(x²+2)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\ln|x-3|-\\dfrac32\\ln(x^2+2)-\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(4\\ln|x-3|-3\\ln(x^2+2)-\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(4\\ln|x-3|-\\dfrac32\\ln(x^2+2)-\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)",
+            "\\(4\\ln|x-3|+\\dfrac32\\ln(x^2+2)+\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15702,6 +15808,61 @@
             "\\(2\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)",
             "\\(3\\ln\\dfrac32+\\dfrac{\\pi}{12}\\)",
             "\\(6\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q15c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find \\(\\displaystyle\\int_1^2\\dfrac{x+1}{\\sqrt{-2+3x-x^2}}\\,dx\\).",
+          "hint": "Split the numerator into a derivative part and a constant.",
+          "steps": [
+            {
+              "explain": "Split the numerator.",
+              "work": "\\(x+1=-\\dfrac12(3-2x)+\\dfrac52\\)"
+            },
+            {
+              "explain": "First part.",
+              "work": "\\(-\\dfrac12\\int_1^2\\dfrac{3-2x}{\\sqrt{-2+3x-x^2}}\\,dx=-\\left[\\sqrt{-2+3x-x^2}\\right]_1^2=0\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(-2+3x-x^2=\\dfrac14-\\left(x-\\dfrac32\\right)^2\\)"
+            },
+            {
+              "explain": "Second part.",
+              "work": "\\(\\dfrac52\\left[\\sin^{-1}(2x-3)\\right]_1^2\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac52\\left(\\dfrac{\\pi}{2}+\\dfrac{\\pi}{2}\\right)=\\dfrac{5\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong constant or angle range."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Derivative part plus constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{5\\pi}{2}\\)",
+            "\\(\\dfrac{5\\pi}{4}\\)",
+            "\\(\\pi\\)",
+            "\\(5\\pi\\)"
           ],
           "answer": 0
         }
@@ -19504,6 +19665,61 @@
             "\\(0.52\\)",
             "\\(0.14\\)",
             "\\(1.43\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int x\\,e^{-2x}\\,dx\\).",
+          "hint": "Integrate by parts, differentiating x.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=x,\\quad dv=e^{-2x}\\,dx\\)"
+            },
+            {
+              "explain": "Differentiate and integrate.",
+              "work": "\\(du=dx,\\quad v=-\\dfrac12e^{-2x}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(-\\dfrac x2e^{-2x}+\\dfrac12\\int e^{-2x}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate the last term.",
+              "work": "\\(-\\dfrac x2e^{-2x}-\\dfrac14e^{-2x}+c\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(-\\dfrac14e^{-2x}(2x+1)+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiate to check: only the first gives the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac14e^{-2x}(2x+1)+c\\)",
+            "\\(-\\dfrac14e^{-2x}(2x-1)+c\\)",
+            "\\(-\\dfrac12e^{-2x}(x+1)+c\\)",
+            "\\(\\dfrac14e^{-2x}(2x+1)+c\\)"
           ],
           "answer": 0
         }
@@ -29631,6 +29847,60 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2025-ext2-q15a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Let \\(I_n=\\displaystyle\\int_0^1\\left(1-x^2\\right)^{\\frac{n-1}{2}}\\,dx\\), where \\(n=1,2,3,\\ldots\\). Show that \\(n\\,I_n=(n-1)\\,I_{n-2}\\) for \\(n=2,3,4,\\ldots\\)",
+          "hint": "Integrate by parts with dv = dx.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=(1-x^2)^{\\frac{n-1}{2}},\\quad v=x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=-(n-1)x(1-x^2)^{\\frac{n-3}{2}}\\,dx\\)"
+            },
+            {
+              "explain": "The boundary term is zero at both ends.",
+              "work": "\\(\\left[x(1-x^2)^{\\frac{n-1}{2}}\\right]_0^1=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(I_n=(n-1)\\int_0^1x^2(1-x^2)^{\\frac{n-3}{2}}\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the square.",
+              "work": "\\(x^2=1-(1-x^2)\\)"
+            },
+            {
+              "explain": "Split the integral.",
+              "work": "\\(I_n=(n-1)(I_{n-2}-I_n)\\)"
+            },
+            {
+              "explain": "Collect.",
+              "work": "\\(n\\,I_n=(n-1)\\,I_{n-2}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "x² = 1 − (1 − x²)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "answer": "By parts with \\(u=(1-x^2)^{\\frac{n-1}{2}}\\), \\(v=x\\), then write \\(x^2=1-(1-x^2)\\).",
+          "manual": true
         }
       ]
     },

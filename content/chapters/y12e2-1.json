@@ -4999,6 +4999,117 @@
             "\\(0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q11b",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(z=2+i\\) and \\(\\omega=3-2i\\). Express each of the following in the form \\(x+iy\\).",
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q11bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(2z+\\overline{\\omega}\\)",
+              "hint": "Take the conjugate first.",
+              "steps": [
+                {
+                  "explain": "Double the first number.",
+                  "work": "\\(2z=4+2i\\)"
+                },
+                {
+                  "explain": "Conjugate the second.",
+                  "work": "\\(\\overline{\\omega}=3+2i\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(7+4i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "7 comes from forgetting the conjugate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "overline",
+                  "note": "Conjugate flips the sign of i."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7+4i\\)",
+                "\\(7\\)",
+                "\\(7-4i\\)",
+                "\\(1+4i\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2025-ext2-q11bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(\\dfrac{1}{z-\\omega}\\)",
+              "hint": "Multiply by the conjugate of the denominator.",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(z-\\omega=-1+3i\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by the conjugate.",
+                  "work": "\\(\\dfrac{-1-3i}{(-1)^2+3^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-\\dfrac{1}{10}-\\dfrac{3}{10}i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "D uses 8 instead of 10 in the denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "dfrac",
+                  "note": "Use the conjugate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{1}{10}-\\dfrac{3}{10}i\\)",
+                "\\(-\\dfrac{1}{10}+\\dfrac{3}{10}i\\)",
+                "\\(\\dfrac{1}{10}-\\dfrac{3}{10}i\\)",
+                "\\(-\\dfrac18-\\dfrac38i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16852,6 +16963,226 @@
             "\\(-\\sqrt2-\\sqrt2\\,i\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\dfrac{e^{-\\frac{\\pi}{2}i}}{e^{\\frac{\\pi}{6}i}}\\)?",
+          "hint": "Subtract the exponents.",
+          "steps": [
+            {
+              "explain": "Use the index law.",
+              "work": "\\(e^{-\\frac{\\pi}{2}i-\\frac{\\pi}{6}i}\\)"
+            },
+            {
+              "explain": "Add the angles.",
+              "work": "\\(=e^{-\\frac{2\\pi}{3}i}\\)"
+            },
+            {
+              "explain": "Change to trigonometric form.",
+              "work": "\\(\\cos\\dfrac{2\\pi}{3}-i\\sin\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-\\dfrac12-\\dfrac{\\sqrt3}{2}i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are in different quadrants."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Subtract exponents."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac12-\\dfrac{\\sqrt3}{2}i\\)",
+            "\\(-\\dfrac12+\\dfrac{\\sqrt3}{2}i\\)",
+            "\\(\\dfrac12-\\dfrac{\\sqrt3}{2}i\\)",
+            "\\(\\dfrac12+\\dfrac{\\sqrt3}{2}i\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The complex number \\(z=a+ib\\), where \\(0<a<b\\). Which of the following best describes the complex number \\(z^4\\)?",
+          "hint": "Find the range of the argument of z first.",
+          "steps": [
+            {
+              "explain": "Both parts are positive and the imaginary part is larger.",
+              "work": "\\(\\dfrac{\\pi}{4}<\\arg z<\\dfrac{\\pi}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 220\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"90,180 190,80 90,38\" fill=\"#dbeafe\"/><line x1=\"20.0\" y1=\"180.0\" x2=\"233.6\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"240.0,180.0 232.0,183.2 232.0,176.8\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"210.0\" x2=\"90.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,20.0 93.2,28.0 86.8,28.0\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"180.0\" x2=\"190.0\" y2=\"80.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"76.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"198.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/4</text><text x=\"110.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/2</text><line x1=\"90.0\" y1=\"180.0\" x2=\"125.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"125.0\" cy=\"70.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the argument by 4.",
+              "work": "\\(\\pi<\\arg z^4<2\\pi\\)"
+            },
+            {
+              "explain": "These angles are strictly below the real axis.",
+              "work": "\\(\\text{Im}\\left(z^4\\right)<0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The real part can have either sign, and the imaginary part is never zero here."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "best describes",
+              "note": "arg z⁴ = 4 arg z."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\text{Re}\\left(z^4\\right)<0\\)",
+            "\\(\\text{Re}\\left(z^4\\right)\\le0\\)",
+            "\\(\\text{Im}\\left(z^4\\right)<0\\)",
+            "\\(\\text{Im}\\left(z^4\\right)\\le0\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "riverview2025-ext2-q11e",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the complex number \\(z=-1+\\sqrt3\\,i\\).",
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write \\(z\\) in modulus-argument form.",
+              "hint": "The point is in the second quadrant.",
+              "steps": [
+                {
+                  "explain": "Modulus.",
+                  "work": "\\(\\sqrt{1+3}=2\\)"
+                },
+                {
+                  "explain": "Reference angle.",
+                  "work": "\\(\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Second quadrant.",
+                  "work": "\\(\\arg z=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(z=2\\,\\text{cis}\\,\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are in the wrong quadrant or have the wrong modulus."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "modulus-argument",
+                  "note": "Check the quadrant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\,\\text{cis}\\,\\dfrac{2\\pi}{3}\\)",
+                "\\(2\\,\\text{cis}\\,\\dfrac{\\pi}{3}\\)",
+                "\\(2\\,\\text{cis}\\left(-\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(4\\,\\text{cis}\\,\\dfrac{2\\pi}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2025-ext2-q11eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact value of \\(z^{10}\\) in exact cartesian form.",
+              "hint": "Use De Moivre.",
+              "steps": [
+                {
+                  "explain": "Raise to the tenth power.",
+                  "work": "\\(z^{10}=2^{10}\\,\\text{cis}\\,\\dfrac{20\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Remove full turns.",
+                  "work": "\\(\\dfrac{20\\pi}{3}-6\\pi=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Change back.",
+                  "work": "\\(1024\\left(-\\dfrac12+\\dfrac{\\sqrt3}{2}i\\right)\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(-512+512\\sqrt3\\,i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The last option forgets the halves."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "De Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-512+512\\sqrt3\\,i\\)",
+                "\\(-512-512\\sqrt3\\,i\\)",
+                "\\(512-512\\sqrt3\\,i\\)",
+                "\\(-1024+1024\\sqrt3\\,i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -28716,6 +29047,374 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2025-ext2-q7",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If \\(\\omega=\\dfrac{z+1}{z+i}\\) and \\(\\omega\\) is purely imaginary, what is the locus of \\(z\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 460\" width=\"100%\" height=\"auto\" style=\"max-width:550px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"45.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(A)</text><line x1=\"45.0\" y1=\"115.0\" x2=\"229.4\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"235.0,115.0 228.0,117.8 228.0,112.2\" fill=\"#1e293b\"/><line x1=\"140.0\" y1=\"195.0\" x2=\"140.0\" y2=\"30.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"140.0,25.0 142.8,32.0 137.2,32.0\" fill=\"#1e293b\"/><circle cx=\"90\" cy=\"115\" r=\"70.71067811865476\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"90.0\" y1=\"115.0\" x2=\"140.0\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"140.0\" y1=\"165.0\" x2=\"208.5\" y2=\"96.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"212.5,92.5 209.5,99.4 205.6,95.5\" fill=\"#1e293b\"/><line x1=\"140.0\" y1=\"165.0\" x2=\"71.5\" y2=\"233.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"67.5,237.5 70.5,230.6 74.4,234.5\" fill=\"#1e293b\"/><circle cx=\"140\" cy=\"165\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"133.0,158.0 126.0,165.0 133.0,172.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"154.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"243.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"128.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"285.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(B)</text><line x1=\"285.0\" y1=\"115.0\" x2=\"469.4\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"475.0,115.0 468.0,117.8 468.0,112.2\" fill=\"#1e293b\"/><line x1=\"380.0\" y1=\"195.0\" x2=\"380.0\" y2=\"30.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"380.0,25.0 382.8,32.0 377.2,32.0\" fill=\"#1e293b\"/><circle cx=\"430\" cy=\"115\" r=\"70.71067811865476\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"430.0\" y1=\"115.0\" x2=\"380.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"380.0\" y1=\"65.0\" x2=\"448.5\" y2=\"-3.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"452.5,-7.5 449.5,-0.6 445.6,-4.5\" fill=\"#1e293b\"/><line x1=\"380.0\" y1=\"65.0\" x2=\"311.5\" y2=\"133.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"307.5,137.5 310.5,130.6 314.4,134.5\" fill=\"#1e293b\"/><circle cx=\"380\" cy=\"65\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"387.0,58.0 394.0,65.0 387.0,72.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"430.0\" y=\"131.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"368.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"483.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"368.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"65.0\" y=\"262.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C)</text><line x1=\"23.2\" y1=\"350.0\" x2=\"240.8\" y2=\"350.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"246.4,350.0 239.4,352.8 239.4,347.2\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"458.0\" x2=\"160.0\" y2=\"312.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"160.0,306.8 162.8,313.8 157.2,313.8\" fill=\"#1e293b\"/><circle cx=\"124.0\" cy=\"386.0\" r=\"50.91168824543143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"88.0\" y1=\"350.0\" x2=\"160.0\" y2=\"422.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"124.0\" cy=\"386.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"88\" cy=\"350\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"422\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"82.0\" y=\"341.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"176.0\" y=\"434.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"72.0\" y=\"408.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−½, −½)</text><text x=\"256.4\" y=\"364.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"148.0\" y=\"308.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"290.0\" y=\"312.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(D)</text><line x1=\"313.0\" y1=\"400.0\" x2=\"523.4\" y2=\"400.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"529.0,400.0 522.0,402.8 522.0,397.2\" fill=\"#1e293b\"/><line x1=\"385.0\" y1=\"443.2\" x2=\"385.0\" y2=\"290.4\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"385.0,284.8 387.8,291.8 382.2,291.8\" fill=\"#1e293b\"/><circle cx=\"421.0\" cy=\"364.0\" r=\"50.91168824543143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"457.0\" y1=\"400.0\" x2=\"385.0\" y2=\"328.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"421.0\" cy=\"364.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"457\" cy=\"400\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"385\" cy=\"328\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"461.0\" y=\"416.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"374.0\" y=\"332.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"473.0\" y=\"350.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(½, ½)</text><text x=\"537.0\" y=\"414.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"373.0\" y=\"286.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+          },
+          "hint": "A purely imaginary quotient means the two vectors to z are perpendicular.",
+          "steps": [
+            {
+              "explain": "The argument of a purely imaginary number is a right angle either way.",
+              "work": "\\(\\arg(z+1)-\\arg(z+i)=\\pm\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "These are the angles of the vectors to \\(z\\) from two fixed points.",
+              "work": "\\(-1\\quad\\text{and}\\quad-i\\)"
+            },
+            {
+              "explain": "The lines from the two points to \\(z\\) meet at a right angle, so \\(z\\) is on the circle with that diameter.",
+              "work": "\\(\\text{centre}=\\left(-\\dfrac12,-\\dfrac12\\right)\\)"
+            },
+            {
+              "explain": "The end points are not included: one makes the quotient zero and the other makes it undefined.",
+              "work": "\\(z\\ne-1,\\ z\\ne-i\\)"
+            },
+            {
+              "explain": "This is diagram C.",
+              "work": "\\(\\text{C}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "D uses the points \\(1\\) and \\(i\\); A and B show tangent lines."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "purely imaginary",
+              "note": "Angle in a semicircle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "riverview2025-ext2-q11f",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The locus of a point \\(P\\) which moves in the complex plane is represented by the equation \\(|z-3-4i|=5\\).",
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q11fi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Sketch the locus of the point \\(P\\), noting intercepts.",
+              "hint": "Read the centre and radius from the equation.",
+              "steps": [
+                {
+                  "explain": "Write the equation as a distance from a fixed point.",
+                  "work": "\\(|z-(3+4i)|=5\\)"
+                },
+                {
+                  "explain": "So it is a circle.",
+                  "work": "\\((x-3)^2+(y-4)^2=25\\)"
+                },
+                {
+                  "explain": "Put \\(y=0\\).",
+                  "work": "\\(x=0\\ \\text{or}\\ 6\\)"
+                },
+                {
+                  "explain": "Put \\(x=0\\).",
+                  "work": "\\(y=0\\ \\text{or}\\ 8\\)"
+                },
+                {
+                  "explain": "Draw the circle through these points.",
+                  "work": "\\(\\text{centre }(3,4),\\ r=5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 285\" width=\"100%\" height=\"auto\" style=\"max-width:325px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"240.0\" x2=\"293.6\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,240.0 292.0,243.2 292.0,236.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"275.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#1e293b\"/><circle cx=\"132\" cy=\"144\" r=\"120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.0\" cy=\"144.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"204.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"48.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"158.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 4)</text><text x=\"48.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"212.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"48.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"312.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intercepts",
+                  "note": "Set x = 0 and y = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11fi",
+                "origin": "teacher"
+              },
+              "answer": "Circle with centre \\((3,4)\\) and radius \\(5\\), through \\((0,0)\\), \\((6,0)\\) and \\((0,8)\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2025-ext2-q11fii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact value of \\(\\arg z\\) when \\(P\\) is in the position of maximum modulus.",
+              "hint": "The farthest point from O lies on the diameter through O.",
+              "steps": [
+                {
+                  "explain": "The farthest point of a circle from \\(O\\) is on the line through \\(O\\) and the centre.",
+                  "work": "\\(O\\to(3,4)\\to P\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 285\" width=\"100%\" height=\"auto\" style=\"max-width:325px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"240.0\" x2=\"293.6\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,240.0 292.0,243.2 292.0,236.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"275.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#1e293b\"/><circle cx=\"132\" cy=\"144\" r=\"120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.0\" cy=\"144.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"204.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"48.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"158.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 4)</text><text x=\"48.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"212.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"48.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"312.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"60.0\" y1=\"240.0\" x2=\"204.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"204.0\" cy=\"48.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"238.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P (6, 8)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The circle passes through \\(O\\), so this point is the other end of the diameter.",
+                  "work": "\\(P=(6,8)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 285\" width=\"100%\" height=\"auto\" style=\"max-width:325px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"240.0\" x2=\"293.6\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,240.0 292.0,243.2 292.0,236.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"275.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#1e293b\"/><circle cx=\"132\" cy=\"144\" r=\"120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"132.0\" cy=\"144.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"204.0\" cy=\"240.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"48.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"158.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 4)</text><text x=\"48.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"212.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"48.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"312.0\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"60.0\" y1=\"240.0\" x2=\"204.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"204.0\" cy=\"48.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"238.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P (6, 8)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Its argument is",
+                  "work": "\\(\\tan^{-1}\\dfrac86=\\tan^{-1}\\dfrac43\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B inverts the ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum modulus",
+                  "note": "Diameter through O."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "11fii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\tan^{-1}\\dfrac43\\)",
+                "\\(\\tan^{-1}\\dfrac34\\)",
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2025-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For \\(s\\), a real variable, the complex number \\(z\\) moves on the Argand plane according to the formulae \\(z=\\dfrac{1}{1+is}\\) as \\(s\\) varies from \\(-\\infty\\) to \\(+\\infty\\).",
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the value of \\(s\\) for which \\(z=\\dfrac12+\\dfrac12i\\).",
+              "hint": "Take the reciprocal of both sides.",
+              "steps": [
+                {
+                  "explain": "Take reciprocals.",
+                  "work": "\\(1+is=\\dfrac{2}{1+i}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{2(1-i)}{2}=1-i\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(s=-1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Putting \\(s=1\\) gives the conjugate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of \\(s\\)",
+                  "note": "Reciprocate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(s=-1\\)",
+                "\\(s=1\\)",
+                "\\(s=\\dfrac12\\)",
+                "\\(s=-2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2025-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The locus of \\(z\\) is, in fact, a circle. Find the cartesian equation of the locus, writing down its centre and radius.",
+              "hint": "Separate real and imaginary parts and remove s.",
+              "steps": [
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\((x+iy)(1+is)=1\\)"
+                },
+                {
+                  "explain": "Compare parts.",
+                  "work": "\\(x-y\\,s=1,\\quad y+x\\,s=0\\)"
+                },
+                {
+                  "explain": "From the second equation.",
+                  "work": "\\(s=-\\dfrac yx\\)"
+                },
+                {
+                  "explain": "Substitute in the first.",
+                  "work": "\\(x+\\dfrac{y^2}{x}=1\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(x^2+y^2=x\\)"
+                },
+                {
+                  "explain": "Complete the square.",
+                  "work": "\\(\\left(x-\\dfrac12\\right)^2+y^2=\\dfrac14\\)"
+                },
+                {
+                  "explain": "No finite value of \\(s\\) gives zero, so the origin is left out.",
+                  "work": "\\(z\\ne0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other circles have the wrong centre or radius."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "circle",
+                  "note": "Eliminate s."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(x-\\dfrac12\\right)^2+y^2=\\dfrac14\\), centre \\(\\left(\\dfrac12,0\\right)\\), radius \\(\\dfrac12\\) (the origin is excluded)",
+                "\\(\\left(x+\\dfrac12\\right)^2+y^2=\\dfrac14\\), centre \\(\\left(-\\dfrac12,0\\right)\\), radius \\(\\dfrac12\\)",
+                "\\(x^2+\\left(y-\\dfrac12\\right)^2=\\dfrac14\\), centre \\(\\left(0,\\dfrac12\\right)\\), radius \\(\\dfrac12\\)",
+                "\\((x-1)^2+y^2=1\\), centre \\((1,0)\\), radius \\(1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2025-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The complex number \\(\\omega\\) is given as \\(\\omega=\\dfrac{z-1}{z-2i}\\). Describe the locus of \\(z\\) geometrically if \\(\\omega\\) is real.",
+          "hint": "A real quotient means the two vectors to z are parallel.",
+          "steps": [
+            {
+              "explain": "A real quotient has argument zero or a straight angle.",
+              "work": "\\(\\arg(z-1)-\\arg(z-2i)=0\\ \\text{or}\\ \\pm\\pi\\)"
+            },
+            {
+              "explain": "So \\(z\\) and the two fixed points are collinear.",
+              "work": "\\((1,0),\\ (0,2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"200.0\" x2=\"283.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"290.0,200.0 282.0,203.2 282.0,196.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"265.0\" x2=\"110.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,18.0 113.2,26.0 106.8,26.0\" fill=\"#1e293b\"/><line x1=\"85.2\" y1=\"40.5\" x2=\"214.5\" y2=\"299.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"90\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"165.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"175.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"303.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"96.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"221.5\" y=\"249.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 2 − 2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Gradient of the line.",
+              "work": "\\(m=\\dfrac{2-0}{0-1}=-2\\)"
+            },
+            {
+              "explain": "Equation.",
+              "work": "\\(y=2-2x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"200.0\" x2=\"283.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"290.0,200.0 282.0,203.2 282.0,196.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"265.0\" x2=\"110.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,18.0 113.2,26.0 106.8,26.0\" fill=\"#1e293b\"/><line x1=\"85.2\" y1=\"40.5\" x2=\"214.5\" y2=\"299.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"90\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"165.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"175.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"303.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"96.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"221.5\" y=\"249.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 2 − 2x</text></svg>"
+              }
+            },
+            {
+              "explain": "The quotient is undefined at one point. At the other fixed point it equals zero, which is real, so that point stays.",
+              "work": "\\(z\\ne2i,\\qquad z=1\\ \\text{is included}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 320\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"25.0\" y1=\"200.0\" x2=\"283.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"290.0,200.0 282.0,203.2 282.0,196.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"265.0\" x2=\"110.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"110.0,18.0 113.2,26.0 106.8,26.0\" fill=\"#1e293b\"/><line x1=\"85.2\" y1=\"40.5\" x2=\"214.5\" y2=\"299.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"90\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"165.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><text x=\"175.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"303.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"96.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"221.5\" y=\"249.5\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 2 − 2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A circle would make the quotient purely imaginary."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is real",
+              "note": "Collinear points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "The line \\(y=2-2x\\), excluding the point \\((0,2)\\)",
+            "The circle with diameter from \\((1,0)\\) to \\((0,2)\\)",
+            "The line \\(y=2x+2\\), excluding the point \\((0,2)\\)",
+            "The perpendicular bisector of the segment from \\((1,0)\\) to \\((0,2)\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -327,6 +327,69 @@
             "\\(\\dfrac{\\pi}{4\\sqrt2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\dfrac{d\\theta}{4+2\\sin2\\theta}\\), using the substitution, \\(t=\\tan\\theta\\).",
+          "hint": "Write sin 2θ and dθ in terms of t, then complete the square.",
+          "steps": [
+            {
+              "explain": "Change the variable.",
+              "work": "\\(d\\theta=\\dfrac{dt}{1+t^2},\\quad\\sin2\\theta=\\dfrac{2t}{1+t^2}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(\\theta=0\\Rightarrow t=0,\\quad\\theta=\\dfrac{\\pi}{4}\\Rightarrow t=1\\)"
+            },
+            {
+              "explain": "Simplify the denominator.",
+              "work": "\\(4+2\\sin2\\theta=\\dfrac{4(t^2+t+1)}{1+t^2}\\)"
+            },
+            {
+              "explain": "The integral becomes",
+              "work": "\\(\\dfrac14\\int_0^1\\dfrac{dt}{t^2+t+1}\\)"
+            },
+            {
+              "explain": "Complete the square.",
+              "work": "\\(t^2+t+1=\\left(t+\\dfrac12\\right)^2+\\dfrac34\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac{1}{2\\sqrt3}\\left[\\tan^{-1}\\dfrac{2t+1}{\\sqrt3}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{1}{2\\sqrt3}\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{6}\\right)=\\dfrac{\\pi}{12\\sqrt3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop a factor of 2 or 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "t = tan θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{12\\sqrt3}\\)",
+            "\\(\\dfrac{\\pi}{6\\sqrt3}\\)",
+            "\\(\\dfrac{\\pi}{3\\sqrt3}\\)",
+            "\\(\\dfrac{\\pi}{24}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

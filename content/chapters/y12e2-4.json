@@ -6126,6 +6126,120 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2025-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The points \\(A,B,C\\) are collinear where \\(\\overrightarrow{OA}=\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), \\(\\overrightarrow{OB}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\), \\(\\overrightarrow{OC}=3\\underset{\\sim}{i}+a\\underset{\\sim}{j}+b\\underset{\\sim}{k}\\). What are the values of \\(a\\) and \\(b\\)?",
+          "hint": "Make one of the joining vectors a multiple of another.",
+          "steps": [
+            {
+              "explain": "Find the vector from \\(A\\) to \\(B\\).",
+              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}1\\cr -2\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Find the vector from \\(A\\) to \\(C\\).",
+              "work": "\\(\\overrightarrow{AC}=\\begin{pmatrix}2\\cr a-1\\cr b\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Collinear points give a multiple.",
+              "work": "\\(\\overrightarrow{AC}=\\lambda\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Compare the first components.",
+              "work": "\\(\\lambda=2\\)"
+            },
+            {
+              "explain": "Second components.",
+              "work": "\\(a-1=-4\\Rightarrow a=-3\\)"
+            },
+            {
+              "explain": "Third components.",
+              "work": "\\(b=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options have at least one sign wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "AC = λ AB."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=-3,\\ b=-2\\)",
+            "\\(a=3,\\ b=-2\\)",
+            "\\(a=-3,\\ b=2\\)",
+            "\\(a=3,\\ b=2\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "riverview2025-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the point on the line with vector equation \\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr 4\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\cr 1\\cr 1\\end{pmatrix}\\) that is closest to the origin.",
+          "hint": "At the closest point the position vector is perpendicular to the line.",
+          "steps": [
+            {
+              "explain": "A general point.",
+              "work": "\\((1+2\\lambda,\\ 4+\\lambda,\\ 6+\\lambda)\\)"
+            },
+            {
+              "explain": "Perpendicular to the direction vector.",
+              "work": "\\(2(1+2\\lambda)+(4+\\lambda)+(6+\\lambda)=0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(6\\lambda+12=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\lambda=-2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\((-3,2,4)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses the wrong sign; the others do not satisfy the perpendicular condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "closest",
+              "note": "Perpendicular condition."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((-3,2,4)\\)",
+            "\\((5,6,8)\\)",
+            "\\((1,4,6)\\)",
+            "\\((-1,3,5)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10606,6 +10720,65 @@
           },
           "answer": "\\(\\lambda=5\\), \\(\\mu=-6\\) satisfy all three equations; point \\((7,-7,8)\\).",
           "manual": true
+        },
+        {
+          "id": "riverview2025-ext2-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The equation of two lines are \\(\\underset{\\sim}{r_1}=\\begin{pmatrix}2\\cr -3\\cr 1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr 4\\cr 1\\end{pmatrix}\\) and \\(\\underset{\\sim}{r_2}=\\begin{pmatrix}-4\\cr 6\\cr -2\\end{pmatrix}+\\mu\\begin{pmatrix}4\\cr -11\\cr 3\\end{pmatrix}\\). These lines are not parallel so determine if they skew or whether they intersect, showing all necessary working.",
+          "hint": "Solve two component equations and test the third.",
+          "steps": [
+            {
+              "explain": "First components.",
+              "work": "\\(2+\\lambda=-4+4\\mu\\)"
+            },
+            {
+              "explain": "Third components.",
+              "work": "\\(1+\\lambda=-2+3\\mu\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(1=-2+\\mu\\Rightarrow\\mu=3\\)"
+            },
+            {
+              "explain": "Then",
+              "work": "\\(\\lambda=6\\)"
+            },
+            {
+              "explain": "Test the second components.",
+              "work": "\\(-3+4(6)=21\\)\n\\(6-11(3)=-27\\)"
+            },
+            {
+              "explain": "They differ, and the lines are not parallel, so they are skew.",
+              "work": "\\(21\\ne-27\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C use only one of the two second components."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "skew",
+              "note": "Check the third equation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "The lines are skew.",
+            "The lines intersect at \\((8,21,7)\\).",
+            "The lines intersect at \\((8,-27,7)\\).",
+            "The lines are coincident."
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12315,6 +12488,179 @@
           },
           "answer": "\\(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}=4-16+12=0\\).",
           "manual": true
+        },
+        {
+          "id": "riverview2025-ext2-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the lines \\(l_1:\\ x=y=z\\) and \\(l_2=\\begin{pmatrix}0\\cr 3\\cr 2\\end{pmatrix}+t\\begin{pmatrix}1\\cr -2\\cr 1\\end{pmatrix}\\), where \\(t\\) is a parameter. Find the angle between the two lines.",
+          "hint": "Compare the direction vectors.",
+          "steps": [
+            {
+              "explain": "Direction of the first line.",
+              "work": "\\(\\begin{pmatrix}1\\cr 1\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Direction of the second line.",
+              "work": "\\(\\begin{pmatrix}1\\cr -2\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Scalar product.",
+              "work": "\\(1-2+1=0\\)"
+            },
+            {
+              "explain": "A zero scalar product means the directions are perpendicular.",
+              "work": "\\(\\theta=90^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other angles need a non-zero scalar product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Use the direction vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(90^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(45^\\circ\\)",
+            "\\(0^\\circ\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q15d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the line \\(\\underset{\\sim}{r}=\\lambda\\begin{bmatrix}1\\cr 2\\cr 1\\end{bmatrix}\\).",
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q15di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the position vector of the point on the line \\(\\underset{\\sim}{r}\\) closest to the point \\((x_0,y_0,z_0)\\) is: \\(\\dfrac{x_0+2y_0+z_0}{6}\\begin{bmatrix}1\\cr 2\\cr 1\\end{bmatrix}\\).",
+              "hint": "Project the point's position vector onto the direction of the line.",
+              "steps": [
+                {
+                  "explain": "The line passes through \\(O\\), so the closest point is a projection.",
+                  "work": "\\(\\text{proj}=\\dfrac{\\underset{\\sim}{s}\\cdot\\underset{\\sim}{d}}{|\\underset{\\sim}{d}|^2}\\underset{\\sim}{d}\\)"
+                },
+                {
+                  "explain": "Numerator.",
+                  "work": "\\(x_0+2y_0+z_0\\)"
+                },
+                {
+                  "explain": "Squared length of the direction.",
+                  "work": "\\(1+4+1=6\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac{x_0+2y_0+z_0}{6}\\begin{bmatrix}1\\cr 2\\cr 1\\end{bmatrix}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "closest",
+                  "note": "Projection."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "15di",
+                "origin": "teacher"
+              },
+              "answer": "It is the projection of \\((x_0,y_0,z_0)\\) onto \\((1,2,1)\\), whose squared length is \\(6\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2025-ext2-q15dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence, or otherwise, find the point on the line \\(\\underset{\\sim}{r}\\) that is closest to a second line \\(\\underset{\\sim}{s}=\\begin{bmatrix}4\\cr 1\\cr 0\\end{bmatrix}+t\\begin{bmatrix}-1\\cr 1\\cr 5\\end{bmatrix}\\), where \\(t\\in(-\\infty,\\infty)\\).",
+              "hint": "For each point of the second line use part (i), then minimise the distance.",
+              "steps": [
+                {
+                  "explain": "A point on the second line.",
+                  "work": "\\((4-t,\\ 1+t,\\ 5t)\\)"
+                },
+                {
+                  "explain": "Its closest point on the first line, from part (i).",
+                  "work": "\\(\\lambda=\\dfrac{4-t+2+2t+5t}{6}=1+t\\)"
+                },
+                {
+                  "explain": "Squared distance between the two points.",
+                  "work": "\\((3-2t)^2+(-1-t)^2+(4t-1)^2\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(21t^2-18t+11\\)"
+                },
+                {
+                  "explain": "Minimise.",
+                  "work": "\\(42t-18=0\\Rightarrow t=\\dfrac37\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(\\lambda=\\dfrac{10}{7}\\)"
+                },
+                {
+                  "explain": "The point is",
+                  "work": "\\(\\left(\\dfrac{10}{7},\\dfrac{20}{7},\\dfrac{10}{7}\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses the parameter of the second line; D is the point on the second line."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Minimise the squared distance."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "15dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{10}{7},\\dfrac{20}{7},\\dfrac{10}{7}\\right)\\)",
+                "\\(\\left(\\dfrac37,\\dfrac67,\\dfrac37\\right)\\)",
+                "\\((1,2,1)\\)",
+                "\\(\\left(\\dfrac{25}{7},\\dfrac{10}{7},\\dfrac{15}{7}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "15d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15928,6 +16274,61 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2025-ext2-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the point(s) of intersection of the line with parametric equation \\(\\underset{\\sim}{r}=\\underset{\\sim}{i}+3\\underset{\\sim}{j}-4\\underset{\\sim}{k}+t\\left(\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\right)\\), with the sphere with equation \\((x-1)^2+(y-3)^2+(z+4)^2=81\\).",
+          "hint": "Substitute the line into the sphere.",
+          "steps": [
+            {
+              "explain": "Coordinates on the line.",
+              "work": "\\(x=1+t,\\ \\ y=3+2t,\\ \\ z=-4+2t\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(t^2+4t^2+4t^2=81\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(9t^2=81\\Rightarrow t=\\pm3\\)"
+            },
+            {
+              "explain": "Positive value.",
+              "work": "\\((4,9,2)\\)"
+            },
+            {
+              "explain": "Negative value.",
+              "work": "\\((-2,-3,-10)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C uses \\(t=\\pm9\\); a line through the centre meets the sphere twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "intersection",
+              "note": "Substitute into the sphere."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((4,9,2)\\) and \\((-2,-3,-10)\\)",
+            "\\((4,9,2)\\) only",
+            "\\((10,21,14)\\) and \\((-8,-15,-22)\\)",
+            "\\((4,9,2)\\) and \\((-2,-3,10)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16627,6 +17028,55 @@
             "D"
           ],
           "answer": 2
+        },
+        {
+          "id": "riverview2025-ext2-q16b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "A particle's movement is represented by the vector \\(\\underset{\\sim}{r}=\\begin{pmatrix}t+t^{-1}\\cr t^3+t^{-3}\\end{pmatrix}\\), where \\(t\\in\\mathbb{R}^+\\). Sketch the Cartesian graph that shows the path the particle can move along.",
+          "hint": "Cube x and compare with y, then find which values x can take.",
+          "steps": [
+            {
+              "explain": "Name the coordinates.",
+              "work": "\\(x=t+\\dfrac1t,\\quad y=t^3+\\dfrac{1}{t^3}\\)"
+            },
+            {
+              "explain": "Cube the first.",
+              "work": "\\(x^3=t^3+\\dfrac{1}{t^3}+3\\left(t+\\dfrac1t\\right)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(y=x^3-3x\\)"
+            },
+            {
+              "explain": "For positive \\(t\\) the sum of a number and its reciprocal is at least 2.",
+              "work": "\\(\\left(\\sqrt t-\\dfrac{1}{\\sqrt t}\\right)^2\\ge0\\Rightarrow x\\ge2\\)"
+            },
+            {
+              "explain": "Draw only that part of the curve.",
+              "work": "\\(\\text{start }(2,2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 285\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"250.0\" x2=\"293.6\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.0,250.0 292.0,253.2 292.0,246.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"275.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#1e293b\"/><polyline points=\"170.0,228.0 171.1,226.0 172.2,223.9 173.3,221.8 174.4,219.7 175.5,217.4 176.6,215.2 177.7,212.8 178.8,210.4 179.9,208.0 181.0,205.5 182.1,202.9 183.2,200.3 184.3,197.6 185.4,194.9 186.5,192.1 187.6,189.2 188.7,186.3 189.8,183.3 190.9,180.2 192.0,177.1 193.1,174.0 194.2,170.7 195.3,167.4 196.4,164.1 197.5,160.6 198.6,157.1 199.7,153.6 200.8,149.9 201.9,146.2 203.0,142.5 204.1,138.6 205.2,134.7 206.3,130.7 207.4,126.7 208.5,122.6 209.6,118.4 210.7,114.1 211.8,109.8 212.9,105.4 214.0,100.9 215.1,96.4 216.2,91.8 217.3,87.0 218.4,82.3 219.5,77.4 220.6,72.5 221.7,67.5 222.8,62.4 223.9,57.2 225.0,52.0 226.1,46.7 227.2,41.3 228.3,35.8 229.4,30.2 230.5,24.6 231.6,18.9 232.7,13.1 233.8,7.2 234.9,1.2 236.0,-4.8 237.1,-11.0 238.2,-17.2 239.3,-23.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"250.0\" x2=\"170.0\" y2=\"228.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"60.0\" y1=\"228.0\" x2=\"170.0\" y2=\"228.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"170.0\" cy=\"228.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"206.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 2)</text><text x=\"170.0\" y=\"268.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"46.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"313.0\" y=\"254.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"269.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x³ − 3x</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Sketch",
+              "note": "Remember x ≥ 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "answer": "\\(y=x^3-3x\\) for \\(x\\ge2\\) (so \\(y\\ge2\\)), starting at \\((2,2)\\) and increasing.",
+          "manual": true
         }
       ]
     },
@@ -23325,6 +23775,65 @@
             "\\(\\theta=\\dfrac{\\pi}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2025-ext2-q10",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Suppose there exist vectors \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{r}\\) such that \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\right)\\underset{\\sim}{b}\\). If \\(\\underset{\\sim}{r}\\) is perpendicular to \\(\\left(\\underset{\\sim}{a}-\\underset{\\sim}{b}\\right)\\), the minimum value of \\(1+\\left|\\underset{\\sim}{b}\\right|^2\\) is?",
+          "hint": "Let k = a·b and expand the dot product to get a quadratic in k.",
+          "steps": [
+            {
+              "explain": "Perpendicular vectors have zero dot product.",
+              "work": "\\(\\underset{\\sim}{r}\\cdot(\\underset{\\sim}{a}-\\underset{\\sim}{b})=0\\)"
+            },
+            {
+              "explain": "Let \\(k\\) be the scalar product of the two given vectors.",
+              "work": "\\(k=\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(|\\underset{\\sim}{a}|^2-k+k^2-k\\,|\\underset{\\sim}{b}|^2=0\\)"
+            },
+            {
+              "explain": "Write as a quadratic.",
+              "work": "\\(k^2-k\\left(1+|\\underset{\\sim}{b}|^2\\right)+|\\underset{\\sim}{a}|^2=0\\)"
+            },
+            {
+              "explain": "The scalar product is real, so the discriminant is not negative.",
+              "work": "\\(\\left(1+|\\underset{\\sim}{b}|^2\\right)^2\\ge4\\,|\\underset{\\sim}{a}|^2\\)"
+            },
+            {
+              "explain": "Take the positive root.",
+              "work": "\\(1+|\\underset{\\sim}{b}|^2\\ge2\\,|\\underset{\\sim}{a}|\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other expressions do not come from the discriminant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum value",
+              "note": "Use the discriminant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left|\\underset{\\sim}{a}\\right|+1\\)",
+            "\\(\\dfrac{\\left|\\underset{\\sim}{a}\\right|+1}{2}\\)",
+            "\\(2\\left|\\underset{\\sim}{a}\\right|\\)",
+            "\\(\\left|\\underset{\\sim}{a}\\right|\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -28100,6 +28609,181 @@
             "school": "Pymble Ladies College",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2025-ext2-q14e",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "In \\(\\triangle ABC\\) above, \\(D\\) is the point on \\(AC\\) such that \\(AD:DC=2:1\\) and \\(E\\) is the point on \\(BC\\) such that \\(BE:EC=1:2\\). When \\(DE\\) is extended, it meets \\(AB\\) extended at \\(F\\). Let \\(\\overrightarrow{AB}=\\underset{\\sim}{b}\\) and \\(\\overrightarrow{AC}=\\underset{\\sim}{c}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"300.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"291.2\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 289.0,214.4 289.0,205.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"101.9\" y2=\"48.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"105.0,40.0 105.2,51.8 97.0,48.7\" fill=\"#dc2626\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"228.4\" y2=\"147.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.8,149.4 229.6,142.8\" fill=\"#059669\"/><line x1=\"83.3\" y1=\"96.7\" x2=\"226.8\" y2=\"150.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.2,153.6 226.2,145.4\" fill=\"#2563eb\"/><text x=\"27.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"229.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"102.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"70.3\" y=\"96.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"248.0\" y=\"144.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"424.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"87.3\" y=\"124.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "riverview2025-ext2-q14ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\overrightarrow{CE}\\) in terms of \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{c}\\).",
+              "hint": "E is two thirds of the way from C to B.",
+              "steps": [
+                {
+                  "explain": "Side \\(CB\\).",
+                  "work": "\\(\\overrightarrow{CB}=\\underset{\\sim}{b}-\\underset{\\sim}{c}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"300.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"291.2\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 289.0,214.4 289.0,205.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"101.9\" y2=\"48.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"105.0,40.0 105.2,51.8 97.0,48.7\" fill=\"#dc2626\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"228.4\" y2=\"147.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.8,149.4 229.6,142.8\" fill=\"#059669\"/><line x1=\"83.3\" y1=\"96.7\" x2=\"226.8\" y2=\"150.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.2,153.6 226.2,145.4\" fill=\"#2563eb\"/><text x=\"27.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"229.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"102.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"70.3\" y=\"96.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"248.0\" y=\"144.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"424.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"87.3\" y=\"124.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><line x1=\"105.0\" y1=\"40.0\" x2=\"300.0\" y2=\"210.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "The ratio gives",
+                  "work": "\\(CE=\\dfrac23CB\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\overrightarrow{CE}=\\dfrac23(\\underset{\\sim}{b}-\\underset{\\sim}{c})\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C has the direction reversed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Ratio 2 : 1 from C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "14ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac23\\left(\\underset{\\sim}{b}-\\underset{\\sim}{c}\\right)\\)",
+                "\\(\\dfrac13\\left(\\underset{\\sim}{b}-\\underset{\\sim}{c}\\right)\\)",
+                "\\(\\dfrac23\\left(\\underset{\\sim}{c}-\\underset{\\sim}{b}\\right)\\)",
+                "\\(\\dfrac23\\left(\\underset{\\sim}{b}+\\underset{\\sim}{c}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2025-ext2-q14eii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\overrightarrow{DE}=\\dfrac23\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}\\).",
+              "hint": "Go from D to E through C.",
+              "steps": [
+                {
+                  "explain": "Travel through \\(C\\).",
+                  "work": "\\(\\overrightarrow{DE}=\\overrightarrow{DC}+\\overrightarrow{CE}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"300.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"291.2\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 289.0,214.4 289.0,205.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"101.9\" y2=\"48.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"105.0,40.0 105.2,51.8 97.0,48.7\" fill=\"#dc2626\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"228.4\" y2=\"147.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.8,149.4 229.6,142.8\" fill=\"#059669\"/><line x1=\"83.3\" y1=\"96.7\" x2=\"226.8\" y2=\"150.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.2,153.6 226.2,145.4\" fill=\"#2563eb\"/><text x=\"27.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"229.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"102.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"70.3\" y=\"96.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"248.0\" y=\"144.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"424.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"87.3\" y=\"124.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><line x1=\"83.3\" y1=\"96.7\" x2=\"105.0\" y2=\"40.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"235.0\" y2=\"153.3\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "\\(DC\\) is one third of \\(AC\\).",
+                  "work": "\\(\\overrightarrow{DC}=\\dfrac13\\underset{\\sim}{c}\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\dfrac13\\underset{\\sim}{c}+\\dfrac23\\underset{\\sim}{b}-\\dfrac23\\underset{\\sim}{c}\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(\\dfrac23\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Go through C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "14eii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{DE}=\\overrightarrow{DC}+\\overrightarrow{CE}=\\dfrac13c+\\dfrac23(b-c)\\).",
+              "manual": true
+            },
+            {
+              "id": "riverview2025-ext2-q14eiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(AF:FB=4:1\\).",
+              "hint": "Write EF in two ways.",
+              "steps": [
+                {
+                  "explain": "\\(F\\) is on \\(DE\\) produced and on \\(AB\\) produced.",
+                  "work": "\\(\\overrightarrow{EF}=k\\,\\overrightarrow{DE},\\quad\\overrightarrow{BF}=l\\,\\underset{\\sim}{b}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"300.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"291.2\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 289.0,214.4 289.0,205.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"101.9\" y2=\"48.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"105.0,40.0 105.2,51.8 97.0,48.7\" fill=\"#dc2626\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"228.4\" y2=\"147.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.8,149.4 229.6,142.8\" fill=\"#059669\"/><line x1=\"83.3\" y1=\"96.7\" x2=\"226.8\" y2=\"150.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.2,153.6 226.2,145.4\" fill=\"#2563eb\"/><text x=\"27.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"229.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"102.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"70.3\" y=\"96.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"248.0\" y=\"144.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"424.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"87.3\" y=\"124.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Another route to \\(F\\).",
+                  "work": "\\(\\overrightarrow{EF}=\\overrightarrow{EB}+\\overrightarrow{BF}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"300.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"291.2\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"300.0,210.0 289.0,214.4 289.0,205.6\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"101.9\" y2=\"48.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"105.0,40.0 105.2,51.8 97.0,48.7\" fill=\"#dc2626\"/><line x1=\"105.0\" y1=\"40.0\" x2=\"228.4\" y2=\"147.6\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.8,149.4 229.6,142.8\" fill=\"#059669\"/><line x1=\"83.3\" y1=\"96.7\" x2=\"226.8\" y2=\"150.3\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"235.0,153.3 223.2,153.6 226.2,145.4\" fill=\"#2563eb\"/><text x=\"27.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"229.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"102.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"70.3\" y=\"96.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"248.0\" y=\"144.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"424.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"87.3\" y=\"124.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><line x1=\"300.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"153.3\" x2=\"410.0\" y2=\"210.0\" stroke=\"#7c3aed\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Here",
+                  "work": "\\(\\overrightarrow{EB}=\\dfrac13(\\underset{\\sim}{b}-\\underset{\\sim}{c})\\)"
+                },
+                {
+                  "explain": "Equate.",
+                  "work": "\\(\\dfrac13\\underset{\\sim}{b}-\\dfrac13\\underset{\\sim}{c}+l\\,\\underset{\\sim}{b}=\\dfrac{2k}{3}\\underset{\\sim}{b}-\\dfrac k3\\underset{\\sim}{c}\\)"
+                },
+                {
+                  "explain": "The two basic vectors are not parallel, so compare coefficients.",
+                  "work": "\\(-\\dfrac13=-\\dfrac k3\\Rightarrow k=1\\)"
+                },
+                {
+                  "explain": "Then",
+                  "work": "\\(\\dfrac13+l=\\dfrac23\\Rightarrow l=\\dfrac13\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(AF:FB=\\dfrac43:\\dfrac13=4:1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+                "school": "Saint Ignatius College Riverview",
+                "grade": "12",
+                "number": "14eiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{EF}=k\\overrightarrow{DE}\\) and \\(\\overrightarrow{BF}=l\\,b\\) with \\(\\overrightarrow{EB}+\\overrightarrow{BF}=\\overrightarrow{EF}\\) give \\(k=1\\), \\(l=\\dfrac13\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Riverview 2025 Trial Examination Mathematics Extension 2",
+            "school": "Saint Ignatius College Riverview",
+            "grade": "12",
+            "number": "14e",
             "origin": "teacher"
           }
         }
