@@ -3458,22 +3458,34 @@
           "hint": "Find the dot product of p and q in two ways.",
           "steps": [
             {
-              "explain": "P is on the unit circle at angle α above the x-axis, so its components are cosine and sine of α.",
+              "explain": "Write two unit vectors, then calculate their dot product in two ways.",
+              "work": "\\(|\\underset{\\sim}{p}|=|\\underset{\\sim}{q}|=1\\)"
+            },
+            {
+              "explain": "P is on the unit circle at angle \\(\\alpha\\) above the x-axis, so its components are cosine and sine of \\(\\alpha\\).",
               "work": "\\(\\underset{\\sim}{p}=\\cos\\alpha\\,\\underset{\\sim}{i}+\\sin\\alpha\\,\\underset{\\sim}{j}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"150\" r=\"112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"44.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,38.0 153.2,46.0 146.8,46.0\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"255.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"262.0,150.0 254.0,153.2 254.0,146.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"212.5\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.3,59.7 214.1,68.1 209.0,64.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"234.4\" y2=\"213.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"239.6,217.2 231.2,215.0 235.1,209.9\" fill=\"#1e293b\"/><polyline points=\"150.0,138.0 162.0,138.0 162.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"177.0,150.0 177.0,148.9 176.9,147.9 176.8,146.8 176.7,145.8 176.5,144.8 176.3,143.7 176.0,142.7 175.7,141.7 175.3,140.7 175.0,139.7 174.5,138.8 174.1,137.8 173.6,136.9 173.1,136.0 172.5,135.1 171.9,134.2 171.3,133.4 170.6,132.5 169.9,131.8 169.2,131.0 168.4,130.3 167.6,129.6 166.8,128.9 166.0,128.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"171.6,166.2 172.0,165.6 172.4,165.0 172.8,164.4 173.2,163.8 173.6,163.2 173.9,162.5 174.2,161.9 174.5,161.2 174.8,160.6 175.1,159.9 175.4,159.2 175.6,158.5 175.8,157.9 176.0,157.2 176.2,156.5 176.4,155.8 176.5,155.0 176.7,154.3 176.8,153.6 176.8,152.9 176.9,152.2 177.0,151.4 177.0,150.7 177.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"188.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text><text x=\"136.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"227.3\" y=\"52.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"252.6\" y=\"228.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"135.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">j</text><text x=\"135.0\" y=\"91.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"232.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">i</text><text x=\"232.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"214.3\" y=\"91.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p</text><text x=\"214.3\" y=\"102.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"207.6\" y=\"219.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">q</text><text x=\"207.6\" y=\"230.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><line x1=\"216.3\" y1=\"59.7\" x2=\"216.3\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"239.6\" y1=\"217.2\" x2=\"239.6\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"240.3\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">sin α</text><text x=\"261.6\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">sin β</text></svg>"
               }
             },
             {
-              "explain": "Q is at angle β below the axis, which is the angle −β, so the vertical component is negative.",
+              "explain": "Q is at angle \\(\\beta\\) below the axis, which is the angle \\(-\\beta\\), so the vertical component is negative.",
               "work": "\\(\\underset{\\sim}{q}=\\cos\\beta\\,\\underset{\\sim}{i}-\\sin\\beta\\,\\underset{\\sim}{j}\\)"
             },
             {
-              "explain": "Both vectors have length 1 and the angle between them is α + β.",
+              "explain": "One vector is above the x-axis and the other below, so the angles add.",
+              "work": "\\(\\theta=\\alpha+\\beta\\)"
+            },
+            {
+              "explain": "Both vectors have length 1 and the angle between them is \\(\\alpha +\\) \\(\\beta\\).",
               "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=1\\times1\\times\\cos(\\alpha+\\beta)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 300\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"150\" r=\"112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"150.0\" y2=\"44.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,38.0 153.2,46.0 146.8,46.0\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"255.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"262.0,150.0 254.0,153.2 254.0,146.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"212.5\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"216.3,59.7 214.1,68.1 209.0,64.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"234.4\" y2=\"213.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"239.6,217.2 231.2,215.0 235.1,209.9\" fill=\"#1e293b\"/><polyline points=\"150.0,138.0 162.0,138.0 162.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"177.0,150.0 177.0,148.9 176.9,147.9 176.8,146.8 176.7,145.8 176.5,144.8 176.3,143.7 176.0,142.7 175.7,141.7 175.3,140.7 175.0,139.7 174.5,138.8 174.1,137.8 173.6,136.9 173.1,136.0 172.5,135.1 171.9,134.2 171.3,133.4 170.6,132.5 169.9,131.8 169.2,131.0 168.4,130.3 167.6,129.6 166.8,128.9 166.0,128.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"171.6,166.2 172.0,165.6 172.4,165.0 172.8,164.4 173.2,163.8 173.6,163.2 173.9,162.5 174.2,161.9 174.5,161.2 174.8,160.6 175.1,159.9 175.4,159.2 175.6,158.5 175.8,157.9 176.0,157.2 176.2,156.5 176.4,155.8 176.5,155.0 176.7,154.3 176.8,153.6 176.8,152.9 176.9,152.2 177.0,151.4 177.0,150.7 177.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"188.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text><text x=\"136.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"227.3\" y=\"52.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"252.6\" y=\"228.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"135.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">j</text><text x=\"135.0\" y=\"91.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"232.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">i</text><text x=\"232.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"214.3\" y=\"91.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">p</text><text x=\"214.3\" y=\"102.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"207.6\" y=\"219.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">q</text><text x=\"207.6\" y=\"230.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><polyline points=\"186.8,177.6 188.5,175.1 190.1,172.5 191.5,169.9 192.7,167.1 193.7,164.2 194.6,161.3 195.2,158.4 195.7,155.4 195.9,152.3 196.0,149.3 195.9,146.3 195.5,143.3 195.0,140.3 194.2,137.4 193.3,134.5 192.2,131.7 190.9,128.9 189.4,126.3 187.8,123.7 185.9,121.3 184.0,119.0 181.9,116.8 179.6,114.8 177.2,112.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"228.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α + β</text></svg>"
               }
+            },
+            {
+              "explain": "Multiply matching components and add.",
+              "work": "\\(x_1x_2+y_1y_2\\)"
             },
             {
               "explain": "Now compute the same dot product from the components.",
@@ -7746,8 +7758,12 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Using t-results, prove that \\(\\cot\\left(\\dfrac{\\theta}{2}\\right)=\\dfrac{\\sin\\theta}{1-\\cos\\theta}\\).",
-              "hint": "Let t = tan(θ/2).",
+              "hint": "Let \\(t = \\tan (\\theta /2)\\).",
               "steps": [
+                {
+                  "explain": "'Using t-results' means substitute \\(t=\\tan\\dfrac{\\theta}{2}\\).",
+                  "work": "\\(\\cot\\dfrac{\\theta}{2}=\\dfrac1t\\)"
+                },
                 {
                   "explain": "Let t be the tangent of half the angle and write sine and cosine in terms of t.",
                   "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2}\\)\n\\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\)"
@@ -7757,8 +7773,16 @@
                   "work": "\\(\\dfrac{\\frac{2t}{1+t^2}}{1-\\frac{1-t^2}{1+t^2}}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by 1 + t².",
+                  "explain": "The \\(1\\) becomes \\(1+t^2\\) after multiplying.",
+                  "work": "\\(1\\times(1+t^2)=1+t^2\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by \\(1 + t^2\\).",
                   "work": "\\(\\dfrac{2t}{(1+t^2)-(1-t^2)}\\)"
+                },
+                {
+                  "explain": "Expand the bracket carefully.",
+                  "work": "\\(1+t^2-1+t^2=2t^2\\)"
                 },
                 {
                   "explain": "Simplify the denominator.",
@@ -7792,15 +7816,23 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "Hence find the exact value of \\(\\cot\\left(\\dfrac{\\theta}{2}\\right)\\) given that \\(\\sin\\theta=\\dfrac56\\) and \\(\\dfrac{\\pi}{2}<\\theta<\\pi\\). You don't need to rationalise the denominator of your answer.",
-              "hint": "Find cos θ first. Watch its sign.",
+              "hint": "Find \\(\\cos \\theta\\) first. Watch its sign.",
               "steps": [
+                {
+                  "explain": "'Hence' means use \\(\\cot\\dfrac{\\theta}{2}=\\dfrac{\\sin\\theta}{1-\\cos\\theta}\\), so we need \\(\\cos\\theta\\).",
+                  "work": "\\(\\sin\\theta=\\dfrac56\\)"
+                },
                 {
                   "explain": "Use the Pythagorean identity to find the cosine.",
                   "work": "\\(\\cos^2\\theta=1-\\dfrac{25}{36}=\\dfrac{11}{36}\\)"
                 },
                 {
-                  "explain": "θ is in the second quadrant, so the cosine is negative.",
+                  "explain": "\\(\\theta\\) is in the second quadrant, so the cosine is negative.",
                   "work": "\\(\\cos\\theta=-\\dfrac{\\sqrt{11}}{6}\\)"
+                },
+                {
+                  "explain": "Subtracting a negative cosine gives a plus.",
+                  "work": "\\(1-\\cos\\theta=1+\\dfrac{\\sqrt{11}}{6}\\)"
                 },
                 {
                   "explain": "Substitute into the identity just proved.",
@@ -18058,8 +18090,12 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "When \\(\\sqrt3\\sin x-\\cos x\\) is rewritten in the form \\(R\\sin(x-\\alpha)\\), then:",
-          "hint": "Expand R sin(x − α) and compare.",
+          "hint": "Expand \\(R \\sin (x - \\alpha )\\) and compare.",
           "steps": [
+            {
+              "explain": "Use the compound angle formula to compare.",
+              "work": "\\(\\sin(x-\\alpha)=\\sin x\\cos\\alpha-\\cos x\\sin\\alpha\\)"
+            },
             {
               "explain": "Expand the target form.",
               "work": "\\(R\\sin(x-\\alpha)=R\\cos\\alpha\\sin x-R\\sin\\alpha\\cos x\\)"
@@ -18073,16 +18109,20 @@
               "work": "\\(R^2=3+1=4\\Rightarrow R=2\\)"
             },
             {
+              "explain": "Divide the second equation by the first.",
+              "work": "\\(\\dfrac{R\\sin\\alpha}{R\\cos\\alpha}=\\tan\\alpha\\)"
+            },
+            {
               "explain": "Divide.",
               "work": "\\(\\tan\\alpha=\\dfrac{1}{\\sqrt3}\\)"
             },
             {
-              "explain": "Both ratios are positive so α is acute.",
+              "explain": "Both ratios are positive so \\(\\alpha\\) is acute.",
               "work": "\\(\\alpha=\\dfrac{\\pi}{6}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B puts α in the second quadrant. C and D do not square the terms correctly."
+              "work": "B puts \\(\\alpha\\) in the second quadrant. C and D do not square the terms correctly."
             }
           ],
           "keyPoints": [

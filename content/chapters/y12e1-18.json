@@ -1833,6 +1833,10 @@
           "hint": "Which probability belongs to a tail?",
           "steps": [
             {
+              "explain": "This is a binomial situation: independent flips with two outcomes.",
+              "work": "\\(P(H)=0.7\\)"
+            },
+            {
               "explain": "A tail is the complement of a head.",
               "work": "\\(P(T)=1-0.7=0.3\\)"
             },
@@ -1847,6 +1851,10 @@
             {
               "explain": "Multiply by the probability of three tails and five heads.",
               "work": "\\({}^8C_3\\times0.3^3\\times0.7^5\\)"
+            },
+            {
+              "explain": "Each option differs in which power goes with which probability.",
+              "work": "\\(0.3^3\\ \\text{tails},\\ 0.7^5\\ \\text{heads}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3982,7 +3990,11 @@
               "hint": "Count the black numbers out of all numbers.",
               "steps": [
                 {
-                  "explain": "The wheel has 18 + 18 + 1 = 37 numbers, of which 18 are black.",
+                  "explain": "Identify the number of trials and the chance of success.",
+                  "work": "\\(n=5,\\quad18+18+1=37\\)"
+                },
+                {
+                  "explain": "The wheel has \\(18 + 18 + 1 = 37\\) numbers, of which 18 are black.",
                   "work": "\\(p=\\dfrac{18}{37}\\)"
                 },
                 {
@@ -3994,7 +4006,11 @@
                   "work": "\\(\\mu=5\\times\\dfrac{18}{37}=\\dfrac{90}{37}\\)"
                 },
                 {
-                  "explain": "Variance is np(1 − p).",
+                  "explain": "The chance of losing is one minus the chance of winning.",
+                  "work": "\\(1-p=\\dfrac{19}{37}\\)"
+                },
+                {
+                  "explain": "Variance is \\(np(1\\) \\(- p)\\).",
                   "work": "\\(\\sigma^2=5\\times\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{1710}{1369}\\)"
                 },
                 {
@@ -4033,6 +4049,10 @@
               "hint": "Winning more than losing means at least three wins.",
               "steps": [
                 {
+                  "explain": "Wins and losses add to 5, so wins must be at least 3.",
+                  "work": "\\(Y>5-Y\\Rightarrow Y>2.5\\)"
+                },
+                {
                   "explain": "With five bets, more wins than losses means 3, 4 or 5 wins.",
                   "work": "\\(P(Y\\ge3)=P(3)+P(4)+P(5)\\)"
                 },
@@ -4041,12 +4061,20 @@
                   "work": "\\(\\dbinom53p^3q^2+\\dbinom54p^4q+p^5\\)"
                 },
                 {
-                  "explain": "Use p = 18/37 and q = 19/37 for the first term.",
+                  "explain": "Here \\(q\\) is the chance of losing.",
+                  "work": "\\(q=\\dfrac{19}{37}\\)"
+                },
+                {
+                  "explain": "Use \\(p =\\) \\(\\dfrac{18}{37}\\) and \\(q =\\) \\(\\dfrac{19}{37}\\) for the first term.",
                   "work": "\\(P(3)\\approx0.3036\\)"
                 },
                 {
                   "explain": "Second and third terms.",
                   "work": "\\(P(4)\\approx0.1438\\)\n\\(P(5)\\approx0.0273\\)"
+                },
+                {
+                  "explain": "Keep four decimal places until the end.",
+                  "work": "\\(0.3036+0.1438+0.0273=0.4747\\)"
                 },
                 {
                   "explain": "Add.",
@@ -6368,6 +6396,10 @@
               "hint": "Use the sample proportion formulas.",
               "steps": [
                 {
+                  "explain": "A sample proportion comes from a binomial count.",
+                  "work": "\\(p=0.64,\\quad n=100\\)"
+                },
+                {
                   "explain": "Let X be the number in the sample who travel by bus. Each student travels by bus with probability 0.64.",
                   "work": "\\(X\\sim\\text{Bin}(100,0.64)\\)"
                 },
@@ -6380,18 +6412,26 @@
                   "work": "\\(E(\\hat p)=\\dfrac{100\\times0.64}{100}=0.64\\)"
                 },
                 {
-                  "explain": "Its variance is p(1 − p) divided by n.",
+                  "explain": "Dividing \\(X\\) by 100 divides the variance by \\(100^2\\).",
+                  "work": "\\(\\text{Var}(X)=np(1-p)\\)"
+                },
+                {
+                  "explain": "Its variance is \\(p(1 - p)\\) divided by n.",
                   "work": "\\(\\text{Var}(\\hat p)=\\dfrac{0.64\\times0.36}{100}=0.002304\\)"
                 },
                 {
                   "explain": "Take the square root.",
                   "work": "\\(\\sigma=\\sqrt{0.002304}=0.048\\)"
+                },
+                {
+                  "explain": "Both values match the statement.",
+                  "work": "\\(\\mu=0.64,\\ \\sigma=0.048\\)"
                 }
               ],
               "keyPoints": [
                 {
                   "text": "sample proportions",
-                  "note": "Mean p, variance pq/n."
+                  "note": "Mean p, variance \\(pq/n\\)."
                 }
               ],
               "timeLimit": 60,
@@ -6417,6 +6457,10 @@
               "hint": "Convert both ends to z-scores.",
               "steps": [
                 {
+                  "explain": "Divide each count by the sample size 100.",
+                  "work": "\\(58\\to0.58,\\quad64\\to0.64\\)"
+                },
+                {
                   "explain": "Turn the counts into sample proportions.",
                   "work": "\\(0.58\\le\\hat p\\le0.64\\)"
                 },
@@ -6429,7 +6473,11 @@
                   "work": "\\(z=\\dfrac{0.58-0.64}{0.048}=-1.25\\)"
                 },
                 {
-                  "explain": "By symmetry the interval from −1.25 to 0 has the same area as from 0 to 1.25.",
+                  "explain": "The normal curve is symmetric about 0.",
+                  "work": "\\(P(-1.25\\le Z\\le0)=P(0\\le Z\\le1.25)\\)"
+                },
+                {
+                  "explain": "By symmetry the interval from \\(-1.25\\) to 0 has the same area as from 0 to 1.25.",
                   "work": "\\(P(0\\le Z\\le1.25)=P(Z<1.25)-0.5\\)"
                 },
                 {

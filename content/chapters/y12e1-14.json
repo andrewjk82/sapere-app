@@ -18054,8 +18054,16 @@
               "hint": "Differentiate T.",
               "steps": [
                 {
+                  "explain": "Substitute the proposed \\(T\\) into both sides and check they agree.",
+                  "work": "\\(T=3+Ae^{-kt}\\)"
+                },
+                {
                   "explain": "Differentiate the proposed solution. The constant 3 disappears.",
                   "work": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}\\)"
+                },
+                {
+                  "explain": "The derivative of \\(e^{-kt}\\) is \\(-ke^{-kt}\\).",
+                  "work": "\\(\\dfrac{d}{dt}e^{-kt}=-ke^{-kt}\\)"
                 },
                 {
                   "explain": "Rearrange the solution to express the exponential part.",
@@ -18096,12 +18104,20 @@
               "hint": "Find A from the start and k from the 10 minute reading.",
               "steps": [
                 {
-                  "explain": "At t = 0 the temperature is 25.",
+                  "explain": "Find \\(A\\) from the start, then \\(k\\) from the reading at 10 minutes.",
+                  "work": "\\(T=3+Ae^{-kt}\\)"
+                },
+                {
+                  "explain": "At \\(t = 0\\) the temperature is 25.",
                   "work": "\\(25=3+A\\Rightarrow A=22\\)"
                 },
                 {
-                  "explain": "Use T = 11 at t = 10.",
+                  "explain": "Use \\(T = 11\\) at \\(t = 10\\).",
                   "work": "\\(11=3+22e^{-10k}\\)"
+                },
+                {
+                  "explain": "Subtract 3, then divide by 22.",
+                  "work": "\\(8=22e^{-10k}\\)"
                 },
                 {
                   "explain": "Isolate the exponential.",
@@ -18112,7 +18128,11 @@
                   "work": "\\(k=-\\dfrac1{10}\\ln\\dfrac4{11}\\)"
                 },
                 {
-                  "explain": "At t = 15 the exponential is the 10 minute value to the power 1.5.",
+                  "explain": "Since \\(15=1.5\\times10\\), raise the 10 minute factor to the power 1.5.",
+                  "work": "\\(e^{-15k}=(e^{-10k})^{\\frac32}\\)"
+                },
+                {
+                  "explain": "At \\(t = 15\\) the exponential is the 10 minute value to the power 1.5.",
                   "work": "\\(T=3+22\\left(\\dfrac4{11}\\right)^{\\frac32}\\)"
                 },
                 {

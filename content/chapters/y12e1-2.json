@@ -5359,19 +5359,27 @@
           "hint": "Use the assumption to replace the power of 3.",
           "steps": [
             {
-              "explain": "Step 1: test n = 1.",
+              "explain": "Induction needs a first case, an assumption and the next case.",
+              "work": "\\(P(n):\\ 3^{2n+1}+2^{n+2}=7M\\)"
+            },
+            {
+              "explain": "Step 1: test \\(n = 1\\).",
               "work": "\\(3^3+2^3=35=7\\times5\\)"
             },
             {
-              "explain": "Step 2: assume it is true for n = k, with p an integer.",
+              "explain": "Step 2: assume it is true for \\(n = k\\), with p an integer.",
               "work": "\\(3^{2k+1}+2^{k+2}=7p\\)\n\\(3^{2k+1}=7p-2^{k+2}\\)"
             },
             {
-              "explain": "Step 3: write the expression for n = k + 1.",
+              "explain": "Step 3: write the expression for \\(n = k + 1\\).",
               "work": "\\(3^{2k+3}+2^{k+3}\\)"
             },
             {
-              "explain": "Split off 3² so the assumption can be used.",
+              "explain": "Replace \\(n\\) by \\(k+1\\) in both indices.",
+              "work": "\\(2(k+1)+1=2k+3,\\quad(k+1)+2=k+3\\)"
+            },
+            {
+              "explain": "Split off \\(3^2\\) so the assumption can be used.",
               "work": "\\(9\\times3^{2k+1}+2^{k+3}\\)"
             },
             {
@@ -5379,15 +5387,23 @@
               "work": "\\(9(7p-2^{k+2})+2\\times2^{k+2}\\)"
             },
             {
+              "explain": "Expand the bracket.",
+              "work": "\\(9\\times7p=63p\\)"
+            },
+            {
               "explain": "Collect the powers of 2.",
               "work": "\\(63p-7\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Combine the terms in \\(2^{k+2}\\).",
+              "work": "\\(-9+2=-7\\)"
             },
             {
               "explain": "Take out 7. The bracket is an integer.",
               "work": "\\(7\\left(9p-2^{k+2}\\right)\\)"
             },
             {
-              "explain": "So it holds for k + 1 whenever it holds for k, and by induction for all n ≥ 1.",
+              "explain": "So it holds for \\(k + 1\\) whenever it holds for k, and by induction for all \\(n \\ge 1\\).",
               "work": "The statement is proved."
             }
           ],

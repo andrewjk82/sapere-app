@@ -5159,10 +5159,14 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "What is the domain of \\(y=\\cos^{-1}\\left(\\dfrac{3x}{2}\\right)\\)?",
-          "hint": "The input of inverse cosine lies from −1 to 1.",
+          "hint": "The input of inverse cosine lies from \\(-1\\) to 1.",
           "steps": [
             {
-              "explain": "Inverse cosine only accepts inputs between −1 and 1, including both ends.",
+              "explain": "The domain of \\(\\cos^{-1}u\\) is \\(-1\\le u\\le1\\).",
+              "work": "\\(u=\\dfrac{3x}{2}\\)"
+            },
+            {
+              "explain": "Inverse cosine only accepts inputs between \\(-1\\) and 1, including both ends.",
               "work": "\\(-1\\le\\dfrac{3x}{2}\\le1\\)"
             },
             {
@@ -5185,7 +5189,7 @@
           "keyPoints": [
             {
               "text": "domain",
-              "note": "Solve −1 ≤ inside ≤ 1."
+              "note": "Solve \\(-1 \\le\\) inside \\(\\le 1\\)."
             }
           ],
           "timeLimit": 60,
@@ -5213,7 +5217,11 @@
           "hint": "Simplify the inside to an expression in x first.",
           "steps": [
             {
-              "explain": "Let α = tan⁻¹x, so tan α = x, and use the double angle formula for tangent.",
+              "explain": "Work from the inside out, naming each inverse function.",
+              "work": "\\(\\sin(2\\beta)=0\\)"
+            },
+            {
+              "explain": "Let \\(\\alpha =\\) tan⁻¹x, so \\(\\tan \\alpha = x\\), and use the double angle formula for tangent.",
               "work": "\\(\\cot2\\alpha=\\dfrac{1-\\tan^2\\alpha}{2\\tan\\alpha}=\\dfrac{1-x^2}{2x}\\)"
             },
             {
@@ -5221,23 +5229,39 @@
               "work": "\\(\\beta=\\cos^{-1}c,\\quad\\sin2\\beta=0\\)"
             },
             {
-              "explain": "Inverse cosine gives β from 0 to π, so 2β runs from 0 to 2π. The sine is zero at 0, π and 2π.",
+              "explain": "A sine is zero at whole multiples of \\(\\pi\\).",
+              "work": "\\(2\\beta=0,\\ \\pi,\\ 2\\pi\\)"
+            },
+            {
+              "explain": "Inverse cosine gives \\(\\beta\\) from 0 to \\(\\pi\\), so \\(2\\beta\\) runs from 0 to \\(2\\pi\\). The sine is zero at 0, \\(\\pi\\) and \\(2\\pi\\).",
               "work": "\\(\\beta=0,\\ \\dfrac{\\pi}{2},\\ \\pi\\)"
             },
             {
-              "explain": "So the value of c is 1, 0 or −1.",
+              "explain": "Take the cosine of each \\(\\beta\\).",
+              "work": "\\(\\cos0=1,\\ \\cos\\dfrac{\\pi}{2}=0,\\ \\cos\\pi=-1\\)"
+            },
+            {
+              "explain": "So the value of c is 1, 0 or \\(-1\\).",
               "work": "\\(c=1,\\ 0,\\ -1\\)"
             },
             {
-              "explain": "Case c = 0.",
+              "explain": "Case \\(c = 0\\).",
               "work": "\\(1-x^2=0\\Rightarrow x=\\pm1\\)"
             },
             {
-              "explain": "Case c = 1.",
+              "explain": "Set \\(\\dfrac{1-x^2}{2x}=1\\) and rearrange.",
+              "work": "\\(1-x^2=2x\\)"
+            },
+            {
+              "explain": "Case \\(c = 1\\).",
               "work": "\\(x^2+2x-1=0\\Rightarrow x=-1\\pm\\sqrt2\\)"
             },
             {
-              "explain": "Case c = −1.",
+              "explain": "Set \\(\\dfrac{1-x^2}{2x}=-1\\) and rearrange.",
+              "work": "\\(1-x^2=-2x\\)"
+            },
+            {
+              "explain": "Case \\(c = -1\\).",
               "work": "\\(x^2-2x-1=0\\Rightarrow x=1\\pm\\sqrt2\\)"
             },
             {
@@ -5246,13 +5270,13 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "The other sets do not make c equal to −1, 0 or 1."
+              "work": "The other sets do not make c equal to \\(-1\\), 0 or 1."
             }
           ],
           "keyPoints": [
             {
               "text": "six solutions",
-              "note": "c must be −1, 0 or 1."
+              "note": "c must be \\(-1\\), 0 or 1."
             }
           ],
           "timeLimit": 60,

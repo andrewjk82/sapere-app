@@ -12786,8 +12786,16 @@
           "hint": "Subtract the committees containing both.",
           "steps": [
             {
+              "explain": "Count all committees, then remove the ones that are not allowed.",
+              "work": "\\(\\text{allowed}=\\text{all}-\\text{both}\\)"
+            },
+            {
               "explain": "Count all committees of five from ten.",
               "work": "\\(\\dbinom{10}{5}=252\\)"
+            },
+            {
+              "explain": "A committee has no order, so use combinations.",
+              "work": "\\(\\dbinom{10}{5}=\\dfrac{10!}{5!\\,5!}\\)"
             },
             {
               "explain": "Count the committees with both Peter and May: they take two places, so choose 3 more from the other 8.",
@@ -14897,6 +14905,10 @@
           "hint": "Find the probability of no hearts first.",
           "steps": [
             {
+              "explain": "Without replacement means the second draw has one card fewer.",
+              "work": "\\(52=13\\ \\text{hearts}+39\\ \\text{others}\\)"
+            },
+            {
               "explain": "'At least one' is easiest as one minus the chance of none.",
               "work": "\\(P(\\ge1)=1-P(0)\\)"
             },
@@ -14911,6 +14923,10 @@
             {
               "explain": "Multiply for no hearts.",
               "work": "\\(\\dfrac34\\times\\dfrac{38}{51}=\\dfrac{19}{34}\\)"
+            },
+            {
+              "explain": "Simplify the product.",
+              "work": "\\(\\dfrac{3\\times38}{4\\times51}=\\dfrac{19}{34}\\)"
             },
             {
               "explain": "Subtract from 1.",

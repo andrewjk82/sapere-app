@@ -1987,6 +1987,10 @@
           "hint": "Parallel lines have the same gradient.",
           "steps": [
             {
+              "explain": "Parallel lines share a gradient, so first find the gradient of the given line.",
+              "work": "\\(2x+y-3=0\\)"
+            },
+            {
               "explain": "Make y the subject to read the gradient.",
               "work": "\\(y=-2x+3\\)\n\\(m=-2\\)"
             },
@@ -2009,6 +2013,10 @@
             {
               "explain": "Check the point.",
               "work": "\\(2(2)+1-5=0\\)"
+            },
+            {
+              "explain": "General form means everything on one side equal to zero.",
+              "work": "\\(ax+by+c=0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3570,6 +3578,10 @@
           "hint": "This is a difference of two cubes.",
           "steps": [
             {
+              "explain": "\\(27\\) is a cube number.",
+              "work": "\\(27=3^3\\)"
+            },
+            {
               "explain": "Recognise both terms as cubes.",
               "work": "\\(x^3-27=x^3-3^3\\)"
             },
@@ -3578,7 +3590,7 @@
               "work": "\\(a^3-b^3=(a-b)(a^2+ab+b^2)\\)"
             },
             {
-              "explain": "Substitute a = x and b = 3.",
+              "explain": "Substitute \\(a = x\\) and \\(b = 3\\).",
               "work": "\\((x-3)(x^2+3x+9)\\)"
             },
             {
@@ -3586,8 +3598,12 @@
               "work": "\\(x^3+3x^2+9x-3x^2-9x-27=x^3-27\\)"
             },
             {
+              "explain": "Watch the signs: the quadratic factor has all plus signs here.",
+              "work": "\\(x^2+3x+9\\)"
+            },
+            {
               "explain": "Why are the other options wrong?",
-              "work": "A, B and D leave x or x² terms behind when expanded."
+              "work": "A, B and D leave x or \\(x^2\\) terms behind when expanded."
             }
           ],
           "keyPoints": [
