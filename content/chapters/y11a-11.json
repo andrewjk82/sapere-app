@@ -7653,7 +7653,7 @@
           "hint": "Solve \\(\\cos3x=-\\dfrac12\\) and extend the range to \\(0\\le3x\\le6\\pi\\).",
           "steps": [
             {
-              "explain": "The graphs meet where their y-values are equal.",
+              "explain": "Rearrange so the cosine is by itself: add 1 to both sides.",
               "work": "\\(2\\cos3x=-1\\)"
             },
             {
@@ -7661,19 +7661,19 @@
               "work": "\\(\\cos3x=-\\dfrac12\\)"
             },
             {
-              "explain": "Because the angle is \\(3x\\), the range for \\(3x\\) is three times as long.",
+              "explain": "The angle inside is \\(3x\\), so multiply the whole domain by 3 before solving.",
               "work": "\\(0\\le3x\\le6\\pi\\)"
             },
             {
-              "explain": "Cosine is negative in the second and third quadrants, with reference angle \\(\\dfrac{\\pi }{3}\\).",
+              "explain": "Cosine is negative in the second and third quadrants. These are the solutions in the first revolution.",
               "work": "\\(3x=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
             },
             {
-              "explain": "Add a full turn twice to cover the three revolutions.",
+              "explain": "The domain covers three revolutions, so add \\(2\\pi\\) and then \\(4\\pi\\).",
               "work": "\\(3x=\\dfrac{8\\pi}{3},\\ \\dfrac{10\\pi}{3},\\ \\dfrac{14\\pi}{3},\\ \\dfrac{16\\pi}{3}\\)"
             },
             {
-              "explain": "Divide every value by 3.",
+              "explain": "Divide every angle by 3 to return to \\(x\\). All values lie inside the original domain.",
               "work": "\\(x=\\dfrac{2\\pi}{9},\\ \\dfrac{4\\pi}{9},\\ \\dfrac{8\\pi}{9},\\ \\dfrac{10\\pi}{9},\\ \\dfrac{14\\pi}{9},\\ \\dfrac{16\\pi}{9}\\)"
             },
             {

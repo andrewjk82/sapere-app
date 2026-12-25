@@ -19935,23 +19935,23 @@
           "hint": "Make the numerator the derivative of the denominator.",
           "steps": [
             {
-              "explain": "Use the rule for a fraction whose top is the derivative of its bottom.",
+              "explain": "The top of the fraction is close to the derivative of the bottom, so use the logarithm rule for integrals.",
               "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C\\)"
             },
             {
-              "explain": "Differentiate the denominator to see what is needed on top.",
+              "explain": "Name the bottom as \\(f(x)\\) and differentiate it, so we know what the top should be.",
               "work": "\\(f(x)=x^2-3,\\quad f'(x)=2x\\)"
             },
             {
-              "explain": "We have \\(5x\\) on top. Write it as a number times \\(2x\\).",
+              "explain": "The top we have is \\(5x\\), but we want \\(2x\\). Write \\(5x\\) as a number times \\(2x\\).",
               "work": "\\(5x=\\dfrac52\\times2x\\)"
             },
             {
-              "explain": "Take the constant outside the integral.",
+              "explain": "Take the constant outside the integral. Now the top is exactly the derivative of the bottom.",
               "work": "\\(\\int\\dfrac{5x}{x^2-3}\\,dx=\\dfrac52\\int\\dfrac{2x}{x^2-3}\\,dx\\)"
             },
             {
-              "explain": "Apply the rule.",
+              "explain": "Apply the rule. The absolute value is needed because \\(x^2-3\\) can be negative.",
               "work": "\\(=\\dfrac52\\ln|x^2-3|+C\\)"
             },
             {

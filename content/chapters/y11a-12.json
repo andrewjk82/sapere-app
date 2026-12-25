@@ -5441,23 +5441,23 @@
           "hint": "List the pairs that reach 21 out of all 9 equally likely pairs.",
           "steps": [
             {
-              "explain": "One number comes from each set, so multiply the numbers of choices to count all outcomes.",
+              "explain": "Each spinner is spun once and every number is equally likely, so count all ordered pairs using the multiplication principle.",
               "work": "\\(3\\times3=9\\ \\text{equally likely pairs}\\)"
             },
             {
-              "explain": "Start with 5 from A. The largest possible sum is with 13, which is still too small.",
+              "explain": "We need sums of 21 or more. Start with the smallest number on the first spinner and add the largest on the second. It is still too small, so no pair starting with 5 works.",
               "work": "\\(5+13=18<21\\)"
             },
             {
-              "explain": "Try 7 from A. Again even the largest partner is not enough.",
+              "explain": "Do the same with 7. Even the largest partner is not enough.",
               "work": "\\(7+13=20<21\\)"
             },
             {
-              "explain": "Try 9 from A and check each partner.",
+              "explain": "Now try 9. List each partner and see which totals reach 21.",
               "work": "\\(9+11=20,\\quad 9+12=21,\\quad 9+13=22\\)"
             },
             {
-              "explain": "Only two of those three pairs are at least 21. Divide the successful pairs by all pairs.",
+              "explain": "Two of the nine pairs reach the target. Probability is favourable outcomes over total outcomes.",
               "work": "\\(P(\\text{sum}\\ge21)=\\dfrac{2}{9}\\)"
             },
             {
@@ -19602,19 +19602,19 @@
               "hint": "Independence means knowing \\(A\\) does not change the chance of \\(B\\).",
               "steps": [
                 {
-                  "explain": "Events are independent when knowing that A happened does not change the probability of B.",
+                  "explain": "Two events are independent when knowing that one happened does not change the probability of the other.",
                   "work": "\\(P(B|A)=P(B)\\)"
                 },
                 {
-                  "explain": "Write down the two values.",
+                  "explain": "Read the two probabilities given in the question.",
                   "work": "\\(P(B|A)=0.6,\\quad P(B)=0.55\\)"
                 },
                 {
-                  "explain": "Compare them.",
+                  "explain": "They are different, so the events are not independent.",
                   "work": "\\(0.6\\ne0.55\\)"
                 },
                 {
-                  "explain": "The condition fails, so the events are not independent.",
+                  "explain": "Say what this means in words.",
                   "work": "A makes B slightly more likely."
                 },
                 {
@@ -19653,19 +19653,19 @@
               "hint": "Find \\(P(A\\cap B)\\) from the conditional probability first.",
               "steps": [
                 {
-                  "explain": "Rearrange the conditional probability formula to find the probability of both.",
+                  "explain": "The addition rule needs the probability of both events, so find that first with the multiplication rule.",
                   "work": "\\(P(A\\cap B)=P(B|A)\\times P(A)\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the given values.",
                   "work": "\\(P(A\\cap B)=0.6\\times0.4=0.24\\)"
                 },
                 {
-                  "explain": "Use the addition rule, which removes the overlap counted twice.",
+                  "explain": "The addition rule adds the two probabilities and removes the overlap, which was counted twice.",
                   "work": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)"
                 },
                 {
-                  "explain": "Substitute the values.",
+                  "explain": "Substitute the three numbers.",
                   "work": "\\(=0.4+0.55-0.24\\)"
                 },
                 {

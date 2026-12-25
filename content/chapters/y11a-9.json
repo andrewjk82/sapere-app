@@ -8971,19 +8971,19 @@
                   "work": "\\(\\left(\\dfrac uv\\right)'=\\dfrac{vu'-uv'}{v^2}\\)"
                 },
                 {
-                  "explain": "Name the top and bottom and differentiate each.",
+                  "explain": "Name the top \\(u\\) and the bottom \\(v\\), and differentiate each.",
                   "work": "\\(u=x,\\ u'=1\\)\n\\(v=x^2+1,\\ v'=2x\\)"
                 },
                 {
-                  "explain": "Substitute into the rule.",
+                  "explain": "Substitute into the rule. Keep the order: bottom times derivative of top comes first.",
                   "work": "\\(f'(x)=\\dfrac{(x^2+1)\\times1-x\\times2x}{(x^2+1)^2}\\)"
                 },
                 {
-                  "explain": "Expand the numerator.",
+                  "explain": "Expand the top carefully; the second term is subtracted.",
                   "work": "\\(=\\dfrac{x^2+1-2x^2}{(x^2+1)^2}\\)"
                 },
                 {
-                  "explain": "Collect like terms.",
+                  "explain": "Collect like terms to get the final form.",
                   "work": "\\(f'(x)=\\dfrac{1-x^2}{(x^2+1)^2}\\)"
                 },
                 {
@@ -9022,27 +9022,27 @@
               "hint": "Find the point and the gradient at \\(x=2\\).",
               "steps": [
                 {
-                  "explain": "A tangent needs a point. Substitute \\(x = 2\\) into the function.",
+                  "explain": "A tangent line needs a point and a gradient. First find the y-value of the point.",
                   "work": "\\(f(2)=\\dfrac{2}{2^2+1}=\\dfrac25\\)"
                 },
                 {
-                  "explain": "It also needs a gradient. Substitute \\(x = 2\\) into the derivative.",
+                  "explain": "The gradient of the tangent is the derivative evaluated at \\(x=2\\).",
                   "work": "\\(f'(2)=\\dfrac{1-4}{(4+1)^2}=-\\dfrac{3}{25}\\)"
                 },
                 {
-                  "explain": "Use the point-gradient form.",
+                  "explain": "Put the point and gradient into the point-gradient form of a line.",
                   "work": "\\(y-y_1=m(x-x_1)\\)\n\\(y-\\dfrac25=-\\dfrac{3}{25}(x-2)\\)"
                 },
                 {
-                  "explain": "Multiply every term by 25 to remove the fractions.",
+                  "explain": "Multiply every term by 25 to clear the fractions.",
                   "work": "\\(25y-10=-3x+6\\)"
                 },
                 {
-                  "explain": "Move everything to one side.",
+                  "explain": "Move all terms to one side to get general form.",
                   "work": "\\(3x+25y-16=0\\)"
                 },
                 {
-                  "explain": "Check that the point satisfies the line.",
+                  "explain": "Check that the point of contact satisfies the equation.",
                   "work": "\\(3\\times2+25\\times\\dfrac25-16=0\\)"
                 },
                 {
@@ -11280,23 +11280,23 @@
           "hint": "Write the root as a power of one half and use the chain rule.",
           "steps": [
             {
-              "explain": "Rewrite the square root as a power, so the power rule can be used.",
+              "explain": "Rewrite the square root as a power of one half, so the power rule can be used.",
               "work": "\\(y=(3+x^2)^{\\frac12}\\)"
             },
             {
-              "explain": "This is a function inside a function, so name the inside.",
+              "explain": "This is a function inside another function, so use the chain rule. Let \\(u\\) be the inside.",
               "work": "\\(u=3+x^2,\\quad y=u^{\\frac12}\\)"
             },
             {
-              "explain": "Differentiate each layer.",
+              "explain": "Differentiate the outer power with respect to \\(u\\), and the inner expression with respect to \\(x\\).",
               "work": "\\(\\dfrac{dy}{du}=\\dfrac12u^{-\\frac12},\\quad \\dfrac{du}{dx}=2x\\)"
             },
             {
-              "explain": "The chain rule multiplies the two derivatives.",
+              "explain": "The chain rule multiplies the two derivatives. Then replace \\(u\\) with \\(3+x^2\\).",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac12(3+x^2)^{-\\frac12}\\times2x\\)"
             },
             {
-              "explain": "The 2 cancels and the negative power moves to the denominator.",
+              "explain": "Cancel the 2 with the one half and write the negative power as a square root in the denominator.",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{x}{\\sqrt{3+x^2}}\\)"
             },
             {

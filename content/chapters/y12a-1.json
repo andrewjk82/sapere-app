@@ -29137,27 +29137,27 @@
           "hint": "The \\(n\\)th term is \\(S_n-S_{n-1}\\).",
           "steps": [
             {
-              "explain": "The nth term is what is added when going from n − 1 terms to n terms.",
+              "explain": "The \\(n\\)th term is what is added when we go from the sum of \\(n-1\\) terms to the sum of \\(n\\) terms.",
               "work": "\\(T_n=S_n-S_{n-1}\\)"
             },
             {
-              "explain": "Write the sum of n − 1 terms by replacing n with n − 1.",
+              "explain": "Write the sum formula with \\(n-1\\) in place of \\(n\\).",
               "work": "\\(S_{n-1}=3(n-1)^2-17(n-1)\\)"
             },
             {
-              "explain": "Expand carefully.",
+              "explain": "Expand the square and the bracket, then collect like terms.",
               "work": "\\(S_{n-1}=3n^2-6n+3-17n+17=3n^2-23n+20\\)"
             },
             {
-              "explain": "Subtract from the sum of n terms.",
+              "explain": "Subtract, keeping brackets so every sign changes.",
               "work": "\\(T_n=(3n^2-17n)-(3n^2-23n+20)\\)"
             },
             {
-              "explain": "Collect like terms.",
+              "explain": "Simplify to the general term.",
               "work": "\\(T_n=6n-20\\)"
             },
             {
-              "explain": "Check with the first term.",
+              "explain": "Check that the first term equals the sum of one term.",
               "work": "\\(S_1=3-17=-14,\\quad T_1=6-20=-14\\)"
             },
             {
@@ -36948,23 +36948,23 @@
               "hint": "The runs form an arithmetic sequence.",
               "steps": [
                 {
-                  "explain": "The run increases by the same amount each week, so the lengths form an arithmetic sequence.",
+                  "explain": "The distances go up by the same amount each week, so this is an arithmetic sequence. Note the first term and difference.",
                   "work": "\\(a=3,\\quad d=2\\)"
                 },
                 {
-                  "explain": "Write the general term formula.",
+                  "explain": "Use the formula for the general term of an arithmetic sequence.",
                   "work": "\\(T_n=a+(n-1)d\\)"
                 },
                 {
-                  "explain": "Substitute \\(n = 5\\).",
+                  "explain": "Substitute \\(n=5\\) for the fifth week.",
                   "work": "\\(T_5=3+(5-1)\\times2\\)"
                 },
                 {
-                  "explain": "Evaluate, which gives the required distance.",
+                  "explain": "Work out the value.",
                   "work": "\\(T_5=3+8=11\\ \\text{km}\\)"
                 },
                 {
-                  "explain": "Check by listing the runs.",
+                  "explain": "Check by listing the five weeks.",
                   "work": "3, 5, 7, 9, 11"
                 }
               ],
@@ -36998,7 +36998,7 @@
                   "work": "\\(T_n=a+(n-1)d\\)"
                 },
                 {
-                  "explain": "Substitute the first term and common difference.",
+                  "explain": "Substitute the first term and common difference, leaving \\(n\\) as a letter.",
                   "work": "\\(T_n=3+(n-1)\\times2\\)"
                 },
                 {
@@ -37006,11 +37006,11 @@
                   "work": "\\(T_n=3+2n-2\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Collect the constants to simplify.",
                   "work": "\\(T_n=2n+1\\)"
                 },
                 {
-                  "explain": "Check with the first Sunday.",
+                  "explain": "Check the rule with the first week.",
                   "work": "\\(2\\times1+1=3\\)"
                 },
                 {
@@ -37049,11 +37049,11 @@
               "hint": "Set the \\(n\\)th term equal to 43.",
               "steps": [
                 {
-                  "explain": "Use the expression for the nth run.",
+                  "explain": "Use the rule found for the distance run in week \\(n\\).",
                   "work": "\\(T_n=2n+1\\)"
                 },
                 {
-                  "explain": "The run is 43 km, so form an equation.",
+                  "explain": "Set it equal to the distance we are asked about.",
                   "work": "\\(2n+1=43\\)"
                 },
                 {
@@ -37061,11 +37061,11 @@
                   "work": "\\(2n=42\\)"
                 },
                 {
-                  "explain": "Divide by 2.",
+                  "explain": "Divide by 2 to find the week number.",
                   "work": "\\(n=21\\)"
                 },
                 {
-                  "explain": "Check.",
+                  "explain": "Check by substituting the week back into the rule.",
                   "work": "\\(2\\times21+1=43\\)"
                 },
                 {
@@ -37104,11 +37104,11 @@
               "hint": "Find the sum of the first 15 terms.",
               "steps": [
                 {
-                  "explain": "A total over several weeks is the sum of an arithmetic series.",
+                  "explain": "A total over several weeks is the sum of an arithmetic series, not a single term.",
                   "work": "\\(S_n=\\dfrac n2\\left(2a+(n-1)d\\right)\\)"
                 },
                 {
-                  "explain": "Substitute \\(n = 15\\), \\(a = 3\\) and \\(d = 2\\).",
+                  "explain": "Substitute 15 weeks, the first distance and the common difference.",
                   "work": "\\(S_{15}=\\dfrac{15}{2}\\left(2\\times3+14\\times2\\right)\\)"
                 },
                 {
@@ -37116,11 +37116,11 @@
                   "work": "\\(S_{15}=\\dfrac{15}{2}\\times34\\)"
                 },
                 {
-                  "explain": "Multiply.",
+                  "explain": "Multiply to find the total distance.",
                   "work": "\\(S_{15}=255\\ \\text{km}\\)"
                 },
                 {
-                  "explain": "Check using first and last terms.",
+                  "explain": "Check with the other form of the formula, using the first and last terms.",
                   "work": "\\(\\dfrac{15}{2}(3+31)=255\\)"
                 },
                 {
@@ -54646,23 +54646,23 @@
           "hint": "Use \\(S=\\dfrac{a}{1-r}\\) and solve for \\(r\\).",
           "steps": [
             {
-              "explain": "A limiting sum exists only when the common ratio has size less than 1. Write its formula.",
+              "explain": "An infinite geometric series has a limiting sum only when the ratio is between −1 and 1. State that formula first.",
               "work": "\\(S=\\dfrac{a}{1-r},\\quad |r|<1\\)"
             },
             {
-              "explain": "Substitute the first term 12 and the limiting sum 36.",
+              "explain": "We are told the sum and the first term, so the only unknown is \\(r\\). Substitute them.",
               "work": "\\(36=\\dfrac{12}{1-r}\\)"
             },
             {
-              "explain": "Multiply both sides by 1 − r, then divide by 36.",
+              "explain": "Multiply both sides by \\(1-r\\), then divide by 36 to isolate the bracket.",
               "work": "\\(36(1-r)=12\\)\n\\(1-r=\\dfrac13\\)"
             },
             {
-              "explain": "Solve for r.",
+              "explain": "Subtract from 1 to get \\(r\\). It is between −1 and 1, so the limiting sum exists.",
               "work": "\\(r=\\dfrac23\\)"
             },
             {
-              "explain": "Check the answer in the formula.",
+              "explain": "Check: put the ratio back into the formula and confirm that it gives the sum in the question.",
               "work": "\\(\\dfrac{12}{1-\\dfrac23}=36\\)"
             },
             {
@@ -54701,27 +54701,27 @@
           "hint": "Find the common ratio and test its size.",
           "steps": [
             {
-              "explain": "The common ratio is any term divided by the one before it.",
+              "explain": "Find the common ratio: divide the second term by the first.",
               "work": "\\(r=\\dfrac{2}{x+3}\\)"
             },
             {
-              "explain": "A geometric series has a limiting sum only when the ratio has size less than 1.",
+              "explain": "A limiting sum exists only when the size of the ratio is less than 1.",
               "work": "\\(|r|<1\\)"
             },
             {
-              "explain": "Substitute \\(x = 2\\).",
+              "explain": "Test the first candidate value of \\(x\\) by substituting it into the ratio.",
               "work": "\\(r=\\dfrac{2}{2+3}=\\dfrac25\\)"
             },
             {
-              "explain": "This ratio is between −1 and 1, so the limiting sum exists.",
+              "explain": "The size is less than 1, so this value works.",
               "work": "\\(\\left|\\dfrac25\\right|<1\\)"
             },
             {
-              "explain": "Substitute \\(x = -2\\).",
+              "explain": "Test a value from another option to see why it fails.",
               "work": "\\(r=\\dfrac{2}{-2+3}=2\\)"
             },
             {
-              "explain": "This ratio is larger than 1, so the terms grow and there is no limiting sum.",
+              "explain": "The size is more than 1, so the series would grow without limit.",
               "work": "\\(|2|>1\\)"
             }
           ],

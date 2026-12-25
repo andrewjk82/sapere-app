@@ -25395,29 +25395,29 @@
           "hint": "Work from the inside: find \\(g(4)\\) first.",
           "steps": [
             {
-              "explain": "In a composite function the inside function is evaluated first.",
+              "explain": "In a composite function work from the inside out: the inner function is evaluated first.",
               "work": "\\(f(g(4))\\ \\text{means: find } g(4),\\ \\text{then apply } f\\)"
             },
             {
-              "explain": "Find the column \\(x = 4\\) and read the g row.",
+              "explain": "Find the row for \\(x=4\\) in the table and read the value of \\(g\\).",
               "work": "\\(g(4)=1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 96\" width=\"100%\" height=\"auto\" style=\"max-width:282px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"66\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"108\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"150\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"192\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"234\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"6\" y=\"34\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><rect x=\"66\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"108\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"150\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"192\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"234\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"6\" y=\"62\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g(x)</text><rect x=\"66\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"108\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"150\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"192\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"234\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
               }
             },
             {
-              "explain": "That output becomes the input of f.",
+              "explain": "Replace the inside of \\(f\\) with the number just found.",
               "work": "\\(f(g(4))=f(1)\\)"
             },
             {
-              "explain": "Find the column \\(x = 1\\) and read the f row.",
+              "explain": "Now find the row for \\(x=1\\) and read the value of \\(f\\).",
               "work": "\\(f(1)=3\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 96\" width=\"100%\" height=\"auto\" style=\"max-width:282px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"66\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"108\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"150\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"192\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"234\" y=\"6\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"6\" y=\"34\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><rect x=\"66\" y=\"34\" width=\"42\" height=\"28\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"108\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"150\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"192\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"234\" y=\"34\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"6\" y=\"62\" width=\"60\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"36.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g(x)</text><rect x=\"66\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"87.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"108\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"129.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"150\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"192\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"213.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"234\" y=\"62\" width=\"42\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"255.0\" y=\"81.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
               }
             },
             {
-              "explain": "State the value.",
+              "explain": "So the composite function has this value.",
               "work": "\\(f(g(4))=3\\)"
             },
             {
@@ -32723,23 +32723,23 @@
           "hint": "Replace \\(x\\) by \\(\\dfrac{x}{2}\\) in the first equation and compare.",
           "steps": [
             {
-              "explain": "A horizontal dilation by a factor of a replaces x with x divided by a. Test a factor of 2.",
+              "explain": "A horizontal dilation with factor 2 stretches the graph away from the y-axis. To do this, every \\(x\\) is replaced by \\(x\\) divided by 2.",
               "work": "\\(x\\to\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Substitute into the original equation, keeping brackets.",
+              "explain": "Substitute into the original equation, putting brackets round the new expression.",
               "work": "\\(y=4\\left(\\dfrac{x}{2}\\right)^2+\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Square the bracket before multiplying by 4.",
+              "explain": "Square the fraction first, then multiply by 4.",
               "work": "\\(y=4\\times\\dfrac{x^2}{4}+\\dfrac{x}{2}\\)\n\\(y=x^2+\\dfrac12x\\)"
             },
             {
-              "explain": "Compare with the target. Only the constant −3 is missing.",
+              "explain": "A translation down 3 units subtracts 3 from the whole function, not from \\(x\\).",
               "work": "\\(y=x^2+\\dfrac12x-3\\)"
             },
             {
-              "explain": "Subtracting 3 from the function moves the graph down 3 units.",
+              "explain": "State the two transformations in order and check that they give the required equation.",
               "work": "Dilate horizontally by 2, then translate 3 units down."
             },
             {
@@ -32778,27 +32778,27 @@
           "hint": "Substitute \\(x=4\\) into \\(g(x)\\).",
           "steps": [
             {
-              "explain": "The point A lies on g, so g takes the value 21 when x is 4.",
+              "explain": "The point on \\(g\\) tells us the value of \\(g\\) at 4.",
               "work": "\\(g(4)=21\\)"
             },
             {
-              "explain": "Substitute \\(x = 4\\) into the transformation.",
+              "explain": "Write the transformation rule with \\(x=4\\).",
               "work": "\\(g(4)=-2f(4\\times4+4)+1\\)"
             },
             {
-              "explain": "Simplify the input of f. This is the x-coordinate on the original graph.",
+              "explain": "Work out the input of \\(f\\).",
               "work": "\\(g(4)=-2f(20)+1\\)"
             },
             {
-              "explain": "Set this equal to 21.",
+              "explain": "Set the two expressions for \\(g(4)\\) equal.",
               "work": "\\(-2f(20)+1=21\\)"
             },
             {
-              "explain": "Subtract 1, then divide by −2.",
+              "explain": "Solve for the value of \\(f\\): subtract 1, then divide by −2.",
               "work": "\\(-2f(20)=20\\)\n\\(f(20)=-10\\)"
             },
             {
-              "explain": "State the point on the original graph.",
+              "explain": "So this point lies on the graph of \\(f\\).",
               "work": "\\((20,-10)\\)"
             },
             {

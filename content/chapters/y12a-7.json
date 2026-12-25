@@ -13155,26 +13155,26 @@
               "hint": "Differentiate the velocity.",
               "steps": [
                 {
-                  "explain": "The velocity is a concave down parabola, so its greatest value is at the turning point.",
+                  "explain": "Velocity is a quadratic in \\(t\\) opening downwards, so it has a largest value at its vertex.",
                   "work": "The coefficient of \\(t^{2}\\) is negative.",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"180.0\" x2=\"322.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,180.0 321.0,183.6 321.0,176.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"308.8\" x2=\"50.0\" y2=\"30.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,23.2 53.6,32.2 46.4,32.2\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"50.0,68.0 53.1,65.9 56.2,64.0 59.3,62.2 62.4,60.7 65.5,59.3 68.6,58.0 71.7,56.9 74.8,56.0 77.9,55.3 81.0,54.7 84.1,54.3 87.2,54.1 90.3,54.0 93.4,54.1 96.5,54.4 99.6,54.8 102.7,55.4 105.8,56.2 108.9,57.1 112.0,58.2 115.1,59.5 118.2,61.0 121.3,62.6 124.4,64.4 127.5,66.3 130.6,68.4 133.7,70.7 136.8,73.2 139.9,75.8 143.0,78.6 146.1,81.5 149.2,84.7 152.3,88.0 155.4,91.4 158.5,95.1 161.6,98.9 164.7,102.8 167.8,107.0 170.9,111.3 174.0,115.7 177.1,120.4 180.2,125.2 183.3,130.2 186.4,135.3 189.5,140.6 192.6,146.1 195.7,151.8 198.8,157.6 201.9,163.6 205.0,169.7 208.1,176.0 211.2,182.5 214.3,189.2 217.4,196.0 220.5,203.0 223.6,210.2 226.7,217.5 229.8,225.0 232.9,232.7 236.0,240.5 239.1,248.5 242.2,256.7 245.3,265.0 248.4,273.5 251.5,282.2 254.6,291.1 257.7,300.1 260.8,309.3 263.9,318.6 267.0,328.1 270.1,337.8 273.2,347.7 276.3,357.7 279.4,367.9 282.5,378.2 285.6,388.8 288.7,399.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"290.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"290.0\" y1=\"180.0\" x2=\"290.0\" y2=\"404.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Differentiate the velocity to get the acceleration.",
+                  "explain": "Differentiate velocity to get acceleration.",
                   "work": "\\(v'(t)=-4t+2\\)"
                 },
                 {
-                  "explain": "Set it to zero.",
+                  "explain": "The velocity is greatest when the acceleration is zero.",
                   "work": "\\(-4t+2=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for the time.",
                   "work": "\\(t=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Check that it is a maximum.",
+                  "explain": "The second derivative of velocity is negative, confirming a maximum.",
                   "work": "\\(v''(t)=-4<0\\)"
                 },
                 {
@@ -13213,30 +13213,30 @@
               "hint": "Solve \\(v=0\\), then integrate and use \\(x(0)=4\\).",
               "steps": [
                 {
-                  "explain": "At rest the velocity is zero. Factorise the equation.",
+                  "explain": "The particle is at rest when its velocity is zero. Factorise to solve.",
                   "work": "\\(-2t^2+2t+4=0\\)\n\\(-2(t-2)(t+1)=0\\)"
                 },
                 {
-                  "explain": "Time cannot be negative, so keep the positive root.",
+                  "explain": "Time cannot be negative, so keep the positive solution.",
                   "work": "\\(t=2\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"180.0\" x2=\"322.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,180.0 321.0,183.6 321.0,176.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"308.8\" x2=\"50.0\" y2=\"30.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,23.2 53.6,32.2 46.4,32.2\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"50.0,68.0 53.1,65.9 56.2,64.0 59.3,62.2 62.4,60.7 65.5,59.3 68.6,58.0 71.7,56.9 74.8,56.0 77.9,55.3 81.0,54.7 84.1,54.3 87.2,54.1 90.3,54.0 93.4,54.1 96.5,54.4 99.6,54.8 102.7,55.4 105.8,56.2 108.9,57.1 112.0,58.2 115.1,59.5 118.2,61.0 121.3,62.6 124.4,64.4 127.5,66.3 130.6,68.4 133.7,70.7 136.8,73.2 139.9,75.8 143.0,78.6 146.1,81.5 149.2,84.7 152.3,88.0 155.4,91.4 158.5,95.1 161.6,98.9 164.7,102.8 167.8,107.0 170.9,111.3 174.0,115.7 177.1,120.4 180.2,125.2 183.3,130.2 186.4,135.3 189.5,140.6 192.6,146.1 195.7,151.8 198.8,157.6 201.9,163.6 205.0,169.7 208.1,176.0 211.2,182.5 214.3,189.2 217.4,196.0 220.5,203.0 223.6,210.2 226.7,217.5 229.8,225.0 232.9,232.7 236.0,240.5 239.1,248.5 242.2,256.7 245.3,265.0 248.4,273.5 251.5,282.2 254.6,291.1 257.7,300.1 260.8,309.3 263.9,318.6 267.0,328.1 270.1,337.8 273.2,347.7 276.3,357.7 279.4,367.9 282.5,378.2 285.6,388.8 288.7,399.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"290.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"290.0\" y1=\"180.0\" x2=\"290.0\" y2=\"404.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Integrate the velocity to get position.",
+                  "explain": "Integrate velocity to get position.",
                   "work": "\\(x=-\\dfrac23t^3+t^2+4t+C\\)"
                 },
                 {
-                  "explain": "The particle starts 4 m to the right, which fixes the constant.",
+                  "explain": "Use the starting position to find the constant.",
                   "work": "\\(x(0)=4\\Rightarrow C=4\\)"
                 },
                 {
-                  "explain": "Substitute \\(t = 2\\).",
+                  "explain": "Substitute the time at which the particle stops.",
                   "work": "\\(x(2)=-\\dfrac{16}{3}+4+8+4\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify to the final position.",
                   "work": "\\(x(2)=\\dfrac{32}{3}\\ \\text{m}\\)"
                 },
                 {
@@ -13275,32 +13275,32 @@
               "hint": "Split the time where the velocity changes sign.",
               "steps": [
                 {
-                  "explain": "The velocity changes sign at \\(t = 2\\), so the particle turns around. Distance adds both directions.",
+                  "explain": "The particle changes direction when it stops, so distance must be found in two pieces.",
                   "work": "\\(d=\\int_0^2v\\,dt+\\left|\\int_2^3v\\,dt\\right|\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M50.0 180.0 L50.0 68.0 L54.0 65.3 L58.0 63.0 L62.0 60.9 L66.0 59.0 L70.0 57.5 L74.0 56.2 L78.0 55.3 L82.0 54.6 L86.0 54.1 L90.0 54.0 L94.0 54.1 L98.0 54.6 L102.0 55.3 L106.0 56.2 L110.0 57.5 L114.0 59.0 L118.0 60.9 L122.0 63.0 L126.0 65.3 L130.0 68.0 L134.0 70.9 L138.0 74.2 L142.0 77.7 L146.0 81.4 L150.0 85.5 L154.0 89.8 L158.0 94.5 L162.0 99.4 L166.0 104.5 L170.0 110.0 L174.0 115.7 L178.0 121.8 L182.0 128.1 L186.0 134.6 L190.0 141.5 L194.0 148.6 L198.0 156.1 L202.0 163.8 L206.0 171.7 L210.0 180.0Z\" fill=\"#bbf7d0\" fill-opacity=\"0.75\"/><path d=\"M210.0 180.0 L210.0 180.0 L212.0 184.2 L214.0 188.5 L216.0 192.9 L218.0 197.4 L220.0 201.9 L222.0 206.5 L224.0 211.1 L226.0 215.8 L228.0 220.6 L230.0 225.5 L232.0 230.4 L234.0 235.4 L236.0 240.5 L238.0 245.7 L240.0 250.9 L242.0 256.2 L244.0 261.5 L246.0 266.9 L248.0 272.4 L250.0 278.0 L252.0 283.6 L254.0 289.3 L256.0 295.1 L258.0 301.0 L260.0 306.9 L262.0 312.9 L264.0 318.9 L266.0 325.0 L268.0 331.2 L270.0 337.5 L272.0 343.8 L274.0 350.2 L276.0 356.7 L278.0 363.3 L280.0 369.9 L282.0 376.6 L284.0 383.3 L286.0 390.1 L288.0 397.0 L290.0 404.0 L290.0 180.0Z\" fill=\"#fecaca\" fill-opacity=\"0.75\"/><line x1=\"50.0\" y1=\"180.0\" x2=\"322.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,180.0 321.0,183.6 321.0,176.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"308.8\" x2=\"50.0\" y2=\"30.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,23.2 53.6,32.2 46.4,32.2\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"50.0,68.0 53.1,65.9 56.2,64.0 59.3,62.2 62.4,60.7 65.5,59.3 68.6,58.0 71.7,56.9 74.8,56.0 77.9,55.3 81.0,54.7 84.1,54.3 87.2,54.1 90.3,54.0 93.4,54.1 96.5,54.4 99.6,54.8 102.7,55.4 105.8,56.2 108.9,57.1 112.0,58.2 115.1,59.5 118.2,61.0 121.3,62.6 124.4,64.4 127.5,66.3 130.6,68.4 133.7,70.7 136.8,73.2 139.9,75.8 143.0,78.6 146.1,81.5 149.2,84.7 152.3,88.0 155.4,91.4 158.5,95.1 161.6,98.9 164.7,102.8 167.8,107.0 170.9,111.3 174.0,115.7 177.1,120.4 180.2,125.2 183.3,130.2 186.4,135.3 189.5,140.6 192.6,146.1 195.7,151.8 198.8,157.6 201.9,163.6 205.0,169.7 208.1,176.0 211.2,182.5 214.3,189.2 217.4,196.0 220.5,203.0 223.6,210.2 226.7,217.5 229.8,225.0 232.9,232.7 236.0,240.5 239.1,248.5 242.2,256.7 245.3,265.0 248.4,273.5 251.5,282.2 254.6,291.1 257.7,300.1 260.8,309.3 263.9,318.6 267.0,328.1 270.1,337.8 273.2,347.7 276.3,357.7 279.4,367.9 282.5,378.2 285.6,388.8 288.7,399.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"290.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"290.0\" y1=\"180.0\" x2=\"290.0\" y2=\"404.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Find the positions at the three key times.",
+                  "explain": "Find the position at the start, at the turn and at the end.",
                   "work": "\\(x(0)=4,\\quad x(2)=\\dfrac{32}{3},\\quad x(3)=7\\)"
                 },
                 {
-                  "explain": "Distance in the first part.",
+                  "explain": "The first leg is the change from the start to the turning point.",
                   "work": "\\(\\dfrac{32}{3}-4=\\dfrac{20}{3}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M50.0 180.0 L50.0 68.0 L54.0 65.3 L58.0 63.0 L62.0 60.9 L66.0 59.0 L70.0 57.5 L74.0 56.2 L78.0 55.3 L82.0 54.6 L86.0 54.1 L90.0 54.0 L94.0 54.1 L98.0 54.6 L102.0 55.3 L106.0 56.2 L110.0 57.5 L114.0 59.0 L118.0 60.9 L122.0 63.0 L126.0 65.3 L130.0 68.0 L134.0 70.9 L138.0 74.2 L142.0 77.7 L146.0 81.4 L150.0 85.5 L154.0 89.8 L158.0 94.5 L162.0 99.4 L166.0 104.5 L170.0 110.0 L174.0 115.7 L178.0 121.8 L182.0 128.1 L186.0 134.6 L190.0 141.5 L194.0 148.6 L198.0 156.1 L202.0 163.8 L206.0 171.7 L210.0 180.0Z\" fill=\"#bbf7d0\" fill-opacity=\"0.75\"/><line x1=\"50.0\" y1=\"180.0\" x2=\"322.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,180.0 321.0,183.6 321.0,176.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"308.8\" x2=\"50.0\" y2=\"30.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,23.2 53.6,32.2 46.4,32.2\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"50.0,68.0 53.1,65.9 56.2,64.0 59.3,62.2 62.4,60.7 65.5,59.3 68.6,58.0 71.7,56.9 74.8,56.0 77.9,55.3 81.0,54.7 84.1,54.3 87.2,54.1 90.3,54.0 93.4,54.1 96.5,54.4 99.6,54.8 102.7,55.4 105.8,56.2 108.9,57.1 112.0,58.2 115.1,59.5 118.2,61.0 121.3,62.6 124.4,64.4 127.5,66.3 130.6,68.4 133.7,70.7 136.8,73.2 139.9,75.8 143.0,78.6 146.1,81.5 149.2,84.7 152.3,88.0 155.4,91.4 158.5,95.1 161.6,98.9 164.7,102.8 167.8,107.0 170.9,111.3 174.0,115.7 177.1,120.4 180.2,125.2 183.3,130.2 186.4,135.3 189.5,140.6 192.6,146.1 195.7,151.8 198.8,157.6 201.9,163.6 205.0,169.7 208.1,176.0 211.2,182.5 214.3,189.2 217.4,196.0 220.5,203.0 223.6,210.2 226.7,217.5 229.8,225.0 232.9,232.7 236.0,240.5 239.1,248.5 242.2,256.7 245.3,265.0 248.4,273.5 251.5,282.2 254.6,291.1 257.7,300.1 260.8,309.3 263.9,318.6 267.0,328.1 270.1,337.8 273.2,347.7 276.3,357.7 279.4,367.9 282.5,378.2 285.6,388.8 288.7,399.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"290.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"290.0\" y1=\"180.0\" x2=\"290.0\" y2=\"404.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Distance on the way back.",
+                  "explain": "The second leg goes back; take its size as positive.",
                   "work": "\\(\\dfrac{32}{3}-7=\\dfrac{11}{3}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M50.0 180.0 L50.0 68.0 L54.0 65.3 L58.0 63.0 L62.0 60.9 L66.0 59.0 L70.0 57.5 L74.0 56.2 L78.0 55.3 L82.0 54.6 L86.0 54.1 L90.0 54.0 L94.0 54.1 L98.0 54.6 L102.0 55.3 L106.0 56.2 L110.0 57.5 L114.0 59.0 L118.0 60.9 L122.0 63.0 L126.0 65.3 L130.0 68.0 L134.0 70.9 L138.0 74.2 L142.0 77.7 L146.0 81.4 L150.0 85.5 L154.0 89.8 L158.0 94.5 L162.0 99.4 L166.0 104.5 L170.0 110.0 L174.0 115.7 L178.0 121.8 L182.0 128.1 L186.0 134.6 L190.0 141.5 L194.0 148.6 L198.0 156.1 L202.0 163.8 L206.0 171.7 L210.0 180.0Z\" fill=\"#bbf7d0\" fill-opacity=\"0.75\"/><path d=\"M210.0 180.0 L210.0 180.0 L212.0 184.2 L214.0 188.5 L216.0 192.9 L218.0 197.4 L220.0 201.9 L222.0 206.5 L224.0 211.1 L226.0 215.8 L228.0 220.6 L230.0 225.5 L232.0 230.4 L234.0 235.4 L236.0 240.5 L238.0 245.7 L240.0 250.9 L242.0 256.2 L244.0 261.5 L246.0 266.9 L248.0 272.4 L250.0 278.0 L252.0 283.6 L254.0 289.3 L256.0 295.1 L258.0 301.0 L260.0 306.9 L262.0 312.9 L264.0 318.9 L266.0 325.0 L268.0 331.2 L270.0 337.5 L272.0 343.8 L274.0 350.2 L276.0 356.7 L278.0 363.3 L280.0 369.9 L282.0 376.6 L284.0 383.3 L286.0 390.1 L288.0 397.0 L290.0 404.0 L290.0 180.0Z\" fill=\"#fecaca\" fill-opacity=\"0.75\"/><line x1=\"50.0\" y1=\"180.0\" x2=\"322.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"330.0,180.0 321.0,183.6 321.0,176.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"308.8\" x2=\"50.0\" y2=\"30.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"50.0,23.2 53.6,32.2 46.4,32.2\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"36.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><polyline points=\"50.0,68.0 53.1,65.9 56.2,64.0 59.3,62.2 62.4,60.7 65.5,59.3 68.6,58.0 71.7,56.9 74.8,56.0 77.9,55.3 81.0,54.7 84.1,54.3 87.2,54.1 90.3,54.0 93.4,54.1 96.5,54.4 99.6,54.8 102.7,55.4 105.8,56.2 108.9,57.1 112.0,58.2 115.1,59.5 118.2,61.0 121.3,62.6 124.4,64.4 127.5,66.3 130.6,68.4 133.7,70.7 136.8,73.2 139.9,75.8 143.0,78.6 146.1,81.5 149.2,84.7 152.3,88.0 155.4,91.4 158.5,95.1 161.6,98.9 164.7,102.8 167.8,107.0 170.9,111.3 174.0,115.7 177.1,120.4 180.2,125.2 183.3,130.2 186.4,135.3 189.5,140.6 192.6,146.1 195.7,151.8 198.8,157.6 201.9,163.6 205.0,169.7 208.1,176.0 211.2,182.5 214.3,189.2 217.4,196.0 220.5,203.0 223.6,210.2 226.7,217.5 229.8,225.0 232.9,232.7 236.0,240.5 239.1,248.5 242.2,256.7 245.3,265.0 248.4,273.5 251.5,282.2 254.6,291.1 257.7,300.1 260.8,309.3 263.9,318.6 267.0,328.1 270.1,337.8 273.2,347.7 276.3,357.7 279.4,367.9 282.5,378.2 285.6,388.8 288.7,399.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"290.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"290.0\" y1=\"180.0\" x2=\"290.0\" y2=\"404.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Add them.",
+                  "explain": "Add the two legs to get total distance.",
                   "work": "\\(\\dfrac{20}{3}+\\dfrac{11}{3}=\\dfrac{31}{3}\\ \\text{m}\\)"
                 },
                 {
@@ -18575,19 +18575,19 @@
               "hint": "May 2004 is \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Time is measured from May 2004, so that month is \\(t = 0\\).",
+                  "explain": "At the start, no time has passed, so \\(t\\) is zero and the population is the initial value.",
                   "work": "\\(t=0,\\quad P=2500\\)"
                 },
                 {
-                  "explain": "Substitute into the model.",
+                  "explain": "Substitute these into the model.",
                   "work": "\\(2500=P_0e^{-k\\times0}\\)"
                 },
                 {
-                  "explain": "Anything to the power zero is 1.",
+                  "explain": "Any number to the power zero is 1.",
                   "work": "\\(e^0=1\\)"
                 },
                 {
-                  "explain": "So the starting population is shown.",
+                  "explain": "So the constant in the model is the starting population.",
                   "work": "\\(P_0=2500\\)"
                 }
               ],
@@ -18617,19 +18617,19 @@
               "hint": "Use \\(t=10\\), \\(P=1750\\).",
               "steps": [
                 {
-                  "explain": "May 2014 is ten years after May 2004.",
+                  "explain": "Use the second data point to find the decay constant.",
                   "work": "\\(t=10,\\quad P=1750\\)"
                 },
                 {
-                  "explain": "Substitute into the model.",
+                  "explain": "Substitute the time and population, with the initial value found before.",
                   "work": "\\(1750=2500e^{-10k}\\)"
                 },
                 {
-                  "explain": "Divide both sides by 2500.",
+                  "explain": "Divide both sides by 2500 to isolate the exponential.",
                   "work": "\\(e^{-10k}=\\dfrac{7}{10}\\)"
                 },
                 {
-                  "explain": "Take natural logarithms of both sides.",
+                  "explain": "Take natural logarithms to bring the power down.",
                   "work": "\\(-10k=\\ln\\dfrac{7}{10}\\)"
                 },
                 {
@@ -18637,7 +18637,7 @@
                   "work": "\\(k=-\\dfrac{1}{10}\\ln\\dfrac{7}{10}\\)"
                 },
                 {
-                  "explain": "Evaluate to four decimal places.",
+                  "explain": "Evaluate. It is positive, as expected for decay written with a minus sign.",
                   "work": "\\(k=0.035667\\ldots\\approx0.0357\\)"
                 },
                 {
@@ -18676,7 +18676,7 @@
               "hint": "May 2024 is \\(t=20\\).",
               "steps": [
                 {
-                  "explain": "May 2024 is twenty years after May 2004.",
+                  "explain": "Now find the population at the later time.",
                   "work": "\\(t=20\\)"
                 },
                 {
@@ -18684,15 +18684,15 @@
                   "work": "\\(P=2500e^{-20k}\\)"
                 },
                 {
-                  "explain": "Use the exact value of k by writing this as a power of the ten-year factor.",
+                  "explain": "Twenty years is two lots of ten years, so square the ten-year factor. This avoids rounding errors.",
                   "work": "\\(e^{-20k}=\\left(e^{-10k}\\right)^2=\\left(\\dfrac{7}{10}\\right)^2\\)"
                 },
                 {
-                  "explain": "Square.",
+                  "explain": "Evaluate the square.",
                   "work": "\\(\\left(\\dfrac{7}{10}\\right)^2=0.49\\)"
                 },
                 {
-                  "explain": "Multiply.",
+                  "explain": "Multiply by the starting population.",
                   "work": "\\(P=2500\\times0.49=1225\\)"
                 },
                 {

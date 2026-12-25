@@ -7880,31 +7880,31 @@
           "hint": "Combine the left side into one logarithm.",
           "steps": [
             {
-              "explain": "Use the log law for a difference to write the left side as one logarithm.",
+              "explain": "The left side is a difference of logarithms, so combine it into one logarithm with the quotient law.",
               "work": "\\(\\ln a-\\ln b=\\ln\\dfrac ab\\)"
             },
             {
-              "explain": "Replace the left side in the equation.",
+              "explain": "Now both sides have the same form.",
               "work": "\\(\\ln\\dfrac ab=\\ln(a-b)\\)"
             },
             {
-              "explain": "The logarithm function takes each value only once, so the inputs must be equal.",
+              "explain": "If two logarithms are equal, their inputs are equal.",
               "work": "\\(\\dfrac ab=a-b\\)"
             },
             {
-              "explain": "Multiply both sides by b.",
+              "explain": "Multiply both sides by \\(b\\) to remove the fraction.",
               "work": "\\(a=ab-b^2\\)"
             },
             {
-              "explain": "Bring the terms containing a to one side.",
+              "explain": "We want \\(a\\), so move every term containing \\(a\\) to the same side.",
               "work": "\\(ab-a=b^2\\)"
             },
             {
-              "explain": "Factorise out a.",
+              "explain": "Factorise so that \\(a\\) appears only once.",
               "work": "\\(a(b-1)=b^2\\)"
             },
             {
-              "explain": "Since b is greater than 1, the factor b − 1 is not zero, so we may divide by it.",
+              "explain": "Divide by the bracket. This needs \\(b\\) not equal to 1.",
               "work": "\\(a=\\dfrac{b^2}{b-1}\\)"
             }
           ],
