@@ -2784,6 +2784,56 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e1-q13b",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "Use mathematical induction to show that for all integers \\(n\\ge1\\), \\(1+2+3+\\cdots+n=\\dfrac{n(n+1)}{2}\\)",
+          "hint": "Add the next term to the assumption.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=1,\\quad\\text{RHS}=\\dfrac{1\\times2}{2}=1\\)"
+            },
+            {
+              "explain": "Assume the result for n = k.",
+              "work": "\\(1+2+\\cdots+k=\\dfrac{k(k+1)}2\\)"
+            },
+            {
+              "explain": "Add the next term to both sides.",
+              "work": "\\(\\dfrac{k(k+1)}2+(k+1)\\)"
+            },
+            {
+              "explain": "Use a common denominator.",
+              "work": "\\(\\dfrac{k(k+1)+2(k+1)}{2}\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\dfrac{(k+1)(k+2)}2\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "This is the formula with n = k + 1, so by induction it is true for all integers n ≥ 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Use the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "answer": "True for n = 1. Assuming n = k, adding k + 1 gives (k+1)(k+2)/2.",
+          "manual": true
         }
       ]
     },

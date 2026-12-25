@@ -2900,6 +2900,66 @@
             "7"
           ],
           "answer": 1
+        },
+        {
+          "id": "penrith2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a pulley with two objects of mass 7 kg and 4 kg attached to the ends of a light, inelastic string that passes through a smooth pulley. The tension in the string is \\(T\\) newtons. Take \\(g=9.8\\) m·s\\(^{-2}\\). The downwards acceleration of the 7 kg, to 2 significant figures, is:",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 295\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"60\" r=\"38\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"60.0\" x2=\"112.0\" y2=\"178.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"60.0\" x2=\"188.0\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"140.0\" x2=\"112.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"112.0,104.0 115.6,113.0 108.4,113.0\" fill=\"#1e293b\"/><line x1=\"188.0\" y1=\"140.0\" x2=\"188.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"188.0,104.0 191.6,113.0 184.4,113.0\" fill=\"#1e293b\"/><rect x=\"91\" y=\"178\" width=\"42\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"167\" y=\"218\" width=\"42\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"112.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7 kg</text><text x=\"188.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4 kg</text><text x=\"97.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><text x=\"204.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text></svg>"
+          },
+          "hint": "Write F = ma for each mass.",
+          "steps": [
+            {
+              "explain": "Each mass has its weight downward and the tension upward.",
+              "work": "\\(7g,\\ 4g\\ \\text{down},\\quad T\\ \\text{up}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 295\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"60\" r=\"38\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"60.0\" x2=\"112.0\" y2=\"178.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"60.0\" x2=\"188.0\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"140.0\" x2=\"112.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"112.0,104.0 115.6,113.0 108.4,113.0\" fill=\"#1e293b\"/><line x1=\"188.0\" y1=\"140.0\" x2=\"188.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"188.0,104.0 191.6,113.0 184.4,113.0\" fill=\"#1e293b\"/><rect x=\"91\" y=\"178\" width=\"42\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"167\" y=\"218\" width=\"42\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"112.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7 kg</text><text x=\"188.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4 kg</text><text x=\"97.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><text x=\"204.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><line x1=\"112.0\" y1=\"206.0\" x2=\"112.0\" y2=\"242.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"112.0,250.0 108.0,240.0 116.0,240.0\" fill=\"#dc2626\"/><text x=\"100.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7g</text><line x1=\"188.0\" y1=\"246.0\" x2=\"188.0\" y2=\"276.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"188.0,284.0 184.0,274.0 192.0,274.0\" fill=\"#dc2626\"/><text x=\"208.0\" y=\"276.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4g</text></svg>"
+              }
+            },
+            {
+              "explain": "The 7 kg moves down and the 4 kg moves up with the same size of acceleration.",
+              "work": "\\(7g-T=7a,\\qquad T-4g=4a\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 295\" width=\"100%\" height=\"auto\" style=\"max-width:270px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150\" cy=\"60\" r=\"38\" fill=\"#fff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"112.0\" y1=\"60.0\" x2=\"112.0\" y2=\"178.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.0\" y1=\"60.0\" x2=\"188.0\" y2=\"218.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"140.0\" x2=\"112.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"112.0,104.0 115.6,113.0 108.4,113.0\" fill=\"#1e293b\"/><line x1=\"188.0\" y1=\"140.0\" x2=\"188.0\" y2=\"111.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"188.0,104.0 191.6,113.0 184.4,113.0\" fill=\"#1e293b\"/><rect x=\"91\" y=\"178\" width=\"42\" height=\"26\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"167\" y=\"218\" width=\"42\" height=\"26\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"112.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7 kg</text><text x=\"188.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4 kg</text><text x=\"97.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><text x=\"204.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">T</text><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"212.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"70.0,220.0 66.0,210.0 74.0,210.0\" fill=\"#2563eb\"/><text x=\"56.0\" y=\"195.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><line x1=\"232.0\" y1=\"220.0\" x2=\"232.0\" y2=\"168.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"232.0,160.0 236.0,170.0 228.0,170.0\" fill=\"#2563eb\"/><text x=\"246.0\" y=\"195.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the equations so T cancels.",
+              "work": "\\(3g=11a\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=\\dfrac{3\\times9.8}{11}\\approx2.7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B ignores the second mass. C and D do not divide correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration",
+              "note": "Two equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "2.7 m·s\\(^{-2}\\)",
+            "9.8 m·s\\(^{-2}\\)",
+            "11 m·s\\(^{-2}\\)",
+            "35 m·s\\(^{-2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8786,6 +8846,111 @@
             "school": "North Sydney Girls",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e1-q13d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "One Spring Tuesday morning in Term 4, at 8 : 30 am, Vrund was on the Penrith High School hockey fields playing footy with the boys. He then kicked the football to Dev with all his might. If Vrund kicked the football from \\(O\\), on level ground with velocity 25 m·s\\(^{-1}\\) at an inclination of \\(\\theta\\), the equations of motion of the football are: \\(s(t)=25t\\cos\\theta\\,\\underset{\\sim}{i}+(25t\\sin\\theta-4.9t^2)\\,\\underset{\\sim}{j}\\) (DO NOT prove this). Unfortunately, Vrund used too much power and the football smashed the window of A.2.2 when it reached its maximum height.",
+          "parts": [
+            {
+              "id": "penrith2022-e1-q13di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the football smashes the window at a height of \\(\\dfrac{3125}{98}\\sin^2\\theta\\) m.",
+              "hint": "Find when the vertical velocity is zero.",
+              "steps": [
+                {
+                  "explain": "Differentiate the vertical position.",
+                  "work": "\\(\\dot y=25\\sin\\theta-9.8t\\)"
+                },
+                {
+                  "explain": "At the maximum height this is zero.",
+                  "work": "\\(t=\\dfrac{25\\sin\\theta}{9.8}\\)"
+                },
+                {
+                  "explain": "Substitute into y.",
+                  "work": "\\(y=\\dfrac{625\\sin^2\\theta}{9.8}-\\dfrac{625\\sin^2\\theta}{19.6}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(y=\\dfrac{625\\sin^2\\theta}{19.6}\\)"
+                },
+                {
+                  "explain": "Write it over 98.",
+                  "work": "\\(y=\\dfrac{3125}{98}\\sin^2\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "ẏ = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "The vertical velocity 25 sin θ − 9.8t is zero at t = 25 sin θ/9.8. Substituting gives y = 625 sin²θ/19.6 = (3125/98) sin²θ.",
+              "manual": true
+            },
+            {
+              "id": "penrith2022-e1-q13dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the football hits the window at a horizontal distance of \\(\\dfrac{3125}{98}\\sin2\\theta\\) metres from \\(O\\).",
+              "hint": "Use the same time in x.",
+              "steps": [
+                {
+                  "explain": "Put the time of maximum height into x.",
+                  "work": "\\(x=25\\cos\\theta\\times\\dfrac{25\\sin\\theta}{9.8}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(x=\\dfrac{625\\sin\\theta\\cos\\theta}{9.8}\\)"
+                },
+                {
+                  "explain": "Use the double angle formula.",
+                  "work": "\\(x=\\dfrac{625\\sin2\\theta}{19.6}\\)"
+                },
+                {
+                  "explain": "Write it over 98.",
+                  "work": "\\(x=\\dfrac{3125}{98}\\sin2\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "horizontal distance",
+                  "note": "sin 2θ = 2 sin θ cos θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "x = 25 cos θ × 25 sin θ/9.8 = 625 sin θ cos θ/9.8 = (3125/98) sin 2θ.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13d",
             "origin": "teacher"
           }
         }

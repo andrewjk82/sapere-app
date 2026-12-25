@@ -2834,6 +2834,61 @@
             "−2"
           ],
           "answer": 3
+        },
+        {
+          "id": "penrith2022-e1-q12d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "When \\(P(x)\\) is divided by \\((x+2)\\) the remainder is \\(-4\\) and when \\(P(x)\\) is divided by \\((x+1)\\) the remainder is 3. Find the remainder when \\(P(x)\\) is divided by \\((x+2)(x+1)\\).",
+          "hint": "The remainder is linear.",
+          "steps": [
+            {
+              "explain": "Dividing by a quadratic leaves a remainder of degree at most 1.",
+              "work": "\\(P(x)=(x+2)(x+1)Q(x)+ax+b\\)"
+            },
+            {
+              "explain": "Use the first remainder, at x = −2.",
+              "work": "\\(-2a+b=-4\\)"
+            },
+            {
+              "explain": "Use the second remainder, at x = −1.",
+              "work": "\\(-a+b=3\\)"
+            },
+            {
+              "explain": "Subtract the equations.",
+              "work": "\\(a=7\\)"
+            },
+            {
+              "explain": "Back substitute.",
+              "work": "\\(b=10,\\quad\\text{remainder}=7x+10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has a sign error. C uses −4 as the constant. D multiplies the remainders."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "remainder when",
+              "note": "Linear remainder."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(7x+10\\)",
+            "\\(-7x+10\\)",
+            "\\(7x-4\\)",
+            "−12"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6657,6 +6712,53 @@
             "\\(x=2\\) or \\(4\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The multiplicity of the negative root of the polynomial below is: \\(y=(x-3)^2(x-2)(x+4)^4\\)",
+          "hint": "The multiplicity is the power of that factor.",
+          "steps": [
+            {
+              "explain": "Read the roots from the factors.",
+              "work": "\\(x=3,\\ 2,\\ -4\\)"
+            },
+            {
+              "explain": "Only one root is negative.",
+              "work": "\\(x=-4\\)"
+            },
+            {
+              "explain": "Its factor is raised to the power 4.",
+              "work": "\\((x+4)^4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is the root 2 and B is the root 3. C is not used."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "multiplicity",
+              "note": "Power of the factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3
         }
       ]
     },

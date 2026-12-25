@@ -2535,6 +2535,57 @@
             "126720"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The coefficient of \\(x^3\\) in the binomial expression \\((x-2)^{10}\\) is:",
+          "hint": "Use the general term.",
+          "steps": [
+            {
+              "explain": "The general term of (x − 2)¹⁰ chooses k copies of x and 10 − k copies of −2.",
+              "work": "\\(\\dbinom{10}{k}x^k(-2)^{10-k}\\)"
+            },
+            {
+              "explain": "We need the power of x to be 3.",
+              "work": "\\(k=3\\)"
+            },
+            {
+              "explain": "The power of −2 is then 7, which keeps the sign negative.",
+              "work": "\\(\\dbinom{10}{3}(-2)^7=120\\times(-128)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(-15360\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C use the wrong binomial coefficient or power. D loses the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient of",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "−15360",
+            "−11520",
+            "11520",
+            "15360"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11816,6 +11867,207 @@
             "school": "Normanhurst Boys",
             "grade": "12",
             "number": "11a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Out of 10, 6 are to be selected for the final round of a competition. 4 of those 6 will be placed as 1st, 2nd, 3rd and 4th. In how many ways can this process be carried out?",
+          "hint": "Choose first, then arrange.",
+          "steps": [
+            {
+              "explain": "Choose the 6 finalists; order does not matter.",
+              "work": "\\(\\dbinom{10}{6}=\\dfrac{10!}{6!4!}\\)"
+            },
+            {
+              "explain": "Place 4 of the 6 in order.",
+              "work": "\\(\\dfrac{6!}{2!}\\)"
+            },
+            {
+              "explain": "Multiply the two stages.",
+              "work": "\\(\\dfrac{10!}{6!4!}\\times\\dfrac{6!}{2!}\\)"
+            },
+            {
+              "explain": "Cancel 6!.",
+              "work": "\\(\\dfrac{10!}{4!2!}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A stops after choosing. B and D miscount the placings."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "selected",
+              "note": "Choose then order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{10!}{6!4!}\\)",
+            "\\(\\dfrac{10!}{4!4!}\\)",
+            "\\(\\dfrac{10!}{4!2!}\\)",
+            "\\(\\dfrac{10!}{6!}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "penrith2022-e1-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In how many way can 5 people be selected from a group of 12 if:",
+          "parts": [
+            {
+              "id": "penrith2022-e1-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "one particular person must be included.",
+              "hint": "Place that person first.",
+              "steps": [
+                {
+                  "explain": "That person takes one of the five places.",
+                  "work": "\\(5-1=4\\ \\text{places left}\\)"
+                },
+                {
+                  "explain": "Choose the rest from the other 11.",
+                  "work": "\\(\\dbinom{11}{4}=330\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has no restriction. C chooses 5 from 11. D chooses 4 from 12."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "must be included",
+                  "note": "Fix them first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "330",
+                "792",
+                "462",
+                "495"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q12cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "two particular people cannot be selected.",
+              "hint": "Remove both from the group.",
+              "steps": [
+                {
+                  "explain": "Neither of the two may be chosen, so only 10 people remain.",
+                  "work": "\\(12-2=10\\)"
+                },
+                {
+                  "explain": "Choose all five from them.",
+                  "work": "\\(\\dbinom{10}{5}=252\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B chooses 3 only. C ignores the condition. D only stops them being chosen together."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cannot be selected",
+                  "note": "Remove them."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "252",
+                "120",
+                "792",
+                "672"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q12ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "one particular person must be included, and two particular people are excluded from the selection.",
+              "hint": "Fix one and remove two.",
+              "steps": [
+                {
+                  "explain": "Include the particular person first.",
+                  "work": "\\(4\\ \\text{places left}\\)"
+                },
+                {
+                  "explain": "Exclude that person and the two others from the group.",
+                  "work": "\\(12-3=9\\)"
+                },
+                {
+                  "explain": "Choose four from nine.",
+                  "work": "\\(\\dbinom94=126\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B, C and D keep people who should be removed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "excluded",
+                  "note": "Combine both conditions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "126",
+                "210",
+                "252",
+                "330"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12c",
             "origin": "teacher"
           }
         }

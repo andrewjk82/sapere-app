@@ -13504,6 +13504,228 @@
             "\\(\\cos^{-1}(0.08)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Triangle \\(ABC\\) has vertices \\(A(-4,7)\\), \\(B(3,6)\\) and \\(C(-5,0)\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "penrith2022-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\) in column vector form.",
+              "hint": "End point minus start point.",
+              "steps": [
+                {
+                  "explain": "Subtract the coordinates of A from those of B.",
+                  "work": "\\(\\overrightarrow{AB}=\\dbinom{3-(-4)}{6-7}=\\dbinom{7}{-1}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><line x1=\"124.0\" y1=\"52.0\" x2=\"284.1\" y2=\"74.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,76.0 281.5,78.5 282.7,70.6\" fill=\"#dc2626\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"101.1\" y2=\"212.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,220.0 97.5,209.5 105.4,210.7\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the coordinates of A from those of C.",
+                  "work": "\\(\\overrightarrow{AC}=\\dbinom{-5-(-4)}{0-7}=\\dbinom{-1}{-7}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><line x1=\"124.0\" y1=\"52.0\" x2=\"284.1\" y2=\"74.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,76.0 281.5,78.5 282.7,70.6\" fill=\"#dc2626\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"101.1\" y2=\"212.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,220.0 97.5,209.5 105.4,210.7\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is reversed. C adds. D has sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "column vector",
+                  "note": "B − A, C − A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dbinom{7}{-1}\\), \\(\\dbinom{-1}{-7}\\)",
+                "\\(\\dbinom{-7}{1}\\), \\(\\dbinom{1}{7}\\)",
+                "\\(\\dbinom{-1}{13}\\), \\(\\dbinom{-9}{7}\\)",
+                "\\(\\dbinom{7}{1}\\), \\(\\dbinom{-1}{7}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q11cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the magnitude of \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+              "hint": "Use Pythagoras.",
+              "steps": [
+                {
+                  "explain": "Square the components of AB and add.",
+                  "work": "\\(|\\overrightarrow{AB}|=\\sqrt{49+1}=\\sqrt{50}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><line x1=\"124.0\" y1=\"52.0\" x2=\"284.1\" y2=\"74.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,76.0 281.5,78.5 282.7,70.6\" fill=\"#dc2626\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"101.1\" y2=\"212.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,220.0 97.5,209.5 105.4,210.7\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Do the same for AC.",
+                  "work": "\\(|\\overrightarrow{AC}|=\\sqrt{1+49}=\\sqrt{50}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><line x1=\"124.0\" y1=\"52.0\" x2=\"284.1\" y2=\"74.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,76.0 281.5,78.5 282.7,70.6\" fill=\"#dc2626\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"101.1\" y2=\"212.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,220.0 97.5,209.5 105.4,210.7\" fill=\"#2563eb\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\sqrt{50}=5\\sqrt2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and D subtract a square. C forgets the root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "magnitude",
+                  "note": "√(x² + y²)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\sqrt2\\) and \\(5\\sqrt2\\)",
+                "\\(4\\sqrt3\\) and \\(4\\sqrt3\\)",
+                "\\(50\\) and \\(50\\)",
+                "\\(\\sqrt{48}\\) and \\(\\sqrt{50}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q11ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\angle BAC\\).",
+              "hint": "Use the dot product.",
+              "steps": [
+                {
+                  "explain": "Find the dot product of the two vectors from A.",
+                  "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-7+7=0\\)"
+                },
+                {
+                  "explain": "Use the formula for the cosine of the angle.",
+                  "work": "\\(\\cos\\theta=\\dfrac{0}{5\\sqrt2\\times5\\sqrt2}=0\\)"
+                },
+                {
+                  "explain": "So the angle is a right angle.",
+                  "work": "\\(\\angle BAC=90^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><polyline points=\"140.6,54.4 138.3,71.0 121.6,68.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other angles do not have cosine 0."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Zero dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(90^\\circ\\)",
+                "\\(60^\\circ\\)",
+                "\\(45^\\circ\\)",
+                "\\(120^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q11civ",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence calculate the area of the triangle.",
+              "hint": "The two sides from A are perpendicular.",
+              "steps": [
+                {
+                  "explain": "With a right angle at A, the two sides are base and height.",
+                  "work": "\\(\\text{Area}=\\dfrac12\\times AB\\times AC\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"52.0\" y1=\"220.0\" x2=\"334.4\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"340.0,220.0 333.0,222.8 333.0,217.2\" fill=\"#1e293b\"/><line x1=\"220.0\" y1=\"248.8\" x2=\"220.0\" y2=\"24.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"220.0,18.4 222.8,25.4 217.2,25.4\" fill=\"#1e293b\"/><text x=\"349.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"220.0\" y=\"11.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"124.0\" y1=\"52.0\" x2=\"292.0\" y2=\"76.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"124.0\" y1=\"52.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"76.0\" x2=\"100.0\" y2=\"220.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"124.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"292.0\" cy=\"76.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"100.0\" cy=\"220.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A(−4, 7)</text><text x=\"320.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B(3, 6)</text><text x=\"96.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C(−5, 0)</text><polyline points=\"140.6,54.4 138.3,71.0 121.6,68.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac12\\times5\\sqrt2\\times5\\sqrt2\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(25\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the half. C and D miscalculate the surds."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "½ × base × height."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "25 units²",
+                "50 units²",
+                "12.5 units²",
+                "\\(25\\sqrt2\\) units²"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16051,6 +16273,57 @@
             "\\(-\\dfrac{10}{17}\\underset{\\sim}{i}+\\dfrac{40}{17}\\underset{\\sim}{j}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "penrith2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The scalar projection of the vector \\(\\underset{\\sim}{a}=\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\) in the direction of the vector \\(\\underset{\\sim}{b}\\) is \\(\\dfrac{11}{\\sqrt{13}}\\). Which of the following could be equal to \\(\\underset{\\sim}{b}\\)?",
+          "hint": "Scalar projection is (a · b)/|b|.",
+          "steps": [
+            {
+              "explain": "The scalar projection of a onto b is the dot product divided by the length of b.",
+              "work": "\\(\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "The bottom is √13, so b has squared length 13.",
+              "work": "\\(|\\underset{\\sim}{b}|^2=13\\ \\Rightarrow\\ \\text{A or B}\\)"
+            },
+            {
+              "explain": "Test A.",
+              "work": "\\(2+12=14\\)"
+            },
+            {
+              "explain": "Test B.",
+              "work": "\\(3+8=11\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C and D have length 5, not √13."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "scalar projection",
+              "note": "Divide by |b|."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)",
+            "\\(3\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)",
+            "\\(3\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\)",
+            "\\(4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 1
         }
       ]
     }

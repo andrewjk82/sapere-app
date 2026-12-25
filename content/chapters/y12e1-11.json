@@ -4780,6 +4780,53 @@
             "\\(\\dfrac{5\\pi}{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain and range of the function \\(f(x)=3\\cos^{-1}\\dfrac x2\\)?",
+          "hint": "Start from the domain and range of inverse cosine.",
+          "steps": [
+            {
+              "explain": "The input of inverse cosine must lie between −1 and 1.",
+              "work": "\\(-1\\le\\dfrac x2\\le1\\)"
+            },
+            {
+              "explain": "Solve for x.",
+              "work": "\\(-2\\le x\\le2\\)"
+            },
+            {
+              "explain": "Inverse cosine gives values from 0 to π, and the 3 stretches them.",
+              "work": "\\(0\\le f(x)\\le3\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A divides by 3. B confuses it with sine. C halves the domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Input then output."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "D: \\([-2,2]\\), R: \\(\\left[0,\\dfrac\\pi3\\right]\\)",
+            "D: \\([-2,2]\\), R: \\([-3,3]\\)",
+            "D: \\([0,2]\\), R: \\([0,3\\pi]\\)",
+            "D: \\([-2,2]\\), R: \\([0,3\\pi]\\)"
+          ],
+          "answer": 3
         }
       ]
     }

@@ -6905,6 +6905,103 @@
           },
           "answer": "LHS = (1 − t²)/(2t) + t/2 = (1 − t² + t²)/(2t) = 1/(2t) = ½ cot(θ/2) = RHS.",
           "manual": true
+        },
+        {
+          "id": "penrith2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(\\cos\\alpha=-\\dfrac34\\), where \\(\\dfrac\\pi2\\le\\alpha\\le\\pi\\), what is the exact value of \\(\\sin2\\alpha\\)?",
+          "hint": "Find sin α first, with the correct sign.",
+          "steps": [
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\sin^2\\alpha=1-\\dfrac9{16}=\\dfrac7{16}\\)"
+            },
+            {
+              "explain": "In the second quadrant sine is positive.",
+              "work": "\\(\\sin\\alpha=\\dfrac{\\sqrt7}{4}\\)"
+            },
+            {
+              "explain": "Use the double angle formula.",
+              "work": "\\(\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2\\times\\dfrac{\\sqrt7}{4}\\times\\left(-\\dfrac34\\right)=-\\dfrac{3\\sqrt7}{8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C and D are bigger than 1, which sine can never be."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Quadrant gives the sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-3\\sqrt7}{8}\\)",
+            "\\(\\dfrac{3\\sqrt7}{8}\\)",
+            "\\(\\dfrac{15}{8}\\)",
+            "\\(\\dfrac{30}{8}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q12a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that \\(\\tan\\left(\\dfrac\\pi8\\right)=\\sqrt2-1\\)",
+          "hint": "Double π/8 to get π/4.",
+          "steps": [
+            {
+              "explain": "π/4 is twice π/8, so use the double angle formula for tan.",
+              "work": "\\(\\tan\\dfrac\\pi4=\\dfrac{2t}{1-t^2},\\quad t=\\tan\\dfrac\\pi8\\)"
+            },
+            {
+              "explain": "The left side equals 1.",
+              "work": "\\(1-t^2=2t\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic.",
+              "work": "\\(t^2+2t-1=0\\)"
+            },
+            {
+              "explain": "Use the quadratic formula.",
+              "work": "\\(t=\\dfrac{-2\\pm\\sqrt8}{2}=-1\\pm\\sqrt2\\)"
+            },
+            {
+              "explain": "π/8 is acute, so the tangent is positive.",
+              "work": "\\(\\tan\\dfrac\\pi8=\\sqrt2-1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Double angle for tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "With t = tan(π/8): 1 = 2t/(1 − t²), so t² + 2t − 1 = 0 and t = −1 ± √2. Since π/8 is acute, t = √2 − 1.",
+          "manual": true
         }
       ]
     },
@@ -16374,6 +16471,125 @@
             "\\(x=0,\\ \\dfrac{4\\pi}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The equation \\(I(t)=4\\sin0.02t+8\\cos0.02t\\) measures the current, \\(I\\) amperes, in a particular circuit after \\(t\\) seconds.",
+          "parts": [
+            {
+              "id": "penrith2022-e1-q13ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express the function in the form \\(I(t)=A\\sin(at+b)\\), for \\(0\\le b\\le\\dfrac\\pi2\\).",
+              "hint": "Expand A sin(at + b) and compare.",
+              "steps": [
+                {
+                  "explain": "Expand the target form.",
+                  "work": "\\(A\\sin at\\cos b+A\\cos at\\sin b\\)"
+                },
+                {
+                  "explain": "Compare with the given expression.",
+                  "work": "\\(a=0.02,\\ A\\cos b=4,\\ A\\sin b=8\\)"
+                },
+                {
+                  "explain": "Square and add.",
+                  "work": "\\(A=\\sqrt{16+64}=4\\sqrt5\\)"
+                },
+                {
+                  "explain": "Divide the two equations.",
+                  "work": "\\(\\tan b=2\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(I(t)=4\\sqrt5\\sin(0.02t+\\tan^{-1}2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B inverts the ratio. C adds the coefficients. D forgets the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4\\sqrt5\\sin(0.02t+\\tan^{-1}2)\\)",
+                "\\(4\\sqrt5\\sin\\left(0.02t+\\tan^{-1}\\dfrac12\\right)\\)",
+                "\\(12\\sin(0.02t+\\tan^{-1}2)\\)",
+                "\\(80\\sin(0.02t+\\tan^{-1}2)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2022-e1-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "When does the current first reach its maximum value?",
+              "hint": "Sine is first 1 at π/2.",
+              "steps": [
+                {
+                  "explain": "The maximum happens when the sine equals 1.",
+                  "work": "\\(0.02t+\\tan^{-1}2=\\dfrac\\pi2\\)"
+                },
+                {
+                  "explain": "Make 0.02t the subject, working in radians.",
+                  "work": "\\(0.02t=\\dfrac\\pi2-1.107=0.464\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(t\\approx23.2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores b. C uses the other angle. D is b itself."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum value",
+                  "note": "sin = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "after about 23.2 s",
+                "after about 78.5 s",
+                "after about 55.4 s",
+                "after about 1.1 s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     }

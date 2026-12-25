@@ -11447,6 +11447,57 @@
             "\\(\\dfrac{\\pi}{12}-\\dfrac18\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which integral is obtained when the substitution \\(u=e^x\\) is applied to \\(\\int_0^1\\dfrac{e^x}{1+e^{2x}}\\,dx\\)?",
+          "hint": "Change the limits as well as the variable.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution to replace dx.",
+              "work": "\\(du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "The bottom contains e to the 2x, which is u squared.",
+              "work": "\\(e^{2x}=u^2\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=1,\\quad x=1\\Rightarrow u=e\\)"
+            },
+            {
+              "explain": "Write the new integral.",
+              "work": "\\(\\int_1^e\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C keep the old limits. B and C do not square u."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\int_0^1\\dfrac{du}{1+u^2}\\)",
+            "\\(\\int_1^e\\dfrac{du}{1+u}\\)",
+            "\\(\\int_0^1\\dfrac{du}{1+u}\\)",
+            "\\(\\int_1^e\\dfrac{du}{1+u^2}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -17197,6 +17248,52 @@
             "\\(-\\dfrac15\\cos10\\theta+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2022-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\int_{\\frac\\pi8}^{\\frac{5\\pi}{4}}\\sin^23x\\,dx=\\dfrac{9\\pi}{16}+\\dfrac1{12}+\\dfrac{\\sqrt2}{24}\\)",
+          "hint": "Use sin²θ = ½(1 − cos 2θ).",
+          "steps": [
+            {
+              "explain": "Rewrite sin² with the double angle so it can be integrated.",
+              "work": "\\(\\sin^23x=\\dfrac12-\\dfrac12\\cos6x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac x2-\\dfrac{\\sin6x}{12}\\right]_{\\frac\\pi8}^{\\frac{5\\pi}4}\\)"
+            },
+            {
+              "explain": "Upper limit; sin of 15π/2 is −1.",
+              "work": "\\(\\dfrac{5\\pi}{8}+\\dfrac1{12}\\)"
+            },
+            {
+              "explain": "Lower limit; sin of 3π/4 is √2/2.",
+              "work": "\\(\\dfrac\\pi{16}-\\dfrac{\\sqrt2}{24}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{9\\pi}{16}+\\dfrac1{12}+\\dfrac{\\sqrt2}{24}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith 2022 Trial HSC Mathematics Extension 1",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "The integral is [x/2 − sin 6x/12] from π/8 to 5π/4 = (5π/8 + 1/12) − (π/16 − √2/24), which gives the result.",
+          "manual": true
         }
       ]
     }
