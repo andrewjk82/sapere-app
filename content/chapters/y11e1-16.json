@@ -7514,6 +7514,10 @@
               "hint": "Find sin θ first, with the correct sign.",
               "steps": [
                 {
+                  "explain": "The quadrant given decides the sign of \\(\\sin\\theta\\).",
+                  "work": "\\(\\dfrac{3\\pi}{2}\\le\\theta\\le2\\pi\\)"
+                },
+                {
                   "explain": "θ is in the fourth quadrant, where cosine is positive and sine is negative.",
                   "work": "\\(\\sin\\theta<0\\)"
                 },
@@ -7525,12 +7529,20 @@
                   }
                 },
                 {
+                  "explain": "Pythagoras gives the missing side of the triangle.",
+                  "work": "\\(\\text{opposite}=\\sqrt{25-9}=4\\)"
+                },
+                {
                   "explain": "Write the double angle formula for sine.",
                   "work": "\\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\)"
                 },
                 {
                   "explain": "Substitute both values.",
                   "work": "\\(2\\times\\left(-\\dfrac{4}{5}\\right)\\times\\dfrac{3}{5}=-\\dfrac{24}{25}\\)"
+                },
+                {
+                  "explain": "Multiply numerators and denominators.",
+                  "work": "\\(2\\times4\\times3=24,\\quad5\\times5=25\\)"
                 }
               ],
               "keyPoints": [
@@ -7559,6 +7571,10 @@
               "hint": "Use the compound angle formula for cos(θ + 2θ).",
               "steps": [
                 {
+                  "explain": "Split the angle \\(3\\theta\\) so that known ratios can be used.",
+                  "work": "\\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\)"
+                },
+                {
                   "explain": "Expand with the compound angle formula.",
                   "work": "\\(\\cos3\\theta=\\cos\\theta\\cos2\\theta-\\sin\\theta\\sin2\\theta\\)"
                 },
@@ -7567,12 +7583,24 @@
                   "work": "\\(\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=\\dfrac{9}{25}-\\dfrac{16}{25}=-\\dfrac{7}{25}\\)"
                 },
                 {
+                  "explain": "Square each ratio. A negative number squared is positive.",
+                  "work": "\\(\\left(-\\dfrac45\\right)^2=\\dfrac{16}{25}\\)"
+                },
+                {
                   "explain": "Substitute all four values. sin 2θ comes from part (i).",
                   "work": "\\(\\cos3\\theta=\\dfrac{3}{5}\\left(-\\dfrac{7}{25}\\right)-\\left(-\\dfrac{4}{5}\\right)\\left(-\\dfrac{24}{25}\\right)\\)"
                 },
                 {
+                  "explain": "Keep every negative sign inside brackets when substituting.",
+                  "work": "\\(\\sin2\\theta=-\\dfrac{24}{25}\\)"
+                },
+                {
                   "explain": "Multiply and add.",
                   "work": "\\(-\\dfrac{21}{125}-\\dfrac{96}{125}=-\\dfrac{117}{125}\\)"
+                },
+                {
+                  "explain": "A negative times a negative is positive, and it is then subtracted.",
+                  "work": "\\(\\left(-\\dfrac45\\right)\\left(-\\dfrac{24}{25}\\right)=\\dfrac{96}{125}\\)"
                 }
               ],
               "keyPoints": [

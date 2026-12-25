@@ -4895,6 +4895,10 @@
           "hint": "The input of arcsin must lie from −1 to 1.",
           "steps": [
             {
+              "explain": "The domain of \\(\\arcsin u\\) is \\(-1\\le u\\le1\\).",
+              "work": "\\(u=1-5x\\)"
+            },
+            {
               "explain": "Inverse sine only accepts inputs from −1 to 1, so put the whole input in that interval.",
               "work": "\\(-1\\le1-5x\\le1\\)"
             },
@@ -4909,6 +4913,10 @@
             {
               "explain": "Write it in the usual order. The factor ½ changes only the range.",
               "work": "\\(0\\le x\\le\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Check the ends.",
+              "work": "\\(x=0:\\ u=1\\)\n\\(x=\\dfrac25:\\ u=-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",

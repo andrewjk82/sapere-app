@@ -7157,12 +7157,24 @@
               "hint": "Substitute x = α, then differentiate and substitute again.",
               "steps": [
                 {
+                  "explain": "Set \\(x=\\alpha\\) to remove the bracket \\((x-\\alpha)\\). Each term containing it becomes zero.",
+                  "work": "\\(p(x)=(x-\\alpha)^2Q(x)+R_2(x-\\alpha)+R_1\\)"
+                },
+                {
                   "explain": "Substitute x = α. Every term containing (x − α) becomes zero.",
                   "work": "\\(p(\\alpha)=0+0+R_1\\)\n\\(R_1=p(\\alpha)\\)"
                 },
                 {
+                  "explain": "Differentiate each of the three terms. The product rule is \\((uv)'=u'v+uv'\\).",
+                  "work": "\\(u=(x-\\alpha)^2,\\quad u'=2(x-\\alpha)\\)"
+                },
+                {
                   "explain": "Differentiate the identity, using the product rule on the first term.",
                   "work": "\\(p'(x)=2(x-\\alpha)Q(x)+(x-\\alpha)^2Q'(x)+R_2\\)"
+                },
+                {
+                  "explain": "The first two terms still contain \\((x-\\alpha)\\), so they vanish at \\(x=\\alpha\\).",
+                  "work": "\\(2(0)Q(\\alpha)+0^2Q'(\\alpha)=0\\)"
                 },
                 {
                   "explain": "Substitute x = α again.",
@@ -7199,12 +7211,24 @@
               "hint": "Use part (i) with α = 1.",
               "steps": [
                 {
+                  "explain": "Divisible by \\((x-1)^2\\) means the remainder is zero. Use part (i) with \\(\\alpha=1\\).",
+                  "work": "\\(R_1=p(1),\\quad R_2=p'(1)\\)"
+                },
+                {
                   "explain": "Name the polynomial.",
                   "work": "\\(p(x)=x^n-n(x-1)-1\\)"
                 },
                 {
+                  "explain": "Substitute \\(x=1\\). Any power of 1 is 1.",
+                  "work": "\\(1^n-n(1-1)-1\\)"
+                },
+                {
                   "explain": "By part (i) the remainder on division by (x − 1)² is found from p(1) and p′(1). First p(1).",
                   "work": "\\(p(1)=1-0-1=0\\)"
+                },
+                {
+                  "explain": "The derivative of \\(x^n\\) is \\(nx^{n-1}\\), and the derivative of \\(-n(x-1)\\) is \\(-n\\).",
+                  "work": "\\(p'(x)=nx^{n-1}-n\\)"
                 },
                 {
                   "explain": "Differentiate.",
@@ -7245,12 +7269,24 @@
               "hint": "Choose x so that (x − 1)² = 225.",
               "steps": [
                 {
+                  "explain": "'Deduce' means use part (ii) with a special value of \\(x\\).",
+                  "work": "\\((x-1)^2=225\\)"
+                },
+                {
                   "explain": "Since 225 = 15², we need x − 1 = 15.",
                   "work": "\\(x=16\\)"
                 },
                 {
+                  "explain": "Take the square root of 225 and add 1.",
+                  "work": "\\(x-1=15\\)"
+                },
+                {
                   "explain": "Rewrite the power.",
                   "work": "\\(2^{4n}=(2^4)^n=16^n\\)"
+                },
+                {
+                  "explain": "Use the index law \\((a^m)^n=a^{mn}\\).",
+                  "work": "\\(16^n=2^{4n}\\)"
                 },
                 {
                   "explain": "So the expression is the polynomial of part (ii) at x = 16.",
@@ -7259,6 +7295,10 @@
                 {
                   "explain": "p(x) = (x − 1)²Q(x), and Q(16) is an integer because the coefficients are integers.",
                   "work": "\\(2^{4n}-15n-1=225\\,Q(16)\\)"
+                },
+                {
+                  "explain": "A multiple of 225 is divisible by 225, which finishes the proof.",
+                  "work": "\\(225\\mid 2^{4n}-15n-1\\)"
                 }
               ],
               "keyPoints": [
@@ -12749,12 +12789,20 @@
           "hint": "Look at the coefficient of x⁴.",
           "steps": [
             {
+              "explain": "We do not need to find the zeros. The sum of zeros comes straight from the coefficients.",
+              "work": "\\(ax^5+bx^4+\\ldots\\)"
+            },
+            {
               "explain": "For a polynomial with leading coefficient a and next coefficient b, the sum of all the zeroes is −b/a.",
               "work": "\\(\\text{sum}=-\\dfrac{b}{a}\\)"
             },
             {
               "explain": "The leading term is 4x⁵, so a = 4.",
               "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "Watch for a missing power. Write it in with coefficient zero.",
+              "work": "\\(b=0\\)"
             },
             {
               "explain": "The next power down is x⁴. There is no x⁴ term, so its coefficient is 0.",

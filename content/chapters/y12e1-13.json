@@ -11117,6 +11117,10 @@
           "hint": "It is a washer: outer radius 4, inner radius eʸ.",
           "steps": [
             {
+              "explain": "Volumes about the y-axis use \\(dy\\), so both boundaries must be functions of \\(y\\).",
+              "work": "\\(V=\\pi\\int(R^2-r^2)\\,dy\\)"
+            },
+            {
               "explain": "Rotation about the y-axis needs x in terms of y.",
               "work": "\\(y=\\ln x\\Rightarrow x=e^y\\)"
             },
@@ -11128,12 +11132,28 @@
               }
             },
             {
+              "explain": "Find the y-limits from the corners of the region.",
+              "work": "\\(x=1:\\ y=0\\)\n\\(x=4:\\ y=\\ln4\\)"
+            },
+            {
+              "explain": "Square each radius.",
+              "work": "\\(R^2=16,\\quad r^2=(e^y)^2=e^{2y}\\)"
+            },
+            {
               "explain": "The region goes from y = 0 up to y = ln 4.",
               "work": "\\(V=\\pi\\int_0^{\\ln4}\\left(16-e^{2y}\\right)dy\\)"
             },
             {
+              "explain": "The integral of \\(e^{2y}\\) is \\(\\dfrac12e^{2y}\\).",
+              "work": "\\(\\int(16-e^{2y})\\,dy=16y-\\dfrac12e^{2y}\\)"
+            },
+            {
               "explain": "Integrate.",
               "work": "\\(\\pi\\left[16y-\\dfrac{e^{2y}}{2}\\right]_0^{\\ln4}\\)"
+            },
+            {
+              "explain": "At the lower limit the bracket is \\(0-\\dfrac12\\).",
+              "work": "\\(e^0=1\\)"
             },
             {
               "explain": "Substitute. e^(2 ln 4) = 16.",

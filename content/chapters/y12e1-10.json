@@ -2972,8 +2972,16 @@
           "hint": "Resolve along and perpendicular to the 100 N force.",
           "steps": [
             {
+              "explain": "Draw all forces from the point \\(A\\) and split each into horizontal and vertical parts.",
+              "work": "\\(\\cos\\alpha=\\dfrac45\\)"
+            },
+            {
               "explain": "Take the direction opposite to the 100 N force (to the right) as positive.",
               "work": "\\(100\\ \\text{N}\\to-100\\)"
+            },
+            {
+              "explain": "The two 50 N forces make the same angle above and below the horizontal.",
+              "work": "\\(\\sin\\alpha=\\dfrac35,\\quad50\\times\\dfrac35=30\\)"
             },
             {
               "explain": "The vertical parts of the two 50 N forces are equal and opposite, so they cancel.",
@@ -2993,6 +3001,10 @@
             {
               "explain": "The negative sign means the resultant points to the left, like the 100 N force.",
               "work": "\\(20\\ \\text{N to the left}\\)"
+            },
+            {
+              "explain": "Magnitude is the size of the answer, and the direction comes from its sign.",
+              "work": "\\(|-20|=20\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9277,8 +9289,16 @@
           "hint": "Split the speed into horizontal and vertical parts.",
           "steps": [
             {
+              "explain": "Initial conditions means the values at \\(t=0\\) for velocity, together with the acceleration.",
+              "work": "\\(V=60,\\quad\\theta=30^\\circ\\)"
+            },
+            {
               "explain": "Gravity acts only downwards, so the horizontal acceleration is 0 and the vertical one is −10.",
               "work": "\\(\\ddot x=0,\\quad\\ddot y=-10\\)"
+            },
+            {
+              "explain": "Use the exact values.",
+              "work": "\\(\\cos30^\\circ=\\dfrac{\\sqrt3}{2},\\quad\\sin30^\\circ=\\dfrac12\\)"
             },
             {
               "explain": "The horizontal component of the velocity uses cosine.",
@@ -9328,6 +9348,10 @@
           "hint": "Differentiate to get the velocity, then find T.",
           "steps": [
             {
+              "explain": "Differentiate each component with respect to \\(t\\). \\(V\\) is a constant.",
+              "work": "\\(\\dfrac{d}{dt}\\left(\\dfrac12Vt-5t^2\\right)=\\dfrac12V-10t\\)"
+            },
+            {
               "explain": "Velocity is the derivative of position.",
               "work": "\\(\\underset{\\sim}{v}=\\begin{pmatrix}\\dfrac{\\sqrt3}{2}V\\\\ \\dfrac{1}{2}V-10t\\end{pmatrix}\\)"
             },
@@ -9336,12 +9360,24 @@
               "work": "\\(\\dfrac{V}{2}-10T=0\\)\n\\(T=\\dfrac{V}{20}\\)"
             },
             {
+              "explain": "Two thirds of \\(T\\).",
+              "work": "\\(\\dfrac23\\times\\dfrac{V}{20}=\\dfrac{V}{30}\\)"
+            },
+            {
               "explain": "Find the required time.",
               "work": "\\(\\dfrac{2}{3}T=\\dfrac{V}{30}\\)"
             },
             {
+              "explain": "Substitute \\(t=\\dfrac{V}{30}\\).",
+              "work": "\\(10\\times\\dfrac{V}{30}=\\dfrac{V}{3}\\)"
+            },
+            {
               "explain": "Put this time into the vertical velocity. The horizontal velocity does not change.",
               "work": "\\(\\dot y=\\dfrac{V}{2}-\\dfrac{V}{3}=\\dfrac{V}{6}\\)"
+            },
+            {
+              "explain": "Square each component. Use denominator 36.",
+              "work": "\\(\\dfrac{3V^2}{4}=\\dfrac{27V^2}{36}\\)"
             },
             {
               "explain": "Speed is the magnitude of the velocity.",

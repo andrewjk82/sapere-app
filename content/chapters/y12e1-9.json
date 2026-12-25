@@ -6775,6 +6775,10 @@
           "hint": "Change the angle so it is measured from the positive x-axis.",
           "steps": [
             {
+              "explain": "Measure the direction from the positive x-axis, which is where \\(\\underset{\\sim}{i}\\) points.",
+              "work": "\\(\\theta=90^\\circ+150^\\circ\\)"
+            },
+            {
               "explain": "The positive y-axis is at 90° from the positive x-axis, so add 90° to the given angle.",
               "work": "\\(90^\\circ+150^\\circ=240^\\circ\\)"
             },
@@ -6788,6 +6792,10 @@
             {
               "explain": "A unit vector has length 1, so the length 2√3 is not used.",
               "work": "\\(\\underset{\\sim}{u}=\\cos240^\\circ\\,\\underset{\\sim}{i}+\\sin240^\\circ\\,\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Reference angle \\(60^\\circ\\).",
+              "work": "\\(\\cos240^\\circ=-\\dfrac12,\\quad\\sin240^\\circ=-\\dfrac{\\sqrt3}{2}\\)"
             },
             {
               "explain": "Use the exact values.",
@@ -17930,8 +17938,16 @@
           "hint": "Use (F·w / w·w) w.",
           "steps": [
             {
+              "explain": "The projection is a vector along \\(\\underset{\\sim}{w}\\).",
+              "work": "\\(\\underset{\\sim}{w}=(1,1),\\quad\\underset{\\sim}{F}=(a,b)\\)"
+            },
+            {
               "explain": "The vector projection of F onto w is a multiple of w.",
               "work": "\\(\\text{proj}_{\\underset{\\sim}{w}}\\underset{\\sim}{F}=\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{w}}{\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}}\\underset{\\sim}{w}\\)"
+            },
+            {
+              "explain": "Multiply matching components and add.",
+              "work": "\\(a\\times1+b\\times1\\)"
             },
             {
               "explain": "Work out the dot product with w = (1, 1).",

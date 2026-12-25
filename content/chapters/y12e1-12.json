@@ -6712,8 +6712,16 @@
           "hint": "Complete the square in the denominator.",
           "steps": [
             {
+              "explain": "Check the discriminant to see that the quadratic never equals zero.",
+              "work": "\\(6^2-4\\times13=-16<0\\)"
+            },
+            {
               "explain": "A primitive is an antiderivative. The denominator has no real zeros, so complete the square.",
               "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
+            },
+            {
+              "explain": "Halve the coefficient of \\(x\\), square it, then add and subtract it.",
+              "work": "\\(x^2+6x+9+4\\)"
             },
             {
               "explain": "This has the form f′(x) over a² + f(x)², with a = 2 and f(x) = x + 3.",
@@ -6726,6 +6734,10 @@
             {
               "explain": "Apply the formula.",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
+            },
+            {
+              "explain": "Differentiate the answer mentally to check: the chain rule gives back the integrand.",
+              "work": "\\(\\dfrac12\\times\\dfrac{\\frac12}{1+\\left(\\frac{x+3}{2}\\right)^2}=\\dfrac{1}{4+(x+3)^2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12587,8 +12599,16 @@
           "hint": "Split the fraction into two powers of x + 6.",
           "steps": [
             {
+              "explain": "The hint makes the numerator match the expression under the root.",
+              "work": "\\(x+5=(x+6)-1\\)"
+            },
+            {
               "explain": "Rewrite the top so that it contains x + 6.",
               "work": "\\(\\dfrac{x+6-1}{\\sqrt{x+6}}\\)"
+            },
+            {
+              "explain": "Use \\(\\dfrac{u}{\\sqrt u}=u^{\\frac12}\\) and \\(\\dfrac{1}{\\sqrt u}=u^{-\\dfrac12}\\).",
+              "work": "\\(u=x+6\\)"
             },
             {
               "explain": "Divide each term by the root.",
@@ -12597,6 +12617,10 @@
             {
               "explain": "Integrate the first term: raise the power by 1 and divide by the new power.",
               "work": "\\(\\int(x+6)^{\\frac{1}{2}}dx=\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}\\)"
+            },
+            {
+              "explain": "The new power is \\(\\dfrac12\\), and dividing by \\(\\dfrac12\\) is multiplying by 2.",
+              "work": "\\(-\\dfrac12+1=\\dfrac12\\)"
             },
             {
               "explain": "Integrate the second term the same way.",

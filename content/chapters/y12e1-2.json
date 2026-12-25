@@ -2849,6 +2849,10 @@
               "hint": "Use 2 cos A sin B = sin(A + B) − sin(A − B).",
               "steps": [
                 {
+                  "explain": "Induction: check the first case, assume case \\(k\\), then prove case \\(k+1\\).",
+                  "work": "\\(\\text{LHS}(1)=\\cos\\theta\\)"
+                },
+                {
                   "explain": "Check n = 1.",
                   "work": "\\(\\dfrac{\\sin2\\theta}{2\\sin\\theta}=\\dfrac{2\\sin\\theta\\cos\\theta}{2\\sin\\theta}=\\cos\\theta\\)"
                 },
@@ -2857,12 +2861,24 @@
                   "work": "\\(\\cos\\theta+\\dots+\\cos(2k-1)\\theta=\\dfrac{\\sin2k\\theta}{2\\sin\\theta}\\)"
                 },
                 {
+                  "explain": "The next term is found by putting \\(n=k+1\\) into \\((2n-1)\\theta\\).",
+                  "work": "\\((2(k+1)-1)\\theta=(2k+1)\\theta\\)"
+                },
+                {
                   "explain": "For n = k + 1 add the next term to both sides.",
                   "work": "\\(\\dfrac{\\sin2k\\theta}{2\\sin\\theta}+\\cos(2k+1)\\theta\\)"
                 },
                 {
                   "explain": "Use a common denominator.",
                   "work": "\\(\\dfrac{\\sin2k\\theta+2\\sin\\theta\\cos(2k+1)\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "The formula is:",
+                  "work": "\\(2\\cos A\\sin B=\\sin(A+B)-\\sin(A-B)\\)"
+                },
+                {
+                  "explain": "Take \\(A=(2k+1)\\theta\\) and \\(B=\\theta\\).",
+                  "work": "\\(A+B=(2k+2)\\theta,\\quad A-B=2k\\theta\\)"
                 },
                 {
                   "explain": "Apply the product to sum formula.",
@@ -2903,8 +2919,16 @@
               "hint": "Take n = 3 in part (i).",
               "steps": [
                 {
+                  "explain": "Three terms on the left means \\(n=3\\) in part (i).",
+                  "work": "\\(2n-1=5\\Rightarrow n=3\\)"
+                },
+                {
                   "explain": "The left side has three terms, so use n = 3.",
                   "work": "\\(\\cos\\theta+\\cos3\\theta+\\cos5\\theta=\\dfrac{\\sin6\\theta}{2\\sin\\theta}\\)"
+                },
+                {
+                  "explain": "Use the reduction formulas for angles near \\(\\dfrac{3\\pi}{2}\\) and \\(\\dfrac{5\\pi}{2}\\).",
+                  "work": "\\(\\cos\\left(\\dfrac{\\pi}{2}-x\\right)=\\sin x\\)"
                 },
                 {
                   "explain": "Put θ = π/2 − x into each term on the left.",
@@ -2945,6 +2969,10 @@
               "hint": "Simplify the fraction before integrating.",
               "steps": [
                 {
+                  "explain": "The integrand is a fraction whose top and bottom both simplify using the earlier parts.",
+                  "work": "\\(\\text{top: part (ii)},\\quad\\text{bottom: part (i)}\\)"
+                },
+                {
                   "explain": "The numerator was found in part (ii).",
                   "work": "\\(\\dfrac{\\sin6x}{2\\cos x}\\)"
                 },
@@ -2953,12 +2981,24 @@
                   "work": "\\(\\dfrac{\\sin6x}{2\\sin x}\\)"
                 },
                 {
+                  "explain": "Dividing by a fraction means multiplying by its reciprocal.",
+                  "work": "\\(\\dfrac{\\sin6x}{2\\cos x}\\times\\dfrac{2\\sin x}{\\sin6x}\\)"
+                },
+                {
                   "explain": "Divide: sin 6x and 2 cancel.",
                   "work": "\\(\\dfrac{\\sin x}{\\cos x}=\\tan x\\)"
                 },
                 {
+                  "explain": "Use the Pythagorean identity.",
+                  "work": "\\(\\tan^2x=\\sec^2x-1\\)"
+                },
+                {
                   "explain": "Rewrite tan²x so it can be integrated.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{3}}(\\sec^2x-1)\\,dx\\)"
+                },
+                {
+                  "explain": "Use the exact value of tangent.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{3}=\\sqrt3\\)"
                 },
                 {
                   "explain": "Integrate and substitute the limits.",

@@ -2249,8 +2249,16 @@
           "hint": "Sketch the cubic and watch the sign of the leading term.",
           "steps": [
             {
+              "explain": "A product changes sign only where one of its factors is zero.",
+              "work": "\\(x+3=0,\\ x-1=0,\\ 2-x=0\\)"
+            },
+            {
               "explain": "The zeros of the cubic are where each bracket is zero.",
               "work": "\\(x=-3,\\ 1,\\ 2\\)"
+            },
+            {
+              "explain": "Multiply the leading terms of the three brackets.",
+              "work": "\\(x\\times x\\times(-x)=-x^3\\)"
             },
             {
               "explain": "The factor (2 − x) makes the leading term negative, so the graph starts high on the left and ends low on the right.",
@@ -2263,6 +2271,10 @@
             {
               "explain": "Check with x = 0: 3 × (−1) × 2 = −6, which is negative, as expected.",
               "work": "\\(x<-3\\ \\text{or}\\ 1<x<2\\)"
+            },
+            {
+              "explain": "The end points are excluded because the sign is strictly greater than zero.",
+              "work": "\\(x\\ne-3,\\ 1,\\ 2\\)"
             },
             {
               "explain": "Why are the other options wrong?",

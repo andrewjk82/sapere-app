@@ -1421,8 +1421,16 @@
               "hint": "Multiply up by 2x², then differentiate.",
               "steps": [
                 {
+                  "explain": "To show a function is a solution, substitute it, or rearrange it and differentiate.",
+                  "work": "\\(y=\\dfrac{1}{2x^2}\\int f(x)\\,dx\\)"
+                },
+                {
                   "explain": "Multiply both sides by 2x² so there is no fraction.",
                   "work": "\\(2x^2y=\\int f(x)\\,dx\\)"
+                },
+                {
+                  "explain": "Take \\(u=2x^2\\) and \\(v=y\\).",
+                  "work": "\\(u'=4x,\\quad v'=\\dfrac{dy}{dx}\\)"
                 },
                 {
                   "explain": "Differentiate both sides. The left side needs the product rule.",
@@ -1463,16 +1471,32 @@
               "hint": "Use part (i) with f(x) = 1/(x² + 1).",
               "steps": [
                 {
+                  "explain": "Here the right side of the equation tells us what \\(f(x)\\) is.",
+                  "work": "\\(f(x)=\\dfrac{1}{x^2+1}\\)"
+                },
+                {
                   "explain": "From part (i), y is the integral of f divided by 2x².",
                   "work": "\\(y=\\dfrac{1}{2x^2}\\int\\dfrac{1}{x^2+1}\\,dx\\)"
+                },
+                {
+                  "explain": "This is a standard integral from the reference sheet.",
+                  "work": "\\(\\int\\dfrac{1}{1+x^2}\\,dx=\\tan^{-1}x+C\\)"
                 },
                 {
                   "explain": "Integrate, keeping the constant inside the bracket.",
                   "work": "\\(y=\\dfrac{1}{2x^2}\\left(\\tan^{-1}x+C\\right)\\)"
                 },
                 {
+                  "explain": "Substitute both values and use \\(\\tan^{-1}1\\).",
+                  "work": "\\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
+                },
+                {
                   "explain": "Use x = 1, y = π/4.",
                   "work": "\\(\\dfrac{\\pi}{4}=\\dfrac{1}{2}\\left(\\dfrac{\\pi}{4}+C\\right)\\)"
+                },
+                {
+                  "explain": "Multiply both sides by 2, then subtract \\(\\dfrac{\\pi}{4}\\).",
+                  "work": "\\(\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}+C\\)"
                 },
                 {
                   "explain": "Solve for C.",
@@ -4893,8 +4917,16 @@
           "hint": "Follow the segments from (0, 1) in both directions.",
           "steps": [
             {
+              "explain": "A solution curve follows the slope segments at every point it passes through.",
+              "work": "\\(f(0)=1\\)"
+            },
+            {
               "explain": "Start at (0, 1). The gradient there is (3 − 1) cos 0 = 2.",
               "work": "\\(\\left.\\dfrac{dy}{dx}\\right|_{(0,1)}=2\\)"
+            },
+            {
+              "explain": "Since \\(y<3\\) near the start, \\(3-y\\) is positive and the sign of the gradient is the sign of \\(\\cos x\\).",
+              "work": "\\(3-y>0\\)"
             },
             {
               "explain": "The gradient is zero where cos x = 0, so the curve turns at x = ±π/2.",
@@ -4903,6 +4935,10 @@
             {
               "explain": "y = 3 is itself a solution, so the curve cannot cross it.",
               "work": "\\(y<3\\)"
+            },
+            {
+              "explain": "Integrate both sides, then use \\(y=1\\) at \\(x=0\\).",
+              "work": "\\(-\\ln(3-y)=\\sin x+c\\)\n\\(c=-\\ln2\\)"
             },
             {
               "explain": "The exact curve confirms the shape: separate and integrate.",
@@ -17721,8 +17757,16 @@
               "hint": "Differentiate the proposed solution.",
               "steps": [
                 {
+                  "explain": "A function is a solution if both sides of the equation agree after substituting it.",
+                  "work": "\\(T=120+Ae^{kt}\\)"
+                },
+                {
                   "explain": "Differentiate the given expression with respect to t.",
                   "work": "\\(\\dfrac{dT}{dt}=kAe^{kt}\\)"
+                },
+                {
+                  "explain": "The constant 120 differentiates to zero, and \\(e^{kt}\\) brings down \\(k\\).",
+                  "work": "\\(\\dfrac{d}{dt}e^{kt}=ke^{kt}\\)"
                 },
                 {
                   "explain": "Rearrange the expression to find what Ae^(kt) equals.",
@@ -17763,20 +17807,40 @@
               "hint": "Find A from t = 0 and k from t = 0.5.",
               "steps": [
                 {
+                  "explain": "Use the two temperature readings to find \\(A\\) and then \\(k\\). Time is in hours.",
+                  "work": "\\(T=120+Ae^{kt}\\)"
+                },
+                {
                   "explain": "At t = 0 the temperature is 250.",
                   "work": "\\(250=120+A\\)\n\\(A=130\\)"
+                },
+                {
+                  "explain": "Subtract 120, then divide by 130.",
+                  "work": "\\(60=130e^{0.5k}\\)"
                 },
                 {
                   "explain": "At t = 0.5 it is 180.",
                   "work": "\\(180=120+130e^{0.5k}\\)\n\\(e^{0.5k}=\\dfrac{6}{13}\\)"
                 },
                 {
+                  "explain": "Taking the natural log undoes \\(e\\).",
+                  "work": "\\(0.5k=\\ln\\dfrac{6}{13}\\)"
+                },
+                {
                   "explain": "Take logarithms.",
                   "work": "\\(k=2\\ln\\dfrac{6}{13}\\approx-1.546\\)"
                 },
                 {
+                  "explain": "Subtract 120 from 150, then divide by 130.",
+                  "work": "\\(30=130e^{kt}\\)"
+                },
+                {
                   "explain": "Now set T = 150.",
                   "work": "\\(150=120+130e^{kt}\\)\n\\(e^{kt}=\\dfrac{3}{13}\\)"
+                },
+                {
+                  "explain": "Take logarithms of both sides.",
+                  "work": "\\(kt=\\ln\\dfrac{3}{13}\\)"
                 },
                 {
                   "explain": "Solve for t.",

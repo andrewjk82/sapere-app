@@ -7273,12 +7273,20 @@
           "hint": "Think of the unluckiest draw.",
           "steps": [
             {
+              "explain": "'Ensure' means it must happen even with the worst possible luck.",
+              "work": "\\(\\text{goal: 6 of one colour}\\)"
+            },
+            {
               "explain": "To ensure the result we consider the worst case: draw as many marbles as possible without getting 6 of one colour.",
               "work": "\\(\\text{at most 5 of each colour}\\)"
             },
             {
               "explain": "There are only 2 red and 5 blue, so all of them can be taken.",
               "work": "\\(2+5\\)"
+            },
+            {
+              "explain": "A colour with fewer than 6 marbles can never give the goal, so every one of them may be drawn first.",
+              "work": "\\(\\text{red}=2,\\quad\\text{blue}=5\\)"
             },
             {
               "explain": "For white, green and yellow we can take 5 each.",
@@ -7328,6 +7336,10 @@
           "hint": "Seat one man to remove the rotations, then place the other men.",
           "steps": [
             {
+              "explain": "Around a round table only the relative positions matter. Fixing one person removes the rotations.",
+              "work": "\\(6\\ \\text{chairs},\\ 3\\ \\text{opposite pairs}\\)"
+            },
+            {
               "explain": "The chairs are identical and the table is circular, so rotations are the same. Seat the first man anywhere to fix the position.",
               "work": "\\(1\\ \\text{way}\\)"
             },
@@ -7336,12 +7348,20 @@
               "work": "\\(4\\ \\text{ways}\\)"
             },
             {
+              "explain": "No two men may share an opposite pair, so each man takes one chair from a different pair.",
+              "work": "\\(3\\ \\text{pairs},\\ 3\\ \\text{men}\\)"
+            },
+            {
               "explain": "The third man cannot sit opposite either of them. Two chairs are taken and two are blocked.",
               "work": "\\(6-2-2=2\\ \\text{ways}\\)"
             },
             {
               "explain": "The three women fill the three remaining chairs in any order.",
               "work": "\\(3!=6\\)"
+            },
+            {
+              "explain": "The three women are different people, so their order matters.",
+              "work": "\\(3!=3\\times2\\times1\\)"
             },
             {
               "explain": "Multiply the stages.",
@@ -14766,12 +14786,20 @@
           "hint": "Choose 5 red and 3 yellow out of all groups of 8.",
           "steps": [
             {
+              "explain": "Probability is favourable outcomes divided by total outcomes, each counted the same way.",
+              "work": "\\(P=\\dfrac{\\text{favourable}}{\\text{total}}\\)"
+            },
+            {
               "explain": "Only which fireworks are launched matters, so count groups with combinations.",
               "work": "\\(\\text{total}={}^{20}C_8=125970\\)"
             },
             {
               "explain": "Choose the 5 red from 13.",
               "work": "\\({}^{13}C_5=1287\\)"
+            },
+            {
+              "explain": "Both a red choice and a yellow choice must happen, since 8 are launched and 5 are red.",
+              "work": "\\(8-5=3\\ \\text{yellow}\\)"
             },
             {
               "explain": "The other 3 must be yellow, from 7.",

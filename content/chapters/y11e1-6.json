@@ -10628,12 +10628,20 @@
           "hint": "|y| cannot be negative, and |x| makes the graph symmetric.",
           "steps": [
             {
+              "explain": "Two changes are made to the graph: \\(|x|\\) on the right side and \\(|y|\\) on the left. Handle one at a time.",
+              "work": "\\(|y|=f(|x|)\\)"
+            },
+            {
               "explain": "Replacing x by |x| means the part for x ≥ 0 is reflected in the y-axis.",
               "work": "\\(f(|x|)=f(|-x|)\\)"
             },
             {
               "explain": "|y| is never negative, so points exist only where f(|x|) ≥ 0.",
               "work": "\\(f(|x|)\\ge0\\)"
+            },
+            {
+              "explain": "Look at the given graph and mark where it is on or above the x-axis.",
+              "work": "\\(f(x)\\ge0\\)"
             },
             {
               "explain": "For x ≥ 0 this is true when x ≥ 3 (and at x = 0). The dip between 0 and 3 disappears.",
@@ -10682,6 +10690,10 @@
           "hint": "Treat x + 4 > 0 and x + 4 < 0 separately.",
           "steps": [
             {
+              "explain": "Note the value that makes the denominator zero before doing anything else.",
+              "work": "\\(x+4=0\\Rightarrow x=-4\\)"
+            },
+            {
               "explain": "The fraction is undefined at x = −4, and the sign of x + 4 decides what happens when we multiply.",
               "work": "\\(x\\ne-4\\)",
               "figure": {
@@ -10693,8 +10705,16 @@
               "work": "\\(x<-4\\ \\text{works}\\)"
             },
             {
+              "explain": "Because \\(x+4>0\\) here, the inequality sign stays the same.",
+              "work": "\\(\\dfrac{|x-2|}{x+4}\\times(x+4)=|x-2|\\)"
+            },
+            {
               "explain": "If x > −4, multiply by x + 4, which keeps the sign.",
               "work": "\\(|x-2|\\le3(x+4)\\)"
+            },
+            {
+              "explain": "Expand the bracket and collect \\(x\\) on one side.",
+              "work": "\\(-x+2=3x+12\\)\n\\(-4x=10\\)"
             },
             {
               "explain": "On the graph the line meets the V at P, on its left arm where |x − 2| = −(x − 2).",
@@ -10756,6 +10776,10 @@
               "hint": "|y| cannot be negative.",
               "steps": [
                 {
+                  "explain": "The left side is an absolute value, so the right side must not be negative.",
+                  "work": "\\(|y|=f(x)\\)"
+                },
+                {
                   "explain": "|y| ≥ 0, so there are no points where f(x) is negative.",
                   "work": "\\(f(x)\\ge0\\)"
                 },
@@ -10769,6 +10793,10 @@
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 340\" width=\"100%\" height=\"auto\" style=\"max-width:560px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"17.0\" y1=\"175.0\" x2=\"593.6\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"600.0,175.0 592.0,178.2 592.0,171.8\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"327.0\" x2=\"327.0\" y2=\"31.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"327.0,25.0 330.2,33.0 323.8,33.0\" fill=\"#1e293b\"/><text x=\"610.0\" y=\"179.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"327.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><line x1=\"18.0\" y1=\"58.0\" x2=\"598.0\" y2=\"277.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"525.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −x</text><polyline points=\"18.0,47.0 21.9,48.4 25.9,49.7 30.0,51.1 34.1,52.5 38.3,53.9 42.5,55.4 46.8,56.8 51.1,58.2 55.5,59.6 59.9,61.1 64.4,62.5 68.9,63.9 73.4,65.3 78.0,66.7 82.6,68.1 87.2,69.5 91.9,70.8 96.6,72.2 101.3,73.5 106.0,74.8 110.7,76.0 115.5,77.2 120.2,78.4 125.0,79.6 129.8,80.8 134.5,81.8 139.3,82.9 144.1,83.9 148.8,84.9 153.6,85.8 158.3,86.7 163.0,87.5 167.7,88.3 172.4,89.0 177.1,89.7 181.7,90.3 186.3,90.8 190.9,91.3 195.5,91.7 200.0,92.0 200.0,92.0 203.3,92.4 206.5,92.8 209.5,93.3 212.3,93.8 215.1,94.3 217.7,94.9 220.2,95.5 222.6,96.1 224.8,96.8 227.0,97.5 229.0,98.2 231.0,99.0 232.8,99.7 234.6,100.5 236.2,101.4 237.8,102.2 239.3,103.1 240.7,104.0 242.1,104.9 243.4,105.9 244.6,106.8 245.8,107.8 246.9,108.8 248.0,109.9 249.0,110.9 250.0,112.0 250.9,113.0 251.8,114.1 252.7,115.2 253.6,116.3 254.4,117.5 255.3,118.6 256.1,119.7 256.9,120.9 257.7,122.1 258.6,123.2 259.4,124.4 260.2,125.6 261.1,126.8 262.0,128.0 262.0,128.0 263.0,129.5 263.9,130.9 264.8,132.3 265.7,133.6 266.5,134.9 267.4,136.2 268.2,137.4 268.9,138.5 269.7,139.7 270.4,140.7 271.2,141.8 271.9,142.8 272.6,143.8 273.2,144.7 273.9,145.6 274.5,146.5 275.2,147.3 275.8,148.1 276.4,148.9 277.0,149.6 277.6,150.3 278.2,151.0 278.8,151.7 279.4,152.3 279.9,153.0 280.5,153.5 281.1,154.1 281.7,154.7 282.2,155.2 282.8,155.7 283.4,156.2 284.0,156.7 284.6,157.1 285.2,157.6 285.8,158.0 286.4,158.4 287.0,158.8 287.7,159.2 288.3,159.6 289.0,160.0 289.0,160.0 289.8,160.6 290.7,161.2 291.5,161.8 292.4,162.4 293.3,162.9 294.2,163.5 295.1,164.1 296.0,164.6 297.0,165.2 297.9,165.7 298.8,166.2 299.8,166.8 300.8,167.3 301.7,167.8 302.7,168.3 303.7,168.7 304.7,169.2 305.6,169.6 306.6,170.1 307.6,170.5 308.6,170.9 309.6,171.3 310.6,171.7 311.6,172.0 312.6,172.4 313.6,172.7 314.6,173.0 315.6,173.3 316.6,173.5 317.5,173.8 318.5,174.0 319.5,174.2 320.5,174.4 321.4,174.5 322.4,174.7 323.3,174.8 324.3,174.9 325.2,174.9 326.1,175.0 327.0,175.0 327.0,175.0 328.1,175.0 329.2,174.9 330.3,174.8 331.4,174.6 332.4,174.4 333.4,174.1 334.5,173.8 335.5,173.4 336.4,173.1 337.4,172.7 338.4,172.2 339.3,171.8 340.3,171.3 341.2,170.8 342.1,170.3 343.0,169.7 344.0,169.2 344.9,168.6 345.7,168.1 346.6,167.5 347.5,166.9 348.4,166.4 349.2,165.8 350.1,165.3 351.0,164.7 351.8,164.2 352.7,163.7 353.6,163.2 354.4,162.8 355.3,162.3 356.1,161.9 357.0,161.6 357.8,161.2 358.7,160.9 359.6,160.6 360.5,160.4 361.3,160.2 362.2,160.1 363.1,160.0 364.0,160.0 364.0,160.0 364.7,160.0 365.5,160.1 366.2,160.2 366.9,160.3 367.6,160.5 368.2,160.7 368.9,160.9 369.5,161.2 370.2,161.5 370.8,161.8 371.4,162.2 372.0,162.6 372.6,163.0 373.2,163.5 373.7,164.0 374.3,164.5 374.8,165.0 375.3,165.6 375.9,166.2 376.4,166.9 376.9,167.5 377.4,168.2 377.9,169.0 378.3,169.7 378.8,170.5 379.3,171.3 379.7,172.1 380.1,173.0 380.6,173.9 381.0,174.8 381.4,175.7 381.9,176.6 382.3,177.6 382.7,178.6 383.1,179.6 383.5,180.7 383.9,181.7 384.2,182.8 384.6,183.9 385.0,185.0 385.0,185.0 385.7,187.3 386.3,189.7 387.0,192.2 387.6,194.9 388.2,197.6 388.9,200.4 389.5,203.3 390.1,206.3 390.6,209.3 391.2,212.5 391.8,215.7 392.3,218.9 392.9,222.3 393.4,225.7 394.0,229.1 394.5,232.6 395.0,236.2 395.5,239.8 396.0,243.4 396.5,247.1 397.0,250.8 397.5,254.6 397.9,258.3 398.4,262.1 398.8,265.9 399.3,269.7 399.7,273.5 400.2,277.4 400.6,281.2 401.0,285.0 401.5,288.8 401.9,292.6 402.3,296.4 402.7,300.1 403.1,303.8 403.5,307.6 403.9,311.2 404.2,314.9 404.6,318.5 405.0,322.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"18.0,47.0 21.9,48.4 25.9,49.7 30.0,51.1 34.1,52.5 38.3,53.9 42.5,55.4 46.8,56.8 51.1,58.2 55.5,59.6 59.9,61.1 64.4,62.5 68.9,63.9 73.4,65.3 78.0,66.7 82.6,68.1 87.2,69.5 91.9,70.8 96.6,72.2 101.3,73.5 106.0,74.8 110.7,76.0 115.5,77.2 120.2,78.4 125.0,79.6 129.8,80.8 134.5,81.8 139.3,82.9 144.1,83.9 148.8,84.9 153.6,85.8 158.3,86.7 163.0,87.5 167.7,88.3 172.4,89.0 177.1,89.7 181.7,90.3 186.3,90.8 190.9,91.3 195.5,91.7 200.0,92.0 200.0,92.0 203.3,92.4 206.5,92.8 209.5,93.3 212.3,93.8 215.1,94.3 217.7,94.9 220.2,95.5 222.6,96.1 224.8,96.8 227.0,97.5 229.0,98.2 231.0,99.0 232.8,99.7 234.6,100.5 236.2,101.4 237.8,102.2 239.3,103.1 240.7,104.0 242.1,104.9 243.4,105.9 244.6,106.8 245.8,107.8 246.9,108.8 248.0,109.9 249.0,110.9 250.0,112.0 250.9,113.0 251.8,114.1 252.7,115.2 253.6,116.3 254.4,117.5 255.3,118.6 256.1,119.7 256.9,120.9 257.7,122.1 258.6,123.2 259.4,124.4 260.2,125.6 261.1,126.8 262.0,128.0 262.0,128.0 263.0,129.5 263.9,130.9 264.8,132.3 265.7,133.6 266.5,134.9 267.4,136.2 268.2,137.4 268.9,138.5 269.7,139.7 270.4,140.7 271.2,141.8 271.9,142.8 272.6,143.8 273.2,144.7 273.9,145.6 274.5,146.5 275.2,147.3 275.8,148.1 276.4,148.9 277.0,149.6 277.6,150.3 278.2,151.0 278.8,151.7 279.4,152.3 279.9,153.0 280.5,153.5 281.1,154.1 281.7,154.7 282.2,155.2 282.8,155.7 283.4,156.2 284.0,156.7 284.6,157.1 285.2,157.6 285.8,158.0 286.4,158.4 287.0,158.8 287.7,159.2 288.3,159.6 289.0,160.0 289.0,160.0 289.8,160.6 290.7,161.2 291.5,161.8 292.4,162.4 293.3,162.9 294.2,163.5 295.1,164.1 296.0,164.6 297.0,165.2 297.9,165.7 298.8,166.2 299.8,166.8 300.8,167.3 301.7,167.8 302.7,168.3 303.7,168.7 304.7,169.2 305.6,169.6 306.6,170.1 307.6,170.5 308.6,170.9 309.6,171.3 310.6,171.7 311.6,172.0 312.6,172.4 313.6,172.7 314.6,173.0 315.6,173.3 316.6,173.5 317.5,173.8 318.5,174.0 319.5,174.2 320.5,174.4 321.4,174.5 322.4,174.7 323.3,174.8 324.3,174.9 325.2,174.9 326.1,175.0 327.0,175.0 327.0,175.0 328.1,175.0 329.2,174.9 330.3,174.8 331.4,174.6 332.4,174.4 333.4,174.1 334.5,173.8 335.5,173.4 336.4,173.1 337.4,172.7 338.4,172.2 339.3,171.8 340.3,171.3 341.2,170.8 342.1,170.3 343.0,169.7 344.0,169.2 344.9,168.6 345.7,168.1 346.6,167.5 347.5,166.9 348.4,166.4 349.2,165.8 350.1,165.3 351.0,164.7 351.8,164.2 352.7,163.7 353.6,163.2 354.4,162.8 355.3,162.3 356.1,161.9 357.0,161.6 357.8,161.2 358.7,160.9 359.6,160.6 360.5,160.4 361.3,160.2 362.2,160.1 363.1,160.0 364.0,160.0 364.0,160.0 364.7,160.0 365.5,160.1 366.2,160.2 366.9,160.3 367.6,160.5 368.2,160.7 368.9,160.9 369.5,161.2 370.2,161.5 370.8,161.8 371.4,162.2 372.0,162.6 372.6,163.0 373.2,163.5 373.7,164.0 374.3,164.5 374.8,165.0 375.3,165.6 375.9,166.2 376.4,166.9 376.9,167.5 377.4,168.2 377.9,169.0 378.3,169.7 378.8,170.5 379.3,171.3 379.7,172.1 380.1,173.0 380.6,173.9 381.0,174.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"18.0,303.0 21.9,301.6 25.9,300.3 30.0,298.9 34.1,297.5 38.3,296.1 42.5,294.6 46.8,293.2 51.1,291.8 55.5,290.4 59.9,288.9 64.4,287.5 68.9,286.1 73.4,284.7 78.0,283.3 82.6,281.9 87.2,280.5 91.9,279.2 96.6,277.8 101.3,276.5 106.0,275.2 110.7,274.0 115.5,272.8 120.2,271.6 125.0,270.4 129.8,269.2 134.5,268.2 139.3,267.1 144.1,266.1 148.8,265.1 153.6,264.2 158.3,263.3 163.0,262.5 167.7,261.7 172.4,261.0 177.1,260.3 181.7,259.7 186.3,259.2 190.9,258.7 195.5,258.3 200.0,258.0 200.0,258.0 203.3,257.6 206.5,257.2 209.5,256.7 212.3,256.2 215.1,255.7 217.7,255.1 220.2,254.5 222.6,253.9 224.8,253.2 227.0,252.5 229.0,251.8 231.0,251.0 232.8,250.3 234.6,249.5 236.2,248.6 237.8,247.8 239.3,246.9 240.7,246.0 242.1,245.1 243.4,244.1 244.6,243.2 245.8,242.2 246.9,241.2 248.0,240.1 249.0,239.1 250.0,238.0 250.9,237.0 251.8,235.9 252.7,234.8 253.6,233.7 254.4,232.5 255.3,231.4 256.1,230.3 256.9,229.1 257.7,227.9 258.6,226.8 259.4,225.6 260.2,224.4 261.1,223.2 262.0,222.0 262.0,222.0 263.0,220.5 263.9,219.1 264.8,217.7 265.7,216.4 266.5,215.1 267.4,213.8 268.2,212.6 268.9,211.5 269.7,210.3 270.4,209.3 271.2,208.2 271.9,207.2 272.6,206.2 273.2,205.3 273.9,204.4 274.5,203.5 275.2,202.7 275.8,201.9 276.4,201.1 277.0,200.4 277.6,199.7 278.2,199.0 278.8,198.3 279.4,197.7 279.9,197.0 280.5,196.5 281.1,195.9 281.7,195.3 282.2,194.8 282.8,194.3 283.4,193.8 284.0,193.3 284.6,192.9 285.2,192.4 285.8,192.0 286.4,191.6 287.0,191.2 287.7,190.8 288.3,190.4 289.0,190.0 289.0,190.0 289.8,189.4 290.7,188.8 291.5,188.2 292.4,187.6 293.3,187.1 294.2,186.5 295.1,185.9 296.0,185.4 297.0,184.8 297.9,184.3 298.8,183.8 299.8,183.2 300.8,182.7 301.7,182.2 302.7,181.7 303.7,181.3 304.7,180.8 305.6,180.4 306.6,179.9 307.6,179.5 308.6,179.1 309.6,178.7 310.6,178.3 311.6,178.0 312.6,177.6 313.6,177.3 314.6,177.0 315.6,176.7 316.6,176.5 317.5,176.2 318.5,176.0 319.5,175.8 320.5,175.6 321.4,175.5 322.4,175.3 323.3,175.2 324.3,175.1 325.2,175.1 326.1,175.0 327.0,175.0 327.0,175.0 328.1,175.0 329.2,175.1 330.3,175.2 331.4,175.4 332.4,175.6 333.4,175.9 334.5,176.2 335.5,176.6 336.4,176.9 337.4,177.3 338.4,177.8 339.3,178.2 340.3,178.7 341.2,179.2 342.1,179.7 343.0,180.3 344.0,180.8 344.9,181.4 345.7,181.9 346.6,182.5 347.5,183.1 348.4,183.6 349.2,184.2 350.1,184.7 351.0,185.3 351.8,185.8 352.7,186.3 353.6,186.8 354.4,187.2 355.3,187.7 356.1,188.1 357.0,188.4 357.8,188.8 358.7,189.1 359.6,189.4 360.5,189.6 361.3,189.8 362.2,189.9 363.1,190.0 364.0,190.0 364.0,190.0 364.7,190.0 365.5,189.9 366.2,189.8 366.9,189.7 367.6,189.5 368.2,189.3 368.9,189.1 369.5,188.8 370.2,188.5 370.8,188.2 371.4,187.8 372.0,187.4 372.6,187.0 373.2,186.5 373.7,186.0 374.3,185.5 374.8,185.0 375.3,184.4 375.9,183.8 376.4,183.1 376.9,182.5 377.4,181.8 377.9,181.0 378.3,180.3 378.8,179.5 379.3,178.7 379.7,177.9 380.1,177.0 380.6,176.1 381.0,175.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"292.0\" x2=\"327.0\" y2=\"175.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"80.0\" y=\"252.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x</text><circle cx=\"289.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"364.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"273.0\" y1=\"102.0\" x2=\"288.0\" y2=\"156.0\" stroke=\"#94a3b8\" stroke-width=\"0.9\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">(−1, 1)</text><text x=\"382.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">(1, 1)</text></svg>"
                   }
+                },
+                {
+                  "explain": "Check the given labelled points after reflecting.",
+                  "work": "\\((1,1)\\to(1,-1)\\)"
                 },
                 {
                   "explain": "The points (±1, 1) give (1, −1) and (−1, −1). The left branches approach the lines y = −x and y = x.",
@@ -10801,6 +10829,10 @@
               "hint": "Add the line y = x to the curve, point by point.",
               "steps": [
                 {
+                  "explain": "This is addition of ordinates: add the graph of \\(y=x\\) to \\(y=f(x)\\), point by point.",
+                  "work": "\\(g(x)=f(x)+x\\)"
+                },
+                {
                   "explain": "Each new height is the old height plus the x-value.",
                   "work": "\\(y=f(x)+x\\)"
                 },
@@ -10811,6 +10843,10 @@
                 {
                   "explain": "On the left f(x) is close to −x, so the sum approaches 0.",
                   "work": "\\(f(x)+x\\to0^+\\)"
+                },
+                {
+                  "explain": "The asymptote of \\(f\\) is \\(y=-x\\), so adding \\(x\\) turns it into \\(y=0\\).",
+                  "work": "\\(-x+x=0\\)"
                 },
                 {
                   "explain": "On the right f(x) falls much faster than x rises, so the curve still goes down steeply.",
@@ -20115,8 +20151,16 @@
           "hint": "Divide dy/dθ by dx/dθ.",
           "steps": [
             {
+              "explain": "Both \\(x\\) and \\(y\\) depend on \\(\\theta\\), so differentiate each with respect to \\(\\theta\\).",
+              "work": "\\(x=2\\sec\\theta,\\quad y=3\\tan\\theta\\)"
+            },
+            {
               "explain": "For a parametric curve the chain rule gives the gradient as dy/dθ divided by dx/dθ.",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{dy}{d\\theta}\\div\\dfrac{dx}{d\\theta}\\)"
+            },
+            {
+              "explain": "Recall the two standard derivatives.",
+              "work": "\\(\\dfrac{d}{d\\theta}\\tan\\theta=\\sec^2\\theta,\\quad\\dfrac{d}{d\\theta}\\sec\\theta=\\sec\\theta\\tan\\theta\\)"
             },
             {
               "explain": "Differentiate each equation.",
@@ -20125,6 +20169,10 @@
             {
               "explain": "Divide and cancel one sec θ.",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{3\\sec\\theta}{2\\tan\\theta}\\)"
+            },
+            {
+              "explain": "Use these two identities.",
+              "work": "\\(\\sec\\theta=\\dfrac{1}{\\cos\\theta},\\quad\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\)"
             },
             {
               "explain": "Write in sine and cosine.",
@@ -20175,12 +20223,20 @@
               "hint": "Use the distance formula.",
               "steps": [
                 {
+                  "explain": "\\(P\\) is \\((x_0,y_0)\\). Subtracting it from \\(T\\) leaves only the terms with \\(t\\).",
+                  "work": "\\(x_T-x_0=t\\cos\\theta\\)\n\\(y_T-y_0=t\\sin\\theta\\)"
+                },
+                {
                   "explain": "A point T on the line has coordinates given by the parametric equations.",
                   "work": "\\(T=(x_0+t\\cos\\theta,\\ y_0+t\\sin\\theta)\\)"
                 },
                 {
                   "explain": "Use the distance formula from P.",
                   "work": "\\(PT=\\sqrt{(t\\cos\\theta)^2+(t\\sin\\theta)^2}\\)"
+                },
+                {
+                  "explain": "Since \\(\\cos^2\\theta+\\sin^2\\theta=1\\), only \\(t^2\\) remains.",
+                  "work": "\\(\\sqrt{t^2}=|t|\\)"
                 },
                 {
                   "explain": "Take out t² and use the Pythagorean identity.",
@@ -20217,6 +20273,10 @@
               "hint": "Put the line into the parabola.",
               "steps": [
                 {
+                  "explain": "\\(A\\) and \\(B\\) are on both the line and the parabola, so substitute the line into the parabola.",
+                  "work": "\\(x_0=-1,\\quad y_0=-\\dfrac13\\)"
+                },
+                {
                   "explain": "Points on L are written with t.",
                   "work": "\\(x=-1+t\\cos\\theta,\\quad y=-\\dfrac{1}{3}+t\\sin\\theta\\)"
                 },
@@ -20225,8 +20285,16 @@
                   "work": "\\(-\\dfrac{1}{3}+t\\sin\\theta=3(t\\cos\\theta-1)^2+2\\)"
                 },
                 {
+                  "explain": "Expand the square first.",
+                  "work": "\\((t\\cos\\theta-1)^2=t^2\\cos^2\\theta-2t\\cos\\theta+1\\)"
+                },
+                {
                   "explain": "Multiply by 3.",
                   "work": "\\(-1+3t\\sin\\theta=9(t^2\\cos^2\\theta-2t\\cos\\theta+1)+6\\)"
+                },
+                {
+                  "explain": "Multiply out the 9 and add 6, then move the left side across.",
+                  "work": "\\(9t^2\\cos^2\\theta-18t\\cos\\theta+15\\)"
                 },
                 {
                   "explain": "Collect all terms on one side.",
@@ -20235,6 +20303,10 @@
                 {
                   "explain": "Factorise the t terms. Its roots are the distances t₁ and t₂.",
                   "work": "\\(9t^2\\cos^2\\theta-3t(\\sin\\theta+6\\cos\\theta)+16=0\\)"
+                },
+                {
+                  "explain": "Each solution \\(t\\) is the distance from \\(P\\) to one intersection, so the roots are \\(t_1\\) and \\(t_2\\).",
+                  "work": "\\(PA=t_1,\\quad PB=t_2\\)"
                 }
               ],
               "keyPoints": [
@@ -20270,20 +20342,40 @@
                   }
                 },
                 {
+                  "explain": "This identity comes from expanding both sides.",
+                  "work": "\\((t_2-t_1)^2=(t_1+t_2)^2-4t_1t_2\\)"
+                },
+                {
                   "explain": "Rewrite the square using sum and product.",
                   "work": "\\(AB^2=(t_1+t_2)^2-4t_1t_2\\)"
+                },
+                {
+                  "explain": "For \\(at^2+bt+c=0\\) the sum is \\(-\\dfrac{b}{a}\\).",
+                  "work": "\\(\\dfrac{3(\\sin\\theta+6\\cos\\theta)}{9\\cos^2\\theta}\\)"
                 },
                 {
                   "explain": "Sum of roots.",
                   "work": "\\(t_1+t_2=\\dfrac{\\sin\\theta+6\\cos\\theta}{3\\cos^2\\theta}\\)"
                 },
                 {
+                  "explain": "The product is \\(\\dfrac{c}{a}\\).",
+                  "work": "\\(a=9\\cos^2\\theta,\\quad c=16\\)"
+                },
+                {
                   "explain": "Product of roots.",
                   "work": "\\(t_1t_2=\\dfrac{16}{9\\cos^2\\theta}\\)"
                 },
                 {
+                  "explain": "Write \\(4t_1t_2\\) with denominator \\(9\\cos^4\\theta\\).",
+                  "work": "\\(4\\times\\dfrac{16}{9\\cos^2\\theta}=\\dfrac{64\\cos^2\\theta}{9\\cos^4\\theta}\\)"
+                },
+                {
                   "explain": "Substitute with the common denominator 9cos⁴θ.",
                   "work": "\\(AB^2=\\dfrac{(\\sin\\theta+6\\cos\\theta)^2-64\\cos^2\\theta}{9\\cos^4\\theta}\\)"
+                },
+                {
+                  "explain": "Expand the square and subtract \\(64\\cos^2\\theta\\).",
+                  "work": "\\((\\sin\\theta+6\\cos\\theta)^2=\\sin^2\\theta+12\\sin\\theta\\cos\\theta+36\\cos^2\\theta\\)"
                 },
                 {
                   "explain": "Expand and simplify.",
@@ -20316,12 +20408,24 @@
               "hint": "A tangent makes A and B coincide.",
               "steps": [
                 {
+                  "explain": "A tangent touches once, so \\(A\\) and \\(B\\) coincide and the numerator of \\(AB^2\\) is zero.",
+                  "work": "\\(AB^2=0\\)"
+                },
+                {
                   "explain": "For a tangent the two points are the same, so AB = 0.",
                   "work": "\\(\\sin^2\\theta+12\\sin\\theta\\cos\\theta-28\\cos^2\\theta=0\\)"
                 },
                 {
+                  "explain": "Use \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\) on each term.",
+                  "work": "\\(\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}+\\dfrac{12\\sin\\theta\\cos\\theta}{\\cos^2\\theta}-28=0\\)"
+                },
+                {
                   "explain": "cos θ ≠ 0, so divide by cos²θ.",
                   "work": "\\(\\tan^2\\theta+12\\tan\\theta-28=0\\)"
+                },
+                {
+                  "explain": "Find two numbers with product \\(-28\\) and sum 12.",
+                  "work": "\\(-2\\times14=-28,\\quad-2+14=12\\)"
                 },
                 {
                   "explain": "Factorise.",
@@ -20358,6 +20462,10 @@
               "hint": "The two roots are equal at a tangent.",
               "steps": [
                 {
+                  "explain": "We know \\(\\tan\\theta=2\\) and need \\(\\cos^2\\theta\\) for the product of roots.",
+                  "work": "\\(1^2+2^2=5\\)"
+                },
+                {
                   "explain": "With gradient 2, draw a triangle with sides 1, 2 and √5.",
                   "work": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt5},\\quad\\sin\\theta=\\dfrac{2}{\\sqrt5}\\)"
                 },
@@ -20369,12 +20477,24 @@
                   }
                 },
                 {
+                  "explain": "Both roots equal the same length \\(PZ\\), so their product is \\(PZ^2\\).",
+                  "work": "\\(t_1t_2=PZ^2\\)"
+                },
+                {
                   "explain": "Use the product of roots.",
                   "work": "\\(PZ^2=\\dfrac{16}{9\\cos^2\\theta}\\)"
                 },
                 {
+                  "explain": "Dividing by \\(\\dfrac15\\) is multiplying by 5.",
+                  "work": "\\(\\dfrac{16}{9}\\times5=\\dfrac{80}{9}\\)"
+                },
+                {
                   "explain": "Substitute cos²θ = 1/5.",
                   "work": "\\(PZ^2=\\dfrac{80}{9}\\)"
+                },
+                {
+                  "explain": "Simplify the root using \\(80=16\\times5\\).",
+                  "work": "\\(\\sqrt{\\dfrac{80}{9}}=\\dfrac{\\sqrt{16\\times5}}{3}\\)"
                 },
                 {
                   "explain": "Take the positive root.",
