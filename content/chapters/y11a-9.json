@@ -6716,23 +6716,23 @@
               "hint": "Normal gradient is \\(-1\\) divided by the tangent gradient.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "The gradient of the tangent comes from the derivative.",
                   "work": "\\(\\dfrac{dy}{dx}=-2x+4\\)"
                 },
                 {
-                  "explain": "Find the tangent gradient at \\(x = 1\\).",
+                  "explain": "Substitute the x-value of the point.",
                   "work": "\\(m_T=2\\)"
                 },
                 {
-                  "explain": "The normal is perpendicular.",
+                  "explain": "The normal is perpendicular, so its gradient is the negative reciprocal.",
                   "work": "\\(m_N=-\\dfrac12\\)"
                 },
                 {
-                  "explain": "Use point-gradient form.",
+                  "explain": "Use the point-gradient form.",
                   "work": "\\(y-2=-\\dfrac12(x-1)\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Simplify.",
                   "work": "\\(y=-\\dfrac12x+\\dfrac52\\)"
                 },
                 {
@@ -6771,23 +6771,23 @@
               "hint": "Solve the line and the parabola together.",
               "steps": [
                 {
-                  "explain": "Set the line equal to the curve.",
+                  "explain": "Intersections satisfy both equations, so set them equal.",
                   "work": "\\(-\\dfrac12x+\\dfrac52=-x^2+4x-1\\)"
                 },
                 {
-                  "explain": "Multiply by 2 and collect.",
+                  "explain": "Multiply by −2 and collect all terms on one side.",
                   "work": "\\(2x^2-9x+7=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise. One root must be the point we already know.",
                   "work": "\\((x-1)(2x-7)=0\\)"
                 },
                 {
-                  "explain": "\\(x = 1\\) is the starting point, so take the other root.",
+                  "explain": "Take the other root.",
                   "work": "\\(x=\\dfrac72\\)"
                 },
                 {
-                  "explain": "Substitute into the line.",
+                  "explain": "Substitute into the line for the y-value.",
                   "work": "\\(y=-\\dfrac74+\\dfrac52=\\dfrac34\\)"
                 },
                 {

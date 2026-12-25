@@ -9123,15 +9123,15 @@
               "hint": "Period \\(=\\dfrac{2\\pi}{a}\\).",
               "steps": [
                 {
-                  "explain": "Write the period formula.",
+                  "explain": "The period of a sine function is \\(2\\pi\\) divided by the coefficient of \\(t\\).",
                   "work": "\\(T=\\dfrac{2\\pi}{a}\\)"
                 },
                 {
-                  "explain": "Substitute 2.5.",
+                  "explain": "Set this equal to the period given.",
                   "work": "\\(\\dfrac{2\\pi}{a}=2.5\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Rearrange for \\(a\\).",
                   "work": "\\(a=\\dfrac{2\\pi}{2.5}\\)"
                 },
                 {
@@ -9174,7 +9174,7 @@
               "hint": "Sine is at most 1.",
               "steps": [
                 {
-                  "explain": "The greatest value of sine is 1.",
+                  "explain": "The depth is greatest when sine takes its largest value, 1.",
                   "work": "\\(\\sin at=1\\)"
                 },
                 {
@@ -9182,7 +9182,7 @@
                   "work": "\\(d=\\dfrac45+\\dfrac32\\)"
                 },
                 {
-                  "explain": "Use tenths.",
+                  "explain": "Write as decimals.",
                   "work": "\\(d=0.8+1.5\\)"
                 },
                 {
@@ -9225,19 +9225,19 @@
               "hint": "Use the middle value, amplitude and period.",
               "steps": [
                 {
-                  "explain": "The middle line is 1.5 and the amplitude is 0.8.",
+                  "explain": "The depth moves one amplitude either side of the middle.",
                   "work": "\\(0.7\\le d\\le2.3\\)"
                 },
                 {
-                  "explain": "One cycle takes 2.5 seconds, so there are two cycles.",
+                  "explain": "Count the number of waves in the time shown.",
                   "work": "\\(5\\div2.5=2\\)"
                 },
                 {
-                  "explain": "The curve starts on the middle line going up.",
+                  "explain": "Find the starting depth.",
                   "work": "\\(d(0)=1.5\\)"
                 },
                 {
-                  "explain": "Plot the quarter-period points and join smoothly.",
+                  "explain": "Sketch the waves, marking peaks and troughs.",
                   "work": "Peaks at \\(t = 0.625\\) and 3.125.",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 215\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"190.0\" x2=\"431.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"438.0,190.0 430.0,193.2 430.0,186.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"60.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,8.0 63.2,16.0 56.8,16.0\" fill=\"#1e293b\"/><text x=\"448.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"48.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><polyline points=\"60.0,92.5 61.2,90.3 62.3,88.1 63.5,86.0 64.7,83.8 65.8,81.7 67.0,79.6 68.2,77.5 69.3,75.4 70.5,73.4 71.7,71.3 72.8,69.4 74.0,67.4 75.2,65.6 76.3,63.7 77.5,61.9 78.7,60.2 79.8,58.5 81.0,56.9 82.2,55.3 83.3,53.9 84.5,52.4 85.7,51.1 86.8,49.8 88.0,48.6 89.2,47.5 90.3,46.4 91.5,45.4 92.7,44.6 93.8,43.8 95.0,43.0 96.2,42.4 97.3,41.9 98.5,41.4 99.7,41.1 100.8,40.8 102.0,40.6 103.2,40.5 104.3,40.5 105.5,40.6 106.7,40.8 107.8,41.1 109.0,41.4 110.2,41.9 111.3,42.4 112.5,43.0 113.7,43.8 114.8,44.6 116.0,45.4 117.2,46.4 118.3,47.5 119.5,48.6 120.7,49.8 121.8,51.1 123.0,52.4 124.2,53.9 125.3,55.3 126.5,56.9 127.7,58.5 128.8,60.2 130.0,61.9 131.2,63.7 132.3,65.6 133.5,67.4 134.7,69.4 135.8,71.3 137.0,73.4 138.2,75.4 139.3,77.5 140.5,79.6 141.7,81.7 142.8,83.8 144.0,86.0 145.2,88.1 146.3,90.3 147.5,92.5 148.7,94.7 149.8,96.9 151.0,99.0 152.2,101.2 153.3,103.3 154.5,105.4 155.7,107.5 156.8,109.6 158.0,111.6 159.2,113.7 160.3,115.6 161.5,117.6 162.7,119.4 163.8,121.3 165.0,123.1 166.2,124.8 167.3,126.5 168.5,128.1 169.7,129.7 170.8,131.1 172.0,132.6 173.2,133.9 174.3,135.2 175.5,136.4 176.7,137.5 177.8,138.6 179.0,139.6 180.2,140.4 181.3,141.2 182.5,142.0 183.7,142.6 184.8,143.1 186.0,143.6 187.2,143.9 188.3,144.2 189.5,144.4 190.7,144.5 191.8,144.5 193.0,144.4 194.2,144.2 195.3,143.9 196.5,143.6 197.7,143.1 198.8,142.6 200.0,142.0 201.2,141.2 202.3,140.4 203.5,139.6 204.7,138.6 205.8,137.5 207.0,136.4 208.2,135.2 209.3,133.9 210.5,132.6 211.7,131.1 212.8,129.7 214.0,128.1 215.2,126.5 216.3,124.8 217.5,123.1 218.7,121.3 219.8,119.4 221.0,117.6 222.2,115.6 223.3,113.7 224.5,111.6 225.7,109.6 226.8,107.5 228.0,105.4 229.2,103.3 230.3,101.2 231.5,99.0 232.7,96.9 233.8,94.7 235.0,92.5 236.2,90.3 237.3,88.1 238.5,86.0 239.7,83.8 240.8,81.7 242.0,79.6 243.2,77.5 244.3,75.4 245.5,73.4 246.7,71.3 247.8,69.4 249.0,67.4 250.2,65.6 251.3,63.7 252.5,61.9 253.7,60.2 254.8,58.5 256.0,56.9 257.2,55.3 258.3,53.9 259.5,52.4 260.7,51.1 261.8,49.8 263.0,48.6 264.2,47.5 265.3,46.4 266.5,45.4 267.7,44.6 268.8,43.8 270.0,43.0 271.2,42.4 272.3,41.9 273.5,41.4 274.7,41.1 275.8,40.8 277.0,40.6 278.2,40.5 279.3,40.5 280.5,40.6 281.7,40.8 282.8,41.1 284.0,41.4 285.2,41.9 286.3,42.4 287.5,43.0 288.7,43.8 289.8,44.6 291.0,45.4 292.2,46.4 293.3,47.5 294.5,48.6 295.7,49.8 296.8,51.1 298.0,52.4 299.2,53.9 300.3,55.3 301.5,56.9 302.7,58.5 303.8,60.2 305.0,61.9 306.2,63.7 307.3,65.6 308.5,67.4 309.7,69.4 310.8,71.3 312.0,73.4 313.2,75.4 314.3,77.5 315.5,79.6 316.7,81.7 317.8,83.8 319.0,86.0 320.2,88.1 321.3,90.3 322.5,92.5 323.7,94.7 324.8,96.9 326.0,99.0 327.2,101.2 328.3,103.3 329.5,105.4 330.7,107.5 331.8,109.6 333.0,111.6 334.2,113.7 335.3,115.6 336.5,117.6 337.7,119.4 338.8,121.3 340.0,123.1 341.2,124.8 342.3,126.5 343.5,128.1 344.7,129.7 345.8,131.1 347.0,132.6 348.2,133.9 349.3,135.2 350.5,136.4 351.7,137.5 352.8,138.6 354.0,139.6 355.2,140.4 356.3,141.2 357.5,142.0 358.7,142.6 359.8,143.1 361.0,143.6 362.2,143.9 363.3,144.2 364.5,144.4 365.7,144.5 366.8,144.5 368.0,144.4 369.2,144.2 370.3,143.9 371.5,143.6 372.7,143.1 373.8,142.6 375.0,142.0 376.2,141.2 377.3,140.4 378.5,139.6 379.7,138.6 380.8,137.5 382.0,136.4 383.2,135.2 384.3,133.9 385.5,132.6 386.7,131.1 387.8,129.7 389.0,128.1 390.2,126.5 391.3,124.8 392.5,123.1 393.7,121.3 394.8,119.4 396.0,117.6 397.2,115.6 398.3,113.7 399.5,111.6 400.7,109.6 401.8,107.5 403.0,105.4 404.2,103.3 405.3,101.2 406.5,99.0 407.7,96.9 408.8,94.7 410.0,92.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"40.5\" x2=\"410.0\" y2=\"40.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"42.0\" y=\"44.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.3</text><line x1=\"60.0\" y1=\"92.5\" x2=\"410.0\" y2=\"92.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"42.0\" y=\"96.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.5</text><line x1=\"60.0\" y1=\"144.5\" x2=\"410.0\" y2=\"144.5\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"42.0\" y=\"148.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.7</text><line x1=\"147.5\" y1=\"186.0\" x2=\"147.5\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"147.5\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.25</text><line x1=\"235.0\" y1=\"186.0\" x2=\"235.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"235.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5</text><line x1=\"322.5\" y1=\"186.0\" x2=\"322.5\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"322.5\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.75</text><line x1=\"410.0\" y1=\"186.0\" x2=\"410.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text></svg>"
@@ -9281,7 +9281,7 @@
                   "work": "\\(\\sin at=\\dfrac14\\)"
                 },
                 {
-                  "explain": "The two angles in a cycle.",
+                  "explain": "Find both angles in one cycle.",
                   "work": "\\(0.25268,\\quad\\pi-0.25268=2.88891\\)"
                 },
                 {
@@ -9292,11 +9292,11 @@
                   }
                 },
                 {
-                  "explain": "As a fraction of a full cycle.",
+                  "explain": "Divide by a full cycle to get the fraction of time.",
                   "work": "\\(\\dfrac{2.63623}{2\\pi}\\approx0.420\\)"
                 },
                 {
-                  "explain": "She can touch for the rest of the time.",
+                  "explain": "Subtract from 100% for the time at or below.",
                   "work": "\\(100\\%-42.0\\%=58.0\\%\\)"
                 },
                 {
@@ -34513,7 +34513,7 @@
               "hint": "Product rule.",
               "steps": [
                 {
-                  "explain": "Name the two factors.",
+                  "explain": "This is a product, so name the two factors.",
                   "work": "\\(u=x-1,\\quad v=\\sin x\\)"
                 },
                 {
@@ -34521,11 +34521,11 @@
                   "work": "\\(u'=1,\\quad v'=\\cos x\\)"
                 },
                 {
-                  "explain": "Apply the product rule.",
+                  "explain": "State the product rule.",
                   "work": "\\(y'=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute and simplify.",
                   "work": "\\(y'=\\sin x+(x-1)\\cos x\\)"
                 },
                 {
@@ -34564,7 +34564,7 @@
               "hint": "Integrate the result of part (a).",
               "steps": [
                 {
-                  "explain": "Expand the derivative.",
+                  "explain": "Start from the derivative found before and expand it.",
                   "work": "\\(\\dfrac{d}{dx}\\left[(x-1)\\sin x\\right]=\\sin x+x\\cos x-\\cos x\\)"
                 },
                 {
@@ -34572,7 +34572,7 @@
                   "work": "\\((x-1)\\sin x=\\int\\sin x\\,dx+\\int x\\cos x\\,dx-\\int\\cos x\\,dx\\)"
                 },
                 {
-                  "explain": "Do the two easy integrals.",
+                  "explain": "Work out the two standard integrals.",
                   "work": "\\((x-1)\\sin x=-\\cos x+\\int x\\cos x\\,dx-\\sin x\\)"
                 },
                 {
@@ -34580,7 +34580,7 @@
                   "work": "\\(\\int x\\cos x\\,dx=(x-1)\\sin x+\\cos x+\\sin x+C\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Cancel the sine terms and add the constant.",
                   "work": "\\(\\int x\\cos x\\,dx=x\\sin x+\\cos x+C\\)"
                 },
                 {

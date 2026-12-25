@@ -23861,23 +23861,23 @@
           "hint": "Replace \\(1+\\tan^2x\\) first.",
           "steps": [
             {
-              "explain": "Start with the left side. The denominator is a Pythagorean identity.",
+              "explain": "Use the Pythagorean identity to replace the denominator.",
               "work": "\\(1+\\tan^2x=\\sec^2x\\)"
             },
             {
-              "explain": "Split the fraction.",
+              "explain": "Split the fraction into two terms.",
               "work": "\\(LHS=\\dfrac{1}{\\sec^2x}-\\dfrac{\\tan^2x}{\\sec^2x}\\)"
             },
             {
-              "explain": "Change to sine and cosine.",
+              "explain": "Change secant and tangent into sine and cosine.",
               "work": "\\(=\\cos^2x-\\dfrac{\\sin^2x}{\\cos^2x}\\times\\cos^2x\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "The \\(\\cos^2x\\) cancels in the second term.",
               "work": "\\(=\\cos^2x-\\sin^2x\\)"
             },
             {
-              "explain": "Replace cosine squared.",
+              "explain": "Replace \\(\\cos^2x\\) with \\(1-\\sin^2x\\) to reach the right side.",
               "work": "\\(=(1-\\sin^2x)-\\sin^2x=1-2\\sin^2x=RHS\\)"
             }
           ],

@@ -14354,23 +14354,23 @@
           "hint": "Find the common difference, then use \\(T_n=a+(n-1)d\\).",
           "steps": [
             {
-              "explain": "Subtract a term from the next one to get the common difference.",
+              "explain": "Find the common difference by subtracting the first term from the second. It is positive because the terms increase.",
               "work": "\\(d=1-(-3)=4\\)"
             },
             {
-              "explain": "Write the formula for the nth term.",
+              "explain": "Use the formula for the general term of an arithmetic sequence.",
               "work": "\\(T_n=a+(n-1)d\\)"
             },
             {
-              "explain": "The first term is −3 and we want \\(n = 12\\).",
+              "explain": "Substitute \\(n=12\\). There are 11 steps after the first term.",
               "work": "\\(T_{12}=-3+(12-1)\\times4\\)"
             },
             {
-              "explain": "Multiply: there are 11 steps of 4.",
+              "explain": "Multiply first.",
               "work": "\\(T_{12}=-3+44\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add to the first term.",
               "work": "\\(T_{12}=41\\)"
             },
             {
@@ -54869,7 +54869,7 @@
           "hint": "Find the ratio from the first two derivatives.",
           "steps": [
             {
-              "explain": "Differentiate once.",
+              "explain": "Differentiate the exponential: multiply by the derivative of the index.",
               "work": "\\(f'(x)=\\dfrac12e^{\\frac12x}\\)"
             },
             {
@@ -54877,15 +54877,15 @@
               "work": "\\(f''(x)=\\dfrac14e^{\\frac12x}\\)"
             },
             {
-              "explain": "Each term is half the one before.",
+              "explain": "Each term is half of the one before, so this is geometric.",
               "work": "\\(r=\\dfrac12\\)"
             },
             {
-              "explain": "The ratio has size below 1, so use the limiting sum formula.",
+              "explain": "The ratio has size less than 1, so use the limiting sum.",
               "work": "\\(S=\\dfrac{a}{1-r}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute and simplify.",
               "work": "\\(S=\\dfrac{e^{\\frac12x}}{1-\\dfrac12}=2e^{\\frac12x}\\)"
             },
             {

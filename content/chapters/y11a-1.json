@@ -23271,11 +23271,11 @@
           "hint": "Multiply both sides by the denominator.",
           "steps": [
             {
-              "explain": "Note that x cannot be −2. Multiply both sides by x + 2.",
+              "explain": "Cross-multiply to remove both fractions.",
               "work": "\\(3x=4(x+2)\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the bracket.",
               "work": "\\(3x=4x+8\\)"
             },
             {
@@ -23287,7 +23287,7 @@
               "work": "\\(x=-8\\)"
             },
             {
-              "explain": "Check in the original equation.",
+              "explain": "Check by substituting back into the left side.",
               "work": "\\(\\dfrac{-24}{-6}=4\\)"
             },
             {
