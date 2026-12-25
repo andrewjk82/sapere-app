@@ -24224,15 +24224,15 @@
               "hint": "Use a Pythagorean identity.",
               "steps": [
                 {
-                  "explain": "Start with the left side. Cosec is one over sine.",
+                  "explain": "Write \\(\\cot^2\\theta\\) or the given term so that one over \\(\\sin^2\\theta\\) appears.",
                   "work": "\\(\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)\\sin^2\\theta\\)"
                 },
                 {
-                  "explain": "Multiply through by \\(\\sin ^{2}\\theta\\).",
+                  "explain": "Multiply out the bracket.",
                   "work": "\\(1-\\sin^2\\theta\\)"
                 },
                 {
-                  "explain": "Use \\(\\sin ^{2}\\theta + \\cos ^{2}\\theta = 1\\).",
+                  "explain": "Use the Pythagorean identity.",
                   "work": "\\(\\cos^2\\theta\\)"
                 },
                 {
@@ -24266,23 +24266,23 @@
               "hint": "Use part (a), and keep both square roots.",
               "steps": [
                 {
-                  "explain": "By part (a) the left side is \\(\\cos ^{2}\\theta\\).",
+                  "explain": "Make \\(\\cos^2\\theta\\) the subject.",
                   "work": "\\(\\cos^2\\theta=\\dfrac34\\)"
                 },
                 {
-                  "explain": "Take both square roots.",
+                  "explain": "Take the square root and keep both signs.",
                   "work": "\\(\\cos\\theta=\\pm\\dfrac{\\sqrt3}{2}\\)"
                 },
                 {
-                  "explain": "The related angle is \\(\\pi\\) over 6.",
+                  "explain": "Find the reference angle.",
                   "work": "\\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\)"
                 },
                 {
-                  "explain": "Positive cosine: first and fourth quadrants.",
+                  "explain": "Positive cosine gives angles on both sides of zero.",
                   "work": "\\(\\theta=\\pm\\dfrac{\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Negative cosine: second and third quadrants.",
+                  "explain": "Negative cosine gives the other two angles.",
                   "work": "\\(\\theta=\\pm\\dfrac{5\\pi}{6}\\)"
                 },
                 {
