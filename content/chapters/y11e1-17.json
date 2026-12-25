@@ -2696,6 +2696,65 @@
             "\\(2500\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "trinity2022-e1-q11g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the term independent of \\(x\\) in the expansion of \\(\\left(2x+\\dfrac{1}{x^2}\\right)^6\\).",
+          "hint": "Write the general term and set the power of x to zero.",
+          "steps": [
+            {
+              "explain": "Write the general term of the binomial expansion.",
+              "work": "\\(T_{r+1}={}^6C_r(2x)^{6-r}\\left(x^{-2}\\right)^r\\)"
+            },
+            {
+              "explain": "Separate the number from the powers of x.",
+              "work": "\\({}^6C_r\\,2^{6-r}x^{6-r}x^{-2r}\\)"
+            },
+            {
+              "explain": "Add the indices.",
+              "work": "\\({}^6C_r\\,2^{6-r}x^{6-3r}\\)"
+            },
+            {
+              "explain": "A term independent of x has power zero.",
+              "work": "\\(6-3r=0\\Rightarrow r=2\\)"
+            },
+            {
+              "explain": "Substitute r = 2.",
+              "work": "\\({}^6C_2\\times2^4\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(15\\times16=240\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses 2² instead of 2⁴. C takes r = 3. D leaves out the power of 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power of x is zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(240\\)",
+            "\\(60\\)",
+            "\\(160\\)",
+            "\\(15\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7295,6 +7354,124 @@
             "\\(288\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "trinity2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A box contains \\(28\\) red balls, \\(17\\) yellow balls and \\(21\\) green balls. What is the smallest number \\(n\\) (where \\(n\\) is a positive integer) such that any \\(n\\) balls drawn from the box will contain at least \\(15\\) balls of the same colour?",
+          "hint": "Think of the worst case: how many can you draw without having 15 of one colour?",
+          "steps": [
+            {
+              "explain": "Look at the worst possible draw, the one that delays 15 of a colour as long as possible.",
+              "work": "Take as many balls as possible with no colour reaching 15."
+            },
+            {
+              "explain": "The most each colour can give is 14. Each colour has at least 14 balls, so this is possible.",
+              "work": "\\(14+14+14=42\\)"
+            },
+            {
+              "explain": "So 42 balls can be drawn and still not contain 15 of one colour.",
+              "work": "\\(n>42\\)"
+            },
+            {
+              "explain": "The next ball must be red, yellow or green, and it makes 15 of that colour.",
+              "work": "\\(n=42+1=43\\)"
+            },
+            {
+              "explain": "This is the pigeonhole principle with three boxes.",
+              "work": "\\(3\\times14+1=43\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C are larger than needed. D is the total number of balls."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest number",
+              "note": "Pigeonhole: worst case plus one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(43\\)",
+            "\\(45\\)",
+            "\\(46\\)",
+            "\\(66\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2022-e1-q13c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Four runners have a race. All the runners complete the race. Determine the total number of ways they could finish the race, including the cases where two or more runners finish at exactly the same time.",
+          "hint": "Split into cases by how the runners are grouped into finishing places.",
+          "steps": [
+            {
+              "explain": "Runners who tie form one group. Count the ways to group the four and then order the groups.",
+              "work": "Cases: 1+1+1+1, 2+1+1, 2+2, 3+1, 4"
+            },
+            {
+              "explain": "No ties: order four runners.",
+              "work": "\\(4!=24\\)"
+            },
+            {
+              "explain": "One pair ties: choose the pair, then order three groups.",
+              "work": "\\({}^4C_2\\times3!=36\\)"
+            },
+            {
+              "explain": "Two pairs: choosing the first-placed pair fixes the order.",
+              "work": "\\({}^4C_2=6\\)"
+            },
+            {
+              "explain": "Three tie: choose the three, then order two groups.",
+              "work": "\\({}^4C_3\\times2!=8\\)"
+            },
+            {
+              "explain": "All four tie.",
+              "work": "\\(1\\)"
+            },
+            {
+              "explain": "Add all the cases.",
+              "work": "\\(24+36+6+8+1=75\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B counts no ties only. C leaves out the orderings of three groups partly. D is 4 cubed, which does not describe finishing orders."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly the same time",
+              "note": "Count by cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(75\\)",
+            "\\(24\\)",
+            "\\(51\\)",
+            "\\(64\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12557,6 +12734,61 @@
             "\\(56\\)",
             "\\(252\\)",
             "\\(140\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2022-e1-q11f",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Ten people sit around a round table. How many arrangements are possible if three particular people want to sit together?",
+          "hint": "Treat the three as one block.",
+          "steps": [
+            {
+              "explain": "Join the three people into one block so they stay together.",
+              "work": "\\(\\text{1 block}+7\\text{ others}=8\\text{ objects}\\)"
+            },
+            {
+              "explain": "Around a circle, n objects can be arranged in (n − 1)! ways.",
+              "work": "\\((8-1)!=7!=5040\\)"
+            },
+            {
+              "explain": "Inside the block the three people can be ordered in 3! ways.",
+              "work": "\\(3!=6\\)"
+            },
+            {
+              "explain": "Multiply the two independent choices.",
+              "work": "\\(7!\\times3!=5040\\times6\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(30240\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B ignores the order inside the block. C and D treat the table as a row."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "round table",
+              "note": "(n − 1)! for a circle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(30240\\)",
+            "\\(5040\\)",
+            "\\(40320\\)",
+            "\\(241920\\)"
           ],
           "answer": 0
         }

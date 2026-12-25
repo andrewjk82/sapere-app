@@ -792,6 +792,69 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-e1-q14c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The exact value of \\({}^{100}C_3+{}^{100}C_5+\\ldots+{}^{100}C_{99}\\) can be written in the form \\(a^b+c\\) where \\(a,b,c\\in\\mathbb{Z}\\). Find the values of \\(a\\), \\(b\\) and \\(c\\).",
+          "hint": "Expand (1 + x)¹⁰⁰ and (1 − x)¹⁰⁰ and subtract.",
+          "steps": [
+            {
+              "explain": "Write the binomial expansion.",
+              "work": "\\((1+x)^{100}=\\displaystyle\\sum_{r=0}^{100}{}^{100}C_r\\,x^r\\)"
+            },
+            {
+              "explain": "Replace x by −x, which makes the odd powers negative.",
+              "work": "\\((1-x)^{100}=\\displaystyle\\sum_{r=0}^{100}{}^{100}C_r(-x)^r\\)"
+            },
+            {
+              "explain": "Subtract. The even terms cancel and the odd terms double.",
+              "work": "\\((1+x)^{100}-(1-x)^{100}=2\\left({}^{100}C_1x+{}^{100}C_3x^3+\\ldots+{}^{100}C_{99}x^{99}\\right)\\)"
+            },
+            {
+              "explain": "Substitute x = 1.",
+              "work": "\\(2^{100}-0=2\\left({}^{100}C_1+{}^{100}C_3+\\ldots+{}^{100}C_{99}\\right)\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\({}^{100}C_1+{}^{100}C_3+\\ldots+{}^{100}C_{99}=2^{99}\\)"
+            },
+            {
+              "explain": "The required sum starts at the third term, so subtract the first one.",
+              "work": "\\({}^{100}C_1=100\\)"
+            },
+            {
+              "explain": "So:",
+              "work": "\\(2^{99}-100\\ \\Rightarrow\\ a=2,\\ b=99,\\ c=-100\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to halve. C subtracts C₀. D halves twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "form",
+              "note": "Odd coefficients add to 2⁹⁹."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=2,\\ b=99,\\ c=-100\\)",
+            "\\(a=2,\\ b=100,\\ c=-100\\)",
+            "\\(a=2,\\ b=99,\\ c=-1\\)",
+            "\\(a=2,\\ b=98,\\ c=-100\\)"
+          ],
+          "answer": 0
         }
       ]
     }

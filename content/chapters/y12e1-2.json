@@ -3127,6 +3127,68 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use mathematical induction to prove that for all integers \\(n\\ge1\\), \\(\\left(1-\\dfrac{1}{2^2}\\right)\\left(1-\\dfrac{1}{3^2}\\right)\\left(1-\\dfrac{1}{4^2}\\right)\\ldots\\left(1-\\dfrac{1}{(n+1)^2}\\right)=\\dfrac{n+2}{2n+2}\\).",
+          "hint": "Multiply the assumed result by the next bracket.",
+          "steps": [
+            {
+              "explain": "Step 1: test n = 1 on the left side.",
+              "work": "\\(1-\\dfrac{1}{2^2}=\\dfrac34\\)"
+            },
+            {
+              "explain": "The right side for n = 1 is the same, so the statement is true for n = 1.",
+              "work": "\\(\\dfrac{1+2}{2+2}=\\dfrac34\\)"
+            },
+            {
+              "explain": "Step 2: assume it is true for n = k.",
+              "work": "\\(\\left(1-\\dfrac{1}{2^2}\\right)\\ldots\\left(1-\\dfrac{1}{(k+1)^2}\\right)=\\dfrac{k+2}{2k+2}\\)"
+            },
+            {
+              "explain": "Step 3: state what must be shown for n = k + 1.",
+              "work": "\\(\\text{RHS}=\\dfrac{k+3}{2k+4}\\)"
+            },
+            {
+              "explain": "The left side for k + 1 is the assumed product times one more bracket.",
+              "work": "\\(\\dfrac{k+2}{2k+2}\\times\\left(1-\\dfrac{1}{(k+2)^2}\\right)\\)"
+            },
+            {
+              "explain": "Combine the bracket into one fraction.",
+              "work": "\\(1-\\dfrac{1}{(k+2)^2}=\\dfrac{k^2+4k+3}{(k+2)^2}\\)"
+            },
+            {
+              "explain": "Factorise the numerator.",
+              "work": "\\(\\dfrac{(k+1)(k+3)}{(k+2)^2}\\)"
+            },
+            {
+              "explain": "Cancel k + 1 and one factor of k + 2.",
+              "work": "\\(\\dfrac{k+2}{2(k+1)}\\times\\dfrac{(k+1)(k+3)}{(k+2)^2}=\\dfrac{k+3}{2(k+2)}\\)"
+            },
+            {
+              "explain": "This is the required right side, so by mathematical induction the statement is true for all n ≥ 1.",
+              "work": "\\(\\dfrac{k+3}{2k+4}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Factorise k² + 4k + 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): both sides \\(\\dfrac34\\). Assume true for \\(k\\). Then LHS \\(=\\dfrac{k+2}{2(k+1)}\\times\\dfrac{(k+1)(k+3)}{(k+2)^2}=\\dfrac{k+3}{2k+4}\\). Hence true for all \\(n\\ge1\\).",
+          "manual": true
         }
       ]
     },

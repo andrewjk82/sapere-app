@@ -17895,6 +17895,69 @@
             "\\(R=\\sqrt2\\) and \\(\\alpha=\\dfrac{5\\pi}{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "trinity2022-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sin x-3\\cos x=3\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
+          "hint": "Write the left side as R sin(x − α).",
+          "steps": [
+            {
+              "explain": "Set the left side equal to the auxiliary angle form.",
+              "work": "\\(\\sin x-3\\cos x=R\\sin(x-\\alpha)=R\\cos\\alpha\\sin x-R\\sin\\alpha\\cos x\\)"
+            },
+            {
+              "explain": "Match coefficients.",
+              "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=3\\)"
+            },
+            {
+              "explain": "Find R and α.",
+              "work": "\\(R=\\sqrt{10},\\quad\\alpha=\\tan^{-1}3\\approx71.57^\\circ\\)"
+            },
+            {
+              "explain": "The equation becomes:",
+              "work": "\\(\\sin(x-\\alpha)=\\dfrac{3}{\\sqrt{10}}\\)"
+            },
+            {
+              "explain": "Find both angles whose sine is this value.",
+              "work": "\\(x-\\alpha\\approx71.57^\\circ,\\ 108.43^\\circ\\)"
+            },
+            {
+              "explain": "Add α to each.",
+              "work": "\\(x\\approx143.1^\\circ,\\ 180^\\circ\\)"
+            },
+            {
+              "explain": "Check x = 180°.",
+              "work": "\\(\\sin180^\\circ-3\\cos180^\\circ=0+3=3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to add α. C misses a solution. D uses the wrong auxiliary angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Two solutions from the sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\approx143^\\circ\\) or \\(180^\\circ\\)",
+            "\\(x\\approx72^\\circ\\) or \\(108^\\circ\\)",
+            "\\(x=180^\\circ\\) only",
+            "\\(x\\approx37^\\circ\\) or \\(180^\\circ\\)"
+          ],
+          "answer": 0
         }
       ]
     }

@@ -14916,6 +14916,318 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Vectors \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{c}\\) are shown below. Which statement is correct?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"140.0\" x2=\"207.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"215.0,141.0 205.0,144.9 205.0,136.9\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"141.0\" x2=\"274.1\" y2=\"37.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"278.0,30.0 276.5,40.7 269.6,36.7\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"270.6\" y2=\"33.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"278.0,30.0 270.4,37.6 267.2,30.2\" fill=\"#1e293b\"/><text x=\"120.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"266.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"140.0\" y=\"72.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">c</text><text x=\"200.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">120°</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+          },
+          "hint": "The three vectors form a triangle. Use the cosine rule with the angle opposite c.",
+          "steps": [
+            {
+              "explain": "The arrows show that c starts where a starts and ends where b ends, so c is the sum of a and b. The three form a triangle.",
+              "work": "\\(\\underset{\\sim}{c}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20,140 215,141 278,30\" fill=\"#dbeafe\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"207.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"215.0,141.0 205.0,144.9 205.0,136.9\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"141.0\" x2=\"274.1\" y2=\"37.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"278.0,30.0 276.5,40.7 269.6,36.7\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"270.6\" y2=\"33.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"278.0,30.0 270.4,37.6 267.2,30.2\" fill=\"#dc2626\"/><text x=\"120.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"266.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"140.0\" y=\"72.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">c</text><text x=\"200.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">120°</text><polyline points=\"237.0,141.0 234.0,130.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"141.0\" x2=\"285.0\" y2=\"141.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"246.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "In the triangle, the side of length |c| is opposite the 120° angle between the other two sides.",
+              "work": "\\(\\text{sides }|\\underset{\\sim}{a}|,\\ |\\underset{\\sim}{b}|,\\ \\text{included angle }120^\\circ\\)"
+            },
+            {
+              "explain": "Write the cosine rule in general form.",
+              "work": "\\(c^2=a^2+b^2-2ab\\cos C\\)"
+            },
+            {
+              "explain": "Substitute the two side lengths and the angle of 120°.",
+              "work": "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2-2|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos120^\\circ\\)"
+            },
+            {
+              "explain": "The cosine of 120° is negative one half.",
+              "work": "\\(\\cos120^\\circ=-\\dfrac12\\)"
+            },
+            {
+              "explain": "Two negatives make a positive, so the last term is added.",
+              "work": "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2+|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is true only for a right angle. B writes a product of vectors, which is not defined here. C has the sign for a 60° angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which statement",
+              "note": "Cosine rule with 120°."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2\\)",
+            "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2-|\\underset{\\sim}{a}\\underset{\\sim}{b}|\\)",
+            "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2-|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\)",
+            "\\(|\\underset{\\sim}{c}|^2=|\\underset{\\sim}{a}|^2+|\\underset{\\sim}{b}|^2+|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "trinity2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{a}=x\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{b}=\\underset{\\sim}{i}-\\underset{\\sim}{j}\\), \\(\\underset{\\sim}{c}=\\underset{\\sim}{i}+x\\underset{\\sim}{j}\\) where \\(x\\) is a constant. \\(\\theta\\) is the angle between vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\), and \\(\\varphi\\) is the angle between vectors \\(\\underset{\\sim}{b}\\) and \\(\\underset{\\sim}{c}\\). What is the value of \\(\\cos\\theta\\cos\\varphi\\)?",
+          "hint": "Find each cosine with the dot product, then multiply.",
+          "steps": [
+            {
+              "explain": "The cosine of the angle between two vectors is their dot product divided by the product of their lengths.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "Dot product of a and b: multiply matching components and add.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot \\underset{\\sim}{b}=x(1)+1(-1)=x-1\\)"
+            },
+            {
+              "explain": "Find the three lengths with Pythagoras.",
+              "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{x^2+1},\\ |\\underset{\\sim}{b}|=\\sqrt2,\\ |\\underset{\\sim}{c}|=\\sqrt{1+x^2}\\)"
+            },
+            {
+              "explain": "So the first cosine is:",
+              "work": "\\(\\cos\\theta=\\dfrac{x-1}{\\sqrt2\\sqrt{x^2+1}}\\)"
+            },
+            {
+              "explain": "Do the same for b and c.",
+              "work": "\\(\\underset{\\sim}{b}\\cdot \\underset{\\sim}{c}=1(1)+(-1)(x)=1-x\\)\n\\(\\cos\\varphi=\\dfrac{1-x}{\\sqrt2\\sqrt{x^2+1}}\\)"
+            },
+            {
+              "explain": "Multiply the two cosines. The square roots combine.",
+              "work": "\\(\\cos\\theta\\cos\\varphi=\\dfrac{(x-1)(1-x)}{2(x^2+1)}\\)"
+            },
+            {
+              "explain": "Since 1 − x is the negative of x − 1, a minus sign comes out.",
+              "work": "\\(-\\dfrac{(x-1)^2}{2(1+x^2)}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has x + 1. C and D multiply by the square root of 2 instead of dividing by it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Dot product over lengths."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{(x+1)^2}{2(1+x^2)}\\)",
+            "\\(-\\dfrac{(x-1)^2}{2(1+x^2)}\\)",
+            "\\(\\dfrac{\\sqrt2(1-x^2)}{(1+x^2)}\\)",
+            "\\(\\dfrac{\\sqrt2(1+x^2)}{(1-x^2)}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "trinity2022-e1-q13d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The diagram shows the square \\(OACB\\) where point \\(O\\) is the origin. Let the position vector for points \\(A\\), \\(B\\) be defined as \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) respectively, i.e. \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\). Let points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) be defined so that \\(\\overrightarrow{OP}=\\overrightarrow{RC}=k\\underset{\\sim}{a}\\) and \\(\\overrightarrow{AQ}=\\overrightarrow{SB}=k\\underset{\\sim}{b}\\) where \\(0\\le k\\le1\\). This means that points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are positioned along their respective sides in equal proportion.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 290\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"240.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"40.0\" x2=\"240.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"108.0\" x2=\"172.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"240.0\" x2=\"40.0\" y2=\"172.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polyline points=\"40.0,226.0 54.0,226.0 54.0,240.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"108.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"250.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"254.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"28.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"172.0\" y=\"258.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"250.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"140.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "trinity2022-e1-q13di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Explain why \\(\\underset{\\sim}{a}\\cdot \\underset{\\sim}{b}=0\\).",
+              "hint": "What is the angle at O?",
+              "steps": [
+                {
+                  "explain": "OACB is a square, so the angle at O is 90°.",
+                  "work": "\\(\\angle AOB=90^\\circ\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 290\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"240.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"40.0\" x2=\"240.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"108.0\" x2=\"172.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"240.0\" x2=\"40.0\" y2=\"172.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polyline points=\"40.0,226.0 54.0,226.0 54.0,240.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"108.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"250.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"254.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"28.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"172.0\" y=\"258.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"250.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"48.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40.0,40.0 44.0,50.0 36.0,50.0\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"232.0\" y2=\"240.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.0,240.0 230.0,244.0 230.0,236.0\" fill=\"#2563eb\"/><text x=\"53.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"105.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"140.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the dot product with the angle.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot \\underset{\\sim}{b}=|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos90^\\circ\\)"
+                },
+                {
+                  "explain": "The cosine of 90° is zero, so the dot product is zero.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot \\underset{\\sim}{b}=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Perpendicular sides."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "13di",
+                "origin": "teacher"
+              },
+              "answer": "\\(OACB\\) is a square, so \\(OA\\perp OB\\). Perpendicular vectors have zero dot product.",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-e1-q13dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Using vectors, prove that \\(\\angle PQR=90^\\circ\\).",
+              "hint": "Write PQ and QR in terms of a and b.",
+              "steps": [
+                {
+                  "explain": "Travel from P to Q through O and A.",
+                  "work": "\\(\\overrightarrow{PQ}=\\overrightarrow{PO}+\\overrightarrow{OA}+\\overrightarrow{AQ}=-k\\underset{\\sim}{a}+\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 290\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"240.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"40.0\" x2=\"240.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"108.0\" x2=\"172.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"240.0\" x2=\"40.0\" y2=\"172.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polyline points=\"40.0,226.0 54.0,226.0 54.0,240.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"108.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"250.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"254.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"28.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"172.0\" y=\"258.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"250.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><line x1=\"40.0\" y1=\"172.0\" x2=\"104.3\" y2=\"47.1\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"108.0,40.0 107.0,50.7 99.9,47.1\" fill=\"#dc2626\"/><line x1=\"108.0\" y1=\"40.0\" x2=\"232.9\" y2=\"104.3\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.0,108.0 229.3,107.0 232.9,99.9\" fill=\"#2563eb\"/><text x=\"92.0\" y=\"116.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">PQ</text><text x=\"164.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">QR</text><text x=\"140.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Collect like terms.",
+                  "work": "\\(\\overrightarrow{PQ}=(1-k)\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Travel from Q to R through A and C.",
+                  "work": "\\(\\overrightarrow{QR}=\\overrightarrow{QA}+\\overrightarrow{AC}+\\overrightarrow{CR}=-k\\underset{\\sim}{b}+\\underset{\\sim}{b}-k\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Collect like terms.",
+                  "work": "\\(\\overrightarrow{QR}=(1-k)\\underset{\\sim}{b}-k\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Expand the dot product. The two terms containing a·b are zero.",
+                  "work": "\\(\\overrightarrow{PQ}\\cdot\\overrightarrow{QR}=-k(1-k)|\\underset{\\sim}{a}|^2+k(1-k)|\\underset{\\sim}{b}|^2\\)"
+                },
+                {
+                  "explain": "The sides of a square are equal.",
+                  "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|\\)"
+                },
+                {
+                  "explain": "So the dot product is zero and the angle at Q is a right angle.",
+                  "work": "\\(\\overrightarrow{PQ}\\cdot\\overrightarrow{QR}=0\\Rightarrow\\angle PQR=90^\\circ\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Using vectors",
+                  "note": "Show a dot product is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "13dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{PQ}=(1-k)\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\), \\(\\overrightarrow{QR}=(1-k)\\underset{\\sim}{b}-k\\underset{\\sim}{a}\\). Since \\(\\underset{\\sim}{a}\\cdot \\underset{\\sim}{b}=0\\) and \\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|\\), \\(\\overrightarrow{PQ}\\cdot\\overrightarrow{QR}=0\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-e1-q13diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Now suppose that in square \\(OACB\\), it is known that \\(OA=10\\) cm and that point \\(P\\) is moving away from the origin at a constant speed of \\(0.2\\) cm per second. This means that point \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are moving at the same speed along their respective sides. Let \\(x=\\) the distance \\(OP\\). Determine the rate, in cm\\(^2\\) per second, at which the area of square \\(PQRS\\) is changing when \\(x=3\\) cm.",
+              "hint": "Area of PQRS equals the big square minus four corner triangles.",
+              "steps": [
+                {
+                  "explain": "Each corner triangle has perpendicular sides x and 10 − x.",
+                  "work": "\\(\\text{area of one}=\\dfrac12x(10-x)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 290\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40,240 40,172 172,240\" fill=\"#fecaca\"/><polygon points=\"40,40 108,40 40,172\" fill=\"#fecaca\"/><polygon points=\"240,40 240,108 108,40\" fill=\"#fecaca\"/><polygon points=\"240,240 172,240 240,108\" fill=\"#fecaca\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"240.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"40.0\" x2=\"240.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"108.0\" x2=\"172.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"240.0\" x2=\"40.0\" y2=\"172.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polyline points=\"40.0,226.0 54.0,226.0 54.0,240.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"108.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"250.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"254.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"28.0\" y=\"177.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"172.0\" y=\"258.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"250.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"60.0\" y=\"212.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"100.0\" y=\"252.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">10 − x</text><polyline points=\"40.0,240.0 40.0,172.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"40.0,240.0 172.0,240.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the four triangles from the big square.",
+                  "work": "\\(A=100-4\\times\\dfrac12x(10-x)\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(A=2x^2-20x+100\\)"
+                },
+                {
+                  "explain": "Differentiate with respect to x.",
+                  "work": "\\(\\dfrac{dA}{dx}=4x-20\\)"
+                },
+                {
+                  "explain": "Use the chain rule with dx/dt = 0.2.",
+                  "work": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dx}\\times\\dfrac{dx}{dt}=(4x-20)(0.2)\\)"
+                },
+                {
+                  "explain": "Substitute x = 3.",
+                  "work": "\\((12-20)(0.2)=-1.6\\)"
+                },
+                {
+                  "explain": "The negative sign means the area is decreasing.",
+                  "work": "\\(-1.6\\ \\text{cm}^2\\text{ per second}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the wrong sign. C is dA/dx without the speed. D doubles the rate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "13diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-1.6\\)",
+                "\\(1.6\\)",
+                "\\(-8\\)",
+                "\\(-3.2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          }
         }
       ]
     },

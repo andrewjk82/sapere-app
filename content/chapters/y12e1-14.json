@@ -17893,6 +17893,183 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "trinity2022-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A household iron is cooling in a room of constant temperature of \\(23^\\circ\\)C. The initial temperature of the iron is \\(90^\\circ\\)C and it cools to \\(70^\\circ\\)C after \\(10\\) minutes. You may assume that the rate of cooling can be expressed by the differential equation \\(\\dfrac{dT}{dt}=-k(T-23)\\) where \\(k\\) is a positive constant.",
+          "parts": [
+            {
+              "id": "trinity2022-e1-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show, by differentiation, that the temperature \\(T\\) can be expressed in the form \\(T=23+Ae^{-kt}\\) where \\(A\\) is a constant.",
+              "hint": "Differentiate the given form.",
+              "steps": [
+                {
+                  "explain": "Start with the proposed solution.",
+                  "work": "\\(T=23+Ae^{-kt}\\)"
+                },
+                {
+                  "explain": "Differentiate. The constant 23 disappears and the exponential brings down −k.",
+                  "work": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}\\)"
+                },
+                {
+                  "explain": "From the solution, the exponential term equals T − 23.",
+                  "work": "\\(Ae^{-kt}=T-23\\)"
+                },
+                {
+                  "explain": "Substitute, giving the required differential equation.",
+                  "work": "\\(\\dfrac{dT}{dt}=-k(T-23)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "by differentiation",
+                  "note": "Replace Ae^(−kt) with T − 23."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}=-k(T-23)\\).",
+              "manual": true
+            },
+            {
+              "id": "trinity2022-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact values of \\(A\\) and \\(k\\).",
+              "hint": "Use the temperature at t = 0, then at t = 10.",
+              "steps": [
+                {
+                  "explain": "At t = 0 the temperature is 90.",
+                  "work": "\\(90=23+Ae^0\\)"
+                },
+                {
+                  "explain": "So:",
+                  "work": "\\(A=67\\)"
+                },
+                {
+                  "explain": "At t = 10 the temperature is 70.",
+                  "work": "\\(70=23+67e^{-10k}\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{-10k}=\\dfrac{47}{67}\\)"
+                },
+                {
+                  "explain": "Take natural logarithms of both sides.",
+                  "work": "\\(-10k=\\ln\\dfrac{47}{67}\\)"
+                },
+                {
+                  "explain": "Divide by −10 and flip the fraction to remove the minus sign.",
+                  "work": "\\(k=\\dfrac1{10}\\ln\\dfrac{67}{47}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores the room temperature. C gives a negative k. D multiplies by 10."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact values",
+                  "note": "Two readings, two constants."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=67\\), \\(k=\\dfrac{1}{10}\\ln\\dfrac{67}{47}\\)",
+                "\\(A=90\\), \\(k=\\dfrac{1}{10}\\ln\\dfrac{9}{7}\\)",
+                "\\(A=67\\), \\(k=\\dfrac{1}{10}\\ln\\dfrac{47}{67}\\)",
+                "\\(A=67\\), \\(k=10\\ln\\dfrac{67}{47}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "trinity2022-e1-q12aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "How long will it take for the iron to cool down to \\(40^\\circ\\)C? Give your answer to the nearest minute.",
+              "hint": "Set T = 40 and solve for t.",
+              "steps": [
+                {
+                  "explain": "Set the temperature to 40.",
+                  "work": "\\(40=23+67e^{-kt}\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{-kt}=\\dfrac{17}{67}\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(-kt=\\ln\\dfrac{17}{67}\\)"
+                },
+                {
+                  "explain": "Make t the subject and substitute k.",
+                  "work": "\\(t=\\dfrac{10\\ln\\frac{67}{17}}{\\ln\\frac{67}{47}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx38.7\\)"
+                },
+                {
+                  "explain": "Round to the nearest minute.",
+                  "work": "\\(39\\ \\text{minutes}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values do not give a temperature of 40°C."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest minute",
+                  "note": "Solve with logarithms."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Trinity Grammar School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(39\\) minutes",
+                "\\(29\\) minutes",
+                "\\(47\\) minutes",
+                "\\(17\\) minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     }

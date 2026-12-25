@@ -4886,6 +4886,75 @@
             "\\(\\dfrac{200}{\\pi r^2}\\) mm/second"
           ],
           "answer": 3
+        },
+        {
+          "id": "trinity2022-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Sand falls from a chute to form a pile in the shape of a right circular cone of radius \\(r\\), with a semi-vertex angle \\(60^\\circ\\) as shown below. Sand is added to the pile at a rate of \\(1.5\\) m\\(^3\\) per minute. When the height of the pile, \\(h\\), is \\(0.5\\) metres, what is the approximate instantaneous rate of change in height, in metres per minute?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"180.0\" y1=\"15.0\" x2=\"10.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"15.0\" x2=\"350.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"15.0\" x2=\"180.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"115.0\" x2=\"350.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"350.0,115.0 349.9,115.7 349.5,116.3 348.8,117.0 347.9,117.7 346.7,118.3 345.3,119.0 343.6,119.6 341.7,120.3 339.5,120.9 337.1,121.5 334.4,122.1 331.5,122.7 328.3,123.3 324.9,123.9 321.3,124.4 317.5,125.0 313.5,125.5 309.3,126.0 304.8,126.5 300.2,127.0 295.4,127.5 290.4,127.9 285.2,128.4 279.9,128.8 274.4,129.1 268.8,129.5 263.1,129.8 257.2,130.1 251.2,130.4 245.1,130.7 238.8,130.9 232.5,131.2 226.1,131.4 219.7,131.5 213.2,131.7 206.6,131.8 200.0,131.9 193.3,131.9 186.7,132.0 180.0,132.0 173.3,132.0 166.7,131.9 160.0,131.9 153.4,131.8 146.8,131.7 140.3,131.5 133.9,131.4 127.5,131.2 121.2,130.9 114.9,130.7 108.8,130.4 102.8,130.1 96.9,129.8 91.2,129.5 85.6,129.1 80.1,128.8 74.8,128.4 69.6,127.9 64.6,127.5 59.8,127.0 55.2,126.5 50.7,126.0 46.5,125.5 42.5,125.0 38.7,124.4 35.1,123.9 31.7,123.3 28.5,122.7 25.6,122.1 22.9,121.5 20.5,120.9 18.3,120.3 16.4,119.6 14.7,119.0 13.3,118.3 12.1,117.7 11.2,117.0 10.5,116.3 10.1,115.7 10.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"10.0,115.0 10.1,114.3 10.5,113.7 11.2,113.0 12.1,112.3 13.3,111.7 14.7,111.0 16.4,110.4 18.3,109.7 20.5,109.1 22.9,108.5 25.6,107.9 28.5,107.3 31.7,106.7 35.1,106.1 38.7,105.6 42.5,105.0 46.5,104.5 50.7,104.0 55.2,103.5 59.8,103.0 64.6,102.5 69.6,102.1 74.8,101.6 80.1,101.2 85.6,100.9 91.2,100.5 96.9,100.2 102.8,99.9 108.8,99.6 114.9,99.3 121.2,99.1 127.5,98.8 133.9,98.6 140.3,98.5 146.8,98.3 153.4,98.2 160.0,98.1 166.7,98.1 173.3,98.0 180.0,98.0 186.7,98.0 193.3,98.1 200.0,98.1 206.6,98.2 213.2,98.3 219.7,98.5 226.1,98.6 232.5,98.8 238.8,99.1 245.1,99.3 251.2,99.6 257.2,99.9 263.1,100.2 268.8,100.5 274.4,100.9 279.9,101.2 285.2,101.6 290.4,102.1 295.4,102.5 300.2,103.0 304.8,103.5 309.3,104.0 313.5,104.5 317.5,105.0 321.3,105.6 324.9,106.1 328.3,106.7 331.5,107.3 334.4,107.9 337.1,108.5 339.5,109.1 341.7,109.7 343.6,110.4 345.3,111.0 346.7,111.7 347.9,112.3 348.8,113.0 349.5,113.7 349.9,114.3 350.0,115.0\" fill=\"none\" stroke-dasharray=\"4 3\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180.0,105.0 190.0,105.0 190.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180.0,39.0 181.3,39.0 182.5,38.9 183.8,38.7 185.0,38.5 186.2,38.2 187.4,37.8 188.6,37.4 189.8,36.9 190.9,36.4 192.0,35.8 193.1,35.1 194.1,34.4 195.1,33.7 196.1,32.8 197.0,32.0 197.8,31.1 198.7,30.1 199.4,29.1 200.1,28.1 200.8,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><text x=\"170.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">h</text><text x=\"262.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"180.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">diagram not to scale</text></svg>"
+          },
+          "hint": "Write the cone volume using h only, then use the chain rule.",
+          "steps": [
+            {
+              "explain": "Use the right-angled triangle formed by the height and the radius.",
+              "work": "\\(\\tan60^\\circ=\\dfrac{r}{h}\\Rightarrow r=\\sqrt3h\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"180,15 180,115 350,115\" fill=\"#fde68a\"/><line x1=\"180.0\" y1=\"15.0\" x2=\"10.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"15.0\" x2=\"350.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"15.0\" x2=\"180.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"115.0\" x2=\"350.0\" y2=\"115.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"350.0,115.0 349.9,115.7 349.5,116.3 348.8,117.0 347.9,117.7 346.7,118.3 345.3,119.0 343.6,119.6 341.7,120.3 339.5,120.9 337.1,121.5 334.4,122.1 331.5,122.7 328.3,123.3 324.9,123.9 321.3,124.4 317.5,125.0 313.5,125.5 309.3,126.0 304.8,126.5 300.2,127.0 295.4,127.5 290.4,127.9 285.2,128.4 279.9,128.8 274.4,129.1 268.8,129.5 263.1,129.8 257.2,130.1 251.2,130.4 245.1,130.7 238.8,130.9 232.5,131.2 226.1,131.4 219.7,131.5 213.2,131.7 206.6,131.8 200.0,131.9 193.3,131.9 186.7,132.0 180.0,132.0 173.3,132.0 166.7,131.9 160.0,131.9 153.4,131.8 146.8,131.7 140.3,131.5 133.9,131.4 127.5,131.2 121.2,130.9 114.9,130.7 108.8,130.4 102.8,130.1 96.9,129.8 91.2,129.5 85.6,129.1 80.1,128.8 74.8,128.4 69.6,127.9 64.6,127.5 59.8,127.0 55.2,126.5 50.7,126.0 46.5,125.5 42.5,125.0 38.7,124.4 35.1,123.9 31.7,123.3 28.5,122.7 25.6,122.1 22.9,121.5 20.5,120.9 18.3,120.3 16.4,119.6 14.7,119.0 13.3,118.3 12.1,117.7 11.2,117.0 10.5,116.3 10.1,115.7 10.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"10.0,115.0 10.1,114.3 10.5,113.7 11.2,113.0 12.1,112.3 13.3,111.7 14.7,111.0 16.4,110.4 18.3,109.7 20.5,109.1 22.9,108.5 25.6,107.9 28.5,107.3 31.7,106.7 35.1,106.1 38.7,105.6 42.5,105.0 46.5,104.5 50.7,104.0 55.2,103.5 59.8,103.0 64.6,102.5 69.6,102.1 74.8,101.6 80.1,101.2 85.6,100.9 91.2,100.5 96.9,100.2 102.8,99.9 108.8,99.6 114.9,99.3 121.2,99.1 127.5,98.8 133.9,98.6 140.3,98.5 146.8,98.3 153.4,98.2 160.0,98.1 166.7,98.1 173.3,98.0 180.0,98.0 186.7,98.0 193.3,98.1 200.0,98.1 206.6,98.2 213.2,98.3 219.7,98.5 226.1,98.6 232.5,98.8 238.8,99.1 245.1,99.3 251.2,99.6 257.2,99.9 263.1,100.2 268.8,100.5 274.4,100.9 279.9,101.2 285.2,101.6 290.4,102.1 295.4,102.5 300.2,103.0 304.8,103.5 309.3,104.0 313.5,104.5 317.5,105.0 321.3,105.6 324.9,106.1 328.3,106.7 331.5,107.3 334.4,107.9 337.1,108.5 339.5,109.1 341.7,109.7 343.6,110.4 345.3,111.0 346.7,111.7 347.9,112.3 348.8,113.0 349.5,113.7 349.9,114.3 350.0,115.0\" fill=\"none\" stroke-dasharray=\"4 3\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180.0,105.0 190.0,105.0 190.0,115.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"180.0,39.0 181.3,39.0 182.5,38.9 183.8,38.7 185.0,38.5 186.2,38.2 187.4,37.8 188.6,37.4 189.8,36.9 190.9,36.4 192.0,35.8 193.1,35.1 194.1,34.4 195.1,33.7 196.1,32.8 197.0,32.0 197.8,31.1 198.7,30.1 199.4,29.1 200.1,28.1 200.8,27.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">60°</text><text x=\"170.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">h</text><text x=\"262.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"180.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">tan 60° = r / h</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume of a cone. Remember the factor of one third.",
+              "work": "\\(V=\\dfrac13\\pi r^2h\\)"
+            },
+            {
+              "explain": "Substitute r in terms of h.",
+              "work": "\\(V=\\dfrac13\\pi(3h^2)h=\\pi h^3\\)"
+            },
+            {
+              "explain": "Differentiate with respect to h.",
+              "work": "\\(\\dfrac{dV}{dh}=3\\pi h^2\\)"
+            },
+            {
+              "explain": "Link the rates with the chain rule.",
+              "work": "\\(\\dfrac{dh}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dh}\\)"
+            },
+            {
+              "explain": "Substitute dV/dt = 1.5 and h = 0.5.",
+              "work": "\\(\\dfrac{dh}{dt}=\\dfrac{1.5}{3\\pi(0.25)}=\\dfrac{2}{\\pi}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac{2}{\\pi}\\approx0.64\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A leaves out the one third in the cone volume. B and D use a wrong radius."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "semi-vertex angle",
+              "note": "r = √3 h, V = πh³."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.21\\)",
+            "\\(0.31\\)",
+            "\\(0.64\\)",
+            "\\(3.82\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -11255,6 +11324,123 @@
             "\\(\\dfrac{3\\pi}{2}\\)",
             "\\(\\dfrac{9\\pi}{2}\\)",
             "\\(2\\pi\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2022-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following represents the volume of the solid of revolution formed by rotating the graph of \\(y=\\sqrt{9-(x-1)^2}\\) about the \\(x\\)-axis?",
+          "hint": "Recognise the shape of the graph first.",
+          "steps": [
+            {
+              "explain": "Square both sides to recognise the curve. It is the top half of a circle.",
+              "work": "\\((x-1)^2+y^2=9,\\quad y\\ge0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"12.0\" y1=\"140.0\" x2=\"279.4\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"285.0,140.0 278.0,142.8 278.0,137.2\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"161.0\" x2=\"110.0\" y2=\"16.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"110.0,10.5 112.8,17.5 107.2,17.5\" fill=\"#1e293b\"/><text x=\"293.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"110.0\" y=\"5.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><polygon points=\"40.0,140.0 40.051811161598195,136.70187029679653 40.20719351503149,133.40699544942208 40.46599371667661,130.118627101556 40.82795636197983,126.84001047574804 41.29272423751054,123.57438117077575 41.85983867348769,120.32496196849891 42.528739996431526,117.09495965336303 43.29876808149373,113.88756184769025 44.16916300392097,110.70593386588092 45.13906578900888,107.55321559063051 46.20751925980633,104.43251837424441 47.373468981733595,101.34692196810882 48.63576430318198,98.29947148334803 49.99315949106794,95.29317438566737 51.44431496022137,92.33099752734759 52.98779859539432,89.41586421931989 54.62208716458592,86.55065134621101 56.34556782228842,83.73818652720536 58.156539701171006,80.98124532552629 60.053215590630515,78.28254850929032 62.033723700552514,75.64475936643747 64.09610950854213,73.0704810763876 66.23833768880175,70.56225414101655 68.45829412075179,68.1225538774877 70.75378797541251,65.75378797541252 73.12255387748769,63.45829412075179 75.56225414101655,61.238337688801764 78.07048107638758,59.09610950854213 80.64475936643747,57.0337237005525 83.28254850929031,55.05321559063053 85.98124532552629,53.15653970117101 88.73818652720536,51.34556782228843 91.55065134621103,49.62208716458592 94.41586421931991,47.98779859539431 97.33099752734759,46.44431496022138 100.29317438566737,44.99315949106794 103.29947148334804,43.63576430318197 106.3469219681088,42.37346898173361 109.4325183742444,41.20751925980633 112.55321559063051,40.13906578900888 115.70593386588091,39.169163003920985 118.88756184769025,38.29876808149373 122.09495965336302,37.52873999643154 125.3249619684989,36.8598386734877 128.57438117077575,36.29272423751054 131.84001047574804,35.82795636197983 135.118627101556,35.46599371667661 138.40699544942208,35.20719351503149 141.70187029679653,35.051811161598195 145.0,35.0 148.29812970320347,35.051811161598195 151.59300455057792,35.20719351503149 154.881372898444,35.46599371667661 158.15998952425193,35.82795636197983 161.42561882922422,36.29272423751054 164.6750380315011,36.85983867348769 167.90504034663695,37.528739996431526 171.11243815230975,38.29876808149373 174.29406613411908,39.16916300392097 177.44678440936946,40.13906578900887 180.5674816257556,41.20751925980633 183.65307803189117,42.373468981733595 186.70052851665196,43.63576430318197 189.70682561433264,44.993159491067956 192.6690024726524,46.44431496022136 195.58413578068013,47.98779859539434 198.449348653789,49.62208716458592 201.26181347279467,51.34556782228843 204.0187546744737,53.15653970117101 206.71745149070966,55.053215590630515 209.35524063356254,57.033723700552514 211.92951892361242,59.09610950854213 214.43774585898342,61.23833768880172 216.8774461225123,63.45829412075179 219.24621202458746,65.75378797541251 221.54170587924818,68.12255387748766 223.76166231119825,70.56225414101655 225.90389049145784,73.07048107638757 227.9662762994475,75.64475936643748 229.94678440936946,78.28254850929031 231.84346029882897,80.98124532552626 233.65443217771156,83.73818652720531 235.3779128354141,86.55065134621103 237.01220140460566,89.4158642193199 238.5556850397786,92.33099752734758 240.00684050893204,95.29317438566736 241.36423569681799,98.29947148334799 242.6265310182664,101.3469219681088 243.79248074019367,104.43251837424441 244.8609342109911,107.55321559063051 245.830836996079,110.7059338658809 246.70123191850624,113.8875618476902 247.47126000356846,117.094959653363 248.1401613265123,120.32496196849893 248.70727576248945,123.57438117077575 249.17204363802017,126.84001047574802 249.5340062833234,130.118627101556 249.7928064849685,133.40699544942208 249.94818883840182,136.70187029679653 250.0,140.0\" fill=\"#dbeafe\"/><polyline points=\"40.0,140.0 40.1,136.7 40.2,133.4 40.5,130.1 40.8,126.8 41.3,123.6 41.9,120.3 42.5,117.1 43.3,113.9 44.2,110.7 45.1,107.6 46.2,104.4 47.4,101.3 48.6,98.3 50.0,95.3 51.4,92.3 53.0,89.4 54.6,86.6 56.3,83.7 58.2,81.0 60.1,78.3 62.0,75.6 64.1,73.1 66.2,70.6 68.5,68.1 70.8,65.8 73.1,63.5 75.6,61.2 78.1,59.1 80.6,57.0 83.3,55.1 86.0,53.2 88.7,51.3 91.6,49.6 94.4,48.0 97.3,46.4 100.3,45.0 103.3,43.6 106.3,42.4 109.4,41.2 112.6,40.1 115.7,39.2 118.9,38.3 122.1,37.5 125.3,36.9 128.6,36.3 131.8,35.8 135.1,35.5 138.4,35.2 141.7,35.1 145.0,35.0 148.3,35.1 151.6,35.2 154.9,35.5 158.2,35.8 161.4,36.3 164.7,36.9 167.9,37.5 171.1,38.3 174.3,39.2 177.4,40.1 180.6,41.2 183.7,42.4 186.7,43.6 189.7,45.0 192.7,46.4 195.6,48.0 198.4,49.6 201.3,51.3 204.0,53.2 206.7,55.1 209.4,57.0 211.9,59.1 214.4,61.2 216.9,63.5 219.2,65.8 221.5,68.1 223.8,70.6 225.9,73.1 228.0,75.6 229.9,78.3 231.8,81.0 233.7,83.7 235.4,86.6 237.0,89.4 238.6,92.3 240.0,95.3 241.4,98.3 242.6,101.3 243.8,104.4 244.9,107.6 245.8,110.7 246.7,113.9 247.5,117.1 248.1,120.3 248.7,123.6 249.2,126.8 249.5,130.1 249.8,133.4 249.9,136.7 250.0,140.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"145.0\" cy=\"140.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"145.0\" y1=\"140.0\" x2=\"145.0\" y2=\"35.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"167.0\" y=\"87.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r = 3</text><text x=\"40.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"145.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"250.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "The centre is (1, 0) and the radius is 3, so x runs from −2 to 4.",
+              "work": "\\(-2\\le x\\le4\\)"
+            },
+            {
+              "explain": "Rotating a semicircle about its diameter makes a sphere of radius 3.",
+              "work": "\\(V=\\dfrac43\\pi r^3\\)"
+            },
+            {
+              "explain": "Substitute r = 3.",
+              "work": "\\(V=\\dfrac43\\pi(3)^3=36\\pi\\)"
+            },
+            {
+              "explain": "Option A has the same value.",
+              "work": "\\(4\\pi(3)^2=36\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B does not square y. C squares y twice. D has the wrong limits."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solid of revolution",
+              "note": "It is a sphere."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\pi(3)^2\\)",
+            "\\(\\pi\\displaystyle\\int_{-2}^{4}\\left(\\sqrt{9-(x-1)^2}\\right)dx\\)",
+            "\\(\\pi\\displaystyle\\int_{-2}^{4}\\left(9-(x-1)^2\\right)^2dx\\)",
+            "\\(\\pi\\displaystyle\\int_{-4}^{2}\\left(9-(x-1)^2\\right)dx\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "trinity2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact volume of the solid of revolution formed when the graph of \\(x=\\sqrt{\\dfrac{1+2y}{1+y^2}}\\) is rotated \\(360^\\circ\\) about the \\(y\\)-axis for \\(y\\in[0,1]\\).",
+          "hint": "Square x, then split the fraction into two integrals.",
+          "steps": [
+            {
+              "explain": "For rotation about the y-axis, the volume uses x².",
+              "work": "\\(V=\\pi\\displaystyle\\int_0^1x^2\\,dy\\)"
+            },
+            {
+              "explain": "Squaring removes the square root.",
+              "work": "\\(V=\\pi\\displaystyle\\int_0^1\\dfrac{1+2y}{1+y^2}\\,dy\\)"
+            },
+            {
+              "explain": "Split the fraction into two parts.",
+              "work": "\\(V=\\pi\\displaystyle\\int_0^1\\left(\\dfrac{1}{1+y^2}+\\dfrac{2y}{1+y^2}\\right)dy\\)"
+            },
+            {
+              "explain": "The first part is inverse tangent. In the second, the top is the derivative of the bottom, giving a logarithm.",
+              "work": "\\(V=\\pi\\left[\\tan^{-1}y+\\ln(1+y^2)\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits. Both terms are zero at y = 0.",
+              "work": "\\(V=\\pi\\left(\\tan^{-1}1+\\ln2\\right)\\)"
+            },
+            {
+              "explain": "Use the exact value of inverse tangent 1.",
+              "work": "\\(V=\\pi\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\ \\text{units}^3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B doubles the logarithm. C forgets π. D uses π/2 for inverse tangent 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact",
+              "note": "V = π∫x² dy."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Trinity Grammar School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Trinity Grammar School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi\\left(\\dfrac{\\pi}{4}+\\ln2\\right)\\)",
+            "\\(\\pi\\left(\\dfrac{\\pi}{4}+2\\ln2\\right)\\)",
+            "\\(\\dfrac{\\pi}{4}+\\ln2\\)",
+            "\\(\\pi\\left(\\dfrac{\\pi}{2}+\\ln2\\right)\\)"
           ],
           "answer": 0
         }
