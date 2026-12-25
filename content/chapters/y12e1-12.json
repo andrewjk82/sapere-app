@@ -6775,6 +6775,10 @@
           "hint": "This is a product of x and an inverse tangent.",
           "steps": [
             {
+              "explain": "Two functions of \\(x\\) are multiplied.",
+              "work": "\\(y=x\\tan^{-1}(2x)\\)"
+            },
+            {
               "explain": "y is a product of two functions of x, so use the product rule.",
               "work": "\\(y'=vu'+uv'\\)"
             },
@@ -6783,8 +6787,16 @@
               "work": "\\(u=x\\Rightarrow u'=1\\)"
             },
             {
-              "explain": "Differentiate the second with the chain rule. The inside is 2x.",
+              "explain": "The derivative of \\(\\tan^{-1}u\\) is:",
+              "work": "\\(\\dfrac{d}{du}\\tan^{-1}u=\\dfrac{1}{1+u^2}\\)"
+            },
+            {
+              "explain": "Differentiate the second with the chain rule. The inside is \\(2x\\).",
               "work": "\\(v=\\tan^{-1}(2x)\\)\n\\(v'=\\dfrac{2}{1+(2x)^2}=\\dfrac{2}{1+4x^2}\\)"
+            },
+            {
+              "explain": "Square the inside.",
+              "work": "\\((2x)^2=4x^2\\)"
             },
             {
               "explain": "Put the pieces into the product rule.",
@@ -6830,24 +6842,36 @@
           "hint": "Write the denominator as a sum of two squares.",
           "steps": [
             {
+              "explain": "A sum of two squares below suggests inverse tangent.",
+              "work": "\\(9+16x^2\\)"
+            },
+            {
               "explain": "Write both terms of the denominator as squares to match the inverse tangent form.",
               "work": "\\(9+16x^2=3^2+(4x)^2\\)"
             },
             {
-              "explain": "The reference formula needs the derivative of 4x on top.",
+              "explain": "The reference formula needs the derivative of \\(4x\\) on top.",
               "work": "\\(\\displaystyle\\int\\dfrac{f'(x)}{a^2+[f(x)]^2}dx=\\dfrac1a\\tan^{-1}\\dfrac{f(x)}{a}+C\\)"
+            },
+            {
+              "explain": "Here \\(a=3\\).",
+              "work": "\\(f(x)=4x,\\quad f'(x)=4\\)"
             },
             {
               "explain": "Put a 4 on top and compensate with one quarter outside.",
               "work": "\\(\\dfrac14\\displaystyle\\int\\dfrac{4}{3^2+(4x)^2}dx\\)"
             },
             {
-              "explain": "Apply the formula with a = 3 and f(x) = 4x.",
+              "explain": "Apply the formula with \\(a = 3\\) and \\(f(x) = 4x\\).",
               "work": "\\(\\dfrac14\\times\\dfrac13\\tan^{-1}\\dfrac{4x}{3}+C\\)"
             },
             {
               "explain": "Multiply the fractions.",
               "work": "\\(\\dfrac1{12}\\tan^{-1}\\dfrac{4x}{3}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating the answer.",
+              "work": "\\(\\dfrac1{12}\\times\\dfrac{\\frac43}{1+\\left(\\frac{4x}{3}\\right)^2}=\\dfrac{1}{9+16x^2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6885,12 +6909,24 @@
           "hint": "Use the chain rule for inverse cosine, then simplify inside the root.",
           "steps": [
             {
+              "explain": "This is a function inside inverse cosine, so the chain rule is needed.",
+              "work": "\\(y=\\cos^{-1}\\left(x^{-1}-1\\right)\\)"
+            },
+            {
               "explain": "Use the chain rule form of the inverse cosine derivative.",
               "work": "\\(\\dfrac{d}{dx}\\cos^{-1}f(x)=\\dfrac{-f'(x)}{\\sqrt{1-[f(x)]^2}}\\)"
             },
             {
+              "explain": "The power rule gives the derivative of \\(x^{-1}\\).",
+              "work": "\\(\\dfrac{d}{dx}x^{-1}=-x^{-2}\\)"
+            },
+            {
               "explain": "Differentiate the inside function.",
               "work": "\\(f(x)=x^{-1}-1\\)\n\\(f'(x)=-\\dfrac{1}{x^2}\\)"
+            },
+            {
+              "explain": "Write the inside over one denominator.",
+              "work": "\\(\\dfrac1x-1=\\dfrac{1-x}{x}\\)"
             },
             {
               "explain": "Substitute. The two negatives cancel.",
@@ -6905,11 +6941,15 @@
               "work": "\\(x^2-(1-2x+x^2)=2x-1\\)"
             },
             {
-              "explain": "Take the root. Since x is positive, √(x²) = x.",
+              "explain": "The root of a fraction is the root of the top over the root of the bottom.",
+              "work": "\\(\\sqrt{\\dfrac{2x-1}{x^2}}=\\dfrac{\\sqrt{2x-1}}{x}\\)"
+            },
+            {
+              "explain": "Take the root. Since x is positive, \\(\\sqrt{x^{2}}\\) \\(= x\\).",
               "work": "\\(\\dfrac{\\sqrt{2x-1}}{x}\\)"
             },
             {
-              "explain": "Divide 1/x² by this.",
+              "explain": "Divide \\(1/x^{2}\\) by this.",
               "work": "\\(\\dfrac{1}{x^2}\\times\\dfrac{x}{\\sqrt{2x-1}}=\\dfrac{1}{x\\sqrt{2x-1}}\\)"
             },
             {
@@ -6920,7 +6960,7 @@
           "keyPoints": [
             {
               "text": "expressing your answer in the form",
-              "note": "p = x and q = 2x."
+              "note": "\\(p = x\\) and \\(q = 2x\\)."
             }
           ],
           "timeLimit": 60,
@@ -18823,8 +18863,12 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Use double angle formulae to find \\(\\displaystyle\\int\\sin^2x\\cos^2x\\,dx\\).",
-          "hint": "Combine sin x cos x first.",
+          "hint": "Combine \\(\\sin x \\cos x\\) first.",
           "steps": [
+            {
+              "explain": "A product of squares cannot be integrated directly, so lower the powers.",
+              "work": "\\(\\sin2x=2\\sin x\\cos x\\)"
+            },
             {
               "explain": "Use the sine double angle formula to combine the two functions.",
               "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
@@ -18834,15 +18878,23 @@
               "work": "\\(\\sin^2x\\cos^2x=\\dfrac14\\sin^22x\\)"
             },
             {
+              "explain": "Apply the formula with the angle \\(2x\\).",
+              "work": "\\(\\sin^2A=\\dfrac12(1-\\cos2A)\\)"
+            },
+            {
               "explain": "Use the cosine double angle formula to remove the square.",
               "work": "\\(\\sin^22x=\\dfrac12(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "Multiply the two constants.",
+              "work": "\\(\\dfrac14\\times\\dfrac12=\\dfrac18\\)"
             },
             {
               "explain": "So the integrand is",
               "work": "\\(\\dfrac18(1-\\cos4x)\\)"
             },
             {
-              "explain": "Integrate term by term. The integral of cos 4x is one quarter of sin 4x.",
+              "explain": "Integrate term by term. The integral of \\(\\cos 4x\\) is one quarter of \\(\\sin 4x\\).",
               "work": "\\(\\dfrac18\\left(x-\\dfrac14\\sin4x\\right)+C\\)"
             },
             {

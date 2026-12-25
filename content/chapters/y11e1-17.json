@@ -2663,14 +2663,18 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Which of the following is the coefficient of the \\(x^2\\) term in the expansion of \\((2x+5)^6\\)?",
-          "hint": "Write the general term and choose the power of 2x that gives x².",
+          "hint": "Write the general term and choose the power of \\(2x\\) that gives \\(x^2\\).",
           "steps": [
+            {
+              "explain": "We do not need the whole expansion, only one term.",
+              "work": "\\((a+b)^n\\ \\text{with}\\ a=2x,\\ b=5,\\ n=6\\)"
+            },
             {
               "explain": "Each term of the expansion comes from the binomial theorem.",
               "work": "\\(T_{r}=\\dbinom{6}{r}(2x)^{6-r}5^{r}\\)"
             },
             {
-              "explain": "We need the power of x to be 2, so the exponent 6 − r equals 2.",
+              "explain": "We need the power of x to be 2, so the exponent \\(6 - r\\) equals 2.",
               "work": "\\(6-r=2\\)\n\\(r=4\\)"
             },
             {
@@ -2684,6 +2688,10 @@
             {
               "explain": "Multiply the factors.",
               "work": "\\(15\\times4\\times625=37500\\)"
+            },
+            {
+              "explain": "The coefficient is the number in front of \\(x^2\\).",
+              "work": "\\(37500x^2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12707,8 +12715,16 @@
           "hint": "Count all ways, then subtract the ways where the two people share a team. The two teams are not labelled.",
           "steps": [
             {
+              "explain": "Count all arrangements, then subtract those that break the rule.",
+              "work": "\\(\\text{allowed}=\\text{total}-\\text{bad}\\)"
+            },
+            {
               "explain": "First count with no restriction: choose the umpire, then split the other six into two teams of three.",
               "work": "\\(7\\times\\dfrac{\\dbinom{6}{3}}{2}\\)"
+            },
+            {
+              "explain": "There are 7 choices of umpire.",
+              "work": "\\(\\dbinom{6}{3}=20\\)"
             },
             {
               "explain": "We divide by 2 because picking team X first or picking team Y first gives the same pair of teams.",
@@ -12717,6 +12733,10 @@
             {
               "explain": "Now count the bad cases, where the two people A and B are together. Choose their third team-mate from the other five.",
               "work": "\\(\\dbinom{5}{1}=5\\)"
+            },
+            {
+              "explain": "The two named people are on one team, which still needs one more player.",
+              "work": "\\(7-2=5\\)"
             },
             {
               "explain": "Four people remain. Choose three for the other team; the last one is the umpire.",

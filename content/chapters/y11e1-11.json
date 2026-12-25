@@ -7465,26 +7465,38 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Let \\(P(x)=(x-a)Q(x)+r\\) for some polynomial \\(Q(x)\\) and some constant \\(r\\). It is also known that \\(x=a\\) is a double root of \\(P(x)\\). Which of the following statements is NOT true?",
-          "hint": "A double root means (x − a)² is a factor of P(x).",
+          "hint": "A double root means \\((x -\\) \\(a)^{2}\\) is a factor of \\(P(x)\\).",
           "steps": [
+            {
+              "explain": "We need the one false statement, so test each option against what a double root means.",
+              "work": "\\(P(x)=(x-a)Q(x)+r\\)"
+            },
             {
               "explain": "A root makes the polynomial zero, so statement A is true.",
               "work": "\\(P(a)=0\\)"
             },
             {
-              "explain": "Put x = a into the given form. The first term vanishes, leaving r.",
+              "explain": "Put \\(x = a\\) into the given form. The first term vanishes, leaving r.",
               "work": "\\(P(a)=0\\times Q(a)+r=r\\)\n\\(r=0\\)"
             },
             {
-              "explain": "Multiplying Q(x) by a linear factor raises the degree by one, so statement C is true.",
+              "explain": "Multiplying \\(Q(x)\\) by a linear factor raises the degree by one, so statement C is true.",
               "work": "\\(\\deg Q=\\deg P-1\\)"
             },
             {
-              "explain": "Since x = a is a double root, (x − a)² divides P(x), so one more factor x − a must be inside Q(x).",
+              "explain": "A double root means the factor \\((x-a)\\) appears at least twice.",
+              "work": "\\(P(x)=(x-a)^2S(x)\\)"
+            },
+            {
+              "explain": "Since \\(x = a\\) is a double root, \\((x -\\) \\(a)^{2}\\) divides \\(P(x)\\), so one more factor \\(x - a\\) must be inside \\(Q(x)\\).",
               "work": "\\(P(x)=(x-a)Q(x)=(x-a)^2S(x)\\)\n\\(Q(x)=(x-a)S(x)\\)"
             },
             {
-              "explain": "Therefore Q(a) is zero, and the statement Q(a) ≠ 0 is false.",
+              "explain": "Therefore \\(Q(a)\\) is zero, and the statement \\(Q(a) \\ne 0\\) is false.",
+              "work": "\\(Q(a)=0\\)"
+            },
+            {
+              "explain": "So the statement \\(Q(a)\\ne0\\) is the one that is not true.",
               "work": "\\(Q(a)=0\\)"
             },
             {

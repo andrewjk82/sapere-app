@@ -3235,37 +3235,53 @@
               "hint": "Use the right triangle from the centre to a side vertex.",
               "steps": [
                 {
-                  "explain": "A unit square has diagonals of length √2, so each half-diagonal is √2/2. The diagonals cross at right angles.",
+                  "explain": "Look at one square. Its diagonal points along a radius from the centre \\(O\\).",
+                  "work": "\\(\\text{side}=1\\)"
+                },
+                {
+                  "explain": "A unit square has diagonals of length \\(\\sqrt{2}\\), so each half-diagonal is \\(\\dfrac{\\sqrt{2}}{2}\\). The diagonals cross at right angles.",
                   "work": "\\(\\text{half diagonal}=\\dfrac{\\sqrt2}{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><path d=\"M30.0 110.0 L262.0 110.0 L262.0 48.0Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"324.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"48.0\" x2=\"262.0\" y2=\"172.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M200.0 110.0 L262.0 48.0 L324.0 110.0 L262.0 172.0Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\"/><polyline points=\"74.0,110.0 74.0,109.5 74.0,109.0 74.0,108.6 74.0,108.1 73.9,107.6 73.9,107.1 73.9,106.7 73.8,106.2 73.8,105.7 73.7,105.2 73.7,104.7 73.6,104.3 73.6,103.8 73.5,103.3 73.4,102.9 73.3,102.4 73.2,101.9 73.2,101.4 73.1,101.0 73.0,100.5 72.9,100.0 72.7,99.6 72.6,99.1 72.5,98.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"284.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"115.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">r</text><text x=\"231.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2/2</text><text x=\"20.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text></svg>"
                   }
                 },
                 {
-                  "explain": "From the centre O, the diagonal along the radius starts at distance r, so the middle of the square is at distance r + √2/2.",
+                  "explain": "Use Pythagoras for the diagonal.",
+                  "work": "\\(\\sqrt{1^2+1^2}=\\sqrt2\\)"
+                },
+                {
+                  "explain": "From the centre O, the diagonal along the radius starts at distance r, so the middle of the square is at distance \\(r +\\) \\(\\dfrac{\\sqrt{2}}{2}\\).",
                   "work": "\\(\\text{adjacent}=r+\\dfrac{\\sqrt2}{2}\\)"
                 },
                 {
-                  "explain": "The side vertex makes the angle θ (half of 2θ) with that radius. Use tangent in the right triangle.",
+                  "explain": "The side vertex makes the angle \\(\\theta\\) (half of \\(2\\theta )\\) with that radius. Use tangent in the right triangle.",
                   "work": "\\(\\tan\\theta=\\dfrac{\\frac{\\sqrt2}{2}}{r+\\frac{\\sqrt2}{2}}\\)"
                 },
                 {
-                  "explain": "Make r + √2/2 the subject.",
+                  "explain": "Tangent is opposite over adjacent.",
+                  "work": "\\(\\text{opposite}=\\dfrac{\\sqrt2}{2}\\)"
+                },
+                {
+                  "explain": "Make \\(r +\\) \\(\\dfrac{\\sqrt{2}}{2}\\) the subject.",
                   "work": "\\(r+\\dfrac{\\sqrt2}{2}=\\dfrac{\\sqrt2}{2\\tan\\theta}\\)"
                 },
                 {
-                  "explain": "Subtract √2/2 and take out the common factor.",
+                  "explain": "Multiply both sides by the denominator, then divide by \\(\\tan\\theta\\).",
+                  "work": "\\(\\tan\\theta\\left(r+\\dfrac{\\sqrt2}{2}\\right)=\\dfrac{\\sqrt2}{2}\\)"
+                },
+                {
+                  "explain": "Subtract \\(\\dfrac{\\sqrt{2}}{2}\\) and take out the common factor.",
                   "work": "\\(r=\\dfrac{\\sqrt2}{2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\)"
                 },
                 {
-                  "explain": "Since √2/2 equals 1/√2, this is the required result.",
+                  "explain": "Since \\(\\dfrac{\\sqrt{2}}{2}\\) equals \\(\\dfrac{1}{\\sqrt{2}}\\), this is the required result.",
                   "work": "\\(r=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)\\)"
                 }
               ],
               "keyPoints": [
                 {
                   "text": "Show that",
-                  "note": "Right triangle with angle θ."
+                  "note": "Right triangle with angle \\(\\theta\\)."
                 }
               ],
               "timeLimit": 60,
@@ -3295,19 +3311,31 @@
                   }
                 },
                 {
-                  "explain": "Substitute the expression for r and write √2 as 2/√2.",
+                  "explain": "Writing both terms over \\(\\sqrt2\\) lets them combine.",
+                  "work": "\\(\\sqrt2=\\dfrac{2}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Substitute the expression for r and write \\(\\sqrt{2}\\) as \\(\\dfrac{2}{\\sqrt{2}}\\).",
                   "work": "\\(R=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}-1\\right)+\\dfrac{2}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Collect the constants.",
+                  "work": "\\(-1+2=1\\)"
                 },
                 {
                   "explain": "Combine inside one bracket.",
                   "work": "\\(R=\\dfrac{1}{\\sqrt2}\\left(\\dfrac{1}{\\tan\\theta}+1\\right)\\)"
                 },
                 {
-                  "explain": "Divide R by r. The factor 1/√2 cancels.",
+                  "explain": "Divide R by r. The factor \\(\\dfrac{1}{\\sqrt{2}}\\) cancels.",
                   "work": "\\(\\dfrac Rr=\\dfrac{\\frac{1}{\\tan\\theta}+1}{\\frac{1}{\\tan\\theta}-1}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by tan θ.",
+                  "explain": "Each term is multiplied by \\(\\tan\\theta\\).",
+                  "work": "\\(\\tan\\theta\\times\\dfrac{1}{\\tan\\theta}=1\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by \\(\\tan \\theta\\).",
                   "work": "\\(\\dfrac Rr=\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}\\)"
                 }
               ],
@@ -3334,8 +3362,16 @@
               "type": "mc",
               "difficulty": "hard",
               "stem": "Show that this ratio is an increasing function of \\(\\theta\\) and hence find its maximum value over all possible values of \\(n\\).",
-              "hint": "Differentiate, then find the largest θ that keeps r positive.",
+              "hint": "Differentiate, then find the largest \\(\\theta\\) that keeps r positive.",
               "steps": [
+                {
+                  "explain": "An increasing function has a positive derivative. The quotient rule is:",
+                  "work": "\\(\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}\\)"
+                },
+                {
+                  "explain": "Name the parts.",
+                  "work": "\\(u=1+\\tan\\theta,\\quad v=1-\\tan\\theta\\)\n\\(u'=\\sec^2\\theta,\\quad v'=-\\sec^2\\theta\\)"
+                },
                 {
                   "explain": "Differentiate the ratio with the quotient rule.",
                   "work": "\\(\\dfrac{d}{d\\theta}\\dfrac{1+\\tan\\theta}{1-\\tan\\theta}=\\dfrac{\\sec^2\\theta(1-\\tan\\theta)+\\sec^2\\theta(1+\\tan\\theta)}{(1-\\tan\\theta)^2}\\)"
@@ -3345,19 +3381,23 @@
                   "work": "\\(\\dfrac{2\\sec^2\\theta}{(1-\\tan\\theta)^2}\\)"
                 },
                 {
-                  "explain": "Both squares are positive, so the derivative is positive and the ratio increases with θ.",
+                  "explain": "Both squares are positive, so the derivative is positive and the ratio increases with \\(\\theta\\).",
                   "work": "\\(\\dfrac{d}{d\\theta}\\left(\\dfrac Rr\\right)>0\\)"
                 },
                 {
-                  "explain": "The n squares go once around the centre, each using an angle 2θ.",
+                  "explain": "Now find which values \\(\\theta\\) can take, using the number of squares.",
+                  "work": "\\(n\\ \\text{is a whole number}\\)"
+                },
+                {
+                  "explain": "The n squares go once around the centre, each using an angle \\(2\\theta\\).",
                   "work": "\\(2\\theta n=2\\pi\\Rightarrow\\theta=\\dfrac{\\pi}{n}\\)"
                 },
                 {
-                  "explain": "We need r > 0, so the reciprocal of tan θ must exceed 1.",
+                  "explain": "We need \\(r > 0\\), so the reciprocal of \\(\\tan \\theta\\) must exceed 1.",
                   "work": "\\(\\tan\\theta<1\\Rightarrow\\dfrac{\\pi}{n}<\\dfrac{\\pi}{4}\\Rightarrow n>4\\)"
                 },
                 {
-                  "explain": "The largest θ comes from the smallest whole number n.",
+                  "explain": "The largest \\(\\theta\\) comes from the smallest whole number n.",
                   "work": "\\(n=5,\\ \\theta=36^\\circ\\)"
                 },
                 {
@@ -3365,8 +3405,12 @@
                   "work": "\\(\\dfrac Rr=\\dfrac{1+\\tan36^\\circ}{1-\\tan36^\\circ}\\approx6.31\\)"
                 },
                 {
+                  "explain": "This is the largest possible ratio.",
+                  "work": "\\(\\tan36^\\circ\\approx0.7265\\)"
+                },
+                {
                   "explain": "Why are the other options wrong?",
-                  "work": "B allows r = 0. C uses n = 6. D uses the drawn case n = 17, which is not the largest ratio."
+                  "work": "B allows \\(r = 0\\). C uses \\(n = 6\\). D uses the drawn case \\(n = 17\\), which is not the largest ratio."
                 }
               ],
               "keyPoints": [
@@ -11466,24 +11510,40 @@
           "hint": "The left side is a compound angle expansion.",
           "steps": [
             {
-              "explain": "The left side has the pattern sin A cos B + cos A sin B, which is sin(A + B).",
+              "explain": "Spot the compound angle formula with \\(A=2x\\) and \\(B=\\dfrac{\\pi}{3}\\).",
+              "work": "\\(\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B\\)"
+            },
+            {
+              "explain": "The left side has the pattern \\(\\sin A \\cos B + \\cos A \\sin B\\), which is \\(\\sin (A + B)\\).",
               "work": "\\(\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Multiply the domain by 2, then add \\(\\dfrac{\\pi}{3}\\).",
+              "work": "\\(0\\le2x\\le4\\pi\\)"
             },
             {
               "explain": "Change the domain to fit the new angle.",
               "work": "\\(\\dfrac{\\pi}{3}\\le2x+\\dfrac{\\pi}{3}\\le\\dfrac{13\\pi}{3}\\)"
             },
             {
-              "explain": "List every angle in that interval whose sine is √3/2: first and second quadrant angles over two revolutions, plus one more.",
+              "explain": "The related angle is:",
+              "work": "\\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "List every angle in that interval whose sine is \\(\\dfrac{\\sqrt{3}}{2}\\): first and second quadrant angles over two revolutions, plus one more.",
               "work": "\\(2x+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3},\\dfrac{7\\pi}{3},\\dfrac{8\\pi}{3},\\dfrac{13\\pi}{3}\\)"
             },
             {
-              "explain": "Subtract π/3 from each.",
+              "explain": "Subtract \\(\\dfrac{\\pi }{3}\\) from each.",
               "work": "\\(2x=0,\\dfrac{\\pi}{3},2\\pi,\\dfrac{7\\pi}{3},4\\pi\\)"
             },
             {
               "explain": "Halve each value.",
               "work": "\\(x=0,\\dfrac{\\pi}{6},\\pi,\\dfrac{7\\pi}{6},2\\pi\\)"
+            },
+            {
+              "explain": "All five values lie in the required domain.",
+              "work": "\\(0\\le x\\le2\\pi\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17857,26 +17917,34 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "Express \\(3\\cos x+2\\sin x\\) in the form \\(R\\cos(x-\\alpha)\\), where \\(R>0\\) and \\(0^\\circ<\\alpha<90^\\circ\\).",
-              "hint": "Expand R cos(x − α) and compare coefficients.",
+              "hint": "Expand \\(R \\cos (x - \\alpha )\\) and compare coefficients.",
               "steps": [
+                {
+                  "explain": "We want one cosine wave. Start from the compound angle formula.",
+                  "work": "\\(\\cos(x-\\alpha)=\\cos x\\cos\\alpha+\\sin x\\sin\\alpha\\)"
+                },
                 {
                   "explain": "Expand the target form so it can be compared with the given expression.",
                   "work": "\\(R\\cos(x-\\alpha)=R\\cos\\alpha\\cos x+R\\sin\\alpha\\sin x\\)"
                 },
                 {
-                  "explain": "Match the coefficients of cos x and sin x.",
+                  "explain": "Match the coefficients of \\(\\cos x\\) and \\(\\sin x\\).",
                   "work": "\\(R\\cos\\alpha=3\\)\n\\(R\\sin\\alpha=2\\)"
                 },
                 {
-                  "explain": "Square and add, using cos² + sin² = 1.",
+                  "explain": "Square and add, using \\(\\cos ^2 + \\sin ^2 = 1\\).",
                   "work": "\\(R^2=3^2+2^2=13\\)\n\\(R=\\sqrt{13}\\)"
                 },
                 {
-                  "explain": "Divide the two equations to get the tangent of α.",
+                  "explain": "Divide the two equations to get the tangent of \\(\\alpha\\).",
                   "work": "\\(\\tan\\alpha=\\dfrac23\\)"
                 },
                 {
-                  "explain": "Both sine and cosine are positive, so α is acute.",
+                  "explain": "Use a calculator in degree mode.",
+                  "work": "\\(\\alpha=\\tan^{-1}\\dfrac23\\)"
+                },
+                {
+                  "explain": "Both sine and cosine are positive, so \\(\\alpha\\) is acute.",
                   "work": "\\(\\alpha\\approx33.69^\\circ\\)"
                 },
                 {
@@ -17923,24 +17991,32 @@
                   "work": "\\(\\sqrt{13}\\cos(x-33.69^\\circ)=\\sqrt{13}\\)"
                 },
                 {
-                  "explain": "Divide both sides by √13.",
+                  "explain": "The right side equals \\(R\\), so it cancels.",
+                  "work": "\\(\\dfrac{\\sqrt{13}}{\\sqrt{13}}=1\\)"
+                },
+                {
+                  "explain": "Divide both sides by \\(\\sqrt{13}\\).",
                   "work": "\\(\\cos(x-33.69^\\circ)=1\\)"
+                },
+                {
+                  "explain": "Subtract \\(\\alpha\\) from each end of the domain.",
+                  "work": "\\(0^\\circ-33.69^\\circ,\\quad360^\\circ-33.69^\\circ\\)"
                 },
                 {
                   "explain": "Shift the domain to match the angle inside the cosine.",
                   "work": "\\(-33.69^\\circ\\le x-33.69^\\circ\\le326.31^\\circ\\)"
                 },
                 {
-                  "explain": "Cosine equals 1 only at 0° and 360°. Only 0° lies in this interval.",
+                  "explain": "Cosine equals 1 only at \\(0^\\circ\\) and \\(360^\\circ\\). Only \\(0^\\circ\\) lies in this interval.",
                   "work": "\\(x-33.69^\\circ=0^\\circ\\)"
                 },
                 {
-                  "explain": "Add 33.69° to both sides.",
+                  "explain": "Add \\(33.69^\\circ\\) to both sides.",
                   "work": "\\(x=33.69^\\circ\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
-                  "work": "B uses the wrong α. C adds a second value outside the shifted interval. D adds 90°."
+                  "work": "B uses the wrong \\(\\alpha\\). C adds a second value outside the shifted interval. D adds 90°."
                 }
               ],
               "keyPoints": [

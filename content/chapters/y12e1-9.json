@@ -3813,6 +3813,10 @@
           "hint": "A vector from B to A is (position of A) minus (position of B).",
           "steps": [
             {
+              "explain": "\\(\\overrightarrow{BA}\\) means the journey from \\(B\\) to \\(A\\).",
+              "work": "\\(A(-2,-5),\\quad B(0,7)\\)"
+            },
+            {
               "explain": "The vector from B to A starts at B and finishes at A, so it is the position vector of the end point minus that of the start point.",
               "work": "\\(\\overrightarrow{BA}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)"
             },
@@ -3831,6 +3835,10 @@
             {
               "explain": "Put the two components together.",
               "work": "\\(\\overrightarrow{BA}=-2\\underset{\\sim}{i}-12\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Both components are negative: \\(A\\) is left of and below \\(B\\).",
+              "work": "\\((-2,-12)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3876,6 +3884,10 @@
               "stem": "Express \\(\\overrightarrow{BA}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
               "hint": "Go from B to O, then from O to A.",
               "steps": [
+                {
+                  "explain": "Follow arrows whose vectors are known.",
+                  "work": "\\(\\overrightarrow{OA}=3\\underset{\\sim}{a},\\quad\\overrightarrow{OB}=12\\underset{\\sim}{b}\\)"
+                },
                 {
                   "explain": "To travel from B to A, go back to O and then out to A.",
                   "work": "\\(\\overrightarrow{BA}=\\overrightarrow{BO}+\\overrightarrow{OA}\\)",
@@ -3927,16 +3939,32 @@
               "hint": "Write P, Q and X as position vectors from O.",
               "steps": [
                 {
+                  "explain": "Write \\(P\\), \\(Q\\) and \\(X\\) from the same origin \\(O\\).",
+                  "work": "\\(OP:PB=3:1\\)"
+                },
+                {
                   "explain": "Three points are collinear if two vectors joining them are parallel and share a point. First find each position vector. P is three quarters of the way along OB.",
                   "work": "\\(\\overrightarrow{OP}=\\dfrac34(12\\underset{\\sim}{b})=9\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "\\(AQ:QB=2:1\\) means \\(AQ\\) is two parts out of three.",
+                  "work": "\\(\\overrightarrow{OQ}=\\overrightarrow{OA}+\\dfrac23\\overrightarrow{AB}\\)"
                 },
                 {
                   "explain": "Q is two thirds of the way from A to B.",
                   "work": "\\(\\overrightarrow{OQ}=3\\underset{\\sim}{a}+\\dfrac23(12\\underset{\\sim}{b}-3\\underset{\\sim}{a})\\)"
                 },
                 {
+                  "explain": "Expand the bracket.",
+                  "work": "\\(3\\underset{\\sim}{a}+8\\underset{\\sim}{b}-2\\underset{\\sim}{a}\\)"
+                },
+                {
                   "explain": "Simplify Q.",
                   "work": "\\(\\overrightarrow{OQ}=\\underset{\\sim}{a}+8\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "\\(AX:OA=2:1\\) means \\(AX\\) is twice as long as \\(OA\\).",
+                  "work": "\\(\\overrightarrow{AX}=6\\underset{\\sim}{a}\\)"
                 },
                 {
                   "explain": "AX is twice OA and continues along the same line.",
@@ -6845,6 +6873,10 @@
           "hint": "Parallel vectors are multiples of each other. Compare magnitudes.",
           "steps": [
             {
+              "explain": "Use the two facts: same direction line, and length 100.",
+              "work": "\\(|\\underset{\\sim}{a}|=100\\)"
+            },
+            {
               "explain": "Parallel means one vector is a number times the other.",
               "work": "\\(\\underset{\\sim}{a}=\\lambda\\underset{\\sim}{b}\\)"
             },
@@ -6859,6 +6891,10 @@
             {
               "explain": "Multiply each component of b by 4.",
               "work": "\\(\\underset{\\sim}{a}=28\\underset{\\sim}{i}+96\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Check the length of the answer.",
+              "work": "\\(\\sqrt{28^2+96^2}=100\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14585,7 +14621,7 @@
                   "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{x^2+y^2}\\)"
                 },
                 {
-                  "explain": "Substitute the components −4 and 1.",
+                  "explain": "Substitute the components \\(-4\\) and 1.",
                   "work": "\\(\\sqrt{(-4)^2+1^2}\\)"
                 },
                 {
@@ -14595,6 +14631,10 @@
                 {
                   "explain": "Add.",
                   "work": "\\(\\sqrt{17}\\)"
+                },
+                {
+                  "explain": "Leave the answer as a surd, since 17 has no square factor.",
+                  "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{17}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14648,6 +14688,10 @@
                   "work": "\\(17\\)"
                 },
                 {
+                  "explain": "The result is a number, not a vector.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=17\\)"
+                },
+                {
                   "explain": "Why are the other options wrong?",
                   "work": "The others come from sign errors in the first product."
                 }
@@ -14683,6 +14727,10 @@
               "hint": "Use the dot product formula with the cosine of the angle.",
               "steps": [
                 {
+                  "explain": "Two lengths and the dot product are needed. Two come from earlier parts.",
+                  "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{17},\\quad\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=17\\)"
+                },
+                {
                   "explain": "The dot product is also the product of the lengths times the cosine of the angle, so we can solve for the cosine.",
                   "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\)"
                 },
@@ -14695,11 +14743,15 @@
                   "work": "\\(\\cos\\theta=\\dfrac{17}{\\sqrt{17}\\sqrt{34}}\\)"
                 },
                 {
-                  "explain": "Simplify using √34 = √17 × √2.",
+                  "explain": "Simplify using \\(\\sqrt{34} = \\sqrt{17} \\times \\sqrt{2}\\).",
                   "work": "\\(\\cos\\theta=\\dfrac{17}{17\\sqrt2}=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "The angle between vectors lies from 0 to π.",
+                  "explain": "Recall the exact value.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "The angle between vectors lies from 0 to \\(\\pi\\).",
                   "work": "\\(\\theta=\\dfrac{\\pi}{4}\\)"
                 },
                 {
@@ -14737,6 +14789,10 @@
               "stem": "\\(\\operatorname{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}\\)",
               "hint": "The projection is a multiple of b.",
               "steps": [
+                {
+                  "explain": "'Projection of \\(\\underset{\\sim}{a}\\) onto \\(\\underset{\\sim}{b}\\)' is the shadow of \\(\\underset{\\sim}{a}\\) on the line of \\(\\underset{\\sim}{b}\\).",
+                  "work": "\\(\\underset{\\sim}{b}=\\begin{pmatrix}-3\\\\ 5\\end{pmatrix}\\)"
+                },
                 {
                   "explain": "The projection of a onto b is the part of a that points along b, so it is a multiple of b.",
                   "work": "\\(\\operatorname{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}}\\underset{\\sim}{b}\\)"

@@ -5050,6 +5050,10 @@
           "hint": "Find where the segments are flat.",
           "steps": [
             {
+              "explain": "Find where the field has flat segments and use that to test each equation.",
+              "work": "\\(\\dfrac{dy}{dx}=0\\)"
+            },
+            {
               "explain": "Horizontal segments show where the derivative is zero. In the field they lie along a rising line through the origin.",
               "work": "\\(\\dfrac{dy}{dx}=0\\text{ when }y=x\\)",
               "figure": {
@@ -5057,24 +5061,28 @@
               }
             },
             {
-              "explain": "Equation A is zero on y = ±1, two horizontal lines, so it does not match.",
+              "explain": "Equation A is zero on \\(y =\\) \\(\\pm 1\\), two horizontal lines, so it does not match.",
               "work": "\\(y^2-1=0\\Rightarrow y=\\pm1\\)"
             },
             {
-              "explain": "Equation B is zero on the falling line y = −x, so it does not match.",
+              "explain": "Equation B is zero on the falling line \\(y = -x\\), so it does not match.",
               "work": "\\(x+y=0\\Rightarrow y=-x\\)"
             },
             {
-              "explain": "Equation D is zero on the horizontal line y = 1, so it does not match.",
+              "explain": "Equation D is zero on the horizontal line \\(y = 1\\), so it does not match.",
               "work": "\\(y-1=0\\Rightarrow y=1\\)"
             },
             {
-              "explain": "Equation C is zero on y = x. Check one more point: at the top left, y − x is large and positive, and the segments there are steep and rising.",
+              "explain": "Equation C is zero on \\(y = x\\). Check one more point: at the top left, \\(y - x\\) is large and positive, and the segments there are steep and rising.",
               "work": "\\((-4,4):\\ y-x=8>0\\)"
             },
             {
+              "explain": "So the equation that matches is C.",
+              "work": "\\(\\dfrac{dy}{dx}=y-x\\)"
+            },
+            {
               "explain": "Why are the other options wrong?",
-              "work": "Only C has its flat segments on the line y = x."
+              "work": "Only C has its flat segments on the line \\(y = x\\)."
             }
           ],
           "keyPoints": [
@@ -8303,6 +8311,10 @@
           "hint": "Put all the y terms on one side and the x terms on the other.",
           "steps": [
             {
+              "explain": "Since \\(e^{-y}=\\dfrac{1}{e^y}\\), multiplying by \\(e^y\\) moves all \\(y\\) terms to the left.",
+              "work": "\\(e^y\\dfrac{dy}{dx}=3x^2\\)"
+            },
+            {
               "explain": "The right side is a function of x times a function of y, so separate the variables by multiplying by e to the y.",
               "work": "\\(e^{y}\\,dy=3x^2\\,dx\\)"
             },
@@ -8311,11 +8323,19 @@
               "work": "\\(\\displaystyle\\int e^y\\,dy=\\int3x^2\\,dx\\)"
             },
             {
+              "explain": "The integral of \\(3x^2\\) is \\(x^3\\).",
+              "work": "\\(\\int3x^2\\,dx=x^3\\)"
+            },
+            {
               "explain": "Write the antiderivatives with one constant.",
               "work": "\\(e^y=x^3+C\\)"
             },
             {
-              "explain": "Use the condition y = 1 when x = 0.",
+              "explain": "Remember \\(e^1=e\\).",
+              "work": "\\(x=0,\\ y=1\\)"
+            },
+            {
+              "explain": "Use the condition \\(y = 1\\) when \\(x = 0\\).",
               "work": "\\(e^1=0+C\\Rightarrow C=e\\)"
             },
             {
@@ -8323,12 +8343,12 @@
               "work": "\\(y=\\ln(x^3+e)\\)"
             },
             {
-              "explain": "Check: at x = 0 this gives ln e = 1.",
+              "explain": "Check: at \\(x = 0\\) this gives \\(\\ln e = 1\\).",
               "work": "\\(y(0)=1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B uses C = 1. C takes the log of each term separately. D is not a solution."
+              "work": "B uses \\(C = 1\\). C takes the log of each term separately. D is not a solution."
             }
           ],
           "keyPoints": [
@@ -8365,11 +8385,19 @@
               "type": "review",
               "difficulty": "easy",
               "stem": "Show that \\(\\sin^3x=\\sin x-\\cos^2x\\sin x\\).",
-              "hint": "Split off one factor of sin x.",
+              "hint": "Split off one factor of \\(\\sin x\\).",
               "steps": [
+                {
+                  "explain": "Work from the left side to the right side.",
+                  "work": "\\(\\sin^3x\\)"
+                },
                 {
                   "explain": "Split the cube into one sine times sine squared.",
                   "work": "\\(\\sin^3x=\\sin x\\times\\sin^2x\\)"
+                },
+                {
+                  "explain": "This identity rearranges the Pythagorean identity.",
+                  "work": "\\(\\sin^2x+\\cos^2x=1\\)"
                 },
                 {
                   "explain": "Replace sine squared using the Pythagorean identity.",
@@ -8407,11 +8435,19 @@
               "type": "mc",
               "difficulty": "easy",
               "stem": "Use the substitution \\(u=\\cos x\\) to find \\(\\displaystyle\\int\\cos^2x\\sin x\\,dx\\).",
-              "hint": "The derivative of cos x is −sin x.",
+              "hint": "The derivative of \\(\\cos x\\) is \\(-\\sin x\\).",
               "steps": [
                 {
-                  "explain": "Differentiate the substitution to replace sin x dx.",
+                  "explain": "The derivative of \\(\\cos x\\) is \\(-\\sin x\\), which is already in the integrand.",
+                  "work": "\\(\\dfrac{du}{dx}=-\\sin x\\)"
+                },
+                {
+                  "explain": "Differentiate the substitution to replace \\(\\sin x dx\\).",
                   "work": "\\(u=\\cos x\\)\n\\(du=-\\sin x\\,dx\\)"
+                },
+                {
+                  "explain": "Make \\(\\sin x\\,dx\\) the subject.",
+                  "work": "\\(\\sin x\\,dx=-du\\)"
                 },
                 {
                   "explain": "Rewrite the integral in terms of u. The minus sign comes outside.",
@@ -8420,6 +8456,10 @@
                 {
                   "explain": "Integrate with the power rule.",
                   "work": "\\(-\\dfrac{u^3}{3}+C\\)"
+                },
+                {
+                  "explain": "Add one to the power and divide by it.",
+                  "work": "\\(\\int u^2\\,du=\\dfrac{u^3}{3}\\)"
                 },
                 {
                   "explain": "Return to x.",
@@ -8461,8 +8501,16 @@
               "hint": "Separate the variables, then use parts (i) and (ii).",
               "steps": [
                 {
-                  "explain": "Since cosec x is 1 over sin x, multiply both sides by sine cubed and divide by cos² y to separate the variables.",
+                  "explain": "Separate the variables: all \\(y\\) on the left, all \\(x\\) on the right.",
+                  "work": "\\(\\dfrac{1}{\\sin^3x}\\dfrac{dy}{dx}=\\cos^2y\\)"
+                },
+                {
+                  "explain": "Since \\(\\text{cosec} x\\) is 1 over \\(\\sin x\\), multiply both sides by sine cubed and divide by \\(\\cos ^2 y\\) to separate the variables.",
                   "work": "\\(\\sec^2y\\,dy=\\sin^3x\\,dx\\)"
+                },
+                {
+                  "explain": "The derivative of \\(\\tan y\\) is \\(\\sec^2y\\).",
+                  "work": "\\(\\dfrac{d}{dy}\\tan y=\\sec^2y\\)"
                 },
                 {
                   "explain": "Integrate the left side.",
@@ -8471,6 +8519,10 @@
                 {
                   "explain": "Use part (i) to rewrite the right side.",
                   "work": "\\(\\displaystyle\\int(\\sin x-\\cos^2x\\sin x)\\,dx\\)"
+                },
+                {
+                  "explain": "The integral of \\(\\sin x\\) is \\(-\\cos x\\).",
+                  "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
                 },
                 {
                   "explain": "Integrate each term, using part (ii) for the second. Subtracting a negative gives a plus.",
@@ -8537,8 +8589,16 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
+                  "explain": "Both \\(x\\) and \\(u\\) change, so treat \\(y\\) as a product.",
+                  "work": "\\(y=x\\times u(x)\\)"
+                },
+                {
                   "explain": "y is x multiplied by u, and both depend on x, so use the product rule.",
                   "work": "\\(\\dfrac{dy}{dx}=u\\dfrac{d}{dx}(x)+x\\dfrac{du}{dx}\\)"
+                },
+                {
+                  "explain": "The product rule is:",
+                  "work": "\\((fg)'=f'g+fg'\\)"
                 },
                 {
                   "explain": "The derivative of x is 1.",
@@ -8581,11 +8641,19 @@
               "type": "mc",
               "difficulty": "hard",
               "stem": "Hence solve the initial value problem \\(\\dfrac{dy}{dx}=\\dfrac{y^2}{2x^2}+\\dfrac12\\), given \\(y(1)=2\\). Express your answer with \\(y\\) as the subject.",
-              "hint": "Substitute y = xu, separate, then use y(1) = 2.",
+              "hint": "Substitute \\(y =\\) xu, separate, then use \\(y(1) = 2\\).",
               "steps": [
+                {
+                  "explain": "The substitution turns the equation into a separable one.",
+                  "work": "\\(\\dfrac{y^2}{2x^2}=\\dfrac{u^2}{2}\\)"
+                },
                 {
                   "explain": "Replace y by xu and the derivative by the result of part (i).",
                   "work": "\\(u+x\\dfrac{du}{dx}=\\dfrac{u^2}{2}+\\dfrac12\\)"
+                },
+                {
+                  "explain": "Take the common denominator 2.",
+                  "work": "\\(\\dfrac{u^2}{2}-u+\\dfrac12=\\dfrac{u^2-2u+1}{2}\\)"
                 },
                 {
                   "explain": "Subtract u and recognise a perfect square.",
@@ -8596,11 +8664,15 @@
                   "work": "\\(\\dfrac{du}{(u-1)^2}=\\dfrac{dx}{2x}\\)"
                 },
                 {
-                  "explain": "Integrate both sides. We may take x > 0 because the starting point is x = 1.",
+                  "explain": "Raise the power of \\((u-1)^{-2}\\) by one.",
+                  "work": "\\(\\int(u-1)^{-2}du=-(u-1)^{-1}\\)"
+                },
+                {
+                  "explain": "Integrate both sides. We may take \\(x > 0\\) because the starting point is \\(x = 1\\).",
                   "work": "\\(-\\dfrac{1}{u-1}=\\dfrac12\\ln x+C\\)"
                 },
                 {
-                  "explain": "At x = 1, y = 2, so u = y/x = 2.",
+                  "explain": "At \\(x = 1\\), \\(y = 2\\), so \\(u =\\) \\(\\dfrac{y}{x}\\) \\(= 2\\).",
                   "work": "\\(-\\dfrac{1}{2-1}=0+C\\Rightarrow C=-1\\)"
                 },
                 {
@@ -8618,6 +8690,10 @@
                 {
                   "explain": "Check the starting value.",
                   "work": "\\(y(1)=1+\\dfrac22=2\\)"
+                },
+                {
+                  "explain": "This matches the given condition.",
+                  "work": "\\(y(1)=2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12831,7 +12907,11 @@
           "hint": "Find the sign of each factor on the right hand side.",
           "steps": [
             {
-              "explain": "Whether P increases or decreases depends on the sign of dP/dt, so check each factor.",
+              "explain": "'Must be true' means it holds for every \\(P\\) between 0 and \\(k\\).",
+              "work": "\\(0<P<k\\)"
+            },
+            {
+              "explain": "Whether P increases or decreases depends on the sign of \\(dP/dt\\), so check each factor.",
               "work": "\\(\\dfrac{dP}{dt}=a\\times\\left(1-\\dfrac{P}{k}\\right)\\times P\\)"
             },
             {
@@ -12851,14 +12931,18 @@
               "work": "\\(\\dfrac{dP}{dt}>0\\)"
             },
             {
+              "explain": "So the population is increasing.",
+              "work": "\\(\\dfrac{dP}{dt}>0\\)"
+            },
+            {
               "explain": "Why are the other options wrong?",
-              "work": "B needs dP/dt = 0 (P = 0 or P = k). C needs P greater than k."
+              "work": "B needs dP/dt \\(= 0 (P = 0\\) or \\(P = k)\\). C needs P greater than k."
             }
           ],
           "keyPoints": [
             {
               "text": "must be true",
-              "note": "Check the sign of dP/dt."
+              "note": "Check the sign of \\(dP/dt\\)."
             }
           ],
           "timeLimit": 60,
@@ -17905,8 +17989,16 @@
           "hint": "Differentiate, then replace the exponential using the original equation.",
           "steps": [
             {
+              "explain": "The options are written in terms of \\(N\\), so we must remove \\(t\\) after differentiating.",
+              "work": "\\(N=60+50e^{kt}\\)"
+            },
+            {
               "explain": "Differentiate term by term. The constant 60 has derivative zero.",
               "work": "\\(\\dfrac{dN}{dt}=0+50\\times ke^{kt}\\)"
+            },
+            {
+              "explain": "The derivative of \\(e^{kt}\\) is \\(ke^{kt}\\).",
+              "work": "\\(\\dfrac{d}{dt}e^{kt}=ke^{kt}\\)"
             },
             {
               "explain": "Put the constant k in front.",
