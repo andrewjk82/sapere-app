@@ -5038,6 +5038,167 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2021-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(y=\\sin^{-1}\\dfrac ax\\), which of the following is an expression for \\(\\dfrac{dy}{dx}\\)?",
+          "hint": "Chain rule with u = a/x. Assume x > 0.",
+          "steps": [
+            {
+              "explain": "Derivative of inverse sine.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{u'}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Differentiate u = a/x.",
+              "work": "\\(u'=-\\dfrac{a}{x^2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{-a/x^2}{\\sqrt{1-a^2/x^2}}\\)"
+            },
+            {
+              "explain": "Simplify the root, taking x positive.",
+              "work": "\\(\\sqrt{1-\\frac{a^2}{x^2}}=\\dfrac{\\sqrt{x^2-a^2}}{x}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{-a}{x\\sqrt{x^2-a^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has an extra x. B and C miss the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression for",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-a}{x^2\\sqrt{x^2-a^2}}\\)",
+            "\\(\\dfrac{x}{\\sqrt{x^2-a^2}}\\)",
+            "\\(\\dfrac{-x}{\\sqrt{x^2-a^2}}\\)",
+            "\\(\\dfrac{-a}{x\\sqrt{x^2-a^2}}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "hurlstone2021-e1-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(e^x\\tan^{-1}(x)\\).",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "Identify the two factors.",
+              "work": "\\(u=e^x,\\ v=\\tan^{-1}x\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(u'=e^x,\\ v'=\\dfrac1{1+x^2}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\((uv)'=u'v+uv'\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(e^x\\tan^{-1}x+\\dfrac{e^x}{1+x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B drops a term. C has the wrong sign. D uses inverse sine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^x\\tan^{-1}x+\\dfrac{e^x}{1+x^2}\\)",
+            "\\(\\dfrac{e^x}{1+x^2}\\)",
+            "\\(e^x\\tan^{-1}x-\\dfrac{e^x}{1+x^2}\\)",
+            "\\(e^x\\tan^{-1}x+\\dfrac{e^x}{\\sqrt{1-x^2}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_0^{\\pi}\\dfrac4{\\sqrt{16-x^2}}\\,dx\\).",
+          "hint": "Standard inverse sine integral with a = 4.",
+          "steps": [
+            {
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa\\)"
+            },
+            {
+              "explain": "Here a = 4.",
+              "work": "\\(4\\left[\\sin^{-1}\\dfrac x4\\right]_0^\\pi\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(4\\left(\\sin^{-1}\\dfrac\\pi4-\\sin^{-1}0\\right)\\)"
+            },
+            {
+              "explain": "The second term is zero.",
+              "work": "\\(4\\sin^{-1}\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Note π/4 is a number here, not an angle. It is about 3.61.",
+              "work": "\\(\\approx3.61\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the 4. C and D treat π/4 as an angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Inverse sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\sin^{-1}\\dfrac\\pi4\\)",
+            "\\(\\sin^{-1}\\dfrac\\pi4\\)",
+            "\\(\\dfrac{\\pi}{\\sqrt2}\\)",
+            "\\(2\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9332,6 +9493,61 @@
             "\\(\\ln|\\cos x|+\\dfrac{x^2}2-\\dfrac{\\pi^2}8\\)",
             "\\(\\ln|\\sin x|+\\dfrac{x^2}2+\\dfrac{\\pi^2}8\\)",
             "\\(-\\mathrm{cosec}^2x+1\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q12e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u=x^2-2\\), or otherwise, find the exact value of \\(\\displaystyle\\int_2^3\\dfrac{x}{\\sqrt{x^2-2}}\\,dx\\).",
+          "hint": "Change the limits to u.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=2x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=2:\\ u=2\\)\n\\(x=3:\\ u=7\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac12\\int_2^7u^{-\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\left[2u^{\\frac12}\\right]_2^7\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\sqrt7-\\sqrt2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C mishandle the 2. D uses the wrong lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt7-\\sqrt2\\)",
+            "\\(\\dfrac{\\sqrt7-\\sqrt2}{2}\\)",
+            "\\(2(\\sqrt7-\\sqrt2)\\)",
+            "\\(\\sqrt7-\\sqrt3\\)"
           ],
           "answer": 0
         }
@@ -14525,6 +14741,57 @@
             "\\(\\dfrac12\\left(x-\\dfrac14\\sin4x\\right)+c\\)",
             "\\(\\dfrac12\\left(x-\\dfrac12\\sin2x\\right)+c\\)",
             "\\(\\dfrac12\\left(\\dfrac{x^2}2-\\dfrac12\\sin2x\\right)+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q12d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int2\\cos^2(x)\\,dx\\).",
+          "hint": "Use the double angle identity.",
+          "steps": [
+            {
+              "explain": "Identity.",
+              "work": "\\(\\cos^2x=\\dfrac12(1+\\cos2x)\\)"
+            },
+            {
+              "explain": "Multiply by 2.",
+              "work": "\\(2\\cos^2x=1+\\cos2x\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int(1+\\cos2x)\\,dx\\)"
+            },
+            {
+              "explain": "Each term.",
+              "work": "\\(x+\\dfrac12\\sin2x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is for sine squared. C doubles. D treats it as a power rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+\\dfrac12\\sin2x+C\\)",
+            "\\(x-\\dfrac12\\sin2x+C\\)",
+            "\\(2x+\\sin2x+C\\)",
+            "\\(\\dfrac23\\cos^3x+C\\)"
           ],
           "answer": 0
         }

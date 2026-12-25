@@ -3876,6 +3876,57 @@
             "\\(-\\dfrac\\pi9\\le x\\le\\dfrac\\pi9\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "hurlstone2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of the function \\(y=5\\cos^{-1}(4x)\\)?",
+          "hint": "Only the input of inverse cosine limits x.",
+          "steps": [
+            {
+              "explain": "Inverse cosine accepts inputs from −1 to 1.",
+              "work": "\\(-1\\le u\\le1\\)"
+            },
+            {
+              "explain": "Here the input is 4x.",
+              "work": "\\(-1\\le4x\\le1\\)"
+            },
+            {
+              "explain": "The factor 5 stretches the range only, so ignore it for the domain.",
+              "work": "\\(5\\cos^{-1}(\\ldots)\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(-\\dfrac14\\le x\\le\\dfrac14\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B use the 5. D forgets the 4."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Inside function."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac54\\le x\\le\\dfrac54\\)",
+            "\\(-\\dfrac15\\le x\\le\\dfrac15\\)",
+            "\\(-\\dfrac14\\le x\\le\\dfrac14\\)",
+            "\\(-1\\le x\\le1\\)"
+          ],
+          "answer": 2
         }
       ]
     }

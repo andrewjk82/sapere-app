@@ -2884,6 +2884,178 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2021-e1-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is a true statement?",
+          "hint": "Use the product to sum formula for two sines.",
+          "steps": [
+            {
+              "explain": "Expand cos(A − B).",
+              "work": "\\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Expand cos(A + B).",
+              "work": "\\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\cos(A-B)-\\cos(A+B)=2\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Halve, with A = 3x and B = 4y.",
+              "work": "\\(\\sin3x\\sin4y=\\dfrac12[\\cos(3x-4y)-\\cos(3x+4y)]\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C has the order reversed. B and D mix in sine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "true statement",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin3x\\sin4y=\\dfrac12[\\cos(3x-4y)-\\cos(3x+4y)]\\)",
+            "\\(\\sin3x\\sin4y=\\dfrac12[\\cos(3x+4y)-\\sin(3x-4y)]\\)",
+            "\\(\\sin3x\\sin4y=\\dfrac12[\\cos(3x+4y)-\\cos(3x-4y)]\\)",
+            "\\(\\sin3x\\sin4y=\\dfrac12[\\cos(3x-4y)-\\sin(3x+4y)]\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q14e",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the angle sum \\(A+B+C\\).",
+          "parts": [
+            {
+              "id": "hurlstone2021-e1-q14ei",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove that \\(\\tan(A+B+C)=\\dfrac{\\tan A+\\tan B+\\tan C-\\tan A\\tan B\\tan C}{1-\\tan A\\tan B-\\tan B\\tan C-\\tan C\\tan A}\\).",
+              "hint": "Group as A + (B + C).",
+              "steps": [
+                {
+                  "explain": "Group the angles.",
+                  "work": "\\(\\tan(A+(B+C))=\\dfrac{\\tan A+\\tan(B+C)}{1-\\tan A\\tan(B+C)}\\)"
+                },
+                {
+                  "explain": "Expand tan(B + C).",
+                  "work": "\\(\\tan(B+C)=\\dfrac{\\tan B+\\tan C}{1-\\tan B\\tan C}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{\\tan A+\\dfrac{\\tan B+\\tan C}{1-\\tan B\\tan C}}{1-\\tan A\\cdot\\dfrac{\\tan B+\\tan C}{1-\\tan B\\tan C}}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by 1 − tan B tan C.",
+                  "work": "\\(\\dfrac{\\tan A(1-\\tan B\\tan C)+\\tan B+\\tan C}{1-\\tan B\\tan C-\\tan A(\\tan B+\\tan C)}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(\\dfrac{\\tan A+\\tan B+\\tan C-\\tan A\\tan B\\tan C}{1-\\tan A\\tan B-\\tan B\\tan C-\\tan C\\tan A}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove that",
+                  "note": "Apply twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "14ei",
+                "origin": "teacher"
+              },
+              "answer": "Apply the compound angle formula twice.",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-e1-q14eii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Given \\(A\\), \\(B\\) and \\(C\\) are acute angles of a triangle and \\(\\dfrac{\\tan A}{5}=\\dfrac{\\tan B}{6}=\\dfrac{\\tan C}{7}=k\\). Hence or otherwise show that \\(k=\\sqrt{\\dfrac3{35}}\\) is the only solution to \\(\\tan(A+B+C)=0\\).",
+              "hint": "The numerator must be zero.",
+              "steps": [
+                {
+                  "explain": "A triangle's angles add to 180°.",
+                  "work": "\\(\\tan(A+B+C)=\\tan180^\\circ=0\\)"
+                },
+                {
+                  "explain": "A fraction is zero when its top is zero.",
+                  "work": "\\(\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C\\)"
+                },
+                {
+                  "explain": "Write each tangent in terms of k.",
+                  "work": "\\(\\tan A=5k,\\ \\tan B=6k,\\ \\tan C=7k\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(18k=210k^3\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(6k(35k^2-3)=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=0,\\ \\pm\\sqrt{\\dfrac3{35}}\\)"
+                },
+                {
+                  "explain": "The angles are acute, so each tangent is positive.",
+                  "work": "\\(k>0\\)"
+                },
+                {
+                  "explain": "Only one value remains.",
+                  "work": "\\(k=\\sqrt{\\dfrac3{35}}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "only solution",
+                  "note": "Acute angles."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "14eii",
+                "origin": "teacher"
+              },
+              "answer": "\\(210k^3=18k\\) and \\(k>0\\) gives \\(k=\\sqrt{\\dfrac3{35}}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "14e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5708,6 +5880,61 @@
           },
           "answer": "LHS \\(=\\cot\\theta\\)",
           "manual": true
+        },
+        {
+          "id": "hurlstone2021-e1-q14c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\((\\sin\\alpha-\\cos\\alpha)^2=1-\\sin2\\alpha\\), What is the exact value of \\(\\sin75^\\circ-\\cos75^\\circ\\)? Leave your answer with a rational denominator.",
+          "hint": "Find the square first, then decide the sign.",
+          "steps": [
+            {
+              "explain": "Put α = 75°.",
+              "work": "\\((\\sin75^\\circ-\\cos75^\\circ)^2=1-\\sin150^\\circ\\)"
+            },
+            {
+              "explain": "Exact value.",
+              "work": "\\(\\sin150^\\circ=\\dfrac12\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(1-\\dfrac12=\\dfrac12\\)"
+            },
+            {
+              "explain": "Sine is larger than cosine at 75°, so take the positive root.",
+              "work": "\\(\\sin75^\\circ-\\cos75^\\circ=\\dfrac1{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Rationalise.",
+              "work": "\\(\\dfrac{\\sqrt2}2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C is the square. D is the sum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Choose the sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt2}{2}\\)",
+            "\\(-\\dfrac{\\sqrt2}{2}\\)",
+            "\\(\\dfrac12\\)",
+            "\\(\\dfrac{\\sqrt6}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8838,6 +9065,124 @@
             "\\(0,\\ \\dfrac\\pi6,\\ \\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the equation \\(\\sin(x+\\theta)=A\\sin(x-\\theta)\\).",
+          "parts": [
+            {
+              "id": "hurlstone2021-e1-q14di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "If \\(\\sin(x+\\theta)=A\\sin(x-\\theta)\\), prove that \\((A-1)\\tan x=(A+1)\\tan\\theta\\).",
+              "hint": "Expand both sides.",
+              "steps": [
+                {
+                  "explain": "Expand the left side.",
+                  "work": "\\(\\sin x\\cos\\theta+\\cos x\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Expand the right side.",
+                  "work": "\\(A\\sin x\\cos\\theta-A\\cos x\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Collect the sin x cos θ terms on one side.",
+                  "work": "\\((A+1)\\cos x\\sin\\theta=(A-1)\\sin x\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Divide both sides by cos x cos θ.",
+                  "work": "\\((A+1)\\tan\\theta=(A-1)\\tan x\\)"
+                },
+                {
+                  "explain": "Rearranged as required.",
+                  "work": "\\((A-1)\\tan x=(A+1)\\tan\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove that",
+                  "note": "Expand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "Expand both sides and divide by \\(\\cos x\\cos\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-e1-q14dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve \\(\\sin(x+40^\\circ)=3\\sin(x-40^\\circ)\\), for \\(0^\\circ\\le x\\le360^\\circ\\).",
+              "hint": "Set A = 3 and θ = 40°.",
+              "steps": [
+                {
+                  "explain": "Use A = 3 and θ = 40°.",
+                  "work": "\\((3-1)\\tan x=(3+1)\\tan40^\\circ\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\tan x=2\\tan40^\\circ\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\tan x\\approx1.6782\\)"
+                },
+                {
+                  "explain": "First solution.",
+                  "work": "\\(x\\approx59.21^\\circ\\)"
+                },
+                {
+                  "explain": "Tangent repeats every 180°.",
+                  "work": "\\(x\\approx239.21^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses the sine pattern. C halves instead. D misses a solution."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence solve",
+                  "note": "A = 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\approx59.21^\\circ,\\ 239.21^\\circ\\)",
+                "\\(x\\approx59.21^\\circ,\\ 120.79^\\circ\\)",
+                "\\(x\\approx22.76^\\circ,\\ 202.76^\\circ\\)",
+                "\\(x\\approx59.21^\\circ\\) only"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13944,6 +14289,61 @@
             "\\(R=2\\), \\(\\alpha=-\\dfrac\\pi6\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "hurlstone2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(y=\\sin x+\\sqrt3\\cos x\\) in the form \\(R\\sin(x+\\alpha)\\)?",
+          "hint": "Expand and compare coefficients.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(R\\sin(x+\\alpha)=R\\cos\\alpha\\sin x+R\\sin\\alpha\\cos x\\)"
+            },
+            {
+              "explain": "Compare coefficients.",
+              "work": "\\(R\\cos\\alpha=1,\\ R\\sin\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Find R.",
+              "work": "\\(R=\\sqrt{1+3}=2\\)"
+            },
+            {
+              "explain": "Find tan.",
+              "work": "\\(\\tan\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Both are positive, so first quadrant.",
+              "work": "\\(\\alpha=\\dfrac\\pi3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong angle or sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sin\\left(x+\\dfrac\\pi4\\right)\\)",
+            "\\(2\\sin\\left(x+\\dfrac\\pi3\\right)\\)",
+            "\\(2\\sin\\left(x-\\dfrac\\pi4\\right)\\)",
+            "\\(2\\sin\\left(x-\\dfrac\\pi3\\right)\\)"
+          ],
+          "answer": 1
         }
       ]
     }

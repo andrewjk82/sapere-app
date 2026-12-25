@@ -2364,6 +2364,69 @@
             "5"
           ],
           "answer": 1
+        },
+        {
+          "id": "hurlstone2021-e1-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "By dividing the polynomial \\(f(x)=2x^4-10x^3+12x^2+2x-3\\) by \\(g(x)=x^2-3x+1\\) write \\(f(x)\\) in the form \\(f(x)=g(x)q(x)+r(x)\\) where \\(q(x)\\) and \\(r(x)\\) are polynomials and \\(r(x)\\) has degree less than 2.",
+          "hint": "Long division, one leading term at a time.",
+          "steps": [
+            {
+              "explain": "Divide the leading terms.",
+              "work": "\\(\\dfrac{2x^4}{x^2}=2x^2\\)"
+            },
+            {
+              "explain": "Subtract 2x² times g.",
+              "work": "\\(-4x^3+10x^2+2x-3\\)"
+            },
+            {
+              "explain": "Next quotient term.",
+              "work": "\\(-4x\\)"
+            },
+            {
+              "explain": "Subtract −4x times g.",
+              "work": "\\(-2x^2+6x-3\\)"
+            },
+            {
+              "explain": "Next quotient term.",
+              "work": "\\(-2\\)"
+            },
+            {
+              "explain": "Subtract −2 times g.",
+              "work": "\\(-1\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(f(x)=(x^2-3x+1)(2x^2-4x-2)-1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not expand back to f(x)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "dividing",
+              "note": "Long division."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((x^2-3x+1)(2x^2-4x-2)-1\\)",
+            "\\((x^2-3x+1)(2x^2-4x-2)+1\\)",
+            "\\((x^2-3x+1)(2x^2-4x+2)-1\\)",
+            "\\((x^2-3x+1)(2x^2-16x-2)-1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9933,6 +9996,61 @@
             "\\(-\\dfrac15\\)",
             "\\(5\\)",
             "\\(\\dfrac25\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hurlstone2021-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(P(x)=x^2+bx+c\\) where \\(b\\) and \\(c\\) are constants. The zeroes of \\(P(x)\\) are \\(\\alpha\\) and \\(\\alpha+1\\). What are the correct expressions for \\(b\\) and \\(c\\) in terms of \\(\\alpha\\)?",
+          "hint": "Use the sum and product of the zeroes.",
+          "steps": [
+            {
+              "explain": "Sum of zeroes equals minus b.",
+              "work": "\\(\\alpha+(\\alpha+1)=-b\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2\\alpha+1=-b\\)"
+            },
+            {
+              "explain": "Solve for b.",
+              "work": "\\(b=-(2\\alpha+1)\\)"
+            },
+            {
+              "explain": "Product of zeroes equals c.",
+              "work": "\\(\\alpha(\\alpha+1)=c\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(c=\\alpha^2+\\alpha\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C and D swap b and c."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "zeroes",
+              "note": "Sum and product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(b=-(2\\alpha+1)\\) and \\(c=\\alpha^2+\\alpha\\)",
+            "\\(b=2\\alpha+1\\) and \\(c=\\alpha^2+\\alpha\\)",
+            "\\(b=\\alpha^2+\\alpha\\) and \\(c=-(2\\alpha+1)\\)",
+            "\\(b=\\alpha^2+\\alpha\\) and \\(c=2\\alpha+1\\)"
           ],
           "answer": 0
         }

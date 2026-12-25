@@ -11015,6 +11015,120 @@
             "\\(x>3\\); \\(y=e^{\\frac{x+2}{4}}-2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "hurlstone2021-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=x^2-4x+6\\).",
+          "parts": [
+            {
+              "id": "hurlstone2021-e1-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Explain why the domain of \\(f(x)\\) must be restricted if \\(f(x)\\) is to have an inverse function.",
+              "hint": "Think about horizontal lines.",
+              "steps": [
+                {
+                  "explain": "The graph is a parabola with axis",
+                  "work": "\\(x=2\\)"
+                },
+                {
+                  "explain": "Two different inputs give the same output, for example",
+                  "work": "\\(f(1)=3=f(3)\\)"
+                },
+                {
+                  "explain": "So it fails the horizontal line test.",
+                  "work": "\\(\\text{not one to one}\\)"
+                },
+                {
+                  "explain": "The inverse would give two values for one input, so it is not a function unless the domain is restricted.",
+                  "work": "\\(x\\le2\\ \\text{or}\\ x\\ge2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "One to one."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(f\\) is a parabola, so it is not one to one and fails the horizontal line test.",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Given that the domain of \\(f(x)\\) is restricted to \\(x\\le2\\), find an expression for \\(f^{-1}(x)\\).",
+              "hint": "Complete the square, swap and pick the sign.",
+              "steps": [
+                {
+                  "explain": "Complete the square.",
+                  "work": "\\(f(x)=(x-2)^2+2\\)"
+                },
+                {
+                  "explain": "Swap x and y.",
+                  "work": "\\(x=(y-2)^2+2\\)"
+                },
+                {
+                  "explain": "Isolate the square.",
+                  "work": "\\((y-2)^2=x-2\\)"
+                },
+                {
+                  "explain": "Since y is at most 2, take the negative root.",
+                  "work": "\\(y-2=-\\sqrt{x-2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(f^{-1}(x)=2-\\sqrt{x-2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B belongs to x ≥ 2. C and D have sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find an expression",
+                  "note": "Negative root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2-\\sqrt{x-2}\\)",
+                "\\(2+\\sqrt{x-2}\\)",
+                "\\(-2-\\sqrt{x-2}\\)",
+                "\\(2-\\sqrt{x+2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -15280,6 +15394,128 @@
             "D"
           ],
           "answer": 1
+        },
+        {
+          "id": "hurlstone2021-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two boats on a lake start sailing at the same time. Boat \\(A\\) moves on a course given by: \\(x=\\dfrac t2\\); \\(y=t+1\\). Boat \\(B\\) moves on a course given by: \\(x=t-2\\) : \\(y=9-2t\\). where \\(t\\) measures the time elapsed in hours from when the boats started.",
+          "parts": [
+            {
+              "id": "hurlstone2021-e1-q11di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Find the Cartesian equation for the course of each boat and show that the courses intersect at \\((1,3)\\).",
+              "hint": "Eliminate t from each pair.",
+              "steps": [
+                {
+                  "explain": "Boat A: make t the subject.",
+                  "work": "\\(t=2x\\)"
+                },
+                {
+                  "explain": "Substitute into y.",
+                  "work": "\\(y=2x+1\\)"
+                },
+                {
+                  "explain": "Boat B: make t the subject.",
+                  "work": "\\(t=x+2\\)"
+                },
+                {
+                  "explain": "Substitute into y.",
+                  "work": "\\(y=9-2(x+2)=5-2x\\)"
+                },
+                {
+                  "explain": "Test x = 1 on A.",
+                  "work": "\\(y=2(1)+1=3\\)"
+                },
+                {
+                  "explain": "Test x = 1 on B.",
+                  "work": "\\(y=5-2(1)=3\\)"
+                },
+                {
+                  "explain": "So both courses pass through the point.",
+                  "work": "\\((1,3)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Cartesian equation",
+                  "note": "Eliminate t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "answer": "A: \\(y=2x+1\\). B: \\(y=5-2x\\). Both give \\(3\\) at \\(x=1\\).",
+              "manual": true
+            },
+            {
+              "id": "hurlstone2021-e1-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Do the boats collide? Justify your answer supported by calculations.",
+              "hint": "Compare the times at the meeting point.",
+              "steps": [
+                {
+                  "explain": "For A, x = 1 means",
+                  "work": "\\(\\dfrac t2=1\\Rightarrow t=2\\)"
+                },
+                {
+                  "explain": "For B, x = 1 means",
+                  "work": "\\(t-2=1\\Rightarrow t=3\\)"
+                },
+                {
+                  "explain": "The times are different.",
+                  "work": "\\(2\\ne3\\)"
+                },
+                {
+                  "explain": "So they are not there together.",
+                  "work": "\\(\\text{no collision}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Crossing courses do not mean the boats meet at the same time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "collide",
+                  "note": "Same place, same time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+                "school": "Hurlstone Agricultural High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "No: A is at (1, 3) when t = 2 but B is there when t = 3",
+                "Yes: both courses pass through (1, 3)",
+                "No: the courses never meet",
+                "Yes: both are at (1, 3) when t = 2"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2021 Task 4 Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     }
