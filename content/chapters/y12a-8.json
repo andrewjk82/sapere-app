@@ -4901,6 +4901,129 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "2.4L of organic material is added to a compost bin every day. Each day, bacteria in the compost bin break down 12.5% of the total material in the compost bin. Initially, the compost bin is empty.",
+          "parts": [
+            {
+              "id": "barker2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How much organic material is in the compost bin immediately after material is added on the second day?",
+              "hint": "Break down first, then add.",
+              "steps": [
+                {
+                  "explain": "After the first addition.",
+                  "work": "\\(A_1=2.4\\)"
+                },
+                {
+                  "explain": "12.5% breaks down, leaving 87.5%.",
+                  "work": "\\(2.4\\times0.875=2.1\\)"
+                },
+                {
+                  "explain": "Add the second day.",
+                  "work": "\\(A_2=2.1+2.4\\)"
+                },
+                {
+                  "explain": "Total.",
+                  "work": "\\(A_2=4.5\\ \\text{L}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4.8 ignores breakdown. 2.1 forgets the addition."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "second day",
+                  "note": "\\(\\times 0.875\\) then + 2.4."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.5 L",
+                "4.8 L",
+                "2.1 L",
+                "4.2 L"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The maximum capacity of the compost bin is 18L. Is the capacity of the bin sufficient for its current usage? Give justification as to why or why not.",
+              "hint": "Find the limiting sum.",
+              "steps": [
+                {
+                  "explain": "The amounts form a geometric series.",
+                  "work": "\\(A_n=2.4+2.4(0.875)+2.4(0.875)^2+\\ldots\\)"
+                },
+                {
+                  "explain": "The ratio is less than 1, so there is a limit.",
+                  "work": "\\(r=0.875\\)"
+                },
+                {
+                  "explain": "Use the limiting sum.",
+                  "work": "\\(S=\\dfrac{2.4}{1-0.875}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(S=19.2\\ \\text{L}\\)"
+                },
+                {
+                  "explain": "Compare with the capacity.",
+                  "work": "\\(19.2>18\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "16.8 is \\(7 \\times 2.4\\). The total does not stay at 2.4 and is not unbounded."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sufficient",
+                  "note": "Limiting sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "No, the amount approaches 19.2 L, which is more than 18 L",
+                "Yes, the amount approaches 16.8 L",
+                "Yes, only 2.4 L is added each day",
+                "No, the amount grows without limit"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25905,6 +26028,170 @@
             "15.2"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q28",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Waymond borrows \\(\\$532\\,000\\) to purchase a house. The loan is to be repaid in equal monthly repayments of \\$\\(M\\) over 25 years. The interest, which is 4.8% p.a., is reducible and calculated immediately before each repayment at the end of the month.",
+          "parts": [
+            {
+              "id": "barker2022-adv-q28a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the amount owing after \\(n\\) months, immediately after the monthly repayment is \\(A_n=532\\,000(1.004)^n-250M(1.004^n-1)\\).",
+              "hint": "Find the monthly rate and look for a geometric series.",
+              "steps": [
+                {
+                  "explain": "The monthly rate is 4.8% divided by 12.",
+                  "work": "\\(r=0.004\\)"
+                },
+                {
+                  "explain": "After one month interest is added and a repayment is taken.",
+                  "work": "\\(A_1=532\\,000(1.004)-M\\)"
+                },
+                {
+                  "explain": "Repeat for the second month.",
+                  "work": "\\(A_2=532\\,000(1.004)^2-M(1.004+1)\\)"
+                },
+                {
+                  "explain": "Continue to n months.",
+                  "work": "\\(A_n=532\\,000(1.004)^n-M(1+1.004+\\ldots+1.004^{n-1})\\)"
+                },
+                {
+                  "explain": "Sum the geometric series.",
+                  "work": "\\(1+\\ldots+1.004^{n-1}=\\dfrac{1.004^n-1}{0.004}\\)"
+                },
+                {
+                  "explain": "Since \\(1 \\div 0.004 = 250\\), the result follows.",
+                  "work": "\\(A_n=532\\,000(1.004)^n-250M(1.004^n-1)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "28a",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_n=532000(1.004)^n-M(1+1.004+\\ldots+1.004^{n-1})\\) and \\(\\dfrac{M(1.004^n-1)}{0.004}=250M(1.004^n-1)\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2022-adv-q28b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(M=\\$3048.34\\) to the nearest cent.",
+              "hint": "The loan is zero after 300 months.",
+              "steps": [
+                {
+                  "explain": "25 years is 300 months and then nothing is owing.",
+                  "work": "\\(n=300,\\quad A_{300}=0\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(0=532\\,000(1.004)^{300}-250M(1.004^{300}-1)\\)"
+                },
+                {
+                  "explain": "Make M the subject.",
+                  "work": "\\(M=\\dfrac{532\\,000(1.004)^{300}}{250(1.004^{300}-1)}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(M=\\$3048.34\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "A₃₀₀ \\(= 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "28b",
+                "origin": "teacher"
+              },
+              "answer": "\\(A_{300}=0 \\Rightarrow M=\\dfrac{532000(1.004)^{300}}{250(1.004^{300}-1)}=3048.34\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2022-adv-q28c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Waymond can pay an upfront deposit of 20% of the principal of his loan to reduce the amount of his regular monthly repayment. If the interest rate (4.8% p.a.) and time frame for the loan remains the same (25 years), calculate how much interest he saves by paying the 20% deposit compared to his original repayment plan.",
+              "hint": "The repayment scales with the principal.",
+              "steps": [
+                {
+                  "explain": "Original interest: total repaid minus the loan.",
+                  "work": "\\(3048.34\\times300-532\\,000=382\\,502\\)"
+                },
+                {
+                  "explain": "With a 20% deposit he borrows 80%.",
+                  "work": "\\(0.8\\times532\\,000=425\\,600\\)"
+                },
+                {
+                  "explain": "The repayment is also 80%.",
+                  "work": "\\(0.8\\times3048.34=2438.672\\)"
+                },
+                {
+                  "explain": "New interest.",
+                  "work": "\\(2438.672\\times300-425\\,600=306\\,001.60\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(382\\,502-306\\,001.60=76\\,500.40\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "106 400 is the deposit. 306 001.60 is the new interest. 182 900.40 is total repayments saved."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "interest he saves",
+                  "note": "Compare interest only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "28c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$76\\,500\\).40",
+                "\\(\\$106\\,400\\).00",
+                "\\(\\$182\\,900\\).40",
+                "\\(\\$306\\,001\\).60"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -15159,6 +15159,57 @@
             "1.32"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The probability density function for the continuous random variable \\(X\\) is: \\(f(x)=2xe^{-x^2}\\) for \\(x\\ge0\\), and \\(0\\) otherwise. What is the mode of the continuous random variable \\(X\\)?",
+          "hint": "The mode is the maximum of the density.",
+          "steps": [
+            {
+              "explain": "Differentiate with the product rule.",
+              "work": "\\(f'(x)=2e^{-x^2}-4x^2e^{-x^2}\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(f'(x)=2e^{-x^2}(1-2x^2)\\)"
+            },
+            {
+              "explain": "Set it to zero; the exponential is never zero.",
+              "work": "\\(x^2=\\dfrac12\\)"
+            },
+            {
+              "explain": "x is not negative.",
+              "work": "\\(x=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\sqrt{\\ln 2}\\) is the median. The other values do not make the derivative zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Maximise f."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\sqrt{\\ln2}\\)",
+            "\\(\\sqrt2\\)",
+            "\\(\\dfrac{1}{\\sqrt2}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -16686,6 +16737,222 @@
             "school": "Gosford High School",
             "grade": "12",
             "number": "32",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "An election is held where the proportion of the vote that goes to a certain politician is modelled by the continuous random variable \\(X\\) with probability density function \\(f(x)\\) given by: \\(f(x)=kx(1-x)^2\\) for \\(0\\le x\\le1\\), and \\(0\\) otherwise.",
+          "parts": [
+            {
+              "id": "barker2022-adv-q31a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(k=12\\).",
+              "hint": "Total area is 1.",
+              "steps": [
+                {
+                  "explain": "The total probability is 1.",
+                  "work": "\\(\\int_0^1kx(1-x)^2dx=1\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(k\\int_0^1(x-2x^2+x^3)dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(k\\left[\\dfrac{x^2}{2}-\\dfrac{2x^3}{3}+\\dfrac{x^4}{4}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(k\\left(\\dfrac12-\\dfrac23+\\dfrac14\\right)=\\dfrac{k}{12}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=12\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Area \\(= 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "answer": "\\(k\\int_0^1(x-2x^2+x^3)dx=\\dfrac{k}{12}=1\\), so \\(k=12\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The cumulative distribution function of the random variable \\(X\\) is given by the piecewise function \\(F(x)\\). Fill in the blank spaces to complete the definition for \\(F(x)\\) (for \\(x<0\\), for \\(0\\le x\\le1\\), for \\(x>1\\)).",
+              "hint": "\\(F\\) is the area up to \\(x\\).",
+              "steps": [
+                {
+                  "explain": "Before the distribution starts no probability has built up.",
+                  "work": "\\(F(x)=0\\ (x<0)\\)"
+                },
+                {
+                  "explain": "In between, integrate from 0.",
+                  "work": "\\(F(x)=12\\int_0^x(t-2t^2+t^3)dt\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(F(x)=6x^2-8x^3+3x^4\\)"
+                },
+                {
+                  "explain": "After 1 all the probability is included.",
+                  "work": "\\(F(x)=1\\ (x>1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B gives the density. C and D get the end values wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cumulative",
+                  "note": "0, integral, 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\); \\(6x^2-8x^3+3x^4\\); \\(1\\)",
+                "\\(0\\); \\(12x(1-x)^2\\); \\(1\\)",
+                "\\(0\\); \\(6x^2-8x^3+3x^4\\); \\(0\\)",
+                "\\(1\\); \\(6x^2-8x^3+3x^4\\); \\(0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q31c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability that the politician will win at least 50% of the vote?",
+              "hint": "Use \\(1-F(0.5)\\).",
+              "steps": [
+                {
+                  "explain": "At least half means x from 0.5 up.",
+                  "work": "\\(P(X\\ge0.5)=1-F(0.5)\\)"
+                },
+                {
+                  "explain": "Evaluate F.",
+                  "work": "\\(F(0.5)=1.5-1+0.1875\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(F(0.5)=0.6875\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(1-0.6875=0.3125\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.6875 is below half. 0.1875 is one term only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "31c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.3125",
+                "0.6875",
+                "0.5",
+                "0.1875"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q31d",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "For any continuous random variable \\(X\\) with a probability density function \\(f(x)\\) over the domain \\([a,b]\\), the values of \\(E(X)\\) and \\(E(X^2)\\) are given by: \\(E(X)=\\int_a^bxf(x)\\,dx\\) and \\(E(X^2)=\\int_a^bx^2f(x)\\,dx\\). Hence, calculate the mean and standard deviation of the probability distribution.",
+              "hint": "\\(\\sigma^2=E(X^2)-\\mu^2\\).",
+              "steps": [
+                {
+                  "explain": "Find the mean.",
+                  "work": "\\(E(X)=12\\int_0^1(x^2-2x^3+x^4)dx=12\\left(\\dfrac13-\\dfrac12+\\dfrac15\\right)=0.4\\)"
+                },
+                {
+                  "explain": "Find E of X squared.",
+                  "work": "\\(E(X^2)=12\\left(\\dfrac14-\\dfrac25+\\dfrac16\\right)=0.2\\)"
+                },
+                {
+                  "explain": "Variance.",
+                  "work": "\\(0.2-0.4^2=0.04\\)"
+                },
+                {
+                  "explain": "Standard deviation is the square root.",
+                  "work": "\\(\\sigma=0.2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.04 is the variance. 0.45 is \\(√E(X^{2})\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "standard deviation",
+                  "note": "Square root of the variance."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "31d",
+                "origin": "teacher"
+              },
+              "options": [
+                "Mean 0.4, standard deviation 0.2",
+                "Mean 0.4, standard deviation 0.04",
+                "Mean 0.5, standard deviation 0.2",
+                "Mean 0.4, standard deviation 0.45"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "31",
             "origin": "teacher"
           }
         }

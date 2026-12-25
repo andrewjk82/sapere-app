@@ -21094,6 +21094,112 @@
             "number": "13",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\int3^x\\,dx\\)",
+          "hint": "Write \\(3^x\\) as a power of \\(e\\).",
+          "steps": [
+            {
+              "explain": "Rewrite with base e.",
+              "work": "\\(3^x=e^{x\\ln3}\\)"
+            },
+            {
+              "explain": "Integrate the exponential.",
+              "work": "\\(\\int e^{kx}dx=\\dfrac{e^{kx}}{k}+C\\)"
+            },
+            {
+              "explain": "Here k is \\(\\ln 3\\).",
+              "work": "\\(\\dfrac{e^{x\\ln3}}{\\ln3}+C\\)"
+            },
+            {
+              "explain": "Change back.",
+              "work": "\\(\\dfrac{3^x}{\\ln3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the derivative. C treats it as a power of x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Divide by \\(\\ln 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{3^x}{\\ln3}+C\\)",
+            "\\(3^x\\ln3+C\\)",
+            "\\(\\dfrac{3^{x+1}}{x+1}+C\\)",
+            "\\(3^x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q22",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f'(x)=3xe^{x^2}\\), find \\(f(x)\\) if the graph \\(y=f(x)\\) has a \\(y\\)-intercept of 4.",
+          "hint": "Build \\(2x\\) inside the integral.",
+          "steps": [
+            {
+              "explain": "Integrate.",
+              "work": "\\(f(x)=\\int3xe^{x^2}dx\\)"
+            },
+            {
+              "explain": "The derivative of \\(x^{2}\\) is \\(2x\\).",
+              "work": "\\(f(x)=\\dfrac32\\int2xe^{x^2}dx\\)"
+            },
+            {
+              "explain": "Use the exponential rule.",
+              "work": "\\(f(x)=\\dfrac32e^{x^2}+C\\)"
+            },
+            {
+              "explain": "Substitute (0, 4).",
+              "work": "\\(4=\\dfrac32+C\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(C=\\dfrac52\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D have the wrong multiplier. C ignores that e⁰ \\(= 1\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "intercept of 4",
+              "note": "\\(f(0) = 4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=\\dfrac32e^{x^2}+\\dfrac52\\)",
+            "\\(f(x)=3e^{x^2}+1\\)",
+            "\\(f(x)=\\dfrac32e^{x^2}+4\\)",
+            "\\(f(x)=6e^{x^2}-2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

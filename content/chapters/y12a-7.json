@@ -12993,6 +12993,129 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is initially at the origin and its velocity \\(v\\) m/sec after \\(t\\) seconds is given by: \\(v=2t(2t-1)(t-1)\\)",
+          "parts": [
+            {
+              "id": "barker2022-adv-q30a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the displacement function, \\(x\\), and the times when the particle is at the origin.",
+              "hint": "Expand, then integrate.",
+              "steps": [
+                {
+                  "explain": "Expand the velocity.",
+                  "work": "\\(v=4t^3-6t^2+2t\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x=t^4-2t^3+t^2+C\\)"
+                },
+                {
+                  "explain": "It starts at the origin.",
+                  "work": "\\(C=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(x=t^2(t-1)^2\\)"
+                },
+                {
+                  "explain": "Set \\(x = 0\\).",
+                  "work": "\\(t=0,\\ 1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{1}{2}\\) is where the velocity is zero, not the position. C is the velocity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at the origin",
+                  "note": "\\(x = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=t^4-2t^3+t^2\\); \\(t=0\\) and \\(t=1\\)",
+                "\\(x=t^4-2t^3+t^2\\); \\(t=0\\), \\(\\dfrac12\\) and \\(1\\)",
+                "\\(x=4t^3-6t^2+2t\\); \\(t=0\\) and \\(1\\)",
+                "\\(x=t^4-t^3+t\\); \\(t=0\\) only"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Calculate the total distance the particle has travelled in the first second.",
+              "hint": "The particle turns where \\(v=0\\).",
+              "steps": [
+                {
+                  "explain": "The velocity is zero at \\(t = 0\\), \\(\\dfrac{1}{2}\\) and 1.",
+                  "work": "\\(v=0\\)"
+                },
+                {
+                  "explain": "Position at the turning time.",
+                  "work": "\\(x\\left(\\dfrac12\\right)=\\dfrac14\\times\\dfrac14=\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "It goes out to \\(\\dfrac{1}{16} m\\) and returns.",
+                  "work": "\\(x(0)=x(1)=0\\)"
+                },
+                {
+                  "explain": "Add the two distances.",
+                  "work": "\\(\\dfrac1{16}+\\dfrac1{16}=\\dfrac18\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0 is the displacement. \\(\\dfrac{1}{16}\\) is only one way."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Out and back."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac18\\) m",
+                "\\(0\\) m",
+                "\\(\\dfrac1{16}\\) m",
+                "\\(\\dfrac14\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18419,6 +18542,176 @@
             "school": "Ascham School",
             "grade": "12",
             "number": "23",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "barker2022-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The number \\(N\\) of E. coli bacteria that is present in a petri dish after \\(t\\) minutes is given by the following equation: \\(N=6e^{kt}\\). The population of E. coli bacteria will double in number in 20 minutes.",
+          "parts": [
+            {
+              "id": "barker2022-adv-q19a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact value of \\(k\\).",
+              "hint": "Put \\(N=12\\) when \\(t=20\\).",
+              "steps": [
+                {
+                  "explain": "Doubling means 12 bacteria after 20 minutes.",
+                  "work": "\\(12=6e^{20k}\\)"
+                },
+                {
+                  "explain": "Divide by 6.",
+                  "work": "\\(2=e^{20k}\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(20k=\\ln2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(k=\\dfrac{\\ln2}{20}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\ln 12\\) forgets to divide by 6. 20 ln 2 multiplies."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact",
+                  "note": "Doubling."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\ln2}{20}\\)",
+                "\\(\\dfrac{\\ln12}{20}\\)",
+                "\\(20\\ln2\\)",
+                "\\(\\dfrac{\\ln2}{6}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q19b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine the exact number of bacteria after 6 hours.",
+              "hint": "Change hours to minutes.",
+              "steps": [
+                {
+                  "explain": "Six hours is 360 minutes.",
+                  "work": "\\(t=360\\)"
+                },
+                {
+                  "explain": "Count the doublings.",
+                  "work": "\\(360\\div20=18\\)"
+                },
+                {
+                  "explain": "Multiply the starting number.",
+                  "work": "\\(N=6\\times2^{18}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(N=1\\,572\\,864\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "262 144 forgets the 6. 36 864 uses too few doublings. 108 uses \\(18 \\times 6\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "6 hours",
+                  "note": "18 doublings."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1 572 864",
+                "262 144",
+                "36 864",
+                "108"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q19c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "At what rate is the number of bacteria increasing after 6 hours? Give your answer correct to the nearest whole number.",
+              "hint": "Rate is \\(\\dfrac{dN}{dt}=kN\\).",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dN}{dt}=6ke^{kt}=kN\\)"
+                },
+                {
+                  "explain": "Use N at 360 minutes.",
+                  "work": "\\(\\dfrac{dN}{dt}=\\dfrac{\\ln2}{20}\\times1\\,572\\,864\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx54\\,511.3\\)"
+                },
+                {
+                  "explain": "Round.",
+                  "work": "\\(54\\,511\\ \\text{bacteria per minute}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others forget to divide by 20 or use a wrong k."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "\\(dN/dt = kN\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "19c",
+                "origin": "teacher"
+              },
+              "options": [
+                "54 511 per minute",
+                "1 090 227 per minute",
+                "78 643 per minute",
+                "4 369 per minute"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "19",
             "origin": "teacher"
           }
         }

@@ -6777,6 +6777,65 @@
             "number": "20",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the normal to the curve \\(y=x^4-6x-3\\) at the point on the curve where \\(x=2\\).",
+          "hint": "Normal gradient is the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=4x^3-6\\)"
+            },
+            {
+              "explain": "Tangent gradient at \\(x = 2\\).",
+              "work": "\\(m_T=26\\)"
+            },
+            {
+              "explain": "Find the point.",
+              "work": "\\(y=16-12-3=1\\)"
+            },
+            {
+              "explain": "Normal gradient.",
+              "work": "\\(m_N=-\\dfrac1{26}\\)"
+            },
+            {
+              "explain": "Point-gradient form.",
+              "work": "\\(y-1=-\\dfrac1{26}(x-2)\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(x+26y-28=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the tangent. C and D have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "−1 over the tangent gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+26y-28=0\\)",
+            "\\(26x-y-51=0\\)",
+            "\\(x-26y+24=0\\)",
+            "\\(x+26y-24=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },

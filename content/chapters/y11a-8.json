@@ -8035,6 +8035,57 @@
             "6"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is equal to \\(\\dfrac{\\ln8^x+3\\ln3^x}{2\\ln3+\\ln8-\\ln2}\\)?",
+          "hint": "Write everything in terms of \\(\\ln2\\) and \\(\\ln3\\).",
+          "steps": [
+            {
+              "explain": "Bring down the powers in the numerator.",
+              "work": "\\(\\ln8^x=3x\\ln2,\\quad3\\ln3^x=3x\\ln3\\)"
+            },
+            {
+              "explain": "Factorise the numerator.",
+              "work": "\\(3x(\\ln2+\\ln3)\\)"
+            },
+            {
+              "explain": "Simplify the denominator.",
+              "work": "\\(2\\ln3+3\\ln2-\\ln2=2(\\ln3+\\ln2)\\)"
+            },
+            {
+              "explain": "Cancel the common bracket.",
+              "work": "\\(\\dfrac{3x}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others come from cancelling incorrectly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Common factor \\(\\ln 2 + \\ln 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\)",
+            "\\(\\dfrac{3x}{2}\\)",
+            "\\(3x\\)",
+            "\\(6x\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -11722,6 +11773,61 @@
             "\\(4\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "barker2022-adv-q25",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the point(s) of intersection of the graphs of \\(y=9^x+4\\) and \\(y=13-8\\times3^x\\).",
+          "hint": "Let \\(u=3^x\\).",
+          "steps": [
+            {
+              "explain": "Set the two expressions equal.",
+              "work": "\\(9^x+4=13-8\\times3^x\\)"
+            },
+            {
+              "explain": "Let u stand for 3 to the x.",
+              "work": "\\(u^2+8u-9=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((u-1)(u+9)=0\\)"
+            },
+            {
+              "explain": "3 to the x is positive, so \\(u = 1\\).",
+              "work": "\\(3^x=1\\Rightarrow x=0\\)"
+            },
+            {
+              "explain": "Find y.",
+              "work": "\\(y=9^0+4=5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(u = -9\\) is impossible. The other points are not on both graphs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "intersection",
+              "note": "Quadratic in 3ˣ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "options": [
+            "(0, 5)",
+            "(0, 5) and (2, 85)",
+            "(1, 13)",
+            "(0, 4)"
+          ],
+          "answer": 0
         }
       ]
     },

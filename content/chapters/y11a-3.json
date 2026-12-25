@@ -19115,6 +19115,57 @@
             "\\((3,\\infty)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "barker2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is domain of the function \\(y=\\ln(2x-3)\\)?",
+          "hint": "A logarithm needs a positive input.",
+          "steps": [
+            {
+              "explain": "The input of a logarithm must be positive.",
+              "work": "\\(2x-3>0\\)"
+            },
+            {
+              "explain": "Add 3 to both sides.",
+              "work": "\\(2x>3\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(x>\\dfrac32\\)"
+            },
+            {
+              "explain": "Write as an interval with an open end.",
+              "work": "\\(\\left(\\dfrac32,\\infty\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C includes \\(\\dfrac{3}{2}\\), where \\(\\ln 0\\) is undefined. A and B ignore the condition."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Input must be positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "All real \\(x\\)",
+            "\\((0,\\infty)\\)",
+            "\\(\\left[\\dfrac32,\\infty\\right)\\)",
+            "\\(\\left(\\dfrac32,\\infty\\right)\\)"
+          ],
+          "answer": 3
         }
       ]
     },

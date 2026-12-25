@@ -4400,6 +4400,57 @@
             "number": "14",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "There are 16 T-shirts in a basket. 10 of the T-shirts are blue and 8 of the T-shirts have stripes. 4 of the T-shirts are neither blue nor have stripes. What is the probability of taking a T-shirt at random from the basket that is blue and has stripes?",
+          "hint": "Find the overlap of the two groups.",
+          "steps": [
+            {
+              "explain": "Take away the shirts that are neither.",
+              "work": "\\(16-4=12\\)"
+            },
+            {
+              "explain": "Adding blue and striped counts the overlap twice.",
+              "work": "\\(10+8-12=6\\)"
+            },
+            {
+              "explain": "So 6 shirts are blue with stripes.",
+              "work": "\\(n(B\\cap S)=6\\)"
+            },
+            {
+              "explain": "Divide by the total.",
+              "work": "\\(\\dfrac{6}{16}=\\dfrac38\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other fractions use the wrong overlap."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "blue and has stripes",
+              "note": "Overlap \\(= 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac18\\)",
+            "\\(\\dfrac14\\)",
+            "\\(\\dfrac38\\)",
+            "\\(\\dfrac12\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -14046,6 +14097,63 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A pencil case contains 7 blue pens and 3 red pens. Two pens are selected at random without replacement. What is the probability of selecting at least one red pen?",
+          "hint": "Use the complement.",
+          "steps": [
+            {
+              "explain": "At least one red is everything except two blue pens.",
+              "work": "\\(P=1-P(BB)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"116.0\" y2=\"46.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"30.0\" y1=\"100.0\" x2=\"116.0\" y2=\"146.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"72.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7/10</text><text x=\"72.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/10</text><line x1=\"140.0\" y1=\"46.0\" x2=\"226.0\" y2=\"21.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"188.0\" y=\"27.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><line x1=\"140.0\" y1=\"46.0\" x2=\"226.0\" y2=\"71.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"188.0\" y=\"52.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><line x1=\"140.0\" y1=\"146.0\" x2=\"226.0\" y2=\"121.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"188.0\" y=\"127.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7/9</text><line x1=\"140.0\" y1=\"146.0\" x2=\"226.0\" y2=\"171.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"188.0\" y=\"152.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/9</text></svg>"
+              }
+            },
+            {
+              "explain": "Follow the blue-blue branch.",
+              "work": "\\(P(BB)=\\dfrac7{10}\\times\\dfrac69\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 195\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"116.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"30.0\" y1=\"100.0\" x2=\"116.0\" y2=\"146.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"72.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7/10</text><text x=\"72.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/10</text><line x1=\"140.0\" y1=\"46.0\" x2=\"226.0\" y2=\"21.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"188.0\" y=\"27.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><line x1=\"140.0\" y1=\"46.0\" x2=\"226.0\" y2=\"71.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"188.0\" y=\"52.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><line x1=\"140.0\" y1=\"146.0\" x2=\"226.0\" y2=\"121.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"125.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"188.0\" y=\"127.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7/9</text><line x1=\"140.0\" y1=\"146.0\" x2=\"226.0\" y2=\"171.0\" stroke=\"#cbd5e1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"188.0\" y=\"152.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/9</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(P(BB)=\\dfrac7{15}\\)"
+            },
+            {
+              "explain": "Subtract from 1.",
+              "work": "\\(1-\\dfrac7{15}=\\dfrac8{15}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{7}{15}\\) is both blue. \\(\\dfrac{51}{100}\\) assumes replacement. \\(\\dfrac{3}{5}\\) adds \\(\\dfrac{3}{10}\\) twice."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one",
+              "note": "1 − P(none)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{8}{15}\\)",
+            "\\(\\dfrac{7}{15}\\)",
+            "\\(\\dfrac{51}{100}\\)",
+            "\\(\\dfrac35\\)"
+          ],
+          "answer": 0
         }
       ]
     },

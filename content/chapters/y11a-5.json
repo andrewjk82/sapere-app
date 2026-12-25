@@ -9352,6 +9352,57 @@
             "number": "15",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following equations is the reflection of the curve \\(y=3^x+2\\) in the \\(x\\)-axis, then translated 2 units downwards?",
+          "hint": "Reflect first, then shift.",
+          "steps": [
+            {
+              "explain": "Reflection in the x-axis changes the sign of y.",
+              "work": "\\(y=-(3^x+2)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(y=-3^x-2\\)"
+            },
+            {
+              "explain": "Moving down 2 subtracts 2.",
+              "work": "\\(y=-3^x-2-2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=-3^x-4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B reflect in the y-axis. C forgets one of the shifts."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then",
+              "note": "Order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=3^{-x}\\)",
+            "\\(y=3^{-x}-4\\)",
+            "\\(y=-3^x\\)",
+            "\\(y=-3^x-4\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -22010,6 +22061,57 @@
             "\\(x=2\\) or \\(x=\\dfrac43\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What values of \\(x\\) satisfy the equation \\(|3x-4|-2=3\\)?",
+          "hint": "Isolate the absolute value first.",
+          "steps": [
+            {
+              "explain": "Add 2 to both sides.",
+              "work": "\\(|3x-4|=5\\)"
+            },
+            {
+              "explain": "Write two cases.",
+              "work": "\\(3x-4=5\\quad\\text{or}\\quad3x-4=-5\\)"
+            },
+            {
+              "explain": "Solve the first.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(x=-\\dfrac13\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other pairs do not satisfy the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "satisfy",
+              "note": "Two cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-3\\) and \\(x=\\dfrac13\\)",
+            "\\(x=-\\dfrac13\\) and \\(x=3\\)",
+            "\\(x=1\\) and \\(x=3\\)",
+            "\\(x=-1\\) and \\(x=\\dfrac13\\)"
+          ],
+          "answer": 1
         }
       ]
     },

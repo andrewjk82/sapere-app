@@ -10583,6 +10583,179 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "barker2022-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the mobile game Desmos Royale, players earn 0, 1, 2, or 3 star points after completing every level of the game. Let the discrete random variable \\(X\\) be the number of star points that a player earns from completing a level in the game.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 68\" width=\"100%\" height=\"auto\" style=\"max-width:292px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"80\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><rect x=\"86\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"136\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"186\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"236\" y=\"6\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"6\" y=\"34\" width=\"80\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"46.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p(X = x)</text><rect x=\"86\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"111.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.1</text><rect x=\"136\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"161.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2a</text><rect x=\"186\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"211.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5a</text><rect x=\"236\" y=\"34\" width=\"50\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"261.0\" y=\"53.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "barker2022-adv-q16a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the value of \\(a\\).",
+              "hint": "Probabilities add to 1.",
+              "steps": [
+                {
+                  "explain": "All probabilities add to 1.",
+                  "work": "\\(0.1+2a+5a+a=1\\)"
+                },
+                {
+                  "explain": "Collect terms.",
+                  "work": "\\(8a+0.1=1\\)"
+                },
+                {
+                  "explain": "Subtract 0.1.",
+                  "work": "\\(8a=0.9\\)"
+                },
+                {
+                  "explain": "Divide by 8.",
+                  "work": "\\(a=\\dfrac{9}{80}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{1}{8}\\) forgets the 0.1. The others are slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of \\(a\\)",
+                  "note": "Total \\(= 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{9}{80}\\)",
+                "\\(\\dfrac18\\)",
+                "\\(\\dfrac{1}{80}\\)",
+                "\\(0.9\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q16b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate the expected value of \\(X\\).",
+              "hint": "\\(E(X)=\\sum xp(x)\\).",
+              "steps": [
+                {
+                  "explain": "Write the formula.",
+                  "work": "\\(E(X)=0\\times0.1+1\\times2a+2\\times5a+3\\times a\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\(E(X)=15a\\)"
+                },
+                {
+                  "explain": "Substitute a.",
+                  "work": "\\(E(X)=15\\times\\dfrac{9}{80}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(E(X)=1.6875\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1.5 is the middle value. 1.35 is \\(12a\\). 2 is the mode."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "Sum of \\(x p(x)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "1.6875",
+                "1.5",
+                "1.35",
+                "2"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "barker2022-adv-q16c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Unlocking a feature in the game costs 50 star points. How many levels should a player be expected to complete in order to earn enough star points to unlock a feature?",
+              "hint": "Divide by the average per level.",
+              "steps": [
+                {
+                  "explain": "On average each level gives 1.6875 star points.",
+                  "work": "\\(E(X)=1.6875\\)"
+                },
+                {
+                  "explain": "Divide the cost by the average.",
+                  "work": "\\(50\\div1.6875=29.6\\ldots\\)"
+                },
+                {
+                  "explain": "A part level is not possible, so round up.",
+                  "work": "\\(n=30\\)"
+                },
+                {
+                  "explain": "Check.",
+                  "work": "\\(30\\times1.6875=50.6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "29 levels give only 48.9 points. 17 assumes 3 points each time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected",
+                  "note": "Round up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "16c",
+                "origin": "teacher"
+              },
+              "options": [
+                "30",
+                "29",
+                "17",
+                "50"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          }
         }
       ]
     },

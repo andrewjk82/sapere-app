@@ -20036,6 +20036,120 @@
             "\\(y=\\ln(2x^2+1)+1\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "barker2022-adv-q29",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "barker2022-adv-q29a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\dfrac{d}{dx}\\left(\\ln\\left(\\dfrac{x}{x+1}\\right)\\right)=\\dfrac{1}{x^2+x}\\)",
+              "hint": "Split the logarithm.",
+              "steps": [
+                {
+                  "explain": "Use the log law for a quotient.",
+                  "work": "\\(\\ln\\dfrac{x}{x+1}=\\ln x-\\ln(x+1)\\)"
+                },
+                {
+                  "explain": "Differentiate each term.",
+                  "work": "\\(\\dfrac1x-\\dfrac1{x+1}\\)"
+                },
+                {
+                  "explain": "Use a common denominator.",
+                  "work": "\\(\\dfrac{(x+1)-x}{x(x+1)}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{1}{x^2+x}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Split first."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "29a",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\ln x-\\ln(x+1)\\) differentiates to \\(\\dfrac1x-\\dfrac1{x+1}=\\dfrac1{x^2+x}\\).",
+              "manual": true
+            },
+            {
+              "id": "barker2022-adv-q29b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence, or otherwise, find the exact value of \\(k\\) if \\(\\int_1^3\\dfrac{2}{x^2+x}\\,dx=\\ln k\\).",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "Use the derivative from part (a).",
+                  "work": "\\(\\int_1^3\\dfrac{2}{x^2+x}dx=2\\left[\\ln\\dfrac{x}{x+1}\\right]_1^3\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(2\\left(\\ln\\dfrac34-\\ln\\dfrac12\\right)\\)"
+                },
+                {
+                  "explain": "Subtract logs.",
+                  "work": "\\(2\\ln\\dfrac32\\)"
+                },
+                {
+                  "explain": "Move the 2 into the power.",
+                  "work": "\\(\\ln\\dfrac94\\)"
+                },
+                {
+                  "explain": "So k.",
+                  "work": "\\(k=\\dfrac94\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{3}{2}\\) forgets the factor 2. 3 doubles it. \\(\\dfrac{9}{8}\\) halves wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (a)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+                "school": "Barker College",
+                "grade": "12",
+                "number": "29b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac94\\)",
+                "\\(\\dfrac32\\)",
+                "\\(3\\)",
+                "\\(\\dfrac98\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Barker College 2022 Trial HSC Mathematics Advanced",
+            "school": "Barker College",
+            "grade": "12",
+            "number": "29",
+            "origin": "teacher"
+          }
         }
       ]
     },
