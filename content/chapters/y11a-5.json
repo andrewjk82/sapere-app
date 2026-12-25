@@ -9588,19 +9588,19 @@
           "hint": "Rewrite \\(g(x)\\) as a negative of a bracket.",
           "steps": [
             {
-              "explain": "Take out the negative sign.",
+              "explain": "Track the transformations applied to \\(x^2\\), one at a time.",
               "work": "\\(g(x)=-\\left((x+3)^2+1\\right)\\)"
             },
             {
-              "explain": "x + 3 moves the graph 3 units left.",
+              "explain": "The shift of 3 replaces \\(x\\) with \\(x+3\\).",
               "work": "\\((x+3)^2\\)"
             },
             {
-              "explain": "The + 1 inside the bracket moves it 1 unit up.",
+              "explain": "Then 1 is added.",
               "work": "\\((x+3)^2+1\\)"
             },
             {
-              "explain": "The negative sign in front reflects it in the x-axis.",
+              "explain": "Finally the whole expression is reflected, giving a negative sign.",
               "work": "\\(-\\left((x+3)^2+1\\right)\\)"
             },
             {
@@ -23119,15 +23119,15 @@
           "hint": "The inside can be \\(16\\) or \\(-16\\).",
           "steps": [
             {
-              "explain": "Split the absolute value into two equations.",
+              "explain": "An absolute value equals 16 when the inside is 16 or \\(-16\\).",
               "work": "\\(x-2=16\\quad\\text{or}\\quad x-2=-16\\)"
             },
             {
-              "explain": "Solve the first.",
+              "explain": "Solve the first equation.",
               "work": "\\(x=18\\)"
             },
             {
-              "explain": "Solve the second.",
+              "explain": "Solve the second equation.",
               "work": "\\(x=-14\\)"
             },
             {

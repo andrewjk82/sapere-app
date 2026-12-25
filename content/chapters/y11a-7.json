@@ -4529,11 +4529,11 @@
               "hint": "Compare the gradients of two sides.",
               "steps": [
                 {
-                  "explain": "Find the gradient of AB.",
+                  "explain": "Find the gradient of \\(AB\\).",
                   "work": "\\(m_{AB}=\\dfrac{1-(-5)}{17-2}=\\dfrac25\\)"
                 },
                 {
-                  "explain": "Find the gradient of BC.",
+                  "explain": "Find the gradient of \\(BC\\).",
                   "work": "\\(m_{BC}=\\dfrac{10-(-5)}{-4-2}=-\\dfrac52\\)"
                 },
                 {
@@ -4541,7 +4541,7 @@
                   "work": "\\(\\dfrac25\\times\\left(-\\dfrac52\\right)=-1\\)"
                 },
                 {
-                  "explain": "Perpendicular sides meet at B.",
+                  "explain": "A product of \\(-1\\) means the sides are perpendicular.",
                   "work": "The triangle is right angled at B."
                 }
               ],
@@ -4571,15 +4571,15 @@
               "hint": "The legs are \\(AB\\) and \\(BC\\).",
               "steps": [
                 {
-                  "explain": "Find the length of AB.",
+                  "explain": "Use the distance formula for \\(AB\\).",
                   "work": "\\(AB=\\sqrt{15^2+6^2}=\\sqrt{261}\\)"
                 },
                 {
-                  "explain": "Find the length of BC.",
+                  "explain": "Use it again for \\(BC\\).",
                   "work": "\\(BC=\\sqrt{6^2+15^2}=\\sqrt{261}\\)"
                 },
                 {
-                  "explain": "Half the product of the legs.",
+                  "explain": "The area is half the product of the two perpendicular sides.",
                   "work": "\\(A=\\dfrac12\\times\\sqrt{261}\\times\\sqrt{261}=130.5\\)"
                 },
                 {

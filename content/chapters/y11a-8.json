@@ -8198,15 +8198,15 @@
           "hint": "Write \\(10=5\\times2\\).",
           "steps": [
             {
-              "explain": "Express \\(\\ln 2\\) using m.",
+              "explain": "Write \\(\\ln4\\) as \\(2\\ln2\\) and solve for \\(\\ln2\\).",
               "work": "\\(m=\\ln4=2\\ln2\\Rightarrow\\ln2=\\dfrac m2\\)"
             },
             {
-              "explain": "Split \\(\\ln 10\\).",
+              "explain": "Split \\(\\ln10\\) with the product law.",
               "work": "\\(\\ln10=\\ln5+\\ln2\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the given letters.",
               "work": "\\(p+\\dfrac m2\\)"
             },
             {

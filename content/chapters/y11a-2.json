@@ -6094,19 +6094,19 @@
           "hint": "Expand with \\((p+q)^2=p^2+2pq+q^2\\).",
           "steps": [
             {
-              "explain": "Square the first term.",
+              "explain": "Expand the square: first term squared.",
               "work": "\\((3\\sqrt2)^2=18\\)"
             },
             {
-              "explain": "Square the second term.",
+              "explain": "Then the second term squared.",
               "work": "\\((4\\sqrt3)^2=48\\)"
             },
             {
-              "explain": "Twice the product.",
+              "explain": "Then twice the product.",
               "work": "\\(2\\times3\\sqrt2\\times4\\sqrt3=24\\sqrt6\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the three results.",
               "work": "\\(66+24\\sqrt6\\)"
             },
             {

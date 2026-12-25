@@ -8274,7 +8274,7 @@
               "hint": "Put \\(t=0\\).",
               "steps": [
                 {
-                  "explain": "Initial means \\(t = 0\\).",
+                  "explain": "Substitute the time into the displacement function.",
                   "work": "\\(x=0+1+\\dfrac{1}{1+0}\\)"
                 },
                 {
@@ -8317,11 +8317,11 @@
               "hint": "Differentiate first.",
               "steps": [
                 {
-                  "explain": "Differentiate the position.",
+                  "explain": "Differentiate displacement to get velocity.",
                   "work": "\\(v=1-\\dfrac{1}{(1+t)^2}\\)"
                 },
                 {
-                  "explain": "Substitute \\(t = 2\\).",
+                  "explain": "Substitute the time.",
                   "work": "\\(v=1-\\dfrac19\\)"
                 },
                 {
@@ -8364,15 +8364,15 @@
               "hint": "Differentiate the velocity.",
               "steps": [
                 {
-                  "explain": "Write the velocity with a negative index.",
+                  "explain": "Write the velocity with a negative power.",
                   "work": "\\(v=1-(1+t)^{-2}\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate again.",
                   "work": "\\(a=2(1+t)^{-3}\\)"
                 },
                 {
-                  "explain": "Write as a fraction.",
+                  "explain": "Write with a positive power.",
                   "work": "\\(a=\\dfrac{2}{(1+t)^3}\\)"
                 },
                 {
