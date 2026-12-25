@@ -6042,6 +6042,124 @@
             "\\(y=\\tan(e^x-1)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-e1-q3b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A ball rolling along a horizontal plane has position vector \\(\\underset{\\sim}{r}=x\\underset{\\sim}{i}+y\\underset{\\sim}{j}\\), \\(y\\ge0\\) and velocity vector \\(\\underset{\\sim}{\\dot r}=\\dfrac1y\\underset{\\sim}{i}+(1-y)\\underset{\\sim}{j}\\).",
+          "parts": [
+            {
+              "id": "fortst2021-e1-q3bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "The component of velocity in the \\(\\underset{\\sim}{j}\\) direction gives the differential equation \\(\\dfrac{dy}{dt}=1-y\\). Show that the solution to this differential equation is \\(\\ln|1-y|=A-t\\) where \\(A\\) is a constant.",
+              "hint": "Separate the variables.",
+              "steps": [
+                {
+                  "explain": "Separate the variables.",
+                  "work": "\\(\\dfrac{dy}{1-y}=dt\\)"
+                },
+                {
+                  "explain": "Integrate both sides. The inside of the log has derivative −1, so a minus sign appears.",
+                  "work": "\\(-\\ln|1-y|=t+c\\)"
+                },
+                {
+                  "explain": "Multiply by −1.",
+                  "work": "\\(\\ln|1-y|=-c-t\\)"
+                },
+                {
+                  "explain": "Call the constant −c by the name A.",
+                  "work": "\\(\\ln|1-y|=A-t\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Integrate 1/(1 − y)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "3bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\displaystyle\\int\\dfrac{dy}{1-y}=\\int dt\\) gives \\(-\\ln|1-y|=t+c\\), so \\(\\ln|1-y|=A-t\\) with \\(A=-c\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-e1-q3bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Given that the ball is initially at the origin and that the \\(y\\) values are restricted to \\(0\\le y<1\\) find the velocity vector when \\(t=3\\).",
+              "hint": "Find A, then y at t = 3.",
+              "steps": [
+                {
+                  "explain": "At t = 0 the ball is at the origin, so y = 0.",
+                  "work": "\\(\\ln|1-0|=A-0\\Rightarrow A=0\\)"
+                },
+                {
+                  "explain": "Because y is less than 1, the absolute value can be dropped.",
+                  "work": "\\(\\ln(1-y)=-t\\)"
+                },
+                {
+                  "explain": "Exponentiate and solve for y.",
+                  "work": "\\(y=1-e^{-t}\\)"
+                },
+                {
+                  "explain": "Evaluate y at t = 3.",
+                  "work": "\\(y=1-e^{-3}\\)"
+                },
+                {
+                  "explain": "Substitute into the velocity vector.",
+                  "work": "\\(\\underset{\\sim}{\\dot r}=\\dfrac1y\\underset{\\sim}{i}+(1-y)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Simplify the j component.",
+                  "work": "\\(\\underset{\\sim}{\\dot r}=\\dfrac{1}{1-e^{-3}}\\underset{\\sim}{i}+e^{-3}\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B does not take the reciprocal, C has a wrong sign and D swaps the parts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "Gives A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "3bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{1-e^{-3}}\\underset{\\sim}{i}+e^{-3}\\underset{\\sim}{j}\\)",
+                "\\((1-e^{-3})\\underset{\\sim}{i}+e^{-3}\\underset{\\sim}{j}\\)",
+                "\\(\\dfrac{1}{1-e^{-3}}\\underset{\\sim}{i}-e^{-3}\\underset{\\sim}{j}\\)",
+                "\\(\\dfrac{1}{e^{-3}}\\underset{\\sim}{i}+(1-e^{-3})\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "3b",
+            "origin": "teacher"
+          }
         }
       ]
     },

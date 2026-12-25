@@ -5314,6 +5314,61 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2021-e1-q6a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(P(x)=x^3+2x^2+3x+p\\) and \\(Q(x)=x^3+x^2+9\\) leave the same remainder when divided by \\(x+2\\), what is the value of \\(p\\)?",
+          "hint": "Use the remainder theorem with x = −2.",
+          "steps": [
+            {
+              "explain": "The remainder on division by x + 2 is the value at x = −2.",
+              "work": "\\(\\text{remainder}=P(-2)=Q(-2)\\)"
+            },
+            {
+              "explain": "Evaluate Q(−2).",
+              "work": "\\(Q(-2)=-8+4+9=5\\)"
+            },
+            {
+              "explain": "Evaluate P(−2).",
+              "work": "\\(P(-2)=-8+8-6+p=p-6\\)"
+            },
+            {
+              "explain": "Set the remainders equal.",
+              "work": "\\(p-6=5\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p=11\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values come from sign errors when substituting −2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "same remainder",
+              "note": "Equate P(−2) and Q(−2)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "6a",
+            "origin": "teacher"
+          },
+          "options": [
+            "11",
+            "−1",
+            "5",
+            "17"
+          ],
+          "answer": 0
         }
       ]
     },

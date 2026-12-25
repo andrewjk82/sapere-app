@@ -623,6 +623,157 @@
             "9"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-e1-q1a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that the coefficient of \\(x^5\\) in the polynomial \\(P(x)=\\left(x-\\dfrac1x\\right)^{11}\\) is equal to \\(-165\\).",
+          "hint": "Write the general term and find which one has x to the power 5.",
+          "steps": [
+            {
+              "explain": "The binomial theorem gives every term of an expansion. Write the general term with a = x and b = −1/x.",
+              "work": "\\(T_{r+1}=\\dbinom{11}{r}x^{11-r}\\left(-\\dfrac1x\\right)^{r}\\)"
+            },
+            {
+              "explain": "Separate the sign from the power of x, using 1/x = x to the power −1.",
+              "work": "\\(T_{r+1}=\\dbinom{11}{r}(-1)^r x^{11-r}x^{-r}\\)"
+            },
+            {
+              "explain": "Add the indices because the bases are the same.",
+              "work": "\\(T_{r+1}=(-1)^r\\dbinom{11}{r}x^{11-2r}\\)"
+            },
+            {
+              "explain": "We want the term containing x to the power 5, so set the index equal to 5.",
+              "work": "\\(11-2r=5\\)"
+            },
+            {
+              "explain": "Solve for r.",
+              "work": "\\(2r=6\\Rightarrow r=3\\)"
+            },
+            {
+              "explain": "Substitute r = 3 into the coefficient.",
+              "work": "\\((-1)^3\\dbinom{11}{3}\\)"
+            },
+            {
+              "explain": "Evaluate the combination.",
+              "work": "\\(\\dbinom{11}{3}=\\dfrac{11\\times10\\times9}{3\\times2\\times1}=165\\)"
+            },
+            {
+              "explain": "Apply the negative sign.",
+              "work": "\\(\\text{coefficient}=-165\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "1a",
+            "origin": "teacher"
+          },
+          "answer": "\\(T_{r+1}=\\dbinom{11}{r}x^{11-r}\\left(-\\dfrac1x\\right)^r=(-1)^r\\dbinom{11}{r}x^{11-2r}\\). Then \\(11-2r=5\\) gives \\(r=3\\), so the coefficient is \\(-\\dbinom{11}{3}=-165\\).",
+          "manual": true
+        },
+        {
+          "id": "fortst2021-e1-q4a",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "There are 21 Junior students in the library (consisting of Years 7, 8, 9, and 10). Explain why there must be at least six students from one of the year groups in the library.",
+          "hint": "Think about the largest total if no group reached six.",
+          "steps": [
+            {
+              "explain": "There are four year groups. These are the pigeonholes and the 21 students are the pigeons.",
+              "work": "\\(4\\ \\text{groups},\\ 21\\ \\text{students}\\)"
+            },
+            {
+              "explain": "Suppose the opposite: every group has at most 5 students.",
+              "work": "\\(\\text{total}\\le4\\times5=20\\)"
+            },
+            {
+              "explain": "But there are 21 students, which is more than 20.",
+              "work": "\\(21>20\\)"
+            },
+            {
+              "explain": "So the assumption is false and at least one year group has 6 or more students.",
+              "work": "\\(\\left\\lceil\\dfrac{21}{4}\\right\\rceil=6\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least six",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "4a",
+            "origin": "teacher"
+          },
+          "answer": "If each of the 4 year groups had at most 5 students there would be at most 20, but there are 21. So one group has at least 6 (pigeonhole principle).",
+          "manual": true
+        },
+        {
+          "id": "fortst2021-e1-q5a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Naveen sells his handmade bracelets at the local market. One of his bracelets comprises of 3 black, and one of each of the colours red, yellow, pink, green, and orange beads. How many variations of this bracelets can he make?",
+          "hint": "A bracelet can be rotated and also flipped over.",
+          "steps": [
+            {
+              "explain": "Count the beads: 3 identical black and 5 different colours.",
+              "work": "\\(3+5=8\\)"
+            },
+            {
+              "explain": "On a circle, rotations give the same arrangement, so start with (n − 1)!.",
+              "work": "\\((8-1)!=7!\\)"
+            },
+            {
+              "explain": "The three black beads are identical, so divide by 3!.",
+              "work": "\\(\\dfrac{7!}{3!}=840\\)"
+            },
+            {
+              "explain": "A bracelet can also be turned over, so mirror images are the same. Divide by 2.",
+              "work": "\\(\\dfrac{7!}{3!\\times2}=420\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "840 forgets flipping, 2520 forgets the identical beads and 6720 treats the beads in a line."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "bracelets",
+              "note": "Circle and reflection."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "5a",
+            "origin": "teacher"
+          },
+          "options": [
+            "420",
+            "840",
+            "2520",
+            "6720"
+          ],
+          "answer": 0
         }
       ]
     }

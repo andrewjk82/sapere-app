@@ -1770,6 +1770,157 @@
           },
           "answer": "For \\(n=1\\), \\(1+2=3\\). If \\(k^3+2k=3M\\) then \\((k+1)^3+2(k+1)=3(M+k^2+k+1)\\), so it is true for all \\(n\\ge1\\).",
           "manual": true
+        },
+        {
+          "id": "fortst2021-e1-q2a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the claim: \\(1+2+3+\\ldots+n=\\dfrac12\\left(n+\\dfrac12\\right)^2\\) is true for all positive integer \\(n\\).",
+          "parts": [
+            {
+              "id": "fortst2021-e1-q2ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Assuming the claim is true for \\(n=k\\), where \\(k\\) is a positive integer, then prove it is true for \\(n=k+1\\).",
+              "hint": "Add the next term to both sides of the assumption.",
+              "steps": [
+                {
+                  "explain": "State the assumption for n = k.",
+                  "work": "\\(1+2+\\ldots+k=\\dfrac12\\left(k+\\dfrac12\\right)^2\\)"
+                },
+                {
+                  "explain": "State what must be shown for n = k + 1.",
+                  "work": "\\(1+2+\\ldots+k+(k+1)=\\dfrac12\\left(k+\\dfrac32\\right)^2\\)"
+                },
+                {
+                  "explain": "Start with the left side and replace the first k terms using the assumption.",
+                  "work": "\\(\\text{LHS}=\\dfrac12\\left(k+\\dfrac12\\right)^2+(k+1)\\)"
+                },
+                {
+                  "explain": "Expand the square.",
+                  "work": "\\(\\dfrac12\\left(k^2+k+\\dfrac14\\right)+k+1\\)"
+                },
+                {
+                  "explain": "Collect like terms.",
+                  "work": "\\(\\dfrac12k^2+\\dfrac32k+\\dfrac98\\)"
+                },
+                {
+                  "explain": "Expand the right side.",
+                  "work": "\\(\\dfrac12\\left(k+\\dfrac32\\right)^2=\\dfrac12k^2+\\dfrac32k+\\dfrac98\\)"
+                },
+                {
+                  "explain": "Both sides agree, so the step from k to k + 1 works.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Assuming",
+                  "note": "Use the assumption."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "2ai",
+                "origin": "teacher"
+              },
+              "answer": "LHS \\(=\\dfrac12\\left(k+\\dfrac12\\right)^2+(k+1)=\\dfrac12k^2+\\dfrac32k+\\dfrac98=\\dfrac12\\left(k+\\dfrac32\\right)^2=\\) RHS.",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-e1-q2aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Prove the claim to be false for \\(n=1\\)?",
+              "hint": "Substitute n = 1 into both sides.",
+              "steps": [
+                {
+                  "explain": "The left side for n = 1 is just the first term.",
+                  "work": "\\(\\text{LHS}=1\\)"
+                },
+                {
+                  "explain": "Substitute n = 1 into the right side.",
+                  "work": "\\(\\text{RHS}=\\dfrac12\\left(1+\\dfrac12\\right)^2\\)"
+                },
+                {
+                  "explain": "Evaluate the bracket and square.",
+                  "work": "\\(\\dfrac12\\times\\dfrac94=\\dfrac98\\)"
+                },
+                {
+                  "explain": "Compare.",
+                  "work": "\\(1\\ne\\dfrac98\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "false",
+                  "note": "Test n = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "2aii",
+                "origin": "teacher"
+              },
+              "answer": "LHS \\(=1\\), RHS \\(=\\dfrac98\\). They are not equal.",
+              "manual": true
+            },
+            {
+              "id": "fortst2021-e1-q2aiii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Hence justify why the original statement is false.",
+              "hint": "Think about what the claim says must be true.",
+              "steps": [
+                {
+                  "explain": "The claim says the formula holds for every positive integer n.",
+                  "work": "\\(n=1,2,3,\\ldots\\)"
+                },
+                {
+                  "explain": "Part (ii) shows it fails for n = 1, which is one of these values.",
+                  "work": "\\(1\\ne\\dfrac98\\)"
+                },
+                {
+                  "explain": "One counterexample is enough to make a 'for all' statement false, even though the inductive step works.",
+                  "work": "\\(\\therefore\\ \\text{the statement is false}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "justify",
+                  "note": "A counterexample."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "2aiii",
+                "origin": "teacher"
+              },
+              "answer": "Induction needs a true base case. It fails at \\(n=1\\), so the claim is not true for all positive integers.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "2a",
+            "origin": "teacher"
+          }
         }
       ]
     },

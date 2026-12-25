@@ -12404,6 +12404,133 @@
             "\\(\\theta=\\dfrac{2\\pi}3\\) or \\(\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "fortst2021-e1-q1b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "fortst2021-e1-q1bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\sqrt3\\cos x-\\sin x\\) in the form \\(R\\cos(x+\\alpha)\\), where \\(R>0\\) and \\(0<\\alpha<\\dfrac\\pi2\\).",
+              "hint": "Expand R cos(x + α) and match coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand the target form with the compound angle formula.",
+                  "work": "\\(R\\cos(x+\\alpha)=R\\cos\\alpha\\cos x-R\\sin\\alpha\\sin x\\)"
+                },
+                {
+                  "explain": "Match the coefficient of cos x and of sin x.",
+                  "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Square and add to find R.",
+                  "work": "\\(R^2=3+1=4\\Rightarrow R=2\\)"
+                },
+                {
+                  "explain": "Divide the two equations to find α.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{\\sqrt3}\\Rightarrow\\alpha=\\dfrac\\pi6\\)"
+                },
+                {
+                  "explain": "Write the answer.",
+                  "work": "\\(2\\cos\\left(x+\\dfrac\\pi6\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "π/3 swaps the two ratios. √2 and 4 are wrong values of R."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Express",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "1bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos\\left(x+\\dfrac\\pi6\\right)\\)",
+                "\\(2\\cos\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(\\sqrt2\\cos\\left(x+\\dfrac\\pi6\\right)\\)",
+                "\\(4\\cos\\left(x+\\dfrac\\pi6\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2021-e1-q1bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve \\(\\sqrt3\\cos x-\\sin x=\\sqrt2\\) for \\(0\\le x\\le2\\pi\\).",
+              "hint": "Use part (i) and watch the range of the new angle.",
+              "steps": [
+                {
+                  "explain": "Replace the left side using part (i).",
+                  "work": "\\(2\\cos\\left(x+\\dfrac\\pi6\\right)=\\sqrt2\\)"
+                },
+                {
+                  "explain": "Divide by 2.",
+                  "work": "\\(\\cos\\left(x+\\dfrac\\pi6\\right)=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Change the range for the new angle.",
+                  "work": "\\(\\dfrac\\pi6\\le x+\\dfrac\\pi6\\le\\dfrac{13\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Find the angles in this range with cosine equal to 1/√2.",
+                  "work": "\\(x+\\dfrac\\pi6=\\dfrac\\pi4,\\ \\dfrac{7\\pi}4\\)"
+                },
+                {
+                  "explain": "Subtract π/6 from each.",
+                  "work": "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{19\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C add or misuse the angle, and D forgets to subtract π/6."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+                "school": "Fort Street High School",
+                "grade": "12",
+                "number": "1bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{19\\pi}{12}\\)",
+                "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{7\\pi}{12}\\)",
+                "\\(x=\\dfrac{5\\pi}{12},\\ \\dfrac{23\\pi}{12}\\)",
+                "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "number": "1b",
+            "origin": "teacher"
+          }
         }
       ]
     }
