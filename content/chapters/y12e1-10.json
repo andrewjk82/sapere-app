@@ -5452,6 +5452,190 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A projectile is thrown at 20 m/s at an angle of inclination \\(\\alpha\\) from a lake's edge towards a canoe that is 30 metres away and moving away from shore at 3 m/s as shown in the diagram below. The position vector \\(\\underset{\\sim}{r}(t)\\) of the projectile \\(t\\) seconds after it is thrown is given by \\(\\underset{\\sim}{r}(t)=\\begin{bmatrix}20t\\cos\\alpha\\\\-5t^2+20t\\sin\\alpha\\end{bmatrix}\\). Do NOT prove this.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"205.0\" x2=\"90.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M 90 205 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0 q 6 6 12 0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><polyline points=\"90.0,205.0 94.5,196.1 99.0,187.4 103.5,179.0 108.0,170.8 112.5,162.8 117.0,155.1 121.5,147.5 126.0,140.2 130.5,133.1 135.0,126.2 139.5,119.6 144.0,113.2 148.5,107.0 153.0,101.1 157.5,95.3 162.0,89.8 166.5,84.5 171.0,79.5 175.5,74.6 180.0,70.0 184.5,65.6 189.0,61.4 193.5,57.5 198.0,53.8 202.5,50.3 207.0,47.0 211.5,44.0 216.0,41.2 220.5,38.6 225.0,36.2 229.5,34.1 234.0,32.2 238.5,30.5 243.0,29.1 247.5,27.8 252.0,26.8 256.5,26.0 261.0,25.4 265.5,25.1 270.0,25.0 274.5,25.1 279.0,25.5 283.5,26.0 288.0,26.8 292.5,27.8 297.0,29.1 301.5,30.5 306.0,32.2 310.5,34.1 315.0,36.2 319.5,38.6 324.0,41.2 328.5,44.0 333.0,47.1 337.5,50.3 342.0,53.8 346.5,57.5 351.0,61.4 355.5,65.6 360.0,70.0 364.5,74.6 369.0,79.5 373.5,84.5 378.0,89.8 382.5,95.3 387.0,101.0 391.5,107.0 396.0,113.2 400.5,119.6 405.0,126.2 409.5,133.1 414.0,140.2 418.5,147.5 423.0,155.1 427.5,162.8 432.0,170.8 436.5,179.0 441.0,187.4 445.5,196.1 450.0,205.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"427.5\" y1=\"162.8\" x2=\"446.2\" y2=\"197.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"450.0,205.0 441.8,198.1 448.8,194.3\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"205.0\" x2=\"128.3\" y2=\"141.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"132.0,135.0 130.5,144.6 124.3,140.9\" fill=\"#1e293b\"/><polyline points=\"118.0,205.0 118.0,203.6 117.9,202.1 117.7,200.7 117.4,199.3 117.1,197.9 116.7,196.5 116.2,195.1 115.7,193.8 115.0,192.5 114.4,191.2 113.6,190.0 112.8,188.8 112.0,187.6 111.0,186.5 110.1,185.5 109.0,184.5 107.9,183.5 106.8,182.6 105.6,181.8 104.4,181.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"106.0\" y=\"197.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"88.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">20 m/s</text><path d=\"M320.0 196.0 L360.0 196.0 L353.0 207.0 L327.0 207.0Z\" fill=\"#1e293b\" fill-opacity=\"1\"/><path d=\"M430.0 196.0 L470.0 196.0 L463.0 207.0 L437.0 207.0Z\" fill=\"#1e293b\" fill-opacity=\"1\"/><line x1=\"200.0\" y1=\"226.0\" x2=\"99.2\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"92.0,226.0 101.0,222.4 101.0,229.6\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"226.0\" x2=\"332.8\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"340.0,226.0 331.0,229.6 331.0,222.4\" fill=\"#1e293b\"/><text x=\"215.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30 m</text><line x1=\"345.0\" y1=\"226.0\" x2=\"440.0\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"430.0\" y1=\"226.0\" x2=\"442.8\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"450.0,226.0 441.0,229.6 441.0,222.4\" fill=\"#1e293b\"/><text x=\"395.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3 m/s</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cranbrook2022-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the projectile lands in the canoe if \\(20\\sin2\\alpha-6\\sin\\alpha-15=0\\).",
+              "hint": "Find the time of flight first.",
+              "steps": [
+                {
+                  "explain": "The projectile lands when the height is zero.",
+                  "work": "\\(-5t^2+20t\\sin\\alpha=0\\)"
+                },
+                {
+                  "explain": "Take the positive solution.",
+                  "work": "\\(t=4\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Find the horizontal distance at that time.",
+                  "work": "\\(x=80\\sin\\alpha\\cos\\alpha\\)"
+                },
+                {
+                  "explain": "The canoe starts 30 m away and moves at 3 m/s.",
+                  "work": "\\(x=30+3(4\\sin\\alpha)\\)"
+                },
+                {
+                  "explain": "The two positions must be equal.",
+                  "work": "\\(80\\sin\\alpha\\cos\\alpha=30+12\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Use the double angle formula and divide by 2.",
+                  "work": "\\(20\\sin2\\alpha-6\\sin\\alpha-15=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Equate positions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "Time of flight \\(4\\sin\\alpha\\); set \\(80\\sin\\alpha\\cos\\alpha=30+12\\sin\\alpha\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2022-e1-q14aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find integers \\(a\\), \\(b\\), and \\(c\\), such that \\(15x^4+92x^3+30x^2-68x+15=(3x^2+16x-5)(ax^2+bx+c)\\).",
+              "hint": "Compare the first and last coefficients, then one middle one.",
+              "steps": [
+                {
+                  "explain": "Compare the coefficients of x⁴.",
+                  "work": "\\(3a=15\\Rightarrow a=5\\)"
+                },
+                {
+                  "explain": "Compare the constant terms.",
+                  "work": "\\(-5c=15\\Rightarrow c=-3\\)"
+                },
+                {
+                  "explain": "Compare the coefficients of x³.",
+                  "work": "\\(3b+16a=92\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(b=4\\)"
+                },
+                {
+                  "explain": "Check with the x² term.",
+                  "work": "\\(3c+16b-5a=30\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others fail one comparison."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "integers",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=5,\\ b=4,\\ c=-3\\)",
+                "\\(a=5,\\ b=-4,\\ c=-3\\)",
+                "\\(a=5,\\ b=4,\\ c=3\\)",
+                "\\(a=3,\\ b=4,\\ c=-5\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cranbrook2022-e1-q14aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Using factorisation in (ii) and the substitution \\(x=\\tan\\left(\\dfrac{\\alpha}{2}\\right)\\), find solutions for \\(\\alpha\\) so that the projectile lands in the canoe. Give your answers correct to the nearest degree.",
+              "hint": "Change the equation into a quartic in t = tan of half the angle.",
+              "steps": [
+                {
+                  "explain": "Use the half angle formulae.",
+                  "work": "\\(\\sin\\alpha=\\dfrac{2x}{1+x^2},\\quad\\cos\\alpha=\\dfrac{1-x^2}{1+x^2}\\)"
+                },
+                {
+                  "explain": "Substituting into the equation and clearing denominators gives the quartic.",
+                  "work": "\\(15x^4+92x^3+30x^2-68x+15=0\\)"
+                },
+                {
+                  "explain": "Use part (ii).",
+                  "work": "\\((3x^2+16x-5)(5x^2+4x-3)=0\\)"
+                },
+                {
+                  "explain": "The angle is acute, so only positive roots count. Solve the first factor.",
+                  "work": "\\(x=\\dfrac{-16+\\sqrt{316}}{6}\\approx0.2960\\)"
+                },
+                {
+                  "explain": "Solve the second factor.",
+                  "work": "\\(x=\\dfrac{-4+\\sqrt{76}}{10}\\approx0.4718\\)"
+                },
+                {
+                  "explain": "Double the inverse tangent of each.",
+                  "work": "\\(\\alpha\\approx33^\\circ,\\ 51^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B gives half angles, C misses a root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Half angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\alpha\\approx33^\\circ\\) or \\(51^\\circ\\)",
+                "\\(\\alpha\\approx16^\\circ\\) or \\(25^\\circ\\)",
+                "\\(\\alpha\\approx33^\\circ\\) only",
+                "\\(\\alpha\\approx39^\\circ\\) or \\(57^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },

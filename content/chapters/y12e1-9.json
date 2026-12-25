@@ -2715,6 +2715,65 @@
             "number": "9a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the vectors \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\) and \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\). If \\(\\underset{\\sim}{c}=\\dfrac{2\\underset{\\sim}{b}+\\underset{\\sim}{a}}{3}\\), which of the following is true?",
+          "hint": "Find the vectors AC and BC.",
+          "steps": [
+            {
+              "explain": "Find the vector from A to C.",
+              "work": "\\(\\overrightarrow{AC}=\\underset{\\sim}{c}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Substitute for c.",
+              "work": "\\(\\overrightarrow{AC}=\\dfrac{2(\\underset{\\sim}{b}-\\underset{\\sim}{a})}{3}\\)"
+            },
+            {
+              "explain": "Find the vector from B to C.",
+              "work": "\\(\\overrightarrow{BC}=\\underset{\\sim}{c}-\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\overrightarrow{BC}=\\dfrac{\\underset{\\sim}{a}-\\underset{\\sim}{b}}{3}\\)"
+            },
+            {
+              "explain": "Compare the lengths.",
+              "work": "\\(AC=\\dfrac23|AB|,\\quad BC=\\dfrac13|AB|\\)"
+            },
+            {
+              "explain": "So AC is twice BC.",
+              "work": "\\(AC=2BC\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other ratios do not match these lengths."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "which of the following is true",
+              "note": "Ratio of division."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(AC=2BC\\)",
+            "\\(2AC=BC\\)",
+            "\\(2AC=3BC\\)",
+            "\\(3AC=2BC\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9783,6 +9842,121 @@
             "\\(73^\\circ\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cranbrook2022-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(\\underset{\\sim}{a}\\) is a unit vector and \\((\\underset{\\sim}{x}-\\underset{\\sim}{a})\\cdot(\\underset{\\sim}{x}+\\underset{\\sim}{a})=24\\), evaluate \\(|\\underset{\\sim}{x}|\\).",
+          "hint": "Expand the dot product like brackets.",
+          "steps": [
+            {
+              "explain": "Expand. The dot product is commutative, so the middle terms cancel.",
+              "work": "\\(\\underset{\\sim}{x}\\cdot\\underset{\\sim}{x}-\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}=24\\)"
+            },
+            {
+              "explain": "A vector dotted with itself is its length squared.",
+              "work": "\\(|\\underset{\\sim}{x}|^2-|\\underset{\\sim}{a}|^2=24\\)"
+            },
+            {
+              "explain": "A unit vector has length 1.",
+              "work": "\\(|\\underset{\\sim}{x}|^2-1=24\\)"
+            },
+            {
+              "explain": "Add 1.",
+              "work": "\\(|\\underset{\\sim}{x}|^2=25\\)"
+            },
+            {
+              "explain": "A length is positive.",
+              "work": "\\(|\\underset{\\sim}{x}|=5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others subtract 1 instead of adding, or forget the square root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "Length 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "5",
+            "\\(\\sqrt{23}\\)",
+            "25",
+            "\\(2\\sqrt6\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2022-e1-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "For the quadrilateral \\(PQRS\\), \\(\\overrightarrow{PS}=\\overrightarrow{QR}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{PQ}=\\overrightarrow{SR}=\\underset{\\sim}{b}\\), as shown in the diagram below. If \\(\\left|\\overrightarrow{PR}\\right|=\\left|\\overrightarrow{SQ}\\right|\\), use vector methods to prove that \\(PQRS\\) is a rectangle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 165\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"135.0\" x2=\"105.1\" y2=\"37.3\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"110.0,30.0 107.6,41.6 100.2,36.7\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"135.0\" x2=\"301.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"310.0,135.0 299.0,139.4 299.0,130.6\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"371.2\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,30.0 369.0,34.4 369.0,25.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"135.0\" x2=\"375.1\" y2=\"37.3\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,30.0 377.6,41.6 370.2,36.7\" fill=\"#1e293b\"/><text x=\"38.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"108.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"384.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"312.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"60.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"175.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text></svg>"
+          },
+          "hint": "Write both diagonals in terms of a and b.",
+          "steps": [
+            {
+              "explain": "Opposite sides are equal vectors, so PQRS is a parallelogram.",
+              "work": "\\(\\overrightarrow{PS}=\\overrightarrow{QR}\\)"
+            },
+            {
+              "explain": "Write the diagonal PR.",
+              "work": "\\(\\overrightarrow{PR}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 165\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"135.0\" x2=\"105.1\" y2=\"37.3\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"110.0,30.0 107.6,41.6 100.2,36.7\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"135.0\" x2=\"301.2\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"310.0,135.0 299.0,139.4 299.0,130.6\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"371.2\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,30.0 369.0,34.4 369.0,25.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"135.0\" x2=\"375.1\" y2=\"37.3\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"380.0,30.0 377.6,41.6 370.2,36.7\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"135.0\" x2=\"380.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"135.0\" x2=\"110.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"108.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"384.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"312.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"60.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"175.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the diagonal SQ.",
+              "work": "\\(\\overrightarrow{SQ}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Equal lengths means equal squared lengths.",
+              "work": "\\((\\underset{\\sim}{a}+\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})=(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\cdot(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+            },
+            {
+              "explain": "Expand both sides.",
+              "work": "\\(|\\underset{\\sim}{a}|^2+2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2=|\\underset{\\sim}{a}|^2-2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "Cancel the squares.",
+              "work": "\\(4\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
+            },
+            {
+              "explain": "The sides are perpendicular, so the parallelogram is a rectangle.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vector methods",
+              "note": "Use the diagonals."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=|\\underset{\\sim}{b}-\\underset{\\sim}{a}|^2\\) gives \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\), so a parallelogram with a right angle.",
+          "manual": true
         }
       ]
     },
@@ -11914,6 +12088,53 @@
             "\\(-\\dfrac{10}{13}\\underset{\\sim}{i}+\\dfrac{40}{13}\\underset{\\sim}{j}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "cranbrook2022-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the length of the projection of \\(\\underset{\\sim}{b}\\) onto \\(\\underset{\\sim}{a}\\)?",
+          "hint": "Write the projection vector, then take its length.",
+          "steps": [
+            {
+              "explain": "The projection of b onto a lies along a.",
+              "work": "\\(\\mathrm{proj}_{\\underset{\\sim}{a}}\\underset{\\sim}{b}=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}|^2}\\,\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Take the length. The number in front comes out in absolute value.",
+              "work": "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|^2}\\,|\\underset{\\sim}{a}|\\)"
+            },
+            {
+              "explain": "Cancel one factor of the length of a.",
+              "work": "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B are not lengths of this projection. D is the projection onto b."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "length of the projection",
+              "note": "Along a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}}\\)",
+            "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}}\\)",
+            "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}\\)",
+            "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{b}|}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

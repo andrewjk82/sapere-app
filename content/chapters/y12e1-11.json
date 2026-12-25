@@ -3261,6 +3261,57 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is an odd function?",
+          "hint": "Use the link between inverse sine and inverse cosine.",
+          "steps": [
+            {
+              "explain": "An odd function satisfies this rule.",
+              "work": "\\(f(-x)=-f(x)\\)"
+            },
+            {
+              "explain": "Inverse sine and inverse cosine add to a right angle.",
+              "work": "\\(\\sin^{-1}x+\\cos^{-1}x=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "So function b is just inverse sine.",
+              "work": "\\(b(x)=\\sin^{-1}x\\)"
+            },
+            {
+              "explain": "Inverse sine is odd.",
+              "work": "\\(\\sin^{-1}(-x)=-\\sin^{-1}x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Function a equals π at 0, and c and d are defined only for 0 to 2, so none of them is odd."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "odd function",
+              "note": "Rewrite with inverse sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a(x)=\\dfrac{\\pi}{2}+\\cos^{-1}x\\)",
+            "\\(b(x)=\\dfrac{\\pi}{2}-\\cos^{-1}x\\)",
+            "\\(c(x)=\\dfrac{\\pi}{2}+\\cos^{-1}(1-x)\\)",
+            "\\(d(x)=\\dfrac{\\pi}{2}-\\cos^{-1}(1-x)\\)"
+          ],
+          "answer": 1
         }
       ]
     }

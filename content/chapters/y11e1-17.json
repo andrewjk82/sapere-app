@@ -1614,6 +1614,65 @@
             "\\(-78\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cranbrook2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value of the constant \\(a\\) such that \\(8750x^4\\) is a term in the Binomial expansion of \\((a+2x)^7\\).",
+          "hint": "Write the general term with the power of x equal to 4.",
+          "steps": [
+            {
+              "explain": "Write the term containing x to the power 4.",
+              "work": "\\(^7C_4\\,a^{3}(2x)^4\\)"
+            },
+            {
+              "explain": "Evaluate the coefficient.",
+              "work": "\\(^7C_4=35\\)"
+            },
+            {
+              "explain": "Raise 2 to the power 4.",
+              "work": "\\(2^4=16\\)"
+            },
+            {
+              "explain": "Set the coefficient equal to 8750.",
+              "work": "\\(560a^3=8750\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(a^3=\\dfrac{125}{8}\\)"
+            },
+            {
+              "explain": "Take the cube root.",
+              "work": "\\(a=\\dfrac52\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the cube root, and the others are wrong roots."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "term",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac52\\)",
+            "\\(\\dfrac{125}{8}\\)",
+            "\\(\\dfrac25\\)",
+            "\\(5\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9057,6 +9116,65 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Emma is the driver of a car and is planning to take six of her friends to a local soccer match. She can take at most four passengers in her car. She will need to drive two trips. Determine the number of different ways in which her friends can be selected for the first trip.",
+          "hint": "Both trips must carry at most four friends.",
+          "steps": [
+            {
+              "explain": "All six friends must travel in two trips of at most four each.",
+              "work": "\\(\\text{first}+\\text{second}=6\\)"
+            },
+            {
+              "explain": "So the first trip takes at least 2 and at most 4 friends.",
+              "work": "\\(2\\le k\\le4\\)"
+            },
+            {
+              "explain": "Count the ways to choose 2.",
+              "work": "\\(^6C_2=15\\)"
+            },
+            {
+              "explain": "Count the ways to choose 3.",
+              "work": "\\(^6C_3=20\\)"
+            },
+            {
+              "explain": "Count the ways to choose 4.",
+              "work": "\\(^6C_4=15\\)"
+            },
+            {
+              "explain": "Add the three separate cases.",
+              "work": "\\(15+20+15=50\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others count only one size or include trips that leave too many behind."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first trip",
+              "note": "Consider each size."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "50",
+            "15",
+            "35",
+            "57"
+          ],
+          "answer": 0
         }
       ]
     },

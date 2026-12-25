@@ -1658,6 +1658,60 @@
           },
           "answer": "True for \\(n=1\\). Adding \\(\\dfrac{k+1}{2^{k+1}}\\) gives \\(2-\\dfrac{k+3}{2^{k+1}}\\).",
           "manual": true
+        },
+        {
+          "id": "cranbrook2022-e1-q12d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(1\\times2+2\\times2^2+3\\times2^3+\\ldots+n\\times2^n=2+(n-1)2^{n+1}\\) for all positive integers \\(n\\).",
+          "hint": "Add the next term and collect the powers of 2.",
+          "steps": [
+            {
+              "explain": "Check n = 1.",
+              "work": "\\(\\text{LHS}=2,\\quad\\text{RHS}=2+0=2\\)"
+            },
+            {
+              "explain": "Assume true for n = k.",
+              "work": "\\(1\\times2+\\ldots+k\\times2^k=2+(k-1)2^{k+1}\\)"
+            },
+            {
+              "explain": "State what must be proved.",
+              "work": "\\(\\ldots+(k+1)2^{k+1}=2+k\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(\\text{LHS}=2+(k-1)2^{k+1}+(k+1)2^{k+1}\\)"
+            },
+            {
+              "explain": "Collect the powers.",
+              "work": "\\(=2+2k\\times2^{k+1}\\)"
+            },
+            {
+              "explain": "Combine the factor of 2.",
+              "work": "\\(=2+k\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "This is the right side, so by induction the result holds for all positive integers.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Add the next term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\); adding \\((k+1)2^{k+1}\\) gives \\(2+k\\,2^{k+2}\\).",
+          "manual": true
         }
       ]
     },

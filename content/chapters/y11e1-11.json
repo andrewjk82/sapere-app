@@ -8697,6 +8697,275 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the polynomial \\(P(x)=x^3+kx^2+mx+n\\) with distinct zeros \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\). Let \\(Q(x)\\) be a monic polynomial with zeros \\(\\alpha^2\\), \\(\\beta^2\\) and \\(\\gamma^2\\).",
+          "parts": [
+            {
+              "id": "cranbrook2022-e1-q14bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(Q(x^2)=-P(x)P(-x)\\).",
+              "hint": "Write P in factored form.",
+              "steps": [
+                {
+                  "explain": "Factorise P using its zeros.",
+                  "work": "\\(P(x)=(x-\\alpha)(x-\\beta)(x-\\gamma)\\)"
+                },
+                {
+                  "explain": "Replace x with −x and take out the minus signs.",
+                  "work": "\\(P(-x)=-(x+\\alpha)(x+\\beta)(x+\\gamma)\\)"
+                },
+                {
+                  "explain": "Multiply, pairing each factor with its partner.",
+                  "work": "\\(-P(x)P(-x)=(x^2-\\alpha^2)(x^2-\\beta^2)(x^2-\\gamma^2)\\)"
+                },
+                {
+                  "explain": "The right side is Q with x² in place of x.",
+                  "work": "\\(Q(x^2)=-P(x)P(-x)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "Factorise \\(P(x)\\) and \\(P(-x)\\) and pair the factors.",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2022-e1-q14bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence show that \\(Q(x)=x^3-(k^2-2m)x^2+(m^2-2kn)x-n^2\\).",
+              "hint": "Group the even and odd powers.",
+              "steps": [
+                {
+                  "explain": "Group P into even and odd powers.",
+                  "work": "\\(P(x)=(kx^2+n)+(x^3+mx)\\)"
+                },
+                {
+                  "explain": "Changing x to −x changes only the odd part.",
+                  "work": "\\(P(-x)=(kx^2+n)-(x^3+mx)\\)"
+                },
+                {
+                  "explain": "So the product is a difference of squares.",
+                  "work": "\\(-P(x)P(-x)=(x^3+mx)^2-(kx^2+n)^2\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(x^6+(2m-k^2)x^4+(m^2-2kn)x^2-n^2\\)"
+                },
+                {
+                  "explain": "Replace x² by x.",
+                  "work": "\\(Q(x)=x^3-(k^2-2m)x^2+(m^2-2kn)x-n^2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Even and odd parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\(-P(x)P(-x)\\) and replace \\(x^2\\) by \\(x\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cranbrook2022-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the polynomial \\(P(x)=x^3-3x^2-x+1\\) with distinct zeros \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\).",
+          "parts": [
+            {
+              "id": "cranbrook2022-e1-q14ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "By using two applications of the result in part (b) (ii), or otherwise, show that the polynomial \\(R(x)=x^3-107x^2+27x-1\\) has zeros \\(\\alpha^4\\), \\(\\beta^4\\) and \\(\\gamma^4\\).",
+              "hint": "Apply the squaring result, then apply it again.",
+              "steps": [
+                {
+                  "explain": "The result in (b)(ii): a monic cubic with coefficients k, m, n gives a cubic with squared zeros.",
+                  "work": "\\(Q(x)=x^3-(k^2-2m)x^2+(m^2-2kn)x-n^2\\)"
+                },
+                {
+                  "explain": "Read the coefficients of P.",
+                  "work": "\\(k=-3,\\ m=-1,\\ n=1\\)"
+                },
+                {
+                  "explain": "Apply the result once.",
+                  "work": "\\(x^3-11x^2+7x-1\\)"
+                },
+                {
+                  "explain": "This has zeros α², β², γ². Read its coefficients.",
+                  "work": "\\(k=-11,\\ m=7,\\ n=-1\\)"
+                },
+                {
+                  "explain": "Apply the result again.",
+                  "work": "\\(x^3-107x^2+27x-1\\)"
+                },
+                {
+                  "explain": "Squaring twice gives fourth powers.",
+                  "work": "\\(\\alpha^4,\\ \\beta^4,\\ \\gamma^4\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two applications",
+                  "note": "Square twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "First application gives \\(x^3-11x^2+7x-1\\); second gives \\(R(x)\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2022-e1-q14cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By assuming that \\(\\alpha>0\\), and that the magnitude of \\(\\alpha\\) is significantly greater than the magnitudes of \\(\\beta\\) and \\(\\gamma\\), and by considering the sum of zeros of \\(R(x)\\) above, explain why \\(\\alpha^4\\approx107\\).",
+              "hint": "Use the sum of the zeros.",
+              "steps": [
+                {
+                  "explain": "The sum of the zeros of R comes from its x² coefficient.",
+                  "work": "\\(\\alpha^4+\\beta^4+\\gamma^4=107\\)"
+                },
+                {
+                  "explain": "Fourth powers exaggerate differences in size.",
+                  "work": "\\(|\\beta|,|\\gamma|\\ll|\\alpha|\\)"
+                },
+                {
+                  "explain": "So the other two fourth powers are very small beside the first.",
+                  "work": "\\(\\beta^4+\\gamma^4\\ll\\alpha^4\\)"
+                },
+                {
+                  "explain": "Hence the first term is close to the whole sum.",
+                  "work": "\\(\\alpha^4\\approx107\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "explain why",
+                  "note": "Dominant term."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\alpha^4+\\beta^4+\\gamma^4=107\\) and \\(\\beta^4,\\gamma^4\\) are negligible beside \\(\\alpha^4\\).",
+              "manual": true
+            },
+            {
+              "id": "cranbrook2022-e1-q14ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find an approximation for \\(\\alpha\\) to 2 decimal places and verify it is a good approximation for a zero of \\(P(x)\\).",
+              "hint": "Take the fourth root and substitute.",
+              "steps": [
+                {
+                  "explain": "α is positive, so take the positive fourth root.",
+                  "work": "\\(\\alpha\\approx107^{\\frac14}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\alpha\\approx3.22\\)"
+                },
+                {
+                  "explain": "Substitute into P.",
+                  "work": "\\(P(3.22)=3.22^3-3(3.22)^2-3.22+1\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P(3.22)\\approx0.06\\)"
+                },
+                {
+                  "explain": "This is very close to zero, so it is a good approximation.",
+                  "work": "\\(P(3.22)\\approx0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B takes a square root only, and the others are not close to a zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "verify",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\alpha\\approx3.22\\), with \\(P(3.22)\\approx0.06\\)",
+                "\\(\\alpha\\approx10.34\\), with \\(P(10.34)\\approx0\\)",
+                "\\(\\alpha\\approx3.00\\), with \\(P(3)=-2\\)",
+                "\\(\\alpha\\approx4.75\\), with \\(P(4.75)\\approx0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     }

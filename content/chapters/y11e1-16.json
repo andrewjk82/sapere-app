@@ -2376,6 +2376,71 @@
           },
           "answer": "Over a common denominator the expression is \\(\\dfrac{-\\sin2x}{\\sin x\\cos x}=-2\\).",
           "manual": true
+        },
+        {
+          "id": "cranbrook2022-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In triangle \\(ABC\\), what is the exact value of \\(\\sin(A+B)\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"110.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"110.0\" x2=\"120.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"40.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"130.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"130.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"373.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"120.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"108.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"80.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"240.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text></svg>"
+          },
+          "hint": "Find the two sloping sides, then use the compound angle formula.",
+          "steps": [
+            {
+              "explain": "The height 1 splits the triangle into two right-angled triangles. Find the sloping sides.",
+              "work": "\\(AC=\\sqrt{1+1}=\\sqrt2,\\quad BC=\\sqrt{1+9}=\\sqrt{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"110.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"110.0\" x2=\"120.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"40.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"130.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"100.0\" x2=\"130.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"373.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"120.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"108.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"80.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"240.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"40.0\" y1=\"110.0\" x2=\"120.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√2</text><text x=\"250.0\" y=\"55.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√10</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratios for angle A.",
+              "work": "\\(\\sin A=\\dfrac{1}{\\sqrt2},\\quad\\cos A=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Write the ratios for angle B.",
+              "work": "\\(\\sin B=\\dfrac{1}{\\sqrt{10}},\\quad\\cos B=\\dfrac{3}{\\sqrt{10}}\\)"
+            },
+            {
+              "explain": "Use the compound angle formula.",
+              "work": "\\(\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{3}{\\sqrt{20}}+\\dfrac{1}{\\sqrt{20}}=\\dfrac{4}{\\sqrt{20}}\\)"
+            },
+            {
+              "explain": "Simplify using the square root of 20.",
+              "work": "\\(\\dfrac{4}{2\\sqrt5}=\\dfrac{2}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C are larger than 1, which sine cannot be. D is only half the value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Compound angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2}{\\sqrt5}\\)",
+            "\\(\\dfrac{\\sqrt5}{2}\\)",
+            "\\(\\dfrac{5}{\\sqrt5}\\)",
+            "\\(\\dfrac{\\sqrt5}{5}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4754,6 +4819,111 @@
             "\\(2\\left(1+\\cos^2x\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "cranbrook2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following expressions in NOT equivalent to \\(2\\sin\\alpha\\sin2\\alpha\\)?",
+          "hint": "Rewrite the expression in more than one way.",
+          "steps": [
+            {
+              "explain": "Use the double angle formula for sin 2α.",
+              "work": "\\(2\\sin\\alpha(2\\sin\\alpha\\cos\\alpha)=4\\sin^2\\alpha\\cos\\alpha\\)"
+            },
+            {
+              "explain": "That is option B.",
+              "work": "\\(\\text{B is equivalent}\\)"
+            },
+            {
+              "explain": "Replace sin² α by 1 − cos² α.",
+              "work": "\\(4(1-\\cos^2\\alpha)\\cos\\alpha=4(\\cos\\alpha-\\cos^3\\alpha)\\)"
+            },
+            {
+              "explain": "So A is equivalent too.",
+              "work": "\\(\\text{A is equivalent}\\)"
+            },
+            {
+              "explain": "Use the product to sum formula.",
+              "work": "\\(2\\sin\\alpha\\sin2\\alpha=\\cos\\alpha-\\cos3\\alpha\\)"
+            },
+            {
+              "explain": "So C is equivalent, and D is twice as large.",
+              "work": "\\(2(\\cos\\alpha-\\cos3\\alpha)=2\\times\\text{original}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C are all equal to the original."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT",
+              "note": "Find the odd one."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4(\\cos\\alpha-\\cos^3\\alpha)\\)",
+            "\\(4\\cos\\alpha\\sin^2\\alpha\\)",
+            "\\(\\cos\\alpha-\\cos3\\alpha\\)",
+            "\\(2(\\cos\\alpha-\\cos3\\alpha)\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "cranbrook2022-e1-q11b",
+          "type": "review",
+          "difficulty": "easy",
+          "stem": "If \\(\\theta=\\sin^{-1}\\dfrac13\\), show that \\(\\cos2\\theta=\\dfrac79\\).",
+          "hint": "Use the form of the double angle formula with sine only.",
+          "steps": [
+            {
+              "explain": "The definition of inverse sine gives the sine of θ.",
+              "work": "\\(\\sin\\theta=\\dfrac13\\)"
+            },
+            {
+              "explain": "Choose the double angle formula that uses only sine.",
+              "work": "\\(\\cos2\\theta=1-2\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(1-2\\left(\\dfrac13\\right)^2\\)"
+            },
+            {
+              "explain": "Square the fraction.",
+              "work": "\\(1-\\dfrac29\\)"
+            },
+            {
+              "explain": "Simplify, which gives the required result.",
+              "work": "\\(\\cos2\\theta=\\dfrac79\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Use sin θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\cos2\\theta=1-2\\sin^2\\theta=1-\\dfrac29=\\dfrac79\\).",
+          "manual": true
         }
       ]
     },
@@ -11928,6 +12098,141 @@
             "school": "Cherrybrook Technology High School",
             "grade": "12",
             "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "cranbrook2022-e1-q11e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(2\\sqrt3\\sin x+2\\cos x\\).",
+          "parts": [
+            {
+              "id": "cranbrook2022-e1-q11ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write the expression \\(2\\sqrt3\\sin x+2\\cos x\\) in the form \\(R\\sin(x+\\alpha)\\) where \\(R>0\\) and \\(0\\le\\alpha\\le\\dfrac{\\pi}{2}\\).",
+              "hint": "Expand and compare coefficients.",
+              "steps": [
+                {
+                  "explain": "Expand the target form.",
+                  "work": "\\(R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match coefficients.",
+                  "work": "\\(R\\cos\\alpha=2\\sqrt3,\\quad R\\sin\\alpha=2\\)"
+                },
+                {
+                  "explain": "Square and add.",
+                  "work": "\\(R^2=12+4=16\\)"
+                },
+                {
+                  "explain": "R is positive.",
+                  "work": "\\(R=4\\)"
+                },
+                {
+                  "explain": "Divide the equations.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "So the angle is π over 6.",
+                  "work": "\\(\\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others swap the angle or miss the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "form",
+                  "note": "Auxiliary angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(4\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+                "\\(2\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+                "\\(16\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cranbrook2022-e1-q11eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the value of \\(k\\), where \\(0\\le k\\le2\\pi\\), for which \\(\\displaystyle\\int_0^k(2\\sqrt3\\cos x-2\\sin x)\\,dx=2\\).",
+              "hint": "The integrand is the derivative of the expression in part (i).",
+              "steps": [
+                {
+                  "explain": "The derivative of the expression in part (i) is the integrand.",
+                  "work": "\\(\\dfrac{d}{dx}(2\\sqrt3\\sin x+2\\cos x)=2\\sqrt3\\cos x-2\\sin x\\)"
+                },
+                {
+                  "explain": "So the integral is the change in that expression.",
+                  "work": "\\(\\left[4\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\right]_0^k\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(4\\sin\\left(k+\\dfrac{\\pi}{6}\\right)-2\\)"
+                },
+                {
+                  "explain": "Set equal to 2.",
+                  "work": "\\(\\sin\\left(k+\\dfrac{\\pi}{6}\\right)=1\\)"
+                },
+                {
+                  "explain": "Solve within the range.",
+                  "work": "\\(k+\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(k=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not give a value of 1 for the sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Cranbrook School",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{3}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(\\dfrac{\\pi}{6}\\)",
+                "\\(\\dfrac{2\\pi}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11e",
             "origin": "teacher"
           }
         }

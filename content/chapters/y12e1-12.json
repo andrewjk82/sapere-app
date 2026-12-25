@@ -4070,6 +4070,112 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cranbrook2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following expressions in equivalent to \\(\\displaystyle\\int\\dfrac{-2}{\\sqrt{1-4x^2}}\\,dx\\)?",
+          "hint": "Differentiate inverse cosine with an inside function.",
+          "steps": [
+            {
+              "explain": "Recall the derivative of inverse cosine.",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Take the inside function to be 2x.",
+              "work": "\\(u=2x,\\quad u'=2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}2x=\\dfrac{-2}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "This is exactly the function being integrated.",
+              "work": "\\(\\int\\dfrac{-2}{\\sqrt{1-4x^2}}\\,dx=\\cos^{-1}2x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The sine answers have a positive derivative. C has an extra factor of one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Reverse differentiation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\sin^{-1}(2x)+c\\)",
+            "\\(\\sin^{-1}(2x)+c\\)",
+            "\\(\\dfrac12\\cos^{-1}(2x)+c\\)",
+            "\\(\\cos^{-1}(2x)+c\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "cranbrook2022-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Marie has attempted to differentiate the inverse cosine function, but has made a mistake in her working below. \\(y=\\cos^{-1}x\\). Line A: \\(x=\\cos y\\). Line B: \\(\\dfrac{dx}{dy}=\\sin y\\). Line C: \\(\\dfrac{dy}{dx}=\\dfrac{1}{\\sin y}\\). Line D: \\(\\dfrac{dy}{dx}=\\dfrac{1}{\\sqrt{1-\\cos^2y}}\\), so \\(=\\dfrac{1}{\\sqrt{1-x^2}}\\). In which line has she made her mistake?",
+          "hint": "Check the derivative of cosine.",
+          "steps": [
+            {
+              "explain": "Line A rewrites the inverse correctly.",
+              "work": "\\(y=\\cos^{-1}x\\iff x=\\cos y\\)"
+            },
+            {
+              "explain": "Differentiating cosine gives minus sine.",
+              "work": "\\(\\dfrac{dx}{dy}=-\\sin y\\)"
+            },
+            {
+              "explain": "Line B is missing the minus sign.",
+              "work": "\\(\\text{Line B}\\)"
+            },
+            {
+              "explain": "Line C correctly takes the reciprocal of line B, so it only carries the error forward.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{\\left(\\dfrac{dx}{dy}\\right)}\\)"
+            },
+            {
+              "explain": "The correct final result has a minus sign.",
+              "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other lines follow correctly from the line before."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mistake",
+              "note": "Find the first wrong line."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "Line A",
+            "Line B",
+            "Line C",
+            "Line D"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7832,6 +7938,69 @@
             "\\(\\dfrac16\\)",
             "\\(-\\dfrac13\\)",
             "\\(\\dfrac13\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cranbrook2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u=\\sqrt x\\) evaluate \\(\\displaystyle\\int_0^{\\pi^2}\\dfrac{\\sin(\\sqrt x)}{\\sqrt x}\\,dx\\).",
+          "hint": "Differentiate u to replace dx over root x.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(\\dfrac{du}{dx}=\\dfrac{1}{2\\sqrt x}\\)"
+            },
+            {
+              "explain": "Rearrange to match the integral.",
+              "work": "\\(\\dfrac{dx}{\\sqrt x}=2\\,du\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=0\\Rightarrow u=0\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\pi^2\\Rightarrow u=\\pi\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(2\\int_0^{\\pi}\\sin u\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[-\\cos u\\right]_0^{\\pi}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(2(1+1)=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others lose the factor 2 or a sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cranbrook School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Cranbrook School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "4",
+            "2",
+            "\\(-4\\)",
+            "0"
           ],
           "answer": 0
         }
