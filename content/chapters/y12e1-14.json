@@ -4981,6 +4981,10 @@
           "hint": "Find where the slope is zero.",
           "steps": [
             {
+              "explain": "Find where the segments are flat and compare with each field.",
+              "work": "\\(\\dfrac{dy}{dx}=x-ky=0\\)"
+            },
+            {
               "explain": "Horizontal segments occur where the derivative is zero.",
               "work": "\\(x-ky=0\\)"
             },
@@ -5002,6 +5006,10 @@
             {
               "explain": "Check a point on the positive x-axis: the slope x − ky = x is positive there, as in C.",
               "work": "\\(\\left.\\dfrac{dy}{dx}\\right|_{(x,0)}=x>0\\)"
+            },
+            {
+              "explain": "Field C matches both tests.",
+              "work": "\\(\\text{C}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

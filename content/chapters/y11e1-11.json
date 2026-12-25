@@ -7344,12 +7344,20 @@
               "hint": "Evaluate P(3).",
               "steps": [
                 {
+                  "explain": "The factor theorem: \\((x-a)\\) is a factor of \\(P(x)\\) when \\(P(a)=0\\).",
+                  "work": "\\(P(x)=x^3-4x^2+x+6\\)"
+                },
+                {
                   "explain": "By the factor theorem, x − 3 is a factor exactly when P(3) = 0.",
                   "work": "\\(x-3=0\\Rightarrow x=3\\)"
                 },
                 {
                   "explain": "Substitute 3 into the polynomial.",
                   "work": "\\(P(3)=3^3-4(3)^2+3+6\\)"
+                },
+                {
+                  "explain": "Note \\(3^3=27\\) and \\(4\\times3^2=36\\).",
+                  "work": "\\(4(3)^2=36\\)"
                 },
                 {
                   "explain": "Work out each term.",
@@ -7386,8 +7394,16 @@
               "hint": "Divide by x − 3 and factorise the quadratic.",
               "steps": [
                 {
+                  "explain": "'Hence' means use the factor found in part (i). The other factor is a quadratic.",
+                  "work": "\\(P(x)=(x-3)(x^2+bx+c)\\)"
+                },
+                {
                   "explain": "Divide P(x) by x − 3 using long division.",
                   "work": "\\(P(x)=(x-3)(x^2-x-2)\\)"
+                },
+                {
+                  "explain": "Compare coefficients: the constant gives \\(c\\) and the \\(x^2\\) term gives \\(b\\).",
+                  "work": "\\(-3c=6\\Rightarrow c=-2\\)\n\\(b-3=-4\\Rightarrow b=-1\\)"
                 },
                 {
                   "explain": "Check the constant term.",
@@ -7396,6 +7412,10 @@
                 {
                   "explain": "Factorise the quadratic: two numbers with product −2 and sum −1.",
                   "work": "\\(x^2-x-2=(x-2)(x+1)\\)"
+                },
+                {
+                  "explain": "Check the two numbers.",
+                  "work": "\\((-2)(1)=-2,\\quad-2+1=-1\\)"
                 },
                 {
                   "explain": "Write the full factored form.",
@@ -12848,8 +12868,16 @@
           "hint": "Check the product and the sum of products in pairs.",
           "steps": [
             {
+              "explain": "Write the roots as \\(\\alpha,\\beta,\\gamma\\) and use the relations between roots and coefficients.",
+              "work": "\\(x^3+px^2-26x+24=0\\)"
+            },
+            {
               "explain": "For a monic cubic the product of the roots is minus the constant term.",
               "work": "\\(\\alpha\\beta\\gamma=-24\\)"
+            },
+            {
+              "explain": "We do not know \\(p\\), so use only the two relations without it.",
+              "work": "\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=\\dfrac{c}{a}\\)"
             },
             {
               "explain": "The sum of the products in pairs equals the coefficient of x.",
@@ -12866,6 +12894,10 @@
             {
               "explain": "Test D with the pairs.",
               "work": "\\(3+24+8=35\\ne-26\\)"
+            },
+            {
+              "explain": "Only option B satisfies both conditions.",
+              "work": "\\(1,\\ -6,\\ 4\\)"
             },
             {
               "explain": "Why are the other options wrong?",

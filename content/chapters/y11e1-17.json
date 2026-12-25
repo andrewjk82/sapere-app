@@ -2595,6 +2595,10 @@
           "hint": "Write the general term and pick the powers 1 and 2.",
           "steps": [
             {
+              "explain": "Use the binomial theorem to find only the two terms we need.",
+              "work": "\\((a+b)^n=\\sum{}^nC_ra^rb^{n-r}\\)"
+            },
+            {
               "explain": "The general term of the expansion is a choice of powers of 2x and k.",
               "work": "\\(T_r={}^{6}C_r(2x)^rk^{6-r}\\)"
             },
@@ -2603,12 +2607,24 @@
               "work": "\\({}^{6}C_1\\times2\\times k^5=12k^5\\)"
             },
             {
+              "explain": "Work out \\({}^6C_1\\).",
+              "work": "\\(6\\times2=12\\)"
+            },
+            {
               "explain": "The coefficient of x² comes from r = 2.",
               "work": "\\({}^{6}C_2\\times4\\times k^4=60k^4\\)"
             },
             {
+              "explain": "Work out \\({}^6C_2\\) and \\(2^2\\).",
+              "work": "\\(15\\times4=60\\)"
+            },
+            {
               "explain": "Set them equal.",
               "work": "\\(12k^5=60k^4\\)"
+            },
+            {
+              "explain": "'Coefficients are equal' gives an equation in \\(k\\).",
+              "work": "\\(12k^5-60k^4=0\\)"
             },
             {
               "explain": "Since k is not zero, divide by 12k⁴.",
@@ -12624,6 +12640,10 @@
           "hint": "Fix the first adult to remove rotations.",
           "steps": [
             {
+              "explain": "Deal with the restrictions one at a time: adults together first, then the alternating children.",
+              "work": "\\(6\\ \\text{seats}\\)"
+            },
+            {
               "explain": "Around a round table rotations are the same, so seat one adult first to fix the position.",
               "work": "\\(1\\ \\text{way}\\)"
             },
@@ -12636,12 +12656,20 @@
               "work": "\\(2\\ \\text{ways}\\)"
             },
             {
+              "explain": "Either a boy or a girl takes the first of the four seats.",
+              "work": "\\(BGBG\\ \\text{or}\\ GBGB\\)"
+            },
+            {
               "explain": "Arrange the two boys and the two girls in their places.",
               "work": "\\(2!\\times2!=4\\)"
             },
             {
               "explain": "Multiply the stages.",
               "work": "\\(2\\times2\\times4=16\\)"
+            },
+            {
+              "explain": "Every choice at one stage works with every choice at the others, so multiply.",
+              "work": "\\(1\\times2\\times2\\times4=16\\)"
             },
             {
               "explain": "Why are the other options wrong?",

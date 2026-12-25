@@ -12666,6 +12666,10 @@
           "hint": "The top is nearly the derivative of the inside of the root.",
           "steps": [
             {
+              "explain": "The top is almost the derivative of the expression under the root.",
+              "work": "\\(\\dfrac{d}{dx}(25-x^2)=-2x\\)"
+            },
+            {
               "explain": "Let u be the expression under the root.",
               "work": "\\(u=25-x^2\\)"
             },
@@ -12674,8 +12678,16 @@
               "work": "\\(du=-2x\\,dx\\)\n\\(2x\\,dx=-du\\)"
             },
             {
+              "explain": "Write the root as a power.",
+              "work": "\\(\\dfrac{1}{\\sqrt u}=u^{-\\frac12}\\)"
+            },
+            {
               "explain": "Rewrite the integral in u.",
               "work": "\\(-\\int u^{-\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Add 1 to the power and divide by the new power.",
+              "work": "\\(-\\dfrac{u^{\\frac12}}{\\frac12}=-2u^{\\frac12}\\)"
             },
             {
               "explain": "Integrate.",
@@ -18684,6 +18696,10 @@
           "hint": "Use the double angle formula to remove the square.",
           "steps": [
             {
+              "explain": "Use the double angle formula in reverse.",
+              "work": "\\(\\cos2A=2\\cos^2A-1\\)"
+            },
+            {
               "explain": "Cosine squared cannot be integrated directly, so use the double angle identity.",
               "work": "\\(\\cos^2A=\\dfrac{1}{2}(1+\\cos2A)\\)"
             },
@@ -18692,8 +18708,16 @@
               "work": "\\(\\dfrac{1}{2}+\\dfrac{1}{2}\\cos\\dfrac{4x}{5}\\)"
             },
             {
+              "explain": "Now integrate each term separately.",
+              "work": "\\(\\int\\left(\\dfrac12+\\dfrac12\\cos\\dfrac{4x}{5}\\right)dx\\)"
+            },
+            {
               "explain": "Integrate the constant term.",
               "work": "\\(\\int\\dfrac{1}{2}\\,dx=\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "The rule is:",
+              "work": "\\(\\int\\cos(kx)\\,dx=\\dfrac1k\\sin(kx)\\)"
             },
             {
               "explain": "Integrate the cosine: divide by the coefficient 4/5.",
@@ -18739,8 +18763,16 @@
           "hint": "Make the bottom match the angle of the sine.",
           "steps": [
             {
+              "explain": "Direct substitution gives zero over zero, so use a standard limit.",
+              "work": "\\(x=0:\\ \\dfrac00\\)"
+            },
+            {
               "explain": "Use the standard limit: sin u over u tends to 1.",
               "work": "\\(\\lim_{u\\to0}\\dfrac{\\sin u}{u}=1\\)"
+            },
+            {
+              "explain": "Multiply and divide by \\(\\dfrac{x}{3}\\).",
+              "work": "\\(u=\\dfrac{x}{3}\\)"
             },
             {
               "explain": "Here u = x/3, so write the expression with x/3 underneath.",
@@ -18749,6 +18781,10 @@
             {
               "explain": "The first factor tends to 1.",
               "work": "\\(\\dfrac{\\sin\\frac{x}{3}}{\\frac{x}{3}}\\to1\\)"
+            },
+            {
+              "explain": "The \\(x\\) cancels.",
+              "work": "\\(\\dfrac13\\times\\dfrac14=\\dfrac1{12}\\)"
             },
             {
               "explain": "Simplify the second factor.",

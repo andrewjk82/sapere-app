@@ -4840,6 +4840,10 @@
           "hint": "Use the chain rule through V.",
           "steps": [
             {
+              "explain": "'Rate of change of radius' means \\(\\dfrac{dr}{dt}\\).",
+              "work": "\\(\\text{find}\\ \\dfrac{dr}{dt}\\)"
+            },
+            {
               "explain": "Write the given information.",
               "work": "\\(\\dfrac{dV}{dt}=800\\)"
             },
@@ -4852,8 +4856,16 @@
               "work": "\\(\\dfrac{dV}{dr}=4\\pi r^2\\)"
             },
             {
+              "explain": "The chain rule is:",
+              "work": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\times\\dfrac{dr}{dt}\\)"
+            },
+            {
               "explain": "Use the chain rule.",
               "work": "\\(\\dfrac{dr}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dr}\\)"
+            },
+            {
+              "explain": "Divide top and bottom by 4.",
+              "work": "\\(800\\div4=200\\)"
             },
             {
               "explain": "Substitute and simplify.",
@@ -11199,8 +11211,16 @@
           "hint": "Make x the subject and integrate x² with respect to y.",
           "steps": [
             {
+              "explain": "For rotation about the y-axis, \\(x\\) is needed in terms of \\(y\\).",
+              "work": "\\(y=\\dfrac12\\log_ex\\)"
+            },
+            {
               "explain": "Make x the subject of the curve.",
               "work": "\\(2y=\\log_ex\\)\n\\(x=e^{2y}\\)"
+            },
+            {
+              "explain": "The limits are the given lines.",
+              "work": "\\(y=-1\\ \\text{to}\\ y=2\\)"
             },
             {
               "explain": "Rotation about the y-axis uses horizontal discs of radius x.",
@@ -11210,8 +11230,16 @@
               }
             },
             {
+              "explain": "Multiply the index by 2.",
+              "work": "\\((e^{2y})^2=e^{4y}\\)"
+            },
+            {
               "explain": "Square the radius.",
               "work": "\\(x^2=e^{4y}\\)"
+            },
+            {
+              "explain": "Put in the top limit then subtract the bottom limit.",
+              "work": "\\(\\dfrac{e^8}{4}-\\dfrac{e^{-4}}{4}\\)"
             },
             {
               "explain": "Integrate.",

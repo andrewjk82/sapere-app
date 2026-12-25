@@ -3747,6 +3747,10 @@
           "hint": "Walk from P to Q through A and O.",
           "steps": [
             {
+              "explain": "Write the vector as a path along sides of the parallelogram.",
+              "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OC}=\\underset{\\sim}{c}\\)"
+            },
+            {
               "explain": "Go from P to Q along sides we know: P to A, A to O, O to Q.",
               "work": "\\(\\overrightarrow{PQ}=\\overrightarrow{PA}+\\overrightarrow{AO}+\\overrightarrow{OQ}\\)",
               "figure": {
@@ -3764,6 +3768,10 @@
             {
               "explain": "OQ is two thirds of c.",
               "work": "\\(\\overrightarrow{OQ}=\\dfrac{2}{3}\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "Use a common denominator of 12.",
+              "work": "\\(\\dfrac{8}{12}-\\dfrac{3}{12}=\\dfrac{5}{12}\\)"
             },
             {
               "explain": "Add and collect the c terms.",
@@ -14504,8 +14512,16 @@
           "hint": "Compare the direction of the line with each vector using the dot product.",
           "steps": [
             {
+              "explain": "A perpendicular vector to a line is called a normal vector.",
+              "work": "\\(3x+2y+1=0\\)"
+            },
+            {
               "explain": "Rearrange the line to find its gradient.",
               "work": "\\(y=-\\dfrac{3}{2}x-\\dfrac{1}{2}\\)\n\\(m=-\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Make \\(y\\) the subject.",
+              "work": "\\(2y=-3x-1\\)"
             },
             {
               "explain": "A vector along the line goes 2 across and 3 down.",
@@ -14514,6 +14530,10 @@
             {
               "explain": "A perpendicular vector has zero dot product with this direction.",
               "work": "\\((3,2)\\cdot(2,-3)=6-6=0\\)"
+            },
+            {
+              "explain": "Two vectors are perpendicular when their dot product is zero.",
+              "work": "\\(a_1a_2+b_1b_2=0\\)"
             },
             {
               "explain": "So 3i + 2j is perpendicular. The coefficients of x and y always give a normal vector.",

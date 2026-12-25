@@ -3199,6 +3199,10 @@
           "hint": "Multiply by the square of the denominator.",
           "steps": [
             {
+              "explain": "Multiplying by \\(3x\\) is risky because its sign is unknown. Note where it is zero.",
+              "work": "\\(3x=0\\Rightarrow x=0\\)"
+            },
+            {
               "explain": "The fraction is undefined at x = 0.",
               "work": "\\(x\\ne0\\)"
             },
@@ -3207,8 +3211,16 @@
               "work": "\\(x(x^2-9)>0\\)"
             },
             {
+              "explain": "\\(\\dfrac{1}{3x}\\times3x^2=x\\).",
+              "work": "\\(\\dfrac{x^2-9}{3x}\\times3x^2=x(x^2-9)\\)"
+            },
+            {
               "explain": "Factorise.",
               "work": "\\(x(x-3)(x+3)>0\\)"
+            },
+            {
+              "explain": "Use the difference of two squares.",
+              "work": "\\(x^2-9=(x-3)(x+3)\\)"
             },
             {
               "explain": "The zeros are −3, 0 and 3. The leading term is positive, so the sign goes −, +, −, +.",
@@ -3217,6 +3229,10 @@
             {
               "explain": "Choose the positive intervals.",
               "work": "\\(-3<x<0\\ \\text{or}\\ x>3\\)"
+            },
+            {
+              "explain": "Test one value in an interval.",
+              "work": "\\(x=4:\\ \\dfrac{16-9}{12}>0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6758,6 +6774,10 @@
           "hint": "Square the heights: negative parts become positive.",
           "steps": [
             {
+              "explain": "Each new height is the square of the old height at the same \\(x\\).",
+              "work": "\\(y=\\left(\\dfrac{x-1}{x}\\right)^2\\)"
+            },
+            {
               "explain": "Squaring never gives a negative number, so the new graph is on or above the x-axis.",
               "work": "\\(y=[f(x)]^2\\ge0\\)"
             },
@@ -6766,8 +6786,16 @@
               "work": "\\(f(1)=0\\Rightarrow y=0\\)"
             },
             {
+              "explain": "The asymptote \\(x=0\\) stays, because squaring a very large number gives a larger one.",
+              "work": "\\(x=0\\)"
+            },
+            {
               "explain": "Near x = 0, f(x) becomes very large in size, so its square goes up on both sides.",
               "work": "\\(x\\to0:\\ y\\to\\infty\\)"
+            },
+            {
+              "explain": "The horizontal asymptote is squared.",
+              "work": "\\(1^2=1\\)"
             },
             {
               "explain": "As x becomes large, f(x) tends to 1, and so does its square.",

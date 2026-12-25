@@ -693,12 +693,20 @@
               "hint": "Put x = 1 in the expansion.",
               "steps": [
                 {
+                  "explain": "Every term on the left has a factor \\(n\\), and the rest are binomial coefficients of \\((1+x)^{n-1}\\).",
+                  "work": "\\((1+x)^{n-1}=\\sum_{r=0}^{n-1}\\binom{n-1}{r}x^r\\)"
+                },
+                {
                   "explain": "Write out the binomial expansion.",
                   "work": "\\((1+x)^{n-1}=1+\\binom{n-1}{1}x+\\dots+\\binom{n-1}{n-2}x^{n-2}+x^{n-1}\\)"
                 },
                 {
                   "explain": "Put x = 1 so that all powers of x equal 1.",
                   "work": "\\(2^{n-1}=1+\\binom{n-1}{1}+\\dots+\\binom{n-1}{n-2}+1\\)"
+                },
+                {
+                  "explain": "The first and last coefficients are both 1.",
+                  "work": "\\(\\binom{n-1}{0}=\\binom{n-1}{n-1}=1\\)"
                 },
                 {
                   "explain": "Take the first and last terms to the left side.",
@@ -735,6 +743,10 @@
               "hint": "Use part (i) and test values of n.",
               "steps": [
                 {
+                  "explain": "'Hence' means replace the long sum by the short expression.",
+                  "work": "\\(\\text{LHS}=n(2^{n-1}-2)\\)"
+                },
+                {
                   "explain": "By part (i) the left side is a simple expression.",
                   "work": "\\(n\\left(2^{n-1}-2\\right)>5000\\)"
                 },
@@ -747,12 +759,24 @@
                   "work": "\\(9\\times254=2286\\)"
                 },
                 {
+                  "explain": "\\(2^8=256\\), so the bracket is 254.",
+                  "work": "\\(2^8-2=254\\)"
+                },
+                {
                   "explain": "For n = 10.",
                   "work": "\\(10\\times510=5100>5000\\)"
                 },
                 {
+                  "explain": "\\(2^9=512\\), so the bracket is 510.",
+                  "work": "\\(2^9-2=510\\)"
+                },
+                {
                   "explain": "So the smallest value is 10.",
                   "work": "\\(n=10\\)"
+                },
+                {
+                  "explain": "\\(n=9\\) gives less than 5000 and \\(n=10\\) gives more.",
+                  "work": "\\(2286<5000<5100\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
