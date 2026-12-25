@@ -37448,28 +37448,116 @@
               "type": "short",
               "stem": "a) Write this relationship algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "y = kx",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Identify which quantity depends on the other one.",
+                  "work": "\\(y\\ \\text{depends on }x\\)"
+                },
+                {
+                  "explain": "Direct variation means a constant multiple of the variable.",
+                  "work": "\\(y\\propto x\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol with a constant times it.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Check that zero input gives zero output here.",
+                  "work": "\\(x=0\\Rightarrow y=0\\)"
+                },
+                {
+                  "explain": "State the required relationship between the quantities.",
+                  "work": "\\(y=kx\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q1b",
               "type": "short",
               "stem": "b) Find the value of \\( k \\) if \\( y = 12 \\) when \\( x = 3 \\).",
               "answer": "4",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation for these quantities.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Substitute the given pair of values into it.",
+                  "work": "\\(12=k\\times3\\)"
+                },
+                {
+                  "explain": "Divide both sides by the coefficient of the constant.",
+                  "work": "\\(k=\\dfrac{12}{3}\\)"
+                },
+                {
+                  "explain": "Carry out the division to get the constant.",
+                  "work": "\\(k=4\\)"
+                },
+                {
+                  "explain": "Check by substituting the constant back into the equation.",
+                  "work": "\\(4\\times3=12\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q1c",
               "type": "short",
               "stem": "c) Find the value of \\( k \\) if \\( y = -10 \\) when \\( x = 2 \\).",
               "answer": "-5",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation for these quantities.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Substitute the given pair of values into it.",
+                  "work": "\\(-10=k\\times2\\)"
+                },
+                {
+                  "explain": "Divide both sides by the coefficient of the constant.",
+                  "work": "\\(k=\\dfrac{-10}{2}\\)"
+                },
+                {
+                  "explain": "Carry out the division to get the constant.",
+                  "work": "\\(k=-5\\)"
+                },
+                {
+                  "explain": "Check by substituting the constant back into the equation.",
+                  "work": "\\(-5\\times2=-10\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q1d",
               "type": "short",
               "stem": "d) Find the value of \\( k \\) if \\( y = 8 \\) when \\( x = 5 \\).",
               "answer": "1.6",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation for these quantities.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Substitute the given pair of values into it.",
+                  "work": "\\(8=k\\times5\\)"
+                },
+                {
+                  "explain": "Divide both sides by the coefficient of the constant.",
+                  "work": "\\(k=\\dfrac{8}{5}\\)"
+                },
+                {
+                  "explain": "Carry out the division to get the constant.",
+                  "work": "\\(k=1.6\\)"
+                },
+                {
+                  "explain": "Check by substituting the constant back into the equation.",
+                  "work": "\\(1.6\\times5=8\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -37546,7 +37634,29 @@
                 "It remains unchanged"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=k(3x)\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=3(kx)\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=3y\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is tripled."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q3b",
@@ -37559,7 +37669,29 @@
                 "It remains unchanged"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=kx\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=k\\left(\\dfrac x4\\right)\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=\\dfrac14(kx)\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=\\dfrac y4\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is divided by 4."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q3c",
@@ -37572,7 +37704,29 @@
                 "It is multiplied by 9"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=\\dfrac kx\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=\\dfrac{k}{3x}\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=\\dfrac13\\times\\dfrac kx\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=\\dfrac y3\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is divided by 3."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q3d",
@@ -37585,7 +37739,29 @@
                 "It is divided by 16"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=\\dfrac kx\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=k\\div\\dfrac x4\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=4\\times\\dfrac kx\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=4y\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is multiplied by 4."
+                }
+              ]
             }
           ],
           "steps": [
@@ -37611,21 +37787,87 @@
               "type": "short",
               "stem": "a) i) Write this relationship algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "y = k/x^2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Inverse variation puts the variable in the denominator.",
+                  "work": "\\(y\\propto\\dfrac1x\\)"
+                },
+                {
+                  "explain": "Here the variation is with the square of it.",
+                  "work": "\\(y\\propto\\dfrac{1}{x^2}\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(y=\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Multiplying both sides shows a constant product.",
+                  "work": "\\(yx^2=k\\)"
+                },
+                {
+                  "explain": "State the required equation for this relationship.",
+                  "work": "\\(y=\\dfrac{k}{x^2}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q4b",
               "type": "short",
               "stem": "a) ii) Determine the constant \\( k \\) if it is found that \\( y = 3 \\) when \\( x = 2 \\).",
               "answer": "12",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the inverse square variation equation.",
+                  "work": "\\(y=\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Substitute the two values that were given.",
+                  "work": "\\(3=\\dfrac{k}{2^2}\\)"
+                },
+                {
+                  "explain": "Work out the square in the denominator.",
+                  "work": "\\(3=\\dfrac k4\\)"
+                },
+                {
+                  "explain": "Multiply both sides of the equation by four.",
+                  "work": "\\(k=3\\times4\\)"
+                },
+                {
+                  "explain": "Calculate the value of the constant.",
+                  "work": "\\(k=12\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q4c",
               "type": "short",
               "stem": "a) iii) Evaluate \\( y \\) when \\( x = 4 \\).",
               "answer": "0.75",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the equation with the constant just found.",
+                  "work": "\\(y=\\dfrac{12}{x^2}\\)"
+                },
+                {
+                  "explain": "Substitute the new value of the variable.",
+                  "work": "\\(y=\\dfrac{12}{4^2}\\)"
+                },
+                {
+                  "explain": "Work out the square in the denominator.",
+                  "work": "\\(y=\\dfrac{12}{16}\\)"
+                },
+                {
+                  "explain": "Simplify the fraction by dividing by four.",
+                  "work": "\\(y=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Write the answer in decimal form.",
+                  "work": "\\(y=0.75\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q4d",
@@ -37638,7 +37880,29 @@
                 "It is multiplied by 9"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=\\dfrac{k}{(3x)^2}\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=\\dfrac19\\times\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=\\dfrac y9\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is divided by 9."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q4e",
@@ -37651,7 +37915,29 @@
                 "It is divided by 4"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(y=\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(y_2=k\\div\\left(\\dfrac x4\\right)^2\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(y_2=16\\times\\dfrac{k}{x^2}\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(y_2=16y\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is multiplied by 16."
+                }
+              ]
             }
           ],
           "steps": [
@@ -37684,28 +37970,116 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "A = kh",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The area depends directly on the height of the triangle.",
+                  "work": "\\(A\\propto h\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(A=kh\\)"
+                },
+                {
+                  "explain": "This means the ratio of the two stays fixed.",
+                  "work": "\\(\\dfrac Ah=k\\)"
+                },
+                {
+                  "explain": "A zero height should give a zero area.",
+                  "work": "\\(h=0\\Rightarrow A=0\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(A=kh\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q5b",
               "type": "short",
               "stem": "b) Determine \\( k \\) if \\( A = 15\\text{ cm}^2 \\) when \\( h = 5\\text{ cm} \\).",
               "answer": "3",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation for the area.",
+                  "work": "\\(A=kh\\)"
+                },
+                {
+                  "explain": "Substitute the measured area and height into it.",
+                  "work": "\\(15=k\\times5\\)"
+                },
+                {
+                  "explain": "Divide both sides by the height value.",
+                  "work": "\\(k=\\dfrac{15}{5}\\)"
+                },
+                {
+                  "explain": "Carry out the division to find the constant.",
+                  "work": "\\(k=3\\)"
+                },
+                {
+                  "explain": "Check by rebuilding the given area.",
+                  "work": "\\(3\\times5=15\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q5c",
               "type": "short",
               "stem": "c) What are the units of \\( k \\)?",
               "answer": "cm",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Make the constant the subject of the equation.",
+                  "work": "\\(k=\\dfrac Ah\\)"
+                },
+                {
+                  "explain": "Write the unit of each quantity in the fraction.",
+                  "work": "\\(\\dfrac{\\text{cm}^2}{\\text{cm}}\\)"
+                },
+                {
+                  "explain": "Write the squared unit as two factors.",
+                  "work": "\\(\\dfrac{\\text{cm}\\times\\text{cm}}{\\text{cm}}\\)"
+                },
+                {
+                  "explain": "Cancel one length unit from top and bottom.",
+                  "work": "\\(\\text{cm}\\)"
+                },
+                {
+                  "explain": "So the constant is measured as a length.",
+                  "work": "\\(k\\ \\text{is in cm}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q5d",
               "type": "review",
               "stem": "d) Explain the units of \\( k \\) using the formula for the area of a triangle.",
               "answer": "The formula for the area of a triangle is \\( A = \\frac{1}{2}bh \\). Comparing this to \\( A = kh \\) shows that \\( k = \\frac{1}{2}b \\), where \\( b \\) is the base of the triangle. Since \\( b \\) is a length measured in cm, the constant of proportionality \\( k \\) represents half the base length and must also have units of cm.",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Recall the usual formula for the area of a triangle.",
+                  "work": "\\(A=\\dfrac12bh\\)"
+                },
+                {
+                  "explain": "Compare it with the variation equation for this triangle.",
+                  "work": "\\(A=kh\\)"
+                },
+                {
+                  "explain": "Match the two coefficients of the height.",
+                  "work": "\\(k=\\dfrac12b\\)"
+                },
+                {
+                  "explain": "The base is a length measured in centimetres.",
+                  "work": "\\(b\\ \\text{in cm}\\)"
+                },
+                {
+                  "explain": "A half has no unit, so the constant is a length.",
+                  "work": "\\(k=\\dfrac b2\\ \\text{cm}\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -37735,28 +38109,116 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "m = ks",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Each model length depends directly on the real length.",
+                  "work": "\\(m\\propto s\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(m=ks\\)"
+                },
+                {
+                  "explain": "The constant is the scale factor of the model.",
+                  "work": "\\(k=\\dfrac ms\\)"
+                },
+                {
+                  "explain": "A zero real length gives a zero model length.",
+                  "work": "\\(s=0\\Rightarrow m=0\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(m=ks\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q6b",
               "type": "short",
               "stem": "b) The length of the Mustang is \\( 10.0\\text{ m} \\) and the model has length \\( 0.25\\text{ m} \\). What is the constant of proportionality \\( k \\)?",
               "answer": "0.025",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Start with the model length equation.",
+                  "work": "\\(m=ks\\)"
+                },
+                {
+                  "explain": "Substitute both lengths using the same unit.",
+                  "work": "\\(0.25=k\\times10\\)"
+                },
+                {
+                  "explain": "Divide both sides by the real length.",
+                  "work": "\\(k=\\dfrac{0.25}{10}\\)"
+                },
+                {
+                  "explain": "Carry out the division to find the constant.",
+                  "work": "\\(k=0.025\\)"
+                },
+                {
+                  "explain": "Check by rebuilding the model length.",
+                  "work": "\\(0.025\\times10=0.25\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q6c",
               "type": "short",
               "stem": "c) The height of the Mustang on the runway is \\( 3.6\\text{ m} \\). What is the height of the model in cm?",
               "answer": "9",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Use the scale equation with the constant found.",
+                  "work": "\\(m=0.025s\\)"
+                },
+                {
+                  "explain": "Substitute the real height of the aeroplane.",
+                  "work": "\\(m=0.025\\times3.6\\)"
+                },
+                {
+                  "explain": "Multiply to find the model height in metres.",
+                  "work": "\\(m=0.09\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "One metre contains one hundred centimetres.",
+                  "work": "\\(0.09\\times100=9\\)"
+                },
+                {
+                  "explain": "State the height in the unit asked.",
+                  "work": "\\(9\\ \\text{cm}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q6d",
               "type": "short",
               "stem": "d) The wingspan of the model is \\( 285\\text{ mm} \\). What is the wingspan of the Mustang in metres?",
               "answer": "11.4",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Use the scale equation with the constant found.",
+                  "work": "\\(m=0.025s\\)"
+                },
+                {
+                  "explain": "Convert the model wingspan to metres first.",
+                  "work": "\\(285\\ \\text{mm}=0.285\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Substitute this model length into the equation.",
+                  "work": "\\(0.285=0.025s\\)"
+                },
+                {
+                  "explain": "Divide both sides by the constant.",
+                  "work": "\\(s=\\dfrac{0.285}{0.025}\\)"
+                },
+                {
+                  "explain": "Carry out the division to find the wingspan.",
+                  "work": "\\(s=11.4\\ \\text{m}\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -37803,28 +38265,128 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "P = kA",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The paint amount depends directly on the area covered.",
+                  "work": "\\(P\\propto A\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(P=kA\\)"
+                },
+                {
+                  "explain": "The graph is a straight line from the origin.",
+                  "work": "\\(A=0\\Rightarrow P=0\\)"
+                },
+                {
+                  "explain": "The marked point on the line satisfies the equation.",
+                  "work": "\\(36=k\\times360\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><g stroke=\"#475569\" stroke-width=\"2\" fill=\"none\"><path d=\"M50 200H368M50 200V8\"/><path d=\"M362 196l7 4-7 4M46 14l4-7 4 7\"/></g><path d=\"M50 200L350.0 25.0\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M50 74.0H266.0V200\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"266.0\" cy=\"74.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"44\" y=\"78.0\" text-anchor=\"end\">36</text><text x=\"266.0\" y=\"217\" text-anchor=\"middle\">360</text><text x=\"360\" y=\"230\" text-anchor=\"end\">A (m²)</text><text x=\"60\" y=\"16\">P (L)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(P=kA\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q7b",
               "type": "short",
               "stem": "b) A certain building requires \\( 36\\text{ L} ) to cover an area of \\( 360\\text{ m}^2 \\). Find the constant of proportionality \\( k \\).",
               "answer": "0.1",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Start with the paint variation equation.",
+                  "work": "\\(P=kA\\)"
+                },
+                {
+                  "explain": "Read the given point from the graph.",
+                  "work": "\\(A=360,\\ P=36\\)"
+                },
+                {
+                  "explain": "Substitute these values into the equation.",
+                  "work": "\\(36=360k\\)"
+                },
+                {
+                  "explain": "Divide both sides by the area value.",
+                  "work": "\\(k=\\dfrac{36}{360}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><g stroke=\"#475569\" stroke-width=\"2\" fill=\"none\"><path d=\"M50 200H368M50 200V8\"/><path d=\"M362 196l7 4-7 4M46 14l4-7 4 7\"/></g><path d=\"M50 200L350.0 25.0\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M50 74.0H266.0V200\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"266.0\" cy=\"74.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"44\" y=\"78.0\" text-anchor=\"end\">36</text><text x=\"266.0\" y=\"217\" text-anchor=\"middle\">360</text><text x=\"360\" y=\"230\" text-anchor=\"end\">A (m²)</text><text x=\"60\" y=\"16\">P (L)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify to find the constant of proportionality.",
+                  "work": "\\(k=0.1\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q7c",
               "type": "short",
               "stem": "c) A larger building has an area of \\( 452\\text{ m}^2  \\) to be painted. How many litres of paint will this require?",
               "answer": "45.2",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Use the equation with the constant just found.",
+                  "work": "\\(P=0.1A\\)"
+                },
+                {
+                  "explain": "Identify the area of the larger building.",
+                  "work": "\\(A=452\\)"
+                },
+                {
+                  "explain": "Substitute this area into the equation.",
+                  "work": "\\(P=0.1\\times452\\)"
+                },
+                {
+                  "explain": "Multiply to find the amount of paint.",
+                  "work": "\\(P=45.2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><g stroke=\"#475569\" stroke-width=\"2\" fill=\"none\"><path d=\"M50 200H368M50 200V8\"/><path d=\"M362 196l7 4-7 4M46 14l4-7 4 7\"/></g><path d=\"M50 200L350.0 25.0\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M50 41.79999999999998H321.2V200\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"321.2\" cy=\"41.79999999999998\" r=\"4\" fill=\"#dc2626\"/><text x=\"44\" y=\"45.79999999999998\" text-anchor=\"end\">45.2</text><text x=\"321.2\" y=\"217\" text-anchor=\"middle\">452</text><text x=\"360\" y=\"230\" text-anchor=\"end\">A (m²)</text><text x=\"60\" y=\"16\">P (L)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "State the amount with its unit.",
+                  "work": "\\(45.2\\ \\text{L}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q7d",
               "type": "short",
               "stem": "d) A paint supplier sells \\( 20\\text{ L}  \\) buckets and \\( 2\\text{ L}  \\) tins of paint. What is the minimum number of buckets and tins that must be bought to cover the \\( 452\\text{ m}^2  \\) area completely with zero or minimal leftover? (Format: 'X buckets and Y tins')",
               "answer": "2 buckets and 3 tins",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Find the total paint needed for this area.",
+                  "work": "\\(P=0.1\\times452=45.2\\)"
+                },
+                {
+                  "explain": "Use as many large buckets as fit without waste.",
+                  "work": "\\(45.2\\div20=2.26\\)"
+                },
+                {
+                  "explain": "Work out the paint still needed after two.",
+                  "work": "\\(45.2-2\\times20=5.2\\)"
+                },
+                {
+                  "explain": "Cover the rest with small tins, rounding up.",
+                  "work": "\\(5.2\\div2=2.6\\Rightarrow3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\"><g stroke=\"#475569\" stroke-width=\"2\" fill=\"none\"><path d=\"M50 200H368M50 200V8\"/><path d=\"M362 196l7 4-7 4M46 14l4-7 4 7\"/></g><path d=\"M50 200L350.0 25.0\" stroke=\"#4f46e5\" stroke-width=\"2\"/><path d=\"M50 41.79999999999998H321.2V200\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"321.2\" cy=\"41.79999999999998\" r=\"4\" fill=\"#dc2626\"/><text x=\"44\" y=\"45.79999999999998\" text-anchor=\"end\">45.2</text><text x=\"321.2\" y=\"217\" text-anchor=\"middle\">452</text><text x=\"360\" y=\"230\" text-anchor=\"end\">A (m²)</text><text x=\"60\" y=\"16\">P (L)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check that the total supplied is enough.",
+                  "work": "\\(40+6=46\\ge45.2\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -37858,28 +38420,116 @@
               "type": "short",
               "stem": "a) i) If kept at constant pressure, volume \\( V \\) varies directly with temperature \\( T \\) (in Kelvin). Write this relationship using constant \\( k \\).",
               "answer": "V = kT",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Volume depends directly on the absolute temperature here.",
+                  "work": "\\(V\\propto T\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(V=kT\\)"
+                },
+                {
+                  "explain": "The ratio of the two quantities stays fixed.",
+                  "work": "\\(\\dfrac VT=k\\)"
+                },
+                {
+                  "explain": "Temperature must be measured on the Kelvin scale.",
+                  "work": "\\(T\\ \\text{in K}\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(V=kT\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q9b",
               "type": "short",
               "stem": "a) ii) A gas occupies \\( 1.5\\text{ m}^3  \\) when \\( T = 300\\text{ K} \\). What volume in \\( \\text{cm}^3 \\) will it occupy when the temperature is \\( T = 320\\text{ K} \\)?",
               "answer": "1600000",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Use the given state to find the constant.",
+                  "work": "\\(1.5=k\\times300\\)"
+                },
+                {
+                  "explain": "Divide both sides by the temperature.",
+                  "work": "\\(k=\\dfrac{1.5}{300}=0.005\\)"
+                },
+                {
+                  "explain": "Substitute the new temperature into the equation.",
+                  "work": "\\(V=0.005\\times320\\)"
+                },
+                {
+                  "explain": "Multiply to find the new volume in cubic metres.",
+                  "work": "\\(V=1.6\\ \\text{m}^3\\)"
+                },
+                {
+                  "explain": "Each cubic metre holds a million cubic centimetres.",
+                  "work": "\\(1.6\\times10^6=1600000\\ \\text{cm}^3\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q9c",
               "type": "short",
               "stem": "b) i) If kept at constant temperature, pressure \\( P \\) varies inversely with volume \\( V \\). Write this relationship using constant \\( k \\).",
               "answer": "P = k/V",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Pressure depends inversely on the volume here.",
+                  "work": "\\(P\\propto\\dfrac1V\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(P=\\dfrac kV\\)"
+                },
+                {
+                  "explain": "This means the product of the two is constant.",
+                  "work": "\\(PV=k\\)"
+                },
+                {
+                  "explain": "A larger volume therefore gives a smaller pressure.",
+                  "work": "\\(V\\uparrow\\Rightarrow P\\downarrow\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(P=\\dfrac kV\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q9d",
               "type": "short",
               "stem": "b) ii) A certain amount of gas is at \\( 3 \\) times atmospheric pressure when it occupies \\( 8\\text{ L} \\). What is the pressure when the volume is \\( 20\\text{ L} \\)? (Express as a multiple of atmospheric pressure)",
               "answer": "1.2",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Use the inverse variation equation for the gas.",
+                  "work": "\\(P=\\dfrac kV\\)"
+                },
+                {
+                  "explain": "Substitute the first pressure and volume.",
+                  "work": "\\(3=\\dfrac k8\\)"
+                },
+                {
+                  "explain": "Multiply both sides by eight for this question.",
+                  "work": "\\(k=24\\)"
+                },
+                {
+                  "explain": "Substitute the new volume into the equation.",
+                  "work": "\\(P=\\dfrac{24}{20}\\)"
+                },
+                {
+                  "explain": "Divide to get the multiple of atmospheric pressure.",
+                  "work": "\\(P=1.2\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -37913,49 +38563,203 @@
               "type": "short",
               "stem": "a) i) If velocity \\( v\\text{ m/s} \\) varies directly with time \\( t\\text{ s} \\), and after \\( 3\\text{ s} \\) the speed is \\( 6\\text{ m/s} \\), find the constant of proportionality \\( k \\).",
               "answer": "2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The velocity depends directly on the time elapsed.",
+                  "work": "\\(v=kt\\)"
+                },
+                {
+                  "explain": "Substitute the given time and speed.",
+                  "work": "\\(6=k\\times3\\)"
+                },
+                {
+                  "explain": "Divide both sides by the time.",
+                  "work": "\\(k=\\dfrac63\\)"
+                },
+                {
+                  "explain": "Carry out the division to find the constant.",
+                  "work": "\\(k=2\\)"
+                },
+                {
+                  "explain": "Check by rebuilding the given speed.",
+                  "work": "\\(2\\times3=6\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10b",
               "type": "short",
               "stem": "a) ii) What is the speed of the object at \\( t = 10\\text{ s} \\)?",
               "answer": "20",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the velocity equation with the constant found.",
+                  "work": "\\(v=2t\\)"
+                },
+                {
+                  "explain": "Identify the time that is being asked about.",
+                  "work": "\\(t=10\\)"
+                },
+                {
+                  "explain": "Substitute this time into the equation.",
+                  "work": "\\(v=2\\times10\\)"
+                },
+                {
+                  "explain": "Multiply to find the speed of the object.",
+                  "work": "\\(v=20\\)"
+                },
+                {
+                  "explain": "State the speed with its unit.",
+                  "work": "\\(v=20\\ \\text{m s}^{-1}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10c",
               "type": "short",
               "stem": "a) iii) When will the object be travelling at \\( 15\\text{ m/s} \\)?",
               "answer": "7.5",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the velocity equation with the constant found.",
+                  "work": "\\(v=2t\\)"
+                },
+                {
+                  "explain": "Substitute the required speed into it.",
+                  "work": "\\(15=2t\\)"
+                },
+                {
+                  "explain": "Divide both sides by the constant.",
+                  "work": "\\(t=\\dfrac{15}{2}\\)"
+                },
+                {
+                  "explain": "Write the time as a decimal value.",
+                  "work": "\\(t=7.5\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Check by rebuilding the required speed.",
+                  "work": "\\(2\\times7.5=15\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10d",
               "type": "short",
               "stem": "b) Write the formula for distance \\( x \\) being proportional to the square of time \\( t  \\) algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "x = kt^2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Distance depends directly on the square of time.",
+                  "work": "\\(x\\propto t^2\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(x=kt^2\\)"
+                },
+                {
+                  "explain": "The square applies only to the time.",
+                  "work": "\\(t^2=t\\times t\\)"
+                },
+                {
+                  "explain": "At the start no distance has been travelled.",
+                  "work": "\\(t=0\\Rightarrow x=0\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(x=kt^2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10e",
               "type": "short",
               "stem": "c) i) If after \\( 3\\text{ s} \\) the distance travelled is \\( x = 9\\text{ m} \\), find the value of the constant of proportionality \\( k \\).",
               "answer": "1",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the distance variation equation.",
+                  "work": "\\(x=kt^2\\)"
+                },
+                {
+                  "explain": "Substitute the given distance and time.",
+                  "work": "\\(9=k\\times3^2\\)"
+                },
+                {
+                  "explain": "Work out the square of the time.",
+                  "work": "\\(9=9k\\)"
+                },
+                {
+                  "explain": "Divide both sides by this coefficient.",
+                  "work": "\\(k=\\dfrac99\\)"
+                },
+                {
+                  "explain": "Simplify to find the constant value.",
+                  "work": "\\(k=1\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10f",
               "type": "short",
               "stem": "c) ii) How far has the object travelled at \\( t = 10\\text{ s} \\)?",
               "answer": "100",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the distance equation with the constant found.",
+                  "work": "\\(x=1\\times t^2\\)"
+                },
+                {
+                  "explain": "Substitute the time that is asked about.",
+                  "work": "\\(x=10^2\\)"
+                },
+                {
+                  "explain": "Work out the square of this time.",
+                  "work": "\\(10\\times10=100\\)"
+                },
+                {
+                  "explain": "This number is the distance in metres.",
+                  "work": "\\(x=100\\)"
+                },
+                {
+                  "explain": "State the distance with its unit.",
+                  "work": "\\(x=100\\ \\text{m}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10g",
               "type": "short",
               "stem": "c) iii) How much time has elapsed when \\( x = 144\\text{ m} \\)?",
               "answer": "12",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the distance equation with the constant found.",
+                  "work": "\\(x=t^2\\)"
+                },
+                {
+                  "explain": "Substitute the required distance into it.",
+                  "work": "\\(144=t^2\\)"
+                },
+                {
+                  "explain": "Take the square root of both sides.",
+                  "work": "\\(t=\\pm12\\)"
+                },
+                {
+                  "explain": "Time cannot be negative in this situation.",
+                  "work": "\\(t=12\\)"
+                },
+                {
+                  "explain": "Check by squaring the time again.",
+                  "work": "\\(12^2=144\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q10h",
@@ -37968,7 +38772,29 @@
                 "It is halved"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(x=kt^2\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(x_2=k(2t)^2\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(x_2=4(kt^2)\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(x_2=4x\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is multiplied by 4."
+                }
+              ]
             }
           ],
           "steps": [
@@ -38005,7 +38831,29 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "a = k/r^2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Acceleration depends inversely on the squared distance.",
+                  "work": "\\(a\\propto\\dfrac{1}{r^2}\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(a=\\dfrac{k}{r^2}\\)"
+                },
+                {
+                  "explain": "This means the following product is constant.",
+                  "work": "\\(ar^2=k\\)"
+                },
+                {
+                  "explain": "Moving further away makes the acceleration smaller.",
+                  "work": "\\(r\\uparrow\\Rightarrow a\\downarrow\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(a=\\dfrac{k}{r^2}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q11b",
@@ -38018,21 +38866,87 @@
                 "3.71 \\times 10^{6}"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Make the constant the subject of the equation.",
+                  "work": "\\(k=ar^2\\)"
+                },
+                {
+                  "explain": "Substitute the surface acceleration and radius.",
+                  "work": "\\(k=3.71\\times3389500^2\\)"
+                },
+                {
+                  "explain": "Work out the square of the radius.",
+                  "work": "\\(3389500^2=1.14887\\times10^{13}\\)"
+                },
+                {
+                  "explain": "Multiply by the acceleration at the surface.",
+                  "work": "\\(k=4.2623\\times10^{13}\\)"
+                },
+                {
+                  "explain": "Round to three significant figures as asked.",
+                  "work": "\\(k\\approx4.26\\times10^{13}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q11c",
               "type": "review",
               "stem": "c) A ball is dropped from a tower \\( 60\\text{ m} \\) above Mars surface. Show that the acceleration due to gravity at this height is still \\( 3.71\\text{ m/s}^2 \\) correct to two decimal places.",
               "answer": "Substituting \\( r = 3,389,500 + 60 = 3,389,560\\text{ m} \\) into the formula: \\( a = \\frac{4.26 \\times 10^{13}}{3,389,560^2} \\approx 3.71\\text{ m/s}^2 \\). The difference is negligible at this scale.",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Distance is measured from the centre of the planet.",
+                  "work": "\\(r=3389500+60=3389560\\)"
+                },
+                {
+                  "explain": "Write the equation with the constant found.",
+                  "work": "\\(a=\\dfrac{4.2623\\times10^{13}}{r^2}\\)"
+                },
+                {
+                  "explain": "Substitute the new distance from the centre.",
+                  "work": "\\(a=\\dfrac{4.2623\\times10^{13}}{3389560^2}\\)"
+                },
+                {
+                  "explain": "Evaluate the expression with a calculator.",
+                  "work": "\\(a\\approx3.70987\\)"
+                },
+                {
+                  "explain": "Rounding to two places gives the surface value.",
+                  "work": "\\(a\\approx3.71\\ \\text{m s}^{-2}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q11d",
               "type": "short",
               "stem": "d) A satellite is in orbit around Mars at an altitude of \\( 17,000\\text{ km} \\) above the surface. Find the acceleration due to gravity at this height, correct to 2 decimal places. (in \\( \\text{m/s}^2 \\))",
               "answer": "0.10",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Add the altitude to the radius of the planet.",
+                  "work": "\\(r=3389500+17000000\\)"
+                },
+                {
+                  "explain": "Both lengths are now measured in metres.",
+                  "work": "\\(r=20389500\\)"
+                },
+                {
+                  "explain": "Substitute into the inverse square equation.",
+                  "work": "\\(a=\\dfrac{4.2623\\times10^{13}}{20389500^2}\\)"
+                },
+                {
+                  "explain": "Evaluate the expression with a calculator.",
+                  "work": "\\(a\\approx0.1025\\)"
+                },
+                {
+                  "explain": "Round to two decimal places as asked.",
+                  "work": "\\(a\\approx0.10\\ \\text{m s}^{-2}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q11e",
@@ -38045,7 +38959,29 @@
                 "It is doubled"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(a=\\dfrac{k}{r^2}\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(a_2=\\dfrac{k}{(2r)^2}\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(a_2=\\dfrac14\\times\\dfrac{k}{r^2}\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(a_2=\\dfrac a4\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "It is divided by 4."
+                }
+              ]
             }
           ],
           "steps": [
@@ -38084,7 +39020,29 @@
                 "I is independent of P"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the simple interest formula given.",
+                  "work": "\\(I=nPR\\)"
+                },
+                {
+                  "explain": "Treat the rate and the years as fixed.",
+                  "work": "\\(nR=k\\)"
+                },
+                {
+                  "explain": "Rewrite the formula using this single constant.",
+                  "work": "\\(I=kP\\)"
+                },
+                {
+                  "explain": "Doubling the principal doubles the interest earned.",
+                  "work": "\\(k(2P)=2I\\)"
+                },
+                {
+                  "explain": "Describe the relationship in words for this question.",
+                  "work": "\\(I\\) is directly proportional to \\(P\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q12b",
@@ -38097,7 +39055,29 @@
                 "n is independent of R"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the simple interest formula given.",
+                  "work": "\\(I=nPR\\)"
+                },
+                {
+                  "explain": "Make the number of years the subject.",
+                  "work": "\\(n=\\dfrac{I}{PR}\\)"
+                },
+                {
+                  "explain": "Group the fixed quantities into one constant.",
+                  "work": "\\(k=\\dfrac IP\\)"
+                },
+                {
+                  "explain": "Rewrite the formula using this constant.",
+                  "work": "\\(n=\\dfrac kR\\)"
+                },
+                {
+                  "explain": "Describe the relationship in words for this question.",
+                  "work": "\\(n\\) is inversely proportional to \\(R\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3i-q12c",
@@ -38110,7 +39090,29 @@
                 "years"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Make the constant the subject of the equation.",
+                  "work": "\\(k=\\dfrac In\\)"
+                },
+                {
+                  "explain": "Identify the unit of the interest amount.",
+                  "work": "\\(I\\ \\text{is in dollars}\\)"
+                },
+                {
+                  "explain": "Identify the unit of the time period.",
+                  "work": "\\(n\\ \\text{is in years}\\)"
+                },
+                {
+                  "explain": "Divide the first unit by the second.",
+                  "work": "\\(\\text{dollars}\\div\\text{years}\\)"
+                },
+                {
+                  "explain": "So the constant is interest earned each year.",
+                  "work": "dollars per year"
+                }
+              ]
             }
           ],
           "steps": [
@@ -38137,28 +39139,116 @@
               "type": "short",
               "stem": "a) i) The time to empty a cylindrical tank is proportional to the square-root of the initial depth. Write this relationship using constant \\( k \\).",
               "answer": "t = k\\sqrt{h}",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The emptying time depends on the root of depth.",
+                  "work": "\\(t\\propto\\sqrt h\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(t=k\\sqrt h\\)"
+                },
+                {
+                  "explain": "The square root applies only to depth.",
+                  "work": "\\(\\sqrt h=h^{\\frac12}\\)"
+                },
+                {
+                  "explain": "An empty tank takes no time to drain.",
+                  "work": "\\(h=0\\Rightarrow t=0\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(t=k\\sqrt h\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q13b",
               "type": "short",
               "stem": "a) ii) When the initial depth was \\( 4\\text{ m} \\) the time taken was \\( 6000\\text{ s} \\). How long will it take to empty this tank if it is filled to a depth of \\( 9\\text{ m} \\)? (in seconds)",
               "answer": "9000",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the first depth and time to find constant.",
+                  "work": "\\(6000=k\\sqrt4\\)"
+                },
+                {
+                  "explain": "Work out the square root and divide.",
+                  "work": "\\(k=\\dfrac{6000}{2}=3000\\)"
+                },
+                {
+                  "explain": "Substitute the new depth into the equation.",
+                  "work": "\\(t=3000\\sqrt9\\)"
+                },
+                {
+                  "explain": "Work out this square root and multiply.",
+                  "work": "\\(t=3000\\times3\\)"
+                },
+                {
+                  "explain": "State the emptying time in seconds.",
+                  "work": "\\(t=9000\\ \\text{s}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q13c",
               "type": "short",
               "stem": "b) i) The time to empty a conical tank is proportional to the square-root of the fifth power of the initial depth. Write this relationship using constant \\( k \\).",
               "answer": "t = k\\sqrt{h^5}",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The time depends on the fifth power of depth.",
+                  "work": "\\(h^5\\)"
+                },
+                {
+                  "explain": "Then the square root of that power is taken.",
+                  "work": "\\(t\\propto\\sqrt{h^5}\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(t=k\\sqrt{h^5}\\)"
+                },
+                {
+                  "explain": "The same expression can use a fractional index.",
+                  "work": "\\(\\sqrt{h^5}=h^{\\frac52}\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(t=k\\sqrt{h^5}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q13d",
               "type": "short",
               "stem": "b) ii) When the initial depth was \\( 3\\text{ m} \\) the time taken was \\( 486\\text{ s} \\). How long will it take to empty this tank if it is filled to a depth of \\( 5\\text{ m} \\)? (Round to the nearest second)",
               "answer": "1743",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Substitute the first depth and time into it.",
+                  "work": "\\(486=k\\sqrt{3^5}\\)"
+                },
+                {
+                  "explain": "Make the constant the subject of this.",
+                  "work": "\\(k=\\dfrac{486}{\\sqrt{243}}\\)"
+                },
+                {
+                  "explain": "Substitute the constant and the new depth.",
+                  "work": "\\(t=486\\times\\sqrt{\\dfrac{3125}{243}}\\)"
+                },
+                {
+                  "explain": "Evaluate this expression using a calculator.",
+                  "work": "\\(t\\approx1742.8\\)"
+                },
+                {
+                  "explain": "Round to the nearest second as asked.",
+                  "work": "\\(t\\approx1743\\ \\text{s}\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -38184,28 +39274,116 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "F = kV^2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The force depends on the square of speed.",
+                  "work": "\\(F\\propto V^2\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(F=kV^2\\)"
+                },
+                {
+                  "explain": "The square applies only to the speed.",
+                  "work": "\\(V^2=V\\times V\\)"
+                },
+                {
+                  "explain": "A car at rest needs no turning force.",
+                  "work": "\\(V=0\\Rightarrow F=0\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(F=kV^2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q14b",
               "type": "short",
               "stem": "b) A car drives at \\( 252\\text{ km/h} \\) (which is \\( 70\\text{ m/s} \\)) around a bend. The force keeping the car on the road is \\( 9,800\\text{ N} \\). Find \\( k \\) when speed is measured in \\( \\text{m/s} \\).",
               "answer": "2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the force variation equation.",
+                  "work": "\\(F=kV^2\\)"
+                },
+                {
+                  "explain": "Substitute the force and the speed in metres.",
+                  "work": "\\(9800=k\\times70^2\\)"
+                },
+                {
+                  "explain": "Work out the square of the speed.",
+                  "work": "\\(9800=4900k\\)"
+                },
+                {
+                  "explain": "Divide both sides by this number.",
+                  "work": "\\(k=\\dfrac{9800}{4900}\\)"
+                },
+                {
+                  "explain": "Simplify to find the constant value.",
+                  "work": "\\(k=2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q14c",
               "type": "short",
               "stem": "c) On the next lap, the car takes the corner at \\( 216\\text{ km/h} \\) (which is \\( 60\\text{ m/s} \\)). What is the force for this lap in newtons?",
               "answer": "7200",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the force equation with the constant found.",
+                  "work": "\\(F=2V^2\\)"
+                },
+                {
+                  "explain": "Substitute the speed for the next lap.",
+                  "work": "\\(F=2\\times60^2\\)"
+                },
+                {
+                  "explain": "Work out the square of this speed.",
+                  "work": "\\(F=2\\times3600\\)"
+                },
+                {
+                  "explain": "Multiply to find the force required.",
+                  "work": "\\(F=7200\\)"
+                },
+                {
+                  "explain": "State the force with its unit.",
+                  "work": "\\(F=7200\\ \\text{N}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q14d",
               "type": "short",
               "stem": "d) If the speed of the car is doubled, by what factor has the force increased?",
               "answer": "4",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Write the variation relationship as an equation first.",
+                  "work": "\\(F=kV^2\\)"
+                },
+                {
+                  "explain": "Replace the input with its new changed value.",
+                  "work": "\\(F_2=k(2V)^2\\)"
+                },
+                {
+                  "explain": "Rearrange so the original expression appears as a factor.",
+                  "work": "\\(F_2=4(kV^2)\\)"
+                },
+                {
+                  "explain": "Recognise the original output inside this expression.",
+                  "work": "\\(F_2=4F\\)"
+                },
+                {
+                  "explain": "Describe the effect on the output in words.",
+                  "work": "\\(4\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -38238,14 +39416,58 @@
               "type": "short",
               "stem": "a) Write this relationship algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "P = k\\sqrt{L}",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The period depends on the root of length.",
+                  "work": "\\(P\\propto\\sqrt L\\)"
+                },
+                {
+                  "explain": "Replace the variation symbol using a constant.",
+                  "work": "\\(P=k\\sqrt L\\)"
+                },
+                {
+                  "explain": "The square root applies only to length.",
+                  "work": "\\(\\sqrt L=L^{\\frac12}\\)"
+                },
+                {
+                  "explain": "A longer pendulum therefore has a longer period.",
+                  "work": "\\(L\\uparrow\\Rightarrow P\\uparrow\\)"
+                },
+                {
+                  "explain": "State the required algebraic relationship for this question.",
+                  "work": "\\(P=k\\sqrt L\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3i-q15b",
               "type": "short",
               "stem": "b) When the length of the pendulum is \\( L = 0.36\\text{ m} \\), the period is \\( P = 1.20\\text{ s} \\). What will be the period of a conical pendulum with length \\( L = 2.25\\text{ m} \\)? (in seconds)",
               "answer": "3",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Substitute the first length and period into it.",
+                  "work": "\\(1.2=k\\sqrt{0.36}\\)"
+                },
+                {
+                  "explain": "Work out the root and divide to find constant.",
+                  "work": "\\(k=\\dfrac{1.2}{0.6}=2\\)"
+                },
+                {
+                  "explain": "Substitute the new length into the equation.",
+                  "work": "\\(P=2\\sqrt{2.25}\\)"
+                },
+                {
+                  "explain": "Work out the square root of this length.",
+                  "work": "\\(P=2\\times1.5\\)"
+                },
+                {
+                  "explain": "Multiply to find the new period.",
+                  "work": "\\(P=3\\ \\text{s}\\)"
+                }
+              ]
             }
           ],
           "steps": [
