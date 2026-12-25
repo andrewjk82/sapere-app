@@ -19435,6 +19435,125 @@
             "\\(e^x\\cos x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2022-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Differentiate with respect to \\(x\\):",
+          "parts": [
+            {
+              "id": "caringbah2022-adv-q19a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(y=\\sin^5x\\)",
+              "hint": "Chain rule: power first, then the inside.",
+              "steps": [
+                {
+                  "explain": "This is (sin x) raised to the fifth power.",
+                  "work": "\\(y=(\\sin x)^5\\)"
+                },
+                {
+                  "explain": "Let u be the inside.",
+                  "work": "\\(u=\\sin x,\\quad y=u^5\\)"
+                },
+                {
+                  "explain": "Differentiate each part.",
+                  "work": "\\(\\dfrac{dy}{du}=5u^4,\\quad\\dfrac{du}{dx}=\\cos x\\)"
+                },
+                {
+                  "explain": "Multiply them.",
+                  "work": "\\(\\dfrac{dy}{dx}=5\\sin^4x\\cos x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C forget the chain rule. D has the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(y=\\sin^5x\\)",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\sin^4x\\cos x\\)",
+                "\\(5\\sin^4x\\)",
+                "\\(5\\cos^4x\\)",
+                "\\(-5\\sin^4x\\cos x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2022-adv-q19b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(y=\\dfrac{6}{9x-4}\\)",
+              "hint": "Write it as a negative power.",
+              "steps": [
+                {
+                  "explain": "Write the fraction as a power of −1.",
+                  "work": "\\(y=6(9x-4)^{-1}\\)"
+                },
+                {
+                  "explain": "Bring down the power and lower it by one.",
+                  "work": "\\(6\\times(-1)(9x-4)^{-2}\\)"
+                },
+                {
+                  "explain": "Multiply by the derivative of the inside.",
+                  "work": "\\(\\times9\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{54}{(9x-4)^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the 9. C has the wrong sign. D differentiates only the bottom."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(y=\\dfrac{6}{9x-4}\\)",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{54}{(9x-4)^2}\\)",
+                "\\(-\\dfrac{6}{(9x-4)^2}\\)",
+                "\\(\\dfrac{54}{(9x-4)^2}\\)",
+                "\\(\\dfrac{6}{9}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24139,6 +24258,65 @@
           },
           "answer": "Gradient at \\(P\\) is \\(\\cos h\\) and also \\(\\dfrac{\\sin h}{h}\\), so \\(h=\\tan h\\).",
           "manual": true
+        },
+        {
+          "id": "caringbah2022-adv-q24",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the equation of the normal to the curve \\(y=x\\sin x\\) at the point where \\(x=\\dfrac{\\pi}{2}\\).",
+          "hint": "Differentiate with the product rule, then take the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Find the point on the curve.",
+              "work": "\\(y=\\dfrac{\\pi}{2}\\sin\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Differentiate with the product rule.",
+              "work": "\\(y'=\\sin x+x\\cos x\\)"
+            },
+            {
+              "explain": "Substitute \\(x = \\dfrac{\\pi }{2}\\).",
+              "work": "\\(y'=1+\\dfrac{\\pi}{2}\\times0=1\\)"
+            },
+            {
+              "explain": "The normal is perpendicular to the tangent.",
+              "work": "\\(m_N=-1\\)"
+            },
+            {
+              "explain": "Use the point-gradient form.",
+              "work": "\\(y-\\dfrac{\\pi}{2}=-\\left(x-\\dfrac{\\pi}{2}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=-x+\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(y = x\\) is the tangent. The others have a sign or constant error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normal",
+              "note": "\\(m_1m_2 = -1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=-x+\\pi\\)",
+            "\\(y=x\\)",
+            "\\(y=-x\\)",
+            "\\(y=x-\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -31156,6 +31334,176 @@
             "\\(12x-\\dfrac13\\cos\\dfrac x3+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "caringbah2022-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is an expression for \\(\\int\\left(\\dfrac{1}{1+\\sin x}+\\dfrac{1}{1-\\sin x}\\right)dx\\)?",
+          "hint": "Add the two fractions first.",
+          "steps": [
+            {
+              "explain": "Use a common denominator, the product of the two bottoms.",
+              "work": "\\(\\dfrac{(1-\\sin x)+(1+\\sin x)}{(1+\\sin x)(1-\\sin x)}\\)"
+            },
+            {
+              "explain": "The sines cancel on top; the bottom is a difference of squares.",
+              "work": "\\(=\\dfrac{2}{1-\\sin^2x}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(=\\dfrac{2}{\\cos^2x}=2\\sec^2x\\)"
+            },
+            {
+              "explain": "The integral of \\(\\sec ^{2} x\\) is \\(\\tan x\\).",
+              "work": "\\(\\int2\\sec^2x\\,dx=2\\tan x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is the integrand, not the integral. B differentiates it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Simplify before integrating."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sec^2x+c\\)",
+            "\\(4\\tan x\\sec^2x+c\\)",
+            "\\(2\\tan x+c\\)",
+            "\\(2x+2\\sec x+c\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "caringbah2022-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "caringbah2022-adv-q20a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\int\\cos3x\\,dx\\).",
+              "hint": "Divide by the coefficient of \\(x\\).",
+              "steps": [
+                {
+                  "explain": "The integral of cosine is sine.",
+                  "work": "\\(\\int\\cos ax\\,dx=\\dfrac1a\\sin ax+C\\)"
+                },
+                {
+                  "explain": "Here the coefficient of x is 3.",
+                  "work": "\\(a=3\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac13\\sin3x+C\\)"
+                },
+                {
+                  "explain": "Check by differentiating.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac13\\sin3x\\right)=\\cos3x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B multiplies instead of dividing. C has the wrong sign. D forgets the 3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\int\\cos3x\\,dx\\)",
+                  "note": "Reverse chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac13\\sin3x+C\\)",
+                "\\(3\\sin3x+C\\)",
+                "\\(-\\dfrac13\\sin3x+C\\)",
+                "\\(\\sin3x+C\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2022-adv-q20b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Evaluate \\(\\int_0^1e^{5x-1}\\,dx\\).",
+              "hint": "Integrate, then substitute both limits.",
+              "steps": [
+                {
+                  "explain": "The integral of an exponential is itself divided by the coefficient of x.",
+                  "work": "\\(\\int e^{5x-1}dx=\\dfrac{e^{5x-1}}{5}\\)"
+                },
+                {
+                  "explain": "Substitute the upper limit 1.",
+                  "work": "\\(\\dfrac{e^{4}}{5}\\)"
+                },
+                {
+                  "explain": "Substitute the lower limit 0.",
+                  "work": "\\(\\dfrac{e^{-1}}{5}\\)"
+                },
+                {
+                  "explain": "Subtract lower from upper.",
+                  "work": "\\(\\dfrac15\\left(e^4-e^{-1}\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C mishandle the 5. D replaces the lower-limit term with 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Upper minus lower."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac15\\left(e^4-e^{-1}\\right)\\)",
+                "\\(e^4-e^{-1}\\)",
+                "\\(5\\left(e^4-e^{-1}\\right)\\)",
+                "\\(\\dfrac15\\left(e^4-1\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "20",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -34619,6 +34967,133 @@
             "school": "Ascham School",
             "grade": "12",
             "number": "29",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2022-adv-q31",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The rate at which the depth of water changes in a bay is given by \\(R=4\\pi\\sin\\left(\\dfrac{\\pi t}{6}\\right)\\) m/h.",
+          "parts": [
+            {
+              "id": "caringbah2022-adv-q31a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "When Maya goes swimming in the bay, the depth is initially 2 m. Find an equation for the depth of water, \\(d\\) metres, over time \\(t\\) hours.",
+              "hint": "Integrate the rate, then use the initial depth.",
+              "steps": [
+                {
+                  "explain": "Depth is the integral of its rate of change.",
+                  "work": "\\(d=\\int4\\pi\\sin\\left(\\dfrac{\\pi t}{6}\\right)dt\\)"
+                },
+                {
+                  "explain": "The integral of sine is minus cosine, divided by the coefficient of t.",
+                  "work": "\\(d=-4\\pi\\times\\dfrac{6}{\\pi}\\cos\\left(\\dfrac{\\pi t}{6}\\right)+C\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(d=-24\\cos\\left(\\dfrac{\\pi t}{6}\\right)+C\\)"
+                },
+                {
+                  "explain": "\\(At t = 0\\) the depth is 2.",
+                  "work": "\\(2=-24\\cos0+C\\)"
+                },
+                {
+                  "explain": "Solve for C.",
+                  "work": "\\(C=26\\)"
+                },
+                {
+                  "explain": "Write the equation.",
+                  "work": "\\(d=26-24\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets to solve for C. C has the wrong sign. D does not integrate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initially",
+                  "note": "Gives C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "31a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(d=26-24\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\)",
+                "\\(d=2-24\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\)",
+                "\\(d=26+24\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\)",
+                "\\(d=2+4\\pi\\sin\\left(\\dfrac{\\pi t}{6}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2022-adv-q31b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Georgia goes swimming 3 hours after Maya. Find the depth of water at this time.",
+              "hint": "Substitute \\(t=3\\).",
+              "steps": [
+                {
+                  "explain": "Three hours after means \\(t = 3\\).",
+                  "work": "\\(t=3\\)"
+                },
+                {
+                  "explain": "Substitute into the depth equation.",
+                  "work": "\\(d=26-24\\cos\\left(\\dfrac{3\\pi}{6}\\right)\\)"
+                },
+                {
+                  "explain": "The cosine of a right angle is zero.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{2}=0\\)"
+                },
+                {
+                  "explain": "So the depth is the constant term.",
+                  "work": "\\(d=26\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2 is the starting depth and 50 the maximum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "3 hours after",
+                  "note": "\\(t = 3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "31b",
+                "origin": "teacher"
+              },
+              "options": [
+                "26 m",
+                "2 m",
+                "50 m",
+                "14 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "31",
             "origin": "teacher"
           }
         }

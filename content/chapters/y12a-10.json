@@ -6797,6 +6797,69 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2022-adv-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Alex recorded the number of runs scored by each member of his cricket team this season. The results were: 25, 85, 96, 104, 110, 122, 124, 129, 144, 144, 160, 205. According to these results:",
+          "hint": "Find \\(Q_1\\), \\(Q_3\\) and the two fences.",
+          "steps": [
+            {
+              "explain": "The scores are already in order. There are 12, so each half has 6 scores.",
+              "work": "Lower half: 25, 85, 96, 104, 110, 122\nUpper half: 124, 129, 144, 144, 160, 205"
+            },
+            {
+              "explain": "\\(Q_1\\) is the median of the lower half.",
+              "work": "\\(Q_1=\\dfrac{96+104}{2}=100\\)"
+            },
+            {
+              "explain": "Q₃ is the median of the upper half.",
+              "work": "\\(Q_3=\\dfrac{144+144}{2}=144\\)"
+            },
+            {
+              "explain": "The interquartile range is the difference.",
+              "work": "\\(IQR=Q_3-Q_1=144-100=44\\)"
+            },
+            {
+              "explain": "A low outlier is below the lower fence.",
+              "work": "\\(Q_1-1.5\\times IQR=100-66=34\\)"
+            },
+            {
+              "explain": "A high outlier is above the upper fence.",
+              "work": "\\(Q_3+1.5\\times IQR=144+66=210\\)"
+            },
+            {
+              "explain": "Compare the smallest and largest scores with the fences.",
+              "work": "\\(25<34\\quad\\text{(outlier)}\\)\n\\(205<210\\quad\\text{(not an outlier)}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "205 is inside the upper fence, so only 25 is an outlier."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "According to these results",
+              "note": "Use the \\(1.5 \\times\\) IQR rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "Both 25 and 205 are outliers",
+            "Only 25 is an outlier",
+            "Only 205 is an outlier",
+            "There are no outliers"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -15534,6 +15597,187 @@
             "school": "Blacktown Boys High School",
             "grade": "12",
             "number": "29",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2022-adv-q33",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Chloe records the lifespan of termites, and determines the that the number of weeks a termite lives can be modelled by the function: \\(f(x)=\\dfrac45-\\dfrac{x^2}{45}\\) for \\(3\\le x\\le6\\).",
+          "parts": [
+            {
+              "id": "caringbah2022-adv-q33a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(f(x)\\) is a probability density function.",
+              "hint": "Check two conditions: never negative, and total area 1.",
+              "steps": [
+                {
+                  "explain": "The function decreases on the interval, so its smallest value is at \\(x = 6\\).",
+                  "work": "\\(f(6)=\\dfrac45-\\dfrac{36}{45}=0\\)"
+                },
+                {
+                  "explain": "So it is never negative on the domain.",
+                  "work": "\\(f(x)\\ge0\\)"
+                },
+                {
+                  "explain": "Integrate over the domain.",
+                  "work": "\\(\\int_3^6\\left(\\dfrac45-\\dfrac{x^2}{45}\\right)dx=\\left[\\dfrac{4x}{5}-\\dfrac{x^3}{135}\\right]_3^6\\)"
+                },
+                {
+                  "explain": "Substitute 6.",
+                  "work": "\\(\\dfrac{24}{5}-\\dfrac{216}{135}=\\dfrac{16}{5}\\)"
+                },
+                {
+                  "explain": "Substitute 3.",
+                  "work": "\\(\\dfrac{12}{5}-\\dfrac{27}{135}=\\dfrac{11}{5}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\dfrac{16}{5}-\\dfrac{11}{5}=1\\)"
+                },
+                {
+                  "explain": "Both conditions hold.",
+                  "work": "\\(f(x)\\) is a probability density function."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "probability density function",
+                  "note": "Two conditions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "33a",
+                "origin": "teacher"
+              },
+              "answer": "\\(f(x)\\ge0\\) on \\([3,6]\\) since \\(f(6)=0\\) and \\(f\\) decreases; \\(\\int_3^6f(x)\\,dx=1\\).",
+              "manual": true
+            },
+            {
+              "id": "caringbah2022-adv-q33b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the CDF (Cumulative Distribution Function).",
+              "hint": "Integrate from 3 up to \\(x\\).",
+              "steps": [
+                {
+                  "explain": "The CDF is the area from the start of the domain up to x.",
+                  "work": "\\(F(x)=\\int_3^x\\left(\\dfrac45-\\dfrac{t^2}{45}\\right)dt\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{4t}{5}-\\dfrac{t^3}{135}\\right]_3^x\\)"
+                },
+                {
+                  "explain": "Subtract the value at 3.",
+                  "work": "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}-\\dfrac{11}{5}\\)"
+                },
+                {
+                  "explain": "Check the end values.",
+                  "work": "\\(F(3)=0,\\quad F(6)=1\\)"
+                },
+                {
+                  "explain": "State the outside values.",
+                  "work": "\\(F = 0\\) for \\(x < 3\\) and \\(F = 1\\) for \\(x > 6\\)."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the lower limit. C differentiates. D integrates \\(x^{2}\\) wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "CDF",
+                  "note": "\\(F(3) = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "33b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}-\\dfrac{11}{5}\\)",
+                "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}\\)",
+                "\\(F(x)=-\\dfrac{2x}{45}\\)",
+                "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{45}-\\dfrac{9}{5}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2022-adv-q33c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the mean lifespan of a termite.",
+              "hint": "Integrate \\(x\\,f(x)\\).",
+              "steps": [
+                {
+                  "explain": "The mean is the integral of x times the density.",
+                  "work": "\\(\\mu=\\int_3^6\\left(\\dfrac{4x}{5}-\\dfrac{x^3}{45}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\left[\\dfrac{2x^2}{5}-\\dfrac{x^4}{180}\\right]_3^6\\)"
+                },
+                {
+                  "explain": "Substitute 6.",
+                  "work": "\\(14.4-7.2=7.2\\)"
+                },
+                {
+                  "explain": "Substitute 3.",
+                  "work": "\\(3.6-0.45=3.15\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\mu=4.05\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4.50 is the middle of the domain."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mean",
+                  "note": "Weight by x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "33c",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.05 weeks",
+                "4.50 weeks",
+                "3.90 weeks",
+                "5.00 weeks"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "33",
             "origin": "teacher"
           }
         }
@@ -26776,6 +27020,57 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2022-adv-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Julie sells lolly bags at a market stall. The bags have a mean weight of 105 g and a standard deviation of 2.5 g. Julie offers a money back refund for any bag under 100 g. If the weights are normally distributed, and she sells 200 lolly bags, how many times will she have to refund customers?",
+          "hint": "Find the z-score of 100 g and use the empirical rule.",
+          "steps": [
+            {
+              "explain": "Turn 100 g into a z-score.",
+              "work": "\\(z=\\dfrac{100-105}{2.5}=-2\\)"
+            },
+            {
+              "explain": "About 95% of values lie within two standard deviations.",
+              "work": "\\(P(-2<Z<2)\\approx95\\%\\)"
+            },
+            {
+              "explain": "The remaining 5% is shared equally by both tails.",
+              "work": "\\(P(Z<-2)\\approx2.5\\%\\)"
+            },
+            {
+              "explain": "Apply this to 200 bags.",
+              "work": "\\(0.025\\times200=5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "10 counts both tails."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "under 100 g",
+              "note": "One tail only."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "28",
+            "origin": "teacher"
+          },
+          "options": [
+            "5",
+            "10",
+            "4",
+            "1"
+          ],
+          "answer": 0
         }
       ]
     }

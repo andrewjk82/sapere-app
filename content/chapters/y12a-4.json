@@ -2981,6 +2981,65 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "caringbah2022-adv-q16",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(2e^{2x}-e^x=0\\).",
+          "hint": "Factor out \\(e^x\\).",
+          "steps": [
+            {
+              "explain": "Both terms share a factor of e to the x.",
+              "work": "\\(e^x(2e^x-1)=0\\)"
+            },
+            {
+              "explain": "A product is zero when one factor is zero.",
+              "work": "\\(e^x=0\\quad\\text{or}\\quad2e^x-1=0\\)"
+            },
+            {
+              "explain": "An exponential is never zero, so reject the first.",
+              "work": "\\(e^x>0\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(e^x=\\dfrac12\\)"
+            },
+            {
+              "explain": "Take the natural logarithm.",
+              "work": "\\(x=\\ln\\dfrac12=-\\ln2\\)"
+            },
+            {
+              "explain": "Check by substituting.",
+              "work": "\\(2\\times\\dfrac14-\\dfrac12=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\ln 2\\) has the wrong sign. \\(e^x = 0\\) has no solution, so \\(x = 0\\) is not included."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "\\(e^x > 0\\) always."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=-\\ln2\\)",
+            "\\(x=\\ln2\\)",
+            "\\(x=0\\) or \\(x=-\\ln2\\)",
+            "\\(x=\\dfrac12\\)"
+          ],
+          "answer": 0
         }
       ]
     },

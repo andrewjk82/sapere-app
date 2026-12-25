@@ -5487,6 +5487,125 @@
             "\\(\\dfrac{1}{3}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "caringbah2022-adv-q15",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Mia randomly selects two socks from a draw containing thirteen white socks and seven black socks without replacement.",
+          "parts": [
+            {
+              "id": "caringbah2022-adv-q15a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the probability of selecting a matching pair of colours.",
+              "hint": "A matching pair is white-white or black-black.",
+              "steps": [
+                {
+                  "explain": "There are 20 socks. After one is taken, 19 remain.",
+                  "work": "\\(13+7=20\\)"
+                },
+                {
+                  "explain": "Probability of white then white.",
+                  "work": "\\(\\dfrac{13}{20}\\times\\dfrac{12}{19}=\\dfrac{156}{380}\\)"
+                },
+                {
+                  "explain": "Probability of black then black.",
+                  "work": "\\(\\dfrac{7}{20}\\times\\dfrac{6}{19}=\\dfrac{42}{380}\\)"
+                },
+                {
+                  "explain": "These cannot both happen, so add.",
+                  "work": "\\(\\dfrac{156+42}{380}=\\dfrac{198}{380}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{99}{190}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{91}{190}\\) is the chance of different colours. \\(\\dfrac{39}{95}\\) counts only white pairs."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "matching pair",
+                  "note": "Add the two cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{99}{190}\\)",
+                "\\(\\dfrac{91}{190}\\)",
+                "\\(\\dfrac{109}{200}\\)",
+                "\\(\\dfrac{39}{95}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "caringbah2022-adv-q15b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the probability of not selecting a pair of black socks.",
+              "hint": "Use the complement.",
+              "steps": [
+                {
+                  "explain": "The complement of 'not a black pair' is 'a black pair'.",
+                  "work": "\\(P=1-P(BB)\\)"
+                },
+                {
+                  "explain": "Find the probability of two black socks.",
+                  "work": "\\(P(BB)=\\dfrac{7}{20}\\times\\dfrac{6}{19}=\\dfrac{21}{190}\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-\\dfrac{21}{190}=\\dfrac{169}{190}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{21}{190}\\) is the black pair itself. \\(\\dfrac{351}{400}\\) assumes replacement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "not",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+                "school": "Caringbah High School",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{169}{190}\\)",
+                "\\(\\dfrac{21}{190}\\)",
+                "\\(\\dfrac{91}{190}\\)",
+                "\\(\\dfrac{351}{400}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Caringbah High School 2022 Trial HSC Mathematics Advanced",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
         }
       ]
     },
