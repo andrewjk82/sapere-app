@@ -4795,6 +4795,60 @@
           },
           "answer": "n = 2 gives 8 = 4 × 2. If k(k+2) = 4N then (k+2)(k+4) = k(k+2) + 4(k+2) = 4(N + k + 2). So it holds for all positive even n.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q11c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the principle of mathematical induction to show that \\(9^n+7\\) is divisible by 8 for all integers \\(n\\ge1\\).",
+          "hint": "Write 9ᵏ in terms of the assumption.",
+          "steps": [
+            {
+              "explain": "Prove the first case n = 1.",
+              "work": "\\(9^1+7=16=8\\times2\\)"
+            },
+            {
+              "explain": "Assume the statement is true for n = k, where p is an integer.",
+              "work": "\\(9^k+7=8p\\)\n\\(9^k=8p-7\\)"
+            },
+            {
+              "explain": "Write the expression for n = k + 1 and split the power so that 9ᵏ appears.",
+              "work": "\\(9^{k+1}+7=9\\times9^k+7\\)"
+            },
+            {
+              "explain": "Use the assumption to replace 9ᵏ.",
+              "work": "\\(=9(8p-7)+7\\)"
+            },
+            {
+              "explain": "Expand and simplify.",
+              "work": "\\(=72p-63+7\\)\n\\(=72p-56\\)"
+            },
+            {
+              "explain": "Take out the factor 8. Since 9p − 7 is an integer, the result is divisible by 8.",
+              "work": "\\(=8(9p-7)\\)"
+            },
+            {
+              "explain": "Conclude: true for n = 1, and truth for k gives truth for k + 1, so it is true for all integers n ≥ 1.",
+              "work": "\\(\\therefore\\ 8\\mid 9^n+7\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 8",
+              "note": "Use the assumption inside the next case."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "answer": "Base case n = 1: 9 + 7 = 16 = 8 × 2. Assume \\(9^k+7=8p\\). Then \\(9^{k+1}+7=9(8p-7)+7=8(9p-7)\\), divisible by 8. So it is true for all \\(n\\ge1\\) by induction.",
+          "manual": true
         }
       ]
     }

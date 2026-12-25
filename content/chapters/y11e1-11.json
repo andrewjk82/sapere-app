@@ -2889,6 +2889,129 @@
             "−12"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q11a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given that \\((x-3)\\) and \\((x+2)\\) are factors of \\(f(x)=x^3+x^2+px+q\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-e1-q11ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the values of \\(p\\) and \\(q\\).",
+              "hint": "Each factor gives a zero of f.",
+              "steps": [
+                {
+                  "explain": "The factor theorem says that if (x − a) is a factor then f(a) = 0.",
+                  "work": "\\(f(3)=0,\\quad f(-2)=0\\)"
+                },
+                {
+                  "explain": "Substitute x = 3.",
+                  "work": "\\(27+9+3p+q=0\\)\n\\(3p+q=-36\\)"
+                },
+                {
+                  "explain": "Substitute x = −2.",
+                  "work": "\\(-8+4-2p+q=0\\)\n\\(-2p+q=4\\)"
+                },
+                {
+                  "explain": "Subtract the second equation from the first to remove q.",
+                  "work": "\\(5p=-40\\)\n\\(p=-8\\)"
+                },
+                {
+                  "explain": "Put p back into the first equation.",
+                  "work": "\\(-24+q=-36\\)\n\\(q=-12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the signs reversed. C swaps p and q. D does not give f(−2) = 0."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "values of \\(p\\)",
+                  "note": "Use the factor theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(p=-8,\\ q=-12\\)",
+                "\\(p=8,\\ q=12\\)",
+                "\\(p=-12,\\ q=-8\\)",
+                "\\(p=-6,\\ q=-18\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q11aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Factorise \\(f(x)\\) completely.",
+              "hint": "Find the third factor from the constant term.",
+              "steps": [
+                {
+                  "explain": "With the values from part (i) the polynomial is known.",
+                  "work": "\\(f(x)=x^3+x^2-8x-12\\)"
+                },
+                {
+                  "explain": "Multiply the two known factors.",
+                  "work": "\\((x-3)(x+2)=x^2-x-6\\)"
+                },
+                {
+                  "explain": "The polynomial is a monic cubic, so the remaining factor is (x + c). Compare the constant terms.",
+                  "work": "\\(-6c=-12\\)\n\\(c=2\\)"
+                },
+                {
+                  "explain": "So (x + 2) appears twice. Check the x² term: −3 + 2 + 2 = 1, which is correct.",
+                  "work": "\\(f(x)=(x-3)(x+2)^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the signs reversed. C and D do not expand to the given cubic."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "completely",
+                  "note": "Find all linear factors."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x-3)(x+2)^2\\)",
+                "\\((x+3)(x-2)^2\\)",
+                "\\((x-3)(x+2)(x-2)\\)",
+                "\\((x-3)^2(x+2)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },

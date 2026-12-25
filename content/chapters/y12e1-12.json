@@ -6298,6 +6298,331 @@
             "\\(\\cos x\\cos^{-1}x-\\dfrac{\\sin x}{1+x^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the value of \\(k\\) such that \\(\\displaystyle\\int_0^k\\dfrac{1}{\\sqrt{4-9x^2}}\\,dx=\\dfrac{\\pi}{18}\\)?",
+          "hint": "Use the inverse sine integral with f(x) = 3x.",
+          "steps": [
+            {
+              "explain": "The reference sheet gives the integral of f′(x) over the root of a² − f(x)². Here a = 2 and f(x) = 3x.",
+              "work": "\\(\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
+            },
+            {
+              "explain": "f′(x) = 3 is missing from the numerator, so put in a 3 and balance it with one third.",
+              "work": "\\(\\dfrac{1}{3}\\int_0^k\\dfrac{3}{\\sqrt{4-9x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate and apply the limits. The lower limit gives sin⁻¹0 = 0.",
+              "work": "\\(\\dfrac{1}{3}\\sin^{-1}\\dfrac{3k}{2}\\)"
+            },
+            {
+              "explain": "Set this equal to π/18 and multiply by 3.",
+              "work": "\\(\\sin^{-1}\\dfrac{3k}{2}=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Take the sine of both sides and solve for k.",
+              "work": "\\(\\dfrac{3k}{2}=\\dfrac{1}{2}\\)\n\\(k=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has the wrong sign. B and C come from using the wrong exact value or forgetting the one third."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of \\(k\\)",
+              "note": "Integrate, then solve."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac{\\sqrt3}{6}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(f(x)=\\cos^{-1}\\dfrac{1}{x}+\\text{cosec}^{-1}x\\) for \\(x\\ge1\\).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-e1-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Prove that \\(\\text{cosec}^{-1}x=\\sin^{-1}\\dfrac{1}{x}\\)",
+              "hint": "Name the angle and use cosec = 1/sin.",
+              "steps": [
+                {
+                  "explain": "Give the angle a name so that the inverse can be undone.",
+                  "work": "\\(m=\\text{cosec}^{-1}x\\)\n\\(x=\\text{cosec}\\,m\\)"
+                },
+                {
+                  "explain": "Cosecant is the reciprocal of sine.",
+                  "work": "\\(x=\\dfrac{1}{\\sin m}\\)\n\\(\\sin m=\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "For x ≥ 1 the angle m is between 0 and π/2, which is inside the range of inverse sine.",
+                  "work": "\\(0<m\\le\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So m can be written with inverse sine.",
+                  "work": "\\(m=\\sin^{-1}\\dfrac{1}{x}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Use a substitution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(m=\\text{cosec}^{-1}x\\). Then \\(x=\\text{cosec}\\,m\\), so \\(\\sin m=\\dfrac{1}{x}\\) and \\(m=\\sin^{-1}\\dfrac{1}{x}\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q13aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence, show that \\(f'(x)=0\\).",
+              "hint": "Differentiate each term with the chain rule.",
+              "steps": [
+                {
+                  "explain": "Use part (i) to rewrite the function.",
+                  "work": "\\(f(x)=\\cos^{-1}\\dfrac{1}{x}+\\sin^{-1}\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "Let u = 1/x. Its derivative is needed for the chain rule.",
+                  "work": "\\(u'=-\\dfrac{1}{x^2}\\)"
+                },
+                {
+                  "explain": "Differentiate the inverse cosine term.",
+                  "work": "\\(-\\dfrac{1}{\\sqrt{1-u^2}}\\times u'=\\dfrac{1}{x^2\\sqrt{1-\\dfrac{1}{x^2}}}\\)"
+                },
+                {
+                  "explain": "Differentiate the inverse sine term.",
+                  "work": "\\(\\dfrac{1}{\\sqrt{1-u^2}}\\times u'=-\\dfrac{1}{x^2\\sqrt{1-\\dfrac{1}{x^2}}}\\)"
+                },
+                {
+                  "explain": "The two results are opposites, so their sum is zero for every x > 1.",
+                  "work": "\\(f'(x)=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "The terms cancel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(f(x)=\\cos^{-1}\\dfrac1x+\\sin^{-1}\\dfrac1x\\). The two derivatives are \\(\\dfrac{x^{-2}}{\\sqrt{1-x^{-2}}}\\) and \\(-\\dfrac{x^{-2}}{\\sqrt{1-x^{-2}}}\\), which add to 0 for \\(x>1\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q13aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove the identity: \\(\\cos^{-1}\\dfrac{1}{x}+\\text{cosec}^{-1}x=\\dfrac{\\pi}{2}\\)",
+              "hint": "A function with zero derivative is constant.",
+              "steps": [
+                {
+                  "explain": "From part (ii) the gradient is zero, and f is continuous for x ≥ 1, so f is constant there.",
+                  "work": "\\(f(x)=C\\)"
+                },
+                {
+                  "explain": "A constant can be found from any value. Choose x = 1.",
+                  "work": "\\(C=f(1)=\\cos^{-1}1+\\sin^{-1}1\\)"
+                },
+                {
+                  "explain": "Use the exact values.",
+                  "work": "\\(C=0+\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Therefore the identity holds for all x ≥ 1.",
+                  "work": "\\(\\cos^{-1}\\dfrac{1}{x}+\\text{cosec}^{-1}x=\\dfrac{\\pi}{2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove the identity",
+                  "note": "Evaluate the constant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "13aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(f'(x)=0\\) for \\(x>1\\) and \\(f\\) is continuous for \\(x\\ge1\\), so \\(f\\) is constant. \\(f(1)=\\cos^{-1}1+\\sin^{-1}1=\\dfrac{\\pi}{2}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-e1-q14ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Differentiate \\(y=x\\cos^{-1}x\\), with respect to \\(x\\).",
+              "hint": "Use the product rule.",
+              "steps": [
+                {
+                  "explain": "The function is a product, so use (uv)′ = u′v + uv′.",
+                  "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
+                },
+                {
+                  "explain": "Differentiate each factor.",
+                  "work": "\\(u'=1\\)\n\\(v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Substitute into the product rule.",
+                  "work": "\\(y'=1\\times\\cos^{-1}x+x\\times\\left(-\\dfrac{1}{\\sqrt{1-x^2}}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y'=\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the wrong sign. C differentiates only one factor. D loses the x in the second term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Product rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)",
+                "\\(\\cos^{-1}x+\\dfrac{x}{\\sqrt{1-x^2}}\\)",
+                "\\(-\\dfrac{1}{\\sqrt{1-x^2}}\\)",
+                "\\(\\cos^{-1}x-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, find \\(\\displaystyle\\int\\cos^{-1}x\\,dx\\). You may use the substitution \\(u=1-x^2\\).",
+              "hint": "Integrate the result of part (i).",
+              "steps": [
+                {
+                  "explain": "Integrating the derivative from part (i) gives the original function back.",
+                  "work": "\\(x\\cos^{-1}x=\\int\\cos^{-1}x\\,dx-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "Make the wanted integral the subject.",
+                  "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+                },
+                {
+                  "explain": "Let u = 1 − x².",
+                  "work": "\\(du=-2x\\,dx\\)"
+                },
+                {
+                  "explain": "Rewrite and integrate the remaining integral.",
+                  "work": "\\(-\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}\\,du=-\\sqrt u\\)"
+                },
+                {
+                  "explain": "Replace u and add the constant.",
+                  "work": "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the sign wrong. C keeps an extra half. D is not an antiderivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)",
+                "\\(x\\cos^{-1}x+\\sqrt{1-x^2}+C\\)",
+                "\\(x\\cos^{-1}x-\\dfrac{1}{2}\\sqrt{1-x^2}+C\\)",
+                "\\(x\\cos^{-1}x-x+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11602,6 +11927,61 @@
             "\\(\\dfrac16\\)",
             "\\(-\\dfrac13\\)",
             "\\(\\dfrac13\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Use the substitution \\(u=3+e^x\\) to find the exact value of \\(\\displaystyle\\int_0^{\\ln6}\\dfrac{e^x}{\\sqrt{3+e^x}}\\,dx\\).",
+          "hint": "Change the limits as well as the variable.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution to replace eˣ dx.",
+              "work": "\\(u=3+e^x\\)\n\\(du=e^x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits: put each x-value into u.",
+              "work": "\\(x=0:\\ u=4\\)\n\\(x=\\ln6:\\ u=9\\)"
+            },
+            {
+              "explain": "Rewrite the integral completely in terms of u.",
+              "work": "\\(\\int_4^9u^{-\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Integrate with the power rule.",
+              "work": "\\(\\left[2\\sqrt u\\right]_4^9\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(2\\times3-2\\times2=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the factor 2. C and D use the limits incorrectly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Convert the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(1\\)",
+            "\\(4\\)",
+            "\\(10\\)"
           ],
           "answer": 0
         }
@@ -17450,6 +17830,57 @@
           },
           "answer": "(1 + tan x)² = sec²x + 2 tan x, so the integral is [tan x − 2 ln cos x] = 1 + ln 2.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q14b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^2x\\cos x\\,dx\\).",
+          "hint": "Let u = sin x.",
+          "steps": [
+            {
+              "explain": "cos x is the derivative of sin x, so use a substitution.",
+              "work": "\\(u=\\sin x\\)\n\\(du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0:\\ u=0\\)\n\\(x=\\dfrac{\\pi}{2}:\\ u=1\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int_0^1u^2\\,du\\)"
+            },
+            {
+              "explain": "Integrate and substitute.",
+              "work": "\\(\\left[\\dfrac{u^3}{3}\\right]_0^1=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign wrong. C forgets to divide by 3. D integrates u instead of u²."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Use substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(-\\dfrac{1}{3}\\)",
+            "\\(1\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

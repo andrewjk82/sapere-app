@@ -11580,6 +11580,183 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "From a point \\(O\\) on horizontal ground, a particle \\(P\\) is projected under gravity with speed \\(V\\) in a direction making an angle \\(\\alpha\\) with the horizontal. The particle strikes the ground again at the point \\(A\\). The equations of motion of \\(P\\) are \\(x=Vt\\cos\\alpha\\) and \\(y=-\\dfrac{1}{2}gt^2+Vt\\sin\\alpha\\). (Do NOT prove these).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 180\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"338.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,150.0 337.0,153.2 337.0,146.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"40.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 43.2,20.0 36.8,20.0\" fill=\"#1e293b\"/><polyline points=\"40.0,150.0 42.8,146.6 45.6,143.3 48.4,140.1 51.2,136.9 54.0,133.8 56.8,130.8 59.6,127.9 62.4,125.0 65.2,122.2 68.0,119.4 70.8,116.7 73.6,114.1 76.4,111.5 79.2,109.1 82.0,106.7 84.8,104.3 87.6,102.0 90.4,99.8 93.2,97.7 96.0,95.6 98.8,93.6 101.6,91.7 104.4,89.8 107.2,88.0 110.0,86.2 112.8,84.6 115.6,83.0 118.4,81.5 121.2,80.0 124.0,78.6 126.8,77.3 129.6,76.0 132.4,74.8 135.2,73.7 138.0,72.7 140.8,71.7 143.6,70.7 146.4,69.9 149.2,69.1 152.0,68.4 154.8,67.8 157.6,67.2 160.4,66.7 163.2,66.2 166.0,65.8 168.8,65.5 171.6,65.3 174.4,65.1 177.2,65.0 180.0,65.0 182.8,65.0 185.6,65.1 188.4,65.3 191.2,65.5 194.0,65.8 196.8,66.2 199.6,66.7 202.4,67.2 205.2,67.8 208.0,68.4 210.8,69.1 213.6,69.9 216.4,70.7 219.2,71.7 222.0,72.7 224.8,73.7 227.6,74.8 230.4,76.0 233.2,77.3 236.0,78.6 238.8,80.0 241.6,81.5 244.4,83.0 247.2,84.6 250.0,86.2 252.8,88.0 255.6,89.8 258.4,91.7 261.2,93.6 264.0,95.6 266.8,97.7 269.6,99.8 272.4,102.0 275.2,104.3 278.0,106.6 280.8,109.1 283.6,111.5 286.4,114.1 289.2,116.7 292.0,119.4 294.8,122.2 297.6,125.0 300.4,127.9 303.2,130.8 306.0,133.8 308.8,136.9 311.6,140.1 314.4,143.3 317.2,146.6 320.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"100.8\" y2=\"63.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"105.0,58.0 102.7,67.4 96.9,63.3\" fill=\"#1e293b\"/><polyline points=\"82.0,150.0 82.0,148.0 81.8,146.0 81.6,144.0 81.2,142.0 80.8,140.1 80.3,138.1 79.7,136.2 79.0,134.3 78.2,132.5 77.3,130.7 76.3,128.9 75.3,127.2 74.2,125.6 72.9,124.0 71.7,122.4 70.3,120.9 68.9,119.5 67.4,118.2 65.8,116.9 64.2,115.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"100.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">V</text><text x=\"34.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"320.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"354.0\" y=\"154.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"28.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><circle cx=\"40.0\" cy=\"150.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"320.0\" cy=\"150.0\" r=\"2.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-e1-q15ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find an expression for the time of flight.",
+              "hint": "The particle lands when y = 0.",
+              "steps": [
+                {
+                  "explain": "At the landing point the height is zero.",
+                  "work": "\\(y=0\\)"
+                },
+                {
+                  "explain": "Substitute and factorise out t.",
+                  "work": "\\(t\\left(V\\sin\\alpha-\\dfrac{1}{2}gt\\right)=0\\)"
+                },
+                {
+                  "explain": "t = 0 is the launch, so take the other factor.",
+                  "work": "\\(V\\sin\\alpha=\\dfrac{1}{2}gt\\)"
+                },
+                {
+                  "explain": "Solve for t.",
+                  "work": "\\(t=\\dfrac{2V\\sin\\alpha}{g}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the time to the highest point. C uses cosine. D leaves out the angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "time of flight",
+                  "note": "Set y = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{2V\\sin\\alpha}{g}\\)",
+                "\\(\\dfrac{V\\sin\\alpha}{g}\\)",
+                "\\(\\dfrac{2V\\cos\\alpha}{g}\\)",
+                "\\(\\dfrac{2V}{g}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q15aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the distance \\(OA=\\dfrac{V^2\\sin2\\alpha}{g}\\).",
+              "hint": "Put the time of flight into x.",
+              "steps": [
+                {
+                  "explain": "OA is the horizontal distance at the time of flight.",
+                  "work": "\\(OA=Vt\\cos\\alpha\\)"
+                },
+                {
+                  "explain": "Substitute the time from part (i).",
+                  "work": "\\(OA=V\\cos\\alpha\\times\\dfrac{2V\\sin\\alpha}{g}\\)"
+                },
+                {
+                  "explain": "Collect the terms.",
+                  "work": "\\(OA=\\dfrac{V^2(2\\sin\\alpha\\cos\\alpha)}{g}\\)"
+                },
+                {
+                  "explain": "Use the double angle formula.",
+                  "work": "\\(OA=\\dfrac{V^2\\sin2\\alpha}{g}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use the range."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(OA=V\\cos\\alpha\\times\\dfrac{2V\\sin\\alpha}{g}=\\dfrac{V^2\\sin2\\alpha}{g}\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q15aiii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "At the instant when \\(P\\) is at the highest point of its path, a second particle \\(Q\\) is projected from \\(O\\) with speed \\(U\\) in a direction making an angle \\(\\beta\\) with the horizontal. The particle \\(Q\\) strikes the ground at \\(A\\) at the same instant as \\(P\\). Given that \\(\\tan\\alpha=\\dfrac{4}{3}\\), show that \\(U=\\dfrac{2\\sqrt{10}\\,V}{5}\\).",
+              "hint": "Q has only half of P's flight time.",
+              "steps": [
+                {
+                  "explain": "Draw a right triangle for tan α = 4/3. The hypotenuse is 5.",
+                  "work": "\\(\\sin\\alpha=\\dfrac{4}{5},\\quad\\cos\\alpha=\\dfrac{3}{5}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 165 160\" width=\"100%\" height=\"auto\" style=\"max-width:165px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M30.0 130.0 L105.0 130.0 L105.0 30.0Z\" fill=\"#fef3c7\" fill-opacity=\"0.7\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"105.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"130.0\" x2=\"105.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"105.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"95.0,130.0 95.0,120.0 105.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"67.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"123.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"49.5\" y=\"72.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the range of P.",
+                  "work": "\\(OA=\\dfrac{2V^2}{g}\\times\\dfrac{4}{5}\\times\\dfrac{3}{5}=\\dfrac{24V^2}{25g}\\)"
+                },
+                {
+                  "explain": "Find the flight time of P.",
+                  "work": "\\(T_P=\\dfrac{2V}{g}\\times\\dfrac{4}{5}=\\dfrac{8V}{5g}\\)"
+                },
+                {
+                  "explain": "Q starts when P is at the top, which is half way through, and they land together.",
+                  "work": "\\(T_Q=\\dfrac{4V}{5g}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 365 180\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"338.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,150.0 337.0,153.2 337.0,146.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"40.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 43.2,20.0 36.8,20.0\" fill=\"#1e293b\"/><polyline points=\"40.0,150.0 42.8,146.6 45.6,143.3 48.4,140.1 51.2,136.9 54.0,133.8 56.8,130.8 59.6,127.9 62.4,125.0 65.2,122.2 68.0,119.4 70.8,116.7 73.6,114.1 76.4,111.5 79.2,109.1 82.0,106.7 84.8,104.3 87.6,102.0 90.4,99.8 93.2,97.7 96.0,95.6 98.8,93.6 101.6,91.7 104.4,89.8 107.2,88.0 110.0,86.2 112.8,84.6 115.6,83.0 118.4,81.5 121.2,80.0 124.0,78.6 126.8,77.3 129.6,76.0 132.4,74.8 135.2,73.7 138.0,72.7 140.8,71.7 143.6,70.7 146.4,69.9 149.2,69.1 152.0,68.4 154.8,67.8 157.6,67.2 160.4,66.7 163.2,66.2 166.0,65.8 168.8,65.5 171.6,65.3 174.4,65.1 177.2,65.0 180.0,65.0 182.8,65.0 185.6,65.1 188.4,65.3 191.2,65.5 194.0,65.8 196.8,66.2 199.6,66.7 202.4,67.2 205.2,67.8 208.0,68.4 210.8,69.1 213.6,69.9 216.4,70.7 219.2,71.7 222.0,72.7 224.8,73.7 227.6,74.8 230.4,76.0 233.2,77.3 236.0,78.6 238.8,80.0 241.6,81.5 244.4,83.0 247.2,84.6 250.0,86.2 252.8,88.0 255.6,89.8 258.4,91.7 261.2,93.6 264.0,95.6 266.8,97.7 269.6,99.8 272.4,102.0 275.2,104.3 278.0,106.6 280.8,109.1 283.6,111.5 286.4,114.1 289.2,116.7 292.0,119.4 294.8,122.2 297.6,125.0 300.4,127.9 303.2,130.8 306.0,133.8 308.8,136.9 311.6,140.1 314.4,143.3 317.2,146.6 320.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"100.8\" y2=\"63.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"105.0,58.0 102.7,67.4 96.9,63.3\" fill=\"#1e293b\"/><polyline points=\"82.0,150.0 82.0,148.0 81.8,146.0 81.6,144.0 81.2,142.0 80.8,140.1 80.3,138.1 79.7,136.2 79.0,134.3 78.2,132.5 77.3,130.7 76.3,128.9 75.3,127.2 74.2,125.6 72.9,124.0 71.7,122.4 70.3,120.9 68.9,119.5 67.4,118.2 65.8,116.9 64.2,115.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"100.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">V</text><text x=\"34.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"320.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"354.0\" y=\"154.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"28.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><circle cx=\"40.0\" cy=\"150.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"320.0\" cy=\"150.0\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"65.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"180.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">top: t = 4V/(5g)</text><polyline points=\"40.0,150.0 42.8,148.8 45.6,147.6 48.4,146.5 51.2,145.4 54.0,144.3 56.8,143.2 59.6,142.2 62.4,141.2 65.2,140.2 68.0,139.2 70.8,138.3 73.6,137.3 76.4,136.4 79.2,135.6 82.0,134.7 84.8,133.9 87.6,133.1 90.4,132.3 93.2,131.5 96.0,130.8 98.8,130.1 101.6,129.4 104.4,128.7 107.2,128.1 110.0,127.5 112.8,126.9 115.6,126.3 118.4,125.8 121.2,125.3 124.0,124.8 126.8,124.3 129.6,123.9 132.4,123.5 135.2,123.1 138.0,122.7 140.8,122.4 143.6,122.0 146.4,121.7 149.2,121.5 152.0,121.2 154.8,121.0 157.6,120.8 160.4,120.6 163.2,120.4 166.0,120.3 168.8,120.2 171.6,120.1 174.4,120.0 177.2,120.0 180.0,120.0 182.8,120.0 185.6,120.0 188.4,120.1 191.2,120.2 194.0,120.3 196.8,120.4 199.6,120.6 202.4,120.8 205.2,121.0 208.0,121.2 210.8,121.5 213.6,121.7 216.4,122.0 219.2,122.4 222.0,122.7 224.8,123.1 227.6,123.5 230.4,123.9 233.2,124.3 236.0,124.8 238.8,125.3 241.6,125.8 244.4,126.3 247.2,126.9 250.0,127.5 252.8,128.1 255.6,128.7 258.4,129.4 261.2,130.1 264.0,130.8 266.8,131.5 269.6,132.3 272.4,133.1 275.2,133.9 278.0,134.7 280.8,135.6 283.6,136.4 286.4,137.3 289.2,138.3 292.0,139.2 294.8,140.2 297.6,141.2 300.4,142.2 303.2,143.2 306.0,144.3 308.8,145.4 311.6,146.5 314.4,147.6 317.2,148.8 320.0,150.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q: speed U, angle β</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Q travels the horizontal distance OA in this time.",
+                  "work": "\\(U\\cos\\beta\\times\\dfrac{4V}{5g}=\\dfrac{24V^2}{25g}\\)\n\\(U\\cos\\beta=\\dfrac{6V}{5}\\)"
+                },
+                {
+                  "explain": "Q returns to ground level after this time, so its height is zero.",
+                  "work": "\\(0=U\\sin\\beta\\,T_Q-\\dfrac{1}{2}gT_Q^2\\)\n\\(U\\sin\\beta=\\dfrac{gT_Q}{2}=\\dfrac{2V}{5}\\)"
+                },
+                {
+                  "explain": "Square and add to remove β.",
+                  "work": "\\(U^2=\\dfrac{36V^2}{25}+\\dfrac{4V^2}{25}=\\dfrac{40V^2}{25}\\)"
+                },
+                {
+                  "explain": "Take the positive square root.",
+                  "work": "\\(U=\\dfrac{2\\sqrt{10}\\,V}{5}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "same instant",
+                  "note": "Compare the flight times."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin\\alpha=\\dfrac45\\), \\(\\cos\\alpha=\\dfrac35\\), so \\(OA=\\dfrac{24V^2}{25g}\\) and \\(Q\\) flies for \\(\\dfrac{4V}{5g}\\). Then \\(U\\cos\\beta=\\dfrac{6V}{5}\\), \\(U\\sin\\beta=\\dfrac{2V}{5}\\), so \\(U^2=\\dfrac{40V^2}{25}\\) and \\(U=\\dfrac{2\\sqrt{10}V}{5}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     }

@@ -4827,6 +4827,57 @@
             "D: \\([-2,2]\\), R: \\([0,3\\pi]\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of the function \\(f(x)=2\\cos^{-1}2x\\)?",
+          "hint": "Ask which inputs inverse cosine accepts.",
+          "steps": [
+            {
+              "explain": "The domain is the set of x-values that can be put into the function. Inverse cosine only accepts numbers from −1 to 1.",
+              "work": "\\(-1\\le u\\le1\\ \\text{for}\\ \\cos^{-1}u\\)"
+            },
+            {
+              "explain": "Here the number going into inverse cosine is 2x, so 2x must lie in that interval.",
+              "work": "\\(-1\\le 2x\\le1\\)"
+            },
+            {
+              "explain": "Divide all three parts by 2. The number is positive, so the inequality signs stay the same.",
+              "work": "\\(-\\dfrac{1}{2}\\le x\\le\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "The factor 2 in front only stretches the graph vertically, so it changes the range and not the domain.",
+              "work": "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A ignores the 2 inside. B multiplies by 2 instead of dividing. C is the range of inverse cosine before stretching."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Look inside the inverse function."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\([-1,1]\\)",
+            "\\([-2,2]\\)",
+            "\\([0,\\pi]\\)",
+            "\\(\\left[-\\dfrac{1}{2},\\dfrac{1}{2}\\right]\\)"
+          ],
+          "answer": 3
         }
       ]
     }

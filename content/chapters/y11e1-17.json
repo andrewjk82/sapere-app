@@ -6967,6 +6967,114 @@
           },
           "answer": "The 4 losses split the season into 5 blocks of consecutive wins. 16 wins in 5 blocks means some block has at least ⌈16/5⌉ = 4 wins (pigeonhole principle).",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Gina has 11 jars of paint, each containing a different coloured paint. One of these jars contains sky-blue paint colour. She is to select a group of five of these paints and then arrange to colour the five stars shown below. Each star is to be painted in a different colour. The sky-blue colour is to be included in any group that Gina selects, and it can be used to paint any star except the star in the centre. In how many different ways can she paint these five stars?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 65\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 15.0 L35.1 28.2 L21.0 28.8 L32.0 37.6 L28.2 51.2 L40.0 43.4 L51.8 51.2 L48.0 37.6 L59.0 28.8 L44.9 28.2Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"40.0,15.0 35.1,28.2 21.0,28.8 32.0,37.6 28.2,51.2 40.0,43.4 51.8,51.2 48.0,37.6 59.0,28.8 44.9,28.2 40.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130.0 15.0 L125.1 28.2 L111.0 28.8 L122.0 37.6 L118.2 51.2 L130.0 43.4 L141.8 51.2 L138.0 37.6 L149.0 28.8 L134.9 28.2Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"130.0,15.0 125.1,28.2 111.0,28.8 122.0,37.6 118.2,51.2 130.0,43.4 141.8,51.2 138.0,37.6 149.0,28.8 134.9,28.2 130.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M220.0 15.0 L215.1 28.2 L201.0 28.8 L212.0 37.6 L208.2 51.2 L220.0 43.4 L231.8 51.2 L228.0 37.6 L239.0 28.8 L224.9 28.2Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"220.0,15.0 215.1,28.2 201.0,28.8 212.0,37.6 208.2,51.2 220.0,43.4 231.8,51.2 228.0,37.6 239.0,28.8 224.9,28.2 220.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M310.0 15.0 L305.1 28.2 L291.0 28.8 L302.0 37.6 L298.2 51.2 L310.0 43.4 L321.8 51.2 L318.0 37.6 L329.0 28.8 L314.9 28.2Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"310.0,15.0 305.1,28.2 291.0,28.8 302.0,37.6 298.2,51.2 310.0,43.4 321.8,51.2 318.0,37.6 329.0,28.8 314.9,28.2 310.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M400.0 15.0 L395.1 28.2 L381.0 28.8 L392.0 37.6 L388.2 51.2 L400.0 43.4 L411.8 51.2 L408.0 37.6 L419.0 28.8 L404.9 28.2Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"400.0,15.0 395.1,28.2 381.0,28.8 392.0,37.6 388.2,51.2 400.0,43.4 411.8,51.2 408.0,37.6 419.0,28.8 404.9,28.2 400.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Place the sky-blue paint first.",
+          "steps": [
+            {
+              "explain": "Start with the colour that has a restriction. Sky-blue must be used and cannot go on the centre star, so it has 4 possible stars.",
+              "work": "\\(4\\ \\text{choices}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 90\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 15.0 L35.1 28.2 L21.0 28.8 L32.0 37.6 L28.2 51.2 L40.0 43.4 L51.8 51.2 L48.0 37.6 L59.0 28.8 L44.9 28.2Z\" fill=\"#bae6fd\" fill-opacity=\"1\"/><polyline points=\"40.0,15.0 35.1,28.2 21.0,28.8 32.0,37.6 28.2,51.2 40.0,43.4 51.8,51.2 48.0,37.6 59.0,28.8 44.9,28.2 40.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">blue?</text><path d=\"M130.0 15.0 L125.1 28.2 L111.0 28.8 L122.0 37.6 L118.2 51.2 L130.0 43.4 L141.8 51.2 L138.0 37.6 L149.0 28.8 L134.9 28.2Z\" fill=\"#bae6fd\" fill-opacity=\"1\"/><polyline points=\"130.0,15.0 125.1,28.2 111.0,28.8 122.0,37.6 118.2,51.2 130.0,43.4 141.8,51.2 138.0,37.6 149.0,28.8 134.9,28.2 130.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">blue?</text><path d=\"M220.0 15.0 L215.1 28.2 L201.0 28.8 L212.0 37.6 L208.2 51.2 L220.0 43.4 L231.8 51.2 L228.0 37.6 L239.0 28.8 L224.9 28.2Z\" fill=\"#fecaca\" fill-opacity=\"1\"/><polyline points=\"220.0,15.0 215.1,28.2 201.0,28.8 212.0,37.6 208.2,51.2 220.0,43.4 231.8,51.2 228.0,37.6 239.0,28.8 224.9,28.2 220.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">no</text><path d=\"M310.0 15.0 L305.1 28.2 L291.0 28.8 L302.0 37.6 L298.2 51.2 L310.0 43.4 L321.8 51.2 L318.0 37.6 L329.0 28.8 L314.9 28.2Z\" fill=\"#bae6fd\" fill-opacity=\"1\"/><polyline points=\"310.0,15.0 305.1,28.2 291.0,28.8 302.0,37.6 298.2,51.2 310.0,43.4 321.8,51.2 318.0,37.6 329.0,28.8 314.9,28.2 310.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">blue?</text><path d=\"M400.0 15.0 L395.1 28.2 L381.0 28.8 L392.0 37.6 L388.2 51.2 L400.0 43.4 L411.8 51.2 L408.0 37.6 L419.0 28.8 L404.9 28.2Z\" fill=\"#bae6fd\" fill-opacity=\"1\"/><polyline points=\"400.0,15.0 395.1,28.2 381.0,28.8 392.0,37.6 388.2,51.2 400.0,43.4 411.8,51.2 408.0,37.6 419.0,28.8 404.9,28.2 400.0,15.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">blue?</text></svg>"
+              }
+            },
+            {
+              "explain": "Four stars are left. They take four different colours from the other 10 jars.",
+              "work": "\\(11-1=10\\)"
+            },
+            {
+              "explain": "The stars are in different positions, so order matters. This is a permutation of 4 colours from 10.",
+              "work": "\\({}^{10}P_4\\)"
+            },
+            {
+              "explain": "Multiply the two stages with the multiplication principle.",
+              "work": "\\(4\\times{}^{10}P_4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C choose from all 11 jars, so sky-blue could be left out or repeated. D allows sky-blue on the centre star."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "except the star in the centre",
+              "note": "Deal with the restriction first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\times{}^{11}P_5\\)",
+            "\\(4\\times{}^{10}P_4\\)",
+            "\\(5\\times{}^{11}P_5\\)",
+            "\\(5\\times{}^{10}P_4\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the pigeonhole principle to determine how many integers must be selected from the numbers \\(5,6,7,8,9\\) and \\(10\\) so that at least 2 of the numbers will have a difference of 3?",
+          "hint": "Group the numbers into pairs that differ by 3.",
+          "steps": [
+            {
+              "explain": "The pigeonhole principle needs boxes. Make boxes from the pairs of numbers that differ by 3.",
+              "work": "\\(\\{5,8\\},\\ \\{6,9\\},\\ \\{7,10\\}\\)"
+            },
+            {
+              "explain": "All six numbers are used exactly once, so there are 3 boxes.",
+              "work": "\\(3\\ \\text{boxes}\\)"
+            },
+            {
+              "explain": "In the worst case we take one number from each box, for example 5, 6 and 7. No two of these differ by 3.",
+              "work": "\\(3\\ \\text{numbers are not enough}\\)"
+            },
+            {
+              "explain": "A fourth number must go into a box that already has one, which completes a pair.",
+              "work": "\\(3+1=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D can avoid every pair. C guarantees it but is more than the minimum."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least 2",
+              "note": "Think of the worst case."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(3\\)",
+            "\\(5\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

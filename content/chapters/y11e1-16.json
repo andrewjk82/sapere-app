@@ -7052,6 +7052,157 @@
           },
           "answer": "With t = tan(π/8): 1 = 2t/(1 − t²), so t² + 2t − 1 = 0 and t = −1 ± √2. Since π/8 is acute, t = √2 − 1.",
           "manual": true
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (i), (ii) and (iii).",
+          "parts": [
+            {
+              "id": "stgeorgegirls2021-e1-q15bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By using \\(\\cos4\\theta=2\\cos^22\\theta-1\\), show that: \\(8\\cos^4\\theta-8\\cos^2\\theta+1-\\cos4\\theta=0\\).",
+              "hint": "Replace cos 2θ with 2cos²θ − 1.",
+              "steps": [
+                {
+                  "explain": "Start with the given formula.",
+                  "work": "\\(\\cos4\\theta=2\\cos^22\\theta-1\\)"
+                },
+                {
+                  "explain": "Replace cos 2θ using the double angle formula.",
+                  "work": "\\(\\cos4\\theta=2\\left(2\\cos^2\\theta-1\\right)^2-1\\)"
+                },
+                {
+                  "explain": "Expand the square.",
+                  "work": "\\(=2\\left(4\\cos^4\\theta-4\\cos^2\\theta+1\\right)-1\\)"
+                },
+                {
+                  "explain": "Expand and simplify.",
+                  "work": "\\(=8\\cos^4\\theta-8\\cos^2\\theta+1\\)"
+                },
+                {
+                  "explain": "Subtract cos 4θ from both sides.",
+                  "work": "\\(8\\cos^4\\theta-8\\cos^2\\theta+1-\\cos4\\theta=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Double angle twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos4\\theta=2(2\\cos^2\\theta-1)^2-1=8\\cos^4\\theta-8\\cos^2\\theta+1\\), so the expression is 0.",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q15bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Using part (i) and by letting \\(x=\\cos\\theta\\) into the equation \\(16x^4-16x^2+2-\\sqrt2=0\\), show that \\(\\cos4\\theta=\\dfrac{\\sqrt2}{2}\\).",
+              "hint": "Double the identity from part (i).",
+              "steps": [
+                {
+                  "explain": "Substitute x = cos θ.",
+                  "work": "\\(16\\cos^4\\theta-16\\cos^2\\theta+2-\\sqrt2=0\\)"
+                },
+                {
+                  "explain": "Double the identity of part (i).",
+                  "work": "\\(16\\cos^4\\theta-16\\cos^2\\theta+2=2\\cos4\\theta\\)"
+                },
+                {
+                  "explain": "Replace the first three terms.",
+                  "work": "\\(2\\cos4\\theta-\\sqrt2=0\\)"
+                },
+                {
+                  "explain": "Solve for cos 4θ.",
+                  "work": "\\(\\cos4\\theta=\\dfrac{\\sqrt2}{2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "part (i)",
+                  "note": "Match the coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(16\\cos^4\\theta-16\\cos^2\\theta+2=2\\cos4\\theta\\) by part (i), so \\(2\\cos4\\theta-\\sqrt2=0\\).",
+              "manual": true
+            },
+            {
+              "id": "stgeorgegirls2021-e1-q15biii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence, prove that \\(\\cos^2\\dfrac{\\pi}{16}\\cos^2\\dfrac{7\\pi}{16}=\\dfrac{2-\\sqrt2}{16}\\).",
+              "hint": "Treat the equation as a quadratic in x².",
+              "steps": [
+                {
+                  "explain": "Solve the trig equation from part (ii).",
+                  "work": "\\(4\\theta=\\dfrac{\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4},\\ \\dfrac{15\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Divide by 4.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{16},\\ \\dfrac{7\\pi}{16},\\ \\dfrac{9\\pi}{16},\\ \\dfrac{15\\pi}{16}\\)"
+                },
+                {
+                  "explain": "Let m = x². The equation becomes a quadratic.",
+                  "work": "\\(16m^2-16m+2-\\sqrt2=0\\)"
+                },
+                {
+                  "explain": "Its roots are the values of cos²θ. The angles π/16 and 7π/16 give two different values, so they are the two roots.",
+                  "work": "\\(m=\\cos^2\\dfrac{\\pi}{16},\\quad m=\\cos^2\\dfrac{7\\pi}{16}\\)"
+                },
+                {
+                  "explain": "The product of the roots of am² + bm + c = 0 is c/a.",
+                  "work": "\\(\\cos^2\\dfrac{\\pi}{16}\\cos^2\\dfrac{7\\pi}{16}=\\dfrac{2-\\sqrt2}{16}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+                "school": "St George Girls",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos4\\theta=\\dfrac{\\sqrt2}{2}\\) gives \\(\\theta=\\dfrac{\\pi}{16},\\dfrac{7\\pi}{16},\\ldots\\). With \\(m=x^2\\), \\(16m^2-16m+2-\\sqrt2=0\\) has roots \\(\\cos^2\\dfrac{\\pi}{16}\\) and \\(\\cos^2\\dfrac{7\\pi}{16}\\), so their product is \\(\\dfrac{2-\\sqrt2}{16}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16818,6 +16969,61 @@
             "number": "2a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "stgeorgegirls2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equal to \\(\\sin x+\\sqrt3\\cos x\\)?",
+          "hint": "Expand R sin(x + α) and match coefficients.",
+          "steps": [
+            {
+              "explain": "We want one sine wave, so write the expression as R sin(x + α) and expand it with the compound angle formula.",
+              "work": "\\(R\\sin(x+\\alpha)=R\\cos\\alpha\\sin x+R\\sin\\alpha\\cos x\\)"
+            },
+            {
+              "explain": "Match the number in front of sin x and the number in front of cos x.",
+              "work": "\\(R\\cos\\alpha=1\\)\n\\(R\\sin\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Square and add the two equations. Since cos²α + sin²α = 1, this gives R.",
+              "work": "\\(R^2=1^2+(\\sqrt3)^2=4\\)\n\\(R=2\\)"
+            },
+            {
+              "explain": "Divide the second equation by the first to find α. Both sine and cosine are positive, so α is in the first quadrant.",
+              "work": "\\(\\tan\\alpha=\\sqrt3\\)\n\\(\\alpha=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Write the final form and check at x = 0: both sides equal √3.",
+              "work": "\\(2\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B swaps the sine and cosine coefficients. C and D have the wrong sign, which would make the cos x term negative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Auxiliary angle method."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "St George Girls 2021 Trial HSC Mathematics Extension 1",
+            "school": "St George Girls",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\sin\\left(x+\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(2\\sin\\left(x+\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(2\\sin\\left(x-\\dfrac{\\pi}{3}\\right)\\)",
+            "\\(2\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     }
