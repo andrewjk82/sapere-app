@@ -12393,6 +12393,167 @@
           },
           "answer": "\\(\\tan\\beta=\\cot\\alpha\\).",
           "manual": true
+        },
+        {
+          "id": "penrith2023-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(z=\\cos\\theta+i\\sin\\theta\\).",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q16bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "If \\(z=\\cos\\theta+i\\sin\\theta\\), show that \\(\\sin n\\theta=\\dfrac{1}{2i}\\left(z^n-\\dfrac{1}{z^n}\\right)\\).",
+              "hint": "Use de Moivre for both \\(z^n\\) and \\(z^{-n}\\).",
+              "steps": [
+                {
+                  "explain": "By de Moivre's theorem,",
+                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Also",
+                  "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+                },
+                {
+                  "explain": "Cosine is even and sine is odd.",
+                  "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(z^n-z^{-n}=2i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "Divide by \\(2i\\).",
+                  "work": "\\(\\sin n\\theta=\\dfrac{1}{2i}\\left(z^n-\\dfrac{1}{z^n}\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "de Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(z^n-z^{-n}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)=2i\\sin n\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "penrith2023-ext2-q16bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express \\(\\sin^5\\theta\\) in terms of multiple angles.",
+              "hint": "Expand \\(\\left(z-\\dfrac1z\\right)^5\\).",
+              "steps": [
+                {
+                  "explain": "From part (i) with \\(n=1\\),",
+                  "work": "\\(\\left(z-z^{-1}\\right)^5=(2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
+                },
+                {
+                  "explain": "Expand by the binomial theorem.",
+                  "work": "\\(z^5-5z^3+10z-10z^{-1}+5z^{-3}-z^{-5}\\)"
+                },
+                {
+                  "explain": "Group matching powers.",
+                  "work": "\\((z^5-z^{-5})-5(z^3-z^{-3})+10(z-z^{-1})\\)"
+                },
+                {
+                  "explain": "Use part (i) on each group.",
+                  "work": "\\(2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Divide by \\(32i\\).",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C halves every term; B has the middle sign wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "multiple angles",
+                  "note": "Binomial expansion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\)",
+                "\\(\\dfrac{1}{16}\\sin5\\theta+\\dfrac{5}{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\)",
+                "\\(\\dfrac{1}{32}\\sin5\\theta-\\dfrac{5}{32}\\sin3\\theta+\\dfrac{5}{16}\\sin\\theta\\)",
+                "\\(\\dfrac{1}{16}\\cos5\\theta+\\dfrac{5}{16}\\cos3\\theta+\\dfrac58\\cos\\theta\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q16biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence find \\(\\displaystyle\\int\\sin^5\\theta\\,d\\theta\\).",
+              "hint": "Integrate term by term.",
+              "steps": [
+                {
+                  "explain": "Use the result of part (ii).",
+                  "work": "\\(\\int\\left(\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\right)d\\theta\\)"
+                },
+                {
+                  "explain": "Use \\(\\int\\sin n\\theta\\,d\\theta=-\\dfrac1n\\cos n\\theta\\).",
+                  "work": "\\(-\\dfrac{1}{80}\\cos5\\theta+\\dfrac{5}{48}\\cos3\\theta-\\dfrac58\\cos\\theta+c\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has all signs reversed; C multiplies by \\(n\\); D is not an antiderivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by n."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{1}{80}\\cos5\\theta+\\dfrac{5}{48}\\cos3\\theta-\\dfrac58\\cos\\theta+c\\)",
+                "\\(\\dfrac{1}{80}\\cos5\\theta-\\dfrac{5}{48}\\cos3\\theta+\\dfrac58\\cos\\theta+c\\)",
+                "\\(-\\dfrac{5}{16}\\cos5\\theta+\\dfrac{15}{16}\\cos3\\theta-\\dfrac58\\cos\\theta+c\\)",
+                "\\(\\dfrac16\\sin^6\\theta+c\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17268,6 +17429,125 @@
             "school": "North Sydney Girls",
             "grade": "12",
             "number": "16a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2023-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "If \\(\\omega\\) is a complex cube root of unity, simplify each of the following:",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(\\omega^5\\)",
+              "hint": "Use \\(\\omega^3=1\\).",
+              "steps": [
+                {
+                  "explain": "A cube root of unity satisfies this equation.",
+                  "work": "\\(\\omega^3=1\\)"
+                },
+                {
+                  "explain": "Split the power so that \\(\\omega^3\\) appears.",
+                  "work": "\\(\\omega^5=\\omega^3\\times\\omega^2\\)"
+                },
+                {
+                  "explain": "Replace \\(\\omega^3\\) by 1.",
+                  "work": "\\(\\omega^5=\\omega^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\omega\\) would be \\(\\omega^4\\), and \\(1\\) would be \\(\\omega^6\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\omega^5\\)",
+                  "note": "Reduce the power by 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\omega^2\\)",
+                "\\(\\omega\\)",
+                "\\(1\\)",
+                "\\(-\\omega\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q11aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "\\(1+\\omega^4+\\omega^8\\)",
+              "hint": "Reduce both powers, then use the sum of the three roots.",
+              "steps": [
+                {
+                  "explain": "Factorise \\(\\omega^3-1=0\\).",
+                  "work": "\\((\\omega-1)(\\omega^2+\\omega+1)=0\\)"
+                },
+                {
+                  "explain": "\\(\\omega\\) is complex, so \\(\\omega\\ne1\\) and the second factor must be zero.",
+                  "work": "\\(1+\\omega+\\omega^2=0\\)"
+                },
+                {
+                  "explain": "Reduce \\(\\omega^4\\).",
+                  "work": "\\(\\omega^4=\\omega^3\\cdot\\omega=\\omega\\)"
+                },
+                {
+                  "explain": "Reduce \\(\\omega^8\\).",
+                  "work": "\\(\\omega^8=(\\omega^3)^2\\cdot\\omega^2=\\omega^2\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(1+\\omega+\\omega^2=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3 would need \\(\\omega=1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(1+\\omega^4+\\omega^8\\)",
+                  "note": "1 + ω + ω² = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(0\\)",
+                "\\(1\\)",
+                "\\(3\\)",
+                "\\(-1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "11a",
             "origin": "teacher"
           }
         }

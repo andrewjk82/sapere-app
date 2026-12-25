@@ -5858,6 +5858,65 @@
             "\\(\\mu=-3\\), \\(\\lambda=-2\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "penrith2023-ext2-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The points \\(P\\), \\(Q\\) and \\(R\\) are collinear where \\(\\overrightarrow{OP}=\\underset{\\sim}{i}-\\underset{\\sim}{j}\\), \\(\\overrightarrow{OQ}=-3\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OR}=2\\underset{\\sim}{i}+m\\underset{\\sim}{j}+n\\underset{\\sim}{k}\\) for some constants \\(m\\) and \\(n\\). Which of the following are possible values for \\(m\\) and \\(n\\)?",
+          "hint": "Make \\(\\overrightarrow{PR}\\) a multiple of \\(\\overrightarrow{PQ}\\).",
+          "steps": [
+            {
+              "explain": "Collinear points give parallel vectors, so one displacement is a multiple of the other.",
+              "work": "\\(\\overrightarrow{PR}=\\lambda\\,\\overrightarrow{PQ}\\)"
+            },
+            {
+              "explain": "Find \\(\\overrightarrow{PQ}\\) by subtracting position vectors.",
+              "work": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}0\\cr -3\\cr -1\\end{pmatrix}-\\begin{pmatrix}1\\cr -1\\cr 0\\end{pmatrix}=\\begin{pmatrix}-1\\cr -2\\cr -1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Find \\(\\overrightarrow{PR}\\).",
+              "work": "\\(\\overrightarrow{PR}=\\begin{pmatrix}2\\cr m\\cr n\\end{pmatrix}-\\begin{pmatrix}1\\cr -1\\cr 0\\end{pmatrix}=\\begin{pmatrix}1\\cr m+1\\cr n\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Compare the first components to find \\(\\lambda\\).",
+              "work": "\\(1=\\lambda(-1)\\ \\Rightarrow\\ \\lambda=-1\\)"
+            },
+            {
+              "explain": "Compare the second components.",
+              "work": "\\(m+1=(-1)(-2)=2\\)\n\\(m=1\\)"
+            },
+            {
+              "explain": "Compare the third components.",
+              "work": "\\(n=(-1)(-1)=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other pairs come from sign errors when subtracting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "PR = λ PQ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=-1\\) and \\(n=-1\\)",
+            "\\(m=-1\\) and \\(n=1\\)",
+            "\\(m=1\\) and \\(n=1\\)",
+            "\\(m=1\\) and \\(n=-1\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -15432,6 +15491,180 @@
             "\\(\\left|\\underset{\\sim}{r}-\\begin{pmatrix}-2\\cr 3\\cr 0\\end{pmatrix}\\right|=\\sqrt{12}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Two spheres have the equations \\(\\left|\\underset{\\sim}{r}-\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}\\right|=5\\) and \\(\\left|\\underset{\\sim}{r}-\\begin{pmatrix}-7\\cr 7\\cr 1\\end{pmatrix}\\right|=10\\).",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the distance between the centres of the two spheres. What is the significance of your answer?",
+              "hint": "Compare the distance with the sum of the radii.",
+              "steps": [
+                {
+                  "explain": "Read the centres from the equations.",
+                  "work": "\\(C_1(3,-4,3),\\quad C_2(-7,7,1)\\)"
+                },
+                {
+                  "explain": "Find the displacement between them.",
+                  "work": "\\(\\overrightarrow{C_1C_2}=\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Find its length.",
+                  "work": "\\(\\sqrt{100+121+4}=\\sqrt{225}=15\\)"
+                },
+                {
+                  "explain": "Compare with the radii.",
+                  "work": "\\(r_1+r_2=5+10=15\\)"
+                },
+                {
+                  "explain": "Equal values mean the spheres touch at exactly one point.",
+                  "work": "\\(C_1C_2=r_1+r_2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The radii add to exactly 15, so they neither miss nor overlap."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance between the centres",
+                  "note": "Compare with the sum of radii."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(15\\), so the spheres touch externally at one point",
+                "\\(15\\), so the spheres do not meet",
+                "\\(5\\), so the spheres touch internally",
+                "\\(\\sqrt{225}\\) is less than \\(15\\), so they meet in a circle"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the coordinates of the point/s of contact between the two spheres.",
+              "hint": "The contact point divides the line of centres in the ratio of the radii.",
+              "steps": [
+                {
+                  "explain": "The point lies on \\(C_1C_2\\), 5 units from \\(C_1\\) out of 15.",
+                  "work": "\\(\\overrightarrow{C_1P}=\\dfrac13\\overrightarrow{C_1C_2}\\)"
+                },
+                {
+                  "explain": "Add this to the position of \\(C_1\\).",
+                  "work": "\\(\\overrightarrow{OP}=\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}+\\dfrac13\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "First coordinate.",
+                  "work": "\\(3-\\dfrac{10}{3}=-\\dfrac13\\)"
+                },
+                {
+                  "explain": "Second coordinate.",
+                  "work": "\\(-4+\\dfrac{11}{3}=-\\dfrac13\\)"
+                },
+                {
+                  "explain": "Third coordinate.",
+                  "work": "\\(3-\\dfrac23=\\dfrac73\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses two thirds of the way and C uses the midpoint."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "point/s of contact",
+                  "note": "Ratio 5 : 10."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(-\\dfrac13,-\\dfrac13,\\dfrac73\\right)\\)",
+                "\\(\\left(-\\dfrac{11}{3},\\dfrac{10}{3},\\dfrac53\\right)\\)",
+                "\\(\\left(-2,\\dfrac32,2\\right)\\)",
+                "\\(\\left(\\dfrac13,\\dfrac13,-\\dfrac73\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q12ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vector equation of the line passing through the two centres.",
+              "hint": "A line needs a point and a direction.",
+              "steps": [
+                {
+                  "explain": "Use one centre as the point.",
+                  "work": "\\(C_1(3,-4,3)\\)"
+                },
+                {
+                  "explain": "Use the displacement between the centres as the direction.",
+                  "work": "\\(\\underset{\\sim}{d}=\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Write the line.",
+                  "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps point and direction; C adds the centres; D has sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector equation",
+                  "note": "Point plus λ × direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "12ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-10\\cr 11\\cr -2\\end{pmatrix}+\\lambda\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}3\\cr -4\\cr 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-4\\cr 3\\cr 4\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-7\\cr 7\\cr 1\\end{pmatrix}+\\lambda\\begin{pmatrix}10\\cr 11\\cr 2\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22546,6 +22779,163 @@
             "number": "15a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2023-ext2-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The scalar product of \\(5\\underset{\\sim}{i}+\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\) and \\(3\\underset{\\sim}{i}-4\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\) is:",
+          "hint": "Multiply matching components and add.",
+          "steps": [
+            {
+              "explain": "The scalar product adds the products of matching components.",
+              "work": "\\(a\\cdot b=a_1b_1+a_2b_2+a_3b_3\\)"
+            },
+            {
+              "explain": "Work out each product.",
+              "work": "\\(5\\times3=15\\)\n\\(1\\times(-4)=-4\\)\n\\((-3)\\times7=-21\\)"
+            },
+            {
+              "explain": "Add them.",
+              "work": "\\(15-4-21=-10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values come from sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "scalar product",
+              "note": "Watch the negative signs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(10\\)",
+            "\\(-10\\)",
+            "\\(15\\)",
+            "\\(-15\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "penrith2023-ext2-q13c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A triangle is formed in 3-D space with vertices \\(A(1,-2,3)\\), \\(B(2,0,3)\\) and \\(C(4,2,1)\\). Find the size of \\(\\angle ABC\\), giving your answer to the nearest minute.",
+          "hint": "Both vectors must start at \\(B\\).",
+          "steps": [
+            {
+              "explain": "The angle is at \\(B\\), so use vectors that start at \\(B\\).",
+              "work": "\\(\\overrightarrow{BA}=\\begin{pmatrix}-1\\cr -2\\cr 0\\end{pmatrix},\\quad\\overrightarrow{BC}=\\begin{pmatrix}2\\cr 2\\cr -2\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Scalar product.",
+              "work": "\\(\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=-2-4+0=-6\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(|\\overrightarrow{BA}|=\\sqrt5,\\quad|\\overrightarrow{BC}|=\\sqrt{12}\\)"
+            },
+            {
+              "explain": "Use the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{-6}{\\sqrt{60}}=-\\dfrac{3}{\\sqrt{15}}\\)"
+            },
+            {
+              "explain": "A negative cosine means an obtuse angle.",
+              "work": "\\(\\theta\\approx140.768^\\circ=140^\\circ46'\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(39^\\circ14'\\) uses \\(\\overrightarrow{AB}\\) instead of \\(\\overrightarrow{BA}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "Use vectors from B."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(140^\\circ46'\\)",
+            "\\(39^\\circ14'\\)",
+            "\\(129^\\circ14'\\)",
+            "\\(140^\\circ13'\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q16a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the projection vector of the vector \\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-6\\underset{\\sim}{k}\\) on the line joining the points \\((3,4,2)\\) and \\((5,6,3)\\)?",
+          "hint": "Project onto the direction vector of the line.",
+          "steps": [
+            {
+              "explain": "Find the direction of the line.",
+              "work": "\\(\\underset{\\sim}{b}=\\begin{pmatrix}2\\cr 2\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "The projection of \\(\\underset{\\sim}{a}\\) onto \\(\\underset{\\sim}{b}\\) is",
+              "work": "\\(\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}\\,\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Scalar product.",
+              "work": "\\((2)(2)+(3)(2)+(-6)(1)=4\\)"
+            },
+            {
+              "explain": "Length squared.",
+              "work": "\\(2^2+2^2+1^2=9\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac49\\begin{pmatrix}2\\cr 2\\cr 1\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B divides by the length instead of its square; C projects onto the wrong vector."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projection vector",
+              "note": "(a·b / |b|²) b."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac49\\begin{pmatrix}2\\cr 2\\cr 1\\end{pmatrix}\\)",
+            "\\(\\dfrac43\\begin{pmatrix}2\\cr 2\\cr 1\\end{pmatrix}\\)",
+            "\\(\\dfrac{4}{49}\\begin{pmatrix}2\\cr 3\\cr -6\\end{pmatrix}\\)",
+            "\\(\\dfrac{16}{9}\\begin{pmatrix}2\\cr 2\\cr 1\\end{pmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -26882,6 +27272,150 @@
             "school": "North Sydney Girls",
             "grade": "12",
             "number": "15b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2023-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given \\(A(1,1)\\), \\(B(2,8)\\) and \\(C(-1,5)\\) are the vertices of a triangle:",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q14ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the vector equation of the line passing through \\(A\\) perpendicular to \\(BC\\).",
+              "hint": "The direction must have zero scalar product with \\(\\overrightarrow{BC}\\).",
+              "steps": [
+                {
+                  "explain": "Find \\(\\overrightarrow{BC}\\).",
+                  "work": "\\(\\overrightarrow{BC}=\\begin{pmatrix}-1-2\\cr5-8\\end{pmatrix}=\\begin{pmatrix}-3\\cr-3\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Choose a direction whose scalar product with it is zero.",
+                  "work": "\\(\\begin{pmatrix}1\\cr-1\\end{pmatrix}\\cdot\\begin{pmatrix}-3\\cr-3\\end{pmatrix}=-3+3=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The line goes through \\(A(1,1)\\).",
+                  "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr-1\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is parallel to \\(BC\\); C swaps point and direction; D uses \\(B\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Zero scalar product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr-1\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr1\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr-1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr1\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}2\\cr8\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr-1\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "The orthocentre of a triangle is the point of intersection of the three altitudes of the triangle. Find the coordinates of the orthocentre of the triangle \\(ABC\\).",
+              "hint": "Only two altitudes are needed.",
+              "steps": [
+                {
+                  "explain": "The altitude from \\(A\\) is the line of part (i).",
+                  "work": "\\(x=1+\\lambda,\\quad y=1-\\lambda\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The altitude from \\(B\\) is perpendicular to \\(CA\\).",
+                  "work": "\\(\\overrightarrow{CA}=\\begin{pmatrix}2\\cr-4\\end{pmatrix}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text><line x1=\"250.0\" y1=\"50.0\" x2=\"52.0\" y2=\"149.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"154.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from B</text><circle cx=\"90.0\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "A perpendicular direction is \\((2,1)\\).",
+                  "work": "\\(x=2+2\\mu,\\quad y=8+\\mu\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text><line x1=\"250.0\" y1=\"50.0\" x2=\"52.0\" y2=\"149.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"154.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from B</text><circle cx=\"90.0\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Set the two points equal.",
+                  "work": "\\(1+\\lambda=2+2\\mu\\)\n\\(1-\\lambda=8+\\mu\\)"
+                },
+                {
+                  "explain": "Add the equations.",
+                  "work": "\\(2=10+3\\mu\\ \\Rightarrow\\ \\mu=-\\dfrac83\\)"
+                },
+                {
+                  "explain": "Substitute back.",
+                  "work": "\\(x=2-\\dfrac{16}{3}=-\\dfrac{10}{3}\\)\n\\(y=8-\\dfrac83=\\dfrac{16}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"290.0\" x2=\"303.6\" y2=\"290.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,290.0 302.0,293.2 302.0,286.8\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"308.0\" x2=\"190.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 193.2,28.0 186.8,28.0\" fill=\"#1e293b\"/><text x=\"321.0\" y=\"294.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"190.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"220.0,260.0 250.0,50.0 160.0,140.0 220.0,260.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"260.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"50.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"160.0\" cy=\"140.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"258.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A(1, 1)</text><text x=\"280.0\" y=\"46.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B(2, 8)</text><text x=\"124.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C(−1, 5)</text><line x1=\"256.0\" y1=\"296.0\" x2=\"52.0\" y2=\"92.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"56.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from A</text><line x1=\"250.0\" y1=\"50.0\" x2=\"52.0\" y2=\"149.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"154.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">from B</text><circle cx=\"90.0\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the centroid; the others come from sign errors."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "orthocentre",
+                  "note": "Intersect two altitudes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(-\\dfrac{10}{3},\\dfrac{16}{3}\\right)\\)",
+                "\\(\\left(\\dfrac23,\\dfrac{14}{3}\\right)\\)",
+                "\\(\\left(\\dfrac{10}{3},-\\dfrac{4}{3}\\right)\\)",
+                "\\(\\left(-\\dfrac{13}{3},\\dfrac{19}{3}\\right)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "14c",
             "origin": "teacher"
           }
         }

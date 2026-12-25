@@ -4940,6 +4940,65 @@
             "\\(-\\dfrac{1}{(\\text{Im}\\,z)^2}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "penrith2023-ext2-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{1+i+i^2+i^3+\\ldots+i^{1000}}{1-i+i^2-i^3+\\ldots+i^{1000}}\\).",
+          "hint": "Powers of \\(i\\) repeat every four terms.",
+          "steps": [
+            {
+              "explain": "Four consecutive powers of \\(i\\) add to zero.",
+              "work": "\\(1+i-1-i=0\\)"
+            },
+            {
+              "explain": "Count the terms: powers 0 to 1000 make 1001 terms.",
+              "work": "\\(1001=4\\times250+1\\)"
+            },
+            {
+              "explain": "In the numerator the first 1000 terms cancel in fours, leaving the last term.",
+              "work": "\\(\\text{numerator}=i^{1000}=(i^4)^{250}=1\\)"
+            },
+            {
+              "explain": "The denominator is the same sum with \\(-i\\) in place of \\(i\\). Its groups of four also add to zero.",
+              "work": "\\(1-i-1+i=0\\)"
+            },
+            {
+              "explain": "So the denominator also equals its last term.",
+              "work": "\\(\\text{denominator}=i^{1000}=1\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac11=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0 forgets the one term left over."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Group in fours."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(-1\\)",
+            "\\(i\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16138,6 +16197,252 @@
             "\\(z=e^{\\frac{3\\pi}{4}i}\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following numbers is a 6th root of \\(i\\)?",
+          "hint": "A root of a number with modulus 1 also has modulus 1.",
+          "steps": [
+            {
+              "explain": "The number \\(i\\) has modulus 1, so every sixth root has modulus 1.",
+              "work": "\\(|z^6|=|i|=1\\ \\Rightarrow\\ |z|=1\\)"
+            },
+            {
+              "explain": "C and D have modulus 2, so they cannot be roots.",
+              "work": "\\(\\sqrt{2+2}=2\\)"
+            },
+            {
+              "explain": "Write A in mod-arg form.",
+              "work": "\\(\\dfrac{-1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i=\\text{cis}\\,\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Use de Moivre's theorem.",
+              "work": "\\(\\left(\\text{cis}\\,\\dfrac{3\\pi}{4}\\right)^6=\\text{cis}\\,\\dfrac{9\\pi}{2}\\)"
+            },
+            {
+              "explain": "Remove two full turns.",
+              "work": "\\(\\dfrac{9\\pi}{2}-4\\pi=\\dfrac{\\pi}{2}\\)\n\\(\\text{cis}\\,\\dfrac{\\pi}{2}=i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has argument \\(-\\dfrac{3\\pi}{4}\\), and its sixth power is \\(-i\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "6th root",
+              "note": "Check the modulus first, then de Moivre."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i\\)",
+            "\\(\\dfrac{-1}{\\sqrt2}-\\dfrac{1}{\\sqrt2}i\\)",
+            "\\(-\\sqrt2+\\sqrt2\\,i\\)",
+            "\\(-\\sqrt2-\\sqrt2\\,i\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the modulus and argument of \\(z=\\dfrac{5-i}{2-3i}\\).",
+          "hint": "Make the denominator real first.",
+          "steps": [
+            {
+              "explain": "Multiply top and bottom by the conjugate of the denominator.",
+              "work": "\\(z=\\dfrac{5-i}{2-3i}\\times\\dfrac{2+3i}{2+3i}\\)"
+            },
+            {
+              "explain": "Expand the top.",
+              "work": "\\((5-i)(2+3i)=10+15i-2i-3i^2\\)\n\\(=13+13i\\)"
+            },
+            {
+              "explain": "Expand the bottom.",
+              "work": "\\((2-3i)(2+3i)=4+9=13\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(z=1+i\\)"
+            },
+            {
+              "explain": "Find the modulus.",
+              "work": "\\(|z|=\\sqrt{1^2+1^2}=\\sqrt2\\)"
+            },
+            {
+              "explain": "The point is in the first quadrant.",
+              "work": "\\(\\arg z=\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong modulus or quadrant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "modulus and argument",
+              "note": "Realise the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "modulus \\(\\sqrt2\\), argument \\(\\dfrac{\\pi}{4}\\)",
+            "modulus \\(2\\), argument \\(\\dfrac{\\pi}{4}\\)",
+            "modulus \\(\\sqrt2\\), argument \\(-\\dfrac{\\pi}{4}\\)",
+            "modulus \\(13\\), argument \\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the complex number \\(1-\\sqrt3\\,i\\).",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write the complex number \\(1-\\sqrt3\\,i\\) in exponential form.",
+              "hint": "Find the modulus and the argument.",
+              "steps": [
+                {
+                  "explain": "Plot the number: 1 to the right and \\(\\sqrt3\\) down, so it is in the fourth quadrant.",
+                  "work": "\\(1-\\sqrt3\\,i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"70.0\" x2=\"228.6\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 227.0,73.2 227.0,66.8\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"250.0\" x2=\"90.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,18.0 93.2,26.0 86.8,26.0\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"92.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"90.0\" y1=\"70.0\" x2=\"170.0\" y2=\"208.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"208.6\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"208.6\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"170.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"202.0\" y=\"212.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − √3 i</text><polyline points=\"114.0,70.0 113.9,72.1 113.6,74.2 113.2,76.2 112.6,78.2 111.8,80.1 110.8,82.0 109.7,83.8 108.4,85.4 107.0,87.0 105.4,88.4 103.8,89.7 102.0,90.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><text x=\"112.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Modulus.",
+                  "work": "\\(r=\\sqrt{1+3}=2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"70.0\" x2=\"228.6\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 227.0,73.2 227.0,66.8\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"250.0\" x2=\"90.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,18.0 93.2,26.0 86.8,26.0\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"92.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"90.0\" y1=\"70.0\" x2=\"170.0\" y2=\"208.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"208.6\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"208.6\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"170.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"202.0\" y=\"212.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − √3 i</text><polyline points=\"114.0,70.0 113.9,72.1 113.6,74.2 113.2,76.2 112.6,78.2 111.8,80.1 110.8,82.0 109.7,83.8 108.4,85.4 107.0,87.0 105.4,88.4 103.8,89.7 102.0,90.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><text x=\"112.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Argument.",
+                  "work": "\\(\\tan\\alpha=\\sqrt3\\ \\Rightarrow\\ \\alpha=\\dfrac{\\pi}{3}\\)\n\\(\\theta=-\\dfrac{\\pi}{3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 260\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"70.0\" x2=\"228.6\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 227.0,73.2 227.0,66.8\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"250.0\" x2=\"90.0\" y2=\"24.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,18.0 93.2,26.0 86.8,26.0\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"92.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"78.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"90.0\" y1=\"70.0\" x2=\"170.0\" y2=\"208.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"208.6\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"208.6\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"170.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"202.0\" y=\"212.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − √3 i</text><polyline points=\"114.0,70.0 113.9,72.1 113.6,74.2 113.2,76.2 112.6,78.2 111.8,80.1 110.8,82.0 109.7,83.8 108.4,85.4 107.0,87.0 105.4,88.4 103.8,89.7 102.0,90.8\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><text x=\"112.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write it in exponential form.",
+                  "work": "\\(2e^{-\\frac{\\pi}{3}i}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong sign, modulus or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exponential form",
+                  "note": "r e^{iθ}."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2e^{-\\frac{\\pi}{3}i}\\)",
+                "\\(2e^{\\frac{\\pi}{3}i}\\)",
+                "\\(4e^{-\\frac{\\pi}{3}i}\\)",
+                "\\(2e^{-\\frac{\\pi}{6}i}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "penrith2023-ext2-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the exact value of \\((1-\\sqrt3\\,i)^8\\) giving your answer in the form \\(x+yi\\).",
+              "hint": "Raise the exponential form to the power 8.",
+              "steps": [
+                {
+                  "explain": "Use the result of part (i).",
+                  "work": "\\((1-\\sqrt3\\,i)^8=\\left(2e^{-\\frac{\\pi}{3}i}\\right)^8\\)"
+                },
+                {
+                  "explain": "Apply de Moivre's theorem.",
+                  "work": "\\(=256e^{-\\frac{8\\pi}{3}i}\\)"
+                },
+                {
+                  "explain": "Add one full turn to bring the angle into range.",
+                  "work": "\\(-\\dfrac{8\\pi}{3}+2\\pi=-\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Change to Cartesian form.",
+                  "work": "\\(\\cos\\left(-\\dfrac{2\\pi}{3}\\right)=-\\dfrac12,\\quad\\sin\\left(-\\dfrac{2\\pi}{3}\\right)=-\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Multiply by 256.",
+                  "work": "\\(-128-128\\sqrt3\\,i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have sign errors or forget the half."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "de Moivre."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-128-128\\sqrt3\\,i\\)",
+                "\\(-128+128\\sqrt3\\,i\\)",
+                "\\(128-128\\sqrt3\\,i\\)",
+                "\\(-256-256\\sqrt3\\,i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20201,6 +20506,77 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2023-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The points \\(A\\) and \\(B\\) in the diagram represent the complex numbers \\(z_1\\) and \\(z_2\\) respectively, where \\(|z_1|=1\\) and \\(\\text{Arg}(z_1)=\\theta\\) and \\(z_2=\\sqrt3\\,iz_1\\). Which of the following represents \\(z_2-z_1\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 258\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"248.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"255.0,170.0 247.0,173.2 247.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 133.2,30.0 126.8,30.0\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"116.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"130.0\" y1=\"170.0\" x2=\"201.3\" y2=\"133.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"66.4\" y2=\"45.3\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"201.3\" cy=\"133.7\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"66.4\" cy=\"45.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.3\" y=\"126.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"53.4\" y=\"39.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><polyline points=\"164.0,170.0 164.0,168.7 163.9,167.3 163.8,166.0 163.6,164.7 163.3,163.4 163.1,162.1 162.7,160.8 162.3,159.5 161.9,158.2 161.4,157.0 160.9,155.8 160.3,154.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"177.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"228.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "hint": "Take \\(z_1\\) out as a common factor.",
+          "steps": [
+            {
+              "explain": "Substitute \\(z_2=\\sqrt3\\,iz_1\\). On the diagram \\(z_2-z_1\\) is the vector from \\(A\\) to \\(B\\).",
+              "work": "\\(z_2-z_1=\\sqrt3\\,iz_1-z_1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 258\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"248.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"255.0,170.0 247.0,173.2 247.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 133.2,30.0 126.8,30.0\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"116.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"130.0\" y1=\"170.0\" x2=\"201.3\" y2=\"133.7\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"66.4\" y2=\"45.3\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"201.3\" cy=\"133.7\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"66.4\" cy=\"45.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.3\" y=\"126.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"53.4\" y=\"39.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><polyline points=\"164.0,170.0 164.0,168.7 163.9,167.3 163.8,166.0 163.6,164.7 163.3,163.4 163.1,162.1 162.7,160.8 162.3,159.5 161.9,158.2 161.4,157.0 160.9,155.8 160.3,154.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"177.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"201.3\" y1=\"133.7\" x2=\"72.5\" y2=\"49.2\" stroke=\"#059669\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"66.4,45.3 75.9,47.2 72.0,53.2\" fill=\"#059669\"/><text x=\"171.9\" y=\"75.5\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₂ − z₁</text><text x=\"228.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(=z_1(-1+\\sqrt3\\,i)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 258\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"248.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"255.0,170.0 247.0,173.2 247.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 133.2,30.0 126.8,30.0\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"116.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"130.0\" y1=\"170.0\" x2=\"201.3\" y2=\"133.7\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"66.4\" y2=\"45.3\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"201.3\" cy=\"133.7\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"66.4\" cy=\"45.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.3\" y=\"126.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"53.4\" y=\"39.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><polyline points=\"164.0,170.0 164.0,168.7 163.9,167.3 163.8,166.0 163.6,164.7 163.3,163.4 163.1,162.1 162.7,160.8 162.3,159.5 161.9,158.2 161.4,157.0 160.9,155.8 160.3,154.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"177.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"228.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the modulus of the bracket.",
+              "work": "\\(|-1+\\sqrt3\\,i|=\\sqrt{1+3}=2\\)"
+            },
+            {
+              "explain": "Find its argument. The point is in the second quadrant.",
+              "work": "\\(\\arg(-1+\\sqrt3\\,i)=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Write \\(z_1\\) in exponential form.",
+              "work": "\\(z_1=e^{i\\theta}\\)"
+            },
+            {
+              "explain": "Multiply: moduli multiply and arguments add.",
+              "work": "\\(z_2-z_1=2e^{i\\left(\\frac{2\\pi}{3}+\\theta\\right)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 258\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"170.0\" x2=\"248.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"255.0,170.0 247.0,173.2 247.0,166.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"250.0\" x2=\"130.0\" y2=\"28.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,22.0 133.2,30.0 126.8,30.0\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"116.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"130.0\" y1=\"170.0\" x2=\"201.3\" y2=\"133.7\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"170.0\" x2=\"66.4\" y2=\"45.3\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"201.3\" cy=\"133.7\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"66.4\" cy=\"45.3\" r=\"3\" fill=\"#1e293b\"/><text x=\"214.3\" y=\"126.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"53.4\" y=\"39.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><polyline points=\"164.0,170.0 164.0,168.7 163.9,167.3 163.8,166.0 163.6,164.7 163.3,163.4 163.1,162.1 162.7,160.8 162.3,159.5 161.9,158.2 161.4,157.0 160.9,155.8 160.3,154.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"177.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"201.3\" y1=\"133.7\" x2=\"72.5\" y2=\"49.2\" stroke=\"#059669\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"66.4,45.3 75.9,47.2 72.0,53.2\" fill=\"#059669\"/><text x=\"171.9\" y=\"75.5\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₂ − z₁</text><text x=\"228.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "3 is \\(|z_2|^2\\), not the modulus of the difference."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "represents",
+              "note": "Factorise, then use exponential form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2e^{i\\left(\\frac{2\\pi}{3}+\\theta\\right)}\\)",
+            "\\(3e^{i\\left(\\frac{2\\pi}{3}+\\theta\\right)}\\)",
+            "\\(2e^{i\\left(\\frac{2\\pi}{3}-\\theta\\right)}\\)",
+            "\\(3e^{i\\left(\\frac{2\\pi}{3}-\\theta\\right)}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

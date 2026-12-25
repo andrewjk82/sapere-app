@@ -879,6 +879,57 @@
             "\\(2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which expression is equivalent to \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{x^2+1}}\\) ?",
+          "hint": "Differentiate an option, or recall the standard integral.",
+          "steps": [
+            {
+              "explain": "This is a standard integral on the reference sheet.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+c\\)"
+            },
+            {
+              "explain": "Here \\(a=1\\).",
+              "work": "\\(\\ln\\left(x+\\sqrt{x^2+1}\\right)+c\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{1+\\dfrac{x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}\\)"
+            },
+            {
+              "explain": "Put the top over one denominator, then cancel.",
+              "work": "\\(=\\dfrac{\\dfrac{\\sqrt{x^2+1}+x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\dfrac{1}{\\sqrt{x^2+1}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C differentiates to the negative of the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Standard integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln\\left|\\sqrt{1+x^2}+x\\right|+c\\)",
+            "\\(\\ln\\left|\\sqrt{1+x^2}\\right|+c\\)",
+            "\\(\\ln\\left|\\sqrt{1+x^2}-x\\right|+c\\)",
+            "\\(\\ln\\left|x\\sqrt{1+x^2}\\right|+c\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12456,6 +12507,73 @@
             "\\(A=4,B=\\dfrac38,C=-\\dfrac38\\); \\(4-\\dfrac{3}{16}\\ln5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the values of \\(A\\), \\(B\\) and \\(C\\) such that \\(\\dfrac{1}{x(1+x^2)}\\equiv\\dfrac{A}{x}+\\dfrac{Bx+C}{1+x^2}\\) and hence evaluate \\(\\displaystyle\\int_{0.5}^2\\dfrac{dx}{x(1+x^2)}\\). Leave your answer in the form \\(\\ln|b|\\), where \\(b\\in Z\\).",
+          "hint": "Clear the fractions, then substitute easy values of \\(x\\).",
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(x(1+x^2)\\).",
+              "work": "\\(1=A(1+x^2)+(Bx+C)x\\)"
+            },
+            {
+              "explain": "Put \\(x=0\\).",
+              "work": "\\(A=1\\)"
+            },
+            {
+              "explain": "Compare the coefficients of \\(x^2\\).",
+              "work": "\\(0=A+B\\ \\Rightarrow\\ B=-1\\)"
+            },
+            {
+              "explain": "Compare the coefficients of \\(x\\).",
+              "work": "\\(C=0\\)"
+            },
+            {
+              "explain": "Integrate each part. The second has the derivative of the bottom on top, apart from a factor of 2.",
+              "work": "\\(\\int_{0.5}^2\\left(\\dfrac1x-\\dfrac{x}{1+x^2}\\right)dx=\\left[\\ln x-\\dfrac12\\ln(1+x^2)\\right]_{0.5}^{2}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(\\ln2-\\dfrac12\\ln5\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(\\ln\\dfrac12-\\dfrac12\\ln\\dfrac54\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\ln4-\\dfrac12\\ln\\left(5\\div\\dfrac54\\right)=\\ln4-\\dfrac12\\ln4\\)\n\\(=\\ln 2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\ln4\\) forgets the second part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence evaluate",
+              "note": "Partial fractions, then logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln 2\\)",
+            "\\(\\ln 4\\)",
+            "\\(\\ln 5\\)",
+            "\\(\\ln 8\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15225,6 +15343,65 @@
             "\\(x+\\dfrac{10}{3}\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)",
             "\\(x-10\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)",
             "\\(x-\\dfrac{10}{3}\\tan^{-1}(x-1)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q16c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate exactly \\(\\displaystyle\\int_{\\sqrt3}^3\\dfrac{6x+18}{x^2+9}\\,dx\\).",
+          "hint": "Split the numerator into a log part and an inverse tan part.",
+          "steps": [
+            {
+              "explain": "Split the fraction.",
+              "work": "\\(\\int_{\\sqrt3}^3\\dfrac{6x}{x^2+9}\\,dx+\\int_{\\sqrt3}^3\\dfrac{18}{x^2+9}\\,dx\\)"
+            },
+            {
+              "explain": "Since \\(6x=3\\times2x\\), the first part is",
+              "work": "\\(\\left[3\\ln(x^2+9)\\right]_{\\sqrt3}^3\\)"
+            },
+            {
+              "explain": "Evaluate it.",
+              "work": "\\(3(\\ln18-\\ln12)=3\\ln\\dfrac32\\)"
+            },
+            {
+              "explain": "The second part is an inverse tangent.",
+              "work": "\\(\\left[18\\times\\dfrac13\\tan^{-1}\\dfrac x3\\right]_{\\sqrt3}^3\\)"
+            },
+            {
+              "explain": "Evaluate it.",
+              "work": "\\(6\\left(\\dfrac{\\pi}{4}-\\dfrac{\\pi}{6}\\right)=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(3\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(2\\ln\\dfrac32\\) takes out the wrong factor from \\(6x\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate exactly",
+              "note": "Log part plus tan⁻¹ part."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)",
+            "\\(2\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)",
+            "\\(3\\ln\\dfrac32+\\dfrac{\\pi}{12}\\)",
+            "\\(6\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)"
           ],
           "answer": 0
         }
@@ -18970,6 +19147,65 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2023-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\cos^{-1}x\\,dx\\) correct to two decimal places.",
+          "hint": "Integrate by parts with \\(u=\\cos^{-1}x\\) and \\(dv=dx\\). Use radians.",
+          "steps": [
+            {
+              "explain": "Choose the parts.",
+              "work": "\\(u=\\cos^{-1}x,\\quad dv=dx\\)\n\\(du=-\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
+            },
+            {
+              "explain": "Apply integration by parts.",
+              "work": "\\(\\left[x\\cos^{-1}x\\right]_0^{\\frac{\\pi}{4}}+\\int_0^{\\frac{\\pi}{4}}\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "Integrate the remaining term.",
+              "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "So the integral is",
+              "work": "\\(\\left[x\\cos^{-1}x-\\sqrt{1-x^2}\\right]_0^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Substitute the limits, in radians.",
+              "work": "\\(\\dfrac{\\pi}{4}\\cos^{-1}\\dfrac{\\pi}{4}-\\sqrt{1-\\dfrac{\\pi^2}{16}}+1\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(0.5242-0.6190+1\\approx0.91\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.52 is only the first term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "By parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0.91\\)",
+            "\\(0.52\\)",
+            "\\(0.14\\)",
+            "\\(1.43\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -21239,6 +21475,178 @@
             "\\(2\\sqrt3-\\dfrac{2}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate exactly as a fraction with a rational denominator: \\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\cos^3x}{\\sin^2x}\\,dx\\).",
+          "hint": "Keep one \\(\\cos x\\) for the substitution \\(u=\\sin x\\).",
+          "steps": [
+            {
+              "explain": "Split off one cosine and change the rest to sine.",
+              "work": "\\(\\cos^3x=(1-\\sin^2x)\\cos x\\)"
+            },
+            {
+              "explain": "Let \\(u=\\sin x\\), so \\(du=\\cos x\\,dx\\).",
+              "work": "\\(x=\\dfrac{\\pi}{6}\\Rightarrow u=\\dfrac12\\)\n\\(x=\\dfrac{\\pi}{3}\\Rightarrow u=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int_{\\frac12}^{\\frac{\\sqrt3}{2}}\\dfrac{1-u^2}{u^2}\\,du=\\int_{\\frac12}^{\\frac{\\sqrt3}{2}}\\left(u^{-2}-1\\right)du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\dfrac1u-u\\right]_{\\frac12}^{\\frac{\\sqrt3}{2}}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(-\\dfrac{2}{\\sqrt3}-\\dfrac{\\sqrt3}{2}=-\\dfrac{7\\sqrt3}{6}\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-2-\\dfrac12=-\\dfrac52\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(-\\dfrac{7\\sqrt3}{6}+\\dfrac52=\\dfrac{15-7\\sqrt3}{6}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "D has the limits the wrong way round."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Substitute u = sin x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{15-7\\sqrt3}{6}\\)",
+            "\\(\\dfrac{15+7\\sqrt3}{6}\\)",
+            "\\(\\dfrac{9-5\\sqrt3}{6}\\)",
+            "\\(\\dfrac{7\\sqrt3-15}{6}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "penrith2023-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expressions \\(\\dfrac{\\sin(5a+3)x}{\\sin 3x}\\) and \\(\\dfrac{\\sin(5a-3)x}{\\sin 3x}\\).",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q15ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that, if \\(0<x<\\dfrac{\\pi}{2}\\), then \\(\\dfrac{\\sin(5a+3)x}{\\sin 3x}-\\dfrac{\\sin(5a-3)x}{\\sin 3x}=2\\cos(5ax)\\).",
+              "hint": "Expand both sines with the compound angle formulas.",
+              "steps": [
+                {
+                  "explain": "Combine over the common denominator.",
+                  "work": "\\(\\dfrac{\\sin(5ax+3x)-\\sin(5ax-3x)}{\\sin3x}\\)"
+                },
+                {
+                  "explain": "Expand the first sine.",
+                  "work": "\\(\\sin(5ax+3x)=\\sin5ax\\cos3x+\\cos5ax\\sin3x\\)"
+                },
+                {
+                  "explain": "Expand the second sine.",
+                  "work": "\\(\\sin(5ax-3x)=\\sin5ax\\cos3x-\\cos5ax\\sin3x\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(2\\cos5ax\\sin3x\\)"
+                },
+                {
+                  "explain": "Cancel \\(\\sin3x\\), which is valid wherever \\(\\sin3x\\ne0\\).",
+                  "work": "\\(=2\\cos5ax\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compound angle formulas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\sin(5ax+3x)-\\sin(5ax-3x)=2\\cos5ax\\sin3x\\); divide by \\(\\sin3x\\).",
+              "manual": true
+            },
+            {
+              "id": "penrith2023-ext2-q15aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Deduce that, if \\(a\\) is any integer then, \\(\\displaystyle\\int_0^{\\frac{\\pi}{5}}\\dfrac{\\sin(5a+3)x}{\\sin 3x}\\,dx=\\int_0^{\\frac{\\pi}{5}}\\dfrac{\\sin(5a-3)x}{\\sin 3x}\\,dx\\).",
+              "hint": "Integrate the difference using part (i).",
+              "steps": [
+                {
+                  "explain": "Subtract the right side from the left and use part (i).",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{5}}2\\cos5ax\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate, for \\(a\\ne0\\).",
+                  "work": "\\(\\left[\\dfrac{2\\sin5ax}{5a}\\right]_0^{\\frac{\\pi}{5}}\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
+                  "work": "\\(\\dfrac{2}{5a}(\\sin a\\pi-\\sin0)\\)"
+                },
+                {
+                  "explain": "The sine of any integer multiple of \\(\\pi\\) is zero.",
+                  "work": "\\(=0\\)"
+                },
+                {
+                  "explain": "So the two integrals are equal. Note: when \\(a=0\\) the integrals are \\(\\dfrac{\\pi}{5}\\) and \\(-\\dfrac{\\pi}{5}\\), so the question should say non-zero integer.",
+                  "work": "\\(a\\ne0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Integral of the difference is zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "The difference is \\(\\int_0^{\\frac{\\pi}{5}}2\\cos5ax\\,dx=\\dfrac{2\\sin a\\pi}{5a}=0\\) for any non-zero integer \\(a\\). (For \\(a=0\\) the statement is false.)",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -28697,6 +29105,116 @@
             "school": "North Sydney Girls",
             "grade": "12",
             "number": "14c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2023-ext2-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "If \\(I_n=\\displaystyle\\int\\tan^nx\\,dx\\)",
+          "parts": [
+            {
+              "id": "penrith2023-ext2-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(I_n+I_{n-2}=\\dfrac{\\tan^{n-1}x}{n-1}+c\\).",
+              "hint": "Add the integrals and take out the common power of \\(\\tan x\\).",
+              "steps": [
+                {
+                  "explain": "Write both integrals as one.",
+                  "work": "\\(I_n+I_{n-2}=\\int\\left(\\tan^nx+\\tan^{n-2}x\\right)dx\\)"
+                },
+                {
+                  "explain": "Take out the common factor.",
+                  "work": "\\(=\\int\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx\\)"
+                },
+                {
+                  "explain": "Use the identity \\(1+\\tan^2x=\\sec^2x\\).",
+                  "work": "\\(=\\int\\tan^{n-2}x\\sec^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Let \\(u=\\tan x\\), so \\(du=\\sec^2x\\,dx\\).",
+                  "work": "\\(=\\int u^{n-2}\\,du\\)"
+                },
+                {
+                  "explain": "Integrate and return to \\(x\\).",
+                  "work": "\\(=\\dfrac{\\tan^{n-1}x}{n-1}+c\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "1 + tan² x = sec² x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(I_n+I_{n-2}=\\int\\tan^{n-2}x(\\tan^2x+1)\\,dx=\\int\\tan^{n-2}x\\sec^2x\\,dx=\\dfrac{\\tan^{n-1}x}{n-1}+c\\).",
+              "manual": true
+            },
+            {
+              "id": "penrith2023-ext2-q14aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence, or otherwise, evaluate exactly \\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\left(\\tan^7x+\\tan^5x\\right)dx\\).",
+              "hint": "Which value of \\(n\\) gives this integrand?",
+              "steps": [
+                {
+                  "explain": "The integrand is that of \\(I_n+I_{n-2}\\) with \\(n=7\\).",
+                  "work": "\\(I_7+I_5\\)"
+                },
+                {
+                  "explain": "Use part (i) with limits.",
+                  "work": "\\(\\left[\\dfrac{\\tan^6x}{6}\\right]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{1}{6}-0=\\dfrac16\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac17\\) uses \\(n\\) instead of \\(n-1\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "n = 7."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+                "school": "Penrith",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac16\\)",
+                "\\(\\dfrac17\\)",
+                "\\(\\dfrac15\\)",
+                "\\(\\dfrac{1}{12}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Penrith Selective High School 2023 Trial Examination Mathematics Extension 2",
+            "school": "Penrith",
+            "grade": "12",
+            "number": "14a",
             "origin": "teacher"
           }
         }
