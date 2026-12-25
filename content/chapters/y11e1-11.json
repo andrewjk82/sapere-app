@@ -4764,15 +4764,19 @@
           "hint": "A multiple root makes both P(1) and P'(1) zero.",
           "steps": [
             {
-              "explain": "Test the value of each polynomial at 1. Only A and B give zero.",
+              "explain": "A multiple root at 1 means both the polynomial and its derivative are zero there. First test P(1) for each option.",
               "work": "\\(A:\\ 1+3-4=0,\\quad B:\\ 1-3+2=0\\)"
             },
             {
-              "explain": "Differentiate B and test at 1.",
+              "explain": "Differentiate option A and test it.",
+              "work": "\\(P'(x)=3x^2+6x,\\ P'(1)=9\\ne0\\)"
+            },
+            {
+              "explain": "Differentiate option B and test it.",
               "work": "\\(P'(x)=3x^2-3,\\ P'(1)=0\\)"
             },
             {
-              "explain": "So B has a double root at 1.",
+              "explain": "Both conditions hold for B, so 1 is at least a double root.",
               "work": "\\(x^3-3x+2=(x-1)^2(x+2)\\)"
             },
             {
@@ -4783,7 +4787,7 @@
           "keyPoints": [
             {
               "text": "multiple root",
-              "note": "P(1) = P'(1) = 0."
+              "note": "\\(P(1) =\\) P'(1) \\(= 0\\)."
             }
           ],
           "timeLimit": 60,

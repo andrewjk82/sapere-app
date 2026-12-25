@@ -11436,23 +11436,31 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "When \\(\\cos x+\\sin x\\) is rewritten in the form \\(R\\cos(x-\\alpha)\\), then:",
-          "hint": "Expand R cos(x − α) and match.",
+          "hint": "Expand \\(R \\cos (x - \\alpha )\\) and match.",
           "steps": [
             {
-              "explain": "Expand the compound angle.",
-              "work": "\\(R\\cos x\\cos\\alpha+R\\sin x\\sin\\alpha\\)"
+              "explain": "Expand the required form with the compound angle formula.",
+              "work": "\\(R\\cos(x-\\alpha)=R\\cos x\\cos\\alpha+R\\sin x\\sin\\alpha\\)"
             },
             {
-              "explain": "Compare coefficients.",
-              "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=1\\)"
+              "explain": "Match the coefficient of cos x.",
+              "work": "\\(R\\cos\\alpha=1\\)"
             },
             {
-              "explain": "Find R and α.",
-              "work": "\\(R=\\sqrt{1^2+1^2}=\\sqrt2,\\quad\\tan\\alpha=1\\Rightarrow\\alpha=\\dfrac\\pi4\\)"
+              "explain": "Match the coefficient of sin x.",
+              "work": "\\(R\\sin\\alpha=1\\)"
+            },
+            {
+              "explain": "Square and add to find R.",
+              "work": "\\(R=\\sqrt{1^2+1^2}=\\sqrt2\\)"
+            },
+            {
+              "explain": "Divide to find the angle, which is acute.",
+              "work": "\\(\\tan\\alpha=1\\Rightarrow\\alpha=\\dfrac{\\pi}{4}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "Both values are positive so α is acute, and R is not 2."
+              "work": "Both values are positive so \\(\\alpha\\) is acute, and R is not 2."
             }
           ],
           "keyPoints": [
@@ -11492,15 +11500,23 @@
               "hint": "Use the t formulae.",
               "steps": [
                 {
-                  "explain": "Write sine and cosine with t.",
+                  "explain": "Use the half angle expressions for sine and cosine.",
+                  "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\quad\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Substitute into the left side.",
                   "work": "\\(\\dfrac{6t}{1+t^2}-\\dfrac{4(1-t^2)}{1+t^2}-4\\)"
                 },
                 {
-                  "explain": "Put everything over one denominator.",
+                  "explain": "Write 4 over the same denominator.",
+                  "work": "\\(4=\\dfrac{4(1+t^2)}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Combine the tops.",
                   "work": "\\(\\dfrac{6t-4+4t^2-4-4t^2}{1+t^2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "The \\(t^2\\) terms cancel.",
                   "work": "\\(\\dfrac{6t-8}{1+t^2}\\)"
                 }
               ],
@@ -11527,22 +11543,30 @@
               "type": "mc",
               "difficulty": "hard",
               "stem": "Hence solve \\(3\\sin\\theta-4\\cos\\theta=4\\) for \\(0\\le\\theta\\le2\\pi\\)",
-              "hint": "The t formulae miss θ = π, so test it separately.",
+              "hint": "The t formulae miss \\(\\theta = \\pi\\), so test it separately.",
               "steps": [
                 {
-                  "explain": "Use part (i).",
-                  "work": "\\(\\dfrac{6t-8}{1+t^2}=0\\Rightarrow t=\\dfrac43\\)"
+                  "explain": "Move 4 to the left so the result of part (i) can be used.",
+                  "work": "\\(3\\sin\\theta-4\\cos\\theta-4=0\\)"
                 },
                 {
-                  "explain": "Solve for θ.",
+                  "explain": "Replace with part (i).",
+                  "work": "\\(\\dfrac{6t-8}{1+t^2}=0\\)"
+                },
+                {
+                  "explain": "A fraction is zero when the top is zero.",
+                  "work": "\\(t=\\dfrac43\\)"
+                },
+                {
+                  "explain": "Return to \\(\\theta\\).",
                   "work": "\\(\\theta=2\\tan^{-1}\\dfrac43\\approx1.85\\)"
                 },
                 {
-                  "explain": "t is undefined at θ = π, so substitute it directly.",
+                  "explain": "The substitution cannot give \\(\\theta = \\pi\\), so test it in the original equation.",
                   "work": "\\(3\\sin\\pi-4\\cos\\pi=4\\)"
                 },
                 {
-                  "explain": "So there are two solutions.",
+                  "explain": "It works, so there are two solutions.",
                   "work": "\\(\\theta\\approx1.85,\\ \\pi\\)"
                 },
                 {
@@ -11553,7 +11577,7 @@
               "keyPoints": [
                 {
                   "text": "Hence solve",
-                  "note": "Check θ = π."
+                  "note": "Check \\(\\theta = \\pi\\)."
                 }
               ],
               "timeLimit": 60,

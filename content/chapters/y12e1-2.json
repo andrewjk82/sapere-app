@@ -2985,27 +2985,35 @@
           "hint": "Substitute for 7^k from the assumption.",
           "steps": [
             {
-              "explain": "Check n = 0.",
-              "work": "\\(1+1+4=6\\)"
+              "explain": "Check \\(n = 0\\).",
+              "work": "\\(7^0+7^0+4=6\\)"
             },
             {
-              "explain": "Assume it is true for n = k, where M is an integer.",
+              "explain": "Assume it is true for \\(n = k\\), where M is an integer.",
               "work": "\\(7^{2k}+7^k+4=6M\\)"
             },
             {
-              "explain": "Write the case n = k + 1.",
-              "work": "\\(49\\times7^{2k}+7\\times7^k+4\\)"
+              "explain": "Write the expression for \\(n = k + 1\\).",
+              "work": "\\(7^{2k+2}+7^{k+1}+4=49\\times7^{2k}+7\\times7^k+4\\)"
             },
             {
-              "explain": "Replace 7^k using the assumption.",
-              "work": "\\(49\\times7^{2k}+7\\left(6M-4-7^{2k}\\right)+4\\)"
+              "explain": "From the assumption make the power of 7 the subject.",
+              "work": "\\(7^k=6M-4-7^{2k}\\)"
             },
             {
-              "explain": "Collect terms and take out 6.",
-              "work": "\\(42\\times7^{2k}+42M-24=6\\left(7\\times7^{2k}+7M-4\\right)\\)"
+              "explain": "Substitute.",
+              "work": "\\(49\\times7^{2k}+7(6M-4-7^{2k})+4\\)"
             },
             {
-              "explain": "So it is true for n = k + 1, and by induction for all integers n ≥ 0.",
+              "explain": "Collect the terms.",
+              "work": "\\(42\\times7^{2k}+42M-24\\)"
+            },
+            {
+              "explain": "Take out 6.",
+              "work": "\\(6(7\\times7^{2k}+7M-4)\\)"
+            },
+            {
+              "explain": "So it is true for \\(k + 1\\), and by induction for all \\(n \\ge 0\\).",
               "work": "\\(\\text{proved}\\)"
             }
           ],

@@ -3412,19 +3412,27 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Which of the following is the correct expression for \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{9-x^2}}\\) ?",
-          "hint": "Use the standard integral with a² = 9.",
+          "hint": "Use the standard integral with \\(a^2 = 9\\).",
           "steps": [
             {
-              "explain": "Match the integral with the standard form.",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+c\\)"
+              "explain": "This matches the standard integral for inverse sine.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac{x}{a}+c\\)"
             },
             {
-              "explain": "Here a squared is 9.",
+              "explain": "Compare the numbers.",
+              "work": "\\(a^2=9\\)"
+            },
+            {
+              "explain": "Take the positive root.",
               "work": "\\(a=3\\)"
             },
             {
-              "explain": "Substitute a.",
+              "explain": "Substitute.",
               "work": "\\(\\sin^{-1}\\dfrac x3+c\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac x3=\\dfrac{1}{\\sqrt{9-x^2}}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3462,8 +3470,16 @@
           "hint": "Use the product rule.",
           "steps": [
             {
-              "explain": "Differentiate each factor.",
-              "work": "\\(u'=2e^{2x},\\quad v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+              "explain": "The function is a product, so name the factors.",
+              "work": "\\(u=e^{2x},\\quad v=\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Differentiate the exponential with the chain rule.",
+              "work": "\\(u'=2e^{2x}\\)"
+            },
+            {
+              "explain": "Differentiate inverse cosine.",
+              "work": "\\(v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
             },
             {
               "explain": "Apply the product rule.",
@@ -7069,19 +7085,27 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Use the substitution \\(u=2-x^4\\), or otherwise, to find \\(\\displaystyle\\int7x^3(2-x^4)^5\\,dx\\)",
-          "hint": "Find du in terms of x³ dx.",
+          "hint": "Find du in terms of \\(x^3\\) dx.",
           "steps": [
             {
               "explain": "Differentiate the substitution.",
-              "work": "\\(du=-4x^3\\,dx\\)"
+              "work": "\\(u=2-x^4\\Rightarrow du=-4x^3\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in u.",
+              "explain": "Make the part that appears in the integral the subject.",
+              "work": "\\(x^3\\,dx=-\\dfrac14du\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
               "work": "\\(-\\dfrac74\\int u^5\\,du\\)"
             },
             {
               "explain": "Integrate.",
               "work": "\\(-\\dfrac74\\times\\dfrac{u^6}{6}+c\\)"
+            },
+            {
+              "explain": "Multiply the fractions.",
+              "work": "\\(-\\dfrac{7}{24}u^6+c\\)"
             },
             {
               "explain": "Return to x.",
@@ -7095,7 +7119,7 @@
           "keyPoints": [
             {
               "text": "substitution",
-              "note": "u = 2 − x⁴."
+              "note": "\\(u = 2 -\\) x⁴."
             }
           ],
           "timeLimit": 60,

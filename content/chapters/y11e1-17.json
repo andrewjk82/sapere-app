@@ -4859,12 +4859,16 @@
               "hint": "Fix one person to remove rotations.",
               "steps": [
                 {
-                  "explain": "Seat one person as a reference point.",
-                  "work": "\\((9-1)!\\)"
+                  "explain": "Around a circle only the order relative to each other matters, so fix one person.",
+                  "work": "\\(\\text{one person fixed}\\)"
                 },
                 {
-                  "explain": "Arrange the other eight.",
-                  "work": "\\(8!=40320\\)"
+                  "explain": "Arrange the other eight people in the remaining seats.",
+                  "work": "\\((9-1)!=8!\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(40320\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4874,7 +4878,7 @@
               "keyPoints": [
                 {
                   "text": "How many ways",
-                  "note": "(n − 1)!."
+                  "note": "\\((n -\\) 1)!."
                 }
               ],
               "timeLimit": 60,
@@ -4902,16 +4906,24 @@
               "hint": "Treat the pair as one unit.",
               "steps": [
                 {
-                  "explain": "Join Lois and Clark into one unit, giving eight units around the table.",
-                  "work": "\\(7!\\)"
+                  "explain": "Treat Lois and Clark as one block, leaving eight objects around the table.",
+                  "work": "\\((8-1)!=7!\\)"
                 },
                 {
-                  "explain": "The two can swap places.",
+                  "explain": "Inside the block they can swap places.",
+                  "work": "\\(2!\\)"
+                },
+                {
+                  "explain": "So the favourable arrangements are the product.",
                   "work": "\\(2\\times7!\\)"
                 },
                 {
-                  "explain": "Divide by the total.",
-                  "work": "\\(\\dfrac{2\\times7!}{8!}=\\dfrac28=\\dfrac14\\)"
+                  "explain": "Divide by the total number.",
+                  "work": "\\(\\dfrac{2\\times7!}{8!}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{2}{8}=\\dfrac14\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

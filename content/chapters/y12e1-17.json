@@ -570,16 +570,24 @@
           "hint": "How many standard deviations below the mean is 159?",
           "steps": [
             {
-              "explain": "Find the z-score.",
+              "explain": "Standardise the height of 159 cm.",
+              "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\)"
+            },
+            {
+              "explain": "Substitute.",
               "work": "\\(z=\\dfrac{159-173}{7}=-2\\)"
             },
             {
-              "explain": "The empirical rule puts 95% within two standard deviations.",
+              "explain": "The empirical rule says about 95% lie within 2 standard deviations.",
               "work": "\\(P(-2<z<2)=95\\%\\)"
             },
             {
-              "explain": "The remaining 5% is shared equally between the two tails.",
-              "work": "\\(P(z<-2)=2.5\\%\\)"
+              "explain": "The rest is split equally between the two tails.",
+              "work": "\\(P(z<-2)=\\dfrac{5\\%}{2}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(2.5\\%\\)"
             },
             {
               "explain": "Why are the other options wrong?",
