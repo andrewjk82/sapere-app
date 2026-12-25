@@ -8839,6 +8839,96 @@
             "\\(\\dfrac12e(e-1)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q11ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{dx}{x(\\ln x)}\\)",
+          "hint": "Substitute for the logarithm.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\int\\dfrac{du}{u}=\\ln|\\ln x|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not differentiate back."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = ln x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11ci",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln|\\ln x|+C\\)",
+            "\\(\\dfrac12(\\ln x)^2+C\\)",
+            "\\(\\ln|x\\ln x|+C\\)",
+            "\\(-\\dfrac{1}{(\\ln x)^2}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{dx}{x\\sqrt{x^2-4}}\\) using the substitution \\(u=\\sqrt{x^2-4}\\)",
+          "hint": "Express everything with u.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=\\dfrac{x\\,dx}{\\sqrt{x^2-4}}\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\dfrac{du}{x^2}=\\int\\dfrac{du}{u^2+4}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac u2+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a wrong constant or form."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "using",
+              "note": "x² = u² + 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\tan^{-1}\\left(\\dfrac{\\sqrt{x^2-4}}{2}\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{\\sqrt{x^2-4}}{2}\\right)+C\\)",
+            "\\(\\dfrac14\\tan^{-1}\\left(\\dfrac{\\sqrt{x^2-4}}{4}\\right)+C\\)",
+            "\\(\\dfrac12\\ln\\left(x^2-4\\right)+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14219,6 +14309,113 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q14c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider partial fractions with a repeated factor.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q14ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find real numbers \\(a,b\\) and \\(c\\) such that \\(\\dfrac{1}{x^2(x-1)}=\\dfrac{a}{x}+\\dfrac{b}{x^2}+\\dfrac{c}{x-1}\\)",
+              "hint": "Substitute special values.",
+              "steps": [
+                {
+                  "explain": "Clear fractions.",
+                  "work": "\\(1=ax(x-1)+b(x-1)+cx^2\\)"
+                },
+                {
+                  "explain": "Put x as zero and one.",
+                  "work": "\\(b=-1,\\ c=1\\)"
+                },
+                {
+                  "explain": "Compare squared terms.",
+                  "work": "\\(a+c=0\\Rightarrow a=-1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not satisfy the identity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "real numbers",
+                  "note": "Special values."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=-1,\\ b=-1,\\ c=1\\)",
+                "\\(a=1,\\ b=-1,\\ c=1\\)",
+                "\\(a=-1,\\ b=1,\\ c=1\\)",
+                "\\(a=-1,\\ b=-1,\\ c=-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(\\displaystyle\\int\\dfrac{1}{x^2(x-1)}\\,dx\\) in simplest form.",
+              "hint": "Integrate term by term.",
+              "steps": [
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(-\\ln|x|+\\dfrac{1}{x}+\\ln|x-1|+C\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|+\\dfrac{1}{x}+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplest form",
+                  "note": "Combine logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|+\\dfrac1x+C\\)",
+                "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|-\\dfrac1x+C\\)",
+                "\\(\\ln\\left|\\dfrac{x}{x-1}\\right|+\\dfrac1x+C\\)",
+                "\\(\\ln|x(x-1)|+\\dfrac1x+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17381,6 +17578,49 @@
             "\\(\\sqrt{x^2-1}-\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)",
             "\\(2\\sqrt{x^2-1}+\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)",
             "\\(\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q11cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{x^2+6x+13}\\,dx\\)",
+          "hint": "Complete the square.",
+          "steps": [
+            {
+              "explain": "Complete the square.",
+              "work": "\\((x+3)^2+2^2\\)"
+            },
+            {
+              "explain": "Use the inverse tangent form.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a wrong factor or use a logarithm."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Complete the square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11cii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)",
+            "\\(\\dfrac14\\tan^{-1}\\left(\\dfrac{x+3}{4}\\right)+C\\)",
+            "\\(\\ln\\left(x^2+6x+13\\right)+C\\)"
           ],
           "answer": 0
         }
@@ -21672,6 +21912,53 @@
             "\\(\\dfrac{2x}{\\sqrt{1-x^2}}-\\displaystyle\\int2x\\sin^{-1}x\\,dx\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sth2021-ext2-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate \\(\\displaystyle\\int x^2\\sin x\\,dx\\)",
+          "hint": "By parts twice.",
+          "steps": [
+            {
+              "explain": "First time.",
+              "work": "\\(-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Second time.",
+              "work": "\\(\\int2x\\cos x\\,dx=2x\\sin x+2\\cos x\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Parts twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\)",
+            "\\(x^2\\cos x-2x\\sin x-2\\cos x+C\\)",
+            "\\(-x^2\\cos x+2x\\sin x-2\\cos x+C\\)",
+            "\\(-x^2\\cos x-2x\\sin x+2\\cos x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -24436,6 +24723,150 @@
             "All three are false."
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2021-ext2-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is false?",
+          "hint": "Test parity, sign and size.",
+          "steps": [
+            {
+              "explain": "The first integrand is odd, so the statement is true.",
+              "work": "\\(\\text{A true}\\)"
+            },
+            {
+              "explain": "The second is even, so it is true.",
+              "work": "\\(\\text{B true}\\)"
+            },
+            {
+              "explain": "The third compares a positive integral with zero.",
+              "work": "\\(\\text{C true}\\)"
+            },
+            {
+              "explain": "Evaluate the fourth.",
+              "work": "\\(\\dfrac15<\\dfrac16\\ \\text{is false}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C are true statements."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "false",
+              "note": "Check each."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_{-3}^{3}x^3e^{-x^2}\\,dx=0\\)",
+            "\\(\\displaystyle\\int_{-4}^{4}\\dfrac{x^2}{x^2+4}\\,dx=2\\int_0^4\\dfrac{x^2}{x^2+4}\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{\\pi}\\sin^4\\theta\\,d\\theta>\\int_0^{\\pi}\\sin4\\theta\\,d\\theta\\)",
+            "\\(\\displaystyle\\int_0^1x^4\\,dx<\\int_0^1x^5\\,dx\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sth2021-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider a property of definite integrals.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Using a suitable substitution, show that \\(\\displaystyle\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx\\)",
+              "hint": "Reverse the variable.",
+              "steps": [
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(u=a-x,\\quad du=-dx\\)"
+                },
+                {
+                  "explain": "Limits swap.",
+                  "work": "\\(\\int_a^0f(a-u)(-du)\\)"
+                },
+                {
+                  "explain": "Reverse and rename.",
+                  "work": "\\(\\int_0^af(a-x)\\,dx\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "u = a − x."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "Let \\(u=a-x\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-ext2-q16bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "A function \\(f(x)\\) has the property that \\(f(x)+f(a-x)=f(a)\\). Using part (i), or otherwise, show that \\(\\displaystyle\\int_0^af(x)\\,dx=\\dfrac{a}{2}f(a)\\)",
+              "hint": "Add the two forms.",
+              "steps": [
+                {
+                  "explain": "Add the two equal integrals.",
+                  "work": "\\(2I=\\int_0^a\\left(f(x)+f(a-x)\\right)dx\\)"
+                },
+                {
+                  "explain": "Use the property.",
+                  "work": "\\(2I=a\\,f(a)\\)"
+                },
+                {
+                  "explain": "Halve.",
+                  "work": "\\(I=\\dfrac{a}{2}f(a)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "property",
+                  "note": "Add."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(2I=\\displaystyle\\int_0^af(a)\\,dx=af(a)\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -32845,6 +33276,104 @@
             "school": "Sydney Grammar School",
             "grade": "12",
             "number": "14d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-ext2-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider a reduction formula.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q14bi",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "If \\(I_{\\mathrm n}=\\displaystyle\\int_0^{\\frac\\pi4}\\sec^{\\mathrm n}\\theta\\,d\\theta\\) show that \\(I_{\\mathrm n}=\\dfrac{1}{n-1}\\left[(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\right]\\) for \\(n\\ge2\\)",
+              "hint": "Split off sec squared.",
+              "steps": [
+                {
+                  "explain": "Parts.",
+                  "work": "\\(I_n=\\left[\\sec^{n-2}\\theta\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}\\theta\\tan^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Replace the tangent square.",
+                  "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
+                },
+                {
+                  "explain": "Collect.",
+                  "work": "\\((n-1)I_n=(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "By parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "By parts with \\(u=\\sec^{n-2}\\theta\\), \\(dv=\\sec^2\\theta\\,d\\theta\\), then \\(\\tan^2\\theta=\\sec^2\\theta-1\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-ext2-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac\\pi4}\\sec^4\\theta\\,d\\theta\\)",
+              "hint": "Use the formula with n equal to four.",
+              "steps": [
+                {
+                  "explain": "Base value.",
+                  "work": "\\(I_2=\\left[\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}=1\\)"
+                },
+                {
+                  "explain": "Apply.",
+                  "work": "\\(I_4=\\dfrac13(2\\times1+2)=\\dfrac43\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others slip in the formula."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "From I₂."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac43\\)",
+                "\\(\\dfrac23\\)",
+                "\\(\\dfrac53\\)",
+                "\\(2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14b",
             "origin": "teacher"
           }
         }

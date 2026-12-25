@@ -5638,6 +5638,61 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q15b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The polynomial \\(P(x)=x^4-4x^3+11x^2-14x+10\\) has zeros \\(a+bi\\) and \\(a+2bi\\) where \\(a\\) and \\(b\\in\\mathbb{R}\\) and \\(b\\ne0\\). By evaluating \\(a\\) and \\(b\\), find all the zeros of \\(P(x)\\).",
+          "hint": "Conjugates are zeros too. Use the sum.",
+          "steps": [
+            {
+              "explain": "The four zeros are two conjugate pairs.",
+              "work": "\\(a\\pm bi,\\ a\\pm2bi\\)"
+            },
+            {
+              "explain": "Sum of zeros.",
+              "work": "\\(4a=4\\Rightarrow a=1\\)"
+            },
+            {
+              "explain": "Product.",
+              "work": "\\((1+b^2)(1+4b^2)=10\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(b^2=1\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(1\\pm i,\\ 1\\pm2i\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong sum or product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "all the zeros",
+              "note": "Sum and product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "15b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\pm i,\\ 1\\pm2i\\)",
+            "\\(-1\\pm i,\\ -1\\pm2i\\)",
+            "\\(2\\pm i,\\ 2\\pm2i\\)",
+            "\\(1\\pm2i,\\ 1\\pm4i\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13818,6 +13873,57 @@
             "number": "15b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(w^7=1\\) and \\(w\\) is a complex number, what is the value of \\(1+w+w^2+w^3+w^4+w^5+w^6+w^7\\)?",
+          "hint": "The first seven terms form a geometric series.",
+          "steps": [
+            {
+              "explain": "Here the number is a non-real root.",
+              "work": "\\((w-1)(1+w+\\ldots+w^6)=0\\)"
+            },
+            {
+              "explain": "So the first seven terms add to zero.",
+              "work": "\\(1+w+\\ldots+w^6=0\\)"
+            },
+            {
+              "explain": "The last term is one.",
+              "work": "\\(w^7=1\\)"
+            },
+            {
+              "explain": "Total.",
+              "work": "\\(1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Zero forgets the last term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Sum of roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(w\\)",
+            "\\(-w\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0
         }
       ]
     },

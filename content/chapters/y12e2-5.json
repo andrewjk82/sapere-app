@@ -983,6 +983,53 @@
             "\\(2-\\dfrac{\\sqrt3}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int_0^{\\frac\\pi2}\\dfrac{1}{1+\\cos x}\\,dx\\) after using the substitution \\(t=\\tan\\dfrac x2\\)?",
+          "hint": "Replace cos x and dx.",
+          "steps": [
+            {
+              "explain": "Substitutions.",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+            },
+            {
+              "explain": "Denominator.",
+              "work": "\\(1+\\cos x=\\dfrac{2}{1+t^2}\\)"
+            },
+            {
+              "explain": "The factors cancel.",
+              "work": "\\(\\int_0^1dt\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong formula."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Simplify the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^1\\dfrac{1}{1+2t}\\,dt\\)",
+            "\\(\\displaystyle\\int_0^1(1+t^2)\\,dt\\)",
+            "\\(\\displaystyle\\int_0^1dt\\)",
+            "\\(\\displaystyle\\int_0^1\\dfrac{2}{(1+t)^2}\\,dt\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -2978,6 +3025,116 @@
           },
           "answer": "\\(\\dfrac{1}{1+\\sec\\theta}=1-\\dfrac12\\sec^2\\dfrac{\\theta}{2}\\).",
           "manual": true
+        },
+        {
+          "id": "sth2021-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider a trigonometric function of \\(t\\) with constants \\(a\\), \\(b\\) and \\(n\\).",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q16ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Given \\(f(t)=\\sin(a+nt)\\sin b-\\sin a\\sin(b-nt)\\) where \\(a,b\\) and \\(n\\) are constants with \\(a>0,b>0\\) and \\(a+b<\\pi\\) and \\(n\\ne0\\), show that \\(f(t)=\\sin(a+b)\\sin nt\\)",
+              "hint": "Expand both compound angles.",
+              "steps": [
+                {
+                  "explain": "First term.",
+                  "work": "\\((\\sin a\\cos nt+\\cos a\\sin nt)\\sin b\\)"
+                },
+                {
+                  "explain": "Second term.",
+                  "work": "\\(\\sin a(\\sin b\\cos nt-\\cos b\\sin nt)\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\sin nt(\\cos a\\sin b+\\sin a\\cos b)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\sin(a+b)\\sin nt\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Expand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "Expand; the \\(\\sin a\\sin b\\cos nt\\) terms cancel.",
+              "manual": true
+            },
+            {
+              "id": "sth2021-ext2-q16cii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find all values of \\(t\\) for which \\(\\dfrac{\\sin(a+nt)}{\\sin(b-nt)}=\\dfrac{\\sin a}{\\sin b}\\)",
+              "hint": "Cross multiply and use part (i).",
+              "steps": [
+                {
+                  "explain": "Cross multiply.",
+                  "work": "\\(f(t)=0\\)"
+                },
+                {
+                  "explain": "Use the previous part. The other factor is not zero.",
+                  "work": "\\(\\sin nt=0\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(t=\\dfrac{k\\pi}{n}\\)"
+                },
+                {
+                  "explain": "The denominator is not zero at these values.",
+                  "work": "\\(\\sin(b-k\\pi)\\ne0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss solutions or are wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "all values",
+                  "note": "sin nt = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=\\dfrac{k\\pi}{n}\\), \\(k\\) any integer",
+                "\\(t=\\dfrac{2k\\pi}{n}\\), \\(k\\) any integer",
+                "\\(t=k\\pi n\\), \\(k\\) any integer",
+                "\\(t=\\dfrac{(2k+1)\\pi}{2n}\\), \\(k\\) any integer"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },

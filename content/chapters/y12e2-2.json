@@ -5359,6 +5359,49 @@
             "\\(n=8\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2021-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the following statement for \\(n\\in\\mathbb{Z}\\). If \\(n^2+4n\\) is odd, then \\(n\\) is odd. Which of the following statements is the contrapositive of this statement for \\(n\\in\\mathbb{Z}\\)?",
+          "hint": "Swap and negate.",
+          "steps": [
+            {
+              "explain": "Negate the conclusion and put it first.",
+              "work": "\\(n\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Negate the condition and put it second.",
+              "work": "\\(n^2+4n\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are the inverse, the converse or a negation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Swap and negate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "If \\(n\\) is even, then \\(n^2+4n\\) is even",
+            "If \\(n^2+4n\\) is even then \\(n\\) is even",
+            "If \\(n\\) is odd then \\(n^2+4n\\) is odd",
+            "If \\(n^2+4n\\) is odd then \\(n\\) is even"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12996,6 +13039,48 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q14a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove the following statement using a proof by contradiction. “For each irrational number \\(s\\), the number \\(2s+1\\) is also irrational”",
+          "hint": "Assume the result is rational.",
+          "steps": [
+            {
+              "explain": "Assume the opposite for some irrational s.",
+              "work": "\\(2s+1=\\dfrac{p}{q}\\)"
+            },
+            {
+              "explain": "Solve for s.",
+              "work": "\\(s=\\dfrac{p-q}{2q}\\)"
+            },
+            {
+              "explain": "This is a ratio of integers, so s is rational.",
+              "work": "\\(\\text{contradiction}\\)"
+            },
+            {
+              "explain": "Therefore the statement is true.",
+              "work": "\\(2s+1\\ \\text{is irrational}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Solve for s."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "If \\(2s+1=\\dfrac{p}{q}\\) then \\(s=\\dfrac{p-q}{2q}\\) is rational, a contradiction.",
+          "manual": true
         }
       ]
     },
@@ -20122,6 +20207,44 @@
             "number": "16b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Given that \\(a\\), \\(b\\) and \\(c\\) are positive real numbers, prove that \\((a+b+c)^2\\ge3(ab+ac+bc)\\)",
+          "hint": "Start from three squares.",
+          "steps": [
+            {
+              "explain": "Squares are not negative.",
+              "work": "\\((a-b)^2\\ge0,\\ (b-c)^2\\ge0,\\ (c-a)^2\\ge0\\)"
+            },
+            {
+              "explain": "Add and halve.",
+              "work": "\\(a^2+b^2+c^2\\ge ab+bc+ca\\)"
+            },
+            {
+              "explain": "Add twice the right side to both sides.",
+              "work": "\\((a+b+c)^2\\ge3(ab+bc+ca)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Three squares."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "Add \\(a^2+b^2\\ge2ab\\) and its two partners to get \\(a^2+b^2+c^2\\ge ab+bc+ca\\), then add \\(2(ab+bc+ca)\\).",
+          "manual": true
         }
       ]
     },
@@ -26069,6 +26192,52 @@
           },
           "answer": "Equality at \\(n=1\\). Multiply the case \\(k\\) by \\(1+x\\ge0\\): \\((1+x)^{k+1}\\ge1+(k+1)x+kx^2\\ge1+(k+1)x\\).",
           "manual": true
+        },
+        {
+          "id": "sth2021-ext2-q13c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Given that for \\(k>0\\), \\(\\dfrac{1}{(k+1)^2}-\\dfrac{1}{k}+\\dfrac{1}{k+1}<0\\) use Mathematical Induction to prove that for all integers \\(n\\ge2\\), \\(\\dfrac{1}{1^2}+\\dfrac{1}{2^2}+\\dfrac{1}{3^2}+\\ldots+\\dfrac{1}{n^2}<2-\\dfrac{1}{n}\\)",
+          "hint": "Use the given inequality in the step.",
+          "steps": [
+            {
+              "explain": "First case.",
+              "work": "\\(1+\\dfrac14=\\dfrac54<\\dfrac32\\)"
+            },
+            {
+              "explain": "Assume for k.",
+              "work": "\\(S_k<2-\\dfrac{1}{k}\\)"
+            },
+            {
+              "explain": "Add the next term.",
+              "work": "\\(S_{k+1}<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^2}\\)"
+            },
+            {
+              "explain": "The given inequality says",
+              "work": "\\(-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^2}<-\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "So it holds for the next case, and by induction for all integers from two.",
+              "work": "\\(S_{k+1}<2-\\dfrac{1}{k+1}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Induction",
+              "note": "Given inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=2\\): \\(\\dfrac54<\\dfrac32\\). Step: \\(2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^2}<2-\\dfrac{1}{k+1}\\) by the given inequality.",
+          "manual": true
         }
       ]
     },
@@ -28986,6 +29155,61 @@
             "origin": "teacher"
           },
           "answer": "\\(f'(x)=\\dfrac{\\frac{x^2}{2}}{1+x+\\frac{x^2}{2}}\\ge0\\) and \\(f(0)=0\\), so \\(f(x)<0\\) for \\(x<0\\).",
+          "manual": true
+        },
+        {
+          "id": "sth2021-ext2-q16d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Let \\(n\\) be a positive integer greater than 1. The area of the region under the curve \\(y=\\dfrac{1}{x}\\) from \\(x=n-1\\) to \\(x=n\\) is between the areas of two rectangles, as shown in the diagram. Show that \\(e^{\\frac{-n}{n-1}}<\\left(1-\\dfrac{1}{n}\\right)^{\\mathrm n}<e^{-1}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"215.0\" x2=\"338.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,215.0 337.0,218.2 337.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"235.0\" x2=\"40.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,10.0 43.2,18.0 36.8,18.0\" fill=\"#1e293b\"/><polyline points=\"90.4,20.6 93.9,33.2 97.4,44.3 100.9,54.1 104.4,62.8 107.9,70.7 111.4,77.7 114.9,84.2 118.4,90.0 121.9,95.3 125.4,100.2 128.9,104.8 132.4,108.9 135.9,112.8 139.4,116.4 142.9,119.8 146.4,122.9 149.9,125.8 153.4,128.6 156.9,131.2 160.4,133.6 163.9,135.9 167.4,138.1 170.9,140.1 174.4,142.1 177.9,143.9 181.4,145.7 184.9,147.4 188.4,149.0 191.9,150.5 195.4,151.9 198.9,153.3 202.4,154.7 205.9,155.9 209.4,157.1 212.9,158.3 216.4,159.4 219.9,160.5 223.4,161.6 226.9,162.6 230.4,163.5 233.9,164.5 237.4,165.4 240.9,166.2 244.4,167.1 247.9,167.9 251.4,168.6 254.9,169.4 258.4,170.1 261.9,170.8 265.4,171.5 268.9,172.2 272.4,172.8 275.9,173.5 279.4,174.1 282.9,174.7 286.4,175.2 289.9,175.8 293.4,176.3 296.9,176.9 300.4,177.4 303.9,177.9 307.4,178.4 310.9,178.8 314.4,179.3 317.9,179.7 321.4,180.2 324.9,180.6 328.4,181.0 331.9,181.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"215.0\" x2=\"152.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"215.0\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"127.5\" x2=\"222.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"222.0\" y1=\"127.5\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"152.0\" y1=\"161.2\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"152.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"222.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"28.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"340.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"27.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"292.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/x</text></svg>"
+          },
+          "hint": "Compare the area with the two rectangles.",
+          "steps": [
+            {
+              "explain": "The smaller rectangle.",
+              "work": "\\(\\dfrac{1}{n}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"152.0\" y=\"161.2\" width=\"70.0\" height=\"53.8\" fill=\"#dbeafe\"/><line x1=\"15.0\" y1=\"215.0\" x2=\"338.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,215.0 337.0,218.2 337.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"235.0\" x2=\"40.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,10.0 43.2,18.0 36.8,18.0\" fill=\"#1e293b\"/><polyline points=\"90.4,20.6 93.9,33.2 97.4,44.3 100.9,54.1 104.4,62.8 107.9,70.7 111.4,77.7 114.9,84.2 118.4,90.0 121.9,95.3 125.4,100.2 128.9,104.8 132.4,108.9 135.9,112.8 139.4,116.4 142.9,119.8 146.4,122.9 149.9,125.8 153.4,128.6 156.9,131.2 160.4,133.6 163.9,135.9 167.4,138.1 170.9,140.1 174.4,142.1 177.9,143.9 181.4,145.7 184.9,147.4 188.4,149.0 191.9,150.5 195.4,151.9 198.9,153.3 202.4,154.7 205.9,155.9 209.4,157.1 212.9,158.3 216.4,159.4 219.9,160.5 223.4,161.6 226.9,162.6 230.4,163.5 233.9,164.5 237.4,165.4 240.9,166.2 244.4,167.1 247.9,167.9 251.4,168.6 254.9,169.4 258.4,170.1 261.9,170.8 265.4,171.5 268.9,172.2 272.4,172.8 275.9,173.5 279.4,174.1 282.9,174.7 286.4,175.2 289.9,175.8 293.4,176.3 296.9,176.9 300.4,177.4 303.9,177.9 307.4,178.4 310.9,178.8 314.4,179.3 317.9,179.7 321.4,180.2 324.9,180.6 328.4,181.0 331.9,181.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"215.0\" x2=\"152.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"215.0\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"127.5\" x2=\"222.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"222.0\" y1=\"127.5\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"152.0\" y1=\"161.2\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"152.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"222.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"28.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"340.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"27.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"292.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/x</text></svg>"
+              }
+            },
+            {
+              "explain": "The larger rectangle.",
+              "work": "\\(\\dfrac{1}{n-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"152.0\" y=\"127.5\" width=\"70.0\" height=\"87.5\" fill=\"#fde68a\"/><line x1=\"15.0\" y1=\"215.0\" x2=\"338.6\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"345.0,215.0 337.0,218.2 337.0,211.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"235.0\" x2=\"40.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,10.0 43.2,18.0 36.8,18.0\" fill=\"#1e293b\"/><polyline points=\"90.4,20.6 93.9,33.2 97.4,44.3 100.9,54.1 104.4,62.8 107.9,70.7 111.4,77.7 114.9,84.2 118.4,90.0 121.9,95.3 125.4,100.2 128.9,104.8 132.4,108.9 135.9,112.8 139.4,116.4 142.9,119.8 146.4,122.9 149.9,125.8 153.4,128.6 156.9,131.2 160.4,133.6 163.9,135.9 167.4,138.1 170.9,140.1 174.4,142.1 177.9,143.9 181.4,145.7 184.9,147.4 188.4,149.0 191.9,150.5 195.4,151.9 198.9,153.3 202.4,154.7 205.9,155.9 209.4,157.1 212.9,158.3 216.4,159.4 219.9,160.5 223.4,161.6 226.9,162.6 230.4,163.5 233.9,164.5 237.4,165.4 240.9,166.2 244.4,167.1 247.9,167.9 251.4,168.6 254.9,169.4 258.4,170.1 261.9,170.8 265.4,171.5 268.9,172.2 272.4,172.8 275.9,173.5 279.4,174.1 282.9,174.7 286.4,175.2 289.9,175.8 293.4,176.3 296.9,176.9 300.4,177.4 303.9,177.9 307.4,178.4 310.9,178.8 314.4,179.3 317.9,179.7 321.4,180.2 324.9,180.6 328.4,181.0 331.9,181.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"215.0\" x2=\"152.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"215.0\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"127.5\" x2=\"222.0\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"222.0\" y1=\"127.5\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"152.0\" y1=\"161.2\" x2=\"222.0\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"152.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n − 1</text><text x=\"222.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"28.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"340.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"27.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"292.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 1/x</text></svg>"
+              }
+            },
+            {
+              "explain": "The area under the curve lies between them.",
+              "work": "\\(\\dfrac{1}{n}<\\ln\\dfrac{n}{n-1}<\\dfrac{1}{n-1}\\)"
+            },
+            {
+              "explain": "Multiply by negative n, reversing the signs.",
+              "work": "\\(\\dfrac{-n}{n-1}<n\\ln\\left(1-\\dfrac{1}{n}\\right)<-1\\)"
+            },
+            {
+              "explain": "Exponentiate.",
+              "work": "\\(e^{\\frac{-n}{n-1}}<\\left(1-\\dfrac{1}{n}\\right)^n<e^{-1}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rectangles",
+              "note": "Area between."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac{1}{n}<\\ln\\dfrac{n}{n-1}<\\dfrac{1}{n-1}\\); multiply by \\(-n\\) and exponentiate.",
           "manual": true
         }
       ]

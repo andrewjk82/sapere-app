@@ -6491,6 +6491,207 @@
             "\\(\\dfrac{1}{\\sqrt5}\\left(-\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The points A, B and C are collinear where \\(\\overrightarrow{OA}=\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), \\(\\overrightarrow{OB}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\), \\(\\overrightarrow{OC}=3\\underset{\\sim}{i}+a\\underset{\\sim}{j}+b\\underset{\\sim}{k}\\). What are the values of \\(a\\) and \\(b\\)?",
+          "hint": "AC is a multiple of AB.",
+          "steps": [
+            {
+              "explain": "Find the first vector.",
+              "work": "\\(\\overrightarrow{AB}=(1,-2,1)\\)"
+            },
+            {
+              "explain": "Find the second.",
+              "work": "\\(\\overrightarrow{AC}=(2,a-1,b)\\)"
+            },
+            {
+              "explain": "The multiple is two.",
+              "work": "\\(a-1=-4,\\quad b=2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(a=-3,\\ b=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have sign errors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "Parallel vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=3,\\ b=2\\)",
+            "\\(a=-3,\\ b=2\\)",
+            "\\(a=3,\\ b=-2\\)",
+            "\\(a=-3,\\ b=-2\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sth2021-ext2-q12e",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the line vector \\(\\underset{\\sim}{r}\\).",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q12ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vector equation of line vector \\(\\underset{\\sim}{r}\\) given it passes through \\((1,3,-2)\\) and \\((2,-1,2)\\)",
+              "hint": "Direction is the difference of the points.",
+              "steps": [
+                {
+                  "explain": "Direction.",
+                  "work": "\\((1,-4,4)\\)"
+                },
+                {
+                  "explain": "Use the first point.",
+                  "work": "\\((1,3,-2)+\\lambda(1,-4,4)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use a wrong direction or swap the roles."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector equation",
+                  "note": "Point and direction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ -4\\\\ 4\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ 3\\\\ -2\\end{pmatrix}+\\lambda\\begin{pmatrix}3\\\\ 2\\\\ 0\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\ -4\\\\ 4\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ 3\\\\ -2\\end{pmatrix}\\)",
+                "\\(\\underset{\\sim}{r}=\\begin{pmatrix}2\\\\ -1\\\\ 2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ 4\\\\ 4\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q12eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine if \\(\\underset{\\sim}{r}\\) passes through \\((4,-9,10)\\)",
+              "hint": "Solve each coordinate for the parameter.",
+              "steps": [
+                {
+                  "explain": "First.",
+                  "work": "\\(1+\\lambda=4\\Rightarrow\\lambda=3\\)"
+                },
+                {
+                  "explain": "Check the others.",
+                  "work": "\\(3-12=-9,\\quad-2+12=10\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "All three coordinates agree."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "passes through",
+                  "note": "Same parameter."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "Yes, when \\(\\lambda=3\\)",
+                "Yes, when \\(\\lambda=4\\)",
+                "No, the three values of \\(\\lambda\\) differ",
+                "No, only two coordinates agree"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-ext2-q13d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(P=\\underset{\\sim}{i}+\\underset{\\sim}{j}+\\underset{\\sim}{k}\\) and \\(R=9\\underset{\\sim}{i}+3\\underset{\\sim}{j}+8\\underset{\\sim}{k}\\) find the point \\(Q\\) on \\(\\overrightarrow{PR}\\) such that \\(PQ:QR=2:3\\)",
+          "hint": "Go two fifths of the way from P to R.",
+          "steps": [
+            {
+              "explain": "Vector from P to R.",
+              "work": "\\((8,2,7)\\)"
+            },
+            {
+              "explain": "Fraction of the way.",
+              "work": "\\(\\dfrac25\\)"
+            },
+            {
+              "explain": "Add to P.",
+              "work": "\\((1,1,1)+\\dfrac25(8,2,7)=\\left(\\dfrac{21}{5},\\dfrac95,\\dfrac{19}{5}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use a wrong fraction or forget P."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "such that",
+              "note": "Two fifths."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(\\dfrac{21}{5},\\dfrac95,\\dfrac{19}{5}\\right)\\)",
+            "\\(\\left(\\dfrac{29}{5},\\dfrac{11}{5},\\dfrac{26}{5}\\right)\\)",
+            "\\(\\left(\\dfrac{19}{3},\\dfrac73,\\dfrac{17}{3}\\right)\\)",
+            "\\(\\left(\\dfrac{16}{5},\\dfrac45,\\dfrac{14}{5}\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17308,6 +17509,53 @@
             "\\(\\sqrt{\\dfrac72}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2021-ext2-q14d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find a point of intersection of the line with parametric equation \\(\\underset{\\sim}{r}=\\underset{\\sim}{i}+3\\underset{\\sim}{j}-4\\underset{\\sim}{k}+t(\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k})\\) and the sphere with equation \\((x-1)^2+(y-3)^2+(z+4)^2=81\\)",
+          "hint": "Substitute the line into the sphere.",
+          "steps": [
+            {
+              "explain": "Substitute.",
+              "work": "\\(t^2+(2t)^2+(2t)^2=81\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(9t^2=81\\Rightarrow t=\\pm3\\)"
+            },
+            {
+              "explain": "Take the positive value.",
+              "work": "\\((4,9,2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are not on both."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "point of intersection",
+              "note": "Sphere centre is on the line."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((4,9,2)\\)",
+            "\\((10,21,14)\\)",
+            "\\((4,9,-2)\\)",
+            "\\((2,5,-2)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -25821,6 +26069,365 @@
             "\\(3\\sqrt3\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2021-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which vector is perpendicular to \\(\\begin{pmatrix}6\\\\ -4\\\\ 8\\end{pmatrix}\\)?",
+          "hint": "Perpendicular vectors have a zero dot product.",
+          "steps": [
+            {
+              "explain": "Dot with the first two choices, which are multiples of the given vector.",
+              "work": "\\(\\text{not zero}\\)"
+            },
+            {
+              "explain": "Third choice.",
+              "work": "\\(36-48+16=4\\)"
+            },
+            {
+              "explain": "Fourth choice.",
+              "work": "\\(24-40+16=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a non-zero dot product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\begin{pmatrix}12\\\\ -8\\\\ 16\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-6\\\\ 4\\\\ -8\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}6\\\\ 12\\\\ 2\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}4\\\\ 10\\\\ 2\\end{pmatrix}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sth2021-ext2-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(\\underset{\\sim}{u}=\\begin{pmatrix}1\\\\ 1\\\\ 0\\end{pmatrix}\\) and \\(\\underset{\\sim}{v}=\\begin{pmatrix}1\\\\ 2\\\\ 2\\end{pmatrix}\\). The angle between the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) is",
+          "hint": "Use the dot product formula.",
+          "steps": [
+            {
+              "explain": "Dot product.",
+              "work": "\\(1+2+0=3\\)"
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(\\sqrt2,\\quad3\\)"
+            },
+            {
+              "explain": "Cosine.",
+              "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt2}=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(45^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not have this cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(22.5^\\circ\\)",
+            "\\(0^\\circ\\)",
+            "\\(45^\\circ\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sth2021-ext2-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(\\underset{\\sim}{a}=3\\underset{\\sim}{i}+2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{b}=\\underset{\\sim}{i}-\\underset{\\sim}{j}-\\underset{\\sim}{k}\\), find the unit vector(s) perpendicular to both \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)",
+          "hint": "Two dot products are zero and the length is one.",
+          "steps": [
+            {
+              "explain": "Call the vector p, q, r.",
+              "work": "\\(3p+2q+2r=0,\\quad p-q-r=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p=0,\\ r=-q\\)"
+            },
+            {
+              "explain": "Unit length.",
+              "work": "\\(2q^2=1\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\pm\\dfrac{1}{\\sqrt2}(0,1,-1)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are not perpendicular or not of unit length."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Two equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pm\\dfrac{1}{\\sqrt2}\\left(\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\pm\\dfrac{1}{\\sqrt2}\\left(\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\pm\\left(\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)",
+            "\\(\\pm\\dfrac{1}{\\sqrt2}\\left(\\underset{\\sim}{i}-\\underset{\\sim}{k}\\right)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The points \\(P\\), \\(Q\\) and \\(R\\) have position vectors \\(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\), \\(\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\) and \\(2\\underset{\\sim}{i}-3\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\) respectively.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vectors \\(\\overrightarrow{QP}\\) and \\(\\overrightarrow{QR}\\)",
+              "hint": "End minus start.",
+              "steps": [
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\overrightarrow{QP}=(0,0,-1),\\quad\\overrightarrow{QR}=(1,-5,-2)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others add or reverse."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vectors",
+                  "note": "From Q."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{QP}=-\\underset{\\sim}{k},\\ \\overrightarrow{QR}=\\underset{\\sim}{i}-5\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=\\underset{\\sim}{k},\\ \\overrightarrow{QR}=-\\underset{\\sim}{i}+5\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=-\\underset{\\sim}{k},\\ \\overrightarrow{QR}=3\\underset{\\sim}{i}-\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{QP}=2\\underset{\\sim}{i}+4\\underset{\\sim}{j}-\\underset{\\sim}{k},\\ \\overrightarrow{QR}=3\\underset{\\sim}{i}-\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the magnitude of \\(\\angle PQR\\) correct to the nearest degree",
+              "hint": "Use the dot product.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(2\\)"
+                },
+                {
+                  "explain": "Lengths.",
+                  "work": "\\(1,\\quad\\sqrt{30}\\)"
+                },
+                {
+                  "explain": "Angle.",
+                  "work": "\\(\\cos^{-1}\\dfrac{2}{\\sqrt{30}}\\approx69^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong vectors or ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "magnitude",
+                  "note": "Dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(69^\\circ\\)",
+                "\\(111^\\circ\\)",
+                "\\(21^\\circ\\)",
+                "\\(66^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Given \\(\\overrightarrow{AP}=\\begin{bmatrix}-1\\\\ 6\\\\ -1\\end{bmatrix}\\) and \\(\\overrightarrow{AB}=\\begin{bmatrix}-2\\\\ 5\\\\ -7\\end{bmatrix}\\)",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q16ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(proj_{\\underset{\\sim}{b}}\\,\\underset{\\sim}{p}\\) where \\(\\overrightarrow{AP}=\\underset{\\sim}{p}\\) and \\(\\overrightarrow{AB}=\\underset{\\sim}{b}\\)",
+              "hint": "Use the projection formula.",
+              "steps": [
+                {
+                  "explain": "Dot product.",
+                  "work": "\\(2+30+7=39\\)"
+                },
+                {
+                  "explain": "Length squared.",
+                  "work": "\\(78\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\dfrac12\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong vector or sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(proj_{\\underset{\\sim}{b}}\\,\\underset{\\sim}{p}\\)",
+                  "note": "39 over 78."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\begin{bmatrix}-1\\\\ \\dfrac52\\\\ -\\dfrac72\\end{bmatrix}\\)",
+                "\\(\\begin{bmatrix}-2\\\\ 5\\\\ -7\\end{bmatrix}\\)",
+                "\\(\\begin{bmatrix}-\\dfrac12\\\\ 3\\\\ -\\dfrac12\\end{bmatrix}\\)",
+                "\\(\\begin{bmatrix}1\\\\ -\\dfrac52\\\\ \\dfrac72\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the perpendicular distance \\(d\\) from \\(P\\) to the line \\(AB\\).",
+              "hint": "Subtract the projection.",
+              "steps": [
+                {
+                  "explain": "Difference.",
+                  "work": "\\(\\left(0,\\dfrac72,\\dfrac52\\right)\\)"
+                },
+                {
+                  "explain": "Length.",
+                  "work": "\\(\\dfrac{\\sqrt{74}}{2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are other lengths."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular distance",
+                  "note": "p minus projection."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt{74}}{2}\\)",
+                "\\(\\sqrt{38}\\)",
+                "\\(\\dfrac{\\sqrt{78}}{2}\\)",
+                "\\(\\sqrt{74}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          }
         }
       ]
     },

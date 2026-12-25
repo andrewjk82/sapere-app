@@ -6092,6 +6092,189 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle moves along the \\(x-\\) axis, starting at \\(x=0.1\\) at time \\(t=0\\). The velocity of the particle is described by \\(v=\\sqrt{2x}\\,e^{-x^2}\\), \\(x\\ge0.1\\), where \\(x\\) is the displacement of the particle from the origin.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q15ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the acceleration of the particle is given by \\(a=e^{-2x^2}(1-4x^2)\\)",
+              "hint": "Differentiate half v squared.",
+              "steps": [
+                {
+                  "explain": "Half the square.",
+                  "work": "\\(\\dfrac12v^2=xe^{-2x^2}\\)"
+                },
+                {
+                  "explain": "Product rule.",
+                  "work": "\\(a=e^{-2x^2}-4x^2e^{-2x^2}\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(e^{-2x^2}(1-4x^2)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "v²/2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=\\dfrac{d}{dx}\\left(xe^{-2x^2}\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-ext2-q15cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the fastest speed attained by the particle.",
+              "hint": "Zero acceleration.",
+              "steps": [
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(x=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Acceleration changes from positive to negative, so this is the maximum.",
+                  "work": "\\(v=\\sqrt1\\,e^{-\\frac14}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others substitute wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "fastest",
+                  "note": "a = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(e^{-\\frac14}\\)",
+                "\\(e^{-\\frac12}\\)",
+                "\\(\\sqrt2\\,e^{-\\frac14}\\)",
+                "\\(1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q15ciii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(T\\), the time taken to travel from \\(x=1\\) to \\(x=2\\) can be expressed as \\(T=\\displaystyle\\int_1^2\\dfrac{1}{\\sqrt{2x}}\\,e^{x^2}\\,dx\\)",
+              "hint": "Invert the velocity.",
+              "steps": [
+                {
+                  "explain": "Invert.",
+                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac{e^{x^2}}{\\sqrt{2x}}\\)"
+                },
+                {
+                  "explain": "Integrate between the positions.",
+                  "work": "\\(T=\\int_1^2\\dfrac{e^{x^2}}{\\sqrt{2x}}\\,dx\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expressed",
+                  "note": "dt/dx = 1/v."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dt}{dx}=\\dfrac{1}{v}\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-ext2-q15civ",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Use the trapezoidal rule with three function values to give an approximate value of \\(T\\) correct to the nearest whole number.",
+              "hint": "Use width one half.",
+              "steps": [
+                {
+                  "explain": "Width.",
+                  "work": "\\(h=0.5\\)"
+                },
+                {
+                  "explain": "Values at 1, 1.5 and 2.",
+                  "work": "\\(1.922,\\ 5.478,\\ 27.299\\)"
+                },
+                {
+                  "explain": "Rule.",
+                  "work": "\\(T\\approx\\dfrac{0.5}{2}(1.922+2\\times5.478+27.299)\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(T\\approx10\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use a wrong width or weighting."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "three function values",
+                  "note": "Two strips."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "15civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10\\)",
+                "\\(20\\)",
+                "\\(8\\)",
+                "\\(12\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10685,6 +10868,164 @@
             "school": "Sydney Grammar School",
             "grade": "12",
             "number": "13a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-ext2-q13e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The rise and fall of tides can be approximated to simple harmonic motion. At 11am the depth of water in a tidal lagoon is lowest at 1m. The following high tide is at 5:21pm with a depth of 5m.",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q13ei",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the period of this motion in minutes",
+              "hint": "Low to high is half a period.",
+              "steps": [
+                {
+                  "explain": "Time from low to high.",
+                  "work": "\\(6\\ \\text{h}\\ 21\\ \\text{min}=381\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "Double.",
+                  "work": "\\(762\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are half, double or a conversion slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "Half period."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(762\\)",
+                "\\(381\\)",
+                "\\(741\\)",
+                "\\(1524\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q13eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Express the motion using a cosine function",
+              "hint": "Start at the lowest point.",
+              "steps": [
+                {
+                  "explain": "Centre and amplitude.",
+                  "work": "\\(3,\\quad2\\)"
+                },
+                {
+                  "explain": "Frequency.",
+                  "work": "\\(n=\\dfrac{2\\pi}{762}=\\dfrac{\\pi}{381}\\)"
+                },
+                {
+                  "explain": "Starts low, so negative cosine, with t in minutes after 11am.",
+                  "work": "\\(x=3-2\\cos\\dfrac{\\pi t}{381}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others start high or use a wrong amplitude or frequency."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "cosine",
+                  "note": "Negative cosine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=3-2\\cos\\left(\\dfrac{\\pi t}{381}\\right)\\)",
+                "\\(x=3+2\\cos\\left(\\dfrac{\\pi t}{381}\\right)\\)",
+                "\\(x=3-4\\cos\\left(\\dfrac{\\pi t}{381}\\right)\\)",
+                "\\(x=3-2\\cos\\left(\\dfrac{\\pi t}{762}\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q13eiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate between which times a yacht could safely cross the lagoon if a minimum depth of 2m is required",
+              "hint": "Solve depth equals 2.",
+              "steps": [
+                {
+                  "explain": "Set the depth.",
+                  "work": "\\(3-2\\cos\\dfrac{\\pi t}{381}=2\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos\\dfrac{\\pi t}{381}=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Times in minutes.",
+                  "work": "\\(t=127,\\ 635\\)"
+                },
+                {
+                  "explain": "Add to 11am.",
+                  "work": "\\(1{:}07\\ \\text{pm},\\ 9{:}35\\ \\text{pm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use a wrong angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "between which times",
+                  "note": "cos = 1/2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "1:07pm and 9:35pm",
+                "12:03pm and 10:39pm",
+                "2:10pm and 8:32pm",
+                "1:27pm and 9:15pm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13e",
             "origin": "teacher"
           }
         }
@@ -17567,6 +17908,254 @@
             "Enter at 21:15 and leave by 09:45"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-ext2-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is describing SHM in a straight line with an amplitude of 2 metres. Its speed is 3m/s when the particle is 1 metre from the centre of motion. What is the period of the motion?",
+          "hint": "Use the velocity formula to find n.",
+          "steps": [
+            {
+              "explain": "Velocity formula.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(9=n^2(4-1)\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=\\sqrt3\\)"
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt3}=\\dfrac{2\\pi\\sqrt3}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use a wrong value of n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "period",
+              "note": "Find n."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi\\sqrt3}{2}\\)",
+            "\\(\\dfrac{2\\pi\\sqrt3}{3}\\)",
+            "\\(\\pi\\sqrt3\\)",
+            "\\(\\dfrac{2\\pi\\sqrt2}{3}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sth2021-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The velocity \\(v\\) m/s of a particle moving in simple harmonic motion along the \\(x\\) axis is given by \\(v^2=8-2x-x^2\\).",
+          "parts": [
+            {
+              "id": "sth2021-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Between which two points is the particle oscillating?",
+              "hint": "The particle stops at the ends.",
+              "steps": [
+                {
+                  "explain": "Set the velocity to zero.",
+                  "work": "\\(x^2+2x-8=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((x+4)(x-2)=0\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are not zeros."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "two points",
+                  "note": "v = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=-4\\) and \\(x=2\\)",
+                "\\(x=-2\\) and \\(x=4\\)",
+                "\\(x=-1\\) and \\(x=3\\)",
+                "\\(x=-3\\) and \\(x=3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the acceleration of the particle in terms of \\(x\\)",
+              "hint": "Differentiate half v squared.",
+              "steps": [
+                {
+                  "explain": "Halve.",
+                  "work": "\\(\\dfrac12v^2=4-x-\\dfrac{x^2}{2}\\)"
+                },
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(a=-1-x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign or factor error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "d(v²/2)/dx."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-(x+1)\\)",
+                "\\(x+1\\)",
+                "\\(-2(x+1)\\)",
+                "\\(-x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q12aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the period of the motion",
+              "hint": "Read n from the acceleration.",
+              "steps": [
+                {
+                  "explain": "Compare.",
+                  "work": "\\(n^2=1\\)"
+                },
+                {
+                  "explain": "Period.",
+                  "work": "\\(2\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use a different n."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "period",
+                  "note": "n = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\pi\\)",
+                "\\(\\pi\\)",
+                "\\(4\\pi\\)",
+                "\\(\\dfrac\\pi2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-ext2-q12aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the time taken by the particle to travel the first 60m of its motion (leave in exact form)",
+              "hint": "Find the distance travelled in one period.",
+              "steps": [
+                {
+                  "explain": "Amplitude.",
+                  "work": "\\(3\\)"
+                },
+                {
+                  "explain": "Distance in one period.",
+                  "work": "\\(12\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Number of periods.",
+                  "work": "\\(5\\)"
+                },
+                {
+                  "explain": "Time.",
+                  "work": "\\(10\\pi\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others count the wrong distance per period."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first 60m",
+                  "note": "Four amplitudes."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10\\pi\\) s",
+                "\\(5\\pi\\) s",
+                "\\(20\\pi\\) s",
+                "\\(30\\pi\\) s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
