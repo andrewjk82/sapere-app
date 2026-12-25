@@ -2103,6 +2103,72 @@
           },
           "answer": "Proven by induction.",
           "manual": true
+        },
+        {
+          "id": "jamesruse2022-e1-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove by mathematical induction for all positive integers \\(n\\ge1\\) that \\(1^2\\times2+2^2\\times2^2+3^2\\times2^3+\\ldots+n^2\\times2^n=(n^2-2n+3)2^{n+1}-6\\)",
+          "hint": "Add the next term to the assumed formula and factor out a power of 2.",
+          "steps": [
+            {
+              "explain": "Test n = 1 on the left.",
+              "work": "\\(\\text{LHS}=1^2\\times2=2\\)"
+            },
+            {
+              "explain": "Test n = 1 on the right.",
+              "work": "\\(\\text{RHS}=(1-2+3)\\times2^2-6=2\\)"
+            },
+            {
+              "explain": "So it is true for n = 1. Assume it is true for n = k.",
+              "work": "\\(1^2\\times2+\\ldots+k^2\\times2^k=(k^2-2k+3)2^{k+1}-6\\)"
+            },
+            {
+              "explain": "We must show the sum to k + 1 equals the formula with n = k + 1.",
+              "work": "\\(\\left((k+1)^2-2(k+1)+3\\right)2^{k+2}-6\\)"
+            },
+            {
+              "explain": "That target simplifies to",
+              "work": "\\((k^2+2)2^{k+2}-6\\)"
+            },
+            {
+              "explain": "Start with the left side and use the assumption for the first k terms.",
+              "work": "\\((k^2-2k+3)2^{k+1}-6+(k+1)^2 2^{k+1}\\)"
+            },
+            {
+              "explain": "Take out 2 to the k + 1.",
+              "work": "\\(2^{k+1}(k^2-2k+3+k^2+2k+1)-6\\)"
+            },
+            {
+              "explain": "Simplify the bracket.",
+              "work": "\\(2^{k+1}(2k^2+4)-6\\)"
+            },
+            {
+              "explain": "Take out the factor 2.",
+              "work": "\\(2^{k+2}(k^2+2)-6\\)"
+            },
+            {
+              "explain": "This is the target, so by induction the statement is true for all n ≥ 1.",
+              "work": "\\(\\text{proven}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematical induction",
+              "note": "Factor the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "Proven by induction.",
+          "manual": true
         }
       ]
     },

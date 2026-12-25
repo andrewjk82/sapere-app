@@ -3927,6 +3927,126 @@
             "\\(-1\\le x\\le1\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "jamesruse2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given \\(\\cos(3\\theta)=4\\cos^3\\theta-3\\cos\\theta\\), which of the following is the simplified form of \\(\\cos^{-1}(4x^3-3x)\\)?",
+          "hint": "Let x be a cosine.",
+          "steps": [
+            {
+              "explain": "Choose a substitution that matches the identity.",
+              "work": "\\(x=\\cos\\theta,\\quad\\theta=\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Then the bracket is a triple angle.",
+              "work": "\\(4x^3-3x=\\cos3\\theta\\)"
+            },
+            {
+              "explain": "So the expression becomes",
+              "work": "\\(\\cos^{-1}(\\cos3\\theta)\\)"
+            },
+            {
+              "explain": "This equals 3θ when 3θ lies between 0 and π.",
+              "work": "\\(0\\le3\\theta\\le\\pi\\)"
+            },
+            {
+              "explain": "Put θ back.",
+              "work": "\\(3\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Note: this holds for x from one half to 1. The paper does not state this restriction, but C is the intended form.",
+              "work": "\\(\\dfrac12\\le x\\le1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and D do not agree with the expression at x = 1, where it equals 0 (D gives π)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "simplified form",
+              "note": "Substitute x = cos θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\pi-3\\sin^{-1}x\\)",
+            "\\(3\\sin^{-1}x\\)",
+            "\\(3\\cos^{-1}x\\)",
+            "\\(\\pi-3\\cos^{-1}x\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "jamesruse2022-e1-q14d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Show that \\(\\cos\\left(\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{1-x^2}}\\right)+\\cos^{-1}x\\right)=0\\) for all real \\(x\\), \\(-1<x<1\\). You may assume that the range of \\(\\dfrac{x}{\\sqrt{1-x^2}}\\) is all real numbers.",
+          "hint": "Draw a right triangle with hypotenuse 1.",
+          "steps": [
+            {
+              "explain": "Let α be the first angle and β the second.",
+              "work": "\\(\\tan\\alpha=\\dfrac{x}{\\sqrt{1-x^2}},\\quad\\cos\\beta=x\\)"
+            },
+            {
+              "explain": "α lies between −π/2 and π/2, and β lies between 0 and π.",
+              "work": "\\(-\\dfrac\\pi2<\\alpha<\\dfrac\\pi2,\\quad0<\\beta<\\pi\\)"
+            },
+            {
+              "explain": "Since cos α is positive, use the secant identity. This works for positive and negative x.",
+              "work": "\\(\\cos^2\\alpha=\\dfrac1{1+\\tan^2\\alpha}=1-x^2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(\\cos\\alpha=\\sqrt{1-x^2},\\quad\\sin\\alpha=\\tan\\alpha\\cos\\alpha=x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 235\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 190.0 L300.0 190.0 L300.0 40.0Z\" fill=\"#dbeafe\" fill-opacity=\"1\"/><polyline points=\"40.0,190.0 300.0,190.0 300.0,40.0 40.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"286.0,190.0 286.0,176.0 300.0,176.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"215.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">√(1 − x²)</text><text x=\"318.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"158.0\" y=\"103.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"92.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><text x=\"280.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "β is between 0 and π, so its sine is positive.",
+              "work": "\\(\\sin\\beta=\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "Expand the cosine of the sum.",
+              "work": "\\(\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(=\\sqrt{1-x^2}\\cdot x-x\\cdot\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "The two terms cancel.",
+              "work": "\\(=0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Right triangle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\tan^{-1}\\dfrac{x}{\\sqrt{1-x^2}}=\\sin^{-1}x\\), so the angle is \\(\\dfrac\\pi2\\).",
+          "manual": true
         }
       ]
     }

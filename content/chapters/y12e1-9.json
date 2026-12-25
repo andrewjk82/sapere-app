@@ -5876,6 +5876,69 @@
             "\\(\\dfrac1{\\sqrt{21}}(-2\\underset{\\sim}{i}+5\\underset{\\sim}{j})\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "jamesruse2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle has position vector given by \\(\\underset{\\sim}{r}(t)=\\cos^{-1}(t)\\,\\underset{\\sim}{i}+\\sin^{-1}(t)\\,\\underset{\\sim}{j}\\). The distance travelled by the particle in the interval \\([-1,1]\\) is closest to",
+          "hint": "Find the Cartesian equation of the path.",
+          "steps": [
+            {
+              "explain": "Write the coordinates.",
+              "work": "\\(x=\\cos^{-1}t,\\quad y=\\sin^{-1}t\\)"
+            },
+            {
+              "explain": "Inverse sine and inverse cosine of the same number add to π over 2.",
+              "work": "\\(x+y=\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "So the path is part of a straight line.",
+              "work": "\\(y=\\dfrac\\pi2-x\\)"
+            },
+            {
+              "explain": "Find the starting point, t = −1.",
+              "work": "\\(\\left(\\pi,\\ -\\dfrac\\pi2\\right)\\)"
+            },
+            {
+              "explain": "Find the end point, t = 1.",
+              "work": "\\(\\left(0,\\ \\dfrac\\pi2\\right)\\)"
+            },
+            {
+              "explain": "t moves one way only, so the distance is the length of the segment.",
+              "work": "\\(d=\\sqrt{\\pi^2+\\pi^2}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(d=\\sqrt2\\,\\pi\\approx4.44\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not equal the length of the segment."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distance travelled",
+              "note": "Straight line path."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "6",
+            "\\(\\sqrt3\\,\\pi\\)",
+            "5",
+            "\\(\\sqrt2\\,\\pi\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -11744,6 +11807,71 @@
             "\\(\\pm(8\\underset{\\sim}{i}-6\\underset{\\sim}{j})\\)",
             "\\(\\pm(3\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)",
             "\\(6\\underset{\\sim}{i}-8\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-e1-q14c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Triangle \\(OAB\\) is defined by two non-parallel and non-zero vectors \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\). The angle between the vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) is \\(\\theta\\). Express the area of triangle \\(OAB\\) in terms of dot products of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"70.0\" x2=\"291.3\" y2=\"26.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,25.0 289.9,31.2 288.4,22.5\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"381.7\" y2=\"187.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"390.0,190.0 378.2,190.6 381.0,182.3\" fill=\"#1e293b\"/><line x1=\"300.0\" y1=\"25.0\" x2=\"390.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"313.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"404.0\" y=\"197.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"170.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"170.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"218.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"218.0\" y=\"161.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"128.0\" y=\"79.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><polyline points=\"109.0,58.1 109.3,59.8 109.5,61.6 109.7,63.3 109.8,65.0 109.9,66.8 110.0,68.5 110.0,70.3 110.0,72.1 109.9,73.8 109.8,75.6 109.6,77.3 109.4,79.0 109.2,80.8 108.9,82.5 108.5,84.2 108.2,85.9 107.7,87.6 107.3,89.3 106.8,91.0 106.2,92.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+          },
+          "hint": "Start with the sine area formula and remove the sine.",
+          "steps": [
+            {
+              "explain": "Use the area formula with the included angle.",
+              "work": "\\(A=\\dfrac12|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\sin\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 70.0 L300.0 25.0 L390.0 190.0Z\" fill=\"#dbeafe\" fill-opacity=\"1\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"291.3\" y2=\"26.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,25.0 289.9,31.2 288.4,22.5\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"381.7\" y2=\"187.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"390.0,190.0 378.2,190.6 381.0,182.3\" fill=\"#1e293b\"/><line x1=\"300.0\" y1=\"25.0\" x2=\"390.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"313.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"404.0\" y=\"197.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"170.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"170.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"218.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"218.0\" y=\"161.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"128.0\" y=\"79.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"16\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><polyline points=\"109.0,58.1 109.3,59.8 109.5,61.6 109.7,63.3 109.8,65.0 109.9,66.8 110.0,68.5 110.0,70.3 110.0,72.1 109.9,73.8 109.8,75.6 109.6,77.3 109.4,79.0 109.2,80.8 108.9,82.5 108.5,84.2 108.2,85.9 107.7,87.6 107.3,89.3 106.8,91.0 106.2,92.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(4A^2=|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2\\sin^2\\theta\\)"
+            },
+            {
+              "explain": "Replace sine squared.",
+              "work": "\\(4A^2=|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2(1-\\cos^2\\theta)\\)"
+            },
+            {
+              "explain": "Expand, and use the dot product.",
+              "work": "\\(4A^2=|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2\\)"
+            },
+            {
+              "explain": "Write each squared length as a dot product.",
+              "work": "\\(|\\underset{\\sim}{a}|^2=\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Take the positive root and halve.",
+              "work": "\\(A=\\dfrac12\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C is not an area formula. D forgets the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of dot products",
+              "note": "Remove the sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\)",
+            "\\(\\dfrac12\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})+(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\)",
+            "\\(\\dfrac12\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\)",
+            "\\(\\sqrt{(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a})(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b})-(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2}\\)"
           ],
           "answer": 0
         }

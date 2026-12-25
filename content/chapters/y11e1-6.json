@@ -2270,6 +2270,73 @@
             "\\(-4\\le x\\le1\\), \\(x\\ne-3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many integers do not satisfy the inequality \\(3|x-1|+x^2-7>0\\)?",
+          "hint": "Count the integers that give a value of zero or less, one case for each side of 1.",
+          "steps": [
+            {
+              "explain": "An integer does not satisfy it when the left side is zero or negative.",
+              "work": "\\(3|x-1|+x^2-7\\le0\\)"
+            },
+            {
+              "explain": "Case 1: x ≥ 1, so the absolute value is x − 1.",
+              "work": "\\(x^2+3x-10\\le0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x+5)(x-2)\\le0\\)"
+            },
+            {
+              "explain": "Combine with x ≥ 1.",
+              "work": "\\(1\\le x\\le2\\)"
+            },
+            {
+              "explain": "Case 2: x < 1, so the absolute value is 1 − x.",
+              "work": "\\(x^2-3x-4\\le0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((x-4)(x+1)\\le0\\)"
+            },
+            {
+              "explain": "Combine with x < 1.",
+              "work": "\\(-1\\le x<1\\)"
+            },
+            {
+              "explain": "Join the cases and list the integers.",
+              "work": "\\(-1\\le x\\le2:\\quad-1,0,1,2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The smaller counts leave out an end value, where the expression is zero or less."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "do not satisfy",
+              "note": "Include equality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -4887,6 +4954,65 @@
           },
           "answer": "Vertical asymptotes \\(x=0\\) and \\(x=1\\); minimum at \\((-1.5,1)\\); maximum at \\((\\tfrac23,-2)\\); \\(y\\to0\\) as \\(x\\to\\infty\\) and \\(y\\) grows as \\(x\\to-\\infty\\).",
           "manual": true
+        },
+        {
+          "id": "jamesruse2022-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of \\(y=\\dfrac{1}{a+bx+4ax^2}\\), where \\(a>1\\), has only one asymptote when",
+          "hint": "Which asymptote is always there?",
+          "steps": [
+            {
+              "explain": "As x becomes large the denominator becomes large, so y = 0 is always an asymptote.",
+              "work": "\\(y\\to0\\)"
+            },
+            {
+              "explain": "For only one asymptote there must be no vertical asymptote, so the denominator is never zero.",
+              "work": "\\(4ax^2+bx+a\\ne0\\)"
+            },
+            {
+              "explain": "A quadratic has no real zero when its discriminant is negative.",
+              "work": "\\(b^2-4(4a)(a)<0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(b^2<16a^2\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(-4a<b<4a\\)"
+            },
+            {
+              "explain": "Because a > 1, we know 4a > 4. So every b from −1 to 4 lies inside this range.",
+              "work": "\\(-1\\le b\\le4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A can fail: for a = 1.1 the value b = 4.5 is outside (−4.4, 4.4). B and D give vertical asymptotes."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "only one asymptote",
+              "note": "No vertical asymptote."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-5<b<5\\)",
+            "\\(b\\le-4a\\) or \\(b\\ge4a\\)",
+            "\\(-1\\le b\\le4\\)",
+            "\\(b<-4a\\) or \\(b>4a\\)"
+          ],
+          "answer": 2
         }
       ]
     },

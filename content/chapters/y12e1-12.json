@@ -5199,6 +5199,61 @@
             "\\(2\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which is a correct anti-derivative for \\(\\dfrac{6}{\\sqrt{4-9x^2}}\\)?",
+          "hint": "Make the coefficient of x squared equal to 1 inside the root.",
+          "steps": [
+            {
+              "explain": "Take 9 out of the expression under the root so that it looks like a² − x².",
+              "work": "\\(4-9x^2=9\\left(\\dfrac49-x^2\\right)\\)"
+            },
+            {
+              "explain": "The square root of 9 is 3.",
+              "work": "\\(\\sqrt{4-9x^2}=3\\sqrt{\\dfrac49-x^2}\\)"
+            },
+            {
+              "explain": "Simplify the number in front.",
+              "work": "\\(\\dfrac{6}{\\sqrt{4-9x^2}}=\\dfrac{2}{\\sqrt{\\frac49-x^2}}\\)"
+            },
+            {
+              "explain": "Use the standard integral with a = 2 over 3.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac{x}{a}\\)"
+            },
+            {
+              "explain": "Apply it.",
+              "work": "\\(2\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C forget the factor 3 from the root in different ways. D keeps the 6."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "anti-derivative",
+              "note": "Inverse sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)",
+            "\\(2\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)",
+            "\\(3\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)",
+            "\\(6\\sin^{-1}\\left(\\dfrac{3x}{2}\\right)\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -9548,6 +9603,69 @@
             "\\(\\dfrac{\\sqrt7-\\sqrt2}{2}\\)",
             "\\(2(\\sqrt7-\\sqrt2)\\)",
             "\\(\\sqrt7-\\sqrt3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "jamesruse2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=e^{2x}\\) to find \\(\\displaystyle\\int\\left(e^{e^{2x}}\\right)^2e^{2x}\\,dx\\)",
+          "hint": "Differentiate u first.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(\\dfrac{du}{dx}=2e^{2x}\\)"
+            },
+            {
+              "explain": "Rearrange so it matches the factor in the integral.",
+              "work": "\\(e^{2x}\\,dx=\\dfrac12\\,du\\)"
+            },
+            {
+              "explain": "The bracket becomes e to the u.",
+              "work": "\\(\\left(e^u\\right)^2=e^{2u}\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\dfrac12\\int e^{2u}\\,du\\)"
+            },
+            {
+              "explain": "Integrate. The derivative of 2u is 2, so divide by 2.",
+              "work": "\\(\\dfrac12\\times\\dfrac12e^{2u}+C\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac14e^{2u}+C\\)"
+            },
+            {
+              "explain": "Put x back.",
+              "work": "\\(\\dfrac14e^{2e^{2x}}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets one factor of a half. C mishandles the powers. D uses the power rule on an exponential."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change du."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac14e^{2e^{2x}}+C\\)",
+            "\\(\\dfrac12e^{2e^{2x}}+C\\)",
+            "\\(\\dfrac14e^{e^{4x}}+C\\)",
+            "\\(\\dfrac13\\left(e^{e^{2x}}\\right)^3+C\\)"
           ],
           "answer": 0
         }

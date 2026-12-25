@@ -9183,6 +9183,73 @@
             "number": "14d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve for all \\(x\\in\\mathbb{R}\\): \\(\\sin x+\\cos2x-\\sin3x=0\\)",
+          "hint": "Combine the two sine terms first.",
+          "steps": [
+            {
+              "explain": "Write x = 2x − x and 3x = 2x + x.",
+              "work": "\\(\\sin3x-\\sin x=2\\cos2x\\sin x\\)"
+            },
+            {
+              "explain": "Rewrite the equation.",
+              "work": "\\(\\cos2x-2\\cos2x\\sin x=0\\)"
+            },
+            {
+              "explain": "Take out the common factor. Do not divide by it.",
+              "work": "\\(\\cos2x(1-2\\sin x)=0\\)"
+            },
+            {
+              "explain": "First factor.",
+              "work": "\\(\\cos2x=0\\)"
+            },
+            {
+              "explain": "Solve for 2x.",
+              "work": "\\(2x=\\dfrac{(2k+1)\\pi}{2}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(x=\\dfrac{(2k+1)\\pi}{4}\\)"
+            },
+            {
+              "explain": "Second factor.",
+              "work": "\\(\\sin x=\\dfrac12\\)"
+            },
+            {
+              "explain": "Both quadrants, repeating every 2π, with k any integer.",
+              "work": "\\(x=\\dfrac\\pi6+2k\\pi,\\ \\dfrac{5\\pi}{6}+2k\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to halve. C uses the wrong angle. D loses a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve for all",
+              "note": "General solution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{(2k+1)\\pi}{4},\\ \\dfrac\\pi6+2k\\pi,\\ \\dfrac{5\\pi}{6}+2k\\pi\\)",
+            "\\(x=\\dfrac{(2k+1)\\pi}{2},\\ \\dfrac\\pi6+2k\\pi,\\ \\dfrac{5\\pi}{6}+2k\\pi\\)",
+            "\\(x=\\dfrac{(2k+1)\\pi}{4},\\ \\dfrac\\pi3+2k\\pi,\\ \\dfrac{2\\pi}{3}+2k\\pi\\)",
+            "\\(x=\\dfrac{(2k+1)\\pi}{4}\\) only"
+          ],
+          "answer": 0
         }
       ]
     },

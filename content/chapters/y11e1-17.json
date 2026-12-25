@@ -5888,6 +5888,176 @@
             "7"
           ],
           "answer": 0
+        },
+        {
+          "id": "jamesruse2022-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "You are asked to provide an 8-letter password which may only be comprised of the letters A, B and C.",
+          "parts": [
+            {
+              "id": "jamesruse2022-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many 8-letter passwords are there to choose from?",
+              "hint": "How many choices for each position?",
+              "steps": [
+                {
+                  "explain": "Each of the 8 positions can be A, B or C.",
+                  "work": "\\(3\\ \\text{choices each}\\)"
+                },
+                {
+                  "explain": "Multiply the choices.",
+                  "work": "\\(3^8\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(6561\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "512 is 8³, which swaps the base and power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "8-letter passwords",
+                  "note": "3 to the 8."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "6561",
+                "512",
+                "336",
+                "24"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-e1-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many of the 8-letter passwords contain only B’s and C’s?",
+              "hint": "Now there are two letters.",
+              "steps": [
+                {
+                  "explain": "Each position is B or C.",
+                  "work": "\\(2\\ \\text{choices each}\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(2^8\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(256\\)"
+                },
+                {
+                  "explain": "This count includes the all-B and all-C words. The school also accepted 254 if these are left out.",
+                  "work": "\\(256\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "64 is 8². 128 is 2 to the 7."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "only B’s and C’s",
+                  "note": "2 to the 8."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "256",
+                "64",
+                "6561",
+                "128"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-e1-q11diii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "If you decide that your 8-letter password must use each of the letters A, B and C at least once, how many possible passwords are there to choose from?",
+              "hint": "Count the bad passwords and subtract, taking care not to subtract any twice.",
+              "steps": [
+                {
+                  "explain": "Start with all passwords.",
+                  "work": "\\(3^8=6561\\)"
+                },
+                {
+                  "explain": "Remove those missing a chosen letter. There are 3 letters that could be missing.",
+                  "work": "\\(3\\times2^8=768\\)"
+                },
+                {
+                  "explain": "A password of one repeated letter is missing two letters, so it was removed twice.",
+                  "work": "\\(\\text{AAAAAAAA, BBBBBBBB, CCCCCCCC}\\)"
+                },
+                {
+                  "explain": "Add those 3 back.",
+                  "work": "\\(6561-768+3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(5796\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "5793 forgets to add the 3 back. The others combine the counts wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least once",
+                  "note": "Inclusion and exclusion."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "11diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "5796",
+                "5793",
+                "5799",
+                "6555"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },

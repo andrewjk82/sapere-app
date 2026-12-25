@@ -3184,6 +3184,129 @@
             "number": "12c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A student is given the chance to win \\(6^X\\) dollars on two rolls of an unbiased, six-sided die, where \\(X\\) is the number of times a ’3’ is rolled.",
+          "parts": [
+            {
+              "id": "jamesruse2022-e1-q13ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the most the student may win?",
+              "hint": "What is the largest value of X?",
+              "steps": [
+                {
+                  "explain": "There are two rolls, so X is at most 2.",
+                  "work": "\\(X=2\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(6^2=36\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "12 multiplies instead of raising to a power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "most",
+                  "note": "X = 2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$36\\)",
+                "\\(\\$12\\)",
+                "\\(\\$6\\)",
+                "\\(\\$64\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "jamesruse2022-e1-q13aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "How much is the student expected to win? Give your answer correct to two decimal places.",
+              "hint": "Average 6 to the X, not X.",
+              "steps": [
+                {
+                  "explain": "X is binomial with n = 2.",
+                  "work": "\\(X\\sim B\\left(2,\\dfrac16\\right)\\)"
+                },
+                {
+                  "explain": "Probability of no 3.",
+                  "work": "\\(P(0)=\\dfrac{25}{36}\\)"
+                },
+                {
+                  "explain": "Probability of one 3.",
+                  "work": "\\(P(1)=\\dfrac{10}{36}\\)"
+                },
+                {
+                  "explain": "Probability of two 3s.",
+                  "work": "\\(P(2)=\\dfrac1{36}\\)"
+                },
+                {
+                  "explain": "Multiply each prize by its probability.",
+                  "work": "\\(E=1\\times\\dfrac{25}{36}+6\\times\\dfrac{10}{36}+36\\times\\dfrac1{36}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(E=\\dfrac{25+60+36}{36}=\\dfrac{121}{36}\\)"
+                },
+                {
+                  "explain": "Convert to dollars.",
+                  "work": "\\(3.36\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values average the wrong quantity."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected to win",
+                  "note": "Expected prize."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "James Ruse Agricultural High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\$3\\).36",
+                "\\(\\$1\\).82",
+                "\\(\\$2\\).00",
+                "\\(\\$6\\).00"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4826,6 +4949,73 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Suppose 3000 people are surveyed on political preference and asked the following question: “Would you vote for Party A in the next election, yes or no?” If the actual probability of selecting someone in the affirmative is \\(p=0.55\\), find, using the normal distribution, the probability that the sample proportion \\(\\hat p\\) is within 2% of the actual value \\(p\\). You may use the z-score table provided.",
+          "hint": "Read “2% of p” as 2% of 0.55, then standardise.",
+          "steps": [
+            {
+              "explain": "Find 2% of the actual value.",
+              "work": "\\(0.02\\times0.55=0.011\\)"
+            },
+            {
+              "explain": "So the sample proportion must lie in this interval.",
+              "work": "\\(0.539\\le\\hat p\\le0.561\\)"
+            },
+            {
+              "explain": "Find the standard deviation of the sample proportion.",
+              "work": "\\(\\sigma=\\sqrt{\\dfrac{p(1-p)}{n}}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\sigma=\\sqrt{\\dfrac{0.55\\times0.45}{3000}}\\approx0.00908\\)"
+            },
+            {
+              "explain": "Standardise the upper end. The lower end is the negative of this.",
+              "work": "\\(z=\\dfrac{0.011}{0.00908}\\approx1.21\\)"
+            },
+            {
+              "explain": "From the table (not reproduced here).",
+              "work": "\\(P(Z\\le1.21)\\approx0.8869\\)"
+            },
+            {
+              "explain": "Use symmetry.",
+              "work": "\\(P(-1.21\\le Z\\le1.21)=2(0.8869-0.5)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(0.7738\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.8869 is one tail value. 0.3869 is only half the interval. 0.1131 is the upper tail."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "within 2% of the actual value",
+              "note": "Relative 2%."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.7738",
+            "0.8869",
+            "0.3869",
+            "0.1131"
+          ],
+          "answer": 0
         }
       ]
     }
