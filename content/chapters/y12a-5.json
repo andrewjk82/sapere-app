@@ -21285,20 +21285,24 @@
           "hint": "Make the top a multiple of the derivative of the bottom.",
           "steps": [
             {
-              "explain": "Differentiate the denominator.",
+              "explain": "Differentiate the denominator and compare with the numerator.",
               "work": "\\(\\dfrac{d}{dx}(x^2-8x)=2x-8=2(x-4)\\)"
             },
             {
-              "explain": "Write the numerator as a multiple of that derivative.",
+              "explain": "Write the numerator as a multiple of this derivative.",
               "work": "\\(6(x-4)=3(2x-8)\\)"
             },
             {
-              "explain": "Take the multiple outside the integral.",
+              "explain": "Move the constant multiple outside of the integral.",
               "work": "\\(3\\int\\dfrac{2x-8}{x^2-8x}\\,dx\\)"
             },
             {
-              "explain": "Use the logarithm rule.",
+              "explain": "Apply the logarithm rule for a derivative over function.",
               "work": "\\(3\\ln|x^2-8x|+C\\)"
+            },
+            {
+              "explain": "Check by differentiating, which gives the original integrand.",
+              "work": "\\(\\dfrac{3(2x-8)}{x^2-8x}=\\dfrac{6(x-4)}{x^2-8x}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26081,20 +26085,24 @@
           "hint": "Change to base \\(e\\) first.",
           "steps": [
             {
-              "explain": "Change the logarithm to base \\(e\\).",
+              "explain": "Change the base so that natural logarithms can be used.",
               "work": "\\(y=\\dfrac{\\ln4x}{\\ln2}\\)"
             },
             {
-              "explain": "Split the logarithm of the product.",
+              "explain": "Split the logarithm of a product into a sum.",
               "work": "\\(y=\\dfrac{\\ln4+\\ln x}{\\ln2}\\)"
             },
             {
-              "explain": "The constant differentiates to zero.",
+              "explain": "The constant term differentiates to zero.",
+              "work": "\\(\\dfrac{d}{dx}\\ln4=0\\)"
+            },
+            {
+              "explain": "Differentiate the logarithm of the variable.",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{\\ln2}\\times\\dfrac1x\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac{1}{x\\ln2}\\)"
+              "explain": "Combine the two fractions into one.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{x\\log_e2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

@@ -25143,19 +25143,23 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
-                  "explain": "Name the two factors of the product.",
+                  "explain": "The expression is a product, so name both factors.",
                   "work": "\\(u=3x^2,\\quad v=e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Differentiate each.",
+                  "explain": "Differentiate each factor, using the chain rule.",
                   "work": "\\(u'=6x,\\quad v'=2e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Apply the product rule.",
-                  "work": "\\(u'v+uv'=6xe^{2x+1}+6x^2e^{2x+1}\\)"
+                  "explain": "Write the product rule in general form.",
+                  "work": "\\(\\dfrac{d}{dx}(uv)=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Take out the common factor.",
+                  "explain": "Substitute the four expressions into the rule.",
+                  "work": "\\(6xe^{2x+1}+6x^2e^{2x+1}\\)"
+                },
+                {
+                  "explain": "Take out the common factor to reach the result.",
                   "work": "\\(6xe^{2x+1}(x+1)\\)"
                 }
               ],
@@ -25185,19 +25189,23 @@
               "hint": "Reverse part (a) and divide by \\(6\\).",
               "steps": [
                 {
-                  "explain": "Reverse part (a) to get an integral.",
+                  "explain": "Part a shows which function has this derivative.",
                   "work": "\\(\\int6x(x+1)e^{2x+1}\\,dx=3x^2e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Divide by 6.",
+                  "explain": "Divide both sides by six to match the integral.",
                   "work": "\\(\\int x(x+1)e^{2x+1}\\,dx=\\dfrac12x^2e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit.",
+                  "explain": "Apply the limits of the definite integral.",
+                  "work": "\\(\\Big[\\dfrac12x^2e^{2x+1}\\Big]_1^2\\)"
+                },
+                {
+                  "explain": "Substitute the upper limit into the expression.",
                   "work": "\\(\\dfrac12\\times4\\times e^5=2e^5\\)"
                 },
                 {
-                  "explain": "Subtract the value at the lower limit.",
+                  "explain": "Substitute the lower limit and subtract.",
                   "work": "\\(2e^5-\\dfrac12e^3\\)"
                 },
                 {
