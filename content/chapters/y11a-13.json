@@ -11140,6 +11140,187 @@
             "number": "14d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2022-adv-q14",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For a sample of twelve students studying a certain course, the number of absent days and their final exam scores are recorded.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 324\" width=\"100%\" height=\"auto\" style=\"max-width:232px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"6\" y=\"6\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"23.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Absent Days</text><rect x=\"116\" y=\"6\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"23.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Exam Score</text><rect x=\"6\" y=\"30\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"116\" y=\"30\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"47.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">92</text><rect x=\"6\" y=\"54\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"116\" y=\"54\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">76</text><rect x=\"6\" y=\"78\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"116\" y=\"78\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">87</text><rect x=\"6\" y=\"102\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"119.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"116\" y=\"102\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"119.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><rect x=\"6\" y=\"126\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"116\" y=\"126\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">83</text><rect x=\"6\" y=\"150\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"116\" y=\"150\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"167.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">83</text><rect x=\"6\" y=\"174\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"116\" y=\"174\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"191.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">77</text><rect x=\"6\" y=\"198\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"116\" y=\"198\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"215.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">68</text><rect x=\"6\" y=\"222\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"116\" y=\"222\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"239.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">69</text><rect x=\"6\" y=\"246\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"116\" y=\"246\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"263.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72</text><rect x=\"6\" y=\"270\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"287.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"116\" y=\"270\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"287.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">66</text><rect x=\"6\" y=\"294\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"61.0\" y=\"311.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><rect x=\"116\" y=\"294\" width=\"110\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"171.0\" y=\"311.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "amity2022-adv-q14a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Determine the equation of the least-squares regression line, \\(y=mx+b\\), for this data. State the coefficients correct to three decimal places.",
+              "hint": "Enter the data in the calculator's statistics mode.",
+              "steps": [
+                {
+                  "explain": "Use statistics mode with x as absent days and y as exam score, entering all twelve pairs.",
+                  "work": "\\(n=12\\)"
+                },
+                {
+                  "explain": "Find the two means.",
+                  "work": "\\(\\bar x=\\dfrac{38}{12}=3.1667,\\quad \\bar y=\\dfrac{921}{12}=76.75\\)"
+                },
+                {
+                  "explain": "The gradient compares how x and y vary together with how x varies.",
+                  "work": "\\(m=\\dfrac{\\sum xy-n\\bar x\\bar y}{\\sum x^2-n\\bar x^2}=\\dfrac{-216.5}{55.667}=-3.889\\)"
+                },
+                {
+                  "explain": "The line passes through the point of means, which gives b.",
+                  "work": "\\(b=\\bar y-m\\bar x=89.066\\)"
+                },
+                {
+                  "explain": "Write the equation.",
+                  "work": "\\(y=-3.889x+89.066\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the gradient and intercept. C only joins the first and last points. D has the wrong sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "least-squares regression line",
+                  "note": "Use statistics mode."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "14a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(y=-3.889x+89.066\\)",
+                "\\(y=89.066x-3.889\\)",
+                "\\(y=-4.857x+92.000\\)",
+                "\\(y=3.889x+89.066\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "amity2022-adv-q14b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "State the gradient of the regression line and interpret the value of this gradient in the given context.",
+              "hint": "The gradient is the change in \\(y\\) for each extra unit of \\(x\\).",
+              "steps": [
+                {
+                  "explain": "The gradient is the coefficient of x in the line.",
+                  "work": "\\(m=-3.889\\)"
+                },
+                {
+                  "explain": "It measures the change in y when x goes up by 1.",
+                  "work": "\\(\\Delta y=m\\times1\\)"
+                },
+                {
+                  "explain": "Here x counts days absent and y is the exam score.",
+                  "work": "One more day absent changes the score by −3.889."
+                },
+                {
+                  "explain": "The negative sign means the score goes down.",
+                  "work": "More absences, lower predicted score."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the variables. C is the intercept. D ignores the clear trend."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "interpret",
+                  "note": "Change in score per day."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "14b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-3.889\\): each extra day absent lowers the predicted score by about 3.889 marks",
+                "\\(-3.889\\): each extra mark lowers the absences by about 3.889 days",
+                "\\(89.066\\): a student with no absences scores about 89",
+                "\\(-3.889\\): there is no relationship between absences and scores"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "amity2022-adv-q14c",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Another student studying the same course was absent for 10 days. Calculate the predicted exam score for this student using your answer to part (a). Give your answer correct to the nearest whole number.",
+              "hint": "Substitute \\(x=10\\).",
+              "steps": [
+                {
+                  "explain": "Use the regression line with the number of days as x.",
+                  "work": "\\(x=10\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(y=-3.889\\times10+89.066\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(y=-38.89+89.066\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(y=50.176\\)"
+                },
+                {
+                  "explain": "Round to the nearest whole number.",
+                  "work": "\\(y\\approx50\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "51 rounds wrongly. 39 is only the decrease. 128 adds instead of subtracting."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "10 days",
+                  "note": "\\(x = 10\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "14c",
+                "origin": "teacher"
+              },
+              "options": [
+                "50",
+                "51",
+                "39",
+                "128"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "14",
+            "origin": "teacher"
+          }
         }
       ]
     },

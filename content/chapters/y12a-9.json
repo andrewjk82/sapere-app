@@ -10457,6 +10457,132 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "amity2022-adv-q22",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "On any given day, the number \\(X\\) of times Aleeza waits at a red light while driving to work is a random variable with probability distribution given by \\(P(X=0)=a^2\\), \\(P(X=1)=\\dfrac{3a^2}{2}\\), \\(P(X=2)=\\dfrac{7-32a}{6}\\), \\(P(X=3)=4a\\).",
+          "parts": [
+            {
+              "id": "amity2022-adv-q22a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the only answer for \\(a\\) is \\(\\dfrac15\\).",
+              "hint": "Probabilities add to 1, and each must be between 0 and 1.",
+              "steps": [
+                {
+                  "explain": "All probabilities of the distribution add to 1.",
+                  "work": "\\(a^2+\\dfrac{3a^2}{2}+\\dfrac{7-32a}{6}+4a=1\\)"
+                },
+                {
+                  "explain": "Multiply every term by 6.",
+                  "work": "\\(6a^2+9a^2+7-32a+24a=6\\)"
+                },
+                {
+                  "explain": "Collect terms.",
+                  "work": "\\(15a^2-8a+1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((3a-1)(5a-1)=0\\)\n\\(a=\\dfrac13\\ \\text{or}\\ \\dfrac15\\)"
+                },
+                {
+                  "explain": "Test \\(a =\\) one third: one probability is negative and another is above 1.",
+                  "work": "\\(P(X=2)=\\dfrac{7-\\dfrac{32}{3}}{6}<0\\)\n\\(P(X=3)=\\dfrac43>1\\)"
+                },
+                {
+                  "explain": "Test \\(a =\\) one fifth: all four values are valid.",
+                  "work": "\\(\\dfrac{1}{25},\\ \\dfrac{3}{50},\\ \\dfrac{1}{10},\\ \\dfrac45\\)"
+                },
+                {
+                  "explain": "So only one value works.",
+                  "work": "\\(a=\\dfrac15\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "only answer",
+                  "note": "Check each root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "answer": "\\(a^2+\\dfrac{3a^2}{2}+\\dfrac{7-32a}{6}+4a=1\\) gives \\(15a^2-8a+1=0\\), so \\(a=\\dfrac13\\) or \\(\\dfrac15\\). For \\(a=\\dfrac13\\), \\(P(X=2)<0\\), which is impossible. So \\(a=\\dfrac15\\).",
+              "manual": true
+            },
+            {
+              "id": "amity2022-adv-q22b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Let \\(\\mu\\) be the expected value of \\(X\\). Find \\(P(X<\\mu)\\).",
+              "hint": "Find \\(\\mu\\) first.",
+              "steps": [
+                {
+                  "explain": "Use the value of a to list the probabilities.",
+                  "work": "\\(0.04,\\ 0.06,\\ 0.1,\\ 0.8\\)"
+                },
+                {
+                  "explain": "The expected value multiplies each x by its probability.",
+                  "work": "\\(\\mu=0\\times0.04+1\\times0.06+2\\times0.1+3\\times0.8\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\mu=2.66\\)"
+                },
+                {
+                  "explain": "Values of X less than 2.66 are 0, 1 and 2.",
+                  "work": "\\(P(X<\\mu)=P(0)+P(1)+P(2)\\)"
+                },
+                {
+                  "explain": "Add, or use the complement of \\(X = 3\\).",
+                  "work": "\\(1-0.8=\\dfrac15\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Four fifths is \\(P(X = 3)\\). The others are single probabilities."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expected value",
+                  "note": "\\(E(X) =\\) Σxp."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac15\\)",
+                "\\(\\dfrac45\\)",
+                "\\(\\dfrac{1}{10}\\)",
+                "\\(\\dfrac{1}{25}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },

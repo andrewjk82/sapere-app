@@ -7870,6 +7870,61 @@
           },
           "answer": "\\(\\ln\\dfrac ab=\\ln(a-b)\\), so \\(\\dfrac ab=a-b\\). Then \\(a=ab-b^2\\), so \\(a(b-1)=b^2\\) and \\(a=\\dfrac{b^2}{b-1}\\).",
           "manual": true
+        },
+        {
+          "id": "amity2022-adv-q27",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Simplify \\(a^{\\frac{\\log_bc}{1+\\log_b\\left(\\frac{a}{b}\\right)}}\\).",
+          "hint": "Simplify the denominator of the index first.",
+          "steps": [
+            {
+              "explain": "Use the log law for a quotient in the denominator.",
+              "work": "\\(\\log_b\\dfrac ab=\\log_ba-\\log_bb\\)"
+            },
+            {
+              "explain": "The log of the base is 1.",
+              "work": "\\(\\log_b\\dfrac ab=\\log_ba-1\\)"
+            },
+            {
+              "explain": "So the denominator simplifies.",
+              "work": "\\(1+\\log_ba-1=\\log_ba\\)"
+            },
+            {
+              "explain": "The index is now a quotient of logs with the same base, which is the change of base rule.",
+              "work": "\\(\\dfrac{\\log_bc}{\\log_ba}=\\log_ac\\)"
+            },
+            {
+              "explain": "A base raised to its own logarithm gives the number back.",
+              "work": "\\(a^{\\log_ac}=c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other answers do not follow from the change of base rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Change of base."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(c\\)",
+            "\\(a\\)",
+            "\\(b\\)",
+            "\\(a^c\\)"
+          ],
+          "answer": 0
         }
       ]
     },

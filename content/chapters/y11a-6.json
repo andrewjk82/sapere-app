@@ -23797,6 +23797,61 @@
             "\\(\\theta=\\dfrac{\\pi}{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "amity2022-adv-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\sec^2x-\\sin^2x-\\cos^2x\\)?",
+          "hint": "Group \\(\\sin^2x+\\cos^2x\\).",
+          "steps": [
+            {
+              "explain": "The last two terms share a minus sign, so group them.",
+              "work": "\\(\\sec^2x-(\\sin^2x+\\cos^2x)\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\sin^2x+\\cos^2x=1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\sec^2x-1\\)"
+            },
+            {
+              "explain": "Another identity links secant and tangent.",
+              "work": "\\(\\sec^2x=1+\\tan^2x\\)"
+            },
+            {
+              "explain": "Substitute and simplify.",
+              "work": "\\(1+\\tan^2x-1=\\tan^2x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options leave an extra constant or the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Two identities."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\tan^2x+1\\)",
+            "\\(1-\\tan^2x\\)",
+            "\\(\\tan^2x-1\\)",
+            "\\(\\tan^2x\\)"
+          ],
+          "answer": 3
         }
       ]
     },

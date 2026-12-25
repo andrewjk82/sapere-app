@@ -14290,6 +14290,61 @@
             "\\(a=8\\) and \\(d=3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "amity2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The first term of an arithmetic sequence is 12. The fifteenth term of the same sequence is 67. What is the common difference of the sequence?",
+          "hint": "Use \\(T_n=a+(n-1)d\\) with \\(n=15\\).",
+          "steps": [
+            {
+              "explain": "Write the formula for the nth term of an arithmetic sequence.",
+              "work": "\\(T_n=a+(n-1)d\\)"
+            },
+            {
+              "explain": "The first term is a and the fifteenth term has \\(n = 15\\).",
+              "work": "\\(a=12,\\quad T_{15}=67\\)"
+            },
+            {
+              "explain": "Substitute. There are 14 steps from the first term to the fifteenth.",
+              "work": "\\(67=12+14d\\)"
+            },
+            {
+              "explain": "Subtract 12 from both sides.",
+              "work": "\\(14d=55\\)"
+            },
+            {
+              "explain": "Divide by 14.",
+              "work": "\\(d=\\dfrac{55}{14}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "\\(\\dfrac{11}{3}\\) divides by 15 instead of 14. The other values do not give 67 as the fifteenth term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fifteenth term",
+              "note": "14 steps, not 15."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{11}{3}\\)",
+            "\\(\\dfrac{55}{14}\\)",
+            "3",
+            "\\(\\dfrac{45}{14}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -25660,6 +25715,179 @@
             "school": "Sydney Grammar School",
             "grade": "12",
             "number": "18",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "amity2022-adv-q21",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "In a marathon, numbered flags are placed at regular intervals along the course. Flag number 1 is 800 metres from the start and all the rest are 500 metres apart.",
+          "parts": [
+            {
+              "id": "amity2022-adv-q21a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the formula for the distance, \\(F_n\\), that a competitor must run to reach flag number \\(n\\) is \\(F_n=500n+300\\).",
+              "hint": "The distances form an arithmetic sequence.",
+              "steps": [
+                {
+                  "explain": "The flags are equally spaced, so their distances form an arithmetic sequence.",
+                  "work": "\\(a=800,\\quad d=500\\)"
+                },
+                {
+                  "explain": "Write the general term.",
+                  "work": "\\(F_n=a+(n-1)d\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(F_n=800+(n-1)\\times500\\)"
+                },
+                {
+                  "explain": "Expand and simplify.",
+                  "work": "\\(F_n=500n+300\\)"
+                },
+                {
+                  "explain": "Check with flag 1.",
+                  "work": "\\(500+300=800\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "a + (n − 1)d."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "21a",
+                "origin": "teacher"
+              },
+              "answer": "The distances form an arithmetic sequence with \\(a=800\\), \\(d=500\\): \\(F_n=800+(n-1)500=500n+300\\).",
+              "manual": true
+            },
+            {
+              "id": "amity2022-adv-q21b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "How many flags are needed if the length of the course is 10 000 m?",
+              "hint": "The last flag cannot be past the finish.",
+              "steps": [
+                {
+                  "explain": "Every flag must be on the course.",
+                  "work": "\\(500n+300\\le10\\,000\\)"
+                },
+                {
+                  "explain": "Subtract 300.",
+                  "work": "\\(500n\\le9700\\)"
+                },
+                {
+                  "explain": "Divide by 500.",
+                  "work": "\\(n\\le19.4\\)"
+                },
+                {
+                  "explain": "The number of flags is a whole number, so round down.",
+                  "work": "\\(n=19\\)"
+                },
+                {
+                  "explain": "Check: flag 19 is at 9800 m and flag 20 would be at 10 300 m.",
+                  "work": "\\(500\\times19+300=9800\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "20 puts a flag past the finish. 18 and 21 do not satisfy the condition exactly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "length of the course",
+                  "note": "Round down."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "21b",
+                "origin": "teacher"
+              },
+              "options": [
+                "19",
+                "20",
+                "18",
+                "21"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "amity2022-adv-q21c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "A runner retires from the race after completing 6000 m. Find the nearest flag number and the runner’s distance from that flag when he retired.",
+              "hint": "Solve \\(500n+300=6000\\).",
+              "steps": [
+                {
+                  "explain": "Find where 6000 m falls in the sequence.",
+                  "work": "\\(500n+300=6000\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(500n=5700\\)\n\\(n=11.4\\)"
+                },
+                {
+                  "explain": "So the runner is between flags 11 and 12, closer to 11.",
+                  "work": "\\(F_{11}=5800,\\quad F_{12}=6300\\)"
+                },
+                {
+                  "explain": "Find the distance to each.",
+                  "work": "\\(6000-5800=200,\\quad 6300-6000=300\\)"
+                },
+                {
+                  "explain": "The nearest is flag 11, which is 200 m behind the runner.",
+                  "work": "Flag 11, 200 m"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Flag 12 is further away. 300 m is the distance to flag 12, not flag 11."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest flag",
+                  "note": "Compare both neighbours."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "21c",
+                "origin": "teacher"
+              },
+              "options": [
+                "Flag 11, 200 m",
+                "Flag 12, 300 m",
+                "Flag 11, 300 m",
+                "Flag 12, 200 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "21",
             "origin": "teacher"
           }
         }
@@ -53886,6 +54114,124 @@
           },
           "answer": "\\(r=\\dfrac{2}{x+3}\\). When \\(x=2\\), \\(r=\\dfrac25\\) and \\(|r|<1\\), so a limiting sum exists. When \\(x=-2\\), \\(r=2\\) and \\(|r|>1\\), so there is no limiting sum.",
           "manual": true
+        },
+        {
+          "id": "amity2022-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(0<x<\\dfrac{\\pi}{2}\\).",
+          "parts": [
+            {
+              "id": "amity2022-adv-q17i",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why the limiting sum \\(1+\\sin^2x+\\sin^4x+\\sin^6x+\\ldots\\) exists.",
+              "hint": "Find the common ratio.",
+              "steps": [
+                {
+                  "explain": "Each term is the one before multiplied by the same number, so the series is geometric.",
+                  "work": "\\(r=\\sin^2x\\)"
+                },
+                {
+                  "explain": "In the first quadrant sine lies strictly between 0 and 1.",
+                  "work": "\\(0<\\sin x<1\\)"
+                },
+                {
+                  "explain": "Squaring keeps it between 0 and 1.",
+                  "work": "\\(0<\\sin^2x<1\\)"
+                },
+                {
+                  "explain": "A geometric series has a limiting sum when the ratio has size less than 1.",
+                  "work": "\\(|r|<1\\)"
+                },
+                {
+                  "explain": "So the limiting sum exists.",
+                  "work": "The condition is satisfied."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "Show \\(|r| < 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "17i",
+                "origin": "teacher"
+              },
+              "answer": "It is geometric with \\(r=\\sin^2x\\). For \\(0<x<\\dfrac{\\pi}{2}\\), \\(0<\\sin x<1\\), so \\(0<\\sin^2x<1\\). Since \\(|r|<1\\), the limiting sum exists.",
+              "manual": true
+            },
+            {
+              "id": "amity2022-adv-q17ii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, find the limiting sum in terms of x, leave your answer in the simpliest form.",
+              "hint": "Use \\(\\dfrac{a}{1-r}\\).",
+              "steps": [
+                {
+                  "explain": "Write the limiting sum formula.",
+                  "work": "\\(S=\\dfrac{a}{1-r}\\)"
+                },
+                {
+                  "explain": "The first term is 1 and the ratio is sine squared.",
+                  "work": "\\(S=\\dfrac{1}{1-\\sin^2x}\\)"
+                },
+                {
+                  "explain": "Use the Pythagorean identity on the denominator.",
+                  "work": "\\(1-\\sin^2x=\\cos^2x\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(S=\\dfrac{1}{\\cos^2x}\\)"
+                },
+                {
+                  "explain": "Write in simplest form.",
+                  "work": "\\(S=\\sec^2x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other options do not equal 1 divided by \\(\\cos ^{2} x\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum",
+                  "note": "\\(a/(1 - r)\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+                "school": "Amity College",
+                "grade": "12",
+                "number": "17ii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sec^2x\\)",
+                "\\(\\operatorname{cosec}^2x\\)",
+                "\\(\\cos^2x\\)",
+                "\\(\\tan^2x\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },

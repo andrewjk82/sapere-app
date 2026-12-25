@@ -19981,6 +19981,61 @@
             "\\(\\dfrac15\\ln|x^2-3|+C\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "amity2022-adv-q15",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The curve \\(y=f(x)\\) passes through the point \\((0,1)\\) such that \\(f'(x)=\\dfrac{8x}{2x^2+1}\\). Find its equation.",
+          "hint": "Make the numerator the derivative of the denominator.",
+          "steps": [
+            {
+              "explain": "Integrate the derivative to find the function.",
+              "work": "\\(y=\\int\\dfrac{8x}{2x^2+1}\\,dx\\)"
+            },
+            {
+              "explain": "The derivative of the denominator is \\(4x\\), and \\(8x\\) is twice that.",
+              "work": "\\(y=2\\int\\dfrac{4x}{2x^2+1}\\,dx\\)"
+            },
+            {
+              "explain": "Use the logarithm rule.",
+              "work": "\\(y=2\\ln(2x^2+1)+C\\)"
+            },
+            {
+              "explain": "Substitute the point (0, 1).",
+              "work": "\\(1=2\\ln1+C\\)"
+            },
+            {
+              "explain": "Since \\(\\ln 1\\) is zero, solve for C.",
+              "work": "\\(C=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D use the wrong multiplier. C forgets the constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through",
+              "note": "Find C from the point."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Amity College 2022 Trial HSC Mathematics Advanced",
+            "school": "Amity College",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=2\\ln(2x^2+1)+1\\)",
+            "\\(y=8\\ln(2x^2+1)+1\\)",
+            "\\(y=2\\ln(2x^2+1)\\)",
+            "\\(y=\\ln(2x^2+1)+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
