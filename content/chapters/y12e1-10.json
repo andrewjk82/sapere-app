@@ -1668,57 +1668,6 @@
           }
         },
         {
-          "id": "dane2022-e1-q3",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "Laura projects an arrow at an angle of \\(45^\\circ\\) to the horizontal with an initial velocity of \\(50\\ \\mathrm{m\\,s^{-1}}\\). What is the horizontal speed of the arrow?",
-          "hint": "Resolve the velocity into its horizontal component.",
-          "steps": [
-            {
-              "explain": "The initial velocity is split into horizontal and vertical components using a right-angled triangle.",
-              "work": "\\(\\dot x=V\\cos\\theta\\)"
-            },
-            {
-              "explain": "Substitute V = 50 and θ = 45°.",
-              "work": "\\(\\dot x=50\\cos45^\\circ\\)"
-            },
-            {
-              "explain": "Use the exact value of cos 45°.",
-              "work": "\\(\\cos45^\\circ=\\dfrac{1}{\\sqrt2}\\)"
-            },
-            {
-              "explain": "Multiply.",
-              "work": "\\(\\dot x=\\dfrac{50}{\\sqrt2}\\)"
-            },
-            {
-              "explain": "Why are the other options wrong?",
-              "work": "B multiplies by √2 and would exceed the launch speed. A and C drop the 50."
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "horizontal speed",
-              "note": "Use cosine."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
-            "school": "Danebank School",
-            "grade": "12",
-            "number": "3",
-            "origin": "teacher"
-          },
-          "options": [
-            "\\(\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
-            "\\(50\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
-            "\\(\\dfrac{1}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)",
-            "\\(\\dfrac{50}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)"
-          ],
-          "answer": 3
-        },
-        {
           "id": "dane2022-e1-q14c",
           "type": "multipart",
           "difficulty": "hard",
@@ -5876,41 +5825,37 @@
           }
         },
         {
-          "id": "dane2022-e1-q13b",
+          "id": "dane2022-e1-q3",
           "type": "mc",
-          "difficulty": "medium",
-          "stem": "A circular metal plate is heated so that its diameter is increasing at a constant rate of \\(0.005\\) m/s. At what rate is the area of the circular surface of the plate increasing when its diameter is 6 metres? (Answer in \\(\\mathrm{m^2/s}\\), correct to 2 significant figures.)",
-          "hint": "Link area to diameter, then use the chain rule.",
+          "difficulty": "easy",
+          "stem": "Laura projects an arrow at an angle of \\(45^\\circ\\) to the horizontal with an initial velocity of \\(50\\ \\mathrm{m\\,s^{-1}}\\). What is the horizontal speed of the arrow?",
+          "hint": "Resolve the velocity into its horizontal component.",
           "steps": [
             {
-              "explain": "Write the area in terms of the diameter x. The radius is half the diameter.",
-              "work": "\\(A=\\pi\\left(\\dfrac x2\\right)^2=\\dfrac{\\pi x^2}{4}\\)"
+              "explain": "The initial velocity is split into horizontal and vertical components using a right-angled triangle.",
+              "work": "\\(\\dot x=V\\cos\\theta\\)"
             },
             {
-              "explain": "Differentiate with respect to x.",
-              "work": "\\(\\dfrac{dA}{dx}=\\dfrac{\\pi x}{2}\\)"
+              "explain": "Substitute V = 50 and θ = 45°.",
+              "work": "\\(\\dot x=50\\cos45^\\circ\\)"
             },
             {
-              "explain": "Use the chain rule.",
-              "work": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dx}\\times\\dfrac{dx}{dt}\\)"
+              "explain": "Use the exact value of cos 45°.",
+              "work": "\\(\\cos45^\\circ=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Substitute x = 6 and dx/dt = 0.005.",
-              "work": "\\(\\dfrac{dA}{dt}=3\\pi\\times0.005\\)"
-            },
-            {
-              "explain": "Evaluate and round to 2 significant figures.",
-              "work": "\\(\\approx0.047\\)"
+              "explain": "Multiply.",
+              "work": "\\(\\dot x=\\dfrac{50}{\\sqrt2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "0.094 uses the diameter as the radius. The others drop π or a factor."
+              "work": "B multiplies by √2 and would exceed the launch speed. A and C drop the 50."
             }
           ],
           "keyPoints": [
             {
-              "text": "diameter",
-              "note": "Halve it for the radius."
+              "text": "horizontal speed",
+              "note": "Use cosine."
             }
           ],
           "timeLimit": 60,
@@ -5919,88 +5864,16 @@
             "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
             "school": "Danebank School",
             "grade": "12",
-            "number": "13b",
+            "number": "3",
             "origin": "teacher"
           },
           "options": [
-            "0.047",
-            "0.094",
-            "0.019",
-            "0.030"
+            "\\(\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(50\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(\\dfrac{1}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(\\dfrac{50}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)"
           ],
-          "answer": 0
-        },
-        {
-          "id": "fortst2021-e1-q6b",
-          "type": "mc",
-          "difficulty": "hard",
-          "stem": "A two-metre gate is attached at its one end to the base of a storm water drain on a beach while a buoy is attached to its other end. The base of the drain is aligned with the sea water at its lowest tide. As the tide rises, so does the buoy in an arc as shown in the diagram: If the tide is rising at a rate of 0.3 cm per minutes, find the rate of change in the path of the buoy (arc length) when the tides has risen by 1.2 metres.",
-          "figure": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 485 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"10.0,95.0 15.0,96.5 20.0,95.8 25.0,93.9 30.0,93.6 35.0,95.3 40.0,96.6 45.0,95.5 50.0,93.7 55.0,93.8 60.0,95.7 65.0,96.6 70.0,95.2 75.0,93.5 80.0,94.0 85.0,96.0 90.0,96.5 95.0,94.8 100.0,93.4 105.0,94.3 110.0,96.2 115.0,96.3 120.0,94.5 125.0,93.4 130.0,94.7 135.0,96.4 140.0,96.1 145.0,94.2 150.0,93.5 155.0,95.0 160.0,96.5 165.0,95.8 170.0,93.9 175.0,93.6 180.0,95.3 185.0,96.6 190.0,95.5 195.0,93.7 200.0,93.8 205.0,95.7 210.0,96.6 215.0,95.2 220.0,93.5 225.0,94.0 230.0,96.0 235.0,96.5 240.0,94.8 245.0,93.4 250.0,94.3 255.0,96.2 260.0,96.3 265.0,94.5 270.0,93.4 275.0,94.7 280.0,96.4 285.0,96.1 290.0,94.2 295.0,93.5 300.0,95.0 305.0,96.5 310.0,95.8 315.0,93.9 320.0,93.6 325.0,95.3 330.0,96.6 335.0,95.5 340.0,93.7 345.0,93.8 350.0,95.7 355.0,96.6 360.0,95.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"260.0\" y2=\"151.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"260.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"276.5\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"360.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"8 5\"/><line x1=\"360.0\" y1=\"85.0\" x2=\"430.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"430.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"260.0,150.0 260.0,148.1 260.1,146.1 260.2,144.2 260.3,142.2 260.5,140.3 260.7,138.4 260.9,136.5 261.2,134.5 261.5,132.6 261.9,130.7 262.3,128.8 262.7,126.9 263.2,125.0 263.7,123.2 264.2,121.3 264.8,119.4 265.4,117.6 266.0,115.8 266.7,113.9 267.4,112.1 268.2,110.4 269.0,108.6 269.8,106.8 270.7,105.1 271.5,103.4 272.5,101.6 273.4,100.0 274.4,98.3 275.4,96.6 276.5,95.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"274.4\" y1=\"98.3\" x2=\"273.5\" y2=\"99.7\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"276.5,95.0 275.1,102.4 270.4,99.4\" fill=\"#1e293b\"/><circle cx=\"276.5\" cy=\"95.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"246.5\" y1=\"61.0\" x2=\"265.7\" y2=\"82.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"270.5,88.0 261.8,83.7 267.2,78.9\" fill=\"#1e293b\"/><line x1=\"240.5\" y1=\"95.0\" x2=\"240.5\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"230.5\" y=\"126.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"232.5\" y=\"57.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Buoy</text><text x=\"328.0\" y=\"112.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><text x=\"422.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Storm water drain</text><text x=\"305.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Gate</text><text x=\"100.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Sea water at low tide</text></svg>"
-          },
-          "hint": "Link the arc length and the height through the angle of the gate.",
-          "steps": [
-            {
-              "explain": "Let θ be the angle between the gate and the horizontal. The arc length uses radius 200 cm.",
-              "work": "\\(\\ell=200\\theta\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 485 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"10.0,90.0 15.0,91.5 20.0,90.8 25.0,88.9 30.0,88.6 35.0,90.3 40.0,91.6 45.0,90.5 50.0,88.7 55.0,88.8 60.0,90.7 65.0,91.6 70.0,90.2 75.0,88.5 80.0,89.0 85.0,91.0 90.0,91.5 95.0,89.8 100.0,88.4 105.0,89.3 110.0,91.2 115.0,91.3 120.0,89.5 125.0,88.4 130.0,89.7 135.0,91.4 140.0,91.1 145.0,89.2 150.0,88.5 155.0,90.0 160.0,91.5 165.0,90.8 170.0,88.9 175.0,88.6 180.0,90.3 185.0,91.6 190.0,90.5 195.0,88.7 200.0,88.8 205.0,90.7 210.0,91.6 215.0,90.2 220.0,88.5 225.0,89.0 230.0,91.0 235.0,91.5 240.0,89.8 245.0,88.4 250.0,89.3 255.0,91.2 260.0,91.3 265.0,89.5 270.0,88.4 275.0,89.7 280.0,91.4 285.0,91.1 290.0,89.2 295.0,88.5 300.0,90.0 305.0,91.5 310.0,90.8 315.0,88.9 320.0,88.6 325.0,90.3 330.0,91.6 335.0,90.5 340.0,88.7 345.0,88.8 350.0,90.7 355.0,91.6 360.0,90.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"260.0\" y2=\"151.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"260.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"280.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"360.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"8 5\"/><line x1=\"360.0\" y1=\"85.0\" x2=\"430.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"430.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"260.0,150.0 260.0,147.9 260.1,145.7 260.2,143.6 260.4,141.4 260.6,139.3 260.8,137.2 261.1,135.0 261.5,132.9 261.9,130.8 262.3,128.7 262.8,126.6 263.3,124.5 263.9,122.5 264.5,120.4 265.1,118.4 265.8,116.3 266.6,114.3 267.4,112.3 268.2,110.4 269.1,108.4 270.0,106.5 270.9,104.5 271.9,102.6 273.0,100.8 274.0,98.9 275.2,97.1 276.3,95.3 277.5,93.5 278.7,91.7 280.0,90.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"277.5\" y1=\"93.5\" x2=\"276.7\" y2=\"94.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,90.0 278.2,97.3 273.6,94.1\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"56.0\" x2=\"269.2\" y2=\"77.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"274.0,83.0 265.3,78.7 270.7,73.9\" fill=\"#1e293b\"/><line x1=\"244.0\" y1=\"90.0\" x2=\"244.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"236.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Buoy</text><text x=\"328.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><text x=\"422.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Storm water drain</text><text x=\"305.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Gate</text><text x=\"100.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Sea water at low tide</text><text x=\"323.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"275.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">ℓ</text></svg>"
-              }
-            },
-            {
-              "explain": "The height is the opposite side of the right-angled triangle.",
-              "work": "\\(h=200\\sin\\theta\\)"
-            },
-            {
-              "explain": "Differentiate the height with respect to θ.",
-              "work": "\\(\\dfrac{dh}{d\\theta}=200\\cos\\theta\\)"
-            },
-            {
-              "explain": "When h = 120 cm, find sin θ then cos θ.",
-              "work": "\\(\\sin\\theta=\\dfrac{120}{200}=\\dfrac35,\\quad\\cos\\theta=\\dfrac45\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 485 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"10.0,90.0 15.0,91.5 20.0,90.8 25.0,88.9 30.0,88.6 35.0,90.3 40.0,91.6 45.0,90.5 50.0,88.7 55.0,88.8 60.0,90.7 65.0,91.6 70.0,90.2 75.0,88.5 80.0,89.0 85.0,91.0 90.0,91.5 95.0,89.8 100.0,88.4 105.0,89.3 110.0,91.2 115.0,91.3 120.0,89.5 125.0,88.4 130.0,89.7 135.0,91.4 140.0,91.1 145.0,89.2 150.0,88.5 155.0,90.0 160.0,91.5 165.0,90.8 170.0,88.9 175.0,88.6 180.0,90.3 185.0,91.6 190.0,90.5 195.0,88.7 200.0,88.8 205.0,90.7 210.0,91.6 215.0,90.2 220.0,88.5 225.0,89.0 230.0,91.0 235.0,91.5 240.0,89.8 245.0,88.4 250.0,89.3 255.0,91.2 260.0,91.3 265.0,89.5 270.0,88.4 275.0,89.7 280.0,91.4 285.0,91.1 290.0,89.2 295.0,88.5 300.0,90.0 305.0,91.5 310.0,90.8 315.0,88.9 320.0,88.6 325.0,90.3 330.0,91.6 335.0,90.5 340.0,88.7 345.0,88.8 350.0,90.7 355.0,91.6 360.0,90.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"151.0\" x2=\"260.0\" y2=\"151.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"9 6\"/><line x1=\"260.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"280.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"360.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"8 5\"/><line x1=\"360.0\" y1=\"85.0\" x2=\"430.0\" y2=\"85.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"150.0\" x2=\"430.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"260.0,150.0 260.0,147.9 260.1,145.7 260.2,143.6 260.4,141.4 260.6,139.3 260.8,137.2 261.1,135.0 261.5,132.9 261.9,130.8 262.3,128.7 262.8,126.6 263.3,124.5 263.9,122.5 264.5,120.4 265.1,118.4 265.8,116.3 266.6,114.3 267.4,112.3 268.2,110.4 269.1,108.4 270.0,106.5 270.9,104.5 271.9,102.6 273.0,100.8 274.0,98.9 275.2,97.1 276.3,95.3 277.5,93.5 278.7,91.7 280.0,90.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"277.5\" y1=\"93.5\" x2=\"276.7\" y2=\"94.6\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"280.0,90.0 278.2,97.3 273.6,94.1\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"150.0\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"56.0\" x2=\"269.2\" y2=\"77.6\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"274.0,83.0 265.3,78.7 270.7,73.9\" fill=\"#1e293b\"/><line x1=\"244.0\" y1=\"90.0\" x2=\"244.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"236.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Buoy</text><text x=\"328.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2 m</text><text x=\"422.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Storm water drain</text><text x=\"305.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Gate</text><text x=\"100.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Sea water at low tide</text><text x=\"323.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text><text x=\"275.0\" y=\"136.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">ℓ</text></svg>"
-              }
-            },
-            {
-              "explain": "Find the rate of the angle using the chain rule.",
-              "work": "\\(\\dfrac{d\\theta}{dt}=\\dfrac{0.3}{200\\times\\dfrac45}=\\dfrac{0.3}{160}\\)"
-            },
-            {
-              "explain": "Differentiate the arc length.",
-              "work": "\\(\\dfrac{d\\ell}{dt}=200\\,\\dfrac{d\\theta}{dt}\\)"
-            },
-            {
-              "explain": "Substitute.",
-              "work": "\\(\\dfrac{d\\ell}{dt}=200\\times\\dfrac{0.3}{160}=0.375\\ \\text{cm/min}\\)"
-            },
-            {
-              "explain": "Why are the other options wrong?",
-              "work": "B multiplies by cos θ instead of dividing. The others use the wrong ratio."
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "rising",
-              "note": "Given rate dh/dt."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Fort Street High School 2021 Assessment Task 4 Mathematics Extension 1",
-            "school": "Fort Street High School",
-            "grade": "12",
-            "number": "6b",
-            "origin": "teacher"
-          },
-          "options": [
-            "0.375 cm/min",
-            "0.24 cm/min",
-            "0.50 cm/min",
-            "0.18 cm/min"
-          ],
-          "answer": 0
+          "answer": 3
         }
       ]
     },
@@ -8267,57 +8140,6 @@
             "number": "13d",
             "origin": "teacher"
           }
-        },
-        {
-          "id": "dane2022-e1-q9",
-          "type": "mc",
-          "difficulty": "medium",
-          "stem": "A particle moves in a straight line. Its position at any time \\(t\\) is given by \\(x=3\\cos2t+4\\sin2t\\). What is the acceleration of the particle in terms of \\(x\\)?",
-          "hint": "Differentiate twice and look for x again.",
-          "steps": [
-            {
-              "explain": "Velocity is the first derivative of position.",
-              "work": "\\(\\dot x=-6\\sin2t+8\\cos2t\\)"
-            },
-            {
-              "explain": "Acceleration is the derivative of velocity.",
-              "work": "\\(\\ddot x=-12\\cos2t-16\\sin2t\\)"
-            },
-            {
-              "explain": "Take out a common factor of −4.",
-              "work": "\\(\\ddot x=-4(3\\cos2t+4\\sin2t)\\)"
-            },
-            {
-              "explain": "The bracket is exactly x.",
-              "work": "\\(\\ddot x=-4x\\)"
-            },
-            {
-              "explain": "Why are the other options wrong?",
-              "work": "This is simple harmonic motion with n = 2, so acceleration is −n²x. The other options do not match."
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "in terms of \\(x\\)",
-              "note": "Replace the trig terms with x."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
-            "school": "Danebank School",
-            "grade": "12",
-            "number": "9",
-            "origin": "teacher"
-          },
-          "options": [
-            "\\(\\ddot x=-3x\\)",
-            "\\(\\ddot x=-4x\\)",
-            "\\(\\ddot x=-16x^2\\)",
-            "\\(\\ddot x=-6\\cos2x+8\\sin2x\\)"
-          ],
-          "answer": 1
         }
       ]
     }

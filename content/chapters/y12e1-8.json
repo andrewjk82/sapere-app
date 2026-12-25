@@ -290,6 +290,57 @@
             "acceleration \\(=10\\) m/s\\(^2\\), distance travelled \\(=125\\) m"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line. Its position at any time \\(t\\) is given by \\(x=3\\cos2t+4\\sin2t\\). What is the acceleration of the particle in terms of \\(x\\)?",
+          "hint": "Differentiate twice and look for x again.",
+          "steps": [
+            {
+              "explain": "Velocity is the first derivative of position.",
+              "work": "\\(\\dot x=-6\\sin2t+8\\cos2t\\)"
+            },
+            {
+              "explain": "Acceleration is the derivative of velocity.",
+              "work": "\\(\\ddot x=-12\\cos2t-16\\sin2t\\)"
+            },
+            {
+              "explain": "Take out a common factor of −4.",
+              "work": "\\(\\ddot x=-4(3\\cos2t+4\\sin2t)\\)"
+            },
+            {
+              "explain": "The bracket is exactly x.",
+              "work": "\\(\\ddot x=-4x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "This is simple harmonic motion with n = 2, so acceleration is −n²x. The other options do not match."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of \\(x\\)",
+              "note": "Replace the trig terms with x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ddot x=-3x\\)",
+            "\\(\\ddot x=-4x\\)",
+            "\\(\\ddot x=-16x^2\\)",
+            "\\(\\ddot x=-6\\cos2x+8\\sin2x\\)"
+          ],
+          "answer": 1
         }
       ]
     }
