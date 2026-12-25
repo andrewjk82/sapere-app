@@ -4955,6 +4955,57 @@
             "There exists odd primes \\(p<q\\) such that for all positive non-primes \\(r<s\\), \\(p^2+q^2\\ne r^2+s^2\\)."
           ],
           "answer": 3
+        },
+        {
+          "id": "smithshill2022-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider the following statement: For all integers \\(a\\) and \\(b\\) where \\(b\\) is non-zero, there exist rational numbers \\(p\\) and \\(q\\) such that \\(\\dfrac{5}{a-b\\sqrt7}=p+q\\sqrt7\\). Which of the following is equivalent to the statement above?",
+          "hint": "Translate each set of numbers and each condition into its symbol.",
+          "steps": [
+            {
+              "explain": "Integers are written with this letter.",
+              "work": "\\(a,b\\in\\mathbb{Z}\\)"
+            },
+            {
+              "explain": "Non-zero gives the condition on the second integer.",
+              "work": "\\(b\\ne0\\)"
+            },
+            {
+              "explain": "Rational numbers are written with this letter.",
+              "work": "\\(p,q\\in\\mathbb{Q}\\)"
+            },
+            {
+              "explain": "In this paper the symbol below is read as there exist. Put the pieces in order.",
+              "work": "\\(\\forall a,b\\in\\mathbb{Z},\\ b\\ne0\\ \\ni p,q\\in\\mathbb{Q}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the natural, complex or real numbers, or set the second integer to zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rational numbers",
+              "note": "Match each set to its symbol."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\forall a,b\\in\\mathbb{N},\\ b\\ne0\\ \\ni p,q\\in\\mathbb{R}\\) such that \\(\\dfrac{5}{a-b\\sqrt7}=p+q\\sqrt7\\)",
+            "\\(\\forall a,b\\in\\mathbb{Z},\\ b\\ne0\\ \\ni p,q\\in\\mathbb{Q}\\) such that \\(\\dfrac{5}{a-b\\sqrt7}=p+q\\sqrt7\\)",
+            "\\(\\forall a,b\\in\\mathbb{Z},\\ b=0\\ \\ni p,q\\in\\mathbb{Q}\\) such that \\(\\dfrac{5}{a-b\\sqrt7}=p+q\\sqrt7\\)",
+            "\\(\\forall a,b\\in\\mathbb{C},\\ b\\ne0\\ \\ni p,q\\in\\mathbb{R}\\) such that \\(\\dfrac{5}{a-b\\sqrt7}=p+q\\sqrt7\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -7826,6 +7877,56 @@
             "origin": "teacher"
           },
           "answer": "\\(n=3k+1\\), so \\(n^3+(n+1)^3=9(6k^3+9k^2+5k+1)\\).",
+          "manual": true
+        },
+        {
+          "id": "smithshill2022-ext2-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "If \\(\\alpha\\beta\\delta\\) represents a three-digit number and \\(\\alpha+\\beta+\\delta\\) is divisible by three, show that this number is divisible by three.",
+          "hint": "Write the number using place value.",
+          "steps": [
+            {
+              "explain": "Write the number using the value of each digit.",
+              "work": "\\(N=100\\alpha+10\\beta+\\delta\\)"
+            },
+            {
+              "explain": "Use the information about the digit sum, with k a whole number.",
+              "work": "\\(\\alpha+\\beta+\\delta=3k\\)"
+            },
+            {
+              "explain": "Split off a multiple of nine from each place value.",
+              "work": "\\(N=99\\alpha+9\\beta+(\\alpha+\\beta+\\delta)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(N=99\\alpha+9\\beta+3k\\)"
+            },
+            {
+              "explain": "Take out the factor three.",
+              "work": "\\(N=3(33\\alpha+3\\beta+k)\\)"
+            },
+            {
+              "explain": "The bracket is a whole number, so the number is divisible by three.",
+              "work": "\\(3\\mid N\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by three",
+              "note": "Place value."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "\\(100\\alpha+10\\beta+\\delta=99\\alpha+9\\beta+(\\alpha+\\beta+\\delta)=3(33\\alpha+3\\beta+k)\\).",
           "manual": true
         }
       ]
@@ -11785,6 +11886,124 @@
             "origin": "teacher"
           },
           "answer": "Suppose they exist. \\((m-n)(m+n)=1\\) with \\(m+n\\ge2\\), which is impossible.",
+          "manual": true
+        },
+        {
+          "id": "smithshill2022-ext2-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the statement: For any function \\(f(x)\\), \\(f(x)\\) is not continuous at \\(x=c\\implies f(x)\\) is not differentiable at \\(x=c\\). Which of the following is correct?",
+          "hint": "Write both new statements and test each one.",
+          "steps": [
+            {
+              "explain": "The contrapositive negates both parts and swaps them.",
+              "work": "\\(\\text{differentiable at }c\\Rightarrow\\text{continuous at }c\\)"
+            },
+            {
+              "explain": "This is a standard theorem, so it is true.",
+              "work": "\\(\\text{contrapositive: true}\\)"
+            },
+            {
+              "explain": "The converse only swaps the two parts.",
+              "work": "\\(\\text{not differentiable at }c\\Rightarrow\\text{not continuous at }c\\)"
+            },
+            {
+              "explain": "Find a counter-example: the absolute value function at zero is continuous but has a sharp corner.",
+              "work": "\\(f(x)=|x|,\\quad c=0\\)"
+            },
+            {
+              "explain": "So the converse is false.",
+              "work": "\\(\\text{converse: false}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "They give the wrong truth value to at least one statement."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct",
+              "note": "Test with the absolute value function."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "The contrapositive and converse statements are both false.",
+            "The contrapositive statement is false and the converse statement is true.",
+            "The contrapositive statement is true and the converse statement is false.",
+            "The contrapositive statement is true and the converse statement is true."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "smithshill2022-ext2-q14c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Consider the figure below, which shows two right-angled triangles. Prove by contradiction that \\(p,q\\) and \\(r\\) cannot all be integers.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 160\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"130.0\" x2=\"165.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"165.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"68.0\" x2=\"15.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"152.0,130.0 152.0,117.0 165.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"189.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"76.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><line x1=\"255.0\" y1=\"130.0\" x2=\"455.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"130.0\" x2=\"455.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"46.0\" x2=\"255.0\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"442.0,130.0 442.0,117.0 455.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"355.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p + 1</text><text x=\"479.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q + 1</text><text x=\"341.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r + 1</text><text x=\"225.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "hint": "Apply Pythagoras to both triangles and subtract.",
+          "steps": [
+            {
+              "explain": "Assume all three are integers.",
+              "work": "\\(p,q,r\\in\\mathbb{Z}\\)"
+            },
+            {
+              "explain": "Pythagoras in the small triangle.",
+              "work": "\\(p^2+q^2=r^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 160\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"130.0\" x2=\"165.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"165.0\" y2=\"68.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"68.0\" x2=\"15.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"152.0,130.0 152.0,117.0 165.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"189.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"76.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><line x1=\"255.0\" y1=\"130.0\" x2=\"455.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"130.0\" x2=\"455.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"46.0\" x2=\"255.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"442.0,130.0 442.0,117.0 455.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"355.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p + 1</text><text x=\"479.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q + 1</text><text x=\"341.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r + 1</text><text x=\"225.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Pythagoras in the large triangle.",
+              "work": "\\((p+1)^2+(q+1)^2=(r+1)^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 505 160\" width=\"100%\" height=\"auto\" style=\"max-width:500px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"130.0\" x2=\"165.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"165.0\" y2=\"68.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"68.0\" x2=\"15.0\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"152.0,130.0 152.0,117.0 165.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"189.0\" y=\"103.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q</text><text x=\"76.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><line x1=\"255.0\" y1=\"130.0\" x2=\"455.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"130.0\" x2=\"455.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"46.0\" x2=\"255.0\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"442.0,130.0 442.0,117.0 455.0,117.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"355.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p + 1</text><text x=\"479.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">q + 1</text><text x=\"341.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r + 1</text><text x=\"225.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(p^2+2p+1+q^2+2q+1=r^2+2r+1\\)"
+            },
+            {
+              "explain": "Subtract the first equation.",
+              "work": "\\(2p+2q+1=2r\\)"
+            },
+            {
+              "explain": "The left side is odd and the right side is even, which is impossible.",
+              "work": "\\(\\text{contradiction}\\)"
+            },
+            {
+              "explain": "So the three numbers cannot all be integers.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contradiction",
+              "note": "Odd cannot equal even."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "answer": "Assume they are. Subtracting the two Pythagoras equations gives \\(2p+2q+1=2r\\): an odd number equals an even number, which is impossible.",
           "manual": true
         }
       ]
@@ -18454,6 +18673,119 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2022-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Points \\(A\\) and \\(B\\) represent the complex numbers \\(\\cos\\theta+i\\sin\\theta\\) and \\(\\cos(\\theta+\\alpha)+i\\sin(\\theta+\\alpha)\\) respectively, and \\(O\\) is the origin and \\(0<\\alpha<\\pi\\).",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q12di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the area of triangle \\(OAB\\) is \\(\\dfrac12\\sin\\alpha\\).",
+              "hint": "Use two sides and the included angle.",
+              "steps": [
+                {
+                  "explain": "Both points lie on the unit circle.",
+                  "work": "\\(OA=OB=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 285\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 150 150 L 244.0 115.8 L 175.9 53.4 Z\" fill=\"#dbeafe\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"278.6\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"285.0,150.0 277.0,153.2 277.0,146.8\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"275.0\" x2=\"150.0\" y2=\"31.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,25.0 153.2,33.0 146.8,33.0\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"244.0\" y2=\"115.8\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"175.9\" y2=\"53.4\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"115.8\" x2=\"175.9\" y2=\"53.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"244.0\" cy=\"115.8\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"175.9\" cy=\"53.4\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"176.3,140.4 175.8,139.2 175.3,137.9 174.7,136.7 174.0,135.6 173.3,134.4 172.5,133.3 171.7,132.3 170.8,131.3 169.9,130.3 168.9,129.4 167.9,128.5 166.9,127.6 165.8,126.9 164.6,126.1 163.5,125.5 162.3,124.8 161.1,124.3 159.8,123.8 158.5,123.3 157.2,123.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"189.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"260.0\" y=\"117.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"183.9\" y=\"43.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"138.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"295.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"163.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The angle between them is the difference of the arguments.",
+                  "work": "\\(\\angle AOB=(\\theta+\\alpha)-\\theta=\\alpha\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 285\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 150 150 L 244.0 115.8 L 175.9 53.4 Z\" fill=\"#dbeafe\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"278.6\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"285.0,150.0 277.0,153.2 277.0,146.8\" fill=\"#94a3b8\"/><line x1=\"150.0\" y1=\"275.0\" x2=\"150.0\" y2=\"31.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,25.0 153.2,33.0 146.8,33.0\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"244.0\" y2=\"115.8\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"175.9\" y2=\"53.4\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"115.8\" x2=\"175.9\" y2=\"53.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"244.0\" cy=\"115.8\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"175.9\" cy=\"53.4\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"176.3,140.4 175.8,139.2 175.3,137.9 174.7,136.7 174.0,135.6 173.3,134.4 172.5,133.3 171.7,132.3 170.8,131.3 169.9,130.3 168.9,129.4 167.9,128.5 166.9,127.6 165.8,126.9 164.6,126.1 163.5,125.5 162.3,124.8 161.1,124.3 159.8,123.8 158.5,123.3 157.2,123.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"189.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"260.0\" y=\"117.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"183.9\" y=\"43.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"138.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"295.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"163.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the area formula.",
+                  "work": "\\(\\text{Area}=\\dfrac12(1)(1)\\sin\\alpha=\\dfrac12\\sin\\alpha\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "area of triangle",
+                  "note": "Half ab sin C."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "answer": "\\(OA=OB=1\\) and \\(\\angle AOB=\\alpha\\), so area \\(=\\dfrac12\\sin\\alpha\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q12dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Deduce that, if \\(\\alpha_i\\ge0\\) for \\(1\\le i\\le n\\) and \\(\\displaystyle\\sum_{i=1}^n\\alpha_i<\\pi\\), then: \\(\\sin\\left(\\displaystyle\\sum_{i=1}^n\\alpha_i\\right)\\le\\displaystyle\\sum_{i=1}^n\\sin\\alpha_i\\).",
+              "hint": "Put points around the circle so that the angles add up.",
+              "steps": [
+                {
+                  "explain": "Put points on the unit circle so that each small angle is one of the given angles.",
+                  "work": "\\(\\angle A_{i-1}OA_i=\\alpha_i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 195\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 170 170 L 298.0 147.4 L 78.1 78.1 Z\" fill=\"#fef3c7\"/><polyline points=\"300.0,170.0 299.8,163.2 299.3,156.4 298.4,149.7 297.2,143.0 295.6,136.4 293.6,129.8 291.4,123.4 288.8,117.1 285.8,111.0 282.6,105.0 279.0,99.2 275.2,93.6 271.0,88.2 266.6,83.0 261.9,78.1 257.0,73.4 251.8,69.0 246.4,64.8 240.8,61.0 235.0,57.4 229.0,54.2 222.9,51.2 216.6,48.6 210.2,46.4 203.6,44.4 197.0,42.8 190.3,41.6 183.6,40.7 176.8,40.2 170.0,40.0 163.2,40.2 156.4,40.7 149.7,41.6 143.0,42.8 136.4,44.4 129.8,46.4 123.4,48.6 117.1,51.2 111.0,54.2 105.0,57.4 99.2,61.0 93.6,64.8 88.2,69.0 83.0,73.4 78.1,78.1 73.4,83.0 69.0,88.2 64.8,93.6 61.0,99.2 57.4,105.0 54.2,111.0 51.2,117.1 48.6,123.4 46.4,129.8 44.4,136.4 42.8,143.0 41.6,149.7 40.7,156.4 40.2,163.2 40.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"320.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"298.0\" y2=\"147.4\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"298.0\" cy=\"147.4\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"253.6\" y2=\"70.4\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"253.6\" cy=\"70.4\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"78.1\" y2=\"78.1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"78.1\" cy=\"78.1\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"298.0,147.4 253.6,70.4 170.0,40.0 78.1,78.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"147.4\" x2=\"78.1\" y2=\"78.1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"149.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₀</text><text x=\"267.6\" y=\"62.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₁</text><text x=\"170.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₂</text><text x=\"62.1\" y=\"70.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Aₙ</text><text x=\"170.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The whole angle is their sum, which is less than a straight angle.",
+                  "work": "\\(\\angle A_0OA_n=\\sum\\alpha_i<\\pi\\)"
+                },
+                {
+                  "explain": "The yellow triangle lies inside the region covered by the small triangles.",
+                  "work": "\\(\\text{Area }OA_0A_n\\le\\sum\\text{Area }OA_{i-1}A_i\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 195\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 170 170 L 298.0 147.4 L 78.1 78.1 Z\" fill=\"#fef3c7\"/><polyline points=\"300.0,170.0 299.8,163.2 299.3,156.4 298.4,149.7 297.2,143.0 295.6,136.4 293.6,129.8 291.4,123.4 288.8,117.1 285.8,111.0 282.6,105.0 279.0,99.2 275.2,93.6 271.0,88.2 266.6,83.0 261.9,78.1 257.0,73.4 251.8,69.0 246.4,64.8 240.8,61.0 235.0,57.4 229.0,54.2 222.9,51.2 216.6,48.6 210.2,46.4 203.6,44.4 197.0,42.8 190.3,41.6 183.6,40.7 176.8,40.2 170.0,40.0 163.2,40.2 156.4,40.7 149.7,41.6 143.0,42.8 136.4,44.4 129.8,46.4 123.4,48.6 117.1,51.2 111.0,54.2 105.0,57.4 99.2,61.0 93.6,64.8 88.2,69.0 83.0,73.4 78.1,78.1 73.4,83.0 69.0,88.2 64.8,93.6 61.0,99.2 57.4,105.0 54.2,111.0 51.2,117.1 48.6,123.4 46.4,129.8 44.4,136.4 42.8,143.0 41.6,149.7 40.7,156.4 40.2,163.2 40.0,170.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"320.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"298.0\" y2=\"147.4\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"298.0\" cy=\"147.4\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"253.6\" y2=\"70.4\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"253.6\" cy=\"70.4\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"78.1\" y2=\"78.1\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"78.1\" cy=\"78.1\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"298.0,147.4 253.6,70.4 170.0,40.0 78.1,78.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"147.4\" x2=\"78.1\" y2=\"78.1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"316.0\" y=\"149.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₀</text><text x=\"267.6\" y=\"62.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₁</text><text x=\"170.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A₂</text><text x=\"62.1\" y=\"70.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Aₙ</text><text x=\"170.0\" y=\"188.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Apply the area formula from the first part to every triangle.",
+                  "work": "\\(\\dfrac12\\sin\\left(\\sum\\alpha_i\\right)\\le\\sum\\dfrac12\\sin\\alpha_i\\)"
+                },
+                {
+                  "explain": "Multiply both sides by two.",
+                  "work": "\\(\\sin\\left(\\sum\\alpha_i\\right)\\le\\sum\\sin\\alpha_i\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Compare areas."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "Place \\(A_0,\\ldots,A_n\\) on the unit circle with \\(\\angle A_{i-1}OA_i=\\alpha_i\\). Triangle \\(OA_0A_n\\) has area at most the sum of the areas of the small triangles.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24088,6 +24420,165 @@
           },
           "answer": "\\(T_1=3=2^2-1\\). If \\(T_k=2^{k+1}-1\\) then \\(T_{k+1}=T_k+2^{k+1}=2^{k+2}-1\\).",
           "manual": true
+        },
+        {
+          "id": "smithshill2022-ext2-q16c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(f_n(x)=x^n+x^{-n}\\), where \\(n\\in\\mathbb{Z}\\) and \\(x\\ne0\\).",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q16ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(f_{n+1}(x)=\\left(x+x^{-1}\\right)f_n(x)-f_{n-1}(x)\\).",
+              "hint": "Expand the product on the right.",
+              "steps": [
+                {
+                  "explain": "Expand the product.",
+                  "work": "\\((x+x^{-1})(x^n+x^{-n})=x^{n+1}+x^{1-n}+x^{n-1}+x^{-n-1}\\)"
+                },
+                {
+                  "explain": "Group the terms in pairs.",
+                  "work": "\\(=(x^{n+1}+x^{-(n+1)})+(x^{n-1}+x^{-(n-1)})\\)"
+                },
+                {
+                  "explain": "Name each pair.",
+                  "work": "\\(=f_{n+1}(x)+f_{n-1}(x)\\)"
+                },
+                {
+                  "explain": "Rearrange.",
+                  "work": "\\(f_{n+1}=(x+x^{-1})f_n-f_{n-1}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Expand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "16ci",
+                "origin": "teacher"
+              },
+              "answer": "\\((x+x^{-1})(x^n+x^{-n})=f_{n+1}+f_{n-1}\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q16cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Using the recurrence from part (i), prove by mathematical induction that all positive integers \\(n\\): if \\(x+x^{-1}\\) is rational, then \\(x^n+x^{-n}\\) is rational.",
+              "hint": "You need two base cases and two assumptions.",
+              "steps": [
+                {
+                  "explain": "First base case is given.",
+                  "work": "\\(f_1=x+x^{-1}\\in\\mathbb{Q}\\)"
+                },
+                {
+                  "explain": "Second base case.",
+                  "work": "\\(f_2=(x+x^{-1})^2-2\\in\\mathbb{Q}\\)"
+                },
+                {
+                  "explain": "Assume two consecutive cases.",
+                  "work": "\\(f_{k-1},f_k\\in\\mathbb{Q},\\quad k\\ge2\\)"
+                },
+                {
+                  "explain": "Use the recurrence.",
+                  "work": "\\(f_{k+1}=f_1f_k-f_{k-1}\\)"
+                },
+                {
+                  "explain": "Products and differences of rationals are rational.",
+                  "work": "\\(f_{k+1}\\in\\mathbb{Q}\\)"
+                },
+                {
+                  "explain": "So by induction it holds for every positive integer.",
+                  "work": "\\(\\text{proved}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Two base cases."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "16cii",
+                "origin": "teacher"
+              },
+              "answer": "Base cases \\(n=1,2\\); then \\(f_{k+1}=(x+x^{-1})f_k-f_{k-1}\\) is rational.",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q16ciii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Deduce that, for all integers \\(n\\), \\(\\sqrt[n]{\\sqrt3+\\sqrt2}+\\sqrt[n]{\\sqrt3-\\sqrt2}\\) is irrational.",
+              "hint": "Show the second root is the reciprocal of the first.",
+              "steps": [
+                {
+                  "explain": "Name the first root.",
+                  "work": "\\(x=\\sqrt[n]{\\sqrt3+\\sqrt2}\\)"
+                },
+                {
+                  "explain": "The product inside the roots is one.",
+                  "work": "\\((\\sqrt3+\\sqrt2)(\\sqrt3-\\sqrt2)=1\\)"
+                },
+                {
+                  "explain": "So the second root is the reciprocal.",
+                  "work": "\\(x^{-1}=\\sqrt[n]{\\sqrt3-\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Raise to the power n and add.",
+                  "work": "\\(x^n+x^{-n}=2\\sqrt3\\)"
+                },
+                {
+                  "explain": "This is irrational.",
+                  "work": "\\(2\\sqrt3\\notin\\mathbb{Q}\\)"
+                },
+                {
+                  "explain": "The contrapositive of the previous part gives the result.",
+                  "work": "\\(x+x^{-1}\\notin\\mathbb{Q}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "irrational",
+                  "note": "Use the contrapositive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "16ciii",
+                "origin": "teacher"
+              },
+              "answer": "With \\(x=\\sqrt[n]{\\sqrt3+\\sqrt2}\\), \\(x^n+x^{-n}=2\\sqrt3\\) is irrational, so \\(x+x^{-1}\\) is irrational.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "16c",
+            "origin": "teacher"
+          }
         }
       ]
     },

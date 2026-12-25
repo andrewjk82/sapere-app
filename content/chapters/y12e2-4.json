@@ -6338,6 +6338,57 @@
             "\\(\\dfrac14\\begin{pmatrix}-9\\cr -34\\cr 19\\end{pmatrix}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q14b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the vector equation of the line joining the points \\(M(6,4,-5)\\) and \\(N(-1,3,-2)\\).",
+          "hint": "Take one point and the vector from one point to the other.",
+          "steps": [
+            {
+              "explain": "A line needs a point and a direction.",
+              "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
+            },
+            {
+              "explain": "Direction from M to N.",
+              "work": "\\(\\overrightarrow{MN}=\\begin{pmatrix}-1-6\\cr 3-4\\cr -2+5\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\overrightarrow{MN}=\\begin{pmatrix}-7\\cr -1\\cr 3\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Start at M.",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}6\\cr 4\\cr -5\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\cr -1\\cr 3\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others add the points, swap point and direction, or have a sign error."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vector equation",
+              "note": "Point plus direction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}6\\cr 4\\cr -5\\end{pmatrix}+\\lambda\\begin{pmatrix}-7\\cr -1\\cr 3\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}6\\cr 4\\cr -5\\end{pmatrix}+\\lambda\\begin{pmatrix}5\\cr 7\\cr -7\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-7\\cr -1\\cr 3\\end{pmatrix}+\\lambda\\begin{pmatrix}6\\cr 4\\cr -5\\end{pmatrix}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-1\\cr 3\\cr -2\\end{pmatrix}+\\lambda\\begin{pmatrix}7\\cr -1\\cr 3\\end{pmatrix}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12866,6 +12917,57 @@
             "\\(\\pm2\\)",
             "\\(\\pm3\\)",
             "\\(\\pm4\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "smithshill2022-ext2-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(OABC\\) is a rectangle with \\(\\overrightarrow{OA}=3\\underset{\\sim}{i}-2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OC}=6\\underset{\\sim}{i}+4\\underset{\\sim}{j}+a\\underset{\\sim}{k}\\) for some constant \\(a\\). What is the value of \\(a\\) ?",
+          "hint": "Adjacent sides of a rectangle meet at a right angle.",
+          "steps": [
+            {
+              "explain": "The two given vectors are adjacent sides starting at O, so they are perpendicular.",
+              "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=0\\)"
+            },
+            {
+              "explain": "Multiply matching components.",
+              "work": "\\((3)(6)+(-2)(4)+(2)(a)=0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(18-8+2a=0\\)\n\\(2a=-10\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=-5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "None of the other values makes the scalar product zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rectangle",
+              "note": "Perpendicular sides."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\)",
+            "\\(-3\\)",
+            "\\(-5\\)",
+            "\\(-6\\)"
           ],
           "answer": 2
         }
@@ -24194,6 +24296,394 @@
             "\\(7\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The angle between the vectors \\(\\underset{\\sim}{u}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}-3\\underset{\\sim}{k}\\) is equal to:",
+          "hint": "Use the scalar product formula for the cosine of the angle.",
+          "steps": [
+            {
+              "explain": "The angle between two vectors comes from the scalar product. Write the formula first.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}|\\,|\\underset{\\sim}{v}|}\\)"
+            },
+            {
+              "explain": "Multiply matching components and add them.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=(2)(2)+(3)(1)+(1)(-3)\\)\n\\(=4+3-3=4\\)"
+            },
+            {
+              "explain": "Find the length of each vector.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{4+9+1}=\\sqrt{14}\\)\n\\(|\\underset{\\sim}{v}|=\\sqrt{4+1+9}=\\sqrt{14}\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{4}{\\sqrt{14}\\sqrt{14}}=\\dfrac{2}{7}\\)"
+            },
+            {
+              "explain": "Take the inverse cosine and change to degrees and minutes.",
+              "work": "\\(\\theta=\\cos^{-1}\\dfrac{2}{7}\\approx73.40^\\circ=73^\\circ24'\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other angles do not have a cosine equal to two sevenths."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Scalar product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(16^\\circ36'\\)",
+            "\\(44^\\circ24'\\)",
+            "\\(57^\\circ41'\\)",
+            "\\(73^\\circ24'\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "smithshill2022-ext2-q12a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the three vectors \\(\\underset{\\sim}{a}=2\\underset{\\sim}{i}-2\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\), \\(\\underset{\\sim}{b}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+m\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{c}=\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}\\) where \\(m\\in\\mathbb{R}\\).",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the value(s) for \\(m\\) for which \\(|\\underset{\\sim}{b}|=3\\sqrt2\\).",
+              "hint": "Square the length.",
+              "steps": [
+                {
+                  "explain": "Write the square of the length.",
+                  "work": "\\(|\\underset{\\sim}{b}|^2=4+9+m^2\\)"
+                },
+                {
+                  "explain": "Set it equal to the square of the given length.",
+                  "work": "\\(13+m^2=18\\)"
+                },
+                {
+                  "explain": "Solve, keeping both roots.",
+                  "work": "\\(m^2=5\\)\n\\(m=\\pm\\sqrt5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others drop a root or make an arithmetic slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value(s)",
+                  "note": "Two roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(m=\\pm\\sqrt5\\)",
+                "\\(m=\\sqrt5\\)",
+                "\\(m=\\pm5\\)",
+                "\\(m=\\pm\\sqrt{13}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "smithshill2022-ext2-q12aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "For what values of \\(m\\) is \\(\\underset{\\sim}{a}\\) perpendicular to \\(\\underset{\\sim}{b}\\) ?",
+              "hint": "Perpendicular vectors have zero scalar product.",
+              "steps": [
+                {
+                  "explain": "Set the scalar product to zero.",
+                  "work": "\\((2)(2)+(-2)(3)+(4)(m)=0\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(4m-2=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(m=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not make the scalar product zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Dot product zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(m=\\dfrac12\\)",
+                "\\(m=-\\dfrac12\\)",
+                "\\(m=2\\)",
+                "\\(m=\\dfrac52\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "smithshill2022-ext2-q12aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Evaluate \\(3\\underset{\\sim}{a}-2\\underset{\\sim}{c}\\).",
+              "hint": "Multiply each vector first, then subtract.",
+              "steps": [
+                {
+                  "explain": "Multiply the first vector by three.",
+                  "work": "\\(3\\underset{\\sim}{a}=\\begin{pmatrix}6\\cr -6\\cr 12\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Multiply the second by two.",
+                  "work": "\\(2\\underset{\\sim}{c}=\\begin{pmatrix}2\\cr 2\\cr -2\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Subtract component by component.",
+                  "work": "\\(3\\underset{\\sim}{a}-2\\underset{\\sim}{c}=\\begin{pmatrix}4\\cr -8\\cr 14\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error in a component."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Component by component."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(4\\underset{\\sim}{i}-8\\underset{\\sim}{j}+14\\underset{\\sim}{k}\\)",
+                "\\(4\\underset{\\sim}{i}-4\\underset{\\sim}{j}+10\\underset{\\sim}{k}\\)",
+                "\\(8\\underset{\\sim}{i}-4\\underset{\\sim}{j}+10\\underset{\\sim}{k}\\)",
+                "\\(4\\underset{\\sim}{i}-8\\underset{\\sim}{j}+10\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "smithshill2022-ext2-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "\\(OABC\\) is a right pyramid in which \\(|\\overrightarrow{OA}|=10\\), \\(|\\overrightarrow{OB}|=20\\), \\(|\\overrightarrow{OC}|=10\\) and \\(\\angle AOB=\\angle AOC=\\angle BOC=90^\\circ\\). The unit vectors \\(\\underset{\\sim}{i}\\), \\(\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{k}\\) are parallel to \\(\\overrightarrow{OA}\\), \\(\\overrightarrow{OB}\\), and \\(\\overrightarrow{OC}\\). Points \\(R\\) and \\(S\\) are the midpoints of sides \\(AB\\) and \\(BC\\), respectively.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"150.0\" y1=\"190.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"245.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"217.5\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"115.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"384.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"226.0\" y=\"237.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Determine the vectors \\(\\overrightarrow{OR}\\) and \\(\\overrightarrow{OS}\\) in terms of \\(\\underset{\\sim}{i}\\), \\(\\underset{\\sim}{j}\\), and \\(\\underset{\\sim}{k}\\).",
+              "hint": "A midpoint is the average of the end points.",
+              "steps": [
+                {
+                  "explain": "Write the three position vectors.",
+                  "work": "\\(\\overrightarrow{OA}=10\\underset{\\sim}{i},\\ \\overrightarrow{OB}=20\\underset{\\sim}{j},\\ \\overrightarrow{OC}=10\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "Average the ends of the first side.",
+                  "work": "\\(\\overrightarrow{OR}=\\dfrac12(10\\underset{\\sim}{i}+20\\underset{\\sim}{j})=5\\underset{\\sim}{i}+10\\underset{\\sim}{j}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"150.0\" y1=\"190.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"245.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"213.3\" y2=\"214.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"220.0,217.5 210.3,217.6 212.9,210.9\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"254.1\" y2=\"119.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"260.0,115.0 254.6,123.0 250.5,117.1\" fill=\"#2563eb\"/><circle cx=\"220.0\" cy=\"217.5\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"115.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"384.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"226.0\" y=\"237.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Average the ends of the second side.",
+                  "work": "\\(\\overrightarrow{OS}=\\dfrac12(20\\underset{\\sim}{j}+10\\underset{\\sim}{k})=10\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"150.0\" y1=\"190.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"245.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"213.3\" y2=\"214.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"220.0,217.5 210.3,217.6 212.9,210.9\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"254.1\" y2=\"119.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"260.0,115.0 254.6,123.0 250.5,117.1\" fill=\"#2563eb\"/><circle cx=\"220.0\" cy=\"217.5\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"115.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"384.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"226.0\" y=\"237.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others forget to halve or use the wrong difference."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Average the ends."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{OR}=5\\underset{\\sim}{i}+10\\underset{\\sim}{j}\\), \\(\\overrightarrow{OS}=10\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{OR}=10\\underset{\\sim}{i}+20\\underset{\\sim}{j}\\), \\(\\overrightarrow{OS}=20\\underset{\\sim}{j}+10\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{OR}=-5\\underset{\\sim}{i}+10\\underset{\\sim}{j}\\), \\(\\overrightarrow{OS}=-10\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+                "\\(\\overrightarrow{OR}=10\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\), \\(\\overrightarrow{OS}=5\\underset{\\sim}{j}+10\\underset{\\sim}{k}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "smithshill2022-ext2-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Calculate, to the nearest minute, the angle between \\(\\overrightarrow{OR}\\) and \\(\\overrightarrow{OS}\\).",
+              "hint": "Use the scalar product.",
+              "steps": [
+                {
+                  "explain": "Scalar product of the two vectors in red and blue.",
+                  "work": "\\(\\overrightarrow{OR}\\cdot\\overrightarrow{OS}=0+100+0=100\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 265\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"150.0\" y1=\"190.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"245.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"190.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"70.0\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"213.3\" y2=\"214.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"220.0,217.5 210.3,217.6 212.9,210.9\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"254.1\" y2=\"119.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"260.0,115.0 254.6,123.0 250.5,117.1\" fill=\"#2563eb\"/><circle cx=\"220.0\" cy=\"217.5\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"115.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"138.0\" y=\"186.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"58.0\" y=\"253.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"384.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"226.0\" y=\"237.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"107.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Both lengths are equal.",
+                  "work": "\\(|\\overrightarrow{OR}|=|\\overrightarrow{OS}|=\\sqrt{125}\\)"
+                },
+                {
+                  "explain": "Cosine of the angle.",
+                  "work": "\\(\\cos\\theta=\\dfrac{100}{125}=\\dfrac45\\)"
+                },
+                {
+                  "explain": "Change to degrees and minutes.",
+                  "work": "\\(\\theta\\approx36^\\circ52'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest minute",
+                  "note": "Cosine is 4/5."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(36^\\circ52'\\)",
+                "\\(53^\\circ8'\\)",
+                "\\(38^\\circ40'\\)",
+                "\\(80^\\circ0'\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "smithshill2022-ext2-q12ciii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the length of the perpendicular from \\(R\\) to \\(\\overrightarrow{OS}\\) is \\(3\\sqrt5\\).",
+              "hint": "Draw the right triangle with OR as hypotenuse.",
+              "steps": [
+                {
+                  "explain": "Drop a perpendicular from R to the line OS. It makes a right triangle whose hypotenuse is OR.",
+                  "work": "\\(d=|\\overrightarrow{OR}|\\sin\\theta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"330.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"330.0\" y2=\"135.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"135.0\" x2=\"295.3\" y2=\"55.0\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"287.1,58.6 290.7,66.9 298.9,63.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"345.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"343.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"195.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5√5</text><text x=\"323.3\" y=\"95.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"78.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Length of the hypotenuse.",
+                  "work": "\\(|\\overrightarrow{OR}|=\\sqrt{125}=5\\sqrt5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"170.0\" x2=\"330.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"330.0\" y2=\"135.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"135.0\" x2=\"295.3\" y2=\"55.0\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polyline points=\"287.1,58.6 290.7,66.9 298.9,63.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"345.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"343.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"195.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5√5</text><text x=\"323.3\" y=\"95.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"78.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "From the previous part the cosine is four fifths, so by Pythagoras the sine is",
+                  "work": "\\(\\sin\\theta=\\sqrt{1-\\dfrac{16}{25}}=\\dfrac35\\)"
+                },
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(d=5\\sqrt5\\times\\dfrac35=3\\sqrt5\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "perpendicular",
+                  "note": "Opposite side."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "12ciii",
+                "origin": "teacher"
+              },
+              "answer": "\\(d=|OR|\\sin\\theta=5\\sqrt5\\times\\dfrac35=3\\sqrt5\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -29191,6 +29681,60 @@
             "origin": "teacher"
           },
           "answer": "\\(\\cos(a,c)=\\dfrac{a\\cdot b+|a||b|}{|c|}=\\cos(b,c)\\), so the two angles are equal.",
+          "manual": true
+        },
+        {
+          "id": "smithshill2022-ext2-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "It is given that \\(\\underset{\\sim}{a}+\\underset{\\sim}{b}\\) is perpendicular to \\(\\underset{\\sim}{c}+\\underset{\\sim}{d}\\) and \\(\\underset{\\sim}{b}+\\underset{\\sim}{c}\\) is perpendicular to \\(\\underset{\\sim}{a}+\\underset{\\sim}{d}\\), where \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\), \\(\\underset{\\sim}{c}\\) and \\(\\underset{\\sim}{d}\\) are non-zero vectors. Show that \\(\\underset{\\sim}{b}-\\underset{\\sim}{d}\\) is perpendicular to \\(\\underset{\\sim}{c}-\\underset{\\sim}{a}\\).",
+          "hint": "Turn each perpendicular statement into a scalar product and subtract.",
+          "steps": [
+            {
+              "explain": "The first statement gives a zero scalar product.",
+              "work": "\\((a+b)\\cdot(c+d)=0\\)"
+            },
+            {
+              "explain": "Expand it.",
+              "work": "\\(a\\cdot c+a\\cdot d+b\\cdot c+b\\cdot d=0\\)"
+            },
+            {
+              "explain": "The second statement gives another.",
+              "work": "\\((b+c)\\cdot(a+d)=0\\)"
+            },
+            {
+              "explain": "Expand it.",
+              "work": "\\(a\\cdot b+b\\cdot d+a\\cdot c+c\\cdot d=0\\)"
+            },
+            {
+              "explain": "Subtract the second from the first.",
+              "work": "\\(a\\cdot d+b\\cdot c-a\\cdot b-c\\cdot d=0\\)"
+            },
+            {
+              "explain": "Factorise by grouping.",
+              "work": "\\((b-d)\\cdot(c-a)=0\\)"
+            },
+            {
+              "explain": "So the two vectors are perpendicular.",
+              "work": "\\((b-d)\\perp(c-a)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Zero scalar product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "Subtracting the two zero scalar products leaves \\((\\underset{\\sim}{b}-\\underset{\\sim}{d})\\cdot(\\underset{\\sim}{c}-\\underset{\\sim}{a})=0\\).",
           "manual": true
         }
       ]

@@ -558,6 +558,66 @@
             "100 N"
           ],
           "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is acted on by three forces as shown in the diagram below. For the particle to be in equilibrium, the value of \\(T\\) is?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 265\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"90.0\" x2=\"46.2\" y2=\"46.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"39.5,42.5 50.1,44.7 45.6,51.4\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"218.9\" y2=\"24.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"225.7,20.5 219.2,29.0 215.1,22.2\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"110.0\" y2=\"237.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"110.0,245.0 106.0,235.0 114.0,235.0\" fill=\"#1e293b\"/><text x=\"85.5\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"166.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"123.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"76.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text><polyline points=\"93.4,78.8 92.3,80.7 91.4,82.6 90.7,84.7 90.3,86.8 90.0,89.0 90.0,91.1 90.3,93.3 90.7,95.4 91.4,97.4 92.3,99.4 93.5,101.2 94.8,103.0 96.3,104.5 97.9,105.9 99.7,107.1 101.6,108.2 103.6,109.0 105.7,109.5 107.8,109.9 110.0,110.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "hint": "In equilibrium the third force balances the other two.",
+          "steps": [
+            {
+              "explain": "For equilibrium the three forces add to zero, so T has the same size as the resultant of the forces 2 and 5.",
+              "work": "\\(T=|\\underset{\\sim}{F_2}+\\underset{\\sim}{F_5}|\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 265\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"90.0\" x2=\"46.2\" y2=\"46.9\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"39.5,42.5 50.1,44.7 45.6,51.4\" fill=\"#dc2626\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"218.9\" y2=\"24.6\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"225.7,20.5 219.2,29.0 215.1,22.2\" fill=\"#2563eb\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"110.0\" y2=\"237.0\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"110.0,245.0 106.0,235.0 114.0,235.0\" fill=\"#059669\"/><text x=\"85.5\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"166.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"123.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"76.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text><polyline points=\"93.4,78.8 92.3,80.7 91.4,82.6 90.7,84.7 90.3,86.8 90.0,89.0 90.0,91.1 90.3,93.3 90.7,95.4 91.4,97.4 92.3,99.4 93.5,101.2 94.8,103.0 96.3,104.5 97.9,105.9 99.7,107.1 101.6,108.2 103.6,109.0 105.7,109.5 107.8,109.9 110.0,110.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "The angle between the forces 2 and 5 is marked in the diagram. Use the length formula for a sum of two vectors.",
+              "work": "\\(T^2=2^2+5^2+2(2)(5)\\cos120^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 265\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"110.0\" y1=\"90.0\" x2=\"46.2\" y2=\"46.9\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"39.5,42.5 50.1,44.7 45.6,51.4\" fill=\"#dc2626\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"218.9\" y2=\"24.6\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"225.7,20.5 219.2,29.0 215.1,22.2\" fill=\"#2563eb\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"110.0\" y2=\"237.0\" stroke=\"#059669\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"110.0,245.0 106.0,235.0 114.0,235.0\" fill=\"#059669\"/><text x=\"85.5\" y=\"60.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"166.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"123.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"76.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text><polyline points=\"93.4,78.8 92.3,80.7 91.4,82.6 90.7,84.7 90.3,86.8 90.0,89.0 90.0,91.1 90.3,93.3 90.7,95.4 91.4,97.4 92.3,99.4 93.5,101.2 94.8,103.0 96.3,104.5 97.9,105.9 99.7,107.1 101.6,108.2 103.6,109.0 105.7,109.5 107.8,109.9 110.0,110.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "The cosine of this angle is negative one half.",
+              "work": "\\(T^2=4+25-10\\)"
+            },
+            {
+              "explain": "Take the positive root.",
+              "work": "\\(T^2=19\\)\n\\(T=\\sqrt{19}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others come from a wrong sign or from leaving out the angle term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equilibrium",
+              "note": "Forces add to zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\)",
+            "\\(\\sqrt{19}\\)",
+            "\\(\\sqrt{29}\\)",
+            "\\(\\sqrt{39}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -1906,6 +1966,72 @@
             "\\(5g\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q14e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Two particles are connected by a light inextensible string which passes over a smooth pulley as shown in the diagram. Particles \\(A\\) and \\(B\\), respectively, have masses \\(m\\) kg and \\(6\\) kg, and are initially held in position with the string taut and the hanging parts of the string vertical. The system is released from rest and particle \\(A\\) moves upwards. Show that the tension in the string, as \\(A\\) ascends, is \\(\\dfrac{12mg}{m+6}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 250\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"80.0\" y1=\"18.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"18.0\" x2=\"92.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"18.0\" x2=\"101.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"18.0\" x2=\"110.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"18.0\" x2=\"119.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"18.0\" x2=\"128.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"18.0\" x2=\"137.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"18.0\" x2=\"146.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"18.0\" x2=\"155.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"18.0\" x2=\"164.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"18.0\" x2=\"173.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"18.0\" x2=\"182.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"18.0\" x2=\"191.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"18.0\" x2=\"200.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"18.0\" x2=\"209.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"211.0\" y1=\"18.0\" x2=\"218.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"18.0\" x2=\"227.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"18.0\" x2=\"155.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"129.0,75.0 129.3,70.9 130.3,67.0 131.8,63.2 134.0,59.7 136.6,56.6 139.7,54.0 143.2,51.8 147.0,50.3 150.9,49.3 155.0,49.0 159.1,49.3 163.0,50.3 166.8,51.8 170.3,54.0 173.4,56.6 176.0,59.7 178.2,63.2 179.7,67.0 180.7,70.9 181.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"129.0\" y1=\"75.0\" x2=\"129.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"75.0\" x2=\"181.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"129.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><circle cx=\"181.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"204.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
+          },
+          "hint": "Write Newton's second law for each particle in its own direction of motion.",
+          "steps": [
+            {
+              "explain": "Draw the forces. The pulley is smooth, so the tension is the same on both sides.",
+              "work": "\\(T\\ \\text{up on each particle}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 300\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"80.0\" y1=\"18.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"18.0\" x2=\"92.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"18.0\" x2=\"101.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"18.0\" x2=\"110.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"18.0\" x2=\"119.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"18.0\" x2=\"128.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"18.0\" x2=\"137.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"18.0\" x2=\"146.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"18.0\" x2=\"155.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"18.0\" x2=\"164.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"18.0\" x2=\"173.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"18.0\" x2=\"182.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"18.0\" x2=\"191.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"18.0\" x2=\"200.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"18.0\" x2=\"209.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"211.0\" y1=\"18.0\" x2=\"218.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"18.0\" x2=\"227.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"18.0\" x2=\"155.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"129.0,75.0 129.3,70.9 130.3,67.0 131.8,63.2 134.0,59.7 136.6,56.6 139.7,54.0 143.2,51.8 147.0,50.3 150.9,49.3 155.0,49.0 159.1,49.3 163.0,50.3 166.8,51.8 170.3,54.0 173.4,56.6 176.0,59.7 178.2,63.2 179.7,67.0 180.7,70.9 181.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"129.0\" y1=\"75.0\" x2=\"129.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"75.0\" x2=\"181.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"129.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><circle cx=\"181.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"204.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"129.0\" y1=\"200.0\" x2=\"129.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,135.0 133.0,145.0 125.0,145.0\" fill=\"#dc2626\"/><line x1=\"181.0\" y1=\"200.0\" x2=\"181.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,135.0 185.0,145.0 177.0,145.0\" fill=\"#dc2626\"/><line x1=\"129.0\" y1=\"226.0\" x2=\"129.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,290.0 125.0,280.0 133.0,280.0\" fill=\"#059669\"/><line x1=\"181.0\" y1=\"226.0\" x2=\"181.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,290.0 177.0,280.0 185.0,280.0\" fill=\"#059669\"/><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"198.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"103.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"203.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text></svg>"
+              }
+            },
+            {
+              "explain": "Particle A moves up.",
+              "work": "\\(T-mg=ma\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 300\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"80.0\" y1=\"18.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"18.0\" x2=\"92.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"18.0\" x2=\"101.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"18.0\" x2=\"110.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"18.0\" x2=\"119.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"18.0\" x2=\"128.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"18.0\" x2=\"137.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"18.0\" x2=\"146.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"18.0\" x2=\"155.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"18.0\" x2=\"164.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"18.0\" x2=\"173.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"18.0\" x2=\"182.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"18.0\" x2=\"191.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"18.0\" x2=\"200.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"18.0\" x2=\"209.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"211.0\" y1=\"18.0\" x2=\"218.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"18.0\" x2=\"227.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"18.0\" x2=\"155.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"129.0,75.0 129.3,70.9 130.3,67.0 131.8,63.2 134.0,59.7 136.6,56.6 139.7,54.0 143.2,51.8 147.0,50.3 150.9,49.3 155.0,49.0 159.1,49.3 163.0,50.3 166.8,51.8 170.3,54.0 173.4,56.6 176.0,59.7 178.2,63.2 179.7,67.0 180.7,70.9 181.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"129.0\" y1=\"75.0\" x2=\"129.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"75.0\" x2=\"181.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"129.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><circle cx=\"181.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"204.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"129.0\" y1=\"200.0\" x2=\"129.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,135.0 133.0,145.0 125.0,145.0\" fill=\"#dc2626\"/><line x1=\"181.0\" y1=\"200.0\" x2=\"181.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,135.0 185.0,145.0 177.0,145.0\" fill=\"#dc2626\"/><line x1=\"129.0\" y1=\"226.0\" x2=\"129.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,290.0 125.0,280.0 133.0,280.0\" fill=\"#059669\"/><line x1=\"181.0\" y1=\"226.0\" x2=\"181.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,290.0 177.0,280.0 185.0,280.0\" fill=\"#059669\"/><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"198.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"103.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"203.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text></svg>"
+              }
+            },
+            {
+              "explain": "Particle B moves down with the same size of acceleration.",
+              "work": "\\(6g-T=6a\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 300\" width=\"100%\" height=\"auto\" style=\"max-width:310px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"80.0\" y1=\"18.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"18.0\" x2=\"92.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"18.0\" x2=\"101.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"18.0\" x2=\"110.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"18.0\" x2=\"119.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"121.0\" y1=\"18.0\" x2=\"128.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"18.0\" x2=\"137.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"139.0\" y1=\"18.0\" x2=\"146.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"18.0\" x2=\"155.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"157.0\" y1=\"18.0\" x2=\"164.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"18.0\" x2=\"173.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"18.0\" x2=\"182.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"18.0\" x2=\"191.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"18.0\" x2=\"200.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"18.0\" x2=\"209.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"211.0\" y1=\"18.0\" x2=\"218.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"18.0\" x2=\"227.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"18.0\" x2=\"155.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"21\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"155.0\" cy=\"75.0\" r=\"4\" fill=\"#1e293b\"/><polyline points=\"129.0,75.0 129.3,70.9 130.3,67.0 131.8,63.2 134.0,59.7 136.6,56.6 139.7,54.0 143.2,51.8 147.0,50.3 150.9,49.3 155.0,49.0 159.1,49.3 163.0,50.3 166.8,51.8 170.3,54.0 173.4,56.6 176.0,59.7 178.2,63.2 179.7,67.0 180.7,70.9 181.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"129.0\" y1=\"75.0\" x2=\"129.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"75.0\" x2=\"181.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"129.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><circle cx=\"181.0\" cy=\"218.0\" r=\"7\" fill=\"#1e293b\"/><text x=\"108.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"204.0\" y=\"238.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"129.0\" y1=\"200.0\" x2=\"129.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,135.0 133.0,145.0 125.0,145.0\" fill=\"#dc2626\"/><line x1=\"181.0\" y1=\"200.0\" x2=\"181.0\" y2=\"143.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,135.0 185.0,145.0 177.0,145.0\" fill=\"#dc2626\"/><line x1=\"129.0\" y1=\"226.0\" x2=\"129.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"129.0,290.0 125.0,280.0 133.0,280.0\" fill=\"#059669\"/><line x1=\"181.0\" y1=\"226.0\" x2=\"181.0\" y2=\"282.0\" stroke=\"#059669\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"181.0,290.0 177.0,280.0 185.0,280.0\" fill=\"#059669\"/><text x=\"112.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"198.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"103.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><text x=\"203.0\" y=\"278.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the equations to remove the tension.",
+              "work": "\\(6g-mg=(m+6)a\\)"
+            },
+            {
+              "explain": "Solve for the acceleration.",
+              "work": "\\(a=\\dfrac{(6-m)g}{m+6}\\)"
+            },
+            {
+              "explain": "Substitute back into the first equation.",
+              "work": "\\(T=mg+\\dfrac{m(6-m)g}{m+6}\\)"
+            },
+            {
+              "explain": "Use a common denominator.",
+              "work": "\\(T=\\dfrac{mg(m+6+6-m)}{m+6}=\\dfrac{12mg}{m+6}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tension",
+              "note": "One equation per mass."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14e",
+            "origin": "teacher"
+          },
+          "answer": "\\(T-mg=ma\\) and \\(6g-T=6a\\) give \\(a=\\dfrac{(6-m)g}{m+6}\\) and \\(T=\\dfrac{12mg}{m+6}\\).",
+          "manual": true
         }
       ]
     },
@@ -5326,6 +5452,116 @@
             "\\(v=\\sqrt{x^2\\tan^{-1}x-x+9}\\)",
             "\\(v=\\sqrt{(x^2+1)\\tan^{-1}x+x+9}\\)",
             "\\(v=\\sqrt{\\dfrac{(x^2+1)\\tan^{-1}x-x+9}{2}}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The velocity, \\(v\\ \\mathrm{m\\,s^{-1}}\\), of a particle at time \\(t\\ge0\\) seconds and at position \\(x\\) m from the origin is \\(v=\\cos^2x\\). The acceleration of particle, in \\(\\mathrm{m\\,s^{-2}}\\), when \\(x=\\dfrac{\\pi}{6}\\) is",
+          "hint": "The velocity is given in terms of position.",
+          "steps": [
+            {
+              "explain": "When velocity depends on position, use this form of acceleration.",
+              "work": "\\(a=v\\,\\dfrac{dv}{dx}\\)"
+            },
+            {
+              "explain": "Differentiate the velocity with the chain rule.",
+              "work": "\\(\\dfrac{dv}{dx}=-2\\cos x\\sin x\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(a=-2\\cos^3x\\sin x\\)"
+            },
+            {
+              "explain": "Put in the exact values.",
+              "work": "\\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2},\\quad\\sin\\dfrac{\\pi}{6}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(a=-2\\cdot\\dfrac{3\\sqrt3}{8}\\cdot\\dfrac12=-\\dfrac{3\\sqrt3}{8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop the factor v or have the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration",
+              "note": "a = v dv/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sqrt3}{2}\\)",
+            "\\(-\\dfrac{3\\sqrt3}{8}\\)",
+            "\\(\\dfrac{3\\sqrt3}{4}\\)",
+            "\\(\\dfrac{\\sqrt3}{4}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "smithshill2022-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle, initially at rest at position \\(x=1\\), accelerates along a horizontal line according to the rule \\(a=e^{-v^2}\\). Find the displacement of the particle, \\(x\\), in terms of its velocity \\(v\\).",
+          "hint": "Use the form of acceleration that links velocity and position.",
+          "steps": [
+            {
+              "explain": "We want x in terms of v, so write the acceleration this way.",
+              "work": "\\(v\\dfrac{dv}{dx}=e^{-v^2}\\)"
+            },
+            {
+              "explain": "Separate the variables.",
+              "work": "\\(dx=v\\,e^{v^2}\\,dv\\)"
+            },
+            {
+              "explain": "Integrate both sides.",
+              "work": "\\(x=\\dfrac12e^{v^2}+C\\)"
+            },
+            {
+              "explain": "The particle is at rest when x is one.",
+              "work": "\\(1=\\dfrac12+C\\)\n\\(C=\\dfrac12\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(x=\\dfrac{e^{v^2}+1}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others do not give x equal to one when at rest, or lose the factor one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "v dv/dx."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac{e^{v^2}+1}{2}\\)",
+            "\\(x=\\dfrac{e^{v^2}-1}{2}\\)",
+            "\\(x=e^{v^2}\\)",
+            "\\(x=\\dfrac{3-e^{-v^2}}{2}\\)"
           ],
           "answer": 0
         }
@@ -16262,6 +16498,174 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2022-ext2-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A particle is moving in a line executing Simple Harmonic Motion. At any time \\(t\\) seconds it has displacement \\(x\\) metres from a fixed point on the line and velocity \\(v\\ \\mathrm{m\\,s^{-1}}\\) given by \\(v^2=9-4(x-1)^2\\). What is the amplitude of the motion?",
+          "hint": "The particle stops at the ends of its motion.",
+          "steps": [
+            {
+              "explain": "At each end of the motion the particle is momentarily at rest.",
+              "work": "\\(v=0\\)"
+            },
+            {
+              "explain": "Put this into the equation.",
+              "work": "\\(9-4(x-1)^2=0\\)\n\\((x-1)^2=\\dfrac94\\)"
+            },
+            {
+              "explain": "Take both square roots.",
+              "work": "\\(x-1=\\pm\\dfrac32\\)"
+            },
+            {
+              "explain": "The two ends are",
+              "work": "\\(x=-\\dfrac12\\quad\\text{and}\\quad x=\\dfrac52\\)"
+            },
+            {
+              "explain": "The amplitude is half the distance between the ends.",
+              "work": "\\(\\dfrac12\\left(\\dfrac52+\\dfrac12\\right)=1.5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "3 metres is the whole distance between the ends."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "amplitude",
+              "note": "Set v to zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "1.5 metres",
+            "2 metres",
+            "2.5 metres",
+            "3 metres"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The acceleration of a particle moving in simple harmonic motion is given by \\(\\ddot{x}=-n^2x\\) where \\(x\\) is the displacement of the particle from the origin and \\(n\\) is a constant.",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q13bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the velocity \\(v\\) of the particle is given by \\(v^2=n^2(a^2-x^2)\\) where \\(a\\) is the amplitude of the motion.",
+              "hint": "Write the acceleration as a derivative with respect to x.",
+              "steps": [
+                {
+                  "explain": "Write the acceleration in the distance form.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=-n^2x\\)"
+                },
+                {
+                  "explain": "Integrate with respect to x.",
+                  "work": "\\(\\dfrac12v^2=-\\dfrac12n^2x^2+C\\)"
+                },
+                {
+                  "explain": "At the end of the motion the particle is at rest.",
+                  "work": "\\(x=a,\\ v=0\\)"
+                },
+                {
+                  "explain": "Find the constant.",
+                  "work": "\\(C=\\dfrac12n^2a^2\\)"
+                },
+                {
+                  "explain": "Substitute and double.",
+                  "work": "\\(v^2=n^2(a^2-x^2)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amplitude",
+                  "note": "v = 0 at x = a."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{d}{dx}\\left(\\dfrac{v^2}{2}\\right)=-n^2x\\), and \\(v=0\\) at \\(x=a\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q13bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Given that the speed of the particle is \\(V\\) m/s when it is \\(k\\) metres from the origin and that its speed is \\(\\dfrac V3\\) m/s when it is \\(3k\\) metres from the origin, show that: \\((\\alpha)\\) the particle's amplitude is \\(\\sqrt{10}\\,k\\) metres; \\((\\beta)\\) the period of the motion is \\(\\dfrac{6\\pi k}{V}\\) seconds.",
+              "hint": "Write the velocity equation twice and divide.",
+              "steps": [
+                {
+                  "explain": "Use the first pair of values.",
+                  "work": "\\(V^2=n^2(a^2-k^2)\\)"
+                },
+                {
+                  "explain": "Use the second pair.",
+                  "work": "\\(\\dfrac{V^2}{9}=n^2(a^2-9k^2)\\)"
+                },
+                {
+                  "explain": "Divide the first by the second to remove n.",
+                  "work": "\\(9=\\dfrac{a^2-k^2}{a^2-9k^2}\\)"
+                },
+                {
+                  "explain": "Cross multiply and solve.",
+                  "work": "\\(9a^2-81k^2=a^2-k^2\\)\n\\(8a^2=80k^2\\)\n\\(a=\\sqrt{10}\\,k\\)"
+                },
+                {
+                  "explain": "Put the amplitude back into the first equation.",
+                  "work": "\\(V^2=9n^2k^2\\Rightarrow n=\\dfrac{V}{3k}\\)"
+                },
+                {
+                  "explain": "Find the period.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{6\\pi k}{V}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amplitude",
+                  "note": "Divide the two equations."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(a^2-k^2=9(a^2-9k^2)\\) gives \\(a=\\sqrt{10}k\\); then \\(n=\\dfrac{V}{3k}\\) and \\(T=\\dfrac{6\\pi k}{V}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -24524,6 +24928,172 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2022-ext2-q15c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle \\(P\\) of mass \\(m\\) kg is released from rest and falls under its own weight. The particle is subject to air resistance of magnitude \\(kmv^2\\) N, where \\(v\\ \\mathrm{m\\,s^{-1}}\\) is the speed of the particle after it has travelled \\(x\\) m and \\(k\\) is a positive constant.",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q15ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(v^2=\\left(1-e^{-2kx}\\right)\\dfrac gk\\).",
+              "hint": "Write Newton's law and use v dv/dx.",
+              "steps": [
+                {
+                  "explain": "Forces on the particle, taking down as positive.",
+                  "work": "\\(ma=mg-kmv^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 215\" width=\"100%\" height=\"auto\" style=\"max-width:230px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"120.0\" cy=\"110.0\" r=\"13\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"97.0\" x2=\"120.0\" y2=\"43.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,35.0 124.0,45.0 116.0,45.0\" fill=\"#dc2626\"/><line x1=\"120.0\" y1=\"123.0\" x2=\"120.0\" y2=\"192.0\" stroke=\"#059669\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,200.0 116.0,190.0 124.0,190.0\" fill=\"#059669\"/><text x=\"160.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">kmv²</text><text x=\"145.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"45.0\" y1=\"80.0\" x2=\"45.0\" y2=\"142.8\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"45.0,150.0 41.4,141.0 48.6,141.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">motion</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide by the mass and use the distance form.",
+                  "work": "\\(v\\dfrac{dv}{dx}=g-kv^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 215\" width=\"100%\" height=\"auto\" style=\"max-width:230px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"120.0\" cy=\"110.0\" r=\"13\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"97.0\" x2=\"120.0\" y2=\"43.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,35.0 124.0,45.0 116.0,45.0\" fill=\"#dc2626\"/><line x1=\"120.0\" y1=\"123.0\" x2=\"120.0\" y2=\"192.0\" stroke=\"#059669\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,200.0 116.0,190.0 124.0,190.0\" fill=\"#059669\"/><text x=\"160.0\" y=\"50.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">kmv²</text><text x=\"145.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"45.0\" y1=\"80.0\" x2=\"45.0\" y2=\"142.8\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"45.0,150.0 41.4,141.0 48.6,141.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">motion</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Separate the variables.",
+                  "work": "\\(dx=\\dfrac{v\\,dv}{g-kv^2}\\)"
+                },
+                {
+                  "explain": "Integrate from rest.",
+                  "work": "\\(x=-\\dfrac{1}{2k}\\ln\\dfrac{g-kv^2}{g}\\)"
+                },
+                {
+                  "explain": "Change to exponential form.",
+                  "work": "\\(1-\\dfrac{kv^2}{g}=e^{-2kx}\\)"
+                },
+                {
+                  "explain": "Make the subject.",
+                  "work": "\\(v^2=\\left(1-e^{-2kx}\\right)\\dfrac gk\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "v dv/dx."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "15ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(v\\dfrac{dv}{dx}=g-kv^2\\); integrate from \\(v=0\\) at \\(x=0\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q15cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence determine the terminal velocity, \\(V_T\\), of the particle.",
+              "hint": "See what happens after a very long fall.",
+              "steps": [
+                {
+                  "explain": "For a very long fall the exponential dies away.",
+                  "work": "\\(x\\to\\infty\\Rightarrow e^{-2kx}\\to0\\)"
+                },
+                {
+                  "explain": "So the square of the speed approaches",
+                  "work": "\\(v^2\\to\\dfrac gk\\)"
+                },
+                {
+                  "explain": "Take the positive root.",
+                  "work": "\\(V_T=\\sqrt{\\dfrac gk}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others invert the ratio or omit the root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "terminal velocity",
+                  "note": "Let x grow."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "15cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(V_T=\\sqrt{\\dfrac gk}\\)",
+                "\\(V_T=\\dfrac gk\\)",
+                "\\(V_T=\\sqrt{\\dfrac kg}\\)",
+                "\\(V_T=\\sqrt{gk}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "smithshill2022-ext2-q15ciii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the particle attains a speed of \\(\\dfrac12V_T\\) after it has fallen a distance of \\(\\dfrac{1}{2k}\\ln\\left(\\dfrac43\\right)\\) metres.",
+              "hint": "Put half the terminal velocity into the first result.",
+              "steps": [
+                {
+                  "explain": "Square half of the terminal velocity.",
+                  "work": "\\(v^2=\\dfrac{g}{4k}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{g}{4k}=\\left(1-e^{-2kx}\\right)\\dfrac gk\\)"
+                },
+                {
+                  "explain": "Cancel.",
+                  "work": "\\(1-e^{-2kx}=\\dfrac14\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(e^{-2kx}=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(x=\\dfrac{1}{2k}\\ln\\dfrac43\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "distance",
+                  "note": "v² = g/(4k)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "15ciii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{g}{4k}=(1-e^{-2kx})\\dfrac gk\\Rightarrow e^{-2kx}=\\dfrac34\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "15c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -26814,6 +27384,67 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2022-ext2-q16b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Sarah, a ski jumper comes off the end of the jump horizontally and falls \\(90\\) m vertically before contacting the slope a record \\(180\\) m horizontally from the end of the jump. What was the initial speed of this jumper as Sarah left the jump? Answer in exact form. Assume there is no resistance and gravity is \\(10\\ \\mathrm{m\\,s^{-2}}\\).",
+          "hint": "The take-off is horizontal, so the starting vertical velocity is zero.",
+          "steps": [
+            {
+              "explain": "Take the start as the point where the jumper leaves. Horizontally there is no force.",
+              "work": "\\(x=Vt\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"40.0\" x2=\"60.0\" y2=\"202.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"202.0\" x2=\"384.0\" y2=\"202.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"60.0,40.0 70.8,40.2 81.6,40.7 92.4,41.6 103.2,42.9 114.0,44.5 124.8,46.5 135.6,48.8 146.4,51.5 157.2,54.6 168.0,58.0 178.8,61.8 189.6,65.9 200.4,70.4 211.2,75.3 222.0,80.5 232.8,86.1 243.6,92.0 254.4,98.3 265.2,105.0 276.0,112.0 286.8,119.4 297.6,127.1 308.4,135.2 319.2,143.7 330.0,152.5 340.8,161.7 351.6,171.2 362.4,181.1 373.2,191.4 384.0,202.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"133.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"141.0,40.0 131.0,44.0 131.0,36.0\" fill=\"#dc2626\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"384.0\" cy=\"202.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"99.6\" y=\"30.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"32.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><text x=\"222.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Vertically, with no starting velocity, the distance fallen is",
+              "work": "\\(d=\\dfrac12(10)t^2=5t^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"40.0\" x2=\"60.0\" y2=\"202.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"202.0\" x2=\"384.0\" y2=\"202.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"60.0,40.0 70.8,40.2 81.6,40.7 92.4,41.6 103.2,42.9 114.0,44.5 124.8,46.5 135.6,48.8 146.4,51.5 157.2,54.6 168.0,58.0 178.8,61.8 189.6,65.9 200.4,70.4 211.2,75.3 222.0,80.5 232.8,86.1 243.6,92.0 254.4,98.3 265.2,105.0 276.0,112.0 286.8,119.4 297.6,127.1 308.4,135.2 319.2,143.7 330.0,152.5 340.8,161.7 351.6,171.2 362.4,181.1 373.2,191.4 384.0,202.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"133.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"141.0,40.0 131.0,44.0 131.0,36.0\" fill=\"#dc2626\"/><circle cx=\"60.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"384.0\" cy=\"202.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"99.6\" y=\"30.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"32.0\" y=\"121.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><text x=\"222.0\" y=\"221.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180 m</text></svg>"
+              }
+            },
+            {
+              "explain": "The fall is ninety metres.",
+              "work": "\\(5t^2=90\\)\n\\(t=\\sqrt{18}=3\\sqrt2\\)"
+            },
+            {
+              "explain": "Use the horizontal distance.",
+              "work": "\\(180=V\\times3\\sqrt2\\)"
+            },
+            {
+              "explain": "Solve and rationalise.",
+              "work": "\\(V=\\dfrac{60}{\\sqrt2}=30\\sqrt2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong time of flight."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "horizontally",
+              "note": "Find the time from the fall."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(30\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(30\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(60\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(15\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

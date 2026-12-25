@@ -12718,6 +12718,323 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "smithshill2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which Argand diagram shows the solutions to \\((z^3-i)(z^6-1)=0\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 430\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"110.0\" x2=\"179.4\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"185.0,110.0 178.0,112.8 178.0,107.2\" fill=\"#94a3b8\"/><line x1=\"100.0\" y1=\"195.0\" x2=\"100.0\" y2=\"30.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,25.0 102.8,32.0 97.2,32.0\" fill=\"#94a3b8\"/><circle cx=\"100.0\" cy=\"110.0\" r=\"65\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"165.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"156.3\" y2=\"77.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"156.3\" cy=\"77.5\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"132.5\" y2=\"53.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"132.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"67.5\" y2=\"53.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"43.7\" y2=\"77.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"43.7\" cy=\"77.5\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"35.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"35.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"67.5\" y2=\"166.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"100.0\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"100.0\" cy=\"175.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"132.5\" y2=\"166.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"132.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A.</text><text x=\"128.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"188.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><line x1=\"225.0\" y1=\"110.0\" x2=\"389.4\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"395.0,110.0 388.0,112.8 388.0,107.2\" fill=\"#94a3b8\"/><line x1=\"310.0\" y1=\"195.0\" x2=\"310.0\" y2=\"30.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"310.0,25.0 312.8,32.0 307.2,32.0\" fill=\"#94a3b8\"/><circle cx=\"310.0\" cy=\"110.0\" r=\"65\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"375.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"375.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"342.5\" y2=\"53.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"342.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"310.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"310.0\" cy=\"45.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"277.5\" y2=\"53.7\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"277.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"245.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"245.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"253.7\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"253.7\" cy=\"142.5\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"277.5\" y2=\"166.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"277.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"342.5\" y2=\"166.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"342.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"110.0\" x2=\"366.3\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"366.3\" cy=\"142.5\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"222.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B.</text><text x=\"338.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"398.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><line x1=\"15.0\" y1=\"325.0\" x2=\"179.4\" y2=\"325.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"185.0,325.0 178.0,327.8 178.0,322.2\" fill=\"#94a3b8\"/><line x1=\"100.0\" y1=\"410.0\" x2=\"100.0\" y2=\"245.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,240.0 102.8,247.0 97.2,247.0\" fill=\"#94a3b8\"/><circle cx=\"100.0\" cy=\"325.0\" r=\"65\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"165.0\" y2=\"325.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"325.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"162.8\" y2=\"308.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"162.8\" cy=\"308.2\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"116.8\" y2=\"262.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"116.8\" cy=\"262.2\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"67.5\" y2=\"268.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"268.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"54.0\" y2=\"279.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"54.0\" cy=\"279.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"37.2\" y2=\"341.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"37.2\" cy=\"341.8\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"67.5\" y2=\"381.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"381.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"83.2\" y2=\"387.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"83.2\" cy=\"387.8\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"325.0\" x2=\"146.0\" y2=\"371.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"146.0\" cy=\"371.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C.</text><text x=\"128.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"188.0\" y=\"342.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><line x1=\"225.0\" y1=\"325.0\" x2=\"389.4\" y2=\"325.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"395.0,325.0 388.0,327.8 388.0,322.2\" fill=\"#94a3b8\"/><line x1=\"310.0\" y1=\"410.0\" x2=\"310.0\" y2=\"245.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"310.0,240.0 312.8,247.0 307.2,247.0\" fill=\"#94a3b8\"/><circle cx=\"310.0\" cy=\"325.0\" r=\"65\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"372.8\" y2=\"308.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"372.8\" cy=\"308.2\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"342.5\" y2=\"268.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"342.5\" cy=\"268.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"326.8\" y2=\"262.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"326.8\" cy=\"262.2\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"264.0\" y2=\"279.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"264.0\" cy=\"279.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"245.0\" y2=\"325.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"245.0\" cy=\"325.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"247.2\" y2=\"341.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"247.2\" cy=\"341.8\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"293.2\" y2=\"387.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"293.2\" cy=\"387.8\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"342.5\" y2=\"381.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"342.5\" cy=\"381.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"325.0\" x2=\"356.0\" y2=\"371.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"356.0\" cy=\"371.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"222.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D.</text><text x=\"338.0\" y=\"241.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"398.0\" y=\"342.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text></svg>"
+          },
+          "hint": "Solve each bracket separately and list the arguments.",
+          "steps": [
+            {
+              "explain": "A product is zero when either bracket is zero, so solve the two equations separately.",
+              "work": "\\(z^6=1\\quad\\text{or}\\quad z^3=i\\)"
+            },
+            {
+              "explain": "The sixth roots of one are equally spaced, sixty degrees apart, starting on the positive real axis.",
+              "work": "\\(\\arg z=0^\\circ,60^\\circ,120^\\circ,180^\\circ,240^\\circ,300^\\circ\\)"
+            },
+            {
+              "explain": "For the cube roots write the right side in polar form.",
+              "work": "\\(i=\\cos90^\\circ+i\\sin90^\\circ\\)"
+            },
+            {
+              "explain": "Divide the argument by three, then add one hundred and twenty degrees each time.",
+              "work": "\\(\\arg z=30^\\circ,\\ 150^\\circ,\\ 270^\\circ\\)"
+            },
+            {
+              "explain": "Put all nine points on the unit circle. In the diagram the sixth roots are red and the cube roots are blue.",
+              "work": "\\(9\\ \\text{distinct solutions}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 430\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"110.0\" x2=\"179.4\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"185.0,110.0 178.0,112.8 178.0,107.2\" fill=\"#94a3b8\"/><line x1=\"100.0\" y1=\"195.0\" x2=\"100.0\" y2=\"30.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"100.0,25.0 102.8,32.0 97.2,32.0\" fill=\"#94a3b8\"/><circle cx=\"100.0\" cy=\"110.0\" r=\"65\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"165.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"156.3\" y2=\"77.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"156.3\" cy=\"77.5\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"132.5\" y2=\"53.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"132.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"67.5\" y2=\"53.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"53.7\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"43.7\" y2=\"77.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"43.7\" cy=\"77.5\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"35.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"35.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"67.5\" y2=\"166.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"100.0\" y2=\"175.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"100.0\" cy=\"175.0\" r=\"3.6\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"110.0\" x2=\"132.5\" y2=\"166.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"132.5\" cy=\"166.3\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"12.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A.</text><text x=\"128.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"188.0\" y=\"127.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has a point at the top of the circle, and C and D are rotated."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solutions",
+              "note": "Roots are equally spaced."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "smithshill2022-ext2-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider \\(\\tan5\\theta\\).",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q13ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Using de Moivre's theorem, show that \\(\\tan5\\theta=\\dfrac{5\\tan\\theta-10\\tan^3\\theta+\\tan^5\\theta}{1-10\\tan^2\\theta+5\\tan^4\\theta}\\).",
+              "hint": "Expand the fifth power with the binomial theorem.",
+              "steps": [
+                {
+                  "explain": "By de Moivre's theorem,",
+                  "work": "\\(\\cos5\\theta+i\\sin5\\theta=(c+is)^5,\\quad c=\\cos\\theta,\\ s=\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Expand with the binomial theorem.",
+                  "work": "\\(c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
+                },
+                {
+                  "explain": "Take the real part.",
+                  "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
+                },
+                {
+                  "explain": "Take the imaginary part.",
+                  "work": "\\(\\sin5\\theta=5c^4s-10c^2s^3+s^5\\)"
+                },
+                {
+                  "explain": "Divide sine by cosine, then divide top and bottom by the fifth power of c.",
+                  "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4},\\quad t=\\tan\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "de Moivre",
+                  "note": "Imaginary over real."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\((\\cos\\theta+i\\sin\\theta)^5\\), take imaginary over real, divide by \\(\\cos^5\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q13cii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Hence show that \\(\\tan^2\\left(\\dfrac{\\pi}{5}\\right)\\) and \\(\\tan^2\\left(\\dfrac{2\\pi}{5}\\right)\\) are the roots of the equation \\(x^2-10x+5=0\\).",
+              "hint": "Find the angles where tan 5θ is zero.",
+              "steps": [
+                {
+                  "explain": "At both angles five theta is a multiple of pi.",
+                  "work": "\\(\\tan5\\theta=0\\)"
+                },
+                {
+                  "explain": "So the numerator is zero.",
+                  "work": "\\(t\\,(t^4-10t^2+5)=0\\)"
+                },
+                {
+                  "explain": "The tangent is not zero at these angles.",
+                  "work": "\\(t^4-10t^2+5=0\\)"
+                },
+                {
+                  "explain": "Let x be the square of the tangent.",
+                  "work": "\\(x^2-10x+5=0\\)"
+                },
+                {
+                  "explain": "The two squares are different, so they are the two roots.",
+                  "work": "\\(\\tan^2\\dfrac{\\pi}{5}\\ne\\tan^2\\dfrac{2\\pi}{5}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "tan 5θ = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\tan5\\theta=0\\) at these angles and \\(t\\ne0\\), so \\(t^4-10t^2+5=0\\); put \\(x=t^2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "smithshill2022-ext2-q14d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(\\omega=e^{i\\left(\\frac{\\pi}{n}\\right)}\\).",
+          "parts": [
+            {
+              "id": "smithshill2022-ext2-q14di",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\omega\\) is a solution of \\(z^{2n}=1\\).",
+              "hint": "Raise ω to the power 2n.",
+              "steps": [
+                {
+                  "explain": "Raise it to the power and multiply the indices.",
+                  "work": "\\(\\omega^{2n}=e^{i\\frac{\\pi}{n}\\times2n}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\omega^{2n}=e^{2\\pi i}\\)"
+                },
+                {
+                  "explain": "A full turn gives one.",
+                  "work": "\\(\\omega^{2n}=1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solution",
+                  "note": "Full turn."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "14di",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\omega^{2n}=e^{2\\pi i}=1\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q14dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Deduce that \\(1+\\omega+\\cdots+\\omega^{2n-1}=0\\).",
+              "hint": "Factorise ω^{2n} − 1.",
+              "steps": [
+                {
+                  "explain": "From the previous part,",
+                  "work": "\\(\\omega^{2n}-1=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((\\omega-1)(1+\\omega+\\cdots+\\omega^{2n-1})=0\\)"
+                },
+                {
+                  "explain": "The first factor is not zero because the argument of omega is not zero.",
+                  "work": "\\(\\omega\\ne1\\)"
+                },
+                {
+                  "explain": "So the second factor is zero.",
+                  "work": "\\(1+\\omega+\\cdots+\\omega^{2n-1}=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Geometric factorisation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "14dii",
+                "origin": "teacher"
+              },
+              "answer": "\\((\\omega-1)(1+\\omega+\\cdots+\\omega^{2n-1})=\\omega^{2n}-1=0\\) and \\(\\omega\\ne1\\).",
+              "manual": true
+            },
+            {
+              "id": "smithshill2022-ext2-q14diii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(1+\\omega+\\cdots+\\omega^{n-1}=1+i\\cot\\left(\\dfrac{\\pi}{2n}\\right)\\).",
+              "hint": "Use the sum of a geometric series.",
+              "steps": [
+                {
+                  "explain": "This is a geometric series with ratio omega.",
+                  "work": "\\(S=\\dfrac{1-\\omega^n}{1-\\omega}\\)"
+                },
+                {
+                  "explain": "Evaluate the power.",
+                  "work": "\\(\\omega^n=e^{i\\pi}=-1\\)\n\\(S=\\dfrac{2}{1-\\omega}\\)"
+                },
+                {
+                  "explain": "Write the denominator with half angles.",
+                  "work": "\\(1-\\cos\\dfrac{\\pi}{n}=2\\sin^2\\dfrac{\\pi}{2n}\\)\n\\(\\sin\\dfrac{\\pi}{n}=2\\sin\\dfrac{\\pi}{2n}\\cos\\dfrac{\\pi}{2n}\\)"
+                },
+                {
+                  "explain": "Factorise the denominator.",
+                  "work": "\\(1-\\omega=2\\sin\\dfrac{\\pi}{2n}\\left(\\sin\\dfrac{\\pi}{2n}-i\\cos\\dfrac{\\pi}{2n}\\right)\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by the conjugate of the bracket, whose modulus is one.",
+                  "work": "\\(S=\\dfrac{\\sin\\frac{\\pi}{2n}+i\\cos\\frac{\\pi}{2n}}{\\sin\\frac{\\pi}{2n}}\\)"
+                },
+                {
+                  "explain": "Split the fraction.",
+                  "work": "\\(S=1+i\\cot\\dfrac{\\pi}{2n}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+                "school": "Smiths Hill High School",
+                "grade": "12",
+                "number": "14diii",
+                "origin": "teacher"
+              },
+              "answer": "Sum \\(=\\dfrac{1-\\omega^n}{1-\\omega}=\\dfrac{2}{1-\\omega}=1+i\\cot\\dfrac{\\pi}{2n}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Smiths Hill 2022 Trial Examination Mathematics Extension 2",
+            "school": "Smiths Hill High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          }
         }
       ]
     },
