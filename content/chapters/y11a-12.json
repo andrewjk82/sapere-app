@@ -15303,19 +15303,19 @@
               "hint": "Each class is chosen with probability one half.",
               "steps": [
                 {
-                  "explain": "Each class is equally likely.",
+                  "explain": "Each box is equally likely to be chosen.",
                   "work": "\\(P(7C)=P(7K)=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Chance of a girl in each class.",
+                  "explain": "Find the chance of the flavour within each box.",
                   "work": "\\(\\dfrac{12}{30}=\\dfrac25,\\quad\\dfrac{16}{28}=\\dfrac47\\)"
                 },
                 {
-                  "explain": "Multiply along each path.",
+                  "explain": "Multiply along each branch.",
                   "work": "\\(\\dfrac12\\times\\dfrac25=\\dfrac15,\\quad\\dfrac12\\times\\dfrac47=\\dfrac27\\)"
                 },
                 {
-                  "explain": "Add the paths.",
+                  "explain": "Add the two branches.",
                   "work": "\\(\\dfrac15+\\dfrac27=\\dfrac{17}{35}\\)"
                 },
                 {
@@ -15354,19 +15354,19 @@
               "hint": "Divide the 7C girl path by all girl paths.",
               "steps": [
                 {
-                  "explain": "Use conditional probability.",
+                  "explain": "Use the conditional probability formula.",
                   "work": "\\(P(7C|G)=\\dfrac{P(7C\\cap G)}{P(G)}\\)"
                 },
                 {
-                  "explain": "The 7C and girl path.",
+                  "explain": "Take the branch that satisfies both conditions.",
                   "work": "\\(\\dfrac15\\)"
                 },
                 {
-                  "explain": "All girl paths, from part (a).",
+                  "explain": "Use the total from part (a).",
                   "work": "\\(\\dfrac{17}{35}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide, which means multiply by the reciprocal.",
                   "work": "\\(\\dfrac15\\div\\dfrac{17}{35}=\\dfrac{7}{17}\\)"
                 },
                 {

@@ -6279,15 +6279,15 @@
           "hint": "Use the power law of logarithms.",
           "steps": [
             {
-              "explain": "Substitute a.",
+              "explain": "Put the inner function into the outer one.",
               "work": "\\(\\log_e\\left((e^x)^2\\right)\\)"
             },
             {
-              "explain": "Simplify the power.",
+              "explain": "Use the index law to write the square as one power.",
               "work": "\\(\\log_e e^{2x}\\)"
             },
             {
-              "explain": "A log and an exponential with the same base undo each other.",
+              "explain": "A logarithm undoes the exponential.",
               "work": "\\(2x\\)"
             },
             {

@@ -1896,19 +1896,19 @@
           "hint": "Average the \\(x\\) values, and separately the \\(y\\) values.",
           "steps": [
             {
-              "explain": "The midpoint formula averages each coordinate on its own.",
+              "explain": "The midpoint is the average of the two end points, coordinate by coordinate.",
               "work": "\\(M=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)\\)"
             },
             {
-              "explain": "Average the x values.",
+              "explain": "Average the \\(x\\) coordinates.",
               "work": "\\(\\dfrac{0+d}{2}=\\dfrac d2\\)"
             },
             {
-              "explain": "Average the y values.",
+              "explain": "Average the \\(y\\) coordinates.",
               "work": "\\(\\dfrac{-5+0}{2}=\\dfrac{-5}{2}\\)"
             },
             {
-              "explain": "Write the point.",
+              "explain": "Write the two results as a point.",
               "work": "\\(\\left(\\dfrac d2,\\dfrac{-5}{2}\\right)\\)"
             },
             {

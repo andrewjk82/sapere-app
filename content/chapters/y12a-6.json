@@ -37070,11 +37070,11 @@
               "hint": "Use the chain rule.",
               "steps": [
                 {
-                  "explain": "The constant 3 differentiates to zero.",
+                  "explain": "The derivative of a constant is zero.",
                   "work": "\\(\\dfrac{d}{dx}3=0\\)"
                 },
                 {
-                  "explain": "The derivative of \\(\\sin 2x\\) is \\(\\cos 2x\\) times 2.",
+                  "explain": "Differentiate \\(\\sin2x\\) with the chain rule; the 2 comes out.",
                   "work": "\\(\\dfrac{d}{dx}\\sin2x=2\\cos2x\\)"
                 },
                 {
@@ -37113,15 +37113,15 @@
               "hint": "Make the top the derivative of the bottom.",
               "steps": [
                 {
-                  "explain": "From part (a) the derivative of the denominator is \\(2 \\cos 2x\\).",
+                  "explain": "Name the denominator and differentiate it.",
                   "work": "\\(u=3+\\sin2x,\\quad u'=2\\cos2x\\)"
                 },
                 {
-                  "explain": "Put in the factor 2 and balance with one half.",
+                  "explain": "Multiply and divide by 2 so the numerator is that derivative.",
                   "work": "\\(\\dfrac12\\int\\dfrac{2\\cos2x}{3+\\sin2x}\\,dx\\)"
                 },
                 {
-                  "explain": "This is a logarithm.",
+                  "explain": "Use the logarithm rule and add the constant.",
                   "work": "\\(\\dfrac12\\ln|3+\\sin2x|+C\\)"
                 },
                 {
@@ -37177,15 +37177,15 @@
               "hint": "The derivative of \\(\\ln u\\) is \\(u'\\div u\\).",
               "steps": [
                 {
-                  "explain": "Name the inside.",
+                  "explain": "Name the inside of the logarithm and differentiate it.",
                   "work": "\\(u=\\cos x,\\quad u'=-\\sin x\\)"
                 },
                 {
-                  "explain": "Divide the derivative by the function.",
+                  "explain": "The derivative of \\(\\ln u\\) is \\(\\dfrac{u'}{u}\\).",
                   "work": "\\(\\dfrac{-\\sin x}{\\cos x}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Sine over cosine is tangent.",
                   "work": "\\(-\\tan x\\)"
                 },
                 {
@@ -37224,19 +37224,19 @@
               "hint": "Reverse part (a).",
               "steps": [
                 {
-                  "explain": "From part (a) the integral of \\(\\tan x\\) is \\(-\\ln (\\cos x)\\).",
+                  "explain": "By part (a), the integral of tangent is \\(-\\ln\\cos x\\).",
                   "work": "\\(\\Big[-\\ln\\cos x\\Big]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the limits.",
                   "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
                 },
                 {
-                  "explain": "\\(\\ln 1\\) is zero.",
+                  "explain": "\\(\\ln1=0\\), so only one term remains.",
                   "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "Use the power law.",
+                  "explain": "Use log laws to simplify.",
                   "work": "\\(\\dfrac12\\ln2\\approx0.35\\)"
                 },
                 {
