@@ -19006,7 +19006,7 @@
             },
             {
               "explain": "Rewrite the integral.",
-              "work": "\\(\\dfrac12\\displaystyle\\int_0^{\\frac{\\pi}{2}}(1+\\cos4\\theta)\\,d\\theta\\)"
+              "work": "\\(\\dfrac12\\displaystyle\\int_0^{\\dfrac{\\pi}{2}}(1+\\cos4\\theta)\\,d\\theta\\)"
             },
             {
               "explain": "The integral of \\(\\cos4\\theta\\) is \\(\\dfrac14\\sin4\\theta\\).",
@@ -19014,7 +19014,7 @@
             },
             {
               "explain": "Integrate each term.",
-              "work": "\\(\\dfrac12\\left[\\theta+\\dfrac14\\sin4\\theta\\right]_0^{\\frac{\\pi}{2}}\\)"
+              "work": "\\(\\dfrac12\\left[\\theta+\\dfrac14\\sin4\\theta\\right]_0^{\\dfrac{\\pi}{2}}\\)"
             },
             {
               "explain": "Substitute the limits. Both sine values are zero.",
