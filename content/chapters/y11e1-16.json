@@ -2236,12 +2236,16 @@
               "hint": "Use the angle sum.",
               "steps": [
                 {
-                  "explain": "The angles of a triangle add to π.",
+                  "explain": "The three interior angles of any triangle add to 180°, which is \\(\\pi\\) radians.",
                   "work": "\\(A+B+C=\\pi\\)"
                 },
                 {
-                  "explain": "Rearrange and take the tangent.",
-                  "work": "\\(A+B=\\pi-C\\Rightarrow\\tan(A+B)=\\tan(\\pi-C)\\)"
+                  "explain": "Make \\(A + B\\) the subject.",
+                  "work": "\\(A+B=\\pi-C\\)"
+                },
+                {
+                  "explain": "Equal angles have equal tangents, so take the tangent of both sides.",
+                  "work": "\\(\\tan(A+B)=\\tan(\\pi-C)\\)"
                 }
               ],
               "keyPoints": [
@@ -2267,18 +2271,30 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Hence, or otherwise, show that \\(\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C\\).",
-              "hint": "Expand tan(A + B).",
+              "hint": "Expand \\(\\tan (A + B)\\).",
               "steps": [
                 {
-                  "explain": "Expand the left side and simplify the right.",
-                  "work": "\\(\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}=-\\tan C\\)"
+                  "explain": "Start from part (i).",
+                  "work": "\\(\\tan(A+B)=\\tan(\\pi-C)\\)"
                 },
                 {
-                  "explain": "Multiply by the denominator.",
+                  "explain": "Expand the left side with the compound angle formula.",
+                  "work": "\\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\)"
+                },
+                {
+                  "explain": "Tangent of \\(\\pi - C\\) is the negative of tan C.",
+                  "work": "\\(\\tan(\\pi-C)=-\\tan C\\)"
+                },
+                {
+                  "explain": "Set them equal and multiply by the denominator.",
+                  "work": "\\(\\tan A+\\tan B=-\\tan C(1-\\tan A\\tan B)\\)"
+                },
+                {
+                  "explain": "Expand the right side.",
                   "work": "\\(\\tan A+\\tan B=-\\tan C+\\tan A\\tan B\\tan C\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Move tan C across.",
                   "work": "\\(\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C\\)"
                 }
               ],
@@ -7456,23 +7472,27 @@
           "type": "mc",
           "difficulty": "hard",
           "stem": "Given that \\(\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1\\). Find all solutions to the equation \\(8x^4-8x^2+1=0\\).",
-          "hint": "Let x = cos θ.",
+          "hint": "Let \\(x = \\cos \\theta\\).",
           "steps": [
             {
-              "explain": "Substitute x = cos θ.",
+              "explain": "The equation has the same form as the given identity with \\(x = \\cos \\theta\\).",
+              "work": "\\(x=\\cos\\theta\\)"
+            },
+            {
+              "explain": "So the equation becomes a simple trigonometric one.",
               "work": "\\(\\cos4\\theta=0\\)"
             },
             {
-              "explain": "Solve with θ from 0 to π.",
-              "work": "\\(4\\theta=\\dfrac\\pi2,\\ \\dfrac{3\\pi}2,\\ \\dfrac{5\\pi}2,\\ \\dfrac{7\\pi}2\\)"
+              "explain": "A quartic has four roots, so list four values of \\(\\theta\\) between 0 and \\(\\pi\\).",
+              "work": "\\(4\\theta=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2},\\ \\dfrac{5\\pi}{2},\\ \\dfrac{7\\pi}{2}\\)"
             },
             {
               "explain": "Divide by 4.",
-              "work": "\\(\\theta=\\dfrac\\pi8,\\ \\dfrac{3\\pi}8,\\ \\dfrac{5\\pi}8,\\ \\dfrac{7\\pi}8\\)"
+              "work": "\\(\\theta=\\dfrac{\\pi}{8},\\ \\dfrac{3\\pi}{8},\\ \\dfrac{5\\pi}{8},\\ \\dfrac{7\\pi}{8}\\)"
             },
             {
-              "explain": "A quartic has four roots.",
-              "work": "\\(x=\\cos\\theta\\)"
+              "explain": "Return to x. These four cosines are all different.",
+              "work": "\\(x=\\cos\\dfrac{\\pi}{8},\\ \\cos\\dfrac{3\\pi}{8},\\ \\cos\\dfrac{5\\pi}{8},\\ \\cos\\dfrac{7\\pi}{8}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

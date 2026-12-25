@@ -6980,12 +6980,20 @@
           "hint": "Split into two inequalities.",
           "steps": [
             {
-              "explain": "The distance from zero is at least 2.",
+              "explain": "An absolute value of at least 2 means the inside is at least 2 or at most \\(-2\\).",
               "work": "\\(4x-5\\ge2\\ \\text{or}\\ 4x-5\\le-2\\)"
             },
             {
-              "explain": "Solve each.",
-              "work": "\\(x\\ge\\dfrac74\\ \\text{or}\\ x\\le\\dfrac34\\)"
+              "explain": "Solve the first inequality.",
+              "work": "\\(4x\\ge7\\Rightarrow x\\ge\\dfrac74\\)"
+            },
+            {
+              "explain": "Solve the second.",
+              "work": "\\(4x\\le3\\Rightarrow x\\le\\dfrac34\\)"
+            },
+            {
+              "explain": "Combine with or.",
+              "work": "\\(x\\le\\dfrac34\\ \\text{or}\\ x\\ge\\dfrac74\\)"
             },
             {
               "explain": "Why are the other options wrong?",

@@ -1564,19 +1564,27 @@
           "hint": "Three terms can make x⁴.",
           "steps": [
             {
-              "explain": "1 times the x⁴ term.",
+              "explain": "Terms in x⁴ come from three pairs: a term of the first bracket times a term of the expansion.",
+              "work": "\\((1+x+x^2)(1-x)^9\\)"
+            },
+            {
+              "explain": "The general term of the second bracket is as follows.",
+              "work": "\\(\\binom9k(-x)^k\\)"
+            },
+            {
+              "explain": "1 multiplies the x⁴ term.",
               "work": "\\(\\binom94=126\\)"
             },
             {
-              "explain": "x times the x³ term.",
+              "explain": "x multiplies the \\(x^3\\) term, which is negative.",
               "work": "\\(-\\binom93=-84\\)"
             },
             {
-              "explain": "x² times the x² term.",
+              "explain": "\\(x^2\\) multiplies the \\(x^2\\) term.",
               "work": "\\(\\binom92=36\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the three.",
               "work": "\\(126-84+36=78\\)"
             },
             {
@@ -4972,16 +4980,24 @@
           "hint": "Use the pigeonhole principle.",
           "steps": [
             {
-              "explain": "Share 75 students as evenly as possible.",
+              "explain": "Use the pigeonhole principle. Share the students as evenly as possible among the 8 venues.",
               "work": "\\(75=8\\times9+3\\)"
             },
             {
-              "explain": "If every venue had at most 9 students the total would be at most 72.",
+              "explain": "If every venue held at most 9, the total would be at most 72.",
               "work": "\\(8\\times9=72<75\\)"
             },
             {
-              "explain": "So some venue has at least 10.",
-              "work": "\\(\\lceil 75\\div8\\rceil=10\\)"
+              "explain": "So at least one venue has 10 or more.",
+              "work": "\\(\\left\\lceil\\dfrac{75}{8}\\right\\rceil=10\\)"
+            },
+            {
+              "explain": "Check A: venues of 9, 9, 9, 9, 9, 10, 10, 10 have no venue with at most 8.",
+              "work": "\\(5\\times9+3\\times10=75\\)"
+            },
+            {
+              "explain": "So only the statement about at least 10 must be true.",
+              "work": "\\(\\text{B}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8709,16 +8725,24 @@
           "hint": "At most one means zero or one.",
           "steps": [
             {
-              "explain": "No green cards.",
+              "explain": "At most one green card means zero green cards or one green card.",
+              "work": "\\(\\text{0 green or 1 green}\\)"
+            },
+            {
+              "explain": "With no green, all four are white.",
               "work": "\\(\\binom80\\binom84=70\\)"
             },
             {
-              "explain": "Exactly one green card.",
-              "work": "\\(\\binom81\\binom83=448\\)"
+              "explain": "With one green, three are white.",
+              "work": "\\(\\binom81\\binom83\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(518\\)"
+              "explain": "Evaluate.",
+              "work": "\\(8\\times56=448\\)"
+            },
+            {
+              "explain": "The cases cannot happen together, so add.",
+              "work": "\\(70+448=518\\)"
             },
             {
               "explain": "Why are the other options wrong?",

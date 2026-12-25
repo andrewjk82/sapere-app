@@ -2739,16 +2739,24 @@
           "hint": "Compare p with one half.",
           "steps": [
             {
-              "explain": "Here p is larger than one half.",
+              "explain": "The chance of success is larger than one half.",
               "work": "\\(p=0.9>0.5\\)"
             },
             {
-              "explain": "Most outcomes are near the top value, so the tail stretches to the left.",
-              "work": "\\(\\text{negative skew}\\)"
+              "explain": "The mean is close to the largest possible value.",
+              "work": "\\(\\mu=np=0.9n\\)"
+            },
+            {
+              "explain": "Most outcomes pile up at the high end and the tail stretches towards zero.",
+              "work": "\\(\\text{long left tail}\\)"
+            },
+            {
+              "explain": "A tail to the left is called negative skew.",
+              "work": "\\(\\text{negatively skewed}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "Symmetry needs p = 0.5 and positive skew needs p < 0.5."
+              "work": "Symmetry needs \\(p = 0.5\\) and positive skew needs \\(p < 0.5\\)."
             }
           ],
           "keyPoints": [
@@ -4062,12 +4070,20 @@
               "hint": "Use the sample proportion formulas.",
               "steps": [
                 {
-                  "explain": "The mean is the population proportion.",
-                  "work": "\\(\\mu=0.2\\)"
+                  "explain": "The mean of a sample proportion equals the population proportion.",
+                  "work": "\\(\\mu=p=0.2\\)"
                 },
                 {
-                  "explain": "Find the standard deviation.",
-                  "work": "\\(\\sigma=\\sqrt{\\dfrac{0.2\\times0.8}{40}}\\approx0.06\\)"
+                  "explain": "The standard deviation formula is as follows.",
+                  "work": "\\(\\sigma=\\sqrt{\\dfrac{p(1-p)}{n}}\\)"
+                },
+                {
+                  "explain": "Substitute \\(n = 40\\).",
+                  "work": "\\(\\sigma=\\sqrt{\\dfrac{0.2\\times0.8}{40}}\\)"
+                },
+                {
+                  "explain": "Evaluate and round to two decimals.",
+                  "work": "\\(\\sigma=\\sqrt{0.004}\\approx0.06\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4108,22 +4124,26 @@
               "hint": "Turn 4 voters into a proportion, then a z-score using your rounded σ.",
               "steps": [
                 {
-                  "explain": "Find the proportion.",
-                  "work": "\\(\\hat p=\\dfrac{4}{40}=0.1\\)"
+                  "explain": "Change 4 voters into a sample proportion.",
+                  "work": "\\(\\hat p=\\dfrac4{40}=0.1\\)"
                 },
                 {
-                  "explain": "Find the z-score with σ = 0.06 from part (i).",
-                  "work": "\\(z=\\dfrac{0.1-0.2}{0.06}\\approx-1.67\\)"
+                  "explain": "Find the z-score using σ \\(= 0.06\\) from part (i).",
+                  "work": "\\(z=\\dfrac{0.1-0.2}{0.06}\\)"
                 },
                 {
-                  "explain": "Read the table at −1.6, column 0.07.",
+                  "explain": "Evaluate.",
+                  "work": "\\(z\\approx-1.67\\)"
+                },
+                {
+                  "explain": "Read the table at row \\(-1.6\\) and column 0.07.",
                   "work": "\\(P(Z\\le-1.67)=0.0475\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 515 160\" width=\"100%\" height=\"auto\" style=\"max-width:520px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"1\" y=\"1\" width=\"512\" height=\"156\" fill=\"none\" stroke=\"#1e293b\"/><rect x=\"1\" y=\"1\" width=\"512\" height=\"26\" fill=\"#e2e8f0\"/><rect x=\"1\" y=\"1\" width=\"42\" height=\"156\" fill=\"#e2e8f0\"/><rect x=\"372\" y=\"131\" width=\"47\" height=\"26\" fill=\"#fecaca\"/><text x=\"22.0\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">z</text><text x=\"66.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.00</text><text x=\"113.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.01</text><text x=\"160.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.02</text><text x=\"207.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.03</text><text x=\"254.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.04</text><text x=\"301.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.05</text><text x=\"348.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.06</text><text x=\"395.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.07</text><text x=\"442.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.08</text><text x=\"489.5\" y=\"18.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.09</text><text x=\"22.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2.0</text><text x=\"66.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0228</text><text x=\"113.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0222</text><text x=\"160.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0217</text><text x=\"207.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0212</text><text x=\"254.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0207</text><text x=\"301.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0202</text><text x=\"348.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0197</text><text x=\"395.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0192</text><text x=\"442.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0188</text><text x=\"489.5\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0183</text><text x=\"22.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1.9</text><text x=\"66.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0287</text><text x=\"113.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0281</text><text x=\"160.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0274</text><text x=\"207.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0268</text><text x=\"254.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0262</text><text x=\"301.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0256</text><text x=\"348.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0250</text><text x=\"395.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0244</text><text x=\"442.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0239</text><text x=\"489.5\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0233</text><text x=\"22.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1.8</text><text x=\"66.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0359</text><text x=\"113.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0351</text><text x=\"160.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0344</text><text x=\"207.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0336</text><text x=\"254.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0329</text><text x=\"301.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0322</text><text x=\"348.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0314</text><text x=\"395.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0307</text><text x=\"442.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0301</text><text x=\"489.5\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0294</text><text x=\"22.0\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1.7</text><text x=\"66.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0446</text><text x=\"113.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0436</text><text x=\"160.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0427</text><text x=\"207.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0418</text><text x=\"254.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0409</text><text x=\"301.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0401</text><text x=\"348.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0392</text><text x=\"395.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0384</text><text x=\"442.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0375</text><text x=\"489.5\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0367</text><text x=\"22.0\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1.6</text><text x=\"66.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0548</text><text x=\"113.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0537</text><text x=\"160.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0526</text><text x=\"207.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0516</text><text x=\"254.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0505</text><text x=\"301.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0495</text><text x=\"348.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0485</text><text x=\"395.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0475</text><text x=\"442.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0465</text><text x=\"489.5\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.0455</text><line x1=\"1.0\" y1=\"27.0\" x2=\"513.0\" y2=\"27.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"1.0\" y1=\"53.0\" x2=\"513.0\" y2=\"53.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"1.0\" y1=\"79.0\" x2=\"513.0\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"1.0\" y1=\"105.0\" x2=\"513.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"1.0\" y1=\"131.0\" x2=\"513.0\" y2=\"131.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"43.0\" y1=\"1.0\" x2=\"43.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"1.0\" x2=\"90.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"137.0\" y1=\"1.0\" x2=\"137.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"1.0\" x2=\"184.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"231.0\" y1=\"1.0\" x2=\"231.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"1.0\" x2=\"278.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"1.0\" x2=\"325.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"372.0\" y1=\"1.0\" x2=\"372.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"419.0\" y1=\"1.0\" x2=\"419.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"466.0\" y1=\"1.0\" x2=\"466.0\" y2=\"157.0\" stroke=\"#1e293b\" stroke-width=\"0.8\" stroke-linecap=\"round\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Round to 2 significant figures.",
+                  "explain": "Round to two significant figures.",
                   "work": "\\(0.048\\)"
                 },
                 {
@@ -4162,15 +4182,19 @@
               "hint": "How many voters give a proportion of 0.2?",
               "steps": [
                 {
-                  "explain": "The proportion 0.2 means 8 voters.",
-                  "work": "\\(0.2\\times40=8\\)"
+                  "explain": "A sample proportion of 0.2 means this many voters.",
+                  "work": "\\(X=0.2\\times40=8\\)"
                 },
                 {
-                  "explain": "Use the binomial probability.",
-                  "work": "\\(\\binom{40}{8}(0.2)^8(0.8)^{32}\\)"
+                  "explain": "The number of Green voters is binomial.",
+                  "work": "\\(X\\sim\\mathrm{Bin}(40,0.2)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Write the probability of exactly 8.",
+                  "work": "\\(P(X=8)=\\binom{40}{8}(0.2)^8(0.8)^{32}\\)"
+                },
+                {
+                  "explain": "Evaluate to four decimal places.",
                   "work": "\\(0.1560\\)"
                 },
                 {

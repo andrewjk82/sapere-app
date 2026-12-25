@@ -3525,22 +3525,30 @@
           "hint": "Use the derivative of cos⁻¹(x/a).",
           "steps": [
             {
-              "explain": "Use the standard result with a = 9.",
+              "explain": "Recall the derivative of inverse cosine with x divided by a.",
               "work": "\\(\\dfrac{d}{dx}\\cos^{-1}\\dfrac xa=-\\dfrac{1}{\\sqrt{a^2-x^2}}\\)"
             },
             {
-              "explain": "Keep the constant 5.",
+              "explain": "Identify a.",
+              "work": "\\(a=9\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-\\dfrac{1}{\\sqrt{81-x^2}}\\)"
+            },
+            {
+              "explain": "Multiply by the constant 5.",
               "work": "\\(-\\dfrac{5}{\\sqrt{81-x^2}}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "The others drop the 5 or use a = 3."
+              "work": "The others drop the 5 or use \\(a = 3\\)."
             }
           ],
           "keyPoints": [
             {
               "text": "derivative",
-              "note": "a = 9."
+              "note": "\\(a = 9\\)."
             }
           ],
           "timeLimit": 60,
@@ -7147,23 +7155,35 @@
           "hint": "Change the limits too.",
           "steps": [
             {
-              "explain": "Change variable.",
+              "explain": "Rearrange the substitution and differentiate.",
               "work": "\\(x=2-u,\\quad dx=-du\\)"
             },
             {
-              "explain": "Change the limits.",
-              "work": "\\(x=-4\\to u=6,\\quad x=0\\to u=2\\)"
+              "explain": "Change the lower limit.",
+              "work": "\\(x=-4\\Rightarrow u=6\\)"
             },
             {
-              "explain": "Swap the limits to absorb the minus sign.",
+              "explain": "Change the upper limit.",
+              "work": "\\(x=0\\Rightarrow u=2\\)"
+            },
+            {
+              "explain": "Substitute everything.",
+              "work": "\\(\\int_6^2\\dfrac{2-u}{\\sqrt u}(-du)\\)"
+            },
+            {
+              "explain": "Use the minus sign to swap the limits, then split into powers.",
               "work": "\\(\\int_2^6\\left(2u^{-\\frac12}-u^{\\frac12}\\right)du\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\left[4\\sqrt u-\\dfrac23u^{\\frac32}\\right]_2^6\\)"
+              "work": "\\(\\left[4u^{\\frac12}-\\dfrac23u^{\\frac32}\\right]_2^6\\)"
             },
             {
-              "explain": "Substitute. The √6 terms cancel.",
+              "explain": "At 6 the two terms cancel.",
+              "work": "\\(4\\sqrt6-4\\sqrt6=0\\)"
+            },
+            {
+              "explain": "Subtract the value at 2.",
               "work": "\\(0-\\left(4\\sqrt2-\\dfrac43\\sqrt2\\right)=-\\dfrac{8\\sqrt2}{3}\\)"
             },
             {
@@ -11155,15 +11175,27 @@
           "hint": "Use a products to sums formula.",
           "steps": [
             {
-              "explain": "Rewrite the product.",
-              "work": "\\(\\sin5x\\cos8x=\\dfrac12\\left(\\sin13x-\\sin3x\\right)\\)"
+              "explain": "Use the products to sums formula.",
+              "work": "\\(\\sin A\\cos B=\\dfrac12\\left[\\sin(A+B)+\\sin(A-B)\\right]\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Substitute \\(A = 5x\\) and \\(B = 8x\\).",
+              "work": "\\(\\dfrac12\\left(\\sin13x-\\sin3x\\right)\\)"
+            },
+            {
+              "explain": "Integrate each sine.",
               "work": "\\(\\dfrac12\\left[-\\dfrac{\\cos13x}{13}+\\dfrac{\\cos3x}{3}\\right]_0^\\pi\\)"
             },
             {
-              "explain": "At π both cosines are −1, at 0 both are 1.",
+              "explain": "At \\(\\pi\\) both cosines equal \\(-1\\).",
+              "work": "\\(\\dfrac1{13}-\\dfrac13\\)"
+            },
+            {
+              "explain": "At 0 both cosines equal 1.",
+              "work": "\\(-\\dfrac1{13}+\\dfrac13\\)"
+            },
+            {
+              "explain": "Subtract and halve.",
               "work": "\\(\\dfrac12\\left(\\dfrac{2}{13}-\\dfrac23\\right)\\)"
             },
             {

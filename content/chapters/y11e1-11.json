@@ -1671,19 +1671,31 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "If \\((x-2)\\) is a common factor of \\(x^2+(a-3)x-(a+b)\\) and \\(2x^2-(a-1)x+b\\), then which of the following is the value of \\(a\\) and of \\(b\\).",
-          "hint": "Substitute x = 2 into both polynomials.",
+          "hint": "Substitute \\(x = 2\\) into both polynomials.",
           "steps": [
             {
-              "explain": "Substitute into the first.",
+              "explain": "If \\(x - 2\\) is a factor, the factor theorem says the polynomial is zero at \\(x = 2\\). Apply it to the first one.",
+              "work": "\\(2^2+(a-3)(2)-(a+b)=0\\)"
+            },
+            {
+              "explain": "Simplify.",
               "work": "\\(4+2a-6-a-b=0\\Rightarrow a-b=2\\)"
             },
             {
-              "explain": "Substitute into the second.",
-              "work": "\\(8-2a+2+b=0\\Rightarrow 2a-b=10\\)"
+              "explain": "Apply it to the second polynomial.",
+              "work": "\\(2(2)^2-(a-1)(2)+b=0\\)"
             },
             {
-              "explain": "Subtract.",
-              "work": "\\(a=8,\\ b=6\\)"
+              "explain": "Simplify.",
+              "work": "\\(8-2a+2+b=0\\Rightarrow2a-b=10\\)"
+            },
+            {
+              "explain": "Subtract the first equation from the second to remove b.",
+              "work": "\\(a=8\\)"
+            },
+            {
+              "explain": "Substitute back.",
+              "work": "\\(b=a-2=6\\)"
             },
             {
               "explain": "Why are the other options wrong?",
