@@ -24209,6 +24209,120 @@
           },
           "answer": "\\(\\dfrac{\\sin^2A+(1+\\cos A)^2}{\\sin A(1+\\cos A)}=\\dfrac{2(1+\\cos A)}{\\sin A(1+\\cos A)}=\\dfrac{2}{\\sin A}\\).",
           "manual": true
+        },
+        {
+          "id": "fortst2022-adv-q16",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "fortst2022-adv-q16a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\((\\text{cosec}^2\\theta-1)\\sin^2\\theta=\\cos^2\\theta\\)",
+              "hint": "Use a Pythagorean identity.",
+              "steps": [
+                {
+                  "explain": "Start with the left side. Cosec is one over sine.",
+                  "work": "\\(\\left(\\dfrac{1}{\\sin^2\\theta}-1\\right)\\sin^2\\theta\\)"
+                },
+                {
+                  "explain": "Multiply through by \\(\\sin ^{2}\\theta\\).",
+                  "work": "\\(1-\\sin^2\\theta\\)"
+                },
+                {
+                  "explain": "Use \\(\\sin ^{2}\\theta + \\cos ^{2}\\theta = 1\\).",
+                  "work": "\\(\\cos^2\\theta\\)"
+                },
+                {
+                  "explain": "This is the right side.",
+                  "work": "Proved."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Work from the left."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "16a",
+                "origin": "teacher"
+              },
+              "answer": "\\((\\text{cosec}^2\\theta-1)\\sin^2\\theta=\\cot^2\\theta\\sin^2\\theta=\\cos^2\\theta\\).",
+              "manual": true
+            },
+            {
+              "id": "fortst2022-adv-q16b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise solve \\((\\text{cosec}^2\\theta-1)\\sin^2\\theta=\\dfrac34\\) for \\(-\\pi\\le x\\le\\pi\\)",
+              "hint": "Use part (a), and keep both square roots.",
+              "steps": [
+                {
+                  "explain": "By part (a) the left side is \\(\\cos ^{2}\\theta\\).",
+                  "work": "\\(\\cos^2\\theta=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Take both square roots.",
+                  "work": "\\(\\cos\\theta=\\pm\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "The related angle is \\(\\pi\\) over 6.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Positive cosine: first and fourth quadrants.",
+                  "work": "\\(\\theta=\\pm\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Negative cosine: second and third quadrants.",
+                  "work": "\\(\\theta=\\pm\\dfrac{5\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and D miss solutions. C solves for \\(\\cos \\theta = \\pm 1 \\div 2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Four solutions."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "16b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\theta=\\pm\\dfrac{\\pi}{6},\\ \\pm\\dfrac{5\\pi}{6}\\)",
+                "\\(\\theta=\\pm\\dfrac{\\pi}{6}\\)",
+                "\\(\\theta=\\pm\\dfrac{\\pi}{3},\\ \\pm\\dfrac{2\\pi}{3}\\)",
+                "\\(\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "16",
+            "origin": "teacher"
+          }
         }
       ]
     },

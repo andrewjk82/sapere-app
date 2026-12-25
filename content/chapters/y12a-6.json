@@ -10051,6 +10051,188 @@
             "number": "30",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2022-adv-q30",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Carol, Mary and Anna arrive at the top of a cliff at 9:00 am on a particular Saturday morning. They are planning to explore the lower cave in the cliff. The height, \\(h\\) metres of the seawater is given by the function \\(h(t)=7-4\\sin\\left(\\dfrac{\\pi}{7}t\\right)\\), where \\(t\\) is the number of hours after 9:00 am, on Saturday morning.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M30 24 H128 Q142 24 140 40 Q137 56 118 52 L86 46 Q70 44 74 62 L92 64 Q86 82 104 82 H176 Q190 84 182 100 Q176 110 156 108 H104 Q88 112 94 128 Q84 146 102 150 H194 Q210 154 204 170 Q196 184 210 190 Q196 200 214 208 Q204 216 212 226 H30 Z\" fill=\"#d1d5db\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"190.0\" width=\"56.0\" height=\"36.0\" fill=\"#bfdbfe\" stroke=\"none\" stroke-width=\"1.2\"/><line x1=\"30.0\" y1=\"226.0\" x2=\"300.0\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"67.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,62.0 52.8,69.0 47.2,69.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"220.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,226.0 47.2,219.0 52.8,219.0\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"154.0\" x2=\"90.0\" y2=\"87.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,82.0 92.8,89.0 87.2,89.0\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"154.0\" x2=\"90.0\" y2=\"220.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,226.0 87.2,219.0 92.8,219.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"188.0\" x2=\"160.0\" y2=\"155.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,150.0 162.8,157.0 157.2,157.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"188.0\" x2=\"160.0\" y2=\"220.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,226.0 157.2,219.0 162.8,219.0\" fill=\"#1e293b\"/><text x=\"52.0\" y=\"140.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 metres</text><text x=\"92.0\" y=\"185.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9 metres</text><text x=\"158.0\" y=\"190.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 metres</text><text x=\"64.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Top of cliff</text><text x=\"78.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cave ledge</text><text x=\"150.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">upper cave</text><text x=\"172.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lower cave</text><text x=\"246.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">seawater</text><text x=\"260.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">seabed</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "fortst2022-adv-q30a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the height of the water when the girls first arrive at the top of the cliff?",
+              "hint": "They arrive at \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "9:00 am is \\(t = 0\\).",
+                  "work": "\\(t=0\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(h(0)=7-4\\sin0\\)"
+                },
+                {
+                  "explain": "\\(\\sin 0\\) is 0.",
+                  "work": "\\(h(0)=7\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3 m is the lowest level and 11 m the highest. 4 m is the level for entering the cave."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first arrive",
+                  "note": "\\(t = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "30a",
+                "origin": "teacher"
+              },
+              "options": [
+                "7 m",
+                "3 m",
+                "11 m",
+                "4 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2022-adv-q30b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The girls notice that the height of the water is falling and they wait for the water to fall so that they can explore the lower cave. When the water is 4 metres and falling, they enter the lower cave. What time do the girls enter the lower cave?",
+              "hint": "Solve \\(h(t)=4\\) and take the first solution.",
+              "steps": [
+                {
+                  "explain": "Set the height to 4.",
+                  "work": "\\(7-4\\sin\\dfrac{\\pi t}{7}=4\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 250\" width=\"100%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M30 24 H128 Q142 24 140 40 Q137 56 118 52 L86 46 Q70 44 74 62 L92 64 Q86 82 104 82 H176 Q190 84 182 100 Q176 110 156 108 H104 Q88 112 94 128 Q84 146 102 150 H194 Q210 154 204 170 Q196 184 210 190 Q196 200 214 208 Q204 216 212 226 H30 Z\" fill=\"#d1d5db\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"190.0\" width=\"56.0\" height=\"36.0\" fill=\"#bfdbfe\" stroke=\"none\" stroke-width=\"1.2\"/><line x1=\"30.0\" y1=\"226.0\" x2=\"300.0\" y2=\"226.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"67.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,62.0 52.8,69.0 47.2,69.0\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"220.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,226.0 47.2,219.0 52.8,219.0\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"154.0\" x2=\"90.0\" y2=\"87.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,82.0 92.8,89.0 87.2,89.0\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"154.0\" x2=\"90.0\" y2=\"220.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,226.0 87.2,219.0 92.8,219.0\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"188.0\" x2=\"160.0\" y2=\"155.6\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,150.0 162.8,157.0 157.2,157.0\" fill=\"#dc2626\"/><line x1=\"160.0\" y1=\"188.0\" x2=\"160.0\" y2=\"220.4\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,226.0 157.2,219.0 162.8,219.0\" fill=\"#dc2626\"/><text x=\"52.0\" y=\"140.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 metres</text><text x=\"92.0\" y=\"185.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9 metres</text><text x=\"158.0\" y=\"190.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 metres</text><text x=\"64.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Top of cliff</text><text x=\"78.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cave ledge</text><text x=\"150.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">upper cave</text><text x=\"172.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lower cave</text><text x=\"246.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">seawater</text><text x=\"260.0\" y=\"240.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">seabed</text><line x1=\"30.0\" y1=\"170.0\" x2=\"290.0\" y2=\"170.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"272.0\" y=\"163.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = 4</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for the sine.",
+                  "work": "\\(\\sin\\dfrac{\\pi t}{7}=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Use radians.",
+                  "work": "\\(\\dfrac{\\pi t}{7}=0.8481\\)"
+                },
+                {
+                  "explain": "Solve for t. This first solution is while the water is falling.",
+                  "work": "\\(t\\approx1.89\\ \\text{h}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"33.4\" y1=\"200.0\" x2=\"415.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"422.0,200.0 414.0,203.2 414.0,196.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"207.5\" x2=\"45.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,14.0 48.2,22.0 41.8,22.0\" fill=\"#1e293b\"/><text x=\"431.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"34.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"45.0,95.0 46.9,95.9 48.8,96.8 50.7,97.7 52.7,98.6 54.6,99.4 56.5,100.3 58.4,101.2 60.3,102.1 62.2,103.0 64.1,103.9 66.1,104.7 68.0,105.6 69.9,106.5 71.8,107.4 73.7,108.2 75.6,109.1 77.5,109.9 79.5,110.8 81.4,111.7 83.3,112.5 85.2,113.4 87.1,114.2 89.0,115.0 90.9,115.9 92.8,116.7 94.8,117.5 96.7,118.4 98.6,119.2 100.5,120.0 102.4,120.8 104.3,121.6 106.2,122.4 108.2,123.2 110.1,124.0 112.0,124.7 113.9,125.5 115.8,126.3 117.7,127.0 119.6,127.8 121.6,128.5 123.5,129.2 125.4,130.0 127.3,130.7 129.2,131.4 131.1,132.1 133.0,132.8 135.0,133.5 136.9,134.2 138.8,134.8 140.7,135.5 142.6,136.1 144.5,136.8 146.4,137.4 148.4,138.0 150.3,138.6 152.2,139.3 154.1,139.8 156.0,140.4 157.9,141.0 159.8,141.6 161.8,142.1 163.7,142.7 165.6,143.2 167.5,143.7 169.4,144.2 171.3,144.7 173.2,145.2 175.2,145.7 177.1,146.2 179.0,146.6 180.9,147.1 182.8,147.5 184.7,148.0 186.6,148.4 188.6,148.8 190.5,149.2 192.4,149.5 194.3,149.9 196.2,150.2 198.1,150.6 200.0,150.9 201.9,151.2 203.9,151.5 205.8,151.8 207.7,152.1 209.6,152.4 211.5,152.6 213.4,152.9 215.3,153.1 217.3,153.3 219.2,153.5 221.1,153.7 223.0,153.9 224.9,154.0 226.8,154.2 228.7,154.3 230.7,154.5 232.6,154.6 234.5,154.7 236.4,154.8 238.3,154.8 240.2,154.9 242.1,154.9 244.1,155.0 246.0,155.0 247.9,155.0 249.8,155.0 251.7,155.0 253.6,154.9 255.5,154.9 257.5,154.8 259.4,154.8 261.3,154.7 263.2,154.6 265.1,154.5 267.0,154.4 268.9,154.2 270.9,154.1 272.8,153.9 274.7,153.7 276.6,153.5 278.5,153.3 280.4,153.1 282.3,152.9 284.2,152.7 286.2,152.4 288.1,152.1 290.0,151.9 291.9,151.6 293.8,151.3 295.7,151.0 297.6,150.6 299.6,150.3 301.5,149.9 303.4,149.6 305.3,149.2 307.2,148.8 309.1,148.4 311.0,148.0 313.0,147.6 314.9,147.1 316.8,146.7 318.7,146.2 320.6,145.8 322.5,145.3 324.4,144.8 326.4,144.3 328.3,143.8 330.2,143.3 332.1,142.7 334.0,142.2 335.9,141.6 337.8,141.1 339.8,140.5 341.7,139.9 343.6,139.3 345.5,138.7 347.4,138.1 349.3,137.5 351.2,136.9 353.2,136.2 355.1,135.6 357.0,134.9 358.9,134.2 360.8,133.6 362.7,132.9 364.6,132.2 366.6,131.5 368.5,130.8 370.4,130.0 372.3,129.3 374.2,128.6 376.1,127.9 378.0,127.1 380.0,126.3 381.9,125.6 383.8,124.8 385.7,124.0 387.6,123.3 389.5,122.5 391.4,121.7 393.3,120.9 395.3,120.1 397.2,119.3 399.1,118.5 401.0,117.6 402.9,116.8 404.8,116.0 406.7,115.1 408.7,114.3 410.6,113.5 412.5,112.6 414.4,111.8 416.3,110.9 418.2,110.1 420.1,109.2 422.1,108.3 424.0,107.5 425.9,106.6 427.8,105.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"140.0\" x2=\"416.2\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"32.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"32.0\" y=\"99.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><circle cx=\"154.6\" cy=\"140.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"154.6\" y1=\"140.0\" x2=\"154.6\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"154.6\" y=\"216.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.89</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Convert to a clock time after 9:00 am.",
+                  "work": "\\(1\\ \\text{h}\\ 53\\ \\text{min}\\Rightarrow10{:}53\\ \\text{am}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2:07 pm is when the water is rising again. The other times do not give \\(h = 4\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "falling",
+                  "note": "First solution."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "30b",
+                "origin": "teacher"
+              },
+              "options": [
+                "10:53 am",
+                "10:29 am",
+                "2:07 pm",
+                "9:51 am"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "fortst2022-adv-q30c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The girls plan to leave the lower cave when the water level is again at 4 metres and rising. Calculate how long will they have to explore the lower cave to the nearest minute?",
+              "hint": "The second solution uses \\(\\pi-0.8481\\).",
+              "steps": [
+                {
+                  "explain": "The second angle with the same sine is \\(\\pi\\) minus the first.",
+                  "work": "\\(\\dfrac{\\pi t}{7}=\\pi-0.8481=2.2935\\)"
+                },
+                {
+                  "explain": "Solve for t.",
+                  "work": "\\(t\\approx5.11\\ \\text{h}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"33.4\" y1=\"200.0\" x2=\"415.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"422.0,200.0 414.0,203.2 414.0,196.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"207.5\" x2=\"45.0\" y2=\"20.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,14.0 48.2,22.0 41.8,22.0\" fill=\"#1e293b\"/><text x=\"431.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"34.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><polyline points=\"45.0,95.0 46.9,95.9 48.8,96.8 50.7,97.7 52.7,98.6 54.6,99.4 56.5,100.3 58.4,101.2 60.3,102.1 62.2,103.0 64.1,103.9 66.1,104.7 68.0,105.6 69.9,106.5 71.8,107.4 73.7,108.2 75.6,109.1 77.5,109.9 79.5,110.8 81.4,111.7 83.3,112.5 85.2,113.4 87.1,114.2 89.0,115.0 90.9,115.9 92.8,116.7 94.8,117.5 96.7,118.4 98.6,119.2 100.5,120.0 102.4,120.8 104.3,121.6 106.2,122.4 108.2,123.2 110.1,124.0 112.0,124.7 113.9,125.5 115.8,126.3 117.7,127.0 119.6,127.8 121.6,128.5 123.5,129.2 125.4,130.0 127.3,130.7 129.2,131.4 131.1,132.1 133.0,132.8 135.0,133.5 136.9,134.2 138.8,134.8 140.7,135.5 142.6,136.1 144.5,136.8 146.4,137.4 148.4,138.0 150.3,138.6 152.2,139.3 154.1,139.8 156.0,140.4 157.9,141.0 159.8,141.6 161.8,142.1 163.7,142.7 165.6,143.2 167.5,143.7 169.4,144.2 171.3,144.7 173.2,145.2 175.2,145.7 177.1,146.2 179.0,146.6 180.9,147.1 182.8,147.5 184.7,148.0 186.6,148.4 188.6,148.8 190.5,149.2 192.4,149.5 194.3,149.9 196.2,150.2 198.1,150.6 200.0,150.9 201.9,151.2 203.9,151.5 205.8,151.8 207.7,152.1 209.6,152.4 211.5,152.6 213.4,152.9 215.3,153.1 217.3,153.3 219.2,153.5 221.1,153.7 223.0,153.9 224.9,154.0 226.8,154.2 228.7,154.3 230.7,154.5 232.6,154.6 234.5,154.7 236.4,154.8 238.3,154.8 240.2,154.9 242.1,154.9 244.1,155.0 246.0,155.0 247.9,155.0 249.8,155.0 251.7,155.0 253.6,154.9 255.5,154.9 257.5,154.8 259.4,154.8 261.3,154.7 263.2,154.6 265.1,154.5 267.0,154.4 268.9,154.2 270.9,154.1 272.8,153.9 274.7,153.7 276.6,153.5 278.5,153.3 280.4,153.1 282.3,152.9 284.2,152.7 286.2,152.4 288.1,152.1 290.0,151.9 291.9,151.6 293.8,151.3 295.7,151.0 297.6,150.6 299.6,150.3 301.5,149.9 303.4,149.6 305.3,149.2 307.2,148.8 309.1,148.4 311.0,148.0 313.0,147.6 314.9,147.1 316.8,146.7 318.7,146.2 320.6,145.8 322.5,145.3 324.4,144.8 326.4,144.3 328.3,143.8 330.2,143.3 332.1,142.7 334.0,142.2 335.9,141.6 337.8,141.1 339.8,140.5 341.7,139.9 343.6,139.3 345.5,138.7 347.4,138.1 349.3,137.5 351.2,136.9 353.2,136.2 355.1,135.6 357.0,134.9 358.9,134.2 360.8,133.6 362.7,132.9 364.6,132.2 366.6,131.5 368.5,130.8 370.4,130.0 372.3,129.3 374.2,128.6 376.1,127.9 378.0,127.1 380.0,126.3 381.9,125.6 383.8,124.8 385.7,124.0 387.6,123.3 389.5,122.5 391.4,121.7 393.3,120.9 395.3,120.1 397.2,119.3 399.1,118.5 401.0,117.6 402.9,116.8 404.8,116.0 406.7,115.1 408.7,114.3 410.6,113.5 412.5,112.6 414.4,111.8 416.3,110.9 418.2,110.1 420.1,109.2 422.1,108.3 424.0,107.5 425.9,106.6 427.8,105.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"140.0\" x2=\"416.2\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"32.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"32.0\" y=\"99.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><circle cx=\"154.6\" cy=\"140.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"154.6\" y1=\"140.0\" x2=\"154.6\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"154.6\" y=\"216.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.89</text><circle cx=\"341.4\" cy=\"140.0\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"341.4\" y1=\"140.0\" x2=\"341.4\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"341.4\" y=\"216.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5.11</text><line x1=\"154.6\" y1=\"182.0\" x2=\"341.4\" y2=\"182.0\" stroke=\"#059669\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"248.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#059669\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lower cave open</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the entry time.",
+                  "work": "\\(5.110-1.890=3.221\\ \\text{h}\\)"
+                },
+                {
+                  "explain": "Change the decimal hours to minutes.",
+                  "work": "\\(3\\ \\text{h}\\ 13\\ \\text{min}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "5 h 7 min is the leaving time measured from 9:00. 1 h 53 min is the waiting time. 3 h 22 min reads 0.22 hours as minutes."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "how long",
+                  "note": "Difference of two times."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+                "school": "Fort St",
+                "grade": "12",
+                "number": "30c",
+                "origin": "teacher"
+              },
+              "options": [
+                "3 hours 13 minutes",
+                "5 hours 7 minutes",
+                "1 hour 53 minutes",
+                "3 hours 22 minutes"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "30",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -31837,6 +32019,65 @@
             "\\(\\dfrac{\\pi}{6}\\)",
             "\\(\\dfrac{2\\pi}{3}\\)",
             "\\(\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "fortst2022-adv-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is \\(\\dfrac{d}{d\\theta}\\left(\\dfrac{2-\\sin\\theta}{\\cos\\theta}\\right)\\)?",
+          "hint": "Use the quotient rule, then \\(\\sin^2\\theta+\\cos^2\\theta=1\\).",
+          "steps": [
+            {
+              "explain": "Name the top and bottom.",
+              "work": "\\(u=2-\\sin\\theta,\\quad v=\\cos\\theta\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(u'=-\\cos\\theta,\\quad v'=-\\sin\\theta\\)"
+            },
+            {
+              "explain": "Apply the quotient rule.",
+              "work": "\\(\\dfrac{u'v-uv'}{v^2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{-\\cos^2\\theta+\\sin\\theta(2-\\sin\\theta)}{\\cos^2\\theta}\\)"
+            },
+            {
+              "explain": "Expand the top.",
+              "work": "\\(\\dfrac{-\\cos^2\\theta-\\sin^2\\theta+2\\sin\\theta}{\\cos^2\\theta}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\dfrac{2\\sin\\theta-1}{\\cos^2\\theta}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has every sign reversed. C keeps the wrong sign on \\(\\sin ^{2}\\). D differentiates the constant 2 wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort St 2022 Trial HSC Mathematics Advanced",
+            "school": "Fort St",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{2\\sin\\theta-1}{\\cos^2\\theta}\\)",
+            "\\(\\dfrac{1-2\\sin\\theta}{\\cos^2\\theta}\\)",
+            "\\(\\dfrac{-\\cos^2\\theta-2\\sin\\theta+\\sin^2\\theta}{\\cos^2\\theta}\\)",
+            "\\(\\dfrac{2\\cos\\theta+2\\sin\\theta-1}{\\cos^2\\theta}\\)"
           ],
           "answer": 0
         }
