@@ -18252,11 +18252,11 @@
           "hint": "The area up to the median is one half.",
           "steps": [
             {
-              "explain": "Set up the area to the median.",
+              "explain": "The median has half the area to its left.",
               "work": "\\(\\int_0^m\\dfrac1{12}(8x-x^3)\\,dx=\\dfrac12\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate and set equal to one half.",
               "work": "\\(\\dfrac1{12}\\left(4m^2-\\dfrac{m^4}{4}\\right)=\\dfrac12\\)"
             },
             {
@@ -18264,7 +18264,7 @@
               "work": "\\(4m^2-\\dfrac{m^4}{4}=6\\)"
             },
             {
-              "explain": "Multiply by 4 and rearrange.",
+              "explain": "Rearrange into a quadratic in \\(m^2\\).",
               "work": "\\(m^4-16m^2+24=0\\)"
             },
             {
@@ -18309,19 +18309,19 @@
               "hint": "Total area is 1.",
               "steps": [
                 {
-                  "explain": "The total area is 1.",
+                  "explain": "The total area under the density is 1.",
                   "work": "\\(\\int_0^1k\\sin\\pi x\\,dx=1\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate sine.",
                   "work": "\\(k\\left[-\\dfrac{\\cos\\pi x}{\\pi}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the limits.",
                   "work": "\\(\\dfrac{2k}{\\pi}=1\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(k\\).",
                   "work": "\\(k=\\dfrac{\\pi}{2}\\)"
                 }
               ],
@@ -18351,15 +18351,15 @@
               "hint": "Integrate from 0 to 0.5.",
               "steps": [
                 {
-                  "explain": "Set up the integral.",
+                  "explain": "Integrate the density over the required interval.",
                   "work": "\\(\\int_0^{0.5}\\dfrac{\\pi}{2}\\sin\\pi x\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Find the primitive.",
                   "work": "\\(\\dfrac12\\left[-\\cos\\pi x\\right]_0^{0.5}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Substitute and evaluate.",
                   "work": "\\(\\dfrac12(0+1)=\\dfrac12\\)"
                 },
                 {
@@ -27399,15 +27399,15 @@
           "hint": "The top 2.5% starts near \\(z=2\\) and the top 16% near \\(z=1\\).",
           "steps": [
             {
-              "explain": "Use the empirical rule.",
+              "explain": "Recall the empirical rule tail areas.",
               "work": "\\(P(Z>1)\\approx16\\%,\\quad P(Z>2)\\approx2.5\\%\\)"
             },
             {
-              "explain": "The top 5% lies between them.",
+              "explain": "The required area lies between these two values.",
               "work": "\\(1<z<2\\)"
             },
             {
-              "explain": "The exact cut-off is about 1.64, so the closest choice is 1.8.",
+              "explain": "Estimate the value within that interval.",
               "work": "\\(z\\approx1.8\\)"
             },
             {
@@ -27452,15 +27452,15 @@
               "hint": "Find the z-score.",
               "steps": [
                 {
-                  "explain": "Find z.",
+                  "explain": "Find the z-score.",
                   "work": "\\(z=\\dfrac{97-90}{3.5}=2\\)"
                 },
                 {
-                  "explain": "About 95% are within 2 standard deviations.",
+                  "explain": "Use the empirical rule for two standard deviations.",
                   "work": "\\(5\\%\\ \\text{outside}\\)"
                 },
                 {
-                  "explain": "Half of that is above.",
+                  "explain": "Halve for one tail.",
                   "work": "\\(2.5\\%\\)"
                 },
                 {
@@ -27499,15 +27499,15 @@
               "hint": "Find the limits one SD from the mean.",
               "steps": [
                 {
-                  "explain": "Find the limits.",
+                  "explain": "Find one standard deviation either side of the mean.",
                   "work": "\\(90\\pm3.5\\Rightarrow 86.5\\ \\text{to}\\ 93.5\\)"
                 },
                 {
-                  "explain": "Test each weight.",
+                  "explain": "Compare each result.",
                   "work": "91.2 inside, 94.6 outside, 86.9 inside."
                 },
                 {
-                  "explain": "Only one weight is outside, so no check is needed.",
+                  "explain": "Conclude.",
                   "work": "No."
                 }
               ],
@@ -27537,15 +27537,15 @@
               "hint": "Binomial with \\(p=0.32\\).",
               "steps": [
                 {
-                  "explain": "A packet is more than 1 SD from the mean with probability 0.32.",
+                  "explain": "Read the probability of one success.",
                   "work": "\\(p=0.32\\)"
                 },
                 {
-                  "explain": "Need two or three of the three.",
+                  "explain": "Use the complement of zero or one success.",
                   "work": "\\(1-P(0)-P(1)\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Write each term.",
                   "work": "\\(1-0.68^3-3\\times0.32\\times0.68^2\\)"
                 },
                 {

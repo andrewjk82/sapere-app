@@ -21810,7 +21810,7 @@
               "hint": "Put \\(t=5\\); \\(P\\) is in thousands.",
               "steps": [
                 {
-                  "explain": "Substitute \\(t = 5\\).",
+                  "explain": "Substitute the time.",
                   "work": "\\(P=30-25(1.8)^{-1.5}\\)"
                 },
                 {
@@ -21818,7 +21818,7 @@
                   "work": "\\(P\\approx19.648\\)"
                 },
                 {
-                  "explain": "Convert from thousands.",
+                  "explain": "Change to the number of people.",
                   "work": "\\(19\\,648\\)"
                 },
                 {
@@ -21857,15 +21857,15 @@
               "hint": "Differentiate the exponential.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate; the chain rule brings down \\(\\ln1.8\\) and 0.3.",
                   "work": "\\(\\dfrac{dP}{dt}=25\\times0.3\\ln1.8\\times(1.8)^{-0.3t}\\)"
                 },
                 {
-                  "explain": "Substitute \\(t = 5\\).",
+                  "explain": "Substitute the time and evaluate.",
                   "work": "\\(7.5\\ln1.8\\times1.8^{-1.5}\\approx1.825\\)"
                 },
                 {
-                  "explain": "Convert from thousands.",
+                  "explain": "Change to the required units.",
                   "work": "\\(1825\\)"
                 },
                 {
@@ -21904,19 +21904,19 @@
               "hint": "Set \\(P=27\\) and use logs.",
               "steps": [
                 {
-                  "explain": "Set P to 27.",
+                  "explain": "Set the population equal to the target.",
                   "work": "\\(27=30-25(1.8)^{-0.3t}\\)"
                 },
                 {
-                  "explain": "Isolate the power.",
+                  "explain": "Isolate the exponential.",
                   "work": "\\((1.8)^{-0.3t}=0.12\\)"
                 },
                 {
-                  "explain": "Take logs.",
+                  "explain": "Take logarithms.",
                   "work": "\\(-0.3t\\ln1.8=\\ln0.12\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve for \\(t\\).",
                   "work": "\\(t\\approx12.02\\)"
                 },
                 {

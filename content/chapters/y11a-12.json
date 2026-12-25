@@ -4668,15 +4668,15 @@
               "hint": "Count the pairs that are under \\(\\$20\\).",
               "steps": [
                 {
-                  "explain": "Count all pairs.",
+                  "explain": "Count the ways of choosing two cards from ten.",
                   "work": "\\(\\binom{10}{2}=45\\)"
                 },
                 {
-                  "explain": "Pairs under $20 are two fives or a five and a ten.",
+                  "explain": "Count the unfavourable pairs.",
                   "work": "\\(10+15=25\\)"
                 },
                 {
-                  "explain": "Subtract from 1.",
+                  "explain": "Subtract from 1 to get the required chance.",
                   "work": "\\(1-\\dfrac{25}{45}=\\dfrac49\\)"
                 },
                 {
@@ -4715,19 +4715,19 @@
               "hint": "Only count pairs that contain a \\(\\$10\\) note.",
               "steps": [
                 {
-                  "explain": "Pairs with at least one $10: all pairs less those with none.",
+                  "explain": "Count pairs after removing the excluded cards.",
                   "work": "\\(45-\\binom72=24\\)"
                 },
                 {
-                  "explain": "Among them, \\(10 + \\)10 gives 3 pairs.",
+                  "explain": "Count the pairs in the condition.",
                   "work": "\\(3\\)"
                 },
                 {
-                  "explain": "\\(10 + \\)20 gives 6 pairs.",
+                  "explain": "Count those also meeting the second requirement.",
                   "work": "\\(6\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide for the conditional probability.",
                   "work": "\\(\\dfrac{9}{24}=\\dfrac38\\)"
                 },
                 {
@@ -4766,19 +4766,19 @@
               "hint": "List the probability of each total.",
               "steps": [
                 {
-                  "explain": "List the pairs for each total.",
+                  "explain": "List each possible total with its frequency.",
                   "work": "\\(10:10,\\ 15:15,\\ 20:3,\\ 25:10,\\ 30:6,\\ 40:1\\)"
                 },
                 {
-                  "explain": "The most common total is the mode.",
+                  "explain": "The mode is the total with the highest frequency.",
                   "work": "\\(\\text{Mode}=\\$15\\)"
                 },
                 {
-                  "explain": "Only $10 is below the mode, but many larger totals are above it.",
+                  "explain": "Compare the chance above and below 15.",
                   "work": "\\(P(\\text{total}>15)=\\dfrac{20}{45}>P(\\text{total}<15)=\\dfrac{10}{45}\\)"
                 },
                 {
-                  "explain": "So the expected value is greater than the mode.",
+                  "explain": "Explain the effect on the mean.",
                   "work": "The mean is pulled towards the larger totals."
                 }
               ],

@@ -26309,11 +26309,11 @@
           "hint": "The inside of a square root cannot be negative.",
           "steps": [
             {
-              "explain": "Require the inside to be zero or more.",
+              "explain": "A square root needs its inside to be zero or more.",
               "work": "\\(4x-5\\ge0\\)"
             },
             {
-              "explain": "Add 5.",
+              "explain": "Add 5 to both sides.",
               "work": "\\(4x\\ge5\\)"
             },
             {

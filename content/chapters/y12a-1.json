@@ -15024,19 +15024,19 @@
           "hint": "Find the number of terms first.",
           "steps": [
             {
-              "explain": "Read a and d.",
+              "explain": "Read the first term and common difference.",
               "work": "\\(a=10,\\ d=7\\)"
             },
             {
-              "explain": "Find n from the last term.",
+              "explain": "Set the general term equal to the last term.",
               "work": "\\(1074=10+(n-1)7\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for the number of terms.",
               "work": "\\(n=153\\)"
             },
             {
-              "explain": "Use the sum formula.",
+              "explain": "Use the sum formula with first and last terms.",
               "work": "\\(S=\\dfrac{153}{2}(10+1074)\\)"
             },
             {
@@ -22542,11 +22542,11 @@
               "hint": "Use the power law on every term.",
               "steps": [
                 {
-                  "explain": "Bring each power to the front.",
+                  "explain": "Use the power law of logarithms and take out \\(\\log x\\).",
                   "work": "\\((2+4+6+\\cdots+2n)\\log_{10}x\\)"
                 },
                 {
-                  "explain": "Sum the arithmetic series.",
+                  "explain": "Sum the arithmetic series in the bracket.",
                   "work": "\\(\\dfrac n2(2+2n)\\)"
                 },
                 {
@@ -22580,15 +22580,15 @@
               "hint": "Here \\(x=2\\).",
               "steps": [
                 {
-                  "explain": "The terms are powers of 2 with even exponents.",
+                  "explain": "Substitute the given value of \\(x\\).",
                   "work": "\\(x=2\\)"
                 },
                 {
-                  "explain": "Find n from the last term.",
+                  "explain": "Find which term equals the given number.",
                   "work": "\\(4096=2^{12}\\Rightarrow n=6\\)"
                 },
                 {
-                  "explain": "Use the formula.",
+                  "explain": "Use the sum formula.",
                   "work": "\\(6\\times7\\log_{10}2=42\\log_{10}2\\)"
                 },
                 {
@@ -22644,15 +22644,15 @@
               "hint": "Find the common ratio.",
               "steps": [
                 {
-                  "explain": "The ratio is minus tan squared.",
+                  "explain": "Find the ratio by substituting the angle.",
                   "work": "\\(r=-\\tan^2\\dfrac{2\\pi}{3}=-3\\)"
                 },
                 {
-                  "explain": "Write four terms.",
+                  "explain": "Write out the four terms.",
                   "work": "\\(1-3+9-27\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add them.",
                   "work": "\\(-20\\)"
                 },
                 {
@@ -22691,7 +22691,7 @@
               "hint": "A limiting sum needs \\(|r|<1\\).",
               "steps": [
                 {
-                  "explain": "Require the ratio to be less than 1 in size.",
+                  "explain": "A limiting sum needs the size of the ratio below 1.",
                   "work": "\\(\\tan^2\\theta<1\\)"
                 },
                 {
@@ -22699,7 +22699,7 @@
                   "work": "\\(-1<\\tan\\theta<1\\)"
                 },
                 {
-                  "explain": "Find the angles.",
+                  "explain": "Read the angles from the tangent graph.",
                   "work": "\\(-\\dfrac{\\pi}{4}<\\theta<\\dfrac{\\pi}{4}\\)"
                 },
                 {

@@ -5229,15 +5229,15 @@
           "hint": "Expand as a difference of squares.",
           "steps": [
             {
-              "explain": "Expand the difference of squares.",
+              "explain": "Write each term as a fraction.",
               "work": "\\(\\sec^2x-\\tan^2x\\)"
             },
             {
-              "explain": "Write both over cos squared.",
+              "explain": "Combine over \\(\\cos^2x\\).",
               "work": "\\(\\dfrac{1-\\sin^2x}{\\cos^2x}\\)"
             },
             {
-              "explain": "Use the Pythagorean identity.",
+              "explain": "Use \\(1-\\sin^2x=\\cos^2x\\).",
               "work": "\\(\\dfrac{\\cos^2x}{\\cos^2x}=1\\)"
             }
           ],
@@ -8313,15 +8313,15 @@
           "hint": "Solve \\(\\sin 2x=\\pm1\\) with \\(2x\\) up to \\(4\\pi\\).",
           "steps": [
             {
-              "explain": "Split into two cases.",
+              "explain": "Take the square root of both sides.",
               "work": "\\(\\sin2x=\\pm1\\)"
             },
             {
-              "explain": "In 0 to \\(4\\pi\\) these occur at odd multiples of \\(\\dfrac{\\pi }{2}\\).",
+              "explain": "Find all values of \\(2x\\) in two revolutions.",
               "work": "\\(2x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\dfrac{7\\pi}{2}\\)"
             },
             {
-              "explain": "Halve.",
+              "explain": "Halve each value.",
               "work": "\\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)"
             },
             {
@@ -8366,11 +8366,11 @@
               "hint": "The largest sine value is 1.",
               "steps": [
                 {
-                  "explain": "Maximum of sine is 1.",
+                  "explain": "Substitute the time into the model.",
                   "work": "\\(h=10+6(1)\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "State the depth.",
                   "work": "\\(16 m\\)"
                 },
                 {
@@ -8409,19 +8409,19 @@
               "hint": "Solve for \\(t\\), then add to 6 am.",
               "steps": [
                 {
-                  "explain": "Set the depth to 7.",
+                  "explain": "Set the depth equal to the value and isolate sine.",
                   "work": "\\(\\sin\\dfrac{\\pi t}{12}=-\\dfrac12\\)"
                 },
                 {
-                  "explain": "Solve in 0 to \\(2\\pi\\).",
+                  "explain": "List the angles with this sine.",
                   "work": "\\(\\dfrac{\\pi t}{12}=\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Find t.",
+                  "explain": "Solve for \\(t\\).",
                   "work": "\\(t=14,\\ 22\\)"
                 },
                 {
-                  "explain": "Count from 6 am.",
+                  "explain": "Convert to clock times.",
                   "work": "8 pm and 4 am."
                 },
                 {
