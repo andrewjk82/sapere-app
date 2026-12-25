@@ -7850,6 +7850,184 @@
             "number": "24",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "baulkhamhills2023-adv-q23",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line such that its displacement \\(x\\) (metres) from a fixed point O is given by \\(x=\\dfrac{2t^3}{3}-\\dfrac{t^2}{2}-15t+3\\), where \\(t\\) is the time in seconds.",
+          "parts": [
+            {
+              "id": "baulkhamhills2023-adv-q23a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find when the particle comes to rest.",
+              "hint": "At rest means \\(v=0\\).",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(v=2t^2-t-15\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(2t^2-t-15=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\((2t+5)(t-3)=0\\)"
+                },
+                {
+                  "explain": "Time is not negative.",
+                  "work": "\\(t=3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2.5 is the size of the rejected root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "comes to rest",
+                  "note": "\\(v = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "23a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(t=3\\)",
+                "\\(t=2.5\\)",
+                "\\(t=5\\)",
+                "\\(t=\\dfrac14\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q23b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the acceleration of the particle after 2 seconds.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Differentiate v.",
+                  "work": "\\(a=4t-1\\)"
+                },
+                {
+                  "explain": "Substitute \\(t = 2\\).",
+                  "work": "\\(a=4(2)-1\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(a=7\\)"
+                },
+                {
+                  "explain": "Units.",
+                  "work": "\\(7\\ \\text{ms}^{-2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "−9 is the velocity at \\(t = 2\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "acceleration",
+                  "note": "Second derivative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "23b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7\\text{ ms}^{-2}\\)",
+                "\\(-9\\text{ ms}^{-2}\\)",
+                "\\(8\\text{ ms}^{-2}\\)",
+                "\\(-23.7\\text{ ms}^{-2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q23c",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the total distance travelled by the particle in the first 5 seconds.",
+              "hint": "Split at the turning time.",
+              "steps": [
+                {
+                  "explain": "Start.",
+                  "work": "\\(x(0)=3\\)"
+                },
+                {
+                  "explain": "At the turning time.",
+                  "work": "\\(x(3)=-28.5\\)"
+                },
+                {
+                  "explain": "At 5 seconds.",
+                  "work": "\\(x(5)=-\\dfrac76\\)"
+                },
+                {
+                  "explain": "First leg.",
+                  "work": "\\(3-(-28.5)=31.5\\)"
+                },
+                {
+                  "explain": "Second leg.",
+                  "work": "\\(-\\dfrac76-(-28.5)=27\\dfrac13\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(31.5+27\\dfrac13=58\\dfrac56\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(4 \\dfrac{1}{6}\\) is only the change in position."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total distance",
+                  "note": "Add both legs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "23c",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(58\\dfrac56\\) m",
+                "\\(4\\dfrac16\\) m",
+                "\\(31\\dfrac12\\) m",
+                "\\(27\\dfrac13\\) m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "23",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18712,6 +18890,171 @@
             "school": "Barker College",
             "grade": "12",
             "number": "19",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "baulkhamhills2023-adv-q20",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The amount of Cesium-137 (\\(A\\)) after \\(t\\) years can be found using the formula \\(A=A_0e^{kt}\\). Initially there are 50mg of Cesium-137 in a water supply. After 30 years, this amount is halved.",
+          "parts": [
+            {
+              "id": "baulkhamhills2023-adv-q20a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(k=\\dfrac1{30}\\ln(0.5)\\)",
+              "hint": "Use \\(A=25\\) at \\(t=30\\).",
+              "steps": [
+                {
+                  "explain": "Half of 50 is 25 after 30 years.",
+                  "work": "\\(25=50e^{30k}\\)"
+                },
+                {
+                  "explain": "Divide by 50.",
+                  "work": "\\(0.5=e^{30k}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(\\ln0.5=30k\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(k=\\dfrac1{30}\\ln0.5\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Half-life."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "20a",
+                "origin": "teacher"
+              },
+              "answer": "\\(25=50e^{30k}\\Rightarrow e^{30k}=0.5\\Rightarrow k=\\dfrac1{30}\\ln0.5\\)",
+              "manual": true
+            },
+            {
+              "id": "baulkhamhills2023-adv-q20b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "How long will it take for 10mg of Cesium-137 to remain? Give your answer correct to 2 decimal places.",
+              "hint": "Solve \\(10=50e^{kt}\\).",
+              "steps": [
+                {
+                  "explain": "Set \\(A = 10\\).",
+                  "work": "\\(10=50e^{kt}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(0.2=e^{kt}\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(t=\\dfrac{\\ln0.2}{k}\\)"
+                },
+                {
+                  "explain": "Substitute k.",
+                  "work": "\\(t=\\dfrac{30\\ln0.2}{\\ln0.5}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx69.66\\ \\text{years}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others treat the decay as linear or use the wrong ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "remain",
+                  "note": "\\(A = 10\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "20b",
+                "origin": "teacher"
+              },
+              "options": [
+                "69.66 years",
+                "48.00 years",
+                "12.88 years",
+                "99.66 years"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q20c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the rate of decrease of Cesium-137 after 20 years? Give your answer correct to 2 decimal places.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dA}{dt}=50ke^{kt}\\)"
+                },
+                {
+                  "explain": "Substitute k and \\(t = 20\\).",
+                  "work": "\\(50\\times\\dfrac{\\ln0.5}{30}\\times e^{20k}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{dA}{dt}\\approx-0.73\\)"
+                },
+                {
+                  "explain": "The rate of decrease is the positive size.",
+                  "work": "\\(0.73\\ \\text{mg per year}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "31.50 is the amount left. 1.16 is the initial rate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate of decrease",
+                  "note": "\\(dA/dt\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "20c",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.73 mg/year",
+                "31.50 mg/year",
+                "1.16 mg/year",
+                "0.02 mg/year"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "20",
             "origin": "teacher"
           }
         }

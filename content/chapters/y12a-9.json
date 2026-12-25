@@ -10756,6 +10756,57 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "baulkhamhills2023-adv-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The number of heads tossed, \\(X\\), when 3 coins are tossed can be shown in the discrete probability distribution below: \\(P(X=0)=\\dfrac18\\), \\(P(X=1)=\\dfrac38\\), \\(P(X=2)=\\dfrac38\\), \\(P(X=3)=\\dfrac18\\). Which of the following is the expected value of \\(X\\)?",
+          "hint": "\\(E(X)=\\sum xp(x)\\).",
+          "steps": [
+            {
+              "explain": "Write the formula.",
+              "work": "\\(E(X)=\\sum x\\,p(x)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(E(X)=0\\times\\dfrac18+1\\times\\dfrac38+2\\times\\dfrac38+3\\times\\dfrac18\\)"
+            },
+            {
+              "explain": "Add the numerators.",
+              "work": "\\(E(X)=\\dfrac{0+3+6+3}{8}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(E(X)=\\dfrac{12}{8}=1.5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.866 is the standard deviation and 0.75 the variance."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expected value",
+              "note": "Sum of \\(x p(x)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "1.5",
+            "0.866 (3 decimal places)",
+            "0.75",
+            "2.25"
+          ],
+          "answer": 0
         }
       ]
     },

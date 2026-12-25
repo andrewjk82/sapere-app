@@ -14400,6 +14400,180 @@
             "41"
           ],
           "answer": 3
+        },
+        {
+          "id": "baulkhamhills2023-adv-q17",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For the arithmetic sequence \\(507, 501, 495, \\ldots\\), find the:",
+          "parts": [
+            {
+              "id": "baulkhamhills2023-adv-q17a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(15^{\\text{th}}\\) term.",
+              "hint": "\\(T_n=a+(n-1)d\\).",
+              "steps": [
+                {
+                  "explain": "First term and difference.",
+                  "work": "\\(a=507,\\ d=-6\\)"
+                },
+                {
+                  "explain": "Formula.",
+                  "work": "\\(T_{15}=a+14d\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(T_{15}=507-84\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(T_{15}=423\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "417 uses \\(15d\\). 429 uses \\(13d\\)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "term",
+                  "note": "14 steps."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "17a",
+                "origin": "teacher"
+              },
+              "options": [
+                "423",
+                "417",
+                "429",
+                "591"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q17b",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "sum of the first 15 terms.",
+              "hint": "Average of first and last, times 15.",
+              "steps": [
+                {
+                  "explain": "Formula.",
+                  "work": "\\(S_n=\\dfrac n2(a+l)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(S_{15}=\\dfrac{15}{2}(507+423)\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(S_{15}=\\dfrac{15}{2}\\times930\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(S_{15}=6975\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "13950 forgets to halve."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "sum",
+                  "note": "Use the last term 423."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "17b",
+                "origin": "teacher"
+              },
+              "options": [
+                "6975",
+                "6930",
+                "13950",
+                "7605"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q17c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "first term that is below 200.",
+              "hint": "Solve \\(T_n<200\\).",
+              "steps": [
+                {
+                  "explain": "Set up the inequality.",
+                  "work": "\\(507-6(n-1)<200\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-6n<-313\\)"
+                },
+                {
+                  "explain": "Divide and flip the sign.",
+                  "work": "\\(n>52.17\\)"
+                },
+                {
+                  "explain": "First whole number.",
+                  "work": "\\(n=53\\)"
+                },
+                {
+                  "explain": "Find the term.",
+                  "work": "\\(T_{53}=507-6\\times52=195\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "201 is the last term above 200. 53 is the position, not the term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "below",
+                  "note": "Round n up."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "17c",
+                "origin": "teacher"
+              },
+              "options": [
+                "195",
+                "201",
+                "189",
+                "53"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -54397,6 +54571,125 @@
             "\\(2e^{x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "baulkhamhills2023-adv-q15",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A sapling with a height of 50cm is planted in the ground. After 1 week of being planted, it grows 20% of its height. Each week thereafter, it grows 20% of the previous week's growth.",
+          "parts": [
+            {
+              "id": "baulkhamhills2023-adv-q15a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "How much will it grow in the \\(5^{\\text{th}}\\) week?",
+              "hint": "Weekly growth is geometric.",
+              "steps": [
+                {
+                  "explain": "Growth in week 1.",
+                  "work": "\\(T_1=0.2\\times50=10\\)"
+                },
+                {
+                  "explain": "Each later growth is 20% of the one before.",
+                  "work": "\\(r=0.2\\)"
+                },
+                {
+                  "explain": "Use the nth term.",
+                  "work": "\\(T_5=10\\times0.2^4\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(T_5=0.016\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.08 is week 4. 0.4 is week 3. 10 is week 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "grow",
+                  "note": "ar⁴."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15a",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.016 cm",
+                "0.08 cm",
+                "10 cm",
+                "0.4 cm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "baulkhamhills2023-adv-q15b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the maximum height of the tree?",
+              "hint": "Limiting sum plus the starting height.",
+              "steps": [
+                {
+                  "explain": "Total growth is a limiting sum.",
+                  "work": "\\(S=\\dfrac{a}{1-r}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(S=\\dfrac{10}{0.8}=12.5\\)"
+                },
+                {
+                  "explain": "Add the starting height.",
+                  "work": "\\(50+12.5\\)"
+                },
+                {
+                  "explain": "Maximum height.",
+                  "work": "\\(62.5\\ \\text{cm}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "12.5 is only the growth. 60 is the height after one week."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum",
+                  "note": "Don't forget the 50."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+                "school": "Baulkham Hills High School",
+                "grade": "12",
+                "number": "15b",
+                "origin": "teacher"
+              },
+              "options": [
+                "62.5 cm",
+                "12.5 cm",
+                "60 cm",
+                "100 cm"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "15",
+            "origin": "teacher"
+          }
         }
       ]
     },

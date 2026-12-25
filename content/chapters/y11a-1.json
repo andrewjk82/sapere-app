@@ -43,6 +43,61 @@
             "origin": "teacher"
           },
           "xp": 2
+        },
+        {
+          "id": "baulkhamhills2023-adv-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is \\(\\dfrac{4\\sqrt2\\times5\\sqrt{34}}{\\sqrt2+1}\\) fully simplified?",
+          "hint": "Simplify the top, then rationalise.",
+          "steps": [
+            {
+              "explain": "Multiply the numbers and the surds.",
+              "work": "\\(4\\sqrt2\\times5\\sqrt{34}=20\\sqrt{68}\\)"
+            },
+            {
+              "explain": "Simplify the surd.",
+              "work": "\\(20\\sqrt{68}=20\\times2\\sqrt{17}=40\\sqrt{17}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\dfrac{40\\sqrt{17}\\left(\\sqrt2-1\\right)}{\\left(\\sqrt2+1\\right)\\left(\\sqrt2-1\\right)}\\)"
+            },
+            {
+              "explain": "The bottom is \\(2 - 1 = 1\\).",
+              "work": "\\(40\\sqrt{17}\\left(\\sqrt2-1\\right)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(40\\sqrt{34}-40\\sqrt{17}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is not fully simplified. B ignores the denominator. D has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fully simplified",
+              "note": "Rationalise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{20\\sqrt{68}}{\\left(\\sqrt2+1\\right)}\\)",
+            "\\(20\\sqrt{68}\\)",
+            "\\(40\\sqrt{34}-40\\sqrt{17}\\)",
+            "\\(40\\sqrt{34}+40\\sqrt{17}\\)"
+          ],
+          "answer": 2
         }
       ]
     },

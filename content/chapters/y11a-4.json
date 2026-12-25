@@ -9675,6 +9675,57 @@
             "\\(y=2x^2\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "baulkhamhills2023-adv-q26",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For what values does \\(kx^2-2x+2=0\\) have no real roots?",
+          "hint": "Discriminant negative.",
+          "steps": [
+            {
+              "explain": "No real roots when the discriminant is negative.",
+              "work": "\\(\\Delta=b^2-4ac<0\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(4-8k<0\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(8k>4\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(k>\\dfrac12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B gives two real roots."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "no real roots",
+              "note": "Δ \\(< 0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(k>\\dfrac12\\)",
+            "\\(k<\\dfrac12\\)",
+            "\\(k>2\\)",
+            "\\(k<-\\dfrac12\\)"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -23149,6 +23149,112 @@
             "number": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "baulkhamhills2023-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Stephanie bakes cupcakes to sell. The cost \\(C\\), in dollars, for \\(x\\) cupcakes to be produced is given by the equation \\(C=200+2x\\). Each cupcake is then sold for \\(\\$4\\). How many cupcakes does Stephanie need to make to break even?",
+          "hint": "Break even means income equals cost.",
+          "steps": [
+            {
+              "explain": "Each cupcake brings in 4 dollars.",
+              "work": "\\(I=4x\\)"
+            },
+            {
+              "explain": "Break even when income equals cost.",
+              "work": "\\(4x=200+2x\\)"
+            },
+            {
+              "explain": "Subtract \\(2x\\).",
+              "work": "\\(2x=200\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(x=100\\)"
+            },
+            {
+              "explain": "Check both sides.",
+              "work": "\\(I=400,\\quad C=400\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "At 0 and 25 the cost is greater than the income. At 200 there is already a profit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "break even",
+              "note": "Income \\(= cost\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "0",
+            "25",
+            "100",
+            "200"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "baulkhamhills2023-adv-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The time (T) taken to fill a swimming pool (in hours) is inversely proportional to the number of hoses (N) filling it. It takes 8 hours to fill a pool using 3 hoses. How long would it take to fill the same pool using 5 hoses? Assume the flow rate of all of the hoses is the same.",
+          "hint": "Write \\(T=\\dfrac kN\\).",
+          "steps": [
+            {
+              "explain": "Inverse proportion.",
+              "work": "\\(T=\\dfrac kN\\)"
+            },
+            {
+              "explain": "Use the known values.",
+              "work": "\\(8=\\dfrac k3\\)"
+            },
+            {
+              "explain": "Find k.",
+              "work": "\\(k=24\\)"
+            },
+            {
+              "explain": "Use 5 hoses.",
+              "work": "\\(T=\\dfrac{24}{5}=4.8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "13.3 assumes direct proportion."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inversely proportional",
+              "note": "\\(k = TN\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "25",
+            "origin": "teacher"
+          },
+          "options": [
+            "4.8 hours",
+            "13.3 hours",
+            "6 hours",
+            "4.08 hours"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -34438,6 +34544,65 @@
           },
           "answer": "Hyperbola with asymptotes \\(x=-2\\) and \\(y=-1\\), \\(y\\)-intercept \\((0,1)\\) and \\(x\\)-intercept \\((2,0)\\).",
           "manual": true
+        },
+        {
+          "id": "baulkhamhills2023-adv-q8",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Which of the following is the domain and range of \\(y=\\dfrac{x^2+1}{x^2-1}\\)?",
+          "hint": "Find where the denominator is zero, then the possible outputs.",
+          "steps": [
+            {
+              "explain": "The denominator cannot be zero.",
+              "work": "\\(x\\ne\\pm1\\)"
+            },
+            {
+              "explain": "The domain is the union of three intervals.",
+              "work": "\\((-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)\\)"
+            },
+            {
+              "explain": "Rewrite the function.",
+              "work": "\\(y=1+\\dfrac{2}{x^2-1}\\)"
+            },
+            {
+              "explain": "Outside \\(\\pm 1\\) the fraction is positive.",
+              "work": "\\(y>1\\)"
+            },
+            {
+              "explain": "Between \\(\\pm 1\\) the outputs are at most −1.",
+              "work": "\\(y\\le-1\\)"
+            },
+            {
+              "explain": "So A is the best choice.",
+              "work": "Strictly, \\(y = -1\\) is reached at \\(x = 0\\), so that end should be closed."
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Intersections (∩) of separate intervals are empty. Negative outputs exist, so (0, ∞) is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Union, not intersection."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain: \\(x\\in(-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)\\). Range: \\(y\\in(-\\infty,-1)\\cup(1,\\infty)\\)",
+            "Domain: \\(x\\in(-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)\\). Range: \\(y\\in(0,\\infty)\\)",
+            "Domain: \\(x\\in(-\\infty,-1)\\cap(-1,1)\\cap(1,\\infty)\\). Range: \\(y\\in(-\\infty,-1)\\cap(1,\\infty)\\)",
+            "Domain: \\(x\\in(-\\infty,-1)\\cap(-1,1)\\cap(1,\\infty)\\). Range: \\(y\\in(0,\\infty)\\)"
+          ],
+          "answer": 0
         }
       ]
     },

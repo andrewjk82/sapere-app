@@ -57,6 +57,7 @@ export const PAPERS = [
   ['amity2022-adv', 'Amity', 2022, 12, 'Trial', A],
   ['ascham2023-adv', 'Ascham', 2023, 12, 'Trial', A],
   ['barker2022-adv', 'Barker', 2022, 12, 'Trial', A],
+  ['baulkhamhills2023-adv', 'Baulkham Hills', 2023, 12, 'Trial', A],
   ['abbotsleigh2025-ext2', 'Abbotsleigh', 2025, 12, 'Trial', E2],
   ['amity2020-ma', 'Amity College', 2020, 12, 'Trial', A],
   ['amity2021-ma', 'Amity College', 2021, 12, 'Trial', A],

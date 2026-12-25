@@ -21200,6 +21200,57 @@
             "\\(f(x)=6e^{x^2}-2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "baulkhamhills2023-adv-q12d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate the following: \\(y=\\dfrac{e^x}{10x-1}\\).",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Quotient rule.",
+              "work": "\\(y'=\\dfrac{vu'-uv'}{v^2}\\)"
+            },
+            {
+              "explain": "Here u and v.",
+              "work": "\\(u=e^x,\\ v=10x-1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(y'=\\dfrac{(10x-1)e^x-10e^x}{(10x-1)^2}\\)"
+            },
+            {
+              "explain": "Factor out the exponential.",
+              "work": "\\(y'=\\dfrac{e^x(10x-11)}{(10x-1)^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B adds instead of subtracting. D forgets the square."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Quotient rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{e^x(10x-11)}{(10x-1)^2}\\)",
+            "\\(\\dfrac{e^x(10x+9)}{(10x-1)^2}\\)",
+            "\\(\\dfrac{e^x}{10}\\)",
+            "\\(\\dfrac{e^x(10x-11)}{10x-1}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -24910,6 +24961,57 @@
             "\\(18-\\dfrac{40}{\\ln3}\\)",
             "\\(\\dfrac{80}{\\ln3}-18\\)",
             "\\(\\dfrac{40}{\\ln3}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "baulkhamhills2023-adv-q21b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the following indefinite integral: \\(\\int8^{(5x-3)}\\,dx\\)",
+          "hint": "Divide by \\(5\\ln8\\).",
+          "steps": [
+            {
+              "explain": "Rule for a general base.",
+              "work": "\\(\\int a^{kx+b}dx=\\dfrac{a^{kx+b}}{k\\ln a}+C\\)"
+            },
+            {
+              "explain": "Identify a and k.",
+              "work": "\\(a=8,\\ k=5\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{8^{5x-3}}{5\\ln8}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{5\\ln8\\times8^{5x-3}}{5\\ln8}=8^{5x-3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the 5. C differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "integral",
+              "note": "k ln a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "21b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{8^{5x-3}}{5\\ln8}+C\\)",
+            "\\(\\dfrac{8^{5x-3}}{\\ln8}+C\\)",
+            "\\(5\\ln8\\times8^{5x-3}+C\\)",
+            "\\(\\dfrac{8^{5x-2}}{5x-2}+C\\)"
           ],
           "answer": 0
         }

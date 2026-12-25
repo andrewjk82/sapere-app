@@ -2122,6 +2122,57 @@
             "\\(\\dfrac{3}{2x}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "baulkhamhills2023-adv-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate the following: \\(y=5x^4-14x^2+3\\).",
+          "hint": "Power rule on each term.",
+          "steps": [
+            {
+              "explain": "Power rule.",
+              "work": "\\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)"
+            },
+            {
+              "explain": "First term.",
+              "work": "\\(5x^4\\to20x^3\\)"
+            },
+            {
+              "explain": "Second term.",
+              "work": "\\(-14x^2\\to-28x\\)"
+            },
+            {
+              "explain": "The constant disappears.",
+              "work": "\\(\\dfrac{dy}{dx}=20x^3-28x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others keep the constant or the powers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Term by term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(20x^3-28x\\)",
+            "\\(20x^3-28x+3\\)",
+            "\\(5x^3-14x\\)",
+            "\\(20x^4-28x^2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11222,6 +11273,57 @@
             "\\(\\dfrac{1}{2\\sqrt{3+x^2}}\\)",
             "\\(\\dfrac{2x}{\\sqrt{3+x^2}}\\)",
             "\\(x\\sqrt{3+x^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "baulkhamhills2023-adv-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate the following: \\(y=(8-5x)^4\\).",
+          "hint": "Chain rule.",
+          "steps": [
+            {
+              "explain": "Let u be the bracket.",
+              "work": "\\(u=8-5x,\\ y=u^4\\)"
+            },
+            {
+              "explain": "Differentiate each.",
+              "work": "\\(\\dfrac{dy}{du}=4u^3,\\quad\\dfrac{du}{dx}=-5\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(4u^3\\times(-5)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(-20(8-5x)^3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the inner derivative. C loses the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School 2023 Trial HSC Mathematics Advanced",
+            "school": "Baulkham Hills High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-20(8-5x)^3\\)",
+            "\\(4(8-5x)^3\\)",
+            "\\(20(8-5x)^3\\)",
+            "\\(-5(8-5x)^3\\)"
           ],
           "answer": 0
         }
