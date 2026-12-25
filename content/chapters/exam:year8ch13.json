@@ -20,21 +20,87 @@
               "type": "review",
               "stem": "a) Draw the diagonals $PR$ and $QS$, and label their intersection $T$.",
               "answer": "Verify that the student drew the diagonals intersecting at $T$.",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Draw two parallel lines as opposite sides.",
+                  "work": "\\(PQ\\parallel SR\\)"
+                },
+                {
+                  "explain": "Use both ruler edges for other sides.",
+                  "work": "\\(PS\\parallel QR\\)"
+                },
+                {
+                  "explain": "Label the four corners in order.",
+                  "work": "\\(P,Q,R,S\\)"
+                },
+                {
+                  "explain": "Join each pair of opposite corners.",
+                  "work": "\\(PR,\\ QS\\)"
+                },
+                {
+                  "explain": "Mark the point where the diagonals cross.",
+                  "work": "\\(T=PR\\cap QS\\)"
+                }
+              ]
             },
             {
               "id": "y8-13a-q7b",
               "type": "review",
               "stem": "b) Draw the circle with centre $T$ passing through $P$. Does it go through $R$? What property of the parallelogram does this illustrate?",
               "answer": "Yes, it goes through $R$. This illustrates that the diagonals of a parallelogram bisect each other (i.e. $PT = TR$).",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The diagonals of a parallelogram bisect each other.",
+                  "work": "\\(PT=TR\\)"
+                },
+                {
+                  "explain": "Place the compass point at the crossing.",
+                  "work": "\\(\\text{centre }T\\)"
+                },
+                {
+                  "explain": "Set the radius to reach the corner.",
+                  "work": "\\(r=PT\\)"
+                },
+                {
+                  "explain": "The opposite corner is the same distance away.",
+                  "work": "\\(TR=r\\)"
+                },
+                {
+                  "explain": "So the circle also passes through it.",
+                  "work": "Yes, it passes through \\(R\\)."
+                }
+              ]
             },
             {
               "id": "y8-13a-q7c",
               "type": "review",
               "stem": "c) Draw a second circle with centre $T$ passing through $Q$. Does it go through $S$? Why or why not?",
               "answer": "Yes, it goes through $S$. Since the diagonals bisect each other, the distance $QT$ equals $TS$, meaning $S$ is at the same distance from the centre $T$ as $Q$.",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The diagonals of a parallelogram bisect each other.",
+                  "work": "\\(QT=TS\\)"
+                },
+                {
+                  "explain": "Place the compass point at the crossing.",
+                  "work": "\\(\\text{centre }T\\)"
+                },
+                {
+                  "explain": "Set the radius to reach the corner.",
+                  "work": "\\(r=QT\\)"
+                },
+                {
+                  "explain": "The opposite corner is the same distance away.",
+                  "work": "\\(TS=r\\)"
+                },
+                {
+                  "explain": "So the circle also passes through it.",
+                  "work": "Yes, it passes through \\(S\\)."
+                }
+              ]
             }
           ],
           "answer": "See solution for detailed verification and answers.",
@@ -134,14 +200,62 @@
               "type": "review",
               "stem": "a) Prove that $\\triangle PQR \\equiv \\triangle RSP$.",
               "answer": "In $\\triangle PQR$ and $\\triangle RSP$:\n1. $PQ = RS$ (given)\n2. $QR = SP$ (given)\n3. $PR = RP$ (common side)\nTherefore, $\\triangle PQR \\equiv \\triangle RSP$ (SSS).",
-              "xp": 4
+              "xp": 4,
+              "steps": [
+                {
+                  "explain": "List the first pair of equal sides.",
+                  "work": "\\(PQ=RS\\quad\\text{(given)}\\)"
+                },
+                {
+                  "explain": "List the second pair of equal sides.",
+                  "work": "\\(QR=SP\\quad\\text{(given)}\\)"
+                },
+                {
+                  "explain": "The diagonal belongs to both of triangles.",
+                  "work": "\\(PR=RP\\quad\\text{(common)}\\)"
+                },
+                {
+                  "explain": "Three pairs of sides match each other.",
+                  "work": "\\(\\text{SSS}\\)"
+                },
+                {
+                  "explain": "Write the congruence with vertices in order.",
+                  "work": "\\(\\triangle PQR\\equiv\\triangle RSP\\)"
+                }
+              ]
             },
             {
               "id": "y8-13a-q10b",
               "type": "review",
               "stem": "b) Hence show that $PQ \\parallel SR$ and $PS \\parallel QR$, and hence that $PQRS$ is a parallelogram.",
               "answer": "Since $\\triangle PQR \\equiv \\triangle RSP$, corresponding angles are equal: $\\angle QPR = \\angle SRP$. Since these alternate interior angles are equal, $PQ \\parallel SR$. Similarly, $\\angle PRQ = \\angle RPS \\implies PS \\parallel QR$. Since both pairs of opposite sides are parallel, $PQRS$ is a parallelogram.",
-              "xp": 4
+              "xp": 4,
+              "steps": [
+                {
+                  "explain": "Start from the congruence proved above.",
+                  "work": "\\(\\triangle PQR\\equiv\\triangle RSP\\)"
+                },
+                {
+                  "explain": "Matching angles in congruent triangles are equal.",
+                  "work": "\\(\\angle QPR=\\angle SRP\\)"
+                },
+                {
+                  "explain": "These are alternate angles, so lines parallel.",
+                  "work": "\\(PQ\\parallel SR\\)"
+                },
+                {
+                  "explain": "Take the other pair of matching angles.",
+                  "work": "\\(\\angle PRQ=\\angle RPS\\)"
+                },
+                {
+                  "explain": "Equal alternate angles give the second pair.",
+                  "work": "\\(QR\\parallel PS\\)"
+                },
+                {
+                  "explain": "Both pairs of opposite sides are parallel.",
+                  "work": "\\(PQRS\\) is a parallelogram."
+                }
+              ]
             }
           ],
           "answer": "See proofs for parts a and b."

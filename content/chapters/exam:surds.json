@@ -23,7 +23,29 @@
           "answer": 0,
           "hint": "Exclusive inequality uses round brackets.",
           "solution": "$x < 5$ means everything from negative infinity up to 5 (not included).",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Read the given inequality or interval carefully.",
+              "work": "\\(x<5\\)"
+            },
+            {
+              "explain": "Find which values the statement allows.",
+              "work": "\\(\\text{all numbers below }5\\)"
+            },
+            {
+              "explain": "Round brackets leave an endpoint out.",
+              "work": "\\(5\\ \\text{excluded: })\\)"
+            },
+            {
+              "explain": "Infinity is never included in an interval.",
+              "work": "\\((-\\infty\\)"
+            },
+            {
+              "explain": "Write the answer using the correct notation.",
+              "work": "\\((-\\infty,5)\\)"
+            }
+          ]
         },
         {
           "id": "s2a_12",
@@ -36,10 +58,32 @@
             "$( -\\infty, -4)$",
             "$( -\\infty, -4]$"
           ],
-          "answer": null,
+          "answer": 0,
           "hint": "Greater than means towards positive infinity.",
           "solution": "$x > -4$ starts at -4 (not included).",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Read the given inequality or interval carefully.",
+              "work": "\\(x>-4\\)"
+            },
+            {
+              "explain": "Find which values the statement allows.",
+              "work": "\\(\\text{all numbers above }-4\\)"
+            },
+            {
+              "explain": "Round brackets leave an endpoint out.",
+              "work": "\\(-4\\ \\text{excluded: }(\\)"
+            },
+            {
+              "explain": "Infinity is never included in an interval.",
+              "work": "\\(\\infty)\\)"
+            },
+            {
+              "explain": "Write the answer using the correct notation.",
+              "work": "\\((-4,\\infty)\\)"
+            }
+          ]
         },
         {
           "id": "s2a_15",
@@ -55,7 +99,29 @@
           "answer": 0,
           "hint": "Infinity means no upper bound.",
           "solution": "$x > 3$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Read the given inequality or interval carefully.",
+              "work": "\\((3,\\infty)\\)"
+            },
+            {
+              "explain": "Find which values the statement allows.",
+              "work": "\\(\\text{all numbers above }3\\)"
+            },
+            {
+              "explain": "Round brackets leave an endpoint out.",
+              "work": "\\(3\\ \\text{excluded}\\)"
+            },
+            {
+              "explain": "Infinity is never included in an interval.",
+              "work": "\\(\\text{no upper limit}\\)"
+            },
+            {
+              "explain": "Write the answer using the correct notation.",
+              "work": "\\(x>3\\)"
+            }
+          ]
         }
       ]
     }

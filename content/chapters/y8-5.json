@@ -13138,7 +13138,29 @@
               "stem": "a) Find the size of $\\angle BAC$.",
               "answer": "80°",
               "solution": "1. $\\triangle ABC$ is isosceles with $AB = AC$, so the base angles are equal: $\\angle ACB = \\angle ABC = 50^\\circ$.\n2. The sum of angles in a triangle is $180^\\circ$, so:\n   $$\\angle BAC = 180^\\circ - 50^\\circ - 50^\\circ = 80^\\circ$$",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Equal sides give equal base angles.",
+                  "work": "\\(AB=AC\\Rightarrow\\angle ACB=\\angle ABC\\)"
+                },
+                {
+                  "explain": "Use the angle that was given.",
+                  "work": "\\(\\angle ACB=50^\\circ\\)"
+                },
+                {
+                  "explain": "The angles of a triangle total.",
+                  "work": "\\(\\angle BAC+50^\\circ+50^\\circ=180^\\circ\\)"
+                },
+                {
+                  "explain": "Add the two known base angles.",
+                  "work": "\\(\\angle BAC+100^\\circ=180^\\circ\\)"
+                },
+                {
+                  "explain": "Subtract to find the angle required.",
+                  "work": "\\(\\angle BAC=80^\\circ\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q2a_acb",
@@ -13146,7 +13168,29 @@
               "stem": "a) Find the size of $\\angle ACB$.",
               "answer": "50°",
               "solution": "$\\triangle ABC$ is isosceles with $AB = AC$, so the base angles are equal:\n$$\\angle ACB = \\angle ABC = 50^\\circ$$",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The triangle has two equal sides.",
+                  "work": "\\(AB=AC\\)"
+                },
+                {
+                  "explain": "Those sides meet at vertex A.",
+                  "work": "\\(\\text{base }BC\\)"
+                },
+                {
+                  "explain": "Base angles of isosceles triangles match.",
+                  "work": "\\(\\angle ACB=\\angle ABC\\)"
+                },
+                {
+                  "explain": "Read the given base angle value.",
+                  "work": "\\(\\angle ABC=50^\\circ\\)"
+                },
+                {
+                  "explain": "So the other base angle matches.",
+                  "work": "\\(\\angle ACB=50^\\circ\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q2b_fic",
@@ -13154,7 +13198,29 @@
               "stem": "b) Find the size of $\\angle FIC$.",
               "answer": "50°",
               "solution": "Since $DI \\parallel AF$ (which is line $AC$), the corresponding angles are equal:\n$$\\angle FIC = \\angle ACB = 50^\\circ$$",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Use the parallel lines that were given.",
+                  "work": "\\(FI\\parallel AD\\)"
+                },
+                {
+                  "explain": "The line AD lies along AB.",
+                  "work": "\\(FI\\parallel AB\\)"
+                },
+                {
+                  "explain": "Corresponding angles on BC are equal.",
+                  "work": "\\(\\angle FIC=\\angle ABC\\)"
+                },
+                {
+                  "explain": "Substitute the given angle size for this question.",
+                  "work": "\\(\\angle FIC=\\angle ABC=50^\\circ\\)"
+                },
+                {
+                  "explain": "State the size of the angle.",
+                  "work": "\\(\\angle FIC=50^\\circ\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q2b_proof",
@@ -13162,7 +13228,29 @@
               "stem": "b) Prove that $\\triangle FIC$ is isosceles.",
               "answer": "Proof: Since FI || AC, the corresponding angles are equal, and the base angles are equal.",
               "solution": "1. Since $FI \\parallel AC$, the corresponding angle $\\angle FIC = \\angle ACB = 50^\\circ$.\n2. Since $\\angle FCI = \\angle ACB = 50^\\circ$, the triangle $\\triangle FIC$ has two equal angles:\n   $$\\angle FIC = \\angle FCI = 50^\\circ$$\n3. Since it has two equal angles, $\\triangle FIC$ is an isosceles triangle with $FI = FC$.",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "FI is parallel to the side AB.",
+                  "work": "\\(FI\\parallel AB\\)"
+                },
+                {
+                  "explain": "Corresponding angles give one base angle.",
+                  "work": "\\(\\angle FIC=\\angle ABC=50^\\circ\\)"
+                },
+                {
+                  "explain": "The triangle ABC is isosceles already.",
+                  "work": "\\(\\angle FCI=\\angle ACB=50^\\circ\\)"
+                },
+                {
+                  "explain": "Two angles of triangle FIC match.",
+                  "work": "\\(\\angle FIC=\\angle FCI\\)"
+                },
+                {
+                  "explain": "Equal angles face equal sides here.",
+                  "work": "\\(FI=FC\\), so \\(\\triangle FIC\\) is isosceles."
+                }
+              ]
             },
             {
               "id": "y8-5i-q2c",
@@ -13170,7 +13258,29 @@
               "stem": "c) Prove that $DB = DI$.",
               "answer": "Proof: Since DI || AC, the corresponding angle equals the base angle, making DB = DI.",
               "solution": "1. Since $DI \\parallel AC$, the corresponding angle $\\angle DIB = \\angle ACB = 50^\\circ$.\n2. We are given $\\angle DBI = \\angle ABC = 50^\\circ$.\n3. In $\\triangle DIB$, we have two equal angles:\n   $$\\angle DIB = \\angle DBI = 50^\\circ$$\n4. Therefore, $\\triangle DIB$ is an isosceles triangle, which proves that the opposite sides are equal:\n   $$DB = DI$$",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "DI is parallel to the side AC.",
+                  "work": "\\(DI\\parallel AC\\)"
+                },
+                {
+                  "explain": "Corresponding angles along BC are equal.",
+                  "work": "\\(\\angle DIB=\\angle ACB\\)"
+                },
+                {
+                  "explain": "The base angles of ABC match.",
+                  "work": "\\(\\angle ACB=\\angle DBI=50^\\circ\\)"
+                },
+                {
+                  "explain": "So triangle DBI has equal angles.",
+                  "work": "\\(\\angle DIB=\\angle DBI\\)"
+                },
+                {
+                  "explain": "Equal angles face equal sides here.",
+                  "work": "\\(DB=DI\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q2d_gif",
@@ -13342,7 +13452,29 @@
               "stem": "a) Let $\\angle ABC$ be $\\alpha$. Express the size of $\\angle AOC$ in terms of $\\alpha$.",
               "answer": "2α",
               "solution": "By the circle theorem, the angle subtended by an arc at the centre is twice the angle subtended at the circumference:\n$$\\angle AOC = 2\\alpha$$",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Both angles stand on arc AC.",
+                  "work": "\\(\\angle AOC\\ \\text{and}\\ \\angle ABC\\)"
+                },
+                {
+                  "explain": "One is at the centre point.",
+                  "work": "\\(\\angle AOC\\)"
+                },
+                {
+                  "explain": "The other is on the circumference.",
+                  "work": "\\(\\angle ABC=\\alpha\\)"
+                },
+                {
+                  "explain": "The centre angle is twice the other.",
+                  "work": "\\(\\angle AOC=2\\times\\angle ABC\\)"
+                },
+                {
+                  "explain": "Substitute the letter into this result.",
+                  "work": "\\(\\angle AOC=2\\alpha\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q3b",
@@ -13350,7 +13482,29 @@
               "stem": "b) Let $\\angle ACB$ be $\\beta$. Express the size of $\\angle AOB$ in terms of $\\beta$.",
               "answer": "2β",
               "solution": "By the circle theorem, the angle subtended by an arc at the centre is twice the angle subtended at the circumference:\n$$\\angle AOB = 2\\beta$$",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Both angles stand on arc AB.",
+                  "work": "\\(\\angle AOB\\ \\text{and}\\ \\angle ACB\\)"
+                },
+                {
+                  "explain": "One is at the centre point.",
+                  "work": "\\(\\angle AOB\\)"
+                },
+                {
+                  "explain": "The other is on the circumference.",
+                  "work": "\\(\\angle ACB=\\beta\\)"
+                },
+                {
+                  "explain": "The centre angle is twice the other.",
+                  "work": "\\(\\angle AOB=2\\times\\angle ACB\\)"
+                },
+                {
+                  "explain": "Substitute the letter into this result.",
+                  "work": "\\(\\angle AOB=2\\beta\\)"
+                }
+              ]
             },
             {
               "id": "y8-5i-q3c_proof",
@@ -13358,7 +13512,29 @@
               "stem": "c) Prove that $\\triangle ABC$ is a right-angled triangle.",
               "answer": "Proof: The angle in a semicircle is a right angle, which is 90 degrees.",
               "solution": "1. The line $BC$ passes through the centre of the circle $O$, meaning $BC$ is a diameter.\n2. The angle $\\angle BAC$ is subtended by the diameter $BC$ at the circumference.\n3. By the angle in a semicircle theorem, $\\angle BAC = 90^\\circ$.\n4. Therefore, $\\triangle ABC$ is a right-angled triangle with the right angle at $A$.",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "O lies on BC, so angles add.",
+                  "work": "\\(\\angle AOC+\\angle AOB=180^\\circ\\)"
+                },
+                {
+                  "explain": "Substitute the results from earlier parts.",
+                  "work": "\\(2\\alpha+2\\beta=180^\\circ\\)"
+                },
+                {
+                  "explain": "Divide both sides by two here.",
+                  "work": "\\(\\alpha+\\beta=90^\\circ\\)"
+                },
+                {
+                  "explain": "Use the angle sum of triangle ABC.",
+                  "work": "\\(\\angle BAC=180^\\circ-(\\alpha+\\beta)\\)"
+                },
+                {
+                  "explain": "Substitute the sum just found for this question.",
+                  "work": "\\(\\angle BAC=90^\\circ\\), so it is right-angled."
+                }
+              ]
             },
             {
               "id": "y8-5i-q3c_names",

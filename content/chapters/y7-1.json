@@ -90,7 +90,29 @@
           "answer": 0,
           "solution": "1. **Clear fractions** by multiplying every term by the LCM of 4, 3, 6, and 12, which is **12**:\n$$12 \\cdot \\frac{1}{4}(x - 2) - 12 \\cdot \\frac{2}{3}(x - 5) = 12 \\cdot \\frac{1}{6}(x - 3) + 12 \\cdot \\frac{7}{12}$$\n$$3(x - 2) - 8(x - 5) = 2(x - 3) + 7$$\n\n2. **Expand**:\n$$3x - 6 - 8x + 40 = 2x - 6 + 7$$\n$$-5x + 34 = 2x + 1$$\n\n3. **Solve for $x$**:\n$$34 - 1 = 2x + 5x$$\n$$33 = 7x$$\n$$x = \\frac{33}{7}$$",
           "timeLimit": 60,
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Multiply every term by twelve for this question.",
+              "work": "\\(3(x-2)-8(x-5)=2(x-3)+7\\)"
+            },
+            {
+              "explain": "Expand the brackets on both sides.",
+              "work": "\\(3x-6-8x+40=2x-6+7\\)"
+            },
+            {
+              "explain": "Collect like terms on each side.",
+              "work": "\\(-5x+34=2x+1\\)"
+            },
+            {
+              "explain": "Move the letter terms to one side.",
+              "work": "\\(33=7x\\)"
+            },
+            {
+              "explain": "Divide to find the unknown value.",
+              "work": "\\(x=\\dfrac{33}{7}\\)"
+            }
+          ]
         },
         {
           "id": "pFTecJtVzDyH39qoZ9eO",
@@ -111,6 +133,28 @@
             {
               "text": "How many minutes",
               "note": "There are 60 minutes in an hour — multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "One hour contains sixty minutes exactly.",
+              "work": "\\(1\\ \\text{h}=60\\ \\text{min}\\)"
+            },
+            {
+              "explain": "The school day lasts seven hours.",
+              "work": "\\(7\\ \\text{h}\\)"
+            },
+            {
+              "explain": "Multiply hours by minutes per hour.",
+              "work": "\\(7\\times60\\)"
+            },
+            {
+              "explain": "Work out this product carefully for this question.",
+              "work": "\\(420\\)"
+            },
+            {
+              "explain": "State the answer with its unit.",
+              "work": "\\(420\\ \\text{minutes}\\)"
             }
           ]
         }

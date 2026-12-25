@@ -92,6 +92,28 @@
               "text": "Factorise: $9m^2 - 12mn + 4n^2$",
               "note": "Factor out any common factor first, then use A² − B² = (A − B)(A + B); confirm both terms are squares."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Check the first and last terms.",
+              "work": "\\(9m^2=(3m)^2,\\ 4n^2=(2n)^2\\)"
+            },
+            {
+              "explain": "Check the middle term of pattern.",
+              "work": "\\(2(3m)(2n)=12mn\\)"
+            },
+            {
+              "explain": "The middle sign is negative here.",
+              "work": "\\((a-b)^2=a^2-2ab+b^2\\)"
+            },
+            {
+              "explain": "Substitute the two terms into pattern.",
+              "work": "\\((3m-2n)^2\\)"
+            },
+            {
+              "explain": "Expand again to check the result.",
+              "work": "\\(9m^2-12mn+4n^2\\)"
+            }
           ]
         },
         {
@@ -140,6 +162,32 @@
             {
               "text": "Find a number such that if $4, 12$ and $28$ are added separately to it, the product of the first and third results is equal to the square of the second",
               "note": "Choose a variable for the unknown, translate the stated relationship into an equation, and solve it."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be a letter.",
+              "work": "\\(n+4,\\ n+12,\\ n+28\\)"
+            },
+            {
+              "explain": "Write the condition as an equation.",
+              "work": "\\((n+4)(n+28)=(n+12)^2\\)"
+            },
+            {
+              "explain": "Expand both sides of the equation.",
+              "work": "\\(n^2+32n+112=n^2+24n+144\\)"
+            },
+            {
+              "explain": "Cancel the squares and collect terms.",
+              "work": "\\(8n=32\\)"
+            },
+            {
+              "explain": "Divide to find the number required.",
+              "work": "\\(n=4\\)"
+            },
+            {
+              "explain": "Check the three results in condition.",
+              "work": "\\(8\\times32=256=16^2\\)"
             }
           ]
         }

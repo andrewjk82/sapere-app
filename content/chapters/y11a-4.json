@@ -2197,7 +2197,29 @@
           "meta": {
             "course": "Advanced"
           },
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Start with the inequality that was given.",
+              "work": "\\(-2x\\ge-10\\)"
+            },
+            {
+              "explain": "Divide both sides by negative two.",
+              "work": "\\(x\\ ?\\ \\dfrac{-10}{-2}\\)"
+            },
+            {
+              "explain": "Dividing by a negative reverses the sign.",
+              "work": "\\(x\\le5\\)"
+            },
+            {
+              "explain": "Check a value inside the answer.",
+              "work": "\\(x=0:\\ 0\\ge-10\\)"
+            },
+            {
+              "explain": "Check a value outside the answer.",
+              "work": "\\(x=6:\\ -12\\ge-10\\ \\text{is false}\\)"
+            }
+          ]
         },
         {
           "id": "JukEmuzN0RMnvBlu6LlQ",
@@ -3807,7 +3829,29 @@
           "meta": {
             "course": "Advanced"
           },
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the two ends of the inequality.",
+              "work": "\\(-4,\\ 2\\)"
+            },
+            {
+              "explain": "The equal signs include both endpoints.",
+              "work": "\\(\\le\\)"
+            },
+            {
+              "explain": "Included endpoints are drawn as filled circles.",
+              "work": "\\(\\bullet\\ \\text{at }-4\\ \\text{and }2\\)"
+            },
+            {
+              "explain": "Every value between them is allowed.",
+              "work": "\\(-4\\le x\\le2\\)"
+            },
+            {
+              "explain": "Choose the graph with these features.",
+              "work": "A segment from \\(-4\\) to \\(2\\) with filled circles at both ends."
+            }
+          ]
         },
         {
           "id": "t64yfaYlVFfhteqiaSjT",

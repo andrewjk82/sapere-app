@@ -4059,20 +4059,24 @@
           "solution": "Verify that the student drew the diagonals intersecting at \\(T\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "Draw two parallel lines as opposite sides.",
+              "work": "\\(PQ\\parallel SR\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Use both ruler edges for other sides.",
+              "work": "\\(PS\\parallel QR\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "Verify that the student drew the diagonals intersecting at \\(T\\)."
+              "explain": "Label the four corners in order.",
+              "work": "\\(P,Q,R,S\\)"
             },
             {
-              "explain": "Final answer: Verify that the student drew the diagonals intersecting at \\(T\\).. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "Verify that the student drew the diagonals intersecting at \\(T\\)."
+              "explain": "Join each pair of opposite corners.",
+              "work": "\\(PR,\\ QS\\)"
+            },
+            {
+              "explain": "Mark the point where the diagonals cross.",
+              "work": "\\(T=PR\\cap QS\\)"
             }
           ],
           "manual": true,
@@ -4089,20 +4093,24 @@
           "solution": "Yes, it goes through \\(R\\).\nThis illustrates that the diagonals of a parallelogram bisect each other (i.e.\n\\(PT = TR\\)).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "The diagonals of a parallelogram bisect each other.",
+              "work": "\\(PT=TR\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Place the compass point at the crossing.",
+              "work": "\\(\\text{centre }T\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "Yes, it goes through \\(R\\).\nThis illustrates that the diagonals of a parallelogram bisect each other (i.e.\n\\(PT = TR\\))."
+              "explain": "Set the radius to reach the corner.",
+              "work": "\\(r=PT\\)"
             },
             {
-              "explain": "Final answer: Yes, it goes through \\(R\\).\nThis illustrates that the diagonals of a parallelogram bisect each other (i.e.\n\\(PT = TR\\)).. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "Yes, it goes through \\(R\\).\nThis illustrates that the diagonals of a parallelogram bisect each other (i.e.\n\\(PT = TR\\))."
+              "explain": "The opposite corner is the same distance away.",
+              "work": "\\(TR=r\\)"
+            },
+            {
+              "explain": "So the circle also passes through it.",
+              "work": "Yes, it passes through \\(R\\)."
             }
           ],
           "manual": true,
@@ -4119,20 +4127,24 @@
           "solution": "Yes, it goes through \\(S\\).\nSince the diagonals bisect each other, the distance \\(QT\\) equals \\(TS\\), meaning \\(S\\) is at the same distance from the centre \\(T\\) as \\(Q\\).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "The diagonals of a parallelogram bisect each other.",
+              "work": "\\(QT=TS\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Place the compass point at the crossing.",
+              "work": "\\(\\text{centre }T\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "Yes, it goes through \\(S\\).\nSince the diagonals bisect each other, the distance \\(QT\\) equals \\(TS\\), meaning \\(S\\) is at the same distance from the centre \\(T\\) as \\(Q\\)."
+              "explain": "Set the radius to reach the corner.",
+              "work": "\\(r=QT\\)"
             },
             {
-              "explain": "Final answer: Yes, it goes through \\(S\\).\nSince the diagonals bisect each other, the distance \\(QT\\) equals \\(TS\\), meaning \\(S\\) is at the same distance from the centre \\(T\\) as \\(Q\\).. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "Yes, it goes through \\(S\\).\nSince the diagonals bisect each other, the distance \\(QT\\) equals \\(TS\\), meaning \\(S\\) is at the same distance from the centre \\(T\\) as \\(Q\\)."
+              "explain": "The opposite corner is the same distance away.",
+              "work": "\\(TS=r\\)"
+            },
+            {
+              "explain": "So the circle also passes through it.",
+              "work": "Yes, it passes through \\(S\\)."
             }
           ],
           "manual": true,
@@ -4428,20 +4440,24 @@
           "solution": "\\angle W + \\angle X + \\angle Y + \\angle Z = 360^\\circ \\implies 2\\theta + 2\\phi = 360^\\circ \\implies \\theta + \\phi = 180^\\circ.",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "The four angles of a quadrilateral total.",
+              "work": "\\(\\angle W+\\angle X+\\angle Y+\\angle Z=360^\\circ\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Substitute the letters for the equal pairs.",
+              "work": "\\(\\theta+\\phi+\\theta+\\phi=360^\\circ\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(\\angle W + \\angle X + \\angle Y + \\angle Z = 360^\\circ \\implies 2\\theta + 2\\phi = 360^\\circ \\implies \\theta + \\phi = 180^\\circ.\\)"
+              "explain": "Collect the like terms on the left.",
+              "work": "\\(2\\theta+2\\phi=360^\\circ\\)"
             },
             {
-              "explain": "Final answer: \\angle W + \\angle X + \\angle Y + \\angle Z = 360^\\circ \\implies 2\\theta + 2\\phi = 360^\\circ \\implies \\theta + \\phi = 180^\\circ.. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(\\angle W + \\angle X + \\angle Y + \\angle Z = 360^\\circ \\implies 2\\theta + 2\\phi = 360^\\circ \\implies \\theta + \\phi = 180^\\circ.\\)"
+              "explain": "Take out the common factor of two.",
+              "work": "\\(2(\\theta+\\phi)=360^\\circ\\)"
+            },
+            {
+              "explain": "Divide both sides of equation by two.",
+              "work": "\\(\\theta+\\phi=180^\\circ\\)"
             }
           ],
           "manual": true,
@@ -4458,20 +4474,24 @@
           "solution": "Since \\(\\angle W + \\angle X = 180^\\circ\\), co-interior angles are supplementary, so \\(XY \\parallel WZ\\).\nSimilarly, since \\(\\angle W + \\angle Z = 180^\\circ\\), \\(WX \\parallel YZ\\).\nSince both pairs of opposite sides are parallel, \\(WXYZ\\) is a parallelogram.",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "Use the result proved in the previous part.",
+              "work": "\\(\\angle W+\\angle X=180^\\circ\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "These are co-interior angles on side WX.",
+              "work": "\\(\\text{co-interior angles}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(Since \\(\\angle W + \\angle X = 180^\\circ\\), co-interior angles are supplementary, so \\(XY \\parallel WZ\\).\nSimilarly, since \\(\\angle W + \\angle Z = 180^\\circ\\), \\(WX \\parallel YZ\\).\nSince both pairs of opposite sides are parallel, \\(WXYZ\\) is a parallelogram.\\)"
+              "explain": "Supplementary co-interior angles show parallel lines.",
+              "work": "\\(XY\\parallel WZ\\)"
             },
             {
-              "explain": "Final answer: Since \\(\\angle W + \\angle X = 180^\\circ\\), co-interior angles are supplementary, so \\(XY \\parallel WZ\\).\nSimilarly, since \\(\\angle W + \\angle Z = 180^\\circ\\), \\(WX \\parallel YZ\\).\nSince both pairs of opposite sides are parallel, \\(WXYZ\\) is a parallelogram.. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(Since \\(\\angle W + \\angle X = 180^\\circ\\), co-interior angles are supplementary, so \\(XY \\parallel WZ\\).\nSimilarly, since \\(\\angle W + \\angle Z = 180^\\circ\\), \\(WX \\parallel YZ\\).\nSince both pairs of opposite sides are parallel, \\(WXYZ\\) is a parallelogram.\\)"
+              "explain": "Apply the same result to another pair.",
+              "work": "\\(\\angle W+\\angle Z=180^\\circ\\Rightarrow WX\\parallel ZY\\)"
+            },
+            {
+              "explain": "Both pairs of opposite sides are parallel.",
+              "work": "So \\(WXYZ\\) is a parallelogram."
             }
           ],
           "manual": true,
@@ -4488,20 +4508,24 @@
           "solution": "In \\(\\triangle PQR\\) and \\(\\triangle RSP\\):\n1.\n\\(PQ = RS\\) (given)\n2.\n\\(QR = SP\\) (given)\n3.\n\\(PR = RP\\) (common side)\nTherefore, \\(\\triangle PQR \\equiv \\triangle RSP\\) (SSS).",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "List the first pair of equal sides.",
+              "work": "\\(PQ=RS\\quad\\text{(given)}\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "List the second pair of equal sides.",
+              "work": "\\(QR=SP\\quad\\text{(given)}\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(In \\(\\triangle PQR\\) and \\(\\triangle RSP\\):\n1.\n\\(PQ = RS\\) (given)\n2.\n\\(QR = SP\\) (given)\n3.\n\\(PR = RP\\) (common side)\nTherefore, \\(\\triangle PQR \\equiv \\triangle RSP\\) (SSS).\\)"
+              "explain": "The diagonal belongs to both of triangles.",
+              "work": "\\(PR=RP\\quad\\text{(common)}\\)"
             },
             {
-              "explain": "Final answer: In \\(\\triangle PQR\\) and \\(\\triangle RSP\\):\n1.\n\\(PQ = RS\\) (given)\n2.\n\\(QR = SP\\) (given)\n3.\n\\(PR = RP\\) (common side)\nTherefore, \\(\\triangle PQR \\equiv \\triangle RSP\\) (SSS).. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(In \\(\\triangle PQR\\) and \\(\\triangle RSP\\):\n1.\n\\(PQ = RS\\) (given)\n2.\n\\(QR = SP\\) (given)\n3.\n\\(PR = RP\\) (common side)\nTherefore, \\(\\triangle PQR \\equiv \\triangle RSP\\) (SSS).\\)"
+              "explain": "Three pairs of sides match each other.",
+              "work": "\\(\\text{SSS}\\)"
+            },
+            {
+              "explain": "Write the congruence with vertices in order.",
+              "work": "\\(\\triangle PQR\\equiv\\triangle RSP\\)"
             }
           ],
           "manual": true,
@@ -4518,20 +4542,28 @@
           "solution": "Since \\(\\triangle PQR \\equiv \\triangle RSP\\), corresponding angles are equal: \\(\\angle QPR = \\angle SRP\\).\nSince these alternate interior angles are equal, \\(PQ \\parallel SR\\).\nSimilarly, \\(\\angle PRQ = \\angle RPS \\implies PS \\parallel QR\\).\nSince both pairs of opposite sides are parallel, \\(PQRS\\) is a parallelogram.",
           "steps": [
             {
-              "explain": "Given: read the full stem carefully and list the known values, the unknown, and any units or constraints. Strategy for Parallelograms and their properties: choose the matching formula or geometric fact first so every later calculation has a clear purpose.",
-              "work": "Identify given data"
+              "explain": "Start from the congruence proved above.",
+              "work": "\\(\\triangle PQR\\equiv\\triangle RSP\\)"
             },
             {
-              "explain": "What rule or formula applies? Name it and write it in symbols. Why apply it now? It turns the worded request into an equation you can solve. A common mistake is using a related but wrong formula (for example sine rule instead of cosine rule, or simple interest instead of compound).",
-              "work": "State the rule"
+              "explain": "Matching angles in congruent triangles are equal.",
+              "work": "\\(\\angle QPR=\\angle SRP\\)"
             },
             {
-              "explain": "Carry out the algebra carefully: substitute, rearrange, and simplify. Check signs, units, and whether the answer must be exact or rounded. This intermediate result feeds the final simplified answer.",
-              "work": "\\(Since \\(\\triangle PQR \\equiv \\triangle RSP\\), corresponding angles are equal: \\(\\angle QPR = \\angle SRP\\).\nSince these alternate interior angles are equal, \\(PQ \\parallel SR\\).\nSimilarly, \\(\\angle PRQ = \\angle RPS \\implies PS \\parallel QR\\).\nSince both pairs of opposite sides are parallel, \\(PQRS\\) is a parallelogram.\\)"
+              "explain": "These are alternate angles, so lines parallel.",
+              "work": "\\(PQ\\parallel SR\\)"
             },
             {
-              "explain": "Final answer: Since \\(\\triangle PQR \\equiv \\triangle RSP\\), corresponding angles are equal: \\(\\angle QPR = \\angle SRP\\).\nSince these alternate interior angles are equal, \\(PQ \\parallel SR\\).\nSimilarly, \\(\\angle PRQ = \\angle RPS \\implies PS \\parallel QR\\).\nSince both pairs of opposite sides are parallel, \\(PQRS\\) is a parallelogram.. Interpret it in context (length, angle, probability, money) and confirm it matches one option exactly. Discard any root or value that violates domain or diagram constraints.",
-              "work": "\\(Since \\(\\triangle PQR \\equiv \\triangle RSP\\), corresponding angles are equal: \\(\\angle QPR = \\angle SRP\\).\nSince these alternate interior angles are equal, \\(PQ \\parallel SR\\).\nSimilarly, \\(\\angle PRQ = \\angle RPS \\implies PS \\parallel QR\\).\nSince both pairs of opposite sides are parallel, \\(PQRS\\) is a parallelogram.\\)"
+              "explain": "Take the other pair of matching angles.",
+              "work": "\\(\\angle PRQ=\\angle RPS\\)"
+            },
+            {
+              "explain": "Equal alternate angles give the second pair.",
+              "work": "\\(QR\\parallel PS\\)"
+            },
+            {
+              "explain": "Both pairs of opposite sides are parallel.",
+              "work": "\\(PQRS\\) is a parallelogram."
             }
           ],
           "manual": true,
@@ -5257,14 +5289,58 @@
               "type": "review",
               "stem": "a) Use the fact that the angle sum of a quadrilateral is $360^\\circ$ to prove that $\\theta + \\phi = 180^\\circ$.",
               "answer": "\\angle W + \\angle X + \\angle Y + \\angle Z = 360^\\circ \\implies 2\\theta + 2\\phi = 360^\\circ \\implies \\theta + \\phi = 180^\\circ.",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "The four angles of a quadrilateral total.",
+                  "work": "\\(\\angle W+\\angle X+\\angle Y+\\angle Z=360^\\circ\\)"
+                },
+                {
+                  "explain": "Substitute the letters for the equal pairs.",
+                  "work": "\\(\\theta+\\phi+\\theta+\\phi=360^\\circ\\)"
+                },
+                {
+                  "explain": "Collect the like terms on the left.",
+                  "work": "\\(2\\theta+2\\phi=360^\\circ\\)"
+                },
+                {
+                  "explain": "Take out the common factor of two.",
+                  "work": "\\(2(\\theta+\\phi)=360^\\circ\\)"
+                },
+                {
+                  "explain": "Divide both sides of equation by two.",
+                  "work": "\\(\\theta+\\phi=180^\\circ\\)"
+                }
+              ]
             },
             {
               "id": "y8-13a-q9b",
               "type": "review",
               "stem": "b) Hence prove that $WXYZ$ is a parallelogram.",
               "answer": "Since $\\angle W + \\angle X = 180^\\circ$, co-interior angles are supplementary, so $XY \\parallel WZ$. Similarly, since $\\angle W + \\angle Z = 180^\\circ$, $WX \\parallel YZ$. Since both pairs of opposite sides are parallel, $WXYZ$ is a parallelogram.",
-              "xp": 3
+              "xp": 3,
+              "steps": [
+                {
+                  "explain": "Use the result proved in the previous part.",
+                  "work": "\\(\\angle W+\\angle X=180^\\circ\\)"
+                },
+                {
+                  "explain": "These are co-interior angles on side WX.",
+                  "work": "\\(\\text{co-interior angles}\\)"
+                },
+                {
+                  "explain": "Supplementary co-interior angles show parallel lines.",
+                  "work": "\\(XY\\parallel WZ\\)"
+                },
+                {
+                  "explain": "Apply the same result to another pair.",
+                  "work": "\\(\\angle W+\\angle Z=180^\\circ\\Rightarrow WX\\parallel ZY\\)"
+                },
+                {
+                  "explain": "Both pairs of opposite sides are parallel.",
+                  "work": "So \\(WXYZ\\) is a parallelogram."
+                }
+              ]
             }
           ],
           "answer": "See proofs for parts a and b.",

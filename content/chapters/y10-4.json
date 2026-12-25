@@ -113,7 +113,33 @@
           "answer": 0,
           "solution": "Step 1: Substitute $y = 4x - 7$ into the second equation:\n$$2x + 3(4x - 7) = 21$$\nStep 2: Expand and solve for $x$:\n$$2x + 12x - 21 = 21 \\Rightarrow 14x = 42 \\Rightarrow x = 3$$\nStep 3: Find $y$:\n$$y = 4(3) - 7 = 12 - 7 = 5$$\nResult: $x=3, y=5$",
           "timeLimit": 60,
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Substitute the first equation into second.",
+              "work": "\\(2x+3(4x-7)=21\\)"
+            },
+            {
+              "explain": "Expand the bracket in this equation.",
+              "work": "\\(2x+12x-21=21\\)"
+            },
+            {
+              "explain": "Collect like terms and add constant.",
+              "work": "\\(14x=42\\)"
+            },
+            {
+              "explain": "Divide to find the first value.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Substitute back to find the other.",
+              "work": "\\(y=4(3)-7=5\\)"
+            },
+            {
+              "explain": "Check in the second equation given.",
+              "work": "\\(2(3)+3(5)=21\\)"
+            }
+          ]
         }
       ]
     },

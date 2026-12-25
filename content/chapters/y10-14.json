@@ -52,7 +52,29 @@
           "meta": {
             "origin": "teacher"
           },
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Plot the first line using two points.",
+              "work": "\\(y=2x+1:\\ (0,1),(5,11)\\)"
+            },
+            {
+              "explain": "Plot the second line using two points.",
+              "work": "\\(y=3x-4:\\ (0,-4),(5,11)\\)"
+            },
+            {
+              "explain": "The solution is where the lines cross.",
+              "work": "\\((5,11)\\)"
+            },
+            {
+              "explain": "Check by setting the rules equal.",
+              "work": "\\(2x+1=3x-4\\Rightarrow x=5\\)"
+            },
+            {
+              "explain": "Substitute back to confirm the height.",
+              "work": "\\(y=2(5)+1=11\\)"
+            }
+          ]
         }
       ]
     },

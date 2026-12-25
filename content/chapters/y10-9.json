@@ -28,7 +28,29 @@
             "sourcePdf": "T2 math_ algebra, linear, equation & formula.pdf",
             "course": "Advanced"
           },
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Scientific notation uses one digit before point.",
+              "work": "\\(a\\times10^n,\\ 1\\le a<10\\)"
+            },
+            {
+              "explain": "Move the decimal point to suit.",
+              "work": "\\(0.002735\\to2.735\\)"
+            },
+            {
+              "explain": "Count the places the point moved.",
+              "work": "\\(\\text{right 3 places}\\Rightarrow10^{-3}\\)"
+            },
+            {
+              "explain": "Round to three significant figures.",
+              "work": "\\(2.735\\to2.74\\)"
+            },
+            {
+              "explain": "Combine the two parts for answer.",
+              "work": "\\(2.74\\times10^{-3}\\)"
+            }
+          ]
         },
         {
           "id": "PFadnzJ8RnAcGVklF1Ga",
@@ -49,7 +71,29 @@
             "sourcePdf": "T2 math_ algebra, linear, equation & formula.pdf",
             "course": "Advanced"
           },
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Scientific notation uses one digit before point.",
+              "work": "\\(a\\times10^n,\\ 1\\le a<10\\)"
+            },
+            {
+              "explain": "Move the decimal point to suit.",
+              "work": "\\(349700\\to3.497\\)"
+            },
+            {
+              "explain": "Count the places the point moved.",
+              "work": "\\(\\text{left 5 places}\\Rightarrow10^{5}\\)"
+            },
+            {
+              "explain": "Round to three significant figures.",
+              "work": "\\(3.497\\to3.50\\)"
+            },
+            {
+              "explain": "Combine the two parts for answer.",
+              "work": "\\(3.50\\times10^{5}\\)"
+            }
+          ]
         }
       ]
     },

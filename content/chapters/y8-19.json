@@ -244,20 +244,24 @@
           "solution": "The correct answer is \\(10.75\\).",
           "steps": [
             {
-              "explain": "To find the median, you must first sort all the lunch amounts from smallest to largest.",
-              "work": "Given: 16, 8, 13, 49.5, 9.5, 13.5, 9, 11, 9.5, 10.5\nSorted: 8, 9, 9.5, 9.5, 10.5, 11, 13, 13.5, 16, 49.5"
+              "explain": "Write the ten amounts in increasing order.",
+              "work": "\\(8,9,9.5,9.5,10.5,11,13,13.5,16,49.5\\)"
             },
             {
-              "explain": "Count the number of days (data points). There are 10 numbers in total. Since 10 is an even number, the median will be the average of the two middle numbers.",
-              "work": "Total values \\(n = 10\\).\nThe middle values are the 5th and 6th numbers."
+              "explain": "Count how many values there are.",
+              "work": "\\(n=10\\)"
             },
             {
-              "explain": "Find the 5th and 6th numbers from your sorted list.",
-              "work": "5th value: \\(\\$10.50\\)\n6th value: \\(\\$11.00\\)"
+              "explain": "With an even count use two middle values.",
+              "work": "\\(\\text{5th and 6th}\\)"
             },
             {
-              "explain": "Calculate the average of these two numbers to find the median.",
-              "work": "\\(\\text{Median} = \\frac{10.50 + 11.00}{2}\\)\n\\(\\text{Median} = \\frac{21.50}{2} = 10.75\\)\n\\(\\text{Final Answer: } \\$10.75\\)"
+              "explain": "Read these two middle values from list.",
+              "work": "\\(10.5,\\ 11\\)"
+            },
+            {
+              "explain": "Average them to find the median.",
+              "work": "\\(\\dfrac{10.5+11}{2}=10.75\\)"
             }
           ],
           "timeLimit": 60,
@@ -281,20 +285,24 @@
           "solution": "The correct answer is \\(14.95\\).",
           "steps": [
             {
-              "explain": "To find the mean (average), we need to add up all of Sue's daily lunch amounts and then divide by the total number of days.",
-              "work": "\\(\\text{Mean} = \\frac{\\text{Sum of all values}}{\\text{Total number of values}}\\)"
+              "explain": "The mean is the total divided by count.",
+              "work": "\\(\\text{mean}=\\dfrac{\\text{sum}}{n}\\)"
             },
             {
-              "explain": "First, let's calculate the sum of all 10 amounts.",
-              "work": "\\(16 + 8 + 13 + 49.50 + 9.50 + 13.50 + 9 + 11 + 9.50 + 10.50\\)\n\\text{Sum} = 149.50"
+              "explain": "Add the first five amounts spent.",
+              "work": "\\(16+8+13+49.5+9.5=96\\)"
             },
             {
-              "explain": "Now, divide the total sum (\\(\\$149.50\\)) by the number of days (10).",
-              "work": "\\(\\text{Mean} = \\frac{149.50}{10}\\)\n\\(\\text{Mean} = 14.95\\)"
+              "explain": "Add the remaining five amounts spent.",
+              "work": "\\(13.5+9+11+9.5+10.5=53.5\\)"
             },
             {
-              "explain": "Therefore, the mean amount Sue spent on lunch is \\(\\$14.95\\).",
-              "work": "\\(\\text{Final Answer: } \\$14.95\\)"
+              "explain": "Combine the two part totals together.",
+              "work": "\\(96+53.5=149.5\\)"
+            },
+            {
+              "explain": "Divide the total by ten days.",
+              "work": "\\(149.5\\div10=14.95\\)"
             }
           ],
           "timeLimit": 60,

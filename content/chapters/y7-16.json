@@ -21,7 +21,29 @@
           ],
           "answer": 0,
           "solution": "<div style=\"text-align: left;\"><p>Let's check the probabilities of each option:</p><ul><li><strong>Rolling an odd number on a 6-sided die</strong>: Odd numbers are {1, 3, 5} (3 outcomes out of 6). Probability = \\(\\frac{3}{6} = \\frac{1}{2}\\).</li><li>Selecting a blue pen (3 blue, 7 black): Probability = \\(\\frac{3}{10}\\).</li><li>Rolling a 5: Probability = \\(\\frac{1}{6}\\).</li><li>Getting a card that is a spade: Spades represent 13 cards out of 52. Probability = \\(\\frac{13}{52} = \\frac{1}{4}\\).</li></ul></div>",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Probability is favourable over total outcomes.",
+              "work": "\\(P=\\dfrac{\\text{favourable}}{\\text{total}}\\)"
+            },
+            {
+              "explain": "Check rolling an odd die number.",
+              "work": "\\(\\dfrac36=\\dfrac12\\)"
+            },
+            {
+              "explain": "Check selecting the blue pen for this question.",
+              "work": "\\(\\dfrac{3}{10}\\)"
+            },
+            {
+              "explain": "Check the five and spade events.",
+              "work": "\\(\\dfrac16,\\ \\dfrac{13}{52}=\\dfrac14\\)"
+            },
+            {
+              "explain": "Only the first event equals half.",
+              "work": "Rolling an odd number."
+            }
+          ]
         },
         {
           "id": "gjH0zgswfcPeBeuQp3ju",

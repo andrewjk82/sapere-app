@@ -364,7 +364,29 @@
           "answer": 2,
           "hint": "[object Object],[object Object],[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(100+30+2\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "one hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "thirty-two"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "One hundred and thirty-two"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(132\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-q3b",
@@ -375,12 +397,34 @@
             "Seventy-nine",
             "Seven hundred and ninety",
             "Seven hundred and nine",
-            "Seven hundred nine"
+            "Seven hundred and nineteen"
           ],
           "answer": 2,
           "hint": "[object Object],[object Object],[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(700+0+9\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "seven hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "nine"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "Seven hundred and nine"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(709\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-q3c",
@@ -391,12 +435,34 @@
             "Five hundred and six",
             "Five hundred and sixty",
             "Fifty-six",
-            "Five hundred sixty"
+            "Five hundred and sixteen"
           ],
           "answer": 1,
           "hint": "[object Object],[object Object],[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(500+60+0\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "five hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "sixty"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "Five hundred and sixty"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(560\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-q3d",
@@ -979,14 +1045,36 @@
           "stem": "Write the number \\(147\\) in words.",
           "options": [
             "One hundred and forty-six",
-            "One hundred forty seven",
+            "One hundred and seventy-four",
             "One hundred and forty-seven",
             "One hundred and seventeen"
           ],
           "answer": 2,
           "hint": "[object Object],[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(100+40+7\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "one hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "forty-seven"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "One hundred and forty-seven"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(147\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-l2-q3b",
@@ -1002,7 +1090,29 @@
           "answer": 3,
           "hint": "[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(300+0+6\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "three hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "six"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "Three hundred and six"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(306\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-l2-q3c",
@@ -1010,7 +1120,7 @@
           "difficulty": "easy",
           "stem": "Write the number \\(470\\) in words.",
           "options": [
-            "Four hundred seventy",
+            "Four hundred and seven",
             "Four hundred and seventy",
             "Four hundred and seventeen",
             "Forty-seven"
@@ -1018,7 +1128,29 @@
           "answer": 1,
           "hint": "[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(400+70+0\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "four hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "seventy"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "Four hundred and seventy"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(470\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-l2-q3d",
@@ -1034,7 +1166,29 @@
           "answer": 2,
           "hint": "[object Object]",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Split the number by its place values.",
+              "work": "\\(1000+700+90+2\\)"
+            },
+            {
+              "explain": "Say the largest place value first.",
+              "work": "one thousand, seven hundred"
+            },
+            {
+              "explain": "Then say the tens and ones.",
+              "work": "ninety-two"
+            },
+            {
+              "explain": "Join the parts using the word and.",
+              "work": "One thousand, seven hundred and ninety-two"
+            },
+            {
+              "explain": "Check each digit appears in words.",
+              "work": "\\(1792\\)"
+            }
+          ]
         },
         {
           "id": "y5-rn-1-l2-q4a",

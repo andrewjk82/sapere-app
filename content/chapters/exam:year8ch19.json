@@ -26,7 +26,29 @@
                 "\\(\\$10.50\\)"
               ],
               "answer": 2,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Write the ten amounts in increasing order.",
+                  "work": "\\(8,9,9.5,9.5,10.5,11,13,13.5,16,49.5\\)"
+                },
+                {
+                  "explain": "Count how many values there are.",
+                  "work": "\\(n=10\\)"
+                },
+                {
+                  "explain": "With an even count use two middle values.",
+                  "work": "\\(\\text{5th and 6th}\\)"
+                },
+                {
+                  "explain": "Read these two middle values from list.",
+                  "work": "\\(10.5,\\ 11\\)"
+                },
+                {
+                  "explain": "Average them to find the median.",
+                  "work": "\\(\\dfrac{10.5+11}{2}=10.75\\)"
+                }
+              ]
             },
             {
               "id": "y8-19a-q4b",
@@ -39,7 +61,29 @@
                 "\\(\\$10.75\\)"
               ],
               "answer": 1,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The mean is the total divided by count.",
+                  "work": "\\(\\text{mean}=\\dfrac{\\text{sum}}{n}\\)"
+                },
+                {
+                  "explain": "Add the first five amounts spent.",
+                  "work": "\\(16+8+13+49.5+9.5=96\\)"
+                },
+                {
+                  "explain": "Add the remaining five amounts spent.",
+                  "work": "\\(13.5+9+11+9.5+10.5=53.5\\)"
+                },
+                {
+                  "explain": "Combine the two part totals together.",
+                  "work": "\\(96+53.5=149.5\\)"
+                },
+                {
+                  "explain": "Divide the total by ten days.",
+                  "work": "\\(149.5\\div10=14.95\\)"
+                }
+              ]
             },
             {
               "id": "y8-19a-q4c",

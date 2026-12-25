@@ -6812,7 +6812,29 @@
                 "It is a relation but not a function."
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "A function gives each input one output.",
+                  "work": "\\(\\text{one }x\\to\\text{one }y\\)"
+                },
+                {
+                  "explain": "List the first coordinate of each point.",
+                  "work": "\\(x=1,2,3,5\\)"
+                },
+                {
+                  "explain": "Check whether any input value repeats.",
+                  "work": "\\(\\text{no repeats}\\)"
+                },
+                {
+                  "explain": "A repeated output is still allowed.",
+                  "work": "\\((1,3),\\ (5,3)\\)"
+                },
+                {
+                  "explain": "So the set satisfies the definition.",
+                  "work": "It is a function."
+                }
+              ]
             },
             {
               "id": "y11a-3b-q8b",

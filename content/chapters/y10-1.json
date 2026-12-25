@@ -27,6 +27,28 @@
               "text": "simple interest",
               "note": "Use I = P × r × t, with r as a decimal and t in matching time units."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Find the interest earned over the whole time.",
+              "work": "\\(I=2000-1500=500\\)"
+            },
+            {
+              "explain": "Write the simple interest formula used.",
+              "work": "\\(I=PRT\\)"
+            },
+            {
+              "explain": "Substitute the known amounts into it.",
+              "work": "\\(500=1500\\times R\\times3\\)"
+            },
+            {
+              "explain": "Divide to make the rate the subject.",
+              "work": "\\(R=\\dfrac{500}{1500\\times3}=0.1111\\)"
+            },
+            {
+              "explain": "Change the decimal rate into a percentage.",
+              "work": "\\(R=11.11\\%\\)"
+            }
           ]
         },
         {
@@ -82,6 +104,28 @@
             {
               "text": "$ and depreciates by 12% each year. How many years does it take for its value to fall below $",
               "note": "Use this percentage as a decimal multiplier for the relevant amount."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Each year the car keeps most value.",
+              "work": "\\(100\\%-12\\%=88\\%\\)"
+            },
+            {
+              "explain": "Write the value after several years.",
+              "work": "\\(V=26000(0.88)^n\\)"
+            },
+            {
+              "explain": "Test six years against the target.",
+              "work": "\\(26000(0.88)^6\\approx12075\\)"
+            },
+            {
+              "explain": "Test one more year after that.",
+              "work": "\\(26000(0.88)^7\\approx10626\\)"
+            },
+            {
+              "explain": "This is the first value below target.",
+              "work": "\\(10626<11000\\Rightarrow n=7\\ \\text{years}\\)"
             }
           ]
         },
@@ -168,6 +212,28 @@
               "text": "12",
               "note": "Use this given amount as the relevant base or value in the method identified by the other hint."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Change the percentage into a decimal number.",
+              "work": "\\(12\\dfrac12\\%=0.125\\)"
+            },
+            {
+              "explain": "Find this percentage of the amount.",
+              "work": "\\(0.125\\times200\\)"
+            },
+            {
+              "explain": "Work out the size of increase.",
+              "work": "\\(25\\)"
+            },
+            {
+              "explain": "Add the increase to the original.",
+              "work": "\\(200+25\\)"
+            },
+            {
+              "explain": "State the new value after increase.",
+              "work": "\\(225\\)"
+            }
           ]
         },
         {
@@ -187,6 +253,28 @@
             {
               "text": "simple interest",
               "note": "Use I = P × r × t, with r as a decimal and t in matching time units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the interest earned over the whole time.",
+              "work": "\\(I=14000-10000=4000\\)"
+            },
+            {
+              "explain": "Write the simple interest formula used.",
+              "work": "\\(I=PRT\\)"
+            },
+            {
+              "explain": "Substitute the known amounts into it.",
+              "work": "\\(4000=10000\\times R\\times5\\)"
+            },
+            {
+              "explain": "Divide to make the rate the subject.",
+              "work": "\\(R=\\dfrac{4000}{10000\\times5}=0.08\\)"
+            },
+            {
+              "explain": "Change the decimal rate into a percentage.",
+              "work": "\\(R=8\\%\\)"
             }
           ]
         },
@@ -218,6 +306,28 @@
               "text": "Find $r$ (correct to two decimal places)",
               "note": "Use A = P(1 + r)^n and make n the number of compounding periods."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Total at the end is principal plus interest.",
+              "work": "\\(A=P+\\dfrac{P}{10}=1.1P\\)"
+            },
+            {
+              "explain": "Write the compound interest formula used.",
+              "work": "\\(A=P(1+R)^2\\)"
+            },
+            {
+              "explain": "Set them equal and cancel the principal.",
+              "work": "\\((1+R)^2=1.1\\)"
+            },
+            {
+              "explain": "Take the positive square root of both.",
+              "work": "\\(1+R=\\sqrt{1.1}\\approx1.04881\\)"
+            },
+            {
+              "explain": "Subtract one and convert to percentage.",
+              "work": "\\(r\\approx4.88\\)"
+            }
           ]
         },
         {
@@ -237,6 +347,28 @@
             {
               "text": "simple interest",
               "note": "Use I = P × r × t, with r as a decimal and t in matching time units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the interest earned over the whole time.",
+              "work": "\\(I=10000-8000=2000\\)"
+            },
+            {
+              "explain": "Write the simple interest formula used.",
+              "work": "\\(I=PRT\\)"
+            },
+            {
+              "explain": "Substitute the known amounts into it.",
+              "work": "\\(2000=8000\\times R\\times2\\)"
+            },
+            {
+              "explain": "Divide to make the rate the subject.",
+              "work": "\\(R=\\dfrac{2000}{8000\\times2}=0.125\\)"
+            },
+            {
+              "explain": "Change the decimal rate into a percentage.",
+              "work": "\\(R=12.5\\%\\)"
             }
           ]
         },

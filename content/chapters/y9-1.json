@@ -126,7 +126,29 @@
           ],
           "solution": "Step 1: Subtract $5$ from both sides: $2x = 12$\nStep 2: Divide by $2$: $x = 6$",
           "timeLimit": 60,
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Start with the equation that was given.",
+              "work": "\\(2x+5=17\\)"
+            },
+            {
+              "explain": "Subtract five from both of sides.",
+              "work": "\\(2x=12\\)"
+            },
+            {
+              "explain": "Divide both sides by the coefficient.",
+              "work": "\\(x=\\dfrac{12}{2}\\)"
+            },
+            {
+              "explain": "Simplify to find the unknown value.",
+              "work": "\\(x=6\\)"
+            },
+            {
+              "explain": "Check by substituting back again for this question.",
+              "work": "\\(2(6)+5=17\\)"
+            }
+          ]
         }
       ]
     },

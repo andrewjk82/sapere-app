@@ -3981,7 +3981,33 @@
           "solution": "Any set of the form (3, a, 5, 10, 12, b, 13) where a is between 3 and 5, and b is between 12 and 13-ish (careful: with only 3 values in each half, the quartile IS the middle one, so the outer values just need to keep the ordering valid), e.g. 3, 4, 5, 10, 12, 12, 13 and 3, 3, 5, 10, 12, 13, 13 are both valid — many other answers are possible.",
           "manual": true,
           "timeLimit": 180,
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Seven ordered values fix key positions.",
+              "work": "\\(\\text{min}=x_1,\\ Q_1=x_2,\\ \\text{med}=x_4,\\ Q_3=x_6,\\ \\text{max}=x_7\\)"
+            },
+            {
+              "explain": "Fill in the five required values.",
+              "work": "\\(3,5,\\_,10,\\_,12,13\\)"
+            },
+            {
+              "explain": "The third lies between five and ten.",
+              "work": "\\(5\\le x_3\\le10\\)"
+            },
+            {
+              "explain": "The fifth lies between ten and twelve.",
+              "work": "\\(10\\le x_5\\le12\\)"
+            },
+            {
+              "explain": "Choose one valid set of values.",
+              "work": "\\(3,5,7,10,11,12,13\\)"
+            },
+            {
+              "explain": "Choose a second different valid set.",
+              "work": "\\(3,5,9,10,12,12,13\\)"
+            }
+          ]
         },
         {
           "id": "y10-18a2-q9",
@@ -3993,7 +4019,33 @@
           "solution": "No — the mean is not always between the quartiles. Example (mean above UQ): 1,2,3,4,5,6,100 has Q1=2, Q3=6, but mean = 121/7 ≈ 17.3, which is above Q3. Example (mean below LQ): 1,50,51,52,53,54,55 has Q1=51, but mean = 316/7 ≈ 45.1, which is below Q1. Outliers pull the mean far more than they pull the quartiles.",
           "manual": true,
           "timeLimit": 180,
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "One extreme value can drag the mean.",
+              "work": "\\(\\text{mean uses every value}\\)"
+            },
+            {
+              "explain": "Try a very large last value.",
+              "work": "\\(1,1,1,1,2,2,100\\)"
+            },
+            {
+              "explain": "Compare its mean with upper quartile.",
+              "work": "\\(\\dfrac{108}{7}\\approx15.4>2\\)"
+            },
+            {
+              "explain": "Now try a very small first value.",
+              "work": "\\(0,10,10,10,11,11,12\\)"
+            },
+            {
+              "explain": "Compare its mean with lower quartile.",
+              "work": "\\(\\dfrac{64}{7}\\approx9.1<10\\)"
+            },
+            {
+              "explain": "So the mean can lie outside quartiles.",
+              "work": "No, the mean is not always between them."
+            }
+          ]
         },
         {
           "id": "y10-18a2-q10a",

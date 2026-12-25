@@ -3909,7 +3909,29 @@
           ],
           "answer": 0,
           "solution": "<div style=\"text-align: left;\"><p><strong>Step 1: Compare the whole parts first</strong><br>- $\\frac{2}{5}$ has whole part $0$.<br>- $1\\frac{1}{5}$ and $1\\frac{3}{10}$ have whole part $1$. Compare their fractions: $\\frac{1}{5} = \\frac{2}{10} < \\frac{3}{10}$, so $1\\frac{1}{5} < 1\\frac{3}{10}$.<br>- $2\\frac{1}{3}$ has whole part $2$.<br>- $3\\frac{1}{4}$ has whole part $3$.</p><p><strong>Step 2: Form final ordered list</strong><br>$\\frac{2}{5} < 1\\frac{1}{5} < 1\\frac{3}{10} < 2\\frac{1}{3} < 3\\frac{1}{4}$.</p></div>",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Change each number into a decimal.",
+              "work": "\\(3.25,\\ 0.4,\\ 1.3,\\ 2.333,\\ 1.2\\)"
+            },
+            {
+              "explain": "The proper fraction is the smallest.",
+              "work": "\\(\\dfrac25=0.4\\)"
+            },
+            {
+              "explain": "Compare the two numbers above one.",
+              "work": "\\(1.2<1.3\\)"
+            },
+            {
+              "explain": "The remaining two are larger numbers.",
+              "work": "\\(2.333<3.25\\)"
+            },
+            {
+              "explain": "Write the original forms in order.",
+              "work": "\\(\\dfrac25,\\ 1\\dfrac15,\\ 1\\dfrac3{10},\\ 2\\dfrac13,\\ 3\\dfrac14\\)"
+            }
+          ]
         },
         {
           "id": "u6erMuLpP3tYX8jhAfHo",

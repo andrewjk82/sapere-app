@@ -13112,7 +13112,29 @@
           "hint": "Use $y=a^x$ => $x=\\log_a{y}$",
           "solution": "$ N=10e^{kt}\\\\$ \nWhen $N=x, t=1\\\\$\n$x=10e^k\\\\$\n$\\frac{x}{10}=e^k\\\\$\n$e^k=\\frac{x}{10}\\\\$\n$k=\\ln{\\frac{x}{10}}\\\\$\nWhen $t=2\\\\$\n$ N=10e^{2k}\\\\$ \n$=10e^{2\\times\\ln(\\frac{x}{10})}$\n$=10e^{\\ln(\\frac{x}{10})^2}$\n$=10\\times(\\frac{x}{10})^2$\n$=10\\times(\\frac{x^2}{100})$\n$=\\frac{x^2}{10}=\\frac{1}{10}x^2$",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Use the first condition in the rule.",
+              "work": "\\(x=10e^{k}\\)"
+            },
+            {
+              "explain": "Make the exponential term the subject.",
+              "work": "\\(e^k=\\dfrac{x}{10}\\)"
+            },
+            {
+              "explain": "Write the value when time is two.",
+              "work": "\\(N=10e^{2k}=10(e^k)^2\\)"
+            },
+            {
+              "explain": "Substitute the expression for the exponential.",
+              "work": "\\(N=10\\left(\\dfrac{x}{10}\\right)^2\\)"
+            },
+            {
+              "explain": "Simplify the fraction to finish for this question.",
+              "work": "\\(N=\\dfrac{1}{10}x^2\\)"
+            }
+          ]
         },
         {
           "id": "killara2026-q20",

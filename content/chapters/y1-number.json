@@ -18,7 +18,29 @@
           "hint": "Add",
           "solution": "$3+3=6$",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Start with the first number given.",
+              "work": "\\(3\\)"
+            },
+            {
+              "explain": "The plus sign means add the second.",
+              "work": "\\(3+3\\)"
+            },
+            {
+              "explain": "Count on three from the first number.",
+              "work": "\\(4,5,6\\)"
+            },
+            {
+              "explain": "Write the total of the two numbers.",
+              "work": "\\(3+3=6\\)"
+            },
+            {
+              "explain": "Check by subtracting one number again.",
+              "work": "\\(6-3=3\\)"
+            }
+          ]
         }
       ]
     }

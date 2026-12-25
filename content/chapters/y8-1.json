@@ -21,7 +21,29 @@
               "stem": "How many 6-day weeks are in one year?",
               "answer": "600",
               "solution": "\\frac{3600}{6}",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Note the number of days in year.",
+                  "work": "\\(3600\\)"
+                },
+                {
+                  "explain": "Note the number of days per week.",
+                  "work": "\\(6\\)"
+                },
+                {
+                  "explain": "Divide the days by week length.",
+                  "work": "\\(3600\\div6\\)"
+                },
+                {
+                  "explain": "Carry out this division carefully.",
+                  "work": "\\(600\\)"
+                },
+                {
+                  "explain": "Check by multiplying back again.",
+                  "work": "\\(600\\times6=3600\\)"
+                }
+              ]
             },
             {
               "id": "1779441535211",
@@ -29,7 +51,29 @@
               "stem": "How many 8-day weeks are in one year?",
               "answer": "450",
               "solution": "\\frac{3600}{8}",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Note the number of days in year.",
+                  "work": "\\(3600\\)"
+                },
+                {
+                  "explain": "Note the number of days per week.",
+                  "work": "\\(8\\)"
+                },
+                {
+                  "explain": "Divide the days by week length.",
+                  "work": "\\(3600\\div8\\)"
+                },
+                {
+                  "explain": "Carry out this division carefully.",
+                  "work": "\\(450\\)"
+                },
+                {
+                  "explain": "Check by multiplying back again.",
+                  "work": "\\(450\\times8=3600\\)"
+                }
+              ]
             }
           ],
           "answer": "360",

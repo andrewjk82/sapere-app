@@ -27,6 +27,28 @@
               "text": "$\\frac{5}{\\sqrt{3}}$",
               "note": "Multiply the numerator and denominator by the denominator’s root; its square makes the denominator rational."
             }
+          ],
+          "steps": [
+            {
+              "explain": "A rational denominator has no surd.",
+              "work": "\\(\\dfrac{5}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt3}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Multiply the numerators of fractions for this question.",
+              "work": "\\(5\\sqrt3\\)"
+            },
+            {
+              "explain": "Multiply the denominators of fractions for this question.",
+              "work": "\\(\\sqrt3\\times\\sqrt3=3\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as answer.",
+              "work": "\\(\\dfrac{5\\sqrt3}{3}\\)"
+            }
           ]
         },
         {
@@ -102,6 +124,28 @@
               "text": "$\\frac{\\sqrt{5} + 1}{2.}$",
               "note": "Use the defining relation \\(\\phi^2=\\phi+1\\) to simplify the square without expanding the radical fraction from scratch."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Square the whole expression for the ratio.",
+              "work": "\\(\\varphi^2=\\left(\\dfrac{\\sqrt5+1}{2}\\right)^2\\)"
+            },
+            {
+              "explain": "Square the numerator and denominator separately.",
+              "work": "\\(\\dfrac{(\\sqrt5+1)^2}{4}\\)"
+            },
+            {
+              "explain": "Expand the square of the numerator.",
+              "work": "\\(\\dfrac{5+2\\sqrt5+1}{4}\\)"
+            },
+            {
+              "explain": "Collect the whole numbers on top.",
+              "work": "\\(\\dfrac{6+2\\sqrt5}{4}\\)"
+            },
+            {
+              "explain": "Divide each term by two for this question.",
+              "work": "\\(\\dfrac{3+\\sqrt5}{2}\\)"
+            }
           ]
         },
         {
@@ -122,6 +166,28 @@
               "text": "$\\frac{1}{\\sqrt{3} - \\sqrt{2}}$",
               "note": "Multiply the numerator and denominator by the denominator’s root; its square makes the denominator rational."
             }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply top and bottom by conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt3+\\sqrt2}{\\sqrt3+\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply out the numerator of fraction.",
+              "work": "\\(\\sqrt3+\\sqrt2\\)"
+            },
+            {
+              "explain": "Use difference of squares in denominator.",
+              "work": "\\((\\sqrt3)^2-(\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Simplify the denominator to a number.",
+              "work": "\\(3-2=1\\)"
+            },
+            {
+              "explain": "Dividing by one leaves the numerator.",
+              "work": "\\(\\sqrt3+\\sqrt2\\)"
+            }
           ]
         },
         {
@@ -137,6 +203,28 @@
             {
               "text": "$4\\sqrt{3}$",
               "note": "Use the identity \\(a\\sqrt{b}=\\sqrt{a^2b}\\) for non-negative values, then combine the factors under one radical."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "A single surd has no outside number.",
+              "work": "\\(4\\sqrt3\\)"
+            },
+            {
+              "explain": "Write the outside number as root.",
+              "work": "\\(4=\\sqrt{16}\\)"
+            },
+            {
+              "explain": "Replace it in the expression given.",
+              "work": "\\(\\sqrt{16}\\times\\sqrt3\\)"
+            },
+            {
+              "explain": "Multiply the numbers under one root.",
+              "work": "\\(\\sqrt{16\\times3}\\)"
+            },
+            {
+              "explain": "Work out the product inside root.",
+              "work": "\\(\\sqrt{48}\\)"
             }
           ]
         }
