@@ -1979,6 +1979,64 @@
           },
           "answer": "True for \\(n=1\\) (\\(2=2\\)). Adding \\(((k+1)^2+1)(k+1)!\\) to \\(k(k+1)!\\) gives \\((k+1)!(k^2+3k+2)=(k+1)(k+2)!\\).",
           "manual": true
+        },
+        {
+          "id": "glenwood2021-e1-q12a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the principle of mathematical induction to show that for all integers \\(n\\ge1\\) \\(1^3+2^3+3^3+\\ldots+n^3=\\dfrac{n^2}{4}(n+1)^2\\).",
+          "hint": "Take out (k + 1)² as a common factor.",
+          "steps": [
+            {
+              "explain": "Test n = 1.",
+              "work": "\\(\\text{LHS}=1,\\quad\\text{RHS}=\\dfrac14\\times2^2=1\\)"
+            },
+            {
+              "explain": "Assume true for n = k.",
+              "work": "\\(1^3+\\ldots+k^3=\\dfrac{k^2}{4}(k+1)^2\\)"
+            },
+            {
+              "explain": "State the goal for n = k + 1.",
+              "work": "\\(1^3+\\ldots+(k+1)^3=\\dfrac{(k+1)^2(k+2)^2}{4}\\)"
+            },
+            {
+              "explain": "Replace the first k terms using the assumption.",
+              "work": "\\(\\dfrac{k^2}{4}(k+1)^2+(k+1)^3\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\((k+1)^2\\left(\\dfrac{k^2}{4}+k+1\\right)\\)"
+            },
+            {
+              "explain": "Write over 4.",
+              "work": "\\((k+1)^2\\cdot\\dfrac{k^2+4k+4}{4}\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\dfrac{(k+1)^2(k+2)^2}{4}\\)"
+            },
+            {
+              "explain": "So it holds for k + 1, and by induction for all n ≥ 1.",
+              "work": "\\(\\therefore\\ \\text{true for all }n\\ge1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Common factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=1\\). Adding \\((k+1)^3\\) to \\(\\dfrac{k^2}{4}(k+1)^2\\) gives \\(\\dfrac{(k+1)^2(k+2)^2}{4}\\).",
+          "manual": true
         }
       ]
     },

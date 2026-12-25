@@ -8626,6 +8626,65 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=x^3+2\\) to find the exact value of \\(\\displaystyle\\int_0^32x^2\\sqrt{x^3+2}\\,dx\\)",
+          "hint": "Change dx and the limits to u.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=3x^2\\,dx\\)"
+            },
+            {
+              "explain": "So 2x² dx is two thirds of du.",
+              "work": "\\(2x^2\\,dx=\\dfrac23\\,du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=2,\\quad x=3\\Rightarrow u=29\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\dfrac23\\displaystyle\\int_2^{29}u^{\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac23\\left[\\dfrac23u^{\\frac32}\\right]_2^{29}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac49\\left(29\\sqrt{29}-2\\sqrt2\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong constant or limits."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac49(29\\sqrt{29}-2\\sqrt2)\\)",
+            "\\(\\dfrac23(29\\sqrt{29}-2\\sqrt2)\\)",
+            "\\(\\dfrac49(27\\sqrt{27})\\)",
+            "\\(\\dfrac43(29\\sqrt{29}-2\\sqrt2)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13319,6 +13378,56 @@
             "\\(\\dfrac x2-\\dfrac{\\sin6x}{12}+C\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "glenwood2021-e1-q11e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\displaystyle\\int_0^{\\frac\\pi2}\\sin7x\\sin3x\\,dx=0\\)",
+          "hint": "Turn the product into a difference of cosines.",
+          "steps": [
+            {
+              "explain": "Use the product-to-sum identity.",
+              "work": "\\(\\sin A\\sin B=\\dfrac12\\left[\\cos(A-B)-\\cos(A+B)\\right]\\)"
+            },
+            {
+              "explain": "Apply it with A = 7x and B = 3x.",
+              "work": "\\(\\dfrac12\\displaystyle\\int_0^{\\frac\\pi2}(\\cos4x-\\cos10x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\left[\\dfrac{\\sin4x}{4}-\\dfrac{\\sin10x}{10}\\right]_0^{\\frac\\pi2}\\)"
+            },
+            {
+              "explain": "At the upper limit both sines are of multiples of π.",
+              "work": "\\(\\sin2\\pi=0,\\quad\\sin5\\pi=0\\)"
+            },
+            {
+              "explain": "At the lower limit both are zero too.",
+              "work": "\\(\\sin0=0\\)"
+            },
+            {
+              "explain": "So the integral is zero.",
+              "work": "\\(0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\dfrac12\\left[\\dfrac{\\sin4x}{4}-\\dfrac{\\sin10x}{10}\\right]_0^{\\frac\\pi2}=0\\).",
+          "manual": true
         }
       ]
     }

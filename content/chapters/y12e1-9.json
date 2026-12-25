@@ -10642,6 +10642,176 @@
             "\\(b=8\\pm4\\sqrt3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The vectors \\(4\\underset{\\sim}{i}-\\underset{\\sim}{j}\\) and \\(3\\underset{\\sim}{i}+x\\underset{\\sim}{j}\\) are perpendicular. What is the value of \\(x\\)?",
+          "hint": "Perpendicular vectors have a dot product of zero.",
+          "steps": [
+            {
+              "explain": "Write the condition.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
+            },
+            {
+              "explain": "Multiply matching components and add.",
+              "work": "\\(4\\times3+(-1)\\times x=0\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(12-x=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(x=12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has the sign wrong. B and C do not give a zero dot product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-12\\)",
+            "\\(-1\\)",
+            "3",
+            "12"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "glenwood2021-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Triangle \\(ABC\\) has vertices \\(A(-4,4)\\), \\(B(1,7)\\) and \\(C(10,0)\\).",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Give \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\) in column vector form.",
+              "hint": "End point minus start point.",
+              "steps": [
+                {
+                  "explain": "Subtract the coordinates of A from those of B.",
+                  "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}1-(-4)\\\\ 7-4\\end{pmatrix}=\\begin{pmatrix}5\\\\ 3\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Do the same for C.",
+                  "work": "\\(\\overrightarrow{AC}=\\begin{pmatrix}10-(-4)\\\\ 0-4\\end{pmatrix}=\\begin{pmatrix}14\\\\-4\\end{pmatrix}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B points the wrong way, C adds, and D gives BC for the second vector."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "column vector",
+                  "note": "End minus start."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\begin{pmatrix}5\\\\ 3\\end{pmatrix},\\ \\begin{pmatrix}14\\\\-4\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-5\\\\-3\\end{pmatrix},\\ \\begin{pmatrix}-14\\\\ 4\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}-3\\\\ 11\\end{pmatrix},\\ \\begin{pmatrix}6\\\\ 4\\end{pmatrix}\\)",
+                "\\(\\begin{pmatrix}5\\\\ 3\\end{pmatrix},\\ \\begin{pmatrix}9\\\\-7\\end{pmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-e1-q11dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\angle BAC\\) to the nearest minute and hence find the area of the triangle.",
+              "hint": "Use the dot product, then half ab sin C.",
+              "steps": [
+                {
+                  "explain": "Take the dot product.",
+                  "work": "\\(5\\times14+3\\times(-4)=58\\)"
+                },
+                {
+                  "explain": "Find the lengths.",
+                  "work": "\\(|\\overrightarrow{AB}|=\\sqrt{34},\\quad|\\overrightarrow{AC}|=\\sqrt{212}\\)"
+                },
+                {
+                  "explain": "Use the angle formula.",
+                  "work": "\\(\\cos\\theta=\\dfrac{58}{\\sqrt{34}\\sqrt{212}}\\)"
+                },
+                {
+                  "explain": "Solve for the angle.",
+                  "work": "\\(\\theta\\approx46^\\circ55'\\)"
+                },
+                {
+                  "explain": "Use the area formula with two sides and the included angle.",
+                  "work": "\\(\\text{Area}=\\dfrac12\\sqrt{34}\\sqrt{212}\\sin46^\\circ55'\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\text{Area}=31\\ \\text{units}^2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the half, C and D use the wrong angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "nearest minute",
+                  "note": "Dot product then area."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(46^\\circ55'\\), 31 units²",
+                "\\(46^\\circ55'\\), 62 units²",
+                "\\(43^\\circ5'\\), 29 units²",
+                "\\(133^\\circ5'\\), 31 units²"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },

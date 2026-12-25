@@ -341,6 +341,65 @@
             "\\(\\ddot x=-6\\cos2x+8\\sin2x\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "glenwood2021-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is initially positioned at \\(x=-2\\). Its motion has velocity of \\(v=\\dfrac1{t+e}\\). Which of the following will be true when the particle reaches the origin?",
+          "hint": "Integrate the velocity and use the starting position.",
+          "steps": [
+            {
+              "explain": "Integrate the velocity to get position.",
+              "work": "\\(x=\\ln(t+e)+C\\)"
+            },
+            {
+              "explain": "Use x = −2 when t = 0.",
+              "work": "\\(-2=\\ln e+C=1+C\\)"
+            },
+            {
+              "explain": "So C = −3.",
+              "work": "\\(x=\\ln(t+e)-3\\)"
+            },
+            {
+              "explain": "The origin is x = 0.",
+              "work": "\\(\\ln(t+e)=3\\)"
+            },
+            {
+              "explain": "Solve for t.",
+              "work": "\\(t=e^3-e\\)"
+            },
+            {
+              "explain": "Find the velocity then.",
+              "work": "\\(v=\\dfrac1{e^3-e+e}=e^{-3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other times do not give x = 0."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "reaches the origin",
+              "note": "Integrate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(t=2\\), \\(v=\\dfrac1{2+e}\\)",
+            "\\(t=e\\), \\(\\dot x=\\dfrac1{2e}\\)",
+            "\\(t=e^2\\), \\(v=\\dfrac1{e^2+e}\\)",
+            "\\(t=e^3-e\\), \\(v=e^{-3}\\)"
+          ],
+          "answer": 3
         }
       ]
     }

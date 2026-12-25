@@ -5291,6 +5291,112 @@
             "\\(x=3,3,3,-12\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(P(x)=x^3+5x^2+x-15\\).",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q11ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(P(-3)=0\\).",
+              "hint": "Substitute carefully with brackets.",
+              "steps": [
+                {
+                  "explain": "Substitute x = −3.",
+                  "work": "\\(P(-3)=(-3)^3+5(-3)^2+(-3)-15\\)"
+                },
+                {
+                  "explain": "Evaluate each term.",
+                  "work": "\\(-27+45-3-15\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(P(-3)=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(-3)=-27+45-3-15=0\\).",
+              "manual": true
+            },
+            {
+              "id": "glenwood2021-e1-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, express the polynomial \\(P(x)\\) as \\(A(x)B(x)\\), where \\(B(x)\\) is a quadratic polynomial.",
+              "hint": "P(−3) = 0 tells you one factor.",
+              "steps": [
+                {
+                  "explain": "Since P(−3) = 0, x + 3 is a factor.",
+                  "work": "\\(A(x)=x+3\\)"
+                },
+                {
+                  "explain": "Divide the leading term.",
+                  "work": "\\(x^3+5x^2+x-15=x^2(x+3)+2x^2+x-15\\)"
+                },
+                {
+                  "explain": "Continue the division.",
+                  "work": "\\(=x^2(x+3)+2x(x+3)-5x-15\\)"
+                },
+                {
+                  "explain": "Finish.",
+                  "work": "\\(=(x+3)(x^2+2x-5)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not expand to P(x)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by x + 3."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x+3)(x^2+2x-5)\\)",
+                "\\((x-3)(x^2+2x-5)\\)",
+                "\\((x+3)(x^2+2x+5)\\)",
+                "\\((x+3)(x^2-2x-5)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },

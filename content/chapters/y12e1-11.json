@@ -3476,61 +3476,6 @@
           }
         },
         {
-          "id": "girraween2021-e1-q4",
-          "type": "mc",
-          "difficulty": "easy",
-          "stem": "The domain and inverse of \\(f(x)=4\\log_e(x+3)-2\\) are",
-          "hint": "A logarithm needs a positive input. Then swap x and y.",
-          "steps": [
-            {
-              "explain": "The inside of a logarithm must be positive.",
-              "work": "\\(x+3>0\\Rightarrow x>-3\\)"
-            },
-            {
-              "explain": "Swap x and y to find the inverse.",
-              "work": "\\(x=4\\log_e(y+3)-2\\)"
-            },
-            {
-              "explain": "Add 2 and divide by 4.",
-              "work": "\\(\\log_e(y+3)=\\dfrac{x+2}{4}\\)"
-            },
-            {
-              "explain": "Change to exponential form.",
-              "work": "\\(y+3=e^{\\frac{x+2}{4}}\\)"
-            },
-            {
-              "explain": "Subtract 3.",
-              "work": "\\(y=e^{\\frac{x+2}{4}}-3\\)"
-            },
-            {
-              "explain": "Why are the other options wrong?",
-              "work": "A and D have the wrong domain. B subtracts the wrong number."
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "domain",
-              "note": "Log input positive."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Girraween High School 2021 Trial HSC Mathematics Extension 1",
-            "school": "Girraween High School",
-            "grade": "12",
-            "number": "4",
-            "origin": "teacher"
-          },
-          "options": [
-            "\\(x>3\\); \\(y=e^{\\frac{x+2}{4}}-3\\)",
-            "\\(x>-3\\); \\(y=e^{\\frac{x+2}{4}}-2\\)",
-            "\\(x>-3\\); \\(y=e^{\\frac{x+2}{4}}-3\\)",
-            "\\(x>3\\); \\(y=e^{\\frac{x+2}{4}}-2\\)"
-          ],
-          "answer": 2
-        },
-        {
           "id": "girraween2021-e1-q7",
           "type": "mc",
           "difficulty": "easy",
@@ -3578,6 +3523,57 @@
             "\\(D: -2\\le x\\le2\\), \\(R: -\\pi\\le y\\le\\pi\\)",
             "\\(D: -\\dfrac12\\le x\\le\\dfrac12\\), \\(R: -\\dfrac\\pi2\\le y\\le\\dfrac\\pi2\\)",
             "\\(D: -\\dfrac12\\le x\\le\\dfrac12\\), \\(R: -\\pi\\le y\\le\\pi\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "glenwood2021-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain and range of the function \\(f(x)=2\\sin^{-1}3x\\)?",
+          "hint": "The input of inverse sine lies between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Inverse sine accepts inputs from −1 to 1.",
+              "work": "\\(-1\\le3x\\le1\\)"
+            },
+            {
+              "explain": "Divide by 3.",
+              "work": "\\(-\\dfrac13\\le x\\le\\dfrac13\\)"
+            },
+            {
+              "explain": "Inverse sine gives values from −π/2 to π/2.",
+              "work": "\\(-\\dfrac\\pi2\\le\\sin^{-1}3x\\le\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Multiply by 2.",
+              "work": "\\(-\\pi\\le y\\le\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A forgets the factor 2. C and D invert the horizontal factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Stretch the graph."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac13\\le x\\le\\dfrac13\\), \\(-\\dfrac\\pi2\\le y\\le\\dfrac\\pi2\\)",
+            "\\(-\\dfrac13\\le x\\le\\dfrac13\\), \\(-\\pi\\le y\\le\\pi\\)",
+            "\\(-3\\le x\\le3\\), \\(-\\dfrac\\pi2\\le y\\le\\dfrac\\pi2\\)",
+            "\\(-3\\le x\\le3\\), \\(-2\\le y\\le2\\)"
           ],
           "answer": 1
         }

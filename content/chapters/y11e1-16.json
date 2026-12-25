@@ -2483,6 +2483,61 @@
           },
           "answer": "LHS \\(=\\dfrac{\\cos2x\\sin x+\\sin2x\\cos x}{\\sin2x\\sin x}=\\dfrac{\\sin3x}{\\sin2x\\sin x}\\).",
           "manual": true
+        },
+        {
+          "id": "glenwood2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of \\(\\cos(75^\\circ)\\)?",
+          "hint": "Write 75° as a sum of two special angles.",
+          "steps": [
+            {
+              "explain": "Split the angle into two angles with known ratios.",
+              "work": "\\(75^\\circ=30^\\circ+45^\\circ\\)"
+            },
+            {
+              "explain": "Use the compound angle formula for cos(A + B).",
+              "work": "\\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\)"
+            },
+            {
+              "explain": "Substitute the angles.",
+              "work": "\\(\\cos30^\\circ\\cos45^\\circ-\\sin30^\\circ\\sin45^\\circ\\)"
+            },
+            {
+              "explain": "Insert the exact values.",
+              "work": "\\(\\dfrac{\\sqrt3}{2}\\cdot\\dfrac1{\\sqrt2}-\\dfrac12\\cdot\\dfrac1{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Combine over one denominator.",
+              "work": "\\(\\dfrac{\\sqrt3-1}{2\\sqrt2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C is cos 15°. B and D are twice too large."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "Compound angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt3-1}{2\\sqrt2}\\)",
+            "\\(\\dfrac{\\sqrt6-\\sqrt2}{2}\\)",
+            "\\(\\dfrac{\\sqrt3+1}{2\\sqrt2}\\)",
+            "\\(\\dfrac{\\sqrt6+\\sqrt2}{2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5072,6 +5127,57 @@
             "\\(\\dfrac14\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "It is known that \\(\\sin x=\\dfrac13\\), where \\(\\dfrac\\pi2<x<\\pi\\). What is the value of \\(\\cos2x\\)?",
+          "hint": "One double angle formula needs only sin x.",
+          "steps": [
+            {
+              "explain": "Choose the form using sin x.",
+              "work": "\\(\\cos2x=1-2\\sin^2x\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(1-2\\times\\dfrac19\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac79\\)"
+            },
+            {
+              "explain": "The quadrant does not change cos 2x because sin x is squared.",
+              "work": "\\(\\cos2x=\\dfrac79\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A has the wrong sign. C doubles sin x. D is not a possible cosine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value",
+              "note": "cos 2x from sin x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac79\\)",
+            "\\(\\dfrac79\\)",
+            "\\(\\dfrac23\\)",
+            "\\(-\\dfrac{4\\sqrt2}{3}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -8011,6 +8117,134 @@
             "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{2\\pi}{3},\\ \\dfrac{3\\pi}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q13ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta\\).",
+              "hint": "Write 3θ as 2θ + θ.",
+              "steps": [
+                {
+                  "explain": "Split the angle.",
+                  "work": "\\(\\sin3\\theta=\\sin(2\\theta+\\theta)\\)"
+                },
+                {
+                  "explain": "Use the compound angle formula.",
+                  "work": "\\(\\sin2\\theta\\cos\\theta+\\cos2\\theta\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Use the double angle formulas.",
+                  "work": "\\(2\\sin\\theta\\cos^2\\theta+(1-2\\sin^2\\theta)\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Replace cos² θ.",
+                  "work": "\\(2\\sin\\theta(1-\\sin^2\\theta)+\\sin\\theta-2\\sin^3\\theta\\)"
+                },
+                {
+                  "explain": "Collect terms.",
+                  "work": "\\(3\\sin\\theta-4\\sin^3\\theta\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "2θ + θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "Expand \\(\\sin(2\\theta+\\theta)\\) and use the double angle formulas.",
+              "manual": true
+            },
+            {
+              "id": "glenwood2021-e1-q13aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "The graph of the polynomial \\(y=P(x)=x^3-3x-1\\) is shown below. Let \\(x=2\\sin\\theta\\) and by using part (i), find the roots of \\(P(x)\\): \\(A\\), \\(B\\) and \\(C\\), correct to 2 decimal places.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"98.0,314.9 99.8,300.8 101.5,287.4 103.3,274.6 105.1,262.4 106.8,250.8 108.6,239.8 110.4,229.5 112.1,219.7 113.9,210.4 115.7,201.7 117.4,193.6 119.2,186.0 121.0,178.9 122.7,172.3 124.5,166.3 126.3,160.7 128.0,155.5 129.8,150.9 131.6,146.7 133.3,142.9 135.1,139.6 136.9,136.7 138.6,134.2 140.4,132.1 142.2,130.3 143.9,129.0 145.7,128.0 147.5,127.3 149.2,127.0 151.0,127.1 152.8,127.4 154.5,128.0 156.3,129.0 158.1,130.2 159.8,131.7 161.6,133.4 163.4,135.4 165.1,137.6 166.9,140.1 168.7,142.7 170.4,145.6 172.2,148.7 174.0,151.9 175.7,155.3 177.5,158.9 179.3,162.6 181.0,166.4 182.8,170.4 184.6,174.4 186.3,178.6 188.1,182.9 189.9,187.2 191.6,191.6 193.4,196.1 195.2,200.6 196.9,205.1 198.7,209.6 200.5,214.2 202.2,218.8 204.0,223.3 205.8,227.8 207.5,232.3 209.3,236.7 211.1,241.1 212.8,245.4 214.6,249.6 216.4,253.7 218.1,257.7 219.9,261.6 221.7,265.4 223.4,269.0 225.2,272.5 227.0,275.8 228.7,279.0 230.5,281.9 232.3,284.7 234.0,287.2 235.8,289.6 237.6,291.7 239.3,293.5 241.1,295.2 242.9,296.5 244.6,297.6 246.4,298.3 248.2,298.8 249.9,299.0 251.7,298.8 253.5,298.4 255.2,297.5 257.0,296.4 258.8,294.8 260.5,292.9 262.3,290.6 264.1,287.8 265.8,284.7 267.6,281.1 269.4,277.1 271.1,272.7 272.9,267.8 274.7,262.4 276.4,256.6 278.2,250.3 280.0,243.4 281.7,236.0 283.5,228.2 285.3,219.7 287.0,210.8 288.8,201.2 290.6,191.1 292.3,180.4 294.1,169.1 295.9,157.3 297.6,144.7 299.4,131.6 301.2,117.8 302.9,103.4 304.7,88.3 306.5,72.5 308.2,56.1 310.0,38.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"362.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"370.0,170.0 361.0,173.6 361.0,166.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"320.5\" x2=\"200.0\" y2=\"26.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,19.5 203.6,28.5 196.4,28.5\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"167.0\" x2=\"50.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><line x1=\"100.0\" y1=\"167.0\" x2=\"100.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"150.0\" y1=\"167.0\" x2=\"150.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><line x1=\"250.0\" y1=\"167.0\" x2=\"250.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"350.0\" y1=\"167.0\" x2=\"350.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"197.0\" y1=\"299.0\" x2=\"203.0\" y2=\"299.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"303.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><line x1=\"197.0\" y1=\"256.0\" x2=\"203.0\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"197.0\" y1=\"213.0\" x2=\"203.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><line x1=\"197.0\" y1=\"127.0\" x2=\"203.0\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"131.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"197.0\" y1=\"84.0\" x2=\"203.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"197.0\" y1=\"41.0\" x2=\"203.0\" y2=\"41.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"45.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"368.0\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"211.0\" y=\"27.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><text x=\"309.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><circle cx=\"123.4\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"113.4\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><circle cx=\"182.7\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"191.7\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><circle cx=\"293.9\" cy=\"170.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"283.9\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"337.5\" y=\"53.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = P(x)</text></svg>"
+              },
+              "hint": "Substitute and turn the cubic into an equation in sin 3θ.",
+              "steps": [
+                {
+                  "explain": "Substitute x = 2 sin θ.",
+                  "work": "\\(8\\sin^3\\theta-6\\sin\\theta-1=0\\)"
+                },
+                {
+                  "explain": "Take out −2.",
+                  "work": "\\(-2(3\\sin\\theta-4\\sin^3\\theta)-1=0\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\sin3\\theta=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Solve for 3θ.",
+                  "work": "\\(3\\theta=-\\dfrac{5\\pi}{6},\\ -\\dfrac\\pi6,\\ \\dfrac{7\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Divide by 3.",
+                  "work": "\\(\\theta=-\\dfrac{5\\pi}{18},\\ -\\dfrac\\pi{18},\\ \\dfrac{7\\pi}{18}\\)"
+                },
+                {
+                  "explain": "Convert back with x = 2 sin θ.",
+                  "work": "\\(x\\approx-1.53,\\ -0.35,\\ 1.88\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"98.0,314.9 99.8,300.8 101.5,287.4 103.3,274.6 105.1,262.4 106.8,250.8 108.6,239.8 110.4,229.5 112.1,219.7 113.9,210.4 115.7,201.7 117.4,193.6 119.2,186.0 121.0,178.9 122.7,172.3 124.5,166.3 126.3,160.7 128.0,155.5 129.8,150.9 131.6,146.7 133.3,142.9 135.1,139.6 136.9,136.7 138.6,134.2 140.4,132.1 142.2,130.3 143.9,129.0 145.7,128.0 147.5,127.3 149.2,127.0 151.0,127.1 152.8,127.4 154.5,128.0 156.3,129.0 158.1,130.2 159.8,131.7 161.6,133.4 163.4,135.4 165.1,137.6 166.9,140.1 168.7,142.7 170.4,145.6 172.2,148.7 174.0,151.9 175.7,155.3 177.5,158.9 179.3,162.6 181.0,166.4 182.8,170.4 184.6,174.4 186.3,178.6 188.1,182.9 189.9,187.2 191.6,191.6 193.4,196.1 195.2,200.6 196.9,205.1 198.7,209.6 200.5,214.2 202.2,218.8 204.0,223.3 205.8,227.8 207.5,232.3 209.3,236.7 211.1,241.1 212.8,245.4 214.6,249.6 216.4,253.7 218.1,257.7 219.9,261.6 221.7,265.4 223.4,269.0 225.2,272.5 227.0,275.8 228.7,279.0 230.5,281.9 232.3,284.7 234.0,287.2 235.8,289.6 237.6,291.7 239.3,293.5 241.1,295.2 242.9,296.5 244.6,297.6 246.4,298.3 248.2,298.8 249.9,299.0 251.7,298.8 253.5,298.4 255.2,297.5 257.0,296.4 258.8,294.8 260.5,292.9 262.3,290.6 264.1,287.8 265.8,284.7 267.6,281.1 269.4,277.1 271.1,272.7 272.9,267.8 274.7,262.4 276.4,256.6 278.2,250.3 280.0,243.4 281.7,236.0 283.5,228.2 285.3,219.7 287.0,210.8 288.8,201.2 290.6,191.1 292.3,180.4 294.1,169.1 295.9,157.3 297.6,144.7 299.4,131.6 301.2,117.8 302.9,103.4 304.7,88.3 306.5,72.5 308.2,56.1 310.0,38.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"362.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"370.0,170.0 361.0,173.6 361.0,166.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"320.5\" x2=\"200.0\" y2=\"26.7\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,19.5 203.6,28.5 196.4,28.5\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"167.0\" x2=\"50.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><line x1=\"100.0\" y1=\"167.0\" x2=\"100.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"150.0\" y1=\"167.0\" x2=\"150.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><line x1=\"250.0\" y1=\"167.0\" x2=\"250.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"350.0\" y1=\"167.0\" x2=\"350.0\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"197.0\" y1=\"299.0\" x2=\"203.0\" y2=\"299.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"303.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><line x1=\"197.0\" y1=\"256.0\" x2=\"203.0\" y2=\"256.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><line x1=\"197.0\" y1=\"213.0\" x2=\"203.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><line x1=\"197.0\" y1=\"127.0\" x2=\"203.0\" y2=\"127.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"131.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"197.0\" y1=\"84.0\" x2=\"203.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"197.0\" y1=\"41.0\" x2=\"203.0\" y2=\"41.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"188.0\" y=\"45.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"368.0\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"211.0\" y=\"27.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><text x=\"309.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><circle cx=\"123.4\" cy=\"170.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"113.4\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"99.4\" y=\"146.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1.53</text><circle cx=\"182.7\" cy=\"170.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"191.7\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"186.7\" y=\"146.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−0.35</text><circle cx=\"293.9\" cy=\"170.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"283.9\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"297.9\" y=\"146.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1.88</text><text x=\"337.5\" y=\"53.9\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = P(x)</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the signs reversed. C reads the graph roughly. D forgets to multiply by 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "roots",
+                  "note": "Use sin 3θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-1.53,\\ -0.35,\\ 1.88\\)",
+                "\\(-1.88,\\ 0.35,\\ 1.53\\)",
+                "\\(-1.50,\\ -0.33,\\ 1.90\\)",
+                "\\(-0.17,\\ -0.77,\\ 0.94\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12698,6 +12932,175 @@
             "school": "Girraween High School",
             "grade": "12",
             "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2021-e1-q13c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac x2\\), solve the equation \\(2\\sin x-5\\cos x-5=0\\) for \\(0\\le x\\le\\pi\\).",
+          "hint": "The substitution cannot see x = π, so test it separately.",
+          "steps": [
+            {
+              "explain": "Use the t formulas.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Substitute and multiply by 1 + t².",
+              "work": "\\(4t-5(1-t^2)-5(1+t^2)=0\\)"
+            },
+            {
+              "explain": "The squared terms cancel.",
+              "work": "\\(4t-10=0\\Rightarrow t=\\dfrac52\\)"
+            },
+            {
+              "explain": "Solve for x.",
+              "work": "\\(x=2\\tan^{-1}\\dfrac52\\)"
+            },
+            {
+              "explain": "t is undefined at x = π, so test it in the original equation.",
+              "work": "\\(2\\sin\\pi-5\\cos\\pi-5=0\\)"
+            },
+            {
+              "explain": "It works, so both are solutions.",
+              "work": "\\(x=2\\tan^{-1}\\dfrac52,\\ \\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and D each miss a solution. C forgets to double."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve",
+              "note": "Check x = π."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=2\\tan^{-1}\\dfrac52\\) or \\(\\pi\\)",
+            "\\(x=2\\tan^{-1}\\dfrac52\\) only",
+            "\\(x=\\tan^{-1}\\dfrac52\\) or \\(\\pi\\)",
+            "\\(x=\\pi\\) only"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The equation \\(y=7+\\cos\\left(\\dfrac{4\\pi}{25}t\\right)-\\sin\\left(\\dfrac{4\\pi}{25}t\\right)\\) gives the water depth \\(y\\) metres at the wharf, \\(t\\) hours after high tide which occurred at 2 am that morning.",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q14ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "State the amplitude.",
+              "hint": "Combine the two waves into one.",
+              "steps": [
+                {
+                  "explain": "Write cos − sin as a single cosine.",
+                  "work": "\\(R\\cos(\\theta+\\alpha)\\)"
+                },
+                {
+                  "explain": "Find R.",
+                  "work": "\\(R=\\sqrt{1^2+1^2}=\\sqrt2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores the second term, C adds them, D is the centre depth."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "amplitude",
+                  "note": "R = √(a² + b²)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt2\\) m",
+                "1 m",
+                "2 m",
+                "7 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-e1-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "An overhead power cable obstructs a ship's exit from the wharf. The ship will only be able to exit the wharf if the depth of the water is 8 metres or less. Find the latest possible time before 4 pm that day when the ship can leave the wharf.",
+              "hint": "Solve y = 8 and test the depth at 4 pm.",
+              "steps": [
+                {
+                  "explain": "Write the depth with one cosine.",
+                  "work": "\\(y=7+\\sqrt2\\cos\\left(\\dfrac{4\\pi t}{25}+\\dfrac\\pi4\\right)\\)"
+                },
+                {
+                  "explain": "Set the depth to 8.",
+                  "work": "\\(\\cos\\left(\\dfrac{4\\pi t}{25}+\\dfrac\\pi4\\right)=\\dfrac1{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Solve for t.",
+                  "work": "\\(t=0,\\ 9.375,\\ 12.5,\\ 21.875\\)"
+                },
+                {
+                  "explain": "The depth is 8 m or less on these intervals.",
+                  "work": "\\(0\\le t\\le9.375,\\quad12.5\\le t\\le21.875\\)"
+                },
+                {
+                  "explain": "4 pm is 14 hours after 2 am, which is inside the second interval.",
+                  "work": "\\(y(14)\\approx7.04\\)"
+                },
+                {
+                  "explain": "So the ship can leave from 2:30 pm up to 4 pm. The wording 'latest before 4 pm' was meant to give 2:30 pm, when this window starts.",
+                  "work": "\\(t=12.5\\Rightarrow2{:}30\\ \\text{pm}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "latest possible time",
+                  "note": "Check 4 pm."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "Depth is at most 8 m from \\(t=12.5\\) (2:30 pm) to \\(t=21.875\\), so the ship can still leave right up to 4 pm. The intended answer of the school is 2:30 pm, the time the final window opens.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "14c",
             "origin": "teacher"
           }
         }

@@ -5874,6 +5874,218 @@
             "\\(\\dfrac{50}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "glenwood2021-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A particle is projected from level ground with an initial velocity of \\(5i+12j\\) ms\\(^{-1}\\). Use \\(g=9.8\\) ms\\(^{-2}\\).",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the initial speed and angle of projection of the particle.",
+              "hint": "Speed is the length of the velocity vector.",
+              "steps": [
+                {
+                  "explain": "Find the magnitude.",
+                  "work": "\\(\\sqrt{5^2+12^2}=\\sqrt{169}=13\\)"
+                },
+                {
+                  "explain": "The angle to the horizontal uses the vertical over horizontal component.",
+                  "work": "\\(\\tan\\theta=\\dfrac{12}{5}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\theta\\approx67^\\circ23'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B adds the components. C swaps them. D adds 25 and 4."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "speed and angle",
+                  "note": "Magnitude and tan."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "13 ms\\(^{-1}\\) at \\(67^\\circ23'\\)",
+                "17 ms\\(^{-1}\\) at \\(67^\\circ23'\\)",
+                "13 ms\\(^{-1}\\) at \\(22^\\circ37'\\)",
+                "\\(\\sqrt{29}\\) ms\\(^{-1}\\) at \\(67^\\circ23'\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-e1-q12bii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that the displacement vector \\(\\underset{\\sim}{d}=5t\\underset{\\sim}{i}+(12t-4.9t^2)\\underset{\\sim}{j}\\) and hence find the time of flight of the particle to one decimal place.",
+              "hint": "Integrate the acceleration twice.",
+              "steps": [
+                {
+                  "explain": "Only gravity acts.",
+                  "work": "\\(\\underset{\\sim}{a}=-9.8\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Integrate and use the initial velocity.",
+                  "work": "\\(\\underset{\\sim}{v}=5\\underset{\\sim}{i}+(12-9.8t)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Integrate again. The particle starts at the origin.",
+                  "work": "\\(\\underset{\\sim}{d}=5t\\underset{\\sim}{i}+(12t-4.9t^2)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "It lands when the vertical displacement is zero.",
+                  "work": "\\(t(12-4.9t)=0\\)"
+                },
+                {
+                  "explain": "Take the non-zero time.",
+                  "work": "\\(t=\\dfrac{120}{49}\\approx2.4\\ \\text{s}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Integrate twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "answer": "Integrating \\(a=-9.8j\\) twice gives the result; flight time \\(=\\dfrac{120}{49}\\approx2.4\\) s.",
+              "manual": true
+            },
+            {
+              "id": "glenwood2021-e1-q12biii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the horizontal distance travelled by the particle.",
+              "hint": "Use the horizontal component and the flight time.",
+              "steps": [
+                {
+                  "explain": "Horizontal displacement is 5t.",
+                  "work": "\\(x=5t\\)"
+                },
+                {
+                  "explain": "Substitute the exact flight time.",
+                  "work": "\\(x=5\\times\\dfrac{120}{49}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x\\approx12.2\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses half the time. The others use the wrong component."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "horizontal distance",
+                  "note": "5t."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "12.2 m",
+                "6.1 m",
+                "29.4 m",
+                "31.8 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-e1-q12biv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the maximum height reached by the particle.",
+              "hint": "The vertical velocity is zero at the top.",
+              "steps": [
+                {
+                  "explain": "Set the vertical velocity to zero.",
+                  "work": "\\(12-9.8t=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t=\\dfrac{12}{9.8}\\)"
+                },
+                {
+                  "explain": "Substitute into the vertical displacement.",
+                  "work": "\\(y=12t-4.9t^2\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(y=\\dfrac{12^2}{2\\times9.8}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(y\\approx7.35\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is double the height. The others use wrong formulas."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "Vertical velocity zero."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "12biv",
+                "origin": "teacher"
+              },
+              "options": [
+                "7.35 m",
+                "14.7 m",
+                "6.12 m",
+                "8.62 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
         }
       ]
     },

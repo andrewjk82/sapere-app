@@ -5478,6 +5478,53 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "glenwood2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A sock drawer has 8 black socks and 14 white socks. What is the minimum number of times someone needs to remove socks to ensure that two different coloured socks are selected?",
+          "hint": "Think of the unluckiest order.",
+          "steps": [
+            {
+              "explain": "In the worst case every sock drawn is the same colour.",
+              "work": "\\(\\text{worst case: all from one colour}\\)"
+            },
+            {
+              "explain": "The larger group is the white socks.",
+              "work": "\\(14\\)"
+            },
+            {
+              "explain": "After all 14, the next sock must be black.",
+              "work": "\\(14+1=15\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "2 is only the lucky case. 14 socks could all be white. 22 is every sock."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ensure",
+              "note": "Worst case."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "14",
+            "15",
+            "22"
+          ],
+          "answer": 2
         }
       ]
     },

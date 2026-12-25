@@ -1387,6 +1387,176 @@
             "\\(\\dfrac{4651}{7776}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The probability of Hannah scoring a goal in a netball game is 0.45. What is the least number of games that must be played to ensure the probability of scoring a goal at least once is more than 0.9?",
+          "hint": "Use the complement: no goal in every game.",
+          "steps": [
+            {
+              "explain": "The chance of no goal in one game.",
+              "work": "\\(1-0.45=0.55\\)"
+            },
+            {
+              "explain": "At least one goal in n games is the complement of no goals.",
+              "work": "\\(1-0.55^n>0.9\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(0.55^n<0.1\\)"
+            },
+            {
+              "explain": "Take logs. ln 0.55 is negative, so the sign reverses.",
+              "work": "\\(n>\\dfrac{\\ln0.1}{\\ln0.55}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(n>3.85\\)"
+            },
+            {
+              "explain": "n is a whole number, so round up.",
+              "work": "\\(n=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "With 3 games the probability is only about 0.83."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least once",
+              "note": "Complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "glenwood2021-e1-q14b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A store has reduced the prices on two of their sale items as there had been a number of faults reported by customers. One of the items is a movie DVD. The store has 3 of these left in stock and it is known that there is a 2.5% probability that each is faulty. The other item is a music CD with each CD having a 10.8% probability of being faulty. The store has 5 of these left to sell. A customer chooses to purchase 2 of the movie DVDs and 3 of the music CDs as gifts.",
+          "parts": [
+            {
+              "id": "glenwood2021-e1-q14bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability that none of these are faulty?",
+              "hint": "Every one of the five items must be good.",
+              "steps": [
+                {
+                  "explain": "The chance a DVD is good.",
+                  "work": "\\(1-0.025=0.975\\)"
+                },
+                {
+                  "explain": "The chance a CD is good.",
+                  "work": "\\(1-0.108=0.892\\)"
+                },
+                {
+                  "explain": "The customer takes 2 DVDs and 3 CDs, all independent.",
+                  "work": "\\(0.975^2\\times0.892^3\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\approx0.675\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The stock numbers are not needed: only the items bought matter. 0.950 counts the DVDs only."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "none of these",
+                  "note": "Multiply the good chances."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.675",
+                "0.0059",
+                "0.950",
+                "0.325"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "glenwood2021-e1-q14bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the probability that at least one of the items is faulty?",
+              "hint": "Complement of part (i).",
+              "steps": [
+                {
+                  "explain": "At least one faulty is the opposite of none faulty.",
+                  "work": "\\(1-P(\\text{none})\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(1-0.675=0.325\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the chance of none. The others are not the complement."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least one",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Glenwood High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.325",
+                "0.675",
+                "0.994",
+                "0.133"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2781,6 +2951,57 @@
             "The distribution is symmetrical"
           ],
           "answer": 0
+        },
+        {
+          "id": "glenwood2021-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The variance of a Bernoulli distribution is \\(\\dfrac3{16}\\). What is a possible value for the mean of the distribution?",
+          "hint": "For a Bernoulli variable the mean is p and the variance is p(1 − p).",
+          "steps": [
+            {
+              "explain": "Write the variance in terms of p.",
+              "work": "\\(p(1-p)=\\dfrac3{16}\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic.",
+              "work": "\\(16p^2-16p+3=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((4p-1)(4p-3)=0\\)"
+            },
+            {
+              "explain": "Solve. The mean equals p.",
+              "work": "\\(p=\\dfrac14\\ \\text{or}\\ \\dfrac34\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A probability cannot be 5/4, and the other two do not give 3/16."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "variance",
+              "note": "p(1 − p)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac3{16}\\)",
+            "\\(\\dfrac5{16}\\)",
+            "\\(\\dfrac34\\)",
+            "\\(\\dfrac54\\)"
+          ],
+          "answer": 2
         }
       ]
     },
