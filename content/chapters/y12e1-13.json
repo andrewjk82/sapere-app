@@ -4665,6 +4665,172 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2021-e1-q3d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A spherical balloon is to be filled with water so that its surface area increases at a constant rate of 1cm\\(^2\\)/s. [Note: Sphere formulae \\(SA=4\\pi r^2\\) and \\(V=\\dfrac43\\pi r^3\\) ]",
+          "parts": [
+            {
+              "id": "riverview2021-e1-q3dia",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find when the radius is 3 cm: (\\(\\alpha\\)) the required rate of increase of the radius; (leave your answer in terms of \\(\\pi\\))",
+              "hint": "Link dA/dt and dr/dt.",
+              "steps": [
+                {
+                  "explain": "Differentiate the surface area with respect to r.",
+                  "work": "\\(\\dfrac{dA}{dr}=8\\pi r\\)"
+                },
+                {
+                  "explain": "Use the chain rule with dA/dt = 1.",
+                  "work": "\\(1=8\\pi r\\times\\dfrac{dr}{dt}\\)"
+                },
+                {
+                  "explain": "Make dr/dt the subject.",
+                  "work": "\\(\\dfrac{dr}{dt}=\\dfrac1{8\\pi r}\\)"
+                },
+                {
+                  "explain": "Put r = 3.",
+                  "work": "\\(\\dfrac{dr}{dt}=\\dfrac1{24\\pi}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B halves the 8. C is upside down. D uses the volume derivative."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate of increase",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "3dia",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac1{24\\pi}\\) cm/s",
+                "\\(\\dfrac1{12\\pi}\\) cm/s",
+                "\\(24\\pi\\) cm/s",
+                "\\(\\dfrac1{36\\pi}\\) cm/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2021-e1-q3dib",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find when the radius is 3 cm: (\\(\\beta\\)) the rate at which the water is flowing in at that time.",
+              "hint": "Water flow is dV/dt.",
+              "steps": [
+                {
+                  "explain": "Differentiate the volume.",
+                  "work": "\\(\\dfrac{dV}{dr}=4\\pi r^2\\)"
+                },
+                {
+                  "explain": "At r = 3 this is 36π.",
+                  "work": "\\(\\dfrac{dV}{dr}=36\\pi\\)"
+                },
+                {
+                  "explain": "Multiply by dr/dt from part (α).",
+                  "work": "\\(\\dfrac{dV}{dt}=36\\pi\\times\\dfrac1{24\\pi}=1.5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets dr/dt. C doubles. D inverts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "flowing in",
+                  "note": "dV/dt = dV/dr × dr/dt."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "3dib",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.5\\) cm\\(^3\\)/s",
+                "\\(36\\pi\\) cm\\(^3\\)/s",
+                "\\(3\\) cm\\(^3\\)/s",
+                "\\(\\dfrac{2}{3}\\) cm\\(^3\\)/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2021-e1-q3dii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the volume when the volume is increasing at 10 cm\\(^3\\)/s (leave your answer in terms of \\(\\pi\\))",
+              "hint": "Find r for a general time, not r = 3.",
+              "steps": [
+                {
+                  "explain": "Write dV/dt for any radius.",
+                  "work": "\\(\\dfrac{dV}{dt}=4\\pi r^2\\times\\dfrac1{8\\pi r}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{dV}{dt}=\\dfrac r2\\)"
+                },
+                {
+                  "explain": "Set it equal to 10.",
+                  "work": "\\(r=20\\)"
+                },
+                {
+                  "explain": "Find the volume at that radius.",
+                  "work": "\\(V=\\dfrac43\\pi(20)^3=\\dfrac{32000\\pi}3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses r = 10. C uses r = 3. D forgets the 4/3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the volume",
+                  "note": "r changes, so solve for it."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "3dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{32000\\pi}{3}\\) cm\\(^3\\)",
+                "\\(\\dfrac{4000\\pi}{3}\\) cm\\(^3\\)",
+                "\\(36\\pi\\) cm\\(^3\\)",
+                "\\(8000\\pi\\) cm\\(^3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3d",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10595,6 +10761,66 @@
           },
           "answer": "V = π∫(9 − x²)dx from −3 to 0 + π∫(9 − 9x²/5)dx from 0 to √5 = 18π + 6√5π.",
           "manual": true
+        },
+        {
+          "id": "riverview2021-e1-q3e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The graph of the function \\(y=\\dfrac{3}{\\sqrt{9+x^2}}\\) for \\(x>0\\) is shown. The area bounded by the curve \\(y=\\dfrac{3}{\\sqrt{9+x^2}}\\), the axes and the lines \\(x=0\\) and \\(x=h\\) is rotated about the \\(x\\)-axis to create a solid of revolution. Find in terms of \\(h\\), the volume of this solid.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M60.0 150.0 L60.0 95.0 L62.5 95.0 L65.1 95.1 L67.7 95.2 L70.2 95.3 L72.8 95.4 L75.3 95.6 L77.8 95.8 L80.4 96.1 L83.0 96.3 L85.5 96.6 L88.0 97.0 L90.6 97.3 L93.2 97.7 L95.7 98.1 L98.2 98.5 L100.8 98.9 L103.3 99.4 L105.9 99.8 L108.5 100.3 L111.0 100.8 L113.5 101.3 L116.1 101.8 L118.7 102.3 L121.2 102.8 L123.8 103.4 L126.3 103.9 L128.8 104.4 L131.4 104.9 L133.9 105.5 L136.5 106.0 L139.1 106.5 L141.6 107.1 L144.2 107.6 L146.7 108.1 L149.2 108.6 L151.8 109.1 L154.3 109.6 L156.9 110.1 L159.4 110.6 L162.0 111.1 L162.0 150.0Z\" fill=\"#cbd5e1\" fill-opacity=\"0.9\"/><line x1=\"39.6\" y1=\"150.0\" x2=\"360.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"366.0,150.0 359.0,152.8 359.0,147.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"282.0\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"375.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,95.0 61.4,95.0 62.7,95.0 64.1,95.0 65.4,95.1 66.8,95.1 68.2,95.2 69.5,95.2 70.9,95.3 72.2,95.4 73.6,95.5 75.0,95.6 76.3,95.7 77.7,95.8 79.0,95.9 80.4,96.1 81.8,96.2 83.1,96.4 84.5,96.5 85.8,96.7 87.2,96.9 88.6,97.0 89.9,97.2 91.3,97.4 92.6,97.6 94.0,97.8 95.4,98.0 96.7,98.3 98.1,98.5 99.4,98.7 100.8,98.9 102.2,99.2 103.5,99.4 104.9,99.7 106.2,99.9 107.6,100.2 109.0,100.4 110.3,100.7 111.7,100.9 113.0,101.2 114.4,101.5 115.8,101.7 117.1,102.0 118.5,102.3 119.8,102.6 121.2,102.8 122.6,103.1 123.9,103.4 125.3,103.7 126.6,104.0 128.0,104.2 129.4,104.5 130.7,104.8 132.1,105.1 133.4,105.4 134.8,105.6 136.2,105.9 137.5,106.2 138.9,106.5 140.2,106.8 141.6,107.1 143.0,107.3 144.3,107.6 145.7,107.9 147.0,108.2 148.4,108.4 149.8,108.7 151.1,109.0 152.5,109.3 153.8,109.5 155.2,109.8 156.6,110.1 157.9,110.3 159.3,110.6 160.6,110.8 162.0,111.1 163.4,111.4 164.7,111.6 166.1,111.9 167.4,112.1 168.8,112.4 170.2,112.6 171.5,112.9 172.9,113.1 174.2,113.4 175.6,113.6 177.0,113.9 178.3,114.1 179.7,114.3 181.0,114.6 182.4,114.8 183.8,115.0 185.1,115.2 186.5,115.5 187.8,115.7 189.2,115.9 190.6,116.1 191.9,116.4 193.3,116.6 194.6,116.8 196.0,117.0 197.4,117.2 198.7,117.4 200.1,117.6 201.4,117.8 202.8,118.0 204.2,118.2 205.5,118.4 206.9,118.6 208.2,118.8 209.6,119.0 211.0,119.2 212.3,119.4 213.7,119.6 215.0,119.8 216.4,120.0 217.8,120.1 219.1,120.3 220.5,120.5 221.8,120.7 223.2,120.9 224.6,121.0 225.9,121.2 227.3,121.4 228.6,121.5 230.0,121.7 231.4,121.9 232.7,122.0 234.1,122.2 235.4,122.4 236.8,122.5 238.2,122.7 239.5,122.8 240.9,123.0 242.2,123.1 243.6,123.3 245.0,123.4 246.3,123.6 247.7,123.7 249.0,123.9 250.4,124.0 251.8,124.2 253.1,124.3 254.5,124.5 255.8,124.6 257.2,124.7 258.6,124.9 259.9,125.0 261.3,125.1 262.6,125.3 264.0,125.4 265.4,125.5 266.7,125.7 268.1,125.8 269.4,125.9 270.8,126.0 272.2,126.2 273.5,126.3 274.9,126.4 276.2,126.5 277.6,126.7 279.0,126.8 280.3,126.9 281.7,127.0 283.0,127.1 284.4,127.2 285.8,127.4 287.1,127.5 288.5,127.6 289.8,127.7 291.2,127.8 292.6,127.9 293.9,128.0 295.3,128.1 296.6,128.2 298.0,128.3 299.4,128.4 300.7,128.5 302.1,128.6 303.4,128.7 304.8,128.8 306.2,128.9 307.5,129.0 308.9,129.1 310.2,129.2 311.6,129.3 313.0,129.4 314.3,129.5 315.7,129.6 317.0,129.7 318.4,129.8 319.8,129.9 321.1,130.0 322.5,130.1 323.8,130.2 325.2,130.3 326.6,130.3 327.9,130.4 329.3,130.5 330.6,130.6 332.0,130.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"162.0\" y1=\"150.0\" x2=\"162.0\" y2=\"111.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"65.6\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,73.0 67.0,70.2 67.0,75.8\" fill=\"#1e293b\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"156.4\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"162.0,73.0 155.0,75.8 155.0,70.2\" fill=\"#1e293b\"/><text x=\"111.0\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">h</text><line x1=\"128.0\" y1=\"146.0\" x2=\"128.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"146.0\" x2=\"196.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"264.0\" y1=\"146.0\" x2=\"264.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"332.0\" y1=\"146.0\" x2=\"332.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"332.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><line x1=\"56.0\" y1=\"40.0\" x2=\"64.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"56.0\" y1=\"260.0\" x2=\"64.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"264.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"49.0\" y=\"167.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text></svg>"
+          },
+          "hint": "V = π∫y² dx.",
+          "steps": [
+            {
+              "explain": "Square the function for the disc areas.",
+              "work": "\\(y^2=\\dfrac9{9+x^2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M60.0 150.0 L60.0 95.0 L62.5 95.0 L65.1 95.1 L67.7 95.2 L70.2 95.3 L72.8 95.4 L75.3 95.6 L77.8 95.8 L80.4 96.1 L83.0 96.3 L85.5 96.6 L88.0 97.0 L90.6 97.3 L93.2 97.7 L95.7 98.1 L98.2 98.5 L100.8 98.9 L103.3 99.4 L105.9 99.8 L108.5 100.3 L111.0 100.8 L113.5 101.3 L116.1 101.8 L118.7 102.3 L121.2 102.8 L123.8 103.4 L126.3 103.9 L128.8 104.4 L131.4 104.9 L133.9 105.5 L136.5 106.0 L139.1 106.5 L141.6 107.1 L144.2 107.6 L146.7 108.1 L149.2 108.6 L151.8 109.1 L154.3 109.6 L156.9 110.1 L159.4 110.6 L162.0 111.1 L162.0 150.0Z\" fill=\"#fef3c7\" fill-opacity=\"0.9\"/><line x1=\"39.6\" y1=\"150.0\" x2=\"360.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"366.0,150.0 359.0,152.8 359.0,147.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"282.0\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"375.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,95.0 61.4,95.0 62.7,95.0 64.1,95.0 65.4,95.1 66.8,95.1 68.2,95.2 69.5,95.2 70.9,95.3 72.2,95.4 73.6,95.5 75.0,95.6 76.3,95.7 77.7,95.8 79.0,95.9 80.4,96.1 81.8,96.2 83.1,96.4 84.5,96.5 85.8,96.7 87.2,96.9 88.6,97.0 89.9,97.2 91.3,97.4 92.6,97.6 94.0,97.8 95.4,98.0 96.7,98.3 98.1,98.5 99.4,98.7 100.8,98.9 102.2,99.2 103.5,99.4 104.9,99.7 106.2,99.9 107.6,100.2 109.0,100.4 110.3,100.7 111.7,100.9 113.0,101.2 114.4,101.5 115.8,101.7 117.1,102.0 118.5,102.3 119.8,102.6 121.2,102.8 122.6,103.1 123.9,103.4 125.3,103.7 126.6,104.0 128.0,104.2 129.4,104.5 130.7,104.8 132.1,105.1 133.4,105.4 134.8,105.6 136.2,105.9 137.5,106.2 138.9,106.5 140.2,106.8 141.6,107.1 143.0,107.3 144.3,107.6 145.7,107.9 147.0,108.2 148.4,108.4 149.8,108.7 151.1,109.0 152.5,109.3 153.8,109.5 155.2,109.8 156.6,110.1 157.9,110.3 159.3,110.6 160.6,110.8 162.0,111.1 163.4,111.4 164.7,111.6 166.1,111.9 167.4,112.1 168.8,112.4 170.2,112.6 171.5,112.9 172.9,113.1 174.2,113.4 175.6,113.6 177.0,113.9 178.3,114.1 179.7,114.3 181.0,114.6 182.4,114.8 183.8,115.0 185.1,115.2 186.5,115.5 187.8,115.7 189.2,115.9 190.6,116.1 191.9,116.4 193.3,116.6 194.6,116.8 196.0,117.0 197.4,117.2 198.7,117.4 200.1,117.6 201.4,117.8 202.8,118.0 204.2,118.2 205.5,118.4 206.9,118.6 208.2,118.8 209.6,119.0 211.0,119.2 212.3,119.4 213.7,119.6 215.0,119.8 216.4,120.0 217.8,120.1 219.1,120.3 220.5,120.5 221.8,120.7 223.2,120.9 224.6,121.0 225.9,121.2 227.3,121.4 228.6,121.5 230.0,121.7 231.4,121.9 232.7,122.0 234.1,122.2 235.4,122.4 236.8,122.5 238.2,122.7 239.5,122.8 240.9,123.0 242.2,123.1 243.6,123.3 245.0,123.4 246.3,123.6 247.7,123.7 249.0,123.9 250.4,124.0 251.8,124.2 253.1,124.3 254.5,124.5 255.8,124.6 257.2,124.7 258.6,124.9 259.9,125.0 261.3,125.1 262.6,125.3 264.0,125.4 265.4,125.5 266.7,125.7 268.1,125.8 269.4,125.9 270.8,126.0 272.2,126.2 273.5,126.3 274.9,126.4 276.2,126.5 277.6,126.7 279.0,126.8 280.3,126.9 281.7,127.0 283.0,127.1 284.4,127.2 285.8,127.4 287.1,127.5 288.5,127.6 289.8,127.7 291.2,127.8 292.6,127.9 293.9,128.0 295.3,128.1 296.6,128.2 298.0,128.3 299.4,128.4 300.7,128.5 302.1,128.6 303.4,128.7 304.8,128.8 306.2,128.9 307.5,129.0 308.9,129.1 310.2,129.2 311.6,129.3 313.0,129.4 314.3,129.5 315.7,129.6 317.0,129.7 318.4,129.8 319.8,129.9 321.1,130.0 322.5,130.1 323.8,130.2 325.2,130.3 326.6,130.3 327.9,130.4 329.3,130.5 330.6,130.6 332.0,130.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"162.0\" y1=\"150.0\" x2=\"162.0\" y2=\"111.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"65.6\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,73.0 67.0,70.2 67.0,75.8\" fill=\"#1e293b\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"156.4\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"162.0,73.0 155.0,75.8 155.0,70.2\" fill=\"#1e293b\"/><text x=\"111.0\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">h</text><line x1=\"128.0\" y1=\"146.0\" x2=\"128.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"146.0\" x2=\"196.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"264.0\" y1=\"146.0\" x2=\"264.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"332.0\" y1=\"146.0\" x2=\"332.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"332.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><line x1=\"56.0\" y1=\"40.0\" x2=\"64.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"56.0\" y1=\"260.0\" x2=\"64.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"264.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"49.0\" y=\"167.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the volume.",
+              "work": "\\(V=\\pi\\int_0^h\\dfrac9{9+x^2}\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M60.0 150.0 L60.0 95.0 L62.5 95.0 L65.1 95.1 L67.7 95.2 L70.2 95.3 L72.8 95.4 L75.3 95.6 L77.8 95.8 L80.4 96.1 L83.0 96.3 L85.5 96.6 L88.0 97.0 L90.6 97.3 L93.2 97.7 L95.7 98.1 L98.2 98.5 L100.8 98.9 L103.3 99.4 L105.9 99.8 L108.5 100.3 L111.0 100.8 L113.5 101.3 L116.1 101.8 L118.7 102.3 L121.2 102.8 L123.8 103.4 L126.3 103.9 L128.8 104.4 L131.4 104.9 L133.9 105.5 L136.5 106.0 L139.1 106.5 L141.6 107.1 L144.2 107.6 L146.7 108.1 L149.2 108.6 L151.8 109.1 L154.3 109.6 L156.9 110.1 L159.4 110.6 L162.0 111.1 L162.0 150.0Z\" fill=\"#fef3c7\" fill-opacity=\"0.9\"/><line x1=\"39.6\" y1=\"150.0\" x2=\"360.4\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"366.0,150.0 359.0,152.8 359.0,147.2\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"282.0\" x2=\"60.0\" y2=\"12.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,7.0 62.8,14.0 57.2,14.0\" fill=\"#1e293b\"/><text x=\"375.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"60.0,95.0 61.4,95.0 62.7,95.0 64.1,95.0 65.4,95.1 66.8,95.1 68.2,95.2 69.5,95.2 70.9,95.3 72.2,95.4 73.6,95.5 75.0,95.6 76.3,95.7 77.7,95.8 79.0,95.9 80.4,96.1 81.8,96.2 83.1,96.4 84.5,96.5 85.8,96.7 87.2,96.9 88.6,97.0 89.9,97.2 91.3,97.4 92.6,97.6 94.0,97.8 95.4,98.0 96.7,98.3 98.1,98.5 99.4,98.7 100.8,98.9 102.2,99.2 103.5,99.4 104.9,99.7 106.2,99.9 107.6,100.2 109.0,100.4 110.3,100.7 111.7,100.9 113.0,101.2 114.4,101.5 115.8,101.7 117.1,102.0 118.5,102.3 119.8,102.6 121.2,102.8 122.6,103.1 123.9,103.4 125.3,103.7 126.6,104.0 128.0,104.2 129.4,104.5 130.7,104.8 132.1,105.1 133.4,105.4 134.8,105.6 136.2,105.9 137.5,106.2 138.9,106.5 140.2,106.8 141.6,107.1 143.0,107.3 144.3,107.6 145.7,107.9 147.0,108.2 148.4,108.4 149.8,108.7 151.1,109.0 152.5,109.3 153.8,109.5 155.2,109.8 156.6,110.1 157.9,110.3 159.3,110.6 160.6,110.8 162.0,111.1 163.4,111.4 164.7,111.6 166.1,111.9 167.4,112.1 168.8,112.4 170.2,112.6 171.5,112.9 172.9,113.1 174.2,113.4 175.6,113.6 177.0,113.9 178.3,114.1 179.7,114.3 181.0,114.6 182.4,114.8 183.8,115.0 185.1,115.2 186.5,115.5 187.8,115.7 189.2,115.9 190.6,116.1 191.9,116.4 193.3,116.6 194.6,116.8 196.0,117.0 197.4,117.2 198.7,117.4 200.1,117.6 201.4,117.8 202.8,118.0 204.2,118.2 205.5,118.4 206.9,118.6 208.2,118.8 209.6,119.0 211.0,119.2 212.3,119.4 213.7,119.6 215.0,119.8 216.4,120.0 217.8,120.1 219.1,120.3 220.5,120.5 221.8,120.7 223.2,120.9 224.6,121.0 225.9,121.2 227.3,121.4 228.6,121.5 230.0,121.7 231.4,121.9 232.7,122.0 234.1,122.2 235.4,122.4 236.8,122.5 238.2,122.7 239.5,122.8 240.9,123.0 242.2,123.1 243.6,123.3 245.0,123.4 246.3,123.6 247.7,123.7 249.0,123.9 250.4,124.0 251.8,124.2 253.1,124.3 254.5,124.5 255.8,124.6 257.2,124.7 258.6,124.9 259.9,125.0 261.3,125.1 262.6,125.3 264.0,125.4 265.4,125.5 266.7,125.7 268.1,125.8 269.4,125.9 270.8,126.0 272.2,126.2 273.5,126.3 274.9,126.4 276.2,126.5 277.6,126.7 279.0,126.8 280.3,126.9 281.7,127.0 283.0,127.1 284.4,127.2 285.8,127.4 287.1,127.5 288.5,127.6 289.8,127.7 291.2,127.8 292.6,127.9 293.9,128.0 295.3,128.1 296.6,128.2 298.0,128.3 299.4,128.4 300.7,128.5 302.1,128.6 303.4,128.7 304.8,128.8 306.2,128.9 307.5,129.0 308.9,129.1 310.2,129.2 311.6,129.3 313.0,129.4 314.3,129.5 315.7,129.6 317.0,129.7 318.4,129.8 319.8,129.9 321.1,130.0 322.5,130.1 323.8,130.2 325.2,130.3 326.6,130.3 327.9,130.4 329.3,130.5 330.6,130.6 332.0,130.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"162.0\" y1=\"150.0\" x2=\"162.0\" y2=\"111.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"65.6\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"60.0,73.0 67.0,70.2 67.0,75.8\" fill=\"#1e293b\"/><line x1=\"111.0\" y1=\"73.0\" x2=\"156.4\" y2=\"73.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"162.0,73.0 155.0,75.8 155.0,70.2\" fill=\"#1e293b\"/><text x=\"111.0\" y=\"66.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">h</text><line x1=\"128.0\" y1=\"146.0\" x2=\"128.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"196.0\" y1=\"146.0\" x2=\"196.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"264.0\" y1=\"146.0\" x2=\"264.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"332.0\" y1=\"146.0\" x2=\"332.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"332.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><line x1=\"56.0\" y1=\"40.0\" x2=\"64.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"56.0\" y1=\"260.0\" x2=\"64.0\" y2=\"260.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"264.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"49.0\" y=\"167.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the standard inverse tan integral with a = 3.",
+              "work": "\\(V=9\\pi\\left[\\dfrac13\\tan^{-1}\\dfrac x3\\right]_0^h\\)"
+            },
+            {
+              "explain": "Substitute the limits; tan⁻¹ 0 = 0.",
+              "work": "\\(V=3\\pi\\tan^{-1}\\dfrac h3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the 1/3. C cancels the 9 fully. D uses a logarithm, which needs x on top."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "volume",
+              "note": "Disc method."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\pi\\tan^{-1}\\dfrac h3\\)",
+            "\\(9\\pi\\tan^{-1}\\dfrac h3\\)",
+            "\\(\\pi\\tan^{-1}\\dfrac h3\\)",
+            "\\(3\\pi\\ln(9+h^2)\\)"
+          ],
+          "answer": 0
         }
       ]
     }

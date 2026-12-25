@@ -6759,6 +6759,116 @@
             "4"
           ],
           "answer": 3
+        },
+        {
+          "id": "riverview2021-e1-q1a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Consider the polynomial \\(P(x)=x^3-x^2-8x+12\\).",
+          "parts": [
+            {
+              "id": "riverview2021-e1-q1ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Use the factor theorem to show that \\((x-2)\\) is a factor of \\(P(x)\\).",
+              "hint": "Substitute x = 2.",
+              "steps": [
+                {
+                  "explain": "The factor theorem says (x − a) is a factor exactly when P(a) = 0, so here we test a = 2.",
+                  "work": "\\(P(2)=2^3-2^2-8(2)+12\\)"
+                },
+                {
+                  "explain": "Work out each term.",
+                  "work": "\\(P(2)=8-4-16+12\\)"
+                },
+                {
+                  "explain": "The total is zero.",
+                  "work": "\\(P(2)=0\\)"
+                },
+                {
+                  "explain": "State the conclusion that the theorem gives.",
+                  "work": "\\((x-2)\\ \\text{is a factor of}\\ P(x)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "factor theorem",
+                  "note": "P(a) = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "1ai",
+                "origin": "teacher"
+              },
+              "answer": "P(2) = 8 − 4 − 16 + 12 = 0, so (x − 2) is a factor.",
+              "manual": true
+            },
+            {
+              "id": "riverview2021-e1-q1aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Factorise \\(P(x)\\) completely.",
+              "hint": "Divide by (x − 2), then factorise the quadratic.",
+              "steps": [
+                {
+                  "explain": "Since (x − 2) is a factor, P(x) equals (x − 2) times a quadratic. The leading term is x² and the constant is 12 ÷ (−2) = −6.",
+                  "work": "\\(P(x)=(x-2)(x^2+kx-6)\\)"
+                },
+                {
+                  "explain": "Compare the x² coefficient to find k.",
+                  "work": "\\(k-2=-1\\ \\Rightarrow\\ k=1\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic: two numbers that multiply to −6 and add to 1 are 3 and −2.",
+                  "work": "\\(x^2+x-6=(x+3)(x-2)\\)"
+                },
+                {
+                  "explain": "Collect the repeated factor.",
+                  "work": "\\(P(x)=(x-2)^2(x+3)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other options give a constant or x² term that does not match when expanded."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "completely",
+                  "note": "Repeated factors are possible."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "1aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x-2)^2(x+3)\\)",
+                "\\((x-2)(x+2)(x-3)\\)",
+                "\\((x+2)^2(x-3)\\)",
+                "\\((x-2)(x-3)(x+2)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "1a",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -4745,6 +4745,56 @@
           },
           "answer": "n = 1 gives 3. Assume k³ + 2k = 3P. Then (k+1)³ + 2(k+1) = 3P + 3(k² + k + 1), a multiple of 3.",
           "manual": true
+        },
+        {
+          "id": "riverview2021-e1-q1c",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove \\(n(n+2)\\) is divisible by 4 by mathematical induction, if \\(n\\) is any positive even integer.",
+          "hint": "Step from k to k + 2, not k + 1.",
+          "steps": [
+            {
+              "explain": "The first positive even integer is 2, so check it.",
+              "work": "\\(2(2+2)=8=4\\times2\\)"
+            },
+            {
+              "explain": "Assume the statement for an even integer k, where N is an integer.",
+              "work": "\\(k(k+2)=4N\\)"
+            },
+            {
+              "explain": "The next even integer is k + 2. Write the expression we must show is divisible by 4.",
+              "work": "\\((k+2)(k+4)\\)"
+            },
+            {
+              "explain": "Split (k + 4) so that the assumed expression appears.",
+              "work": "\\((k+2)(k+4)=k(k+2)+4(k+2)\\)"
+            },
+            {
+              "explain": "Use the assumption and take out 4.",
+              "work": "\\(4N+4(k+2)=4(N+k+2)\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "N + k + 2 is an integer, so the statement holds for k + 2. By induction it is true for all positive even integers n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "positive",
+              "note": "Start at n = 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "1c",
+            "origin": "teacher"
+          },
+          "answer": "n = 2 gives 8 = 4 × 2. If k(k+2) = 4N then (k+2)(k+4) = k(k+2) + 4(k+2) = 4(N + k + 2). So it holds for all positive even n.",
+          "manual": true
         }
       ]
     }

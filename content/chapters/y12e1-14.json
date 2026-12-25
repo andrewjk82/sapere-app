@@ -1355,6 +1355,57 @@
           },
           "answer": "The equation from the words is dx/dt = −0.15x = −3x/20. None of the four printed options equals this. The school key gives B.",
           "manual": true
+        },
+        {
+          "id": "riverview2021-e1-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the value of \\(k\\) if \\(y=\\tan x\\) satisfies the differential equation \\(y'=k+y^2\\).",
+          "hint": "Differentiate tan x and use an identity.",
+          "steps": [
+            {
+              "explain": "Differentiate the given solution.",
+              "work": "\\(y'=\\sec^2x\\)"
+            },
+            {
+              "explain": "Substitute y and y′ into the equation.",
+              "work": "\\(\\sec^2x=k+\\tan^2x\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\sec^2x=1+\\tan^2x\\)"
+            },
+            {
+              "explain": "Compare the two right sides.",
+              "work": "\\(k=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not make the identity true."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "satisfies",
+              "note": "Substitute and compare."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "1d",
+            "origin": "teacher"
+          },
+          "options": [
+            "1",
+            "−1",
+            "0",
+            "2"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11547,6 +11598,56 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2021-e1-q3f",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The spread of flu through a student population is modelled by the equation \\(S=\\dfrac{2000}{1+199e^{-0.4t}}\\) where \\(S\\) is the total number of students infected after \\(t\\) days. Show that the given equation for \\(S\\) satisfies the differential equation \\(\\dfrac{dS}{dt}=\\dfrac S5\\left(2-\\dfrac{S}{1000}\\right)\\).",
+          "hint": "Work out each side separately.",
+          "steps": [
+            {
+              "explain": "Write S with a negative power.",
+              "work": "\\(S=2000(1+199e^{-0.4t})^{-1}\\)"
+            },
+            {
+              "explain": "Differentiate with the chain rule.",
+              "work": "\\(\\dfrac{dS}{dt}=-2000(1+199e^{-0.4t})^{-2}\\times(-79.6e^{-0.4t})\\)"
+            },
+            {
+              "explain": "Simplify the left side.",
+              "work": "\\(\\dfrac{dS}{dt}=\\dfrac{159200e^{-0.4t}}{(1+199e^{-0.4t})^2}\\)"
+            },
+            {
+              "explain": "Now simplify the right side of the equation.",
+              "work": "\\(\\dfrac S5\\left(2-\\dfrac S{1000}\\right)=\\dfrac{S(2000-S)}{5000}\\)"
+            },
+            {
+              "explain": "Find 2000 − S as one fraction.",
+              "work": "\\(2000-S=\\dfrac{2000\\times199e^{-0.4t}}{1+199e^{-0.4t}}\\)"
+            },
+            {
+              "explain": "Multiply and divide by 5000; this matches the left side.",
+              "work": "\\(\\dfrac{2000^2\\times199e^{-0.4t}}{5000(1+199e^{-0.4t})^2}=\\dfrac{159200e^{-0.4t}}{(1+199e^{-0.4t})^2}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Compare LHS and RHS."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3f",
+            "origin": "teacher"
+          },
+          "answer": "dS/dt = 159200e^(−0.4t)/(1+199e^(−0.4t))², and S(2000 − S)/5000 gives the same expression.",
+          "manual": true
         }
       ]
     },
@@ -16237,6 +16338,116 @@
             "school": "Newcastle Grammar",
             "grade": "12",
             "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2021-e1-q2b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "After time t years from the start of the year 2021, the number of people in a population is given by: \\(N=70+Ae^{0.1t}\\) where \\(A\\) is a constant greater than 0.",
+          "parts": [
+            {
+              "id": "riverview2021-e1-q2bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{dN}{dt}=0.1(N-70)\\).",
+              "hint": "Differentiate, then replace the exponential.",
+              "steps": [
+                {
+                  "explain": "Differentiate N with respect to t. The constant 70 disappears.",
+                  "work": "\\(\\dfrac{dN}{dt}=0.1Ae^{0.1t}\\)"
+                },
+                {
+                  "explain": "Rearrange the original equation for the exponential part.",
+                  "work": "\\(Ae^{0.1t}=N-70\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{dN}{dt}=0.1(N-70)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Replace Ae^{0.1t}."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "2bi",
+                "origin": "teacher"
+              },
+              "answer": "dN/dt = 0.1Ae^(0.1t) and Ae^(0.1t) = N − 70.",
+              "manual": true
+            },
+            {
+              "id": "riverview2021-e1-q2bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "There were 100 people in the population at the start of the year 2021. Find the year when the population size will exceed 190.",
+              "hint": "Find A, then solve N = 190.",
+              "steps": [
+                {
+                  "explain": "At the start of 2021, t = 0 and N = 100.",
+                  "work": "\\(100=70+A\\ \\Rightarrow\\ A=30\\)"
+                },
+                {
+                  "explain": "Set the population to 190.",
+                  "work": "\\(190=70+30e^{0.1t}\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{0.1t}=4\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(t=10\\ln4\\approx13.86\\)"
+                },
+                {
+                  "explain": "13 full years after the start of 2021 is the start of 2034, and the extra 0.86 falls inside 2034.",
+                  "work": "\\(2021+13.86\\ \\Rightarrow\\ \\text{during }2034\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B rounds t up before adding. C rounds down too far. D subtracts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exceed",
+                  "note": "13.86 years is during the 14th year."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "2bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "2034",
+                "2035",
+                "2033",
+                "2014"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "2b",
             "origin": "teacher"
           }
         }

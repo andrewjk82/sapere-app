@@ -3167,6 +3167,56 @@
             "cannot tell from the graph"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2021-e1-q4b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\dfrac{\\cos3\\theta}{\\cos\\theta}-\\dfrac{\\sin3\\theta}{\\sin\\theta}\\) is independent of \\(\\theta\\).",
+          "hint": "Use one common denominator.",
+          "steps": [
+            {
+              "explain": "Put the two fractions over a common denominator.",
+              "work": "\\(\\dfrac{\\sin\\theta\\cos3\\theta-\\cos\\theta\\sin3\\theta}{\\sin\\theta\\cos\\theta}\\)"
+            },
+            {
+              "explain": "The top is the compound angle formula for sin(A − B).",
+              "work": "\\(\\sin(\\theta-3\\theta)=\\sin(-2\\theta)\\)"
+            },
+            {
+              "explain": "Sine is odd.",
+              "work": "\\(-\\sin2\\theta\\)"
+            },
+            {
+              "explain": "Rewrite the bottom with the double angle formula.",
+              "work": "\\(\\sin\\theta\\cos\\theta=\\dfrac12\\sin2\\theta\\)"
+            },
+            {
+              "explain": "Cancel sin 2θ.",
+              "work": "\\(\\dfrac{-\\sin2\\theta}{\\frac12\\sin2\\theta}=-2\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "The value is −2 for every θ where the expression is defined, so it does not depend on θ."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent",
+              "note": "The answer is a constant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "4b",
+            "origin": "teacher"
+          },
+          "answer": "The expression equals sin(θ − 3θ)/(sin θ cos θ) = −2, a constant.",
+          "manual": true
         }
       ]
     },
@@ -10600,6 +10650,61 @@
             "\\(\\dfrac\\pi4,\\dfrac\\pi3,\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{5\\pi}{3},\\dfrac{7\\pi}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2021-e1-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\sin 2x=\\tan x\\) for the domain \\([0,\\pi)\\)",
+          "hint": "Use the double angle and do not cancel sin x.",
+          "steps": [
+            {
+              "explain": "Write both sides in terms of sin x and cos x.",
+              "work": "\\(2\\sin x\\cos x=\\dfrac{\\sin x}{\\cos x}\\)"
+            },
+            {
+              "explain": "Multiply by cos x, which cannot be zero because tan x must exist.",
+              "work": "\\(2\\sin x\\cos^2x=\\sin x\\)"
+            },
+            {
+              "explain": "Bring everything to one side and factorise. Dividing by sin x would lose a solution.",
+              "work": "\\(\\sin x(2\\cos^2x-1)=0\\)"
+            },
+            {
+              "explain": "First factor.",
+              "work": "\\(\\sin x=0\\ \\Rightarrow\\ x=0\\)"
+            },
+            {
+              "explain": "Second factor.",
+              "work": "\\(\\cos x=\\pm\\dfrac1{\\sqrt2}\\ \\Rightarrow\\ x=\\dfrac\\pi4,\\ \\dfrac{3\\pi}4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses x = 0 by cancelling sin x. C forgets the negative root. D uses cos x = ±1/2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "π itself is excluded."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "1b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=0,\\ \\dfrac\\pi4,\\ \\dfrac{3\\pi}4\\)",
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac{3\\pi}4\\)",
+            "\\(x=0,\\ \\dfrac\\pi4\\)",
+            "\\(x=0,\\ \\dfrac\\pi3,\\ \\dfrac{2\\pi}3\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16588,6 +16693,129 @@
             "school": "Penrith",
             "grade": "12",
             "number": "13c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "riverview2021-e1-q2a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "riverview2021-e1-q2ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Write the expression \\(\\sin x+\\sqrt3\\cos x\\) in the form \\(R\\sin(x+\\alpha)\\), where \\(R>0\\), and \\(0\\le x\\le\\dfrac\\pi2\\)",
+              "hint": "Expand R sin(x + α) and compare.",
+              "steps": [
+                {
+                  "explain": "Expand the target form with the compound angle formula.",
+                  "work": "\\(R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match the coefficients of sin x and cos x.",
+                  "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Square and add to remove α.",
+                  "work": "\\(R^2=1+3=4\\ \\Rightarrow\\ R=2\\)"
+                },
+                {
+                  "explain": "Divide to find α in the first quadrant.",
+                  "work": "\\(\\tan\\alpha=\\sqrt3\\ \\Rightarrow\\ \\alpha=\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(2\\sin\\left(x+\\dfrac\\pi3\\right)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps the ratio. C forgets the square root. D assumes equal coefficients."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in the form",
+                  "note": "R² = 1² + (√3)²."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "2ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\sin\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(2\\sin\\left(x+\\dfrac\\pi6\\right)\\)",
+                "\\(4\\sin\\left(x+\\dfrac\\pi3\\right)\\)",
+                "\\(\\sqrt2\\sin\\left(x+\\dfrac\\pi4\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2021-e1-q2aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, solve the equation \\(\\sin x+\\sqrt3\\cos x=1\\) in the domain \\([0,2\\pi]\\)",
+              "hint": "Solve for x + π/3 first.",
+              "steps": [
+                {
+                  "explain": "Replace the left side using part (i).",
+                  "work": "\\(\\sin\\left(x+\\dfrac\\pi3\\right)=\\dfrac12\\)"
+                },
+                {
+                  "explain": "The angle x + π/3 runs from π/3 to 7π/3.",
+                  "work": "\\(\\dfrac\\pi3\\le x+\\dfrac\\pi3\\le\\dfrac{7\\pi}3\\)"
+                },
+                {
+                  "explain": "Sine is one half at these angles in that interval.",
+                  "work": "\\(x+\\dfrac\\pi3=\\dfrac{5\\pi}6,\\ \\dfrac{13\\pi}6\\)"
+                },
+                {
+                  "explain": "Subtract π/3.",
+                  "work": "\\(x=\\dfrac\\pi2,\\ \\dfrac{11\\pi}6\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets to subtract π/3. C misses the second solution. D solves a cosine equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Shift the domain too."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "2aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac\\pi2,\\ \\dfrac{11\\pi}6\\)",
+                "\\(x=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6\\)",
+                "\\(x=\\dfrac\\pi2\\)",
+                "\\(x=\\dfrac\\pi3,\\ \\dfrac{5\\pi}3\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "2a",
             "origin": "teacher"
           }
         }

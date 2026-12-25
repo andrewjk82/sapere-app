@@ -6251,6 +6251,53 @@
             "\\(\\dfrac{\\pi}{6\\sqrt3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "riverview2021-e1-q3b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the derivative of \\(\\sin x\\,\\cos^{-1}x\\)?",
+          "hint": "Product rule.",
+          "steps": [
+            {
+              "explain": "Name the two factors.",
+              "work": "\\(u=\\sin x,\\quad v=\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Differentiate each factor.",
+              "work": "\\(u'=\\cos x,\\quad v'=-\\dfrac1{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Apply the product rule u′v + uv′.",
+              "work": "\\(\\cos x\\cos^{-1}x-\\dfrac{\\sin x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C multiplies the derivatives. D uses the derivative of inverse tan."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "u′v + uv′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos x\\cos^{-1}x-\\dfrac{\\sin x}{\\sqrt{1-x^2}}\\)",
+            "\\(\\cos x\\cos^{-1}x+\\dfrac{\\sin x}{\\sqrt{1-x^2}}\\)",
+            "\\(-\\dfrac{\\cos x}{\\sqrt{1-x^2}}\\)",
+            "\\(\\cos x\\cos^{-1}x-\\dfrac{\\sin x}{1+x^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -11498,6 +11545,65 @@
             "\\(\\int_1^e\\dfrac{du}{1+u^2}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "riverview2021-e1-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=\\cos2\\theta\\) to evaluate \\(\\int_{\\frac\\pi2}^{\\frac{3\\pi}4}\\cos^22\\theta\\sin2\\theta\\,d\\theta\\).",
+          "hint": "Change the limits and keep the factor −1/2.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-2\\sin2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Rearrange for the part in the integral.",
+              "work": "\\(\\sin2\\theta\\,d\\theta=-\\dfrac12du\\)"
+            },
+            {
+              "explain": "Change both limits.",
+              "work": "\\(\\theta=\\dfrac\\pi2\\Rightarrow u=-1,\\quad\\theta=\\dfrac{3\\pi}4\\Rightarrow u=0\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(-\\dfrac12\\int_{-1}^0u^2\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-\\dfrac12\\left[\\dfrac{u^3}3\\right]_{-1}^0\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(-\\dfrac12\\left(0+\\dfrac13\\right)=-\\dfrac16\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the sign. C and D forget the 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Limits become u values."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac16\\)",
+            "\\(\\dfrac16\\)",
+            "\\(-\\dfrac13\\)",
+            "\\(\\dfrac13\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17293,6 +17399,56 @@
             "origin": "teacher"
           },
           "answer": "The integral is [x/2 − sin 6x/12] from π/8 to 5π/4 = (5π/8 + 1/12) − (π/16 − √2/24), which gives the result.",
+          "manual": true
+        },
+        {
+          "id": "riverview2021-e1-q4a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Show that \\(\\int_0^{\\frac\\pi4}(1+\\tan x)^2\\,dx=\\ln2+1\\)",
+          "hint": "Expand, then use 1 + tan²x = sec²x.",
+          "steps": [
+            {
+              "explain": "Expand the square.",
+              "work": "\\((1+\\tan x)^2=1+2\\tan x+\\tan^2x\\)"
+            },
+            {
+              "explain": "Combine 1 + tan²x into sec²x, which can be integrated.",
+              "work": "\\(\\sec^2x+2\\tan x\\)"
+            },
+            {
+              "explain": "Write tan x as sin x over cos x to see the logarithm.",
+              "work": "\\(2\\tan x=\\dfrac{2\\sin x}{\\cos x}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\tan x-2\\ln(\\cos x)\\right]_0^{\\frac\\pi4}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(1-2\\ln\\dfrac1{\\sqrt2}-(0-2\\ln1)\\)"
+            },
+            {
+              "explain": "Use log laws.",
+              "work": "\\(1+\\ln2\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "sec²x integrates to tan x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "4a",
+            "origin": "teacher"
+          },
+          "answer": "(1 + tan x)² = sec²x + 2 tan x, so the integral is [tan x − 2 ln cos x] = 1 + ln 2.",
           "manual": true
         }
       ]

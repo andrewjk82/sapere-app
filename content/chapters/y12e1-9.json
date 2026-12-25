@@ -3577,6 +3577,164 @@
             "\\(\\overrightarrow{NM}=\\dfrac1{10}(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "riverview2021-e1-q1e",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "PQRS is a trapezium with A and B being the midpoints of PQ and RS respectively. Let \\(\\overrightarrow{PA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{SB}=\\underset{\\sim}{b}\\)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"90.0\" y1=\"40.0\" x2=\"270.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"40.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"50.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"90.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"40.0\" x2=\"169.8\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,40.0 168.0,43.6 168.0,36.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"169.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,200.0 168.0,203.6 168.0,196.4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"180.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"276.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"42.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"180.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"318.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "riverview2021-e1-q1ei",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\overrightarrow{QR}=\\underset{\\sim}{b}-\\underset{\\sim}{a}+\\overrightarrow{AB}\\)",
+              "hint": "Walk from Q to R through A and B.",
+              "steps": [
+                {
+                  "explain": "Go from Q to R along a path through the midpoints.",
+                  "work": "\\(\\overrightarrow{QR}=\\overrightarrow{QA}+\\overrightarrow{AB}+\\overrightarrow{BR}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"90.0\" y1=\"40.0\" x2=\"270.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"40.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"50.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"90.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"40.0\" x2=\"169.8\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,40.0 168.0,43.6 168.0,36.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"169.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,200.0 168.0,203.6 168.0,196.4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"270.0\" y1=\"40.0\" x2=\"188.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"180.0,40.0 190.0,36.0 190.0,44.0\" fill=\"#dc2626\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"180.0\" y2=\"192.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"180.0,200.0 176.0,190.0 184.0,190.0\" fill=\"#dc2626\"/><line x1=\"180.0\" y1=\"200.0\" x2=\"302.0\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"310.0,200.0 300.0,204.0 300.0,196.0\" fill=\"#dc2626\"/><text x=\"84.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"180.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"276.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"42.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"180.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"318.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text></svg>"
+                  }
+                },
+                {
+                  "explain": "A is the midpoint of PQ, so QA is the reverse of PA.",
+                  "work": "\\(\\overrightarrow{QA}=-\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "B is the midpoint of SR, so BR equals SB.",
+                  "work": "\\(\\overrightarrow{BR}=\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Substitute and reorder.",
+                  "work": "\\(\\overrightarrow{QR}=\\underset{\\sim}{b}-\\underset{\\sim}{a}+\\overrightarrow{AB}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Use midpoints."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "1ei",
+                "origin": "teacher"
+              },
+              "answer": "QR = QA + AB + BR = −a + AB + b.",
+              "manual": true
+            },
+            {
+              "id": "riverview2021-e1-q1eii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\overrightarrow{PS}\\) in terms of \\(\\underset{\\sim}{a}\\), \\(\\underset{\\sim}{b}\\) and \\(\\overrightarrow{AB}\\).",
+              "hint": "Walk P → A → B → S.",
+              "steps": [
+                {
+                  "explain": "Choose the path from P to S through A and B.",
+                  "work": "\\(\\overrightarrow{PS}=\\overrightarrow{PA}+\\overrightarrow{AB}+\\overrightarrow{BS}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"90.0\" y1=\"40.0\" x2=\"270.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"40.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"50.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"90.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"40.0\" x2=\"169.8\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,40.0 168.0,43.6 168.0,36.4\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"169.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"177.0,200.0 168.0,203.6 168.0,196.4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"200.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"40.0\" x2=\"172.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"180.0,40.0 170.0,44.0 170.0,36.0\" fill=\"#2563eb\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"180.0\" y2=\"192.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"180.0,200.0 176.0,190.0 184.0,190.0\" fill=\"#2563eb\"/><line x1=\"180.0\" y1=\"200.0\" x2=\"58.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"50.0,200.0 60.0,196.0 60.0,204.0\" fill=\"#2563eb\"/><text x=\"84.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"180.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"276.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"42.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"180.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"318.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text></svg>"
+                  }
+                },
+                {
+                  "explain": "BS points opposite to SB.",
+                  "work": "\\(\\overrightarrow{BS}=-\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\overrightarrow{PS}=\\underset{\\sim}{a}+\\overrightarrow{AB}-\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the other side QR. C and D have a direction wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Reverse means negative."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "1eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{a}+\\overrightarrow{AB}-\\underset{\\sim}{b}\\)",
+                "\\(\\underset{\\sim}{b}-\\underset{\\sim}{a}+\\overrightarrow{AB}\\)",
+                "\\(\\underset{\\sim}{a}+\\overrightarrow{AB}+\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}-\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "riverview2021-e1-q1eiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write an expression for \\(\\overrightarrow{PS}+\\overrightarrow{QR}\\), in terms of \\(\\overrightarrow{AB}\\)",
+              "hint": "Add parts (i) and (ii).",
+              "steps": [
+                {
+                  "explain": "Add the two expressions already found.",
+                  "work": "\\((\\underset{\\sim}{a}+\\overrightarrow{AB}-\\underset{\\sim}{b})+(\\underset{\\sim}{b}-\\underset{\\sim}{a}+\\overrightarrow{AB})\\)"
+                },
+                {
+                  "explain": "The a terms cancel and the b terms cancel.",
+                  "work": "\\(2\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C miss one copy or halve it. D cancels AB, which appears with the same sign twice."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "expression",
+                  "note": "Terms cancel."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+                "school": "Riverview",
+                "grade": "12",
+                "number": "1eiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\overrightarrow{AB}\\)",
+                "\\(\\overrightarrow{AB}\\)",
+                "\\(\\dfrac12\\overrightarrow{AB}\\)",
+                "\\(\\vec 0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "1e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13726,6 +13884,70 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "riverview2021-e1-q3a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The vectors \\(\\overrightarrow{OF}\\), \\(\\overrightarrow{OG}\\) and \\(\\overrightarrow{OH}\\) are shown below. What is the size of \\(\\angle GOH\\) to the nearest degree?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"54.0\" y1=\"282.4\" x2=\"54.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"282.4\" x2=\"96.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"282.4\" x2=\"138.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"282.4\" x2=\"180.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"282.4\" x2=\"222.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"282.4\" x2=\"264.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"282.4\" x2=\"306.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"282.4\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"274.0\" x2=\"348.0\" y2=\"274.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"232.0\" x2=\"348.0\" y2=\"232.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"148.0\" x2=\"348.0\" y2=\"148.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"106.0\" x2=\"348.0\" y2=\"106.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"64.0\" x2=\"348.0\" y2=\"64.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"22.0\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"28.8\" y1=\"190.0\" x2=\"363.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"369.0,190.0 362.0,192.8 362.0,187.2\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"286.6\" x2=\"180.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"180.0,1.0 182.8,8.0 177.2,8.0\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"-6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"180.0\" y1=\"190.0\" x2=\"260.4\" y2=\"29.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,22.0 263.1,32.7 256.0,29.2\" fill=\"#2563eb\"/><circle cx=\"264.0\" cy=\"22.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F</text><line x1=\"180.0\" y1=\"190.0\" x2=\"258.3\" y2=\"268.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,274.0 254.1,269.8 259.8,264.1\" fill=\"#2563eb\"/><circle cx=\"264.0\" cy=\"274.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"286.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">G</text><line x1=\"180.0\" y1=\"190.0\" x2=\"60.7\" y2=\"110.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"54.0,106.0 64.5,108.2 60.1,114.9\" fill=\"#2563eb\"/><circle cx=\"54.0\" cy=\"106.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">H</text><text x=\"54.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"96.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"138.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"222.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"264.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"306.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"348.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"169.0\" y=\"278.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"169.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"169.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"169.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"169.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"169.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"170.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"350.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Not to scale</text></svg>"
+          },
+          "hint": "Use the dot product of OG and OH.",
+          "steps": [
+            {
+              "explain": "Read the end points from the grid.",
+              "work": "\\(G(2,-2),\\quad H(-3,2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"54.0\" y1=\"282.4\" x2=\"54.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"282.4\" x2=\"96.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"282.4\" x2=\"138.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"282.4\" x2=\"180.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"282.4\" x2=\"222.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"282.4\" x2=\"264.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"282.4\" x2=\"306.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"282.4\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"274.0\" x2=\"348.0\" y2=\"274.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"232.0\" x2=\"348.0\" y2=\"232.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"148.0\" x2=\"348.0\" y2=\"148.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"106.0\" x2=\"348.0\" y2=\"106.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"64.0\" x2=\"348.0\" y2=\"64.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"22.0\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"28.8\" y1=\"190.0\" x2=\"363.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"369.0,190.0 362.0,192.8 362.0,187.2\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"286.6\" x2=\"180.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"180.0,1.0 182.8,8.0 177.2,8.0\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"-6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"180.0\" y1=\"190.0\" x2=\"260.4\" y2=\"29.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,22.0 263.1,32.7 256.0,29.2\" fill=\"#2563eb\"/><circle cx=\"264.0\" cy=\"22.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F</text><line x1=\"180.0\" y1=\"190.0\" x2=\"258.3\" y2=\"268.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,274.0 254.1,269.8 259.8,264.1\" fill=\"#dc2626\"/><circle cx=\"264.0\" cy=\"274.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"286.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">G</text><line x1=\"180.0\" y1=\"190.0\" x2=\"60.7\" y2=\"110.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"54.0,106.0 64.5,108.2 60.1,114.9\" fill=\"#dc2626\"/><circle cx=\"54.0\" cy=\"106.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">H</text><text x=\"54.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"96.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"138.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"222.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"264.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"306.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"348.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"169.0\" y=\"278.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"169.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"169.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"169.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"169.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"169.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"170.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><polyline points=\"199.8,209.8 201.9,207.5 203.7,204.9 205.2,202.2 206.4,199.3 207.3,196.4 207.8,193.3 208.0,190.2 207.8,187.1 207.3,184.0 206.5,181.0 205.3,178.1 203.9,175.4 202.1,172.8 200.0,170.5 197.8,168.3 195.2,166.5 192.5,165.0 189.7,163.7 186.7,162.8 183.6,162.2 180.5,162.0 177.4,162.1 174.3,162.6 171.3,163.4 168.4,164.5 165.7,165.9 163.1,167.7 160.7,169.7 158.6,172.0 156.7,174.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the dot product.",
+              "work": "\\(2(-3)+(-2)(2)=-10\\)"
+            },
+            {
+              "explain": "Find both lengths.",
+              "work": "\\(|OG|=\\sqrt8,\\quad|OH|=\\sqrt{13}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"54.0\" y1=\"282.4\" x2=\"54.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"282.4\" x2=\"96.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"282.4\" x2=\"138.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"282.4\" x2=\"180.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"282.4\" x2=\"222.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"282.4\" x2=\"264.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"282.4\" x2=\"306.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"282.4\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"274.0\" x2=\"348.0\" y2=\"274.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"232.0\" x2=\"348.0\" y2=\"232.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"148.0\" x2=\"348.0\" y2=\"148.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"106.0\" x2=\"348.0\" y2=\"106.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"64.0\" x2=\"348.0\" y2=\"64.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"22.0\" x2=\"348.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"28.8\" y1=\"190.0\" x2=\"363.4\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"369.0,190.0 362.0,192.8 362.0,187.2\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"286.6\" x2=\"180.0\" y2=\"6.6\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"180.0,1.0 182.8,8.0 177.2,8.0\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"-6.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"180.0\" y1=\"190.0\" x2=\"260.4\" y2=\"29.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,22.0 263.1,32.7 256.0,29.2\" fill=\"#2563eb\"/><circle cx=\"264.0\" cy=\"22.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"276.0\" y=\"24.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">F</text><line x1=\"180.0\" y1=\"190.0\" x2=\"258.3\" y2=\"268.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"264.0,274.0 254.1,269.8 259.8,264.1\" fill=\"#dc2626\"/><circle cx=\"264.0\" cy=\"274.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"286.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">G</text><line x1=\"180.0\" y1=\"190.0\" x2=\"60.7\" y2=\"110.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"54.0,106.0 64.5,108.2 60.1,114.9\" fill=\"#dc2626\"/><circle cx=\"54.0\" cy=\"106.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">H</text><text x=\"54.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"96.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"138.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"222.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"264.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"306.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"348.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"169.0\" y=\"278.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"169.0\" y=\"236.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"169.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"169.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"169.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"169.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"170.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><polyline points=\"199.8,209.8 201.9,207.5 203.7,204.9 205.2,202.2 206.4,199.3 207.3,196.4 207.8,193.3 208.0,190.2 207.8,187.1 207.3,184.0 206.5,181.0 205.3,178.1 203.9,175.4 202.1,172.8 200.0,170.5 197.8,168.3 195.2,166.5 192.5,165.0 189.7,163.7 186.7,162.8 183.6,162.2 180.5,162.0 177.4,162.1 174.3,162.6 171.3,163.4 168.4,164.5 165.7,165.9 163.1,167.7 160.7,169.7 158.6,172.0 156.7,174.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"350.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Not to scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{-10}{\\sqrt{104}}\\)"
+            },
+            {
+              "explain": "Take the inverse cosine.",
+              "work": "\\(\\theta\\approx168.69^\\circ\\approx169^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B drops the negative sign. C and D misread a point."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "nearest degree",
+              "note": "cos θ negative means obtuse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Riverview 2021 Task 4 Mathematics Extension 1",
+            "school": "Riverview",
+            "grade": "12",
+            "number": "3a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(169^\\circ\\)",
+            "\\(11^\\circ\\)",
+            "\\(101^\\circ\\)",
+            "\\(135^\\circ\\)"
+          ],
+          "answer": 0
         }
       ]
     },
