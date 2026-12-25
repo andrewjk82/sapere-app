@@ -2480,6 +2480,61 @@
             "\\(-364\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the term independent of \\(x\\) in the expansion of \\(\\left(3x^2+\\dfrac2x\\right)^{12}\\).",
+          "hint": "Set the power of x to zero.",
+          "steps": [
+            {
+              "explain": "Write the general term of the expansion.",
+              "work": "\\(T_k=\\dbinom{12}{k}(3x^2)^{12-k}\\left(\\dfrac2x\\right)^k\\)"
+            },
+            {
+              "explain": "Collect the powers of x.",
+              "work": "\\(x^{24-2k}\\times x^{-k}=x^{24-3k}\\)"
+            },
+            {
+              "explain": "Independent of x means the power is zero.",
+              "work": "\\(24-3k=0\\ \\Rightarrow\\ k=8\\)"
+            },
+            {
+              "explain": "Substitute k = 8.",
+              "work": "\\(\\dbinom{12}{8}3^4 2^8\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(495\\times81\\times256=10264320\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B leaves out the powers. C and D use wrong powers of 3 or 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power of x is 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "10264320",
+            "495",
+            "2737152",
+            "126720"
+          ],
+          "answer": 0
         }
       ]
     },

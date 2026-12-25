@@ -171,6 +171,48 @@
             "\\(x<1\\), \\(x\\ne0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "northsydneygirls2022-e1-q13a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "A netball team’s record for the 2022 season was 16 wins and 4 losses. None of their games were drawn. Prove that the team must have won at least 4 games in a row somewhere during the season.",
+          "hint": "Use the losses as dividers.",
+          "steps": [
+            {
+              "explain": "Line up the four losses; they create places for wins before, between and after them.",
+              "work": "\\(\\_\\,L\\,\\_\\,L\\,\\_\\,L\\,\\_\\,L\\,\\_\\)"
+            },
+            {
+              "explain": "Count the places.",
+              "work": "\\(\\text{number of blocks}=5\\)"
+            },
+            {
+              "explain": "If every block had at most 3 wins, the total would be at most 15.",
+              "work": "\\(5\\times3=15<16\\)"
+            },
+            {
+              "explain": "That is a contradiction, so one block has at least 4 wins.",
+              "work": "By the pigeonhole principle the team won at least 4 games in a row."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Pigeonhole principle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "answer": "The 4 losses split the season into 5 blocks of consecutive wins. 16 wins in 5 blocks means some block has at least ⌈16/5⌉ = 4 wins (pigeonhole principle).",
+          "manual": true
         }
       ]
     }

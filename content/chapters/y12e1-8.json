@@ -787,6 +787,188 @@
           },
           "answer": "AB = 3b, AX = 2b, AY = 2a, so XY = 2a − 2b. BC = AC − AB = 3a − 3b = (3/2)XY, hence XY ∥ BC.",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The points \\(A\\) and \\(B\\) have coordinates \\((-2,3)\\) and \\((2,-5)\\) respectively. Which of the following is the vector \\(\\overrightarrow{AB}\\)?",
+          "hint": "End point minus start point.",
+          "steps": [
+            {
+              "explain": "A vector from A to B is the position of B minus the position of A.",
+              "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Subtract the i components.",
+              "work": "\\(2-(-2)=4\\)"
+            },
+            {
+              "explain": "Subtract the j components.",
+              "work": "\\(-5-3=-8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C is BA. A and D add or average instead of subtracting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is the vector",
+              "note": "B − A."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\underset{\\sim}{j}\\)",
+            "\\(4\\underset{\\sim}{i}-8\\underset{\\sim}{j}\\)",
+            "\\(-4\\underset{\\sim}{i}+8\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "northsydneygirls2022-e1-q12d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "In the diagram below \\(APB\\) is a triangle. \\(N\\) is a point on \\(AP\\). \\(\\overrightarrow{AB}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{AN}=2\\underset{\\sim}{b}\\), \\(\\overrightarrow{NP}=\\underset{\\sim}{b}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "northsydneygirls2022-e1-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vector \\(\\overrightarrow{PB}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+              "hint": "Go from P back to A, then to B.",
+              "steps": [
+                {
+                  "explain": "Travel from P to B through A.",
+                  "work": "\\(\\overrightarrow{PB}=\\overrightarrow{PA}+\\overrightarrow{AB}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"132.0\" y1=\"250.0\" x2=\"236.0\" y2=\"47.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 238.9,51.8 231.1,47.8\" fill=\"#dc2626\"/><text x=\"226.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">PB</text></svg>"
+                  }
+                },
+                {
+                  "explain": "AP is AN plus NP.",
+                  "work": "\\(\\overrightarrow{AP}=3\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "PA is the reverse of AP.",
+                  "work": "\\(\\overrightarrow{PB}=\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"132.0\" y1=\"250.0\" x2=\"236.0\" y2=\"47.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 238.9,51.8 231.1,47.8\" fill=\"#dc2626\"/><text x=\"226.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">PB</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is BP. C uses only AN. D has the wrong direction for PA."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find the vector",
+                  "note": "Add along a path."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\underset{\\sim}{a}-3\\underset{\\sim}{b}\\)",
+                "\\(3\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+                "\\(\\underset{\\sim}{a}-2\\underset{\\sim}{b}\\)",
+                "\\(\\underset{\\sim}{a}+3\\underset{\\sim}{b}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-e1-q12dii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "\\(B\\) is the midpoint of \\(AC\\). \\(M\\) is the midpoint of \\(PB\\). Show that \\(NMC\\) is a straight line.",
+              "hint": "Show NC is a multiple of NM.",
+              "steps": [
+                {
+                  "explain": "Go from N to M through P; M is halfway along PB.",
+                  "work": "\\(\\overrightarrow{NM}=\\underset{\\sim}{b}+\\dfrac12(\\underset{\\sim}{a}-3\\underset{\\sim}{b})\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"101.3\" y1=\"180.0\" x2=\"186.0\" y2=\"145.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"147.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NM</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\overrightarrow{NM}=\\dfrac12(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"101.3\" y1=\"180.0\" x2=\"186.0\" y2=\"145.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"147.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NM</text></svg>"
+                  }
+                },
+                {
+                  "explain": "B is the midpoint of AC.",
+                  "work": "\\(\\overrightarrow{AC}=2\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Go from N to C through A.",
+                  "work": "\\(\\overrightarrow{NC}=-2\\underset{\\sim}{b}+2\\underset{\\sim}{a}=2(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"101.3\" y1=\"180.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"186.0\" y2=\"145.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NC</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Compare the two vectors.",
+                  "work": "\\(\\overrightarrow{NC}=4\\overrightarrow{NM}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 285\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"40.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"232.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"240.0,40.0 230.0,44.0 230.0,36.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"98.1\" y2=\"172.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"101.3,180.0 93.7,172.4 101.0,169.2\" fill=\"#1e293b\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"128.8\" y2=\"242.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"132.0,250.0 124.3,242.4 131.7,239.2\" fill=\"#1e293b\"/><line x1=\"132.0\" y1=\"250.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"101.3\" cy=\"180.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"186.0\" cy=\"145.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"240.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"453.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"84.3\" y=\"184.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">N</text><text x=\"203.0\" y=\"153.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text><text x=\"138.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"56.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2b</text><text x=\"98.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><line x1=\"101.3\" y1=\"180.0\" x2=\"440.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"101.3\" y1=\"180.0\" x2=\"186.0\" y2=\"145.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">NC</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "The vectors are parallel and share the point N, so N, M and C lie on one straight line."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "straight line",
+                  "note": "Parallel with a common point."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "NM = b + ½(a − 3b) = ½(a − b) and NC = −2b + 2a = 2(a − b) = 4NM, with N common, so N, M and C are collinear.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     }

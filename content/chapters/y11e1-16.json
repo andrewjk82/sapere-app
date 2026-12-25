@@ -6859,6 +6859,52 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-e1-q11d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(t=\\tan\\dfrac\\theta2\\), or otherwise, show that \\(\\cot\\theta+\\dfrac12\\tan\\dfrac\\theta2=\\dfrac12\\cot\\dfrac\\theta2\\) for all \\(\\theta\\ne k\\pi\\), \\(k\\in\\mathbb{Z}\\).",
+          "hint": "Write cot θ in terms of t.",
+          "steps": [
+            {
+              "explain": "In t form, tan θ = 2t/(1 − t²), so cot θ is its reciprocal.",
+              "work": "\\(\\cot\\theta=\\dfrac{1-t^2}{2t}\\)"
+            },
+            {
+              "explain": "Replace both terms on the left.",
+              "work": "\\(\\text{LHS}=\\dfrac{1-t^2}{2t}+\\dfrac t2\\)"
+            },
+            {
+              "explain": "Use the common denominator 2t.",
+              "work": "\\(\\dfrac{1-t^2+t^2}{2t}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{1}{2t}\\)"
+            },
+            {
+              "explain": "Since 1/t is cot(θ/2), this is the right side.",
+              "work": "\\(\\dfrac12\\cot\\dfrac\\theta2=\\text{RHS}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "answer": "LHS = (1 − t²)/(2t) + t/2 = (1 − t² + t²)/(2t) = 1/(2t) = ½ cot(θ/2) = RHS.",
+          "manual": true
         }
       ]
     },
@@ -16269,6 +16315,65 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "By expressing \\(\\cos x-\\sqrt3\\sin x\\) in the form \\(A\\cos(x+\\alpha)\\) where \\(A>0\\), solve \\(\\cos x-\\sqrt3\\sin x+1=0\\) for \\(0\\le x\\le2\\pi\\).",
+          "hint": "Find A and α, then shift the domain.",
+          "steps": [
+            {
+              "explain": "Expand the target form and compare coefficients.",
+              "work": "\\(A\\cos\\alpha=1,\\quad A\\sin\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Square and add, then divide, to find A and α.",
+              "work": "\\(A=2,\\quad\\alpha=\\dfrac\\pi3\\)"
+            },
+            {
+              "explain": "Rewrite the equation.",
+              "work": "\\(\\cos\\left(x+\\dfrac\\pi3\\right)=-\\dfrac12\\)"
+            },
+            {
+              "explain": "Shift the domain.",
+              "work": "\\(\\dfrac\\pi3\\le x+\\dfrac\\pi3\\le\\dfrac{7\\pi}{3}\\)"
+            },
+            {
+              "explain": "Cosine is −½ at these angles.",
+              "work": "\\(x+\\dfrac\\pi3=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Subtract π/3.",
+              "work": "\\(x=\\dfrac\\pi3,\\ \\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses α = −π/3. C forgets to subtract. D does not satisfy the equation."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac\\pi3,\\ \\pi\\)",
+            "\\(x=\\pi,\\ \\dfrac{5\\pi}{3}\\)",
+            "\\(x=\\dfrac{2\\pi}{3},\\ \\dfrac{4\\pi}{3}\\)",
+            "\\(x=0,\\ \\dfrac{4\\pi}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

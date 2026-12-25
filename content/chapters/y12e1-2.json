@@ -2670,6 +2670,120 @@
           },
           "answer": "True for n = 1. Assuming n = k, adding (k+1)2^k gives (k−1)2^k + 1 + (k+1)2^k = k·2^(k+1) + 1, the result for n = k + 1.",
           "manual": true
+        },
+        {
+          "id": "northsydneygirls2022-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "northsydneygirls2022-e1-q14bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Write \\(2\\sin x\\sin((2k+1)x)\\) as the difference of two cosine functions.",
+              "hint": "2 sin A sin B = cos(A − B) − cos(A + B).",
+              "steps": [
+                {
+                  "explain": "Use the product to sum identity.",
+                  "work": "\\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\)"
+                },
+                {
+                  "explain": "Put A = x and B = (2k+1)x.",
+                  "work": "\\(\\cos(-2kx)-\\cos(2k+2)x\\)"
+                },
+                {
+                  "explain": "Cosine is even.",
+                  "work": "\\(\\cos2kx-\\cos(2k+2)x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is reversed. C and D add the angles wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "difference of two cosine",
+                  "note": "Product to sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\cos2kx-\\cos(2k+2)x\\)",
+                "\\(\\cos(2k+2)x-\\cos2kx\\)",
+                "\\(\\cos2kx-\\cos(2k+1)x\\)",
+                "\\(\\cos kx-\\cos(k+1)x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "northsydneygirls2022-e1-q14bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Prove by mathematical induction that for all integers \\(n\\ge1\\), \\(\\sin x+\\sin3x+\\sin5x+\\ldots+\\sin(2n-1)x=\\dfrac{1-\\cos2nx}{2\\sin x}\\).",
+              "hint": "Add the next sine and use part (i).",
+              "steps": [
+                {
+                  "explain": "Check n = 1 with the double angle result.",
+                  "work": "\\(\\dfrac{1-\\cos2x}{2\\sin x}=\\dfrac{2\\sin^2x}{2\\sin x}=\\sin x\\)"
+                },
+                {
+                  "explain": "Assume the result for n = k.",
+                  "work": "\\(S_k=\\dfrac{1-\\cos2kx}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Add the next term.",
+                  "work": "\\(S_{k+1}=\\dfrac{1-\\cos2kx}{2\\sin x}+\\sin(2k+1)x\\)"
+                },
+                {
+                  "explain": "Write over one denominator.",
+                  "work": "\\(\\dfrac{1-\\cos2kx+2\\sin x\\sin(2k+1)x}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Use part (i); the cos 2kx terms cancel.",
+                  "work": "\\(\\dfrac{1-\\cos(2k+2)x}{2\\sin x}\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "This is the formula with n = k + 1, so by induction it is true for all integers n ≥ 1."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+                "school": "North Sydney Girls",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "answer": "True for n = 1 since (1 − cos 2x)/(2 sin x) = sin x. Assuming n = k, adding sin(2k+1)x and using part (i) gives (1 − cos(2k+2)x)/(2 sin x).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4531,6 +4645,56 @@
             "10"
           ],
           "answer": 1
+        },
+        {
+          "id": "northsydneygirls2022-e1-q11f",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(n^3+2n\\) is divisible by 3 for all positive integers \\(n\\).",
+          "hint": "Expand (k+1)³ and group k³ + 2k.",
+          "steps": [
+            {
+              "explain": "Check the first case.",
+              "work": "\\(1^3+2(1)=3,\\ \\text{divisible by }3\\)"
+            },
+            {
+              "explain": "Assume the statement for n = k, where P is an integer.",
+              "work": "\\(k^3+2k=3P\\)"
+            },
+            {
+              "explain": "Write the expression for n = k + 1 and expand.",
+              "work": "\\((k+1)^3+2(k+1)=k^3+3k^2+3k+1+2k+2\\)"
+            },
+            {
+              "explain": "Group the part we already know.",
+              "work": "\\((k^3+2k)+3(k^2+k+1)\\)"
+            },
+            {
+              "explain": "Use the assumption and take out 3.",
+              "work": "\\(3(P+k^2+k+1)\\)"
+            },
+            {
+              "explain": "Conclude.",
+              "work": "The bracket is an integer, so the statement holds for n = k + 1 and, by induction, for all positive integers n."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 3",
+              "note": "Use the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls 2022 Trial HSC Mathematics Extension 1",
+            "school": "North Sydney Girls",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "answer": "n = 1 gives 3. Assume k³ + 2k = 3P. Then (k+1)³ + 2(k+1) = 3P + 3(k² + k + 1), a multiple of 3.",
+          "manual": true
         }
       ]
     }
