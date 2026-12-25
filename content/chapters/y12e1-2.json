@@ -3665,6 +3665,76 @@
           },
           "answer": "Proven by induction.",
           "manual": true
+        },
+        {
+          "id": "huntershill2022-e1-q12b",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove by mathematical induction that \\(2^{2n}+15n-1\\) is divisible by 9 for \\(n\\ge1\\).",
+          "hint": "Make \\(2^{2k}\\) the subject of the assumption.",
+          "steps": [
+            {
+              "explain": "Test n = 1.",
+              "work": "\\(2^2+15-1=18\\)"
+            },
+            {
+              "explain": "18 is divisible by 9, so true for n = 1.",
+              "work": "\\(18=9\\times2\\)"
+            },
+            {
+              "explain": "Assume true for n = k, with M an integer.",
+              "work": "\\(2^{2k}+15k-1=9M\\)"
+            },
+            {
+              "explain": "Make the power the subject.",
+              "work": "\\(2^{2k}=9M-15k+1\\)"
+            },
+            {
+              "explain": "Write the case n = k + 1.",
+              "work": "\\(2^{2k+2}+15(k+1)-1\\)"
+            },
+            {
+              "explain": "Split the power.",
+              "work": "\\(=4\\times2^{2k}+15k+14\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(=4(9M-15k+1)+15k+14\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(=36M-45k+18\\)"
+            },
+            {
+              "explain": "Take out 9.",
+              "work": "\\(=9(4M-5k+2)\\)"
+            },
+            {
+              "explain": "The bracket is an integer, so it is divisible by 9. So truth for k implies truth for k + 1.",
+              "work": "\\(9\\mid2^{2(k+1)}+15(k+1)-1\\)"
+            },
+            {
+              "explain": "By induction it is true for all n at least 1.",
+              "work": "\\(\\text{proven}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by 9",
+              "note": "Use the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "Proven by induction.",
+          "manual": true
         }
       ]
     }

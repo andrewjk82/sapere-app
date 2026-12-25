@@ -6367,6 +6367,296 @@
             "\\(15t\\,\\underset{\\sim}{i}+(15\\sqrt3-10t)\\,\\underset{\\sim}{j}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2022-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "At a carnival, an air cannon fires a t-shirt at time \\(t=0\\) seconds from an origin \\(O\\) at ground level across a level field. The position vector \\(\\underset{\\sim}{r}(t)\\), from \\(O\\), of the t-shirt after \\(t\\) seconds is given by \\(\\underset{\\sim}{r}(t)=15\\sqrt3t\\,\\underset{\\sim}{i}+(15t-4.9t^2)\\underset{\\sim}{j}\\), where \\(\\underset{\\sim}{i}\\) is a unit vector in the forward direction, \\(\\underset{\\sim}{j}\\) is a unit vector vertically up and displacement components are measured in metres.",
+          "parts": [
+            {
+              "id": "huntershill2022-e1-q14ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the initial velocity of the t-shirt and the initial angle, in degrees, of its trajectory to the horizontal.",
+              "hint": "Differentiate and set t = 0.",
+              "steps": [
+                {
+                  "explain": "Differentiate the position.",
+                  "work": "\\(\\underset{\\sim}{v}=15\\sqrt3\\,\\underset{\\sim}{i}+(15-9.8t)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Set t = 0.",
+                  "work": "\\(\\underset{\\sim}{v}(0)=15\\sqrt3\\,\\underset{\\sim}{i}+15\\,\\underset{\\sim}{j}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"240.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"150.0\" x2=\"240.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"240.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"150.0\" x2=\"228.0\" y2=\"138.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"138.0\" x2=\"240.0\" y2=\"138.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15√3</text><text x=\"258.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15</text><text x=\"122.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">V</text><text x=\"92.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Speed by Pythagoras.",
+                  "work": "\\(\\sqrt{675+225}=30\\)"
+                },
+                {
+                  "explain": "Angle from the horizontal.",
+                  "work": "\\(\\tan\\theta=\\dfrac{15}{15\\sqrt3}=\\dfrac1{\\sqrt3}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"240.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"150.0\" x2=\"240.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"240.0\" y2=\"34.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"150.0\" x2=\"228.0\" y2=\"138.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"138.0\" x2=\"240.0\" y2=\"138.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15√3</text><text x=\"258.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15</text><text x=\"122.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30</text><text x=\"92.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">30°</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\theta=30^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others mix up the components."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "initial velocity",
+                  "note": "Differentiate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(30\\ \\mathrm{m\\,s^{-1}}\\) at \\(30^\\circ\\)",
+                "\\(30\\ \\mathrm{m\\,s^{-1}}\\) at \\(60^\\circ\\)",
+                "\\(15\\ \\mathrm{m\\,s^{-1}}\\) at \\(30^\\circ\\)",
+                "\\(41\\ \\mathrm{m\\,s^{-1}}\\) at \\(30^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the maximum height reached by the t-shirt, giving your answer in metres, correct to two decimal places.",
+              "hint": "Vertical velocity is zero at the top.",
+              "steps": [
+                {
+                  "explain": "Vertical velocity.",
+                  "work": "\\(\\dot y=15-9.8t\\)"
+                },
+                {
+                  "explain": "Set to zero.",
+                  "work": "\\(t=\\dfrac{15}{9.8}\\approx1.5306\\)"
+                },
+                {
+                  "explain": "Substitute into y.",
+                  "work": "\\(y=15(1.5306)-4.9(1.5306)^2\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(y\\approx11.48\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "22.96 doubles the value. 1.53 is the time."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "Top of flight."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "11.48 m",
+                "22.96 m",
+                "34.44 m",
+                "1.53 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the time of flight of the t-shirt. Give your answer in seconds, correct to three decimal places.",
+              "hint": "It lands when y = 0.",
+              "steps": [
+                {
+                  "explain": "Set the height to zero.",
+                  "work": "\\(15t-4.9t^2=0\\)"
+                },
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(t(15-4.9t)=0\\)"
+                },
+                {
+                  "explain": "Ignore t = 0, which is the launch.",
+                  "work": "\\(t=\\dfrac{15}{4.9}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(t\\approx3.061\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1.531 is the time to the top. 2.922 is when the height is 2 m."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "time of flight",
+                  "note": "y = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "3.061 s",
+                "1.531 s",
+                "2.922 s",
+                "6.122 s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14civ",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the range of the t-shirt in metres, correct to one decimal place.",
+              "hint": "Substitute the flight time into x.",
+              "steps": [
+                {
+                  "explain": "Horizontal position.",
+                  "work": "\\(x=15\\sqrt3\\,t\\)"
+                },
+                {
+                  "explain": "Substitute the flight time.",
+                  "work": "\\(x=15\\sqrt3\\times3.0612\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x\\approx79.5\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "39.8 is half. 45.9 omits the root 3. 91.8 uses the speed 30."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "range",
+                  "note": "x at landing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14civ",
+                "origin": "teacher"
+              },
+              "options": [
+                "79.5 m",
+                "39.8 m",
+                "45.9 m",
+                "91.8 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14cv",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "A person in the crowd, more than 40 m from \\(O\\), catches the t-shirt at a height of 2 m above the ground. How far horizontally from \\(O\\) is this person when the t-shirt is caught? Give your answer in metres, correct to one decimal place.",
+              "hint": "Solve y = 2 and pick the root that is beyond 40 m.",
+              "steps": [
+                {
+                  "explain": "Set the height to 2.",
+                  "work": "\\(15t-4.9t^2=2\\)"
+                },
+                {
+                  "explain": "Write in standard form.",
+                  "work": "\\(4.9t^2-15t+2=0\\)"
+                },
+                {
+                  "explain": "Quadratic formula.",
+                  "work": "\\(t=\\dfrac{15\\pm\\sqrt{15^2-4(4.9)(2)}}{9.8}\\)"
+                },
+                {
+                  "explain": "Evaluate the discriminant.",
+                  "work": "\\(225-39.2=185.8\\)"
+                },
+                {
+                  "explain": "Two times.",
+                  "work": "\\(t\\approx0.140\\ \\text{or}\\ 2.922\\)"
+                },
+                {
+                  "explain": "Distances are x = 15√3 t.",
+                  "work": "\\(x\\approx3.6\\ \\text{or}\\ 75.9\\)"
+                },
+                {
+                  "explain": "The person is more than 40 m away.",
+                  "work": "\\(x\\approx75.9\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "3.6 m is too close. 79.5 m is the landing point. 64.3 comes from a discriminant error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "more than 40 m",
+                  "note": "Choose the later time."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14cv",
+                "origin": "teacher"
+              },
+              "options": [
+                "75.9 m",
+                "64.3 m",
+                "79.5 m",
+                "3.6 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },

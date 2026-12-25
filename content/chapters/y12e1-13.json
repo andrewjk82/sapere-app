@@ -3654,6 +3654,65 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A spherical bubble is formed at the end of an air tube suspended within a gel. The bubble’s radius increases at a rate of 0.1 mm/s. At what rate is the surface area of the bubble increasing when it’s radius reaches 7 mm, to the nearest mm/s?",
+          "hint": "Link dS/dt to dr/dt with the chain rule.",
+          "steps": [
+            {
+              "explain": "Surface area of a sphere.",
+              "work": "\\(S=4\\pi r^2\\)"
+            },
+            {
+              "explain": "Differentiate with respect to r.",
+              "work": "\\(\\dfrac{dS}{dr}=8\\pi r\\)"
+            },
+            {
+              "explain": "Chain rule.",
+              "work": "\\(\\dfrac{dS}{dt}=\\dfrac{dS}{dr}\\times\\dfrac{dr}{dt}\\)"
+            },
+            {
+              "explain": "Substitute the rate of the radius.",
+              "work": "\\(\\dfrac{dS}{dt}=8\\pi r\\times0.1\\)"
+            },
+            {
+              "explain": "Put r = 7.",
+              "work": "\\(\\dfrac{dS}{dt}=5.6\\pi\\)"
+            },
+            {
+              "explain": "Evaluate and round. The true unit is square millimetres per second.",
+              "work": "\\(5.6\\pi\\approx17.6\\approx18\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values use the wrong derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "18 mm/s",
+            "27 mm/s",
+            "56 mm/s",
+            "176 mm/s"
+          ],
+          "answer": 0
         }
       ]
     },

@@ -1557,6 +1557,61 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-e1-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a lollypop factory the material for making each lollypop is sent through a machine. The time, \\(X\\) seconds, taken to produce a lollypop by the machine is a binomial distribution where it can be shown that \\(P(X\\le3)=\\dfrac5{29}\\). A random sample of 12 lollypops is chosen. The probability that exactly 5 of these 12 lollypops took 3 or less seconds to produce, is:",
+          "hint": "Success means a time of 3 seconds or less.",
+          "steps": [
+            {
+              "explain": "Define success for one lollypop.",
+              "work": "\\(p=\\dfrac5{29}\\)"
+            },
+            {
+              "explain": "Failure probability.",
+              "work": "\\(q=1-p=\\dfrac{24}{29}\\)"
+            },
+            {
+              "explain": "Number of trials and successes.",
+              "work": "\\(n=12,\\ r=5\\)"
+            },
+            {
+              "explain": "Binomial formula.",
+              "work": "\\(P=\\dbinom{n}{r}p^rq^{n-r}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dbinom{12}{5}\\left(\\dfrac5{29}\\right)^5\\left(\\dfrac{24}{29}\\right)^7\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B count 3 successes. C has powers that do not add to 12."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly 5",
+              "note": "Binomial formula."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dbinom{12}{3}\\left(\\dfrac5{29}\\right)^3\\left(\\dfrac{24}{29}\\right)^{12}\\)",
+            "\\(\\dbinom{12}{3}\\left(\\dfrac5{29}\\right)^3\\left(\\dfrac{24}{29}\\right)^{9}\\)",
+            "\\(\\dbinom{12}{5}\\left(\\dfrac5{29}\\right)^5\\left(\\dfrac{24}{29}\\right)^{12}\\)",
+            "\\(\\dbinom{12}{5}\\left(\\dfrac5{29}\\right)^5\\left(\\dfrac{24}{29}\\right)^{7}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -3002,6 +3057,133 @@
             "\\(\\dfrac54\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "huntershill2022-e1-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In an experiment, a pair of dice are rolled 80 times. A success is recorded if the sum of the dice is 10 or more.",
+          "parts": [
+            {
+              "id": "huntershill2022-e1-q12ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the mean of this binomial distribution? Give your answer to one decimal place.",
+              "hint": "First find the probability of one success.",
+              "steps": [
+                {
+                  "explain": "Two dice give 36 equally likely outcomes.",
+                  "work": "\\(6\\times6=36\\)"
+                },
+                {
+                  "explain": "List the sums of 10, 11 and 12.",
+                  "work": "\\((4,6),(5,5),(6,4),(5,6),(6,5),(6,6)\\)"
+                },
+                {
+                  "explain": "Count them.",
+                  "work": "\\(6\\ \\text{outcomes}\\)"
+                },
+                {
+                  "explain": "Probability of success.",
+                  "work": "\\(p=\\dfrac{6}{36}=\\dfrac16\\)"
+                },
+                {
+                  "explain": "Mean of a binomial distribution.",
+                  "work": "\\(\\mu=np\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\mu=80\\times\\dfrac16=13.3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong probability of success."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "mean",
+                  "note": "np."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "13.3",
+                "6.7",
+                "16.0",
+                "22.2"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q12cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the standard deviation? Give your answer to one decimal place.",
+              "hint": "Standard deviation is the square root of the variance.",
+              "steps": [
+                {
+                  "explain": "Variance formula.",
+                  "work": "\\(\\sigma^2=np(1-p)\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\sigma^2=80\\times\\dfrac16\\times\\dfrac56\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\sigma^2=11.11\\ldots\\)"
+                },
+                {
+                  "explain": "Take the square root.",
+                  "work": "\\(\\sigma\\approx3.3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "11.1 is the variance. The others miss a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "standard deviation",
+                  "note": "Square root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "3.3",
+                "11.1",
+                "3.7",
+                "1.8"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4454,6 +4636,194 @@
             "school": "Trinity Grammar School",
             "grade": "12",
             "number": "12a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "huntershill2022-e1-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A phone manufacturer knows that 4% of the mobile phones it produces will be defective. Phones are shipped in boxes of 20 phones. Boxes are shipped on pallets containing 200 boxes. Calculate the probability that",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 278\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M0.0 0.0 L560.0 0.0 L560.0 24.0 L0.0 24.0Z\" fill=\"#c7d2fe\" fill-opacity=\"1\"/><text x=\"30.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">z</text><text x=\"85.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0</text><text x=\"135.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.01</text><text x=\"185.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.02</text><text x=\"235.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.03</text><text x=\"285.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.04</text><text x=\"335.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.05</text><text x=\"385.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.06</text><text x=\"435.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.07</text><text x=\"485.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.08</text><text x=\"535.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.09</text><path d=\"M0.0 24.0 L560.0 24.0 L560.0 45.0 L0.0 45.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9773</text><text x=\"135.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9778</text><text x=\"185.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9783</text><text x=\"235.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9788</text><text x=\"285.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9793</text><text x=\"335.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9798</text><text x=\"385.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9803</text><text x=\"435.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9808</text><text x=\"485.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9812</text><text x=\"535.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9817</text><text x=\"30.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.0</text><text x=\"85.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9821</text><text x=\"135.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9826</text><text x=\"185.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9830</text><text x=\"235.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9834</text><text x=\"285.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9838</text><text x=\"335.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9842</text><text x=\"385.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9846</text><text x=\"435.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9850</text><text x=\"485.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9854</text><text x=\"535.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9857</text><text x=\"30.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.1</text><path d=\"M0.0 66.0 L560.0 66.0 L560.0 87.0 L0.0 87.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9861</text><text x=\"135.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9865</text><text x=\"185.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9868</text><text x=\"235.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9871</text><text x=\"285.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9875</text><text x=\"335.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9878</text><text x=\"385.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9881</text><text x=\"435.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9884</text><text x=\"485.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9887</text><text x=\"535.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9890</text><text x=\"30.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.2</text><text x=\"85.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9893</text><text x=\"135.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9896</text><text x=\"185.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9898</text><text x=\"235.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9901</text><text x=\"285.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9904</text><text x=\"335.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9906</text><text x=\"385.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9909</text><text x=\"435.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9911</text><text x=\"485.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9913</text><text x=\"535.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9916</text><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.3</text><path d=\"M0.0 108.0 L560.0 108.0 L560.0 129.0 L0.0 129.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9918</text><text x=\"135.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9920</text><text x=\"185.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9922</text><text x=\"235.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9925</text><text x=\"285.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9927</text><text x=\"335.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9929</text><text x=\"385.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9931</text><text x=\"435.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9932</text><text x=\"485.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9934</text><text x=\"535.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9936</text><text x=\"30.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.4</text><text x=\"85.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9938</text><text x=\"135.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9940</text><text x=\"185.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9941</text><text x=\"235.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9943</text><text x=\"285.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9945</text><text x=\"335.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9946</text><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9948</text><text x=\"435.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9949</text><text x=\"485.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9951</text><text x=\"535.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9952</text><text x=\"30.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.5</text><path d=\"M0.0 150.0 L560.0 150.0 L560.0 171.0 L0.0 171.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9953</text><text x=\"135.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9955</text><text x=\"185.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9956</text><text x=\"235.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9957</text><text x=\"285.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9959</text><text x=\"335.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9960</text><text x=\"385.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9961</text><text x=\"435.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9962</text><text x=\"485.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9963</text><text x=\"535.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9964</text><text x=\"30.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.6</text><text x=\"85.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9965</text><text x=\"135.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9966</text><text x=\"185.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9967</text><text x=\"235.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9968</text><text x=\"285.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9969</text><text x=\"335.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9970</text><text x=\"385.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9971</text><text x=\"435.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9972</text><text x=\"485.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9973</text><text x=\"535.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9974</text><text x=\"30.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.7</text><path d=\"M0.0 192.0 L560.0 192.0 L560.0 213.0 L0.0 213.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9974</text><text x=\"135.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9975</text><text x=\"185.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9976</text><text x=\"235.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9977</text><text x=\"285.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9977</text><text x=\"335.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9978</text><text x=\"385.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9979</text><text x=\"435.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9980</text><text x=\"485.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9980</text><text x=\"535.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9981</text><text x=\"30.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.8</text><text x=\"85.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9981</text><text x=\"135.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9982</text><text x=\"185.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9983</text><text x=\"235.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9983</text><text x=\"285.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9984</text><text x=\"335.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9984</text><text x=\"385.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9985</text><text x=\"435.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9985</text><text x=\"485.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9986</text><text x=\"535.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9986</text><text x=\"30.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.9</text><path d=\"M0.0 234.0 L560.0 234.0 L560.0 255.0 L0.0 255.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"135.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"185.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"235.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9988</text><text x=\"285.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9988</text><text x=\"335.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><text x=\"385.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><text x=\"435.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><text x=\"485.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"535.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"30.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3.0</text><text x=\"85.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"135.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"185.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"235.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"285.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"335.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"385.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"435.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"485.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9993</text><text x=\"535.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9993</text><text x=\"30.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3.1</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "huntershill2022-e1-q14ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "A box of mobile phones contains exactly 3 defective phones.",
+              "hint": "Binomial with n = 20 and p = 0.04.",
+              "steps": [
+                {
+                  "explain": "Let X be the number of defective phones in a box.",
+                  "work": "\\(X\\sim B(20,0.04)\\)"
+                },
+                {
+                  "explain": "Binomial formula with 3 successes.",
+                  "work": "\\(P(X=3)=\\dbinom{20}{3}(0.04)^3(0.96)^{17}\\)"
+                },
+                {
+                  "explain": "Count the choices.",
+                  "work": "\\(\\dbinom{20}{3}=1140\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P(X=3)\\approx0.0364\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use wrong powers or omit the combination."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exactly 3",
+                  "note": "Binomial."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0364",
+                "0.0006",
+                "0.1458",
+                "0.0096"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "A box of mobile phones contains at least 1 defective phone.",
+              "hint": "Use the complement.",
+              "steps": [
+                {
+                  "explain": "The complement of at least one is none.",
+                  "work": "\\(P(X\\ge1)=1-P(X=0)\\)"
+                },
+                {
+                  "explain": "Probability of none.",
+                  "work": "\\(P(X=0)=(0.96)^{20}=0.4420\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(1-0.4420=0.5580\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.4420 is no defects. 0.8 adds the percentages. 0.04 is one phone."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at least 1",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.5580",
+                "0.4420",
+                "0.8000",
+                "0.0400"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q14aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "A pallet contains between 90 and 95 (inclusive) boxes with at least 1 defective phone. Use the probability table provided.",
+              "hint": "Use a normal approximation for the number of boxes.",
+              "steps": [
+                {
+                  "explain": "Each box has a defect with probability from part (ii).",
+                  "work": "\\(Y\\sim B(200,0.558)\\)"
+                },
+                {
+                  "explain": "Mean.",
+                  "work": "\\(\\mu=200\\times0.558=111.6\\)"
+                },
+                {
+                  "explain": "Standard deviation.",
+                  "work": "\\(\\sigma=\\sqrt{200\\times0.558\\times0.442}\\approx7.02\\)"
+                },
+                {
+                  "explain": "Convert 90 to a z score.",
+                  "work": "\\(z=\\dfrac{90-111.6}{7.02}\\approx-3.08\\)"
+                },
+                {
+                  "explain": "Convert 95.",
+                  "work": "\\(z=\\dfrac{95-111.6}{7.02}\\approx-2.36\\)"
+                },
+                {
+                  "explain": "Use symmetry.",
+                  "work": "\\(P(-3.08\\le Z\\le-2.36)=P(2.36\\le Z\\le3.08)\\)"
+                },
+                {
+                  "explain": "Read the highlighted values from the table.",
+                  "work": "\\(P(Z\\le3.08)=0.9990,\\ P(Z\\le2.36)=0.9909\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 278\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M0.0 0.0 L560.0 0.0 L560.0 24.0 L0.0 24.0Z\" fill=\"#c7d2fe\" fill-opacity=\"1\"/><text x=\"30.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">z</text><text x=\"85.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0</text><text x=\"135.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.01</text><text x=\"185.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.02</text><text x=\"235.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.03</text><text x=\"285.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.04</text><text x=\"335.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.05</text><text x=\"385.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.06</text><text x=\"435.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.07</text><text x=\"485.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.08</text><text x=\"535.0\" y=\"17.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+0.09</text><path d=\"M0.0 24.0 L560.0 24.0 L560.0 45.0 L0.0 45.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9773</text><text x=\"135.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9778</text><text x=\"185.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9783</text><text x=\"235.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9788</text><text x=\"285.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9793</text><text x=\"335.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9798</text><text x=\"385.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9803</text><text x=\"435.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9808</text><text x=\"485.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9812</text><text x=\"535.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9817</text><text x=\"30.0\" y=\"39.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.0</text><text x=\"85.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9821</text><text x=\"135.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9826</text><text x=\"185.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9830</text><text x=\"235.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9834</text><text x=\"285.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9838</text><text x=\"335.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9842</text><text x=\"385.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9846</text><text x=\"435.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9850</text><text x=\"485.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9854</text><text x=\"535.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9857</text><text x=\"30.0\" y=\"60.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.1</text><path d=\"M0.0 66.0 L560.0 66.0 L560.0 87.0 L0.0 87.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9861</text><text x=\"135.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9865</text><text x=\"185.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9868</text><text x=\"235.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9871</text><text x=\"285.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9875</text><text x=\"335.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9878</text><text x=\"385.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9881</text><text x=\"435.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9884</text><text x=\"485.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9887</text><text x=\"535.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9890</text><text x=\"30.0\" y=\"81.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.2</text><text x=\"85.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9893</text><text x=\"135.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9896</text><text x=\"185.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9898</text><text x=\"235.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9901</text><text x=\"285.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9904</text><text x=\"335.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9906</text><path d=\"M360.0 87.0 L410.0 87.0 L410.0 108.0 L360.0 108.0Z\" fill=\"#fde047\" fill-opacity=\"1\"/><text x=\"385.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9909</text><text x=\"435.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9911</text><text x=\"485.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9913</text><text x=\"535.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9916</text><text x=\"30.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.3</text><path d=\"M0.0 108.0 L560.0 108.0 L560.0 129.0 L0.0 129.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9918</text><text x=\"135.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9920</text><text x=\"185.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9922</text><text x=\"235.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9925</text><text x=\"285.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9927</text><text x=\"335.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9929</text><text x=\"385.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9931</text><text x=\"435.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9932</text><text x=\"485.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9934</text><text x=\"535.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9936</text><text x=\"30.0\" y=\"123.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.4</text><text x=\"85.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9938</text><text x=\"135.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9940</text><text x=\"185.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9941</text><text x=\"235.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9943</text><text x=\"285.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9945</text><text x=\"335.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9946</text><text x=\"385.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9948</text><text x=\"435.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9949</text><text x=\"485.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9951</text><text x=\"535.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9952</text><text x=\"30.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.5</text><path d=\"M0.0 150.0 L560.0 150.0 L560.0 171.0 L0.0 171.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9953</text><text x=\"135.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9955</text><text x=\"185.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9956</text><text x=\"235.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9957</text><text x=\"285.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9959</text><text x=\"335.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9960</text><text x=\"385.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9961</text><text x=\"435.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9962</text><text x=\"485.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9963</text><text x=\"535.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9964</text><text x=\"30.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.6</text><text x=\"85.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9965</text><text x=\"135.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9966</text><text x=\"185.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9967</text><text x=\"235.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9968</text><text x=\"285.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9969</text><text x=\"335.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9970</text><text x=\"385.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9971</text><text x=\"435.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9972</text><text x=\"485.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9973</text><text x=\"535.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9974</text><text x=\"30.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.7</text><path d=\"M0.0 192.0 L560.0 192.0 L560.0 213.0 L0.0 213.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9974</text><text x=\"135.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9975</text><text x=\"185.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9976</text><text x=\"235.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9977</text><text x=\"285.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9977</text><text x=\"335.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9978</text><text x=\"385.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9979</text><text x=\"435.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9980</text><text x=\"485.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9980</text><text x=\"535.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9981</text><text x=\"30.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.8</text><text x=\"85.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9981</text><text x=\"135.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9982</text><text x=\"185.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9983</text><text x=\"235.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9983</text><text x=\"285.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9984</text><text x=\"335.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9984</text><text x=\"385.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9985</text><text x=\"435.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9985</text><text x=\"485.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9986</text><text x=\"535.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9986</text><text x=\"30.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2.9</text><path d=\"M0.0 234.0 L560.0 234.0 L560.0 255.0 L0.0 255.0Z\" fill=\"#eef2ff\" fill-opacity=\"1\"/><text x=\"85.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"135.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"185.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9987</text><text x=\"235.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9988</text><text x=\"285.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9988</text><text x=\"335.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><text x=\"385.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><text x=\"435.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9989</text><path d=\"M460.0 234.0 L510.0 234.0 L510.0 255.0 L460.0 255.0Z\" fill=\"#fde047\" fill-opacity=\"1\"/><text x=\"485.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"535.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"30.0\" y=\"249.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3.0</text><text x=\"85.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9990</text><text x=\"135.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"185.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"235.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9991</text><text x=\"285.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"335.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"385.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"435.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9992</text><text x=\"485.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9993</text><text x=\"535.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">0.9993</text><text x=\"30.0\" y=\"270.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3.1</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(0.9990-0.9909=0.0081\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0.9909 and 0.0010 use one tail only. 0.0190 is wrong subtraction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "between 90 and 95",
+                  "note": "Normal approximation."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "14aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "0.0081",
+                "0.9909",
+                "0.0010",
+                "0.0190"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "14a",
             "origin": "teacher"
           }
         }

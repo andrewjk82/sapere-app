@@ -11243,6 +11243,192 @@
             "\\(-\\dfrac13\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "huntershill2022-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The angle between the vectors \\(\\begin{pmatrix}2\\\\ 3\\end{pmatrix}\\) and \\(\\begin{pmatrix} -1\\\\ 2\\end{pmatrix}\\) is approximately",
+          "hint": "Use the dot product formula for cos θ.",
+          "steps": [
+            {
+              "explain": "Write the formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}|\\,|\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "Find the dot product.",
+              "work": "\\(2\\times(-1)+3\\times2=4\\)"
+            },
+            {
+              "explain": "Find the first length.",
+              "work": "\\(\\sqrt{2^2+3^2}=\\sqrt{13}\\)"
+            },
+            {
+              "explain": "Find the second length.",
+              "work": "\\(\\sqrt{(-1)^2+2^2}=\\sqrt5\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\cos\\theta=\\dfrac{4}{\\sqrt{65}}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\cos\\theta\\approx0.496\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The negative values have the wrong dot product sign. 0.99 is wrong."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos^{-1}(0.99)\\)",
+            "\\(\\cos^{-1}(-0.99)\\)",
+            "\\(\\cos^{-1}(0.49)\\)",
+            "\\(\\cos^{-1}(-0.49)\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "huntershill2022-e1-q11g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Two vectors are given by \\(\\underset{\\sim}{a}=3\\underset{\\sim}{i}-m\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=-2\\underset{\\sim}{i}+n\\underset{\\sim}{j}\\), where \\(m>0\\). If \\(|\\underset{\\sim}{a}|=5\\) and \\(\\underset{\\sim}{a}\\) is perpendicular to \\(\\underset{\\sim}{b}\\), find the values of \\(m\\) and \\(n\\).",
+          "hint": "Use the length first, then the dot product.",
+          "steps": [
+            {
+              "explain": "Write the length of a.",
+              "work": "\\(\\sqrt{9+m^2}=5\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(9+m^2=25\\)"
+            },
+            {
+              "explain": "Solve with m positive.",
+              "work": "\\(m=4\\)"
+            },
+            {
+              "explain": "Perpendicular vectors have zero dot product.",
+              "work": "\\((3)(-2)+(-m)(n)=0\\)"
+            },
+            {
+              "explain": "Substitute m.",
+              "work": "\\(-6-4n=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=-\\dfrac32\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign wrong. C uses m squared. D does not give length 5."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Length then dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=4\\), \\(n=-\\dfrac32\\)",
+            "\\(m=4\\), \\(n=\\dfrac32\\)",
+            "\\(m=16\\), \\(n=-\\dfrac38\\)",
+            "\\(m=2\\), \\(n=-3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "huntershill2022-e1-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "\\(PQRS\\) is a parallelogram, where \\(\\overrightarrow{PQ}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{PS}=\\underset{\\sim}{b}\\). Prove, using vectors, that the sum of the squares of the lengths of the diagonals is equal to the sum of the squares of the lengths of the sides.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 180\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"115.0\" y1=\"35.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"135.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"135.0\" x2=\"111.1\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"115.0,35.0 113.7,45.7 106.7,41.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"135.0\" x2=\"282.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"290.0,135.0 280.0,139.0 280.0,131.0\" fill=\"#1e293b\"/><text x=\"47.0\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"300.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"109.0\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"353.0\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"70.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"70.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"175.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"175.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text></svg>"
+          },
+          "hint": "Write each diagonal in terms of a and b, then use the dot product.",
+          "steps": [
+            {
+              "explain": "The stem names PQ as a and PS as b. The printed diagram labels the two the other way round. The result is symmetric in a and b, so the proof is the same.",
+              "work": "\\(\\overrightarrow{PQ}=\\underset{\\sim}{a},\\ \\overrightarrow{PS}=\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Opposite sides of a parallelogram are equal vectors.",
+              "work": "\\(\\overrightarrow{SR}=\\underset{\\sim}{a},\\ \\overrightarrow{QR}=\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "First diagonal.",
+              "work": "\\(\\overrightarrow{PR}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 180\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"115.0\" y1=\"35.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"135.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"135.0\" x2=\"111.1\" y2=\"42.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"115.0,35.0 113.7,45.7 106.7,41.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"135.0\" x2=\"282.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"290.0,135.0 280.0,139.0 280.0,131.0\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"135.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"35.0\" x2=\"290.0\" y2=\"135.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"300.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">S</text><text x=\"109.0\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"353.0\" y=\"27.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><text x=\"70.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><text x=\"70.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text><text x=\"175.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"175.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">~</text></svg>"
+              }
+            },
+            {
+              "explain": "Second diagonal.",
+              "work": "\\(\\overrightarrow{QS}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "A squared length is the vector dotted with itself.",
+              "work": "\\(|\\overrightarrow{PR}|^2=(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "Expand the first.",
+              "work": "\\(|\\underset{\\sim}{a}|^2+2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "Expand the second.",
+              "work": "\\(|\\underset{\\sim}{b}|^2-2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{a}|^2\\)"
+            },
+            {
+              "explain": "Add. The dot products cancel.",
+              "work": "\\(2|\\underset{\\sim}{a}|^2+2|\\underset{\\sim}{b}|^2\\)"
+            },
+            {
+              "explain": "The four sides have lengths |a|, |b|, |a|, |b|, so this is the sum of their squares.",
+              "work": "\\(\\text{proven}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove, using vectors",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "\\(|\\overrightarrow{PR}|^2+|\\overrightarrow{QS}|^2=2|\\underset{\\sim}{a}|^2+2|\\underset{\\sim}{b}|^2\\)",
+          "manual": true
         }
       ]
     },

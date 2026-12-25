@@ -10672,6 +10672,141 @@
             "\\(\\dfrac{14}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2022-e1-q13b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the substitution \\(x=\\tan\\theta\\) and the derivative of \\(\\sin^3\\theta\\).",
+          "parts": [
+            {
+              "id": "huntershill2022-e1-q13bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\dfrac{d}{d\\theta}(\\sin^3\\theta)\\).",
+              "hint": "Use the chain rule.",
+              "steps": [
+                {
+                  "explain": "Write as a power of sine.",
+                  "work": "\\((\\sin\\theta)^3\\)"
+                },
+                {
+                  "explain": "Differentiate the power.",
+                  "work": "\\(3(\\sin\\theta)^2\\)"
+                },
+                {
+                  "explain": "Multiply by the derivative of sine.",
+                  "work": "\\(3\\sin^2\\theta\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B misses the chain rule. C has the wrong sign. D differentiates cosine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(3\\sin^2\\theta\\cos\\theta\\)",
+                "\\(3\\sin^2\\theta\\)",
+                "\\(-3\\sin^2\\theta\\cos\\theta\\)",
+                "\\(3\\cos^2\\theta\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2022-e1-q13bii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Use the substitution \\(x=\\tan\\theta\\) to evaluate \\(\\displaystyle\\int_0^1\\dfrac{x^2}{(1+x^2)^{\\frac52}}\\,dx\\).",
+              "hint": "Simplify to sine squared times cosine.",
+              "steps": [
+                {
+                  "explain": "Differentiate the substitution.",
+                  "work": "\\(dx=\\sec^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Change the limits.",
+                  "work": "\\(x=0:\\ \\theta=0\\)\n\\(x=1:\\ \\theta=\\dfrac\\pi4\\)"
+                },
+                {
+                  "explain": "Use the identity for the denominator.",
+                  "work": "\\((1+\\tan^2\\theta)^{\\frac52}=\\sec^5\\theta\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\int_0^{\\frac\\pi4}\\dfrac{\\tan^2\\theta}{\\sec^5\\theta}\\sec^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Cancel powers of sec.",
+                  "work": "\\(\\int_0^{\\frac\\pi4}\\dfrac{\\tan^2\\theta}{\\sec^3\\theta}\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Write in sine and cosine.",
+                  "work": "\\(\\int_0^{\\frac\\pi4}\\sin^2\\theta\\cos\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Use part (i).",
+                  "work": "\\(\\dfrac13\\left[\\sin^3\\theta\\right]_0^{\\frac\\pi4}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac13\\left(\\dfrac{1}{\\sqrt2}\\right)^3\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{1}{6\\sqrt2}=\\dfrac{\\sqrt2}{12}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the third. C and D use the wrong power of sine."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "substitution",
+                  "note": "Change limits."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\sqrt2}{12}\\)",
+                "\\(\\dfrac{\\sqrt2}{4}\\)",
+                "\\(\\dfrac13\\)",
+                "\\(\\dfrac{1}{3\\sqrt2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14335,6 +14470,61 @@
             "\\(\\dfrac{\\pi}{6}\\)",
             "\\(\\dfrac{\\pi}{24}\\)",
             "\\(\\dfrac{\\pi}{12}+\\dfrac16\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "huntershill2022-e1-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The integral \\(\\displaystyle\\int\\sin^24x\\,dx\\) is given by",
+          "hint": "Use the double angle formula for sine squared.",
+          "steps": [
+            {
+              "explain": "The identity with angle 4x doubles the angle.",
+              "work": "\\(\\sin^24x=\\dfrac12(1-\\cos8x)\\)"
+            },
+            {
+              "explain": "Write the integral.",
+              "work": "\\(\\dfrac12\\int(1-\\cos8x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate 1.",
+              "work": "\\(\\int1\\,dx=x\\)"
+            },
+            {
+              "explain": "Integrate cos 8x.",
+              "work": "\\(\\int\\cos8x\\,dx=\\dfrac18\\sin8x\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\dfrac12\\left(x-\\dfrac18\\sin8x\\right)+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C use the wrong angle. D integrates incorrectly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "integral",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\left(x-\\dfrac18\\sin8x\\right)+c\\)",
+            "\\(\\dfrac12\\left(x-\\dfrac14\\sin4x\\right)+c\\)",
+            "\\(\\dfrac12\\left(x-\\dfrac12\\sin2x\\right)+c\\)",
+            "\\(\\dfrac12\\left(\\dfrac{x^2}2-\\dfrac12\\sin2x\\right)+c\\)"
           ],
           "answer": 0
         }

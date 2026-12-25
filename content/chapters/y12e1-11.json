@@ -3825,6 +3825,57 @@
             "\\(A=2,\\ B=2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "huntershill2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of the function \\(f(x)=\\cos^{-1}(3x)\\)?",
+          "hint": "Inverse cosine only accepts inputs from −1 to 1.",
+          "steps": [
+            {
+              "explain": "State the domain of inverse cosine.",
+              "work": "\\(-1\\le u\\le1\\)"
+            },
+            {
+              "explain": "Here the input is 3x.",
+              "work": "\\(-1\\le3x\\le1\\)"
+            },
+            {
+              "explain": "Divide every part by 3.",
+              "work": "\\(-\\dfrac13\\le x\\le\\dfrac13\\)"
+            },
+            {
+              "explain": "Check an end value.",
+              "work": "\\(f\\left(\\dfrac13\\right)=\\cos^{-1}1=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The options with π confuse the range of the function with its domain."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Input between −1 and 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\pi\\le x\\le\\pi\\)",
+            "\\(-\\dfrac\\pi3\\le x\\le\\dfrac\\pi3\\)",
+            "\\(-\\dfrac13\\le x\\le\\dfrac13\\)",
+            "\\(-\\dfrac\\pi9\\le x\\le\\dfrac\\pi9\\)"
+          ],
+          "answer": 2
         }
       ]
     }

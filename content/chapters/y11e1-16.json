@@ -2770,6 +2770,120 @@
             "\\(2\\sin3x\\sin x\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "huntershill2022-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the compound angle expression \\(\\sin(5x+4x)+\\sin(5x-4x)\\).",
+          "parts": [
+            {
+              "id": "huntershill2022-e1-q11ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "By expanding the left-hand side, show that \\(\\sin(5x+4x)+\\sin(5x-4x)=2\\sin5x\\cos4x\\).",
+              "hint": "Expand both sines.",
+              "steps": [
+                {
+                  "explain": "Expand the first sine.",
+                  "work": "\\(\\sin(5x+4x)=\\sin5x\\cos4x+\\cos5x\\sin4x\\)"
+                },
+                {
+                  "explain": "Expand the second sine.",
+                  "work": "\\(\\sin(5x-4x)=\\sin5x\\cos4x-\\cos5x\\sin4x\\)"
+                },
+                {
+                  "explain": "Add the two lines.",
+                  "work": "\\(2\\sin5x\\cos4x+\\cos5x\\sin4x-\\cos5x\\sin4x\\)"
+                },
+                {
+                  "explain": "The last two terms cancel.",
+                  "work": "\\(2\\sin5x\\cos4x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "show that",
+                  "note": "Expand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "answer": "The \\(\\cos5x\\sin4x\\) terms cancel.",
+              "manual": true
+            },
+            {
+              "id": "huntershill2022-e1-q11cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(\\displaystyle\\int\\sin5x\\cos4x\\,dx\\).",
+              "hint": "Replace the product by a sum.",
+              "steps": [
+                {
+                  "explain": "From part (i), halve both sides.",
+                  "work": "\\(\\sin5x\\cos4x=\\dfrac12\\left(\\sin9x+\\sin x\\right)\\)"
+                },
+                {
+                  "explain": "Write the integral.",
+                  "work": "\\(\\dfrac12\\int(\\sin9x+\\sin x)\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate sin 9x.",
+                  "work": "\\(\\int\\sin9x\\,dx=-\\dfrac{\\cos9x}9\\)"
+                },
+                {
+                  "explain": "Integrate sin x.",
+                  "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
+                },
+                {
+                  "explain": "Multiply by one half.",
+                  "work": "\\(-\\dfrac{\\cos9x}{18}-\\dfrac{\\cos x}2+c\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the signs wrong. C forgets the half. D multiplies by 9."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Product to sum."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hunters Hill High School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{\\cos9x}{18}-\\dfrac{\\cos x}{2}+c\\)",
+                "\\(\\dfrac{\\cos9x}{18}+\\dfrac{\\cos x}{2}+c\\)",
+                "\\(-\\dfrac{\\cos9x}{9}-\\cos x+c\\)",
+                "\\(-\\dfrac{9\\cos9x}{2}-\\dfrac{\\cos x}{2}+c\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5540,6 +5654,60 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-e1-q11b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\(\\dfrac{\\cos2\\theta+\\cos\\theta+1}{\\sin2\\theta+\\sin\\theta}=\\cot\\theta\\)",
+          "hint": "Use double angle formulas so that the 1 cancels.",
+          "steps": [
+            {
+              "explain": "Start with the left side. Choose the form of cos 2θ that cancels the 1.",
+              "work": "\\(\\cos2\\theta=2\\cos^2\\theta-1\\)"
+            },
+            {
+              "explain": "Use the sine double angle formula.",
+              "work": "\\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{2\\cos^2\\theta-1+\\cos\\theta+1}{2\\sin\\theta\\cos\\theta+\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Simplify the top.",
+              "work": "\\(\\dfrac{2\\cos^2\\theta+\\cos\\theta}{2\\sin\\theta\\cos\\theta+\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Factorise top and bottom.",
+              "work": "\\(\\dfrac{\\cos\\theta(2\\cos\\theta+1)}{\\sin\\theta(2\\cos\\theta+1)}\\)"
+            },
+            {
+              "explain": "Cancel the common bracket, where it is not zero.",
+              "work": "\\(\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "This is the right side.",
+              "work": "\\(\\cot\\theta\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "answer": "LHS \\(=\\cot\\theta\\)",
+          "manual": true
         }
       ]
     },
@@ -8607,6 +8775,69 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2022-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find all values of \\(\\theta\\), such that \\(-\\pi\\le\\theta\\le\\pi\\), that satisfy the equation \\(3\\sin\\theta=\\sqrt3\\sin2\\theta\\).",
+          "hint": "Use the double angle formula and do not divide by sin θ.",
+          "steps": [
+            {
+              "explain": "Apply the double angle formula.",
+              "work": "\\(3\\sin\\theta=2\\sqrt3\\sin\\theta\\cos\\theta\\)"
+            },
+            {
+              "explain": "Move all terms to one side.",
+              "work": "\\(3\\sin\\theta-2\\sqrt3\\sin\\theta\\cos\\theta=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\sin\\theta(3-2\\sqrt3\\cos\\theta)=0\\)"
+            },
+            {
+              "explain": "First factor.",
+              "work": "\\(\\sin\\theta=0\\Rightarrow\\theta=-\\pi,\\,0,\\,\\pi\\)"
+            },
+            {
+              "explain": "Second factor.",
+              "work": "\\(\\cos\\theta=\\dfrac{3}{2\\sqrt3}=\\dfrac{\\sqrt3}2\\)"
+            },
+            {
+              "explain": "Solve in the interval. Cosine is even.",
+              "work": "\\(\\theta=\\pm\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Collect the solutions.",
+              "work": "\\(0,\\ \\pm\\dfrac\\pi6,\\ \\pm\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the solutions of sin θ = 0. C uses the wrong angle. D misses the negatives."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find all values",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(0,\\ \\pm\\dfrac\\pi6,\\ \\pm\\pi\\)",
+            "\\(\\pm\\dfrac\\pi6\\)",
+            "\\(0,\\ \\pm\\dfrac\\pi3,\\ \\pm\\pi\\)",
+            "\\(0,\\ \\dfrac\\pi6,\\ \\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13650,6 +13881,69 @@
             "\\(2\\cos\\left(2\\theta+\\dfrac\\pi3\\right)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "huntershill2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(R\\sin(x+\\alpha)=\\sqrt3\\sin x-\\cos x\\), where \\(R>0\\) and \\(-\\pi\\le\\alpha\\le\\pi\\), then:",
+          "hint": "Expand the left side and compare coefficients.",
+          "steps": [
+            {
+              "explain": "Expand with the compound angle formula.",
+              "work": "\\(R\\sin(x+\\alpha)=R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Compare the coefficients of sin x.",
+              "work": "\\(R\\cos\\alpha=\\sqrt3\\)"
+            },
+            {
+              "explain": "Compare the coefficients of cos x.",
+              "work": "\\(R\\sin\\alpha=-1\\)"
+            },
+            {
+              "explain": "Square both and add.",
+              "work": "\\(R^2(\\cos^2\\alpha+\\sin^2\\alpha)=3+1\\)"
+            },
+            {
+              "explain": "Solve for R, which is positive.",
+              "work": "\\(R=2\\)"
+            },
+            {
+              "explain": "Divide the two equations.",
+              "work": "\\(\\tan\\alpha=-\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Cosine is positive and sine negative, so the angle is in the fourth quadrant.",
+              "work": "\\(\\alpha=-\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B have the wrong R. C has the wrong sign for the angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "then:",
+              "note": "Match coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(R=\\sqrt3\\), \\(\\alpha=\\dfrac\\pi6\\)",
+            "\\(R=\\sqrt3\\), \\(\\alpha=-\\dfrac\\pi6\\)",
+            "\\(R=2\\), \\(\\alpha=\\dfrac\\pi6\\)",
+            "\\(R=2\\), \\(\\alpha=-\\dfrac\\pi6\\)"
+          ],
+          "answer": 3
         }
       ]
     }
