@@ -14011,27 +14011,27 @@
               "hint": "Integrate the velocity and use the starting position.",
               "steps": [
                 {
-                  "explain": "Position is the integral of velocity.",
+                  "explain": "Displacement is found by integrating the velocity function.",
                   "work": "\\(x=\\int\\left(3(t+1)^{\\frac12}-9\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate the power: add 1 and divide by the new power.",
-                  "work": "\\(x=3\\times\\dfrac{(t+1)^{\\frac32}}{\\dfrac32}-9t+C\\)"
+                  "explain": "Raise the power by one and divide by the new power.",
+                  "work": "\\(x=3\\times\\dfrac23(t+1)^{\\frac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Simplify the fraction: dividing by \\(\\dfrac{3}{2}\\) multiplies by \\(\\dfrac{2}{3}\\).",
+                  "explain": "Dividing by three halves is the same as multiplying by two thirds.",
                   "work": "\\(x=2(t+1)^{\\frac32}-9t+C\\)"
                 },
                 {
-                  "explain": "Use the initial position, \\(x=0\\) when \\(t=0\\).",
+                  "explain": "The particle starts at the origin, so substitute that condition.",
                   "work": "\\(0=2(1)^{\\frac32}-0+C\\)"
                 },
                 {
-                  "explain": "Solve for the constant.",
+                  "explain": "Solve for the constant of integration.",
                   "work": "\\(C=-2\\)"
                 },
                 {
-                  "explain": "Write the result, using \\((t+1)^{\\frac{3}{2}}=(t+1)\\sqrt{t+1}\\).",
+                  "explain": "Write the power as a product to match the required form.",
                   "work": "\\(x=2(t+1)\\sqrt{t+1}-9t-2\\)"
                 }
               ],
@@ -14061,19 +14061,23 @@
               "hint": "Set \\(v=0\\).",
               "steps": [
                 {
-                  "explain": "The particle is at rest when its velocity is zero.",
+                  "explain": "A particle at rest has a velocity equal to zero.",
                   "work": "\\(3\\sqrt{t+1}-9=0\\)"
                 },
                 {
-                  "explain": "Add 9 and divide by 3.",
+                  "explain": "Add nine to both sides of the equation.",
+                  "work": "\\(3\\sqrt{t+1}=9\\)"
+                },
+                {
+                  "explain": "Divide both sides by three to isolate the root.",
                   "work": "\\(\\sqrt{t+1}=3\\)"
                 },
                 {
-                  "explain": "Square both sides.",
+                  "explain": "Square both sides to remove the square root.",
                   "work": "\\(t+1=9\\)"
                 },
                 {
-                  "explain": "Subtract 1.",
+                  "explain": "Subtract one to find the time in seconds.",
                   "work": "\\(t=8\\)"
                 },
                 {
@@ -14112,11 +14116,15 @@
               "hint": "Split the journey where the particle turns.",
               "steps": [
                 {
-                  "explain": "Find the position at the start.",
+                  "explain": "The particle turns around at rest, so split the time there.",
+                  "work": "\\(v=0\\ \\text{at}\\ t=8\\)"
+                },
+                {
+                  "explain": "Find the position at the start of the motion.",
                   "work": "\\(x(0)=0\\)"
                 },
                 {
-                  "explain": "Find the position when it is at rest, because it turns around there.",
+                  "explain": "Find the position at the moment it turns around.",
                   "work": "\\(x(8)=2\\times9\\times3-72-2=-20\\)"
                 },
                 {
@@ -14124,15 +14132,15 @@
                   "work": "\\(x(24)=2\\times25\\times5-216-2=32\\)"
                 },
                 {
-                  "explain": "Distance travelled in the first leg is the size of the change in position.",
+                  "explain": "The first leg distance is the size of the change in position.",
                   "work": "\\(|-20-0|=20\\)"
                 },
                 {
-                  "explain": "Do the same for the second leg, after it turns.",
+                  "explain": "Do the same for the second leg after turning.",
                   "work": "\\(|32-(-20)|=52\\)"
                 },
                 {
-                  "explain": "Add the two legs. Displacement would not count the turn.",
+                  "explain": "Add both legs to get the total distance travelled.",
                   "work": "\\(20+52=72\\ \\text{m}\\)"
                 },
                 {
@@ -20968,11 +20976,11 @@
           "hint": "Use \\(t=0\\) for \\(N_0\\), then \\(t=60\\) for \\(k\\).",
           "steps": [
             {
-              "explain": "At the start \\(t=0\\), so the constant in front is the initial number.",
+              "explain": "At the starting year the time is zero, giving the initial number.",
               "work": "\\(N_0=18\\)"
             },
             {
-              "explain": "Use the second piece of information to write an equation for k.",
+              "explain": "Use the later population to write an equation for the constant.",
               "work": "\\(5000=18e^{60k}\\)"
             },
             {
@@ -20980,19 +20988,19 @@
               "work": "\\(e^{60k}=\\dfrac{5000}{18}\\)"
             },
             {
-              "explain": "Take natural logarithms and divide by 60. Keep the full value in the calculator.",
+              "explain": "Take natural logarithms and divide by sixty.",
               "work": "\\(k=\\dfrac{1}{60}\\ln\\dfrac{5000}{18}\\approx0.093778\\)"
             },
             {
-              "explain": "Write the model at the required time.",
-              "work": "\\(N=18e^{80k}\\)"
+              "explain": "Count the years to the required date and write the model.",
+              "work": "\\(t=80\\Rightarrow N=18e^{80k}\\)"
             },
             {
-              "explain": "Because \\(e^{60k}\\) is known, \\(e^{80k}\\) is that value to the power \\(\\dfrac{80}{60}\\), which avoids rounding.",
-              "work": "\\(N=18\\times\\left(\\dfrac{5000}{18}\\right)^{\\frac43}\\)"
+              "explain": "Use the exact exponential value to avoid rounding errors.",
+              "work": "\\(N=18\\times\\left(\\dfrac{5000}{18}\\right)^{\\frac{80}{60}}\\)"
             },
             {
-              "explain": "Evaluate and round to a whole number.",
+              "explain": "Evaluate and round to a whole number of koalas.",
               "work": "\\(N\\approx32\\,624\\)"
             },
             {

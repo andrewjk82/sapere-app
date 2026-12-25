@@ -5861,23 +5861,27 @@
               "hint": "A matching pair is white-white or black-black.",
               "steps": [
                 {
-                  "explain": "Count all the marbles, because this is the total for the first draw.",
+                  "explain": "Count all of the socks, which is the total for the first draw.",
                   "work": "\\(13+7=20\\)"
                 },
                 {
-                  "explain": "For two black marbles multiply along the branch. The second fraction has one less marble because there is no replacement.",
-                  "work": "\\(\\dfrac{13}{20}\\times\\dfrac{12}{19}=\\dfrac{156}{380}\\)"
+                  "explain": "A matching pair means both socks are white or both are black.",
+                  "work": "\\(P=P(WW)+P(BB)\\)"
                 },
                 {
-                  "explain": "Do the same for two white marbles.",
-                  "work": "\\(\\dfrac{7}{20}\\times\\dfrac{6}{19}=\\dfrac{42}{380}\\)"
+                  "explain": "For two white socks, one fewer remains on the second draw.",
+                  "work": "\\(P(WW)=\\dfrac{13}{20}\\times\\dfrac{12}{19}=\\dfrac{156}{380}\\)"
                 },
                 {
-                  "explain": "Both outcomes give the same colour, and they cannot happen together, so add them.",
-                  "work": "\\(\\dfrac{156+42}{380}=\\dfrac{198}{380}\\)"
+                  "explain": "Do the same calculation for drawing two black socks.",
+                  "work": "\\(P(BB)=\\dfrac{7}{20}\\times\\dfrac{6}{19}=\\dfrac{42}{380}\\)"
                 },
                 {
-                  "explain": "Simplify by dividing the top and bottom by 2.",
+                  "explain": "The two outcomes cannot happen together, so add their probabilities.",
+                  "work": "\\(\\dfrac{156}{380}+\\dfrac{42}{380}=\\dfrac{198}{380}\\)"
+                },
+                {
+                  "explain": "Divide the top and bottom by two to simplify the fraction.",
                   "work": "\\(\\dfrac{99}{190}\\)"
                 },
                 {
@@ -5916,16 +5920,24 @@
               "hint": "Use the complement.",
               "steps": [
                 {
-                  "explain": "'At least one' is easiest using the complement: everything except the outcome with no white marble, which is two black.",
+                  "explain": "Every outcome except two black socks is allowed, so use the complement.",
                   "work": "\\(P=1-P(BB)\\)"
                 },
                 {
-                  "explain": "Find the probability of two black marbles without replacement.",
+                  "explain": "The chance that the first sock is black is seven in twenty.",
+                  "work": "\\(P(B_1)=\\dfrac{7}{20}\\)"
+                },
+                {
+                  "explain": "One black sock is gone, so six of the nineteen remaining are black.",
+                  "work": "\\(P(B_2\\mid B_1)=\\dfrac{6}{19}\\)"
+                },
+                {
+                  "explain": "Multiply along the branch and simplify the resulting fraction.",
                   "work": "\\(P(BB)=\\dfrac{7}{20}\\times\\dfrac{6}{19}=\\dfrac{21}{190}\\)"
                 },
                 {
-                  "explain": "Subtract from 1.",
-                  "work": "\\(1-\\dfrac{21}{190}=\\dfrac{169}{190}\\)"
+                  "explain": "Subtract this from one, written over the same denominator.",
+                  "work": "\\(\\dfrac{190}{190}-\\dfrac{21}{190}=\\dfrac{169}{190}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -2990,27 +2990,31 @@
           "hint": "Factor out \\(e^x\\).",
           "steps": [
             {
-              "explain": "Take out the common factor eˣ so the equation becomes a product equal to zero.",
+              "explain": "Both terms contain the same exponential, so take it out as a factor.",
               "work": "\\(e^x(2e^x-1)=0\\)"
             },
             {
-              "explain": "A product is zero only if one of its factors is zero.",
+              "explain": "A product is zero only when at least one factor is zero.",
               "work": "\\(e^x=0\\quad\\text{or}\\quad2e^x-1=0\\)"
             },
             {
-              "explain": "An exponential is always positive, so the first factor can never be zero.",
-              "work": "\\(e^x>0\\)"
+              "explain": "An exponential is always positive, so the first factor gives nothing.",
+              "work": "\\(e^x>0\\ \\text{for all }x\\)"
             },
             {
-              "explain": "Solve the remaining factor for eˣ.",
+              "explain": "Solve the second factor to make the exponential the subject.",
               "work": "\\(e^x=\\dfrac12\\)"
             },
             {
-              "explain": "Take the natural logarithm of both sides. ln of one half is the same as −ln 2.",
-              "work": "\\(x=\\ln\\dfrac12=-\\ln2\\)"
+              "explain": "Take the natural logarithm of both sides of the equation.",
+              "work": "\\(x=\\ln\\dfrac12\\)"
             },
             {
-              "explain": "Check by substituting eˣ = ½ into the original equation, where e²ˣ = ¼.",
+              "explain": "Use the log law for a reciprocal to tidy the answer.",
+              "work": "\\(x=-\\ln2\\)"
+            },
+            {
+              "explain": "Check by substituting back, using that the exponential equals one half.",
               "work": "\\(2\\times\\dfrac14-\\dfrac12=0\\)"
             },
             {

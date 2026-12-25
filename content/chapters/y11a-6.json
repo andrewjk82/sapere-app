@@ -9109,24 +9109,32 @@
           "hint": "Write \\(\\sec\\) as \\(\\dfrac{1}{\\cos}\\) and use the exact values for \\(30°\\).",
           "steps": [
             {
-              "explain": "Secant is defined as the reciprocal of cosine, so rewrite \\(\\sec30^\\circ\\) in terms of \\(\\cos30^\\circ\\).",
-              "work": "\\(\\sec30°=\\dfrac{1}{\\cos30°}\\)"
+              "explain": "Secant is the reciprocal of cosine, so first rewrite the secant term using cosine.",
+              "work": "\\(\\sec30^\\circ=\\dfrac{1}{\\cos30^\\circ}\\)"
             },
             {
-              "explain": "Use the exact value from the 30-60-90 triangle (sides \\(1,\\ \\sqrt3,\\ 2\\)): cosine is adjacent over hypotenuse. Then flip the fraction to get the secant.",
-              "work": "\\(\\cos30°=\\dfrac{\\sqrt3}{2}\\)\n\\(\\sec30°=\\dfrac{2}{\\sqrt3}\\)"
+              "explain": "Read the cosine of thirty degrees from the triangle with sides \\(1,\\sqrt3,2\\).",
+              "work": "\\(\\cos30^\\circ=\\dfrac{\\text{adjacent}}{\\text{hypotenuse}}=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "From the same triangle, tangent is opposite over adjacent.",
-              "work": "\\(\\tan30°=\\dfrac{1}{\\sqrt3}\\)"
+              "explain": "Flip that fraction, because secant is one divided by cosine.",
+              "work": "\\(\\sec30^\\circ=1\\div\\dfrac{\\sqrt3}{2}=\\dfrac{2}{\\sqrt3}\\)"
             },
             {
-              "explain": "Add the two values. They already share the denominator \\(\\sqrt3\\), so only the numerators are added.",
-              "work": "\\(\\sec30°+\\tan30°=\\dfrac{2}{\\sqrt3}+\\dfrac{1}{\\sqrt3}\\)\n\\(=\\dfrac{3}{\\sqrt3}\\)"
+              "explain": "Read the tangent of the same angle from the same triangle.",
+              "work": "\\(\\tan30^\\circ=\\dfrac{\\text{opposite}}{\\text{adjacent}}=\\dfrac{1}{\\sqrt3}\\)"
             },
             {
-              "explain": "Rationalise the denominator: multiply top and bottom by \\(\\sqrt3\\), which does not change the value, then cancel the 3.",
-              "work": "\\(\\dfrac{3}{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3}=\\dfrac{3\\sqrt3}{3}=\\sqrt3\\)"
+              "explain": "Add the two fractions; they share a denominator, so add the numerators.",
+              "work": "\\(\\dfrac{2}{\\sqrt3}+\\dfrac{1}{\\sqrt3}=\\dfrac{3}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Rationalise by multiplying the top and bottom by the surd.",
+              "work": "\\(\\dfrac{3}{\\sqrt3}\\times\\dfrac{\\sqrt3}{\\sqrt3}=\\dfrac{3\\sqrt3}{3}\\)"
+            },
+            {
+              "explain": "Cancel the common factor of three to finish the simplification.",
+              "work": "\\(\\sec30^\\circ+\\tan30^\\circ=\\sqrt3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -19670,24 +19678,39 @@
           "hint": "Find the quadrant first, then draw a triangle.",
           "steps": [
             {
-              "explain": "tan is positive and sin is negative only in the third quadrant, where cosine is also negative.",
-              "work": "\\(x\\ \\text{is in quadrant 3}\\)"
+              "explain": "Tangent is positive in quadrants one and three; sine is negative in three and four.",
+              "work": "\\(x\\text{ is in quadrant }3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"15\" x2=\"200\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"296\" y=\"74\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"200\" y=\"11\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M200.0,70.0 L160.0,70.0 L160.0,190.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"70\" x2=\"160\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"171\" y=\"86\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"196\" y=\"140\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">√10</text><circle cx=\"160\" cy=\"190\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M150.0,70.0 L150.0,70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 214 70 A 14 14 0 1 0 195.6 83.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"222\" y=\"97\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"96\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3rd quadrant</text></svg>"
+              }
             },
             {
-              "explain": "Read tan x as opposite over adjacent in a right triangle with sides 3 and 1.",
-              "work": "\\(\\tan x=\\dfrac31\\)"
+              "explain": "Write the tangent as a ratio of the two shorter sides of a triangle.",
+              "work": "\\(\\tan x=\\dfrac{\\text{opposite}}{\\text{adjacent}}=\\dfrac{-3}{-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"15\" x2=\"200\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"296\" y=\"74\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"200\" y=\"11\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M200.0,70.0 L160.0,70.0 L160.0,190.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"70\" x2=\"160\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"171\" y=\"86\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"196\" y=\"140\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">√10</text><circle cx=\"160\" cy=\"190\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M150.0,70.0 L150.0,70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 214 70 A 14 14 0 1 0 195.6 83.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"222\" y=\"97\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"96\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3rd quadrant</text></svg>"
+              }
             },
             {
-              "explain": "Use Pythagoras to find the hypotenuse.",
-              "work": "\\(h=\\sqrt{3^2+1^2}=\\sqrt{10}\\)"
+              "explain": "Use Pythagoras to find the length of the hypotenuse.",
+              "work": "\\(h=\\sqrt{3^2+1^2}=\\sqrt{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"15\" x2=\"200\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"296\" y=\"74\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"200\" y=\"11\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M200.0,70.0 L160.0,70.0 L160.0,190.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"70\" x2=\"160\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"171\" y=\"86\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"196\" y=\"140\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">√10</text><circle cx=\"160\" cy=\"190\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M150.0,70.0 L150.0,70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 214 70 A 14 14 0 1 0 195.6 83.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"222\" y=\"97\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"96\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3rd quadrant</text></svg>"
+              }
             },
             {
-              "explain": "Cosine is adjacent over hypotenuse.",
-              "work": "\\(\\cos x=\\pm\\dfrac{1}{\\sqrt{10}}\\)"
+              "explain": "Cosine is the adjacent side divided by the hypotenuse.",
+              "work": "\\(\\cos x=\\dfrac{\\text{adjacent}}{\\text{hypotenuse}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"15\" x2=\"200\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"296\" y=\"74\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"200\" y=\"11\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M200.0,70.0 L160.0,70.0 L160.0,190.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"70\" x2=\"160\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"171\" y=\"86\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"196\" y=\"140\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">√10</text><circle cx=\"160\" cy=\"190\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M150.0,70.0 L150.0,70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 214 70 A 14 14 0 1 0 195.6 83.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"222\" y=\"97\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"96\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3rd quadrant</text></svg>"
+              }
             },
             {
-              "explain": "Attach the sign for the third quadrant, where cosine is negative.",
-              "work": "\\(\\cos x=-\\dfrac{1}{\\sqrt{10}}\\)"
+              "explain": "In this quadrant the adjacent side is negative, so cosine is negative.",
+              "work": "\\(\\cos x=-\\dfrac{1}{\\sqrt{10}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"15\" x2=\"200\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"296\" y=\"74\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"200\" y=\"11\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">y</text><path d=\"M200.0,70.0 L160.0,70.0 L160.0,190.0\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"70\" x2=\"160\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"171\" y=\"86\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"196\" y=\"140\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">√10</text><circle cx=\"160\" cy=\"190\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M150.0,70.0 L150.0,70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 214 70 A 14 14 0 1 0 195.6 83.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"222\" y=\"97\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"96\" y=\"160\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3rd quadrant</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24068,28 +24091,28 @@
           "hint": "Start with the left side and use a common denominator.",
           "steps": [
             {
-              "explain": "Start with the left side and put both fractions over a common denominator.",
+              "explain": "Start with the left side and use a common denominator.",
               "work": "\\(LHS=\\dfrac{\\sin^2\\theta+(1+\\cos\\theta)^2}{\\sin\\theta(1+\\cos\\theta)}\\)"
             },
             {
-              "explain": "Expand the square in the numerator.",
-              "work": "\\(\\sin^2\\theta+1+2\\cos\\theta+\\cos^2\\theta\\)"
+              "explain": "Expand the squared bracket that is in the numerator.",
+              "work": "\\(\\text{Numerator}=\\sin^2\\theta+1+2\\cos\\theta+\\cos^2\\theta\\)"
             },
             {
-              "explain": "Replace \\(\\sin^2\\theta+\\cos^2\\theta\\) with 1.",
+              "explain": "Group the two squared terms and use the Pythagorean identity.",
               "work": "\\(=1+1+2\\cos\\theta=2+2\\cos\\theta\\)"
             },
             {
-              "explain": "Take out the common factor 2.",
+              "explain": "Take out the common factor of two from the numerator.",
               "work": "\\(=2(1+\\cos\\theta)\\)"
             },
             {
-              "explain": "Cancel the factor \\((1+\\cos\\theta)\\) from the top and bottom.",
+              "explain": "Cancel the bracket that now appears on the top and bottom.",
               "work": "\\(LHS=\\dfrac{2(1+\\cos\\theta)}{\\sin\\theta(1+\\cos\\theta)}=\\dfrac{2}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Since \\(\\dfrac{1}{\\sin\\theta}\\) is \\(\\operatorname{cosec}\\theta\\), this is the right side, which proves the identity.",
-              "work": "\\(=2\\operatorname{cosec}\\theta=RHS\\)"
+              "explain": "Write the reciprocal of sine as cosecant to match the right side.",
+              "work": "\\(LHS=2\\operatorname{cosec}\\theta=RHS\\)"
             }
           ],
           "keyPoints": [
@@ -27275,28 +27298,38 @@
           "hint": "It is a quadratic in \\(\\sin x\\).",
           "steps": [
             {
-              "explain": "This is a quadratic in sin x. Let u = sin x to see it clearly.",
-              "work": "\\(2u^2-3u-2=0\\)"
+              "explain": "The equation is a quadratic in sine, so replace sine with a letter.",
+              "work": "\\(u=\\sin x\\Rightarrow2u^2-3u-2=0\\)"
             },
             {
-              "explain": "Factorise the quadratic.",
+              "explain": "Factorise the quadratic expression in the new letter.",
               "work": "\\((2u+1)(u-2)=0\\)"
             },
             {
-              "explain": "Set each factor to zero.",
+              "explain": "Set each factor equal to zero and solve.",
               "work": "\\(u=-\\dfrac12\\quad\\text{or}\\quad u=2\\)"
             },
             {
-              "explain": "\\(\\sin x\\) can never be bigger than 1, so \\(u=2\\) gives no solution. Only the negative value remains.",
+              "explain": "Sine never exceeds one, so only the negative value can be used.",
               "work": "\\(\\sin x=-\\dfrac12\\)"
             },
             {
-              "explain": "Find the reference angle by ignoring the negative sign.",
+              "explain": "Find the acute reference angle by ignoring the negative sign.",
               "work": "\\(\\sin\\dfrac{\\pi}{6}=\\dfrac12\\)"
             },
             {
-              "explain": "Sine is negative in the third and fourth quadrants, so place the reference angle there.",
-              "work": "\\(x=\\pi+\\dfrac{\\pi}{6}=\\dfrac{7\\pi}{6}\\)\n\\(x=2\\pi-\\dfrac{\\pi}{6}=\\dfrac{11\\pi}{6}\\)"
+              "explain": "Sine is negative in the third quadrant, so add to pi.",
+              "work": "\\(x=\\pi+\\dfrac{\\pi}{6}=\\dfrac{7\\pi}{6}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 175\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"90\" x2=\"345\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M40.0,90.0 L42.2,87.0 L44.5,84.0 L46.8,81.0 L49.0,78.1 L51.2,75.2 L53.5,72.3 L55.8,69.4 L58.0,66.6 L60.2,63.9 L62.5,61.2 L64.8,58.6 L67.0,56.1 L69.2,53.7 L71.5,51.3 L73.8,49.1 L76.0,47.0 L78.2,44.9 L80.5,43.0 L82.8,41.2 L85.0,39.5 L87.2,38.0 L89.5,36.5 L91.8,35.2 L94.0,34.1 L96.2,33.1 L98.5,32.2 L100.8,31.5 L103.0,30.9 L105.3,30.4 L107.5,30.2 L109.8,30.0 L112.0,30.0 L114.2,30.2 L116.5,30.5 L118.8,31.0 L121.0,31.6 L123.2,32.3 L125.5,33.2 L127.8,34.3 L130.0,35.4 L132.2,36.8 L134.5,38.2 L136.8,39.8 L139.0,41.5 L141.2,43.3 L143.5,45.3 L145.8,47.3 L148.0,49.5 L150.2,51.7 L152.5,54.1 L154.8,56.5 L157.0,59.1 L159.2,61.7 L161.5,64.4 L163.8,67.1 L166.0,69.9 L168.2,72.8 L170.5,75.6 L172.8,78.6 L175.0,81.5 L177.2,84.5 L179.5,87.5 L181.8,90.5 L184.0,93.5 L186.2,96.5 L188.5,99.5 L190.8,102.4 L193.0,105.3 L195.2,108.2 L197.5,111.0 L199.8,113.8 L202.0,116.6 L204.3,119.2 L206.5,121.8 L208.8,124.3 L211.0,126.7 L213.2,129.0 L215.5,131.3 L217.8,133.4 L220.0,135.4 L222.2,137.3 L224.5,139.1 L226.8,140.8 L229.0,142.3 L231.2,143.7 L233.5,145.0 L235.8,146.1 L238.0,147.1 L240.2,147.9 L242.5,148.7 L244.8,149.2 L247.0,149.6 L249.3,149.9 L251.5,150.0 L253.8,150.0 L256.0,149.8 L258.2,149.4 L260.5,148.9 L262.8,148.3 L265.0,147.5 L267.2,146.6 L269.5,145.5 L271.8,144.3 L274.0,143.0 L276.2,141.5 L278.5,139.9 L280.8,138.2 L283.0,136.4 L285.2,134.4 L287.5,132.3 L289.8,130.2 L292.0,127.9 L294.2,125.5 L296.5,123.0 L298.8,120.5 L301.0,117.9 L303.2,115.2 L305.5,112.4 L307.8,109.6 L310.0,106.8 L312.3,103.9 L314.5,100.9 L316.8,98.0 L319.0,95.0 L321.2,92.0 L323.5,89.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"120.0\" x2=\"322.735\" y2=\"120.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/><text x=\"27\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−½</text><text x=\"172.37199999999999\" y=\"104\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">π</text><text x=\"334.735\" y=\"104\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2π</text><circle cx=\"204.925\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"204.925\" y1=\"120.0\" x2=\"204.925\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"204.925\" y=\"68\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7π</text><line x1=\"192.925\" y1=\"72\" x2=\"216.925\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"204.925\" y=\"84\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><circle cx=\"299.2\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"299.2\" y1=\"120.0\" x2=\"299.2\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"299.2\" y=\"68\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">11π</text><line x1=\"287.2\" y1=\"72\" x2=\"311.2\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"299.2\" y=\"84\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text></svg>"
+              }
+            },
+            {
+              "explain": "Sine is also negative in the fourth quadrant, so subtract from two pi.",
+              "work": "\\(x=2\\pi-\\dfrac{\\pi}{6}=\\dfrac{11\\pi}{6}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 175\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><line x1=\"30\" y1=\"90\" x2=\"345\" y2=\"90\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"15\" x2=\"40\" y2=\"165\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M40.0,90.0 L42.2,87.0 L44.5,84.0 L46.8,81.0 L49.0,78.1 L51.2,75.2 L53.5,72.3 L55.8,69.4 L58.0,66.6 L60.2,63.9 L62.5,61.2 L64.8,58.6 L67.0,56.1 L69.2,53.7 L71.5,51.3 L73.8,49.1 L76.0,47.0 L78.2,44.9 L80.5,43.0 L82.8,41.2 L85.0,39.5 L87.2,38.0 L89.5,36.5 L91.8,35.2 L94.0,34.1 L96.2,33.1 L98.5,32.2 L100.8,31.5 L103.0,30.9 L105.3,30.4 L107.5,30.2 L109.8,30.0 L112.0,30.0 L114.2,30.2 L116.5,30.5 L118.8,31.0 L121.0,31.6 L123.2,32.3 L125.5,33.2 L127.8,34.3 L130.0,35.4 L132.2,36.8 L134.5,38.2 L136.8,39.8 L139.0,41.5 L141.2,43.3 L143.5,45.3 L145.8,47.3 L148.0,49.5 L150.2,51.7 L152.5,54.1 L154.8,56.5 L157.0,59.1 L159.2,61.7 L161.5,64.4 L163.8,67.1 L166.0,69.9 L168.2,72.8 L170.5,75.6 L172.8,78.6 L175.0,81.5 L177.2,84.5 L179.5,87.5 L181.8,90.5 L184.0,93.5 L186.2,96.5 L188.5,99.5 L190.8,102.4 L193.0,105.3 L195.2,108.2 L197.5,111.0 L199.8,113.8 L202.0,116.6 L204.3,119.2 L206.5,121.8 L208.8,124.3 L211.0,126.7 L213.2,129.0 L215.5,131.3 L217.8,133.4 L220.0,135.4 L222.2,137.3 L224.5,139.1 L226.8,140.8 L229.0,142.3 L231.2,143.7 L233.5,145.0 L235.8,146.1 L238.0,147.1 L240.2,147.9 L242.5,148.7 L244.8,149.2 L247.0,149.6 L249.3,149.9 L251.5,150.0 L253.8,150.0 L256.0,149.8 L258.2,149.4 L260.5,148.9 L262.8,148.3 L265.0,147.5 L267.2,146.6 L269.5,145.5 L271.8,144.3 L274.0,143.0 L276.2,141.5 L278.5,139.9 L280.8,138.2 L283.0,136.4 L285.2,134.4 L287.5,132.3 L289.8,130.2 L292.0,127.9 L294.2,125.5 L296.5,123.0 L298.8,120.5 L301.0,117.9 L303.2,115.2 L305.5,112.4 L307.8,109.6 L310.0,106.8 L312.3,103.9 L314.5,100.9 L316.8,98.0 L319.0,95.0 L321.2,92.0 L323.5,89.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"120.0\" x2=\"322.735\" y2=\"120.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/><text x=\"27\" y=\"124.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">−½</text><text x=\"172.37199999999999\" y=\"104\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">π</text><text x=\"334.735\" y=\"104\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2π</text><circle cx=\"204.925\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"204.925\" y1=\"120.0\" x2=\"204.925\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"204.925\" y=\"68\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">7π</text><line x1=\"192.925\" y1=\"72\" x2=\"216.925\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"204.925\" y=\"84\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text><circle cx=\"299.2\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"299.2\" y1=\"120.0\" x2=\"299.2\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"299.2\" y=\"68\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">11π</text><line x1=\"287.2\" y1=\"72\" x2=\"311.2\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"299.2\" y=\"84\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">6</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",

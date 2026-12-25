@@ -6806,32 +6806,36 @@
           "hint": "Find \\(Q_1\\), \\(Q_3\\) and the two fences.",
           "steps": [
             {
-              "explain": "There are 10 scores in order, so split them into two halves of 5 to find the quartiles.",
-              "work": "Lower half: 25, 85, 96, 104, 110, 122\nUpper half: 124, 129, 144, 144, 160, 205"
+              "explain": "The scores are already in order, so count them before splitting.",
+              "work": "\\(n=12\\)"
             },
             {
-              "explain": "The lower quartile is the median of the lower half. Read the value the working uses as the middle of that half.",
+              "explain": "Split the ordered scores into a lower half and an upper half.",
+              "work": "\\(\\text{lower: }25,85,96,104,110,122\\)\n\\(\\text{upper: }124,129,144,144,160,205\\)"
+            },
+            {
+              "explain": "The lower quartile is the median of the lower half, between its third and fourth scores.",
               "work": "\\(Q_1=\\dfrac{96+104}{2}=100\\)"
             },
             {
-              "explain": "The upper quartile is the median of the upper half.",
+              "explain": "The upper quartile is the median of the upper half in the same way.",
               "work": "\\(Q_3=\\dfrac{144+144}{2}=144\\)"
             },
             {
-              "explain": "The interquartile range measures the spread of the middle half: subtract the lower quartile from the upper quartile.",
+              "explain": "Subtract the quartiles to get the spread of the middle half.",
               "work": "\\(IQR=Q_3-Q_1=144-100=44\\)"
             },
             {
-              "explain": "An outlier lies more than 1.5 IQR below the lower quartile. 1.5 × 44 = 66, so this is the lower fence.",
-              "work": "\\(Q_1-1.5\\times IQR=100-66=34\\)"
+              "explain": "A score is a low outlier if it is below this lower fence.",
+              "work": "\\(Q_1-1.5\\times IQR=100-1.5\\times44=34\\)"
             },
             {
-              "explain": "Work out the upper fence in the same way, by adding 66 to the upper quartile.",
-              "work": "\\(Q_3+1.5\\times IQR=144+66=210\\)"
+              "explain": "A score is a high outlier if it is above this upper fence.",
+              "work": "\\(Q_3+1.5\\times IQR=144+1.5\\times44=210\\)"
             },
             {
-              "explain": "Compare the smallest and largest scores with the two fences. A score is an outlier only if it is outside them.",
-              "work": "\\(25<34\\quad\\text{(outlier)}\\)\n\\(205<210\\quad\\text{(not an outlier)}\\)"
+              "explain": "Compare the smallest and largest scores with the two fences.",
+              "work": "\\(25<34\\quad\\text{so 25 is an outlier}\\)\n\\(205<210\\quad\\text{so 205 is not an outlier}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -15686,32 +15690,32 @@
               "hint": "Check two conditions: never negative, and total area 1.",
               "steps": [
                 {
-                  "explain": "A density function must never be negative. Check the lowest value, at the right end.",
-                  "work": "\\(f(6)=\\dfrac45-\\dfrac{36}{45}=0\\)"
+                  "explain": "A density function must be nonnegative, and its total area must be one.",
+                  "work": "\\(f(x)=\\dfrac45-\\dfrac{x^2}{45},\\ 3\\le x\\le6\\)"
                 },
                 {
-                  "explain": "The function decreases on the interval, so it is zero or positive throughout.",
-                  "work": "\\(f(x)\\ge0\\)"
+                  "explain": "The function decreases, so check its smallest value at the right end.",
+                  "work": "\\(f(6)=\\dfrac45-\\dfrac{36}{45}=0\\Rightarrow f(x)\\ge0\\)"
                 },
                 {
-                  "explain": "The second condition is that the total area equals 1, so integrate over the whole domain.",
-                  "work": "\\(\\int_3^6\\left(\\dfrac45-\\dfrac{x^2}{45}\\right)dx=\\left[\\dfrac{4x}{5}-\\dfrac{x^3}{135}\\right]_3^6\\)"
+                  "explain": "Integrate over the whole domain to check the total area.",
+                  "work": "\\(\\int_3^6f(x)\\,dx=\\left[\\dfrac{4x}{5}-\\dfrac{x^3}{135}\\right]_3^6\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit.",
+                  "explain": "Substitute the upper limit into the primitive.",
                   "work": "\\(\\dfrac{24}{5}-\\dfrac{216}{135}=\\dfrac{16}{5}\\)"
                 },
                 {
-                  "explain": "Substitute the lower limit.",
+                  "explain": "Substitute the lower limit into the primitive.",
                   "work": "\\(\\dfrac{12}{5}-\\dfrac{27}{135}=\\dfrac{11}{5}\\)"
                 },
                 {
-                  "explain": "Subtract: the area is exactly 1.",
+                  "explain": "Subtract the two values to obtain the total area.",
                   "work": "\\(\\dfrac{16}{5}-\\dfrac{11}{5}=1\\)"
                 },
                 {
-                  "explain": "Both conditions are satisfied.",
-                  "work": "\\(f(x)\\) is a probability density function."
+                  "explain": "Both conditions are satisfied, so state the conclusion.",
+                  "work": "Therefore \\(f(x)\\) is a probability density function."
                 }
               ],
               "keyPoints": [
@@ -15740,24 +15744,28 @@
               "hint": "Integrate from 3 up to \\(x\\).",
               "steps": [
                 {
-                  "explain": "The cumulative distribution function gives the area from the start of the domain up to x.",
+                  "explain": "The cumulative function is the area from the start up to a point.",
                   "work": "\\(F(x)=\\int_3^x\\left(\\dfrac45-\\dfrac{t^2}{45}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate term by term.",
-                  "work": "\\(\\left[\\dfrac{4t}{5}-\\dfrac{t^3}{135}\\right]_3^x\\)"
+                  "explain": "Integrate each term of the density with respect to the dummy variable.",
+                  "work": "\\(F(x)=\\left[\\dfrac{4t}{5}-\\dfrac{t^3}{135}\\right]_3^x\\)"
                 },
                 {
-                  "explain": "Substitute x and subtract the value at the lower limit 3.",
+                  "explain": "Substitute the upper limit and subtract the lower limit value.",
+                  "work": "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}-\\left(\\dfrac{12}{5}-\\dfrac15\\right)\\)"
+                },
+                {
+                  "explain": "Simplify the constant coming from the lower limit.",
                   "work": "\\(F(x)=\\dfrac{4x}{5}-\\dfrac{x^3}{135}-\\dfrac{11}{5}\\)"
                 },
                 {
-                  "explain": "Check the ends: no area at the start and all of it at the end.",
+                  "explain": "Check that the function starts at zero and finishes at one.",
                   "work": "\\(F(3)=0,\\quad F(6)=1\\)"
                 },
                 {
-                  "explain": "State the values outside the domain to complete the function.",
-                  "work": "\\(F = 0\\) for \\(x < 3\\) and \\(F = 1\\) for \\(x > 6\\)."
+                  "explain": "Complete the definition for values outside the domain.",
+                  "work": "\\(F(x)=0\\) for \\(x<3\\) and \\(F(x)=1\\) for \\(x>6\\)."
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15795,24 +15803,28 @@
               "hint": "Integrate \\(x\\,f(x)\\).",
               "steps": [
                 {
-                  "explain": "The mean of a continuous variable is the integral of x times the density.",
+                  "explain": "The mean of a continuous variable integrates the variable times density.",
+                  "work": "\\(\\mu=\\int_3^6xf(x)\\,dx\\)"
+                },
+                {
+                  "explain": "Multiply the density by the variable before integrating.",
                   "work": "\\(\\mu=\\int_3^6\\left(\\dfrac{4x}{5}-\\dfrac{x^3}{45}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate each term.",
-                  "work": "\\(\\left[\\dfrac{2x^2}{5}-\\dfrac{x^4}{180}\\right]_3^6\\)"
+                  "explain": "Integrate each term by raising its power by one.",
+                  "work": "\\(\\mu=\\left[\\dfrac{2x^2}{5}-\\dfrac{x^4}{180}\\right]_3^6\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit.",
+                  "explain": "Substitute the upper limit into the primitive.",
                   "work": "\\(14.4-7.2=7.2\\)"
                 },
                 {
-                  "explain": "Substitute the lower limit.",
+                  "explain": "Substitute the lower limit into the primitive.",
                   "work": "\\(3.6-0.45=3.15\\)"
                 },
                 {
-                  "explain": "Subtract to get the mean.",
-                  "work": "\\(\\mu=4.05\\)"
+                  "explain": "Subtract to find the mean lifespan in weeks.",
+                  "work": "\\(\\mu=7.2-3.15=4.05\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -28811,20 +28823,39 @@
           "hint": "Find the z-score of 100 g and use the empirical rule.",
           "steps": [
             {
-              "explain": "Convert the value to a z-score to see how many standard deviations it is from the mean.",
-              "work": "\\(z=\\dfrac{100-105}{2.5}=-2\\)"
+              "explain": "Turn the refund weight into a number of standard deviations from the mean.",
+              "work": "\\(z=\\dfrac{x-\\mu}{\\sigma}=\\dfrac{100-105}{2.5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><path d=\"M21.5,130.0 L21.5,129.5 L23.0,129.5 L24.4,129.4 L25.9,129.4 L27.3,129.3 L28.8,129.2 L30.3,129.2 L31.7,129.1 L33.2,129.0 L34.7,128.9 L36.1,128.7 L37.6,128.6 L39.1,128.5 L40.5,128.3 L42.0,128.2 L43.4,128.0 L44.9,127.8 L46.4,127.6 L47.8,127.4 L49.3,127.1 L50.8,126.9 L52.2,126.6 L53.7,126.3 L55.1,126.0 L56.6,125.6 L58.1,125.2 L59.5,124.8 L61.0,124.4 L62.4,124.0 L63.9,123.5 L65.4,123.0 L66.8,122.4 L68.3,121.8 L69.8,121.2 L71.2,120.6 L72.7,119.9 L74.2,119.1 L75.6,118.4 L77.1,117.5 L78.5,116.7 L80.0,115.8 L80.0,130.0\" fill=\"#fca5a5\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M21.5,129.5 L26.0,129.4 L30.5,129.1 L35.0,128.8 L39.5,128.4 L44.0,127.9 L48.5,127.3 L53.0,126.4 L57.5,125.4 L62.0,124.1 L66.5,122.5 L71.0,120.7 L75.5,118.4 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L264.5,118.4 L269.0,120.7 L273.5,122.5 L278.0,124.1 L282.5,125.4 L287.0,126.4 L291.5,127.3 L296.0,127.9 L300.5,128.4 L305.0,128.8 L309.5,129.1 L314.0,129.4 L318.5,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"127\" x2=\"80\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">100</text><line x1=\"125\" y1=\"127\" x2=\"125\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"125\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">102.5</text><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">105</text><line x1=\"215\" y1=\"127\" x2=\"215\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"215\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">107.5</text><line x1=\"260\" y1=\"127\" x2=\"260\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110</text><text x=\"53.0\" y=\"105\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2.5%</text><line x1=\"80\" y1=\"115.78979526015567\" x2=\"80\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">weight (g)</text></svg>"
+              }
             },
             {
-              "explain": "By the empirical rule about 95% of values lie within two standard deviations.",
-              "work": "\\(P(-2<Z<2)\\approx95\\%\\)"
+              "explain": "Evaluate the fraction to get the standardised score.",
+              "work": "\\(z=-2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><path d=\"M21.5,130.0 L21.5,129.5 L23.0,129.5 L24.4,129.4 L25.9,129.4 L27.3,129.3 L28.8,129.2 L30.3,129.2 L31.7,129.1 L33.2,129.0 L34.7,128.9 L36.1,128.7 L37.6,128.6 L39.1,128.5 L40.5,128.3 L42.0,128.2 L43.4,128.0 L44.9,127.8 L46.4,127.6 L47.8,127.4 L49.3,127.1 L50.8,126.9 L52.2,126.6 L53.7,126.3 L55.1,126.0 L56.6,125.6 L58.1,125.2 L59.5,124.8 L61.0,124.4 L62.4,124.0 L63.9,123.5 L65.4,123.0 L66.8,122.4 L68.3,121.8 L69.8,121.2 L71.2,120.6 L72.7,119.9 L74.2,119.1 L75.6,118.4 L77.1,117.5 L78.5,116.7 L80.0,115.8 L80.0,130.0\" fill=\"#fca5a5\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M21.5,129.5 L26.0,129.4 L30.5,129.1 L35.0,128.8 L39.5,128.4 L44.0,127.9 L48.5,127.3 L53.0,126.4 L57.5,125.4 L62.0,124.1 L66.5,122.5 L71.0,120.7 L75.5,118.4 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L264.5,118.4 L269.0,120.7 L273.5,122.5 L278.0,124.1 L282.5,125.4 L287.0,126.4 L291.5,127.3 L296.0,127.9 L300.5,128.4 L305.0,128.8 L309.5,129.1 L314.0,129.4 L318.5,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"127\" x2=\"80\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">100</text><line x1=\"125\" y1=\"127\" x2=\"125\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"125\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">102.5</text><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">105</text><line x1=\"215\" y1=\"127\" x2=\"215\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"215\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">107.5</text><line x1=\"260\" y1=\"127\" x2=\"260\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110</text><text x=\"53.0\" y=\"105\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2.5%</text><line x1=\"80\" y1=\"115.78979526015567\" x2=\"80\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">weight (g)</text></svg>"
+              }
             },
             {
-              "explain": "The remaining 5% is shared equally between the two tails, so take half.",
-              "work": "\\(P(Z<-2)\\approx2.5\\%\\)"
+              "explain": "About ninety-five per cent of values lie within two standard deviations.",
+              "work": "\\(P(-2<Z<2)\\approx95\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><path d=\"M80.0,130.0 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L260.0,130.0\" fill=\"#cfe2ff\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M21.5,129.5 L26.0,129.4 L30.5,129.1 L35.0,128.8 L39.5,128.4 L44.0,127.9 L48.5,127.3 L53.0,126.4 L57.5,125.4 L62.0,124.1 L66.5,122.5 L71.0,120.7 L75.5,118.4 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L264.5,118.4 L269.0,120.7 L273.5,122.5 L278.0,124.1 L282.5,125.4 L287.0,126.4 L291.5,127.3 L296.0,127.9 L300.5,128.4 L305.0,128.8 L309.5,129.1 L314.0,129.4 L318.5,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"127\" x2=\"80\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">100</text><line x1=\"125\" y1=\"127\" x2=\"125\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"125\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">102.5</text><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">105</text><line x1=\"215\" y1=\"127\" x2=\"215\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"215\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">107.5</text><line x1=\"260\" y1=\"127\" x2=\"260\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110</text><text x=\"170\" y=\"95\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">95%</text><text x=\"170\" y=\"164\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">weight (g)</text></svg>"
+              }
             },
             {
-              "explain": "Multiply the proportion by the number of items.",
-              "work": "\\(0.025\\times200=5\\)"
+              "explain": "The remaining five per cent is split equally between both tails.",
+              "work": "\\(P(Z<-2)\\approx\\dfrac{100\\%-95\\%}{2}=2.5\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><path d=\"M21.5,130.0 L21.5,129.5 L23.0,129.5 L24.4,129.4 L25.9,129.4 L27.3,129.3 L28.8,129.2 L30.3,129.2 L31.7,129.1 L33.2,129.0 L34.7,128.9 L36.1,128.7 L37.6,128.6 L39.1,128.5 L40.5,128.3 L42.0,128.2 L43.4,128.0 L44.9,127.8 L46.4,127.6 L47.8,127.4 L49.3,127.1 L50.8,126.9 L52.2,126.6 L53.7,126.3 L55.1,126.0 L56.6,125.6 L58.1,125.2 L59.5,124.8 L61.0,124.4 L62.4,124.0 L63.9,123.5 L65.4,123.0 L66.8,122.4 L68.3,121.8 L69.8,121.2 L71.2,120.6 L72.7,119.9 L74.2,119.1 L75.6,118.4 L77.1,117.5 L78.5,116.7 L80.0,115.8 L80.0,130.0\" fill=\"#fca5a5\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M21.5,129.5 L26.0,129.4 L30.5,129.1 L35.0,128.8 L39.5,128.4 L44.0,127.9 L48.5,127.3 L53.0,126.4 L57.5,125.4 L62.0,124.1 L66.5,122.5 L71.0,120.7 L75.5,118.4 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L264.5,118.4 L269.0,120.7 L273.5,122.5 L278.0,124.1 L282.5,125.4 L287.0,126.4 L291.5,127.3 L296.0,127.9 L300.5,128.4 L305.0,128.8 L309.5,129.1 L314.0,129.4 L318.5,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"127\" x2=\"80\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">100</text><line x1=\"125\" y1=\"127\" x2=\"125\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"125\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">102.5</text><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">105</text><line x1=\"215\" y1=\"127\" x2=\"215\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"215\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">107.5</text><line x1=\"260\" y1=\"127\" x2=\"260\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110</text><text x=\"53.0\" y=\"105\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2.5%</text><line x1=\"80\" y1=\"115.78979526015567\" x2=\"80\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">weight (g)</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply this proportion by the number of bags sold.",
+              "work": "\\(0.025\\times200=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 172\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\"><path d=\"M21.5,130.0 L21.5,129.5 L23.0,129.5 L24.4,129.4 L25.9,129.4 L27.3,129.3 L28.8,129.2 L30.3,129.2 L31.7,129.1 L33.2,129.0 L34.7,128.9 L36.1,128.7 L37.6,128.6 L39.1,128.5 L40.5,128.3 L42.0,128.2 L43.4,128.0 L44.9,127.8 L46.4,127.6 L47.8,127.4 L49.3,127.1 L50.8,126.9 L52.2,126.6 L53.7,126.3 L55.1,126.0 L56.6,125.6 L58.1,125.2 L59.5,124.8 L61.0,124.4 L62.4,124.0 L63.9,123.5 L65.4,123.0 L66.8,122.4 L68.3,121.8 L69.8,121.2 L71.2,120.6 L72.7,119.9 L74.2,119.1 L75.6,118.4 L77.1,117.5 L78.5,116.7 L80.0,115.8 L80.0,130.0\" fill=\"#fca5a5\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M21.5,129.5 L26.0,129.4 L30.5,129.1 L35.0,128.8 L39.5,128.4 L44.0,127.9 L48.5,127.3 L53.0,126.4 L57.5,125.4 L62.0,124.1 L66.5,122.5 L71.0,120.7 L75.5,118.4 L80.0,115.8 L84.5,112.7 L89.0,109.2 L93.5,105.2 L98.0,100.8 L102.5,95.9 L107.0,90.6 L111.5,84.9 L116.0,78.9 L120.5,72.7 L125.0,66.3 L129.5,60.0 L134.0,53.8 L138.5,47.8 L143.0,42.3 L147.5,37.3 L152.0,33.1 L156.5,29.6 L161.0,27.1 L165.5,25.5 L170.0,25.0 L174.5,25.5 L179.0,27.1 L183.5,29.6 L188.0,33.1 L192.5,37.3 L197.0,42.3 L201.5,47.8 L206.0,53.8 L210.5,60.0 L215.0,66.3 L219.5,72.7 L224.0,78.9 L228.5,84.9 L233.0,90.6 L237.5,95.9 L242.0,100.8 L246.5,105.2 L251.0,109.2 L255.5,112.7 L260.0,115.8 L264.5,118.4 L269.0,120.7 L273.5,122.5 L278.0,124.1 L282.5,125.4 L287.0,126.4 L291.5,127.3 L296.0,127.9 L300.5,128.4 L305.0,128.8 L309.5,129.1 L314.0,129.4 L318.5,129.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"127\" x2=\"80\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"80\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">100</text><line x1=\"125\" y1=\"127\" x2=\"125\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"125\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">102.5</text><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">105</text><line x1=\"215\" y1=\"127\" x2=\"215\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"215\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">107.5</text><line x1=\"260\" y1=\"127\" x2=\"260\" y2=\"134\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"147\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"11\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110</text><text x=\"53.0\" y=\"105\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">2.5%</text><line x1=\"80\" y1=\"115.78979526015567\" x2=\"80\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\" fill=\"#1e293b\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">weight (g)</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
