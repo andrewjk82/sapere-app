@@ -1464,6 +1464,53 @@
             "\\(2^n\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the coefficient of the \\(x^3\\) term in the expansion of \\((2-3x)^8\\)?",
+          "hint": "Keep the powers of both 2 and −3.",
+          "steps": [
+            {
+              "explain": "Write the term containing x³.",
+              "work": "\\(\\binom83(2)^5(-3x)^3\\)"
+            },
+            {
+              "explain": "Evaluate each factor.",
+              "work": "\\(56\\times32\\times(-27)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(-48384\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others leave out one of the powers or the sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "56",
+            "\\(-1512\\)",
+            "1512",
+            "\\(-48384\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -8273,6 +8320,53 @@
             "number": "12d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A school mathematics department consists of 5 male and 5 female teachers. How many different exam-writing committees comprising three teachers could be formed if there must be at least one teacher of each sex on the committee?",
+          "hint": "Split into the two possible mixes.",
+          "steps": [
+            {
+              "explain": "Either two men and one woman, or one man and two women.",
+              "work": "\\(\\binom52\\binom51+\\binom51\\binom52\\)"
+            },
+            {
+              "explain": "Evaluate each case.",
+              "work": "\\(10\\times5+5\\times10\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(100\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "50 counts one case only and 120 ignores the restriction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one",
+              "note": "Cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "50",
+            "100",
+            "120",
+            "600"
+          ],
+          "answer": 1
         }
       ]
     },

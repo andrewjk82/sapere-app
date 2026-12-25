@@ -8608,6 +8608,117 @@
             "number": "13b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs2020-e1-q12c",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Points \\(P(4,-6)\\), \\(Q(1,2)\\), \\(R(7,5)\\) form a triangle \\(PQR\\) in the Cartesian Plane.",
+          "parts": [
+            {
+              "id": "sgs2020-e1-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vectors \\(\\overrightarrow{QP}\\) and \\(\\overrightarrow{QR}\\), representing two sides of this triangle. Give your answer in component form.",
+              "hint": "End minus start.",
+              "steps": [
+                {
+                  "explain": "Subtract Q from P.",
+                  "work": "\\(\\begin{bmatrix}4-1\\\\ -6-2\\end{bmatrix}=\\begin{bmatrix}3\\\\ -8\\end{bmatrix}\\)"
+                },
+                {
+                  "explain": "Subtract Q from R.",
+                  "work": "\\(\\begin{bmatrix}7-1\\\\ 5-2\\end{bmatrix}=\\begin{bmatrix}6\\\\ 3\\end{bmatrix}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others reverse a vector or add."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vectors",
+                  "note": "P − Q and R − Q."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{QP}=\\begin{bmatrix}3\\\\ -8\\end{bmatrix},\\ \\overrightarrow{QR}=\\begin{bmatrix}6\\\\ 3\\end{bmatrix}\\)",
+                "\\(\\overrightarrow{QP}=\\begin{bmatrix}-3\\\\ 8\\end{bmatrix},\\ \\overrightarrow{QR}=\\begin{bmatrix}6\\\\ 3\\end{bmatrix}\\)",
+                "\\(\\overrightarrow{QP}=\\begin{bmatrix}5\\\\ -4\\end{bmatrix},\\ \\overrightarrow{QR}=\\begin{bmatrix}8\\\\ 7\\end{bmatrix}\\)",
+                "\\(\\overrightarrow{QP}=\\begin{bmatrix}3\\\\ -8\\end{bmatrix},\\ \\overrightarrow{QR}=\\begin{bmatrix}-6\\\\ -3\\end{bmatrix}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sgs2020-e1-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Use the dot product to find angle \\(PQR\\). Give your answer correct to the nearest degree.",
+              "hint": "cos θ is the dot product over the product of lengths.",
+              "steps": [
+                {
+                  "explain": "Find the dot product.",
+                  "work": "\\(18-24=-6\\)"
+                },
+                {
+                  "explain": "Find the lengths.",
+                  "work": "\\(\\sqrt{73},\\ \\sqrt{45}\\)"
+                },
+                {
+                  "explain": "Find the cosine.",
+                  "work": "\\(\\cos\\theta=\\dfrac{-6}{\\sqrt{73}\\sqrt{45}}\\)"
+                },
+                {
+                  "explain": "Take the inverse cosine.",
+                  "work": "\\(\\theta\\approx96^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "84° ignores the negative sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle",
+                  "note": "cos θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(96^\\circ\\)",
+                "\\(84^\\circ\\)",
+                "\\(90^\\circ\\)",
+                "\\(111^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10482,6 +10593,53 @@
             "\\(\\begin{bmatrix}\\dfrac{4}{9}\\\\ \\dfrac{2\\sqrt5}{9}\\end{bmatrix}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(\\underset{\\sim}{a}=\\begin{bmatrix}5\\\\ 5\\end{bmatrix}\\) and \\(\\underset{\\sim}{b}=\\begin{bmatrix}4\\\\ -2\\end{bmatrix}\\), which of the following represents \\(\\text{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}\\)?",
+          "hint": "Divide the dot product by the length of b squared.",
+          "steps": [
+            {
+              "explain": "Find the dot product.",
+              "work": "\\(20-10=10\\)"
+            },
+            {
+              "explain": "Find the length of b squared.",
+              "work": "\\(16+4=20\\)"
+            },
+            {
+              "explain": "Multiply b by the ratio.",
+              "work": "\\(\\dfrac{10}{20}\\begin{bmatrix}4\\\\ -2\\end{bmatrix}=\\begin{bmatrix}2\\\\ -1\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss the division or divide by the wrong number."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "represents",
+              "note": "(a·b)/|b|² b."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\begin{bmatrix}40\\\\ -20\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}20\\\\ -10\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}2\\\\ -1\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}\\dfrac45\\\\ -\\dfrac25\\end{bmatrix}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

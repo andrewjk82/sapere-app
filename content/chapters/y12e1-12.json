@@ -3236,6 +3236,112 @@
             "\\(3x^2\\tan^{-1}(2x)+\\dfrac{2x^3}{1+2x^2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q14a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let the function \\(f(x)=\\sec x\\) be defined for the restricted domain \\(0<x<\\dfrac\\pi2\\), so that its inverse \\(f^{-1}(x)\\) is also a function.",
+          "parts": [
+            {
+              "id": "sgs2020-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(f^{-1}(x)=\\cos^{-1}\\left(\\dfrac1x\\right)\\) and clearly state the domain of \\(f^{-1}(x)\\).",
+              "hint": "Swap x and y.",
+              "steps": [
+                {
+                  "explain": "Swap x and y.",
+                  "work": "\\(x=\\sec y\\)"
+                },
+                {
+                  "explain": "Write in terms of cosine.",
+                  "work": "\\(\\cos y=\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "So the inverse is",
+                  "work": "\\(y=\\cos^{-1}\\dfrac{1}{x}\\)"
+                },
+                {
+                  "explain": "The domain is the range of sec x on this interval.",
+                  "work": "\\(x>1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Swap x and y."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=\\sec y\\) gives \\(\\cos y=\\dfrac{1}{x}\\). Domain: \\(x>1\\).",
+              "manual": true
+            },
+            {
+              "id": "sgs2020-e1-q14aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Hence find \\(\\dfrac{d}{dx}\\left(f^{-1}(x)\\right)\\) and describe the behaviour of the graph of \\(y=f^{-1}(x)\\) as \\(x\\to\\infty\\).",
+              "hint": "Use the chain rule on inverse cosine.",
+              "steps": [
+                {
+                  "explain": "Apply the chain rule.",
+                  "work": "\\(-\\dfrac{1}{\\sqrt{1-\\frac{1}{x^2}}}\\times\\left(-\\dfrac{1}{x^2}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify, using x > 1.",
+                  "work": "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\)"
+                },
+                {
+                  "explain": "The gradient tends to zero and the value tends to the inverse cosine of zero.",
+                  "work": "\\(f^{-1}(x)\\to\\dfrac\\pi2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The gradient is positive and the limit is π/2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "behaviour",
+                  "note": "Limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Grammar School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\); it flattens towards the asymptote \\(y=\\dfrac\\pi2\\)",
+                "\\(\\dfrac{-1}{x\\sqrt{x^2-1}}\\); it falls towards the asymptote \\(y=0\\)",
+                "\\(\\dfrac{1}{\\sqrt{x^2-1}}\\); it increases without bound",
+                "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\); it flattens towards the asymptote \\(y=\\pi\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6519,6 +6625,155 @@
             "13.361"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\displaystyle\\int_0^{\\frac\\pi3}\\cos^5x\\sin x\\,dx\\), after applying the substitution \\(u=\\cos x\\)?",
+          "hint": "Change the limits as well as the variable.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\to u=1,\\quad x=\\dfrac\\pi3\\to u=\\dfrac12\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-\\int_1^{\\frac12}u^5\\,du\\)"
+            },
+            {
+              "explain": "Swap the limits to remove the minus sign.",
+              "work": "\\(\\int_{\\frac12}^1u^5\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others keep the old limits or keep the minus sign after swapping."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "New limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^{\\frac\\pi3}u^5\\,du\\)",
+            "\\(-\\displaystyle\\int_{\\frac12}^1u^5\\,du\\)",
+            "\\(-\\displaystyle\\int_0^{\\frac\\pi3}u^5\\,du\\)",
+            "\\(\\displaystyle\\int_{\\frac12}^1u^5\\,du\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sgs2020-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the exact value of \\(\\displaystyle\\int_0^2\\dfrac{1}{4+x^2}\\,dx\\).",
+          "hint": "Standard inverse tangent integral with a = 2.",
+          "steps": [
+            {
+              "explain": "Use the standard form.",
+              "work": "\\(\\left[\\dfrac12\\tan^{-1}\\dfrac x2\\right]_0^2\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac12\\left(\\tan^{-1}1-0\\right)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\dfrac\\pi8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "π/4 forgets the factor one half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "tan⁻¹."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac\\pi8\\)",
+            "\\(\\dfrac\\pi4\\)",
+            "\\(\\dfrac\\pi2\\)",
+            "\\(\\dfrac{\\pi}{16}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=2x-1\\) to find \\(\\displaystyle\\int4x\\sqrt{2x-1}\\,dx\\).",
+          "hint": "Write x in terms of u.",
+          "steps": [
+            {
+              "explain": "Change variable.",
+              "work": "\\(x=\\dfrac{u+1}{2},\\quad dx=\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "Substitute and simplify.",
+              "work": "\\(\\int(u+1)\\sqrt u\\,du\\)"
+            },
+            {
+              "explain": "Expand the brackets.",
+              "work": "\\(\\int\\left(u^{\\frac32}+u^{\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate and return to x.",
+              "work": "\\(\\dfrac25(2x-1)^{\\frac52}+\\dfrac23(2x-1)^{\\frac32}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong constant factor or sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "u = 2x − 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac25(2x-1)^{\\frac52}+\\dfrac23(2x-1)^{\\frac32}+C\\)",
+            "\\(\\dfrac45(2x-1)^{\\frac52}+\\dfrac43(2x-1)^{\\frac32}+C\\)",
+            "\\(\\dfrac25(2x-1)^{\\frac52}-\\dfrac23(2x-1)^{\\frac32}+C\\)",
+            "\\(\\dfrac15(2x-1)^{\\frac52}+\\dfrac13(2x-1)^{\\frac32}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7374,6 +7629,53 @@
             "\\(\\dfrac{32}{3}-\\dfrac{8\\sqrt2}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is a correct primitive of \\(\\tan x\\)?",
+          "hint": "Write tan as sine over cosine.",
+          "steps": [
+            {
+              "explain": "Rewrite the function.",
+              "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)"
+            },
+            {
+              "explain": "The top is minus the derivative of the bottom.",
+              "work": "\\(\\int\\tan x\\,dx=-\\ln|\\cos x|+c\\)"
+            },
+            {
+              "explain": "Write the constant as a logarithm.",
+              "work": "\\(c=-\\ln|A|\\Rightarrow-\\ln|A\\cos x|\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "sec² x is the derivative of tan x."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "f′/f."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sec^2x+c\\)",
+            "\\(\\ln|A\\sin x|\\)",
+            "\\(\\dfrac{1}{1+x^2}+c\\)",
+            "\\(-\\ln|A\\cos x|\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -10344,6 +10646,57 @@
             "\\(\\dfrac{1}{11}\\cos11x+\\cos x+C\\)",
             "\\(-\\dfrac{1}{11}\\cos11x+\\cos x+C\\)",
             "\\(-11\\cos11x-\\cos x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sgs2020-e1-q12e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Write \\(\\cos^22x\\) in terms of \\(\\cos4x\\) and hence evaluate \\(\\displaystyle\\int_0^{\\frac\\pi6}\\cos^22x\\,dx\\).",
+          "hint": "Use the double angle formula backwards.",
+          "steps": [
+            {
+              "explain": "Reduce the power.",
+              "work": "\\(\\cos^22x=\\dfrac12(1+\\cos4x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[\\dfrac x2+\\dfrac{\\sin4x}{8}\\right]_0^{\\frac\\pi6}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{\\pi}{12}+\\dfrac18\\sin\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{16}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong sign or factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence evaluate",
+              "note": "Half angle form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Grammar School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Grammar School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{12}-\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{8}\\)",
+            "\\(\\dfrac{\\pi}{12}+\\dfrac{\\sqrt3}{4}\\)"
           ],
           "answer": 0
         }
