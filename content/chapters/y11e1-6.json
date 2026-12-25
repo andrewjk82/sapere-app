@@ -2569,6 +2569,57 @@
             "\\(x>3\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "moriah2022-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the inequality \\(\\dfrac{x+3}{x^2-1}\\le0\\)",
+          "hint": "Find where the top and bottom change sign.",
+          "steps": [
+            {
+              "explain": "The denominator cannot be zero.",
+              "work": "\\(x\\neq\\pm1\\)"
+            },
+            {
+              "explain": "Multiply by (x² − 1)², which is positive.",
+              "work": "\\((x+3)(x-1)(x+1)\\le0\\)"
+            },
+            {
+              "explain": "The critical values are −3, −1 and 1.",
+              "work": "\\(-3,\\ -1,\\ 1\\)"
+            },
+            {
+              "explain": "A positive cubic is non-positive to the left of −3 and between −1 and 1.",
+              "work": "\\(x\\le-3\\ \\text{or}\\ -1<x<1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is where it is positive or zero. C includes undefined values. D misses x ≤ −3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inequality",
+              "note": "Sign diagram."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le-3\\) or \\(-1<x<1\\)",
+            "\\(-3\\le x<-1\\) or \\(x>1\\)",
+            "\\(x\\le-3\\) or \\(-1\\le x\\le1\\)",
+            "\\(-1<x<1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12082,6 +12133,162 @@
             "\\(x\\ge1,\\ y\\ge1\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "moriah2022-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the function \\(f(x)=\\log_4x+\\log_5x\\ (x>0)\\).",
+          "parts": [
+            {
+              "id": "moriah2022-e1-q14ci",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Explain why the function has an inverse function.",
+              "hint": "Show f is always increasing.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(f'(x)=\\dfrac{1}{x\\ln4}+\\dfrac{1}{x\\ln5}\\)"
+                },
+                {
+                  "explain": "Both terms are positive for x > 0.",
+                  "work": "\\(f'(x)>0\\)"
+                },
+                {
+                  "explain": "An increasing function is one-to-one, so it has an inverse.",
+                  "work": "Each y-value comes from exactly one x."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain why",
+                  "note": "One-to-one."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "answer": "f is a sum of two increasing logarithms (f′(x) > 0 for x > 0), so it is one-to-one and therefore has an inverse function.",
+              "manual": true
+            },
+            {
+              "id": "moriah2022-e1-q14cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the inverse function is given by \\(f^{-1}(x)=e^{x\\left(\\frac{\\ln4\\times\\ln5}{\\ln20}\\right)}\\).",
+              "hint": "Change both logs to base e.",
+              "steps": [
+                {
+                  "explain": "Change the base of each logarithm.",
+                  "work": "\\(y=\\dfrac{\\ln x}{\\ln4}+\\dfrac{\\ln x}{\\ln5}\\)"
+                },
+                {
+                  "explain": "Add over a common denominator.",
+                  "work": "\\(y=\\dfrac{\\ln x(\\ln5+\\ln4)}{\\ln4\\ln5}\\)"
+                },
+                {
+                  "explain": "Use the log law ln 4 + ln 5 = ln 20.",
+                  "work": "\\(y=\\dfrac{\\ln x\\,\\ln20}{\\ln4\\ln5}\\)"
+                },
+                {
+                  "explain": "Swap x and y.",
+                  "work": "\\(x=\\dfrac{\\ln y\\,\\ln20}{\\ln4\\ln5}\\)"
+                },
+                {
+                  "explain": "Make ln y the subject.",
+                  "work": "\\(\\ln y=x\\,\\dfrac{\\ln4\\ln5}{\\ln20}\\)"
+                },
+                {
+                  "explain": "Take exponentials.",
+                  "work": "\\(f^{-1}(x)=e^{x\\left(\\frac{\\ln4\\ln5}{\\ln20}\\right)}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Change of base."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "answer": "y = ln x (ln 20)/(ln 4 ln 5); swapping x and y and solving gives y = e^(x ln4 ln5/ln20).",
+              "manual": true
+            },
+            {
+              "id": "moriah2022-e1-q14ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, solve \\(\\log_4x+\\log_5x=2\\). Write your answer correct to three decimal places.",
+              "hint": "The solution is f⁻¹(2).",
+              "steps": [
+                {
+                  "explain": "The equation is f(x) = 2, so apply the inverse.",
+                  "work": "\\(x=f^{-1}(2)\\)"
+                },
+                {
+                  "explain": "Substitute into part (ii).",
+                  "work": "\\(x=e^{2\\left(\\frac{\\ln4\\ln5}{\\ln20}\\right)}\\)"
+                },
+                {
+                  "explain": "Evaluate the exponent.",
+                  "work": "\\(2\\times0.744785=1.489570\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(x\\approx4.435\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the average of 4 and 5. C uses x = 1 in the exponent. D squares the answer."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solve",
+                  "note": "Use f⁻¹(2)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.435",
+                "4.500",
+                "2.106",
+                "19.671"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -12610,6 +12610,207 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The vectors \\(\\underset{\\sim}{u}=\\dbinom{6}{a}\\) and \\(\\underset{\\sim}{v}=\\dbinom{a+1}{-9}\\) are perpendicular. Find the value of \\(a\\).",
+          "hint": "Set the dot product to zero.",
+          "steps": [
+            {
+              "explain": "Perpendicular vectors have zero dot product.",
+              "work": "\\(6(a+1)+a(-9)=0\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(6a+6-9a=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C and D come from adding 9a instead of subtracting."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product = 0."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=2\\)",
+            "\\(a=-2\\)",
+            "\\(a=\\dfrac25\\)",
+            "\\(a=-\\dfrac25\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "moriah2022-e1-q13c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Let \\(\\overrightarrow{OA}=\\dbinom{6}{8}\\) and \\(\\overrightarrow{OB}=\\dbinom{-3}{4}\\) where O is the origin.",
+          "parts": [
+            {
+              "id": "moriah2022-e1-q13ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vector \\(\\overrightarrow{AB}\\)",
+              "hint": "Final minus initial.",
+              "steps": [
+                {
+                  "explain": "Subtract OA from OB.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
+                },
+                {
+                  "explain": "Evaluate each component.",
+                  "work": "\\(\\dbinom{-3-6}{4-8}=\\dbinom{-9}{-4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is BA. C adds the vectors. D has a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "vector",
+                  "note": "B − A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dbinom{-9}{-4}\\)",
+                "\\(\\dbinom{9}{4}\\)",
+                "\\(\\dbinom{3}{12}\\)",
+                "\\(\\dbinom{-9}{4}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2022-e1-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the angle between the two vectors",
+              "hint": "Use the dot product.",
+              "steps": [
+                {
+                  "explain": "Find the dot product.",
+                  "work": "\\(6(-3)+8(4)=14\\)"
+                },
+                {
+                  "explain": "Find the lengths.",
+                  "work": "\\(|\\overrightarrow{OA}|=10,\\quad|\\overrightarrow{OB}|=5\\)"
+                },
+                {
+                  "explain": "Use the cosine formula.",
+                  "work": "\\(\\cos\\theta=\\dfrac{14}{50}=0.28\\)"
+                },
+                {
+                  "explain": "Take the inverse cosine.",
+                  "work": "\\(\\theta\\approx73^\\circ44'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the complement. C uses −0.28. D is a guess from the picture."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle",
+                  "note": "Dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(73^\\circ44'\\)",
+                "\\(16^\\circ16'\\)",
+                "\\(106^\\circ16'\\)",
+                "\\(45^\\circ\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2022-e1-q13ciii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find \\(\\left|\\mathrm{proj}_{\\overrightarrow{OB}}\\overrightarrow{OA}\\right|\\)",
+              "hint": "Dot product divided by the length of OB.",
+              "steps": [
+                {
+                  "explain": "The length of the projection is the dot product over the length of OB.",
+                  "work": "\\(\\dfrac{|\\overrightarrow{OA}\\cdot\\overrightarrow{OB}|}{|\\overrightarrow{OB}|}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{14}{5}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B divides by 10. C divides by 25. D does not divide."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "proj",
+                  "note": "Divide by |OB|."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "13ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{14}{5}\\)",
+                "\\(\\dfrac{7}{5}\\)",
+                "\\(\\dfrac{14}{25}\\)",
+                "\\(14\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },

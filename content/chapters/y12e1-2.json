@@ -2289,6 +2289,120 @@
           },
           "answer": "True for n = 1. Assuming true for n = k, adding (k+1)/2^(k+1) gives 2 − (k+3)/2^(k+1), so true for n = k+1. By induction true for all n ≥ 1.",
           "manual": true
+        },
+        {
+          "id": "moriah2022-e1-q12c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "",
+          "parts": [
+            {
+              "id": "moriah2022-e1-q12ci",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Use mathematical induction to prove that for \\(n\\ge2\\), \\((1-\\dfrac1{2^2})\\times(1-\\dfrac1{3^2})\\times(1-\\dfrac1{4^2})\\times\\ldots\\ldots\\times(1-\\dfrac1{n^2})=\\dfrac{n+1}{2n}\\)",
+              "hint": "Multiply the assumed product by the next factor.",
+              "steps": [
+                {
+                  "explain": "Check n = 2.",
+                  "work": "\\(\\text{LHS}=1-\\dfrac14=\\dfrac34,\\qquad\\text{RHS}=\\dfrac34\\)"
+                },
+                {
+                  "explain": "Assume it is true for n = k.",
+                  "work": "\\(P_k=\\dfrac{k+1}{2k}\\)"
+                },
+                {
+                  "explain": "Multiply by the next factor.",
+                  "work": "\\(P_{k+1}=\\dfrac{k+1}{2k}\\left(1-\\dfrac{1}{(k+1)^2}\\right)\\)"
+                },
+                {
+                  "explain": "Write the bracket as one fraction.",
+                  "work": "\\(1-\\dfrac{1}{(k+1)^2}=\\dfrac{k(k+2)}{(k+1)^2}\\)"
+                },
+                {
+                  "explain": "Cancel k and k + 1.",
+                  "work": "\\(P_{k+1}=\\dfrac{k+2}{2(k+1)}\\)"
+                },
+                {
+                  "explain": "Conclude.",
+                  "work": "This is the formula with n = k + 1, so by induction it is true for all n ≥ 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Base case is n = 2."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "True for n = 2. Assuming true for k, multiplying by 1 − 1/(k+1)² gives (k+2)/(2(k+1)), so true for k+1. By induction true for all n ≥ 2.",
+              "manual": true
+            },
+            {
+              "id": "moriah2022-e1-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, evaluate \\(\\dfrac34\\times\\dfrac89\\times\\dfrac{15}{16}\\times\\ldots\\ldots\\times\\dfrac{9999}{10000}\\)",
+              "hint": "Find the value of n from the last factor.",
+              "steps": [
+                {
+                  "explain": "The last factor is 1 − 1/n².",
+                  "work": "\\(\\dfrac{9999}{10000}=1-\\dfrac{1}{100^2}\\)"
+                },
+                {
+                  "explain": "So n = 100.",
+                  "work": "\\(n=100\\)"
+                },
+                {
+                  "explain": "Use the formula from part (i).",
+                  "work": "\\(\\dfrac{101}{200}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "C uses n = 10000. B uses the wrong formula. D is only the limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "evaluate",
+                  "note": "Identify n."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{101}{200}\\)",
+                "\\(\\dfrac{100}{199}\\)",
+                "\\(\\dfrac{10001}{20000}\\)",
+                "\\(\\dfrac12\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },

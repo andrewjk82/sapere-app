@@ -3056,6 +3056,61 @@
             "number": "14e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt2\\cos\\left(x+\\dfrac\\pi4\\right)+\\sqrt2\\cos\\left(x-\\dfrac\\pi4\\right)=1\\) for \\(-\\pi\\le x\\le\\pi\\)",
+          "hint": "Expand both cosines; the sine terms cancel.",
+          "steps": [
+            {
+              "explain": "Expand the first cosine.",
+              "work": "\\(\\cos\\left(x+\\dfrac\\pi4\\right)=\\dfrac{\\cos x-\\sin x}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Expand the second.",
+              "work": "\\(\\cos\\left(x-\\dfrac\\pi4\\right)=\\dfrac{\\cos x+\\sin x}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply each by root 2 and add.",
+              "work": "\\(2\\cos x=1\\)"
+            },
+            {
+              "explain": "Solve for cos x.",
+              "work": "\\(\\cos x=\\dfrac12\\)"
+            },
+            {
+              "explain": "Take both solutions in the interval.",
+              "work": "\\(x=\\pm\\dfrac\\pi3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B solves sin x = ½. C misses the negative root. D uses the wrong quadrant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Compound angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\pm\\dfrac\\pi3\\)",
+            "\\(x=\\pm\\dfrac\\pi6\\)",
+            "\\(x=\\dfrac\\pi3\\) only",
+            "\\(x=\\dfrac\\pi3,\\ \\dfrac{2\\pi}{3}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -6398,6 +6453,174 @@
             "\\(\\cot x\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "moriah2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is equivalent to \\(\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}\\)?",
+          "hint": "Replace 1 + tan² θ by sec² θ.",
+          "steps": [
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Rewrite the fraction.",
+              "work": "\\(2\\tan\\theta\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Write tan as sin over cos and cancel.",
+              "work": "\\(2\\sin\\theta\\cos\\theta\\)"
+            },
+            {
+              "explain": "This is the double-angle formula.",
+              "work": "\\(\\sin2\\theta\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C has 1 − tan² θ in the denominator. A and D do not simplify this way."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "t-formula for sine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos2\\theta\\)",
+            "\\(\\sin2\\theta\\)",
+            "\\(\\tan2\\theta\\)",
+            "\\(\\cot2\\theta\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "moriah2022-e1-q11d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "You are given that \\(\\sin\\theta=\\dfrac45\\) where \\(90^\\circ<\\theta<180^\\circ\\)",
+          "parts": [
+            {
+              "id": "moriah2022-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the exact value of \\(\\tan\\theta\\)",
+              "hint": "Draw the angle in the second quadrant.",
+              "steps": [
+                {
+                  "explain": "In the second quadrant cosine is negative.",
+                  "work": "\\(\\cos\\theta=-\\dfrac35\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"323.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.0,150.0 322.0,153.2 322.0,146.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"190.0\" x2=\"200.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,15.0 203.2,23.0 196.8,23.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"150.0\" x2=\"110.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"110.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"150.0\" x2=\"200.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"155.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"173.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"214.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><polyline points=\"228.0,150.0 227.9,147.9 227.7,145.9 227.3,143.9 226.8,141.9 226.1,139.9 225.3,138.0 224.3,136.2 223.3,134.4 222.0,132.7 220.7,131.2 219.3,129.7 217.7,128.3 216.1,127.1 214.3,125.9 212.5,125.0 210.6,124.1 208.7,123.4 206.7,122.8 204.7,122.4 202.6,122.1 200.6,122.0 198.5,122.0 196.5,122.2 194.4,122.6 192.4,123.0 190.4,123.7 188.5,124.5 186.7,125.4 184.9,126.4 183.2,127.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Divide sine by cosine.",
+                  "work": "\\(\\tan\\theta=-\\dfrac43\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"323.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.0,150.0 322.0,153.2 322.0,146.8\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"190.0\" x2=\"200.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,15.0 203.2,23.0 196.8,23.0\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"150.0\" x2=\"110.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"110.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"150.0\" x2=\"200.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"155.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"173.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"214.0\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><polyline points=\"228.0,150.0 227.9,147.9 227.7,145.9 227.3,143.9 226.8,141.9 226.1,139.9 225.3,138.0 224.3,136.2 223.3,134.4 222.0,132.7 220.7,131.2 219.3,129.7 217.7,128.3 216.1,127.1 214.3,125.9 212.5,125.0 210.6,124.1 208.7,123.4 206.7,122.8 204.7,122.4 202.6,122.1 200.6,122.0 198.5,122.0 196.5,122.2 194.4,122.6 192.4,123.0 190.4,123.7 188.5,124.5 186.7,125.4 184.9,126.4 183.2,127.6\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#7c3aed\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores the quadrant. C inverts the ratio. D is cos θ."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Check the quadrant."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac43\\)",
+                "\\(\\dfrac43\\)",
+                "\\(-\\dfrac34\\)",
+                "\\(-\\dfrac35\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2022-e1-q11dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the exact value of \\(\\tan2\\theta\\)",
+              "hint": "Use the double-angle formula for tan.",
+              "steps": [
+                {
+                  "explain": "Write the formula.",
+                  "work": "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{-\\dfrac83}{1-\\dfrac{16}{9}}\\)"
+                },
+                {
+                  "explain": "Simplify the denominator.",
+                  "work": "\\(1-\\dfrac{16}{9}=-\\dfrac79\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{24}{7}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the wrong sign. C is a sine value. D forgets the denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "tan2\\theta",
+                  "note": "Double angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{24}{7}\\)",
+                "\\(-\\dfrac{24}{7}\\)",
+                "\\(\\dfrac{24}{25}\\)",
+                "\\(-\\dfrac{8}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },

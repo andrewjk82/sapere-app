@@ -7569,6 +7569,172 @@
             "number": "12f",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2022-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is projected with a velocity of \\(40\\,ms^{-1}\\) at an angle of \\(30^\\circ\\) above the horizontal. Its position \\(t\\) seconds after projection is given by the displacement vector \\(\\underset{\\sim}{r}(t)=\\left(20\\sqrt3\\,t\\right)\\underset{\\sim}{i}+\\left(20t-5t^2\\right)\\underset{\\sim}{j}\\)",
+          "parts": [
+            {
+              "id": "moriah2022-e1-q14bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the maximum height reached by the particle.",
+              "hint": "The vertical velocity is zero at the top.",
+              "steps": [
+                {
+                  "explain": "Differentiate the vertical component.",
+                  "work": "\\(v_y=20-10t\\)"
+                },
+                {
+                  "explain": "Set it to zero.",
+                  "work": "\\(t=2\\)"
+                },
+                {
+                  "explain": "Substitute into the height.",
+                  "work": "\\(20(2)-5(4)=20\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B leaves out the −5t² term. C is the height at t = 1. D is wrong."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum height",
+                  "note": "v_y = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "20 m",
+                "40 m",
+                "15 m",
+                "80 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2022-e1-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "At time \\(t=1\\) seconds, the particle is travelling on a path inclined at an angle \\(\\alpha\\) to the horizontal. Find \\(\\alpha\\) correct to the nearest degree and the exact speed of the particle at this time.",
+              "hint": "Find both velocity components at t = 1.",
+              "steps": [
+                {
+                  "explain": "Find the horizontal velocity.",
+                  "work": "\\(v_x=20\\sqrt3\\)"
+                },
+                {
+                  "explain": "Find the vertical velocity at t = 1.",
+                  "work": "\\(v_y=20-10=10\\)"
+                },
+                {
+                  "explain": "Find the angle.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{10}{20\\sqrt3}\\ \\Rightarrow\\ \\alpha\\approx16^\\circ\\)"
+                },
+                {
+                  "explain": "Find the speed.",
+                  "work": "\\(\\sqrt{1200+100}=10\\sqrt{13}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the launch value. C and D miscalculate."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact speed",
+                  "note": "Components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\alpha=16^\\circ\\), speed \\(10\\sqrt{13}\\) m/s",
+                "\\(\\alpha=30^\\circ\\), speed \\(40\\) m/s",
+                "\\(\\alpha=23^\\circ\\), speed \\(10\\sqrt{13}\\) m/s",
+                "\\(\\alpha=16^\\circ\\), speed \\(\\sqrt{1500}\\) m/s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "moriah2022-e1-q14biii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "A second particle is projected with a velocity \\(V\\) at an angle of \\(60^\\circ\\). This particle reaches the same maximum height as the first particle. Find the value of \\(V\\), assuming again that \\(g=10\\,m/s^2\\).",
+              "hint": "Equate the maximum heights.",
+              "steps": [
+                {
+                  "explain": "The second particle has this vertical velocity.",
+                  "work": "\\(v_y=V\\sin60^\\circ-10t\\)"
+                },
+                {
+                  "explain": "Its maximum height is found when v_y = 0.",
+                  "work": "\\(H=\\dfrac{V^2\\sin^260^\\circ}{20}\\)"
+                },
+                {
+                  "explain": "Set equal to 20.",
+                  "work": "\\(\\dfrac{3V^2}{80}=20\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(V^2=\\dfrac{1600}{3}\\ \\Rightarrow\\ V=\\dfrac{40}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and D use wrong sine values. C ignores the angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "same maximum height",
+                  "note": "Equate heights."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+                "school": "Moriah",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{40}{\\sqrt3}\\) m/s",
+                "\\(40\\sqrt3\\) m/s",
+                "\\(20\\) m/s",
+                "\\(\\dfrac{80}{\\sqrt3}\\) m/s"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },

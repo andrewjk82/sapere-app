@@ -5701,6 +5701,108 @@
           },
           "answer": "The derivative is tan⁻¹x + x/(1+x²). Integrating from 0 to 1 gives π/4 = ∫tan⁻¹x dx + ½ ln 2, so the integral is π/4 − ½ ln 2.",
           "manual": true
+        },
+        {
+          "id": "moriah2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The derivative of \\(y=\\tan^{-1}\\left[2f(x)\\right]\\) is?",
+          "hint": "Chain rule with the inside function 2f(x).",
+          "steps": [
+            {
+              "explain": "Let the inside be u.",
+              "work": "\\(u=2f(x),\\quad y=\\tan^{-1}u\\)"
+            },
+            {
+              "explain": "Differentiate the outer function.",
+              "work": "\\(\\dfrac{dy}{du}=\\dfrac{1}{1+u^2}\\)"
+            },
+            {
+              "explain": "Differentiate the inside.",
+              "work": "\\(\\dfrac{du}{dx}=2f'(x)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\dfrac{2f'(x)}{1+4[f(x)]^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C leave out all or part of the inner derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{dy}{dx}=\\dfrac{1}{1+\\left[f(x)\\right]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{2}{1+4\\left[f(x)\\right]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{f'(x)}{1+4\\left[f(x)\\right]^2}\\)",
+            "\\(\\dfrac{dy}{dx}=\\dfrac{2f'(x)}{1+4\\left[f(x)\\right]^2}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "moriah2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the curve \\(y=f(x)\\) that passes through the point \\((0,-\\dfrac\\pi2)\\) with gradient function \\(\\dfrac{dy}{dx}=\\dfrac{3}{\\sqrt{16-9x^2}}\\).",
+          "hint": "Take out the 3 so the root looks like √(a² − u²).",
+          "steps": [
+            {
+              "explain": "Write the root in the standard form.",
+              "work": "\\(\\sqrt{16-9x^2}=\\sqrt{4^2-(3x)^2}\\)"
+            },
+            {
+              "explain": "Integrate with u = 3x, du = 3 dx.",
+              "work": "\\(y=\\int\\dfrac{du}{\\sqrt{16-u^2}}=\\sin^{-1}\\dfrac{3x}{4}+c\\)"
+            },
+            {
+              "explain": "Use the point (0, −π/2).",
+              "work": "\\(c=-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "State the equation.",
+              "work": "\\(y=\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B keeps an extra 3. C has the wrong constant. D inverts the fraction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through",
+              "note": "Find c."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(y=\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(y=3\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(y=\\sin^{-1}\\dfrac{3x}{4}+\\dfrac\\pi2\\)",
+            "\\(y=\\sin^{-1}\\dfrac{4x}{3}-\\dfrac\\pi2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10473,6 +10575,61 @@
             "\\(\\tan^{-1}(e^{2x})+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "moriah2022-e1-q6",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The definite integral \\(\\int_e^{e^2}\\dfrac{2}{x\\left(\\log_ex\\right)^2}\\,dx\\) is evaluated using the substitution \\(u=\\log_ex\\). Which of the following gives the correct value of the integral?",
+          "hint": "Change the limits to values of u.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=\\dfrac{dx}{x}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=e\\Rightarrow u=1,\\qquad x=e^2\\Rightarrow u=2\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int_1^2\\dfrac{2}{u^2}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\left[-\\dfrac{2}{u}\\right]_1^2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(-1+2=1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B keep the old limits. C has the sign reversed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct value",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\left(\\dfrac1e-\\dfrac1{e^2}\\right)\\)",
+            "\\(2\\left(\\dfrac1{e^2}-\\dfrac1e\\right)\\)",
+            "\\(-1\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -16006,6 +16163,49 @@
             "\\(-\\dfrac12\\sin2x+c\\)",
             "\\(2\\sin2x+c\\)",
             "\\(x+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "moriah2022-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\int2\\cos^2\\dfrac x2\\,dx\\)",
+          "hint": "Rewrite 2 cos² (x/2) with a double-angle identity.",
+          "steps": [
+            {
+              "explain": "Use the double-angle identity with angle x/2.",
+              "work": "\\(2\\cos^2\\dfrac x2=1+\\cos x\\)"
+            },
+            {
+              "explain": "Integrate term by term.",
+              "work": "\\(\\int(1+\\cos x)\\,dx=x+\\sin x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the integral of 2 sin². C and D have wrong coefficients."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "1 + cos x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x+\\sin x+c\\)",
+            "\\(x-\\sin x+c\\)",
+            "\\(\\dfrac x2+\\sin x+c\\)",
+            "\\(x+2\\sin x+c\\)"
           ],
           "answer": 0
         }

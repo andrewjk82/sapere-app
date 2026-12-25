@@ -400,6 +400,108 @@
             "\\(t=e^3-e\\), \\(v=e^{-3}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "moriah2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle is moving in a straight line such that its displacement (\\(x\\) metres) from the origin after \\(t\\) seconds is given by \\(x=\\sin^2t\\). Which of the following best describes the motion of the particle when \\(t=\\dfrac{2\\pi}{3}\\)?",
+          "hint": "Compare the signs of velocity and acceleration.",
+          "steps": [
+            {
+              "explain": "Differentiate to get the velocity.",
+              "work": "\\(v=2\\sin t\\cos t=\\sin2t\\)"
+            },
+            {
+              "explain": "Substitute the time.",
+              "work": "\\(v=\\sin\\dfrac{4\\pi}{3}=-\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Negative velocity means moving left.",
+              "work": "\\(v<0\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(a=2\\cos2t=2\\cos\\dfrac{4\\pi}{3}=-1\\)"
+            },
+            {
+              "explain": "Velocity and acceleration have the same sign, so the speed is increasing.",
+              "work": "\\(va>0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B have the wrong direction. D would need opposite signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "best describes",
+              "note": "Signs of v and a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "The particle is moving to the right with increasing speed.",
+            "The particle is moving to the right with decreasing speed.",
+            "The particle is moving to the left with increasing speed.",
+            "The particle is moving to the left with decreasing speed."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "moriah2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line. Its displacement from the origin at any time \\(t\\) is given by \\(x=3\\cos2t+4\\sin2t\\). The maximum velocity attained by the particle is",
+          "hint": "Differentiate, then write as one sine or cosine.",
+          "steps": [
+            {
+              "explain": "Differentiate the displacement.",
+              "work": "\\(v=-6\\sin2t+8\\cos2t\\)"
+            },
+            {
+              "explain": "The greatest value of a sin + b cos is the square root of a² + b².",
+              "work": "\\(R=\\sqrt{(-6)^2+8^2}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(R=10\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B adds 3 and 4. C is the amplitude of the displacement. D is one coefficient."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum velocity",
+              "note": "R = √(a² + b²)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah 2022 Trial HSC Mathematics Extension 1",
+            "school": "Moriah",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "10",
+            "7",
+            "5",
+            "4"
+          ],
+          "answer": 0
         }
       ]
     }
