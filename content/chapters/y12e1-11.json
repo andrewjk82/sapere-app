@@ -3312,6 +3312,168 @@
             "\\(d(x)=\\dfrac{\\pi}{2}-\\cos^{-1}(1-x)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "dane2022-e1-q11c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A function is defined by \\(f(x)=1+\\dfrac{3}{x-2}\\) for \\(x>2\\)",
+          "parts": [
+            {
+              "id": "dane2022-e1-q11ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the vertical and horizontal asymptotes for \\(y=f(x)\\).",
+              "hint": "Check where the denominator is zero and what happens for large x.",
+              "steps": [
+                {
+                  "explain": "A vertical asymptote occurs where the denominator is zero.",
+                  "work": "\\(x-2=0\\Rightarrow x=2\\)"
+                },
+                {
+                  "explain": "For the horizontal asymptote, let x become very large.",
+                  "work": "\\(\\dfrac{3}{x-2}\\to0\\)"
+                },
+                {
+                  "explain": "So f(x) approaches 1.",
+                  "work": "\\(y=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others swap the lines or use the numerator 3."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "asymptotes",
+                  "note": "Denominator and limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "11ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=2\\) and \\(y=1\\)",
+                "\\(x=1\\) and \\(y=2\\)",
+                "\\(x=-2\\) and \\(y=1\\)",
+                "\\(x=2\\) and \\(y=3\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2022-e1-q11cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the inverse function \\(f^{-1}(x)\\).",
+              "hint": "Swap x and y, then solve for y.",
+              "steps": [
+                {
+                  "explain": "Write y = f(x) and swap x and y.",
+                  "work": "\\(x=1+\\dfrac{3}{y-2}\\)"
+                },
+                {
+                  "explain": "Subtract 1 from both sides.",
+                  "work": "\\(x-1=\\dfrac{3}{y-2}\\)"
+                },
+                {
+                  "explain": "Take the reciprocal form to solve for y − 2.",
+                  "work": "\\(y-2=\\dfrac{3}{x-1}\\)"
+                },
+                {
+                  "explain": "Add 2.",
+                  "work": "\\(f^{-1}(x)=2+\\dfrac{3}{x-1}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is f itself, C has a sign error and D takes a reciprocal wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "inverse",
+                  "note": "Swap then solve."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "11cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(f^{-1}(x)=2+\\dfrac{3}{x-1}\\)",
+                "\\(f^{-1}(x)=1+\\dfrac{3}{x-2}\\)",
+                "\\(f^{-1}(x)=2-\\dfrac{3}{x-1}\\)",
+                "\\(f^{-1}(x)=\\dfrac{x-2}{3}+1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2022-e1-q11ciii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "State the domain of \\(f^{-1}(x)\\).",
+              "hint": "The domain of the inverse is the range of f.",
+              "steps": [
+                {
+                  "explain": "The domain of the inverse equals the range of the original function.",
+                  "work": "\\(\\text{domain of }f^{-1}=\\text{range of }f\\)"
+                },
+                {
+                  "explain": "For x > 2 the fraction is positive.",
+                  "work": "\\(\\dfrac{3}{x-2}>0\\)"
+                },
+                {
+                  "explain": "So f(x) is greater than 1.",
+                  "work": "\\(x>1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "x > 2 is the domain of f. x ≠ 1 ignores the restriction x > 2."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "domain",
+                  "note": "Use the range of f."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "11ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x>1\\)",
+                "\\(x>2\\)",
+                "\\(x\\ne1\\)",
+                "\\(x<1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          }
         }
       ]
     }

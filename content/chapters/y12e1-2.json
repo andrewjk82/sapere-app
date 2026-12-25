@@ -1712,6 +1712,64 @@
           },
           "answer": "True for \\(n=1\\); adding \\((k+1)2^{k+1}\\) gives \\(2+k\\,2^{k+2}\\).",
           "manual": true
+        },
+        {
+          "id": "dane2022-e1-q11e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove by mathematical induction that \\(n^3+2n\\) is divisible by 3 for all positive integers \\(n\\).",
+          "hint": "Expand (k+1)³ and pull out the assumed expression.",
+          "steps": [
+            {
+              "explain": "Step 1: test the first value n = 1.",
+              "work": "\\(1^3+2(1)=3\\)\nThis is divisible by 3."
+            },
+            {
+              "explain": "Step 2: assume the statement is true for n = k, where M is an integer.",
+              "work": "\\(k^3+2k=3M\\)"
+            },
+            {
+              "explain": "Step 3: write the expression for n = k + 1.",
+              "work": "\\((k+1)^3+2(k+1)\\)"
+            },
+            {
+              "explain": "Expand both brackets.",
+              "work": "\\(k^3+3k^2+3k+1+2k+2\\)"
+            },
+            {
+              "explain": "Group the terms of the assumption together.",
+              "work": "\\((k^3+2k)+3k^2+3k+3\\)"
+            },
+            {
+              "explain": "Use the assumption.",
+              "work": "\\(3M+3(k^2+k+1)\\)"
+            },
+            {
+              "explain": "Take out the factor 3. The bracket is an integer.",
+              "work": "\\(3(M+k^2+k+1)\\)"
+            },
+            {
+              "explain": "Conclude: true for n = 1, and true for k + 1 whenever true for k, so true for all positive integers n.",
+              "work": "\\(\\therefore\\ 3\\mid n^3+2n\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Use the assumption."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "For \\(n=1\\), \\(1+2=3\\). If \\(k^3+2k=3M\\) then \\((k+1)^3+2(k+1)=3(M+k^2+k+1)\\), so it is true for all \\(n\\ge1\\).",
+          "manual": true
         }
       ]
     },

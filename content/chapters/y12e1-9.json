@@ -2774,6 +2774,113 @@
             "\\(3AC=2BC\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Jack starts at the origin and walks along vector \\(2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\) and then turns and walks along vector \\(4\\underset{\\sim}{i}-2\\underset{\\sim}{j}\\). How far is Jack from the origin?",
+          "hint": "Add the two vectors, then find the length of the result.",
+          "steps": [
+            {
+              "explain": "Walking one vector after another is vector addition, so add the two displacements.",
+              "work": "\\(\\underset{\\sim}{r}=(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})+(4\\underset{\\sim}{i}-2\\underset{\\sim}{j})\\)"
+            },
+            {
+              "explain": "Add the i components together and the j components together.",
+              "work": "\\(\\underset{\\sim}{r}=(2+4)\\underset{\\sim}{i}+(3-2)\\underset{\\sim}{j}=6\\underset{\\sim}{i}+\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Distance from the origin is the magnitude of this vector. Recall the magnitude formula.",
+              "work": "\\(|x\\underset{\\sim}{i}+y\\underset{\\sim}{j}|=\\sqrt{x^2+y^2}\\)"
+            },
+            {
+              "explain": "Substitute x = 6 and y = 1.",
+              "work": "\\(|\\underset{\\sim}{r}|=\\sqrt{36+1}=\\sqrt{37}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "5 is the length of one walk rounded wrongly, √11 subtracts squares, and √61 adds the j components with the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How far",
+              "note": "Magnitude of the sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "5",
+            "\\(\\sqrt{11}\\)",
+            "\\(\\sqrt{37}\\)",
+            "\\(\\sqrt{61}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "dane2022-e1-q12e",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "The diagram below shows a vector \\(\\overrightarrow{AB}\\) and a point \\(P\\) which divides \\(\\overrightarrow{AB}\\) in a ratio \\(m:n\\). If \\(\\underset{\\sim}{a}=\\overrightarrow{OA}\\) and \\(\\underset{\\sim}{b}=\\overrightarrow{OB}\\), prove that \\(\\overrightarrow{OP}=\\dfrac{n\\underset{\\sim}{a}+m\\underset{\\sim}{b}}{m+n}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 252\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.0\" y1=\"230.0\" x2=\"462.8\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"470.0,230.0 461.0,233.6 461.0,226.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 43.6,21.0 36.4,21.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"97.9\" y2=\"41.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 100.8,44.7 93.9,42.5\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"412.8\" y2=\"190.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"420.0,190.0 411.4,194.5 410.7,187.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"293.3\" y2=\"134.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,132.0 292.8,138.5 290.3,131.8\" fill=\"#1e293b\"/><line x1=\"420.0\" y1=\"190.0\" x2=\"106.5\" y2=\"38.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 109.7,35.7 106.5,42.2\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"132.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"432.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"312.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"28.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"474.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"206.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><text x=\"372.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"52.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a̰</text><text x=\"250.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b̰</text></svg>"
+          },
+          "hint": "Go from O to A, then part of the way to B.",
+          "steps": [
+            {
+              "explain": "Write AB by going from A back to O and then to B.",
+              "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 252\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"28.0\" y1=\"230.0\" x2=\"462.8\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"470.0,230.0 461.0,233.6 461.0,226.4\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 43.6,21.0 36.4,21.0\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"97.9\" y2=\"41.9\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 100.8,44.7 93.9,42.5\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"412.8\" y2=\"190.8\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"420.0,190.0 411.4,194.5 410.7,187.4\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"293.3\" y2=\"134.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,132.0 292.8,138.5 290.3,131.8\" fill=\"#1e293b\"/><line x1=\"420.0\" y1=\"190.0\" x2=\"106.5\" y2=\"38.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,35.0 109.7,35.7 106.5,42.2\" fill=\"#1e293b\"/><circle cx=\"300.0\" cy=\"132.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"86.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"432.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"312.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"28.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"474.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"206.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><text x=\"372.0\" y=\"151.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"52.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a̰</text><text x=\"250.0\" y=\"228.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b̰</text></svg>"
+              }
+            },
+            {
+              "explain": "P divides AB in the ratio m : n, so AP is m parts out of m + n.",
+              "work": "\\(\\overrightarrow{AP}=\\dfrac{m}{m+n}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+            },
+            {
+              "explain": "Travel from O to A, then from A to P.",
+              "work": "\\(\\overrightarrow{OP}=\\underset{\\sim}{a}+\\overrightarrow{AP}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\overrightarrow{OP}=\\underset{\\sim}{a}+\\dfrac{m(\\underset{\\sim}{b}-\\underset{\\sim}{a})}{m+n}\\)"
+            },
+            {
+              "explain": "Write over a common denominator.",
+              "work": "\\(\\dfrac{(m+n)\\underset{\\sim}{a}+m\\underset{\\sim}{b}-m\\underset{\\sim}{a}}{m+n}\\)"
+            },
+            {
+              "explain": "The m a terms cancel.",
+              "work": "\\(\\overrightarrow{OP}=\\dfrac{n\\underset{\\sim}{a}+m\\underset{\\sim}{b}}{m+n}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove",
+              "note": "Use a path from O."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "12e",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\overrightarrow{OP}=\\underset{\\sim}{a}+\\dfrac{m}{m+n}(\\underset{\\sim}{b}-\\underset{\\sim}{a})=\\dfrac{n\\underset{\\sim}{a}+m\\underset{\\sim}{b}}{m+n}\\).",
+          "manual": true
         }
       ]
     },
@@ -9957,6 +10064,65 @@
           },
           "answer": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=|\\underset{\\sim}{b}-\\underset{\\sim}{a}|^2\\) gives \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\), so a parallelogram with a right angle.",
           "manual": true
+        },
+        {
+          "id": "dane2022-e1-q13c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Consider the vectors given by \\(\\underset{\\sim}{a}=m\\underset{\\sim}{i}+\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=\\underset{\\sim}{i}+m\\underset{\\sim}{j}\\), where \\(m\\) is a constant. If the acute angle between \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) is \\(60^\\circ\\), find the exact value(s) of \\(m\\).",
+          "hint": "Use the dot product in two ways.",
+          "steps": [
+            {
+              "explain": "Recall the angle formula for two vectors.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}|\\,|\\underset{\\sim}{b}|\\cos\\theta\\)"
+            },
+            {
+              "explain": "Find the dot product from components.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=m(1)+1(m)=2m\\)"
+            },
+            {
+              "explain": "Find both magnitudes.",
+              "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|=\\sqrt{m^2+1}\\)"
+            },
+            {
+              "explain": "Substitute with cos 60° equal to one half.",
+              "work": "\\(2m=\\dfrac12(m^2+1)\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic.",
+              "work": "\\(m^2-4m+1=0\\)"
+            },
+            {
+              "explain": "Use the quadratic formula.",
+              "work": "\\(m=\\dfrac{4\\pm\\sqrt{12}}{2}=2\\pm\\sqrt3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Both roots are positive, so both give an acute angle. B has the wrong sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Dot product."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(m=2\\pm\\sqrt3\\)",
+            "\\(m=-2\\pm\\sqrt3\\)",
+            "\\(m=4\\pm2\\sqrt3\\)",
+            "\\(m=2+\\sqrt3\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12135,6 +12301,57 @@
             "\\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{b}|}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "dane2022-e1-q13d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(\\underset{\\sim}{u}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{v}=-2\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\), find \\(\\text{proj}_{\\underset{\\sim}{u}}\\,\\underset{\\sim}{v}\\)",
+          "hint": "Project v along the direction of u.",
+          "steps": [
+            {
+              "explain": "Recall the vector projection formula.",
+              "work": "\\(\\text{proj}_{\\underset{\\sim}{u}}\\underset{\\sim}{v}=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}|^2}\\,\\underset{\\sim}{u}\\)"
+            },
+            {
+              "explain": "Calculate the dot product.",
+              "work": "\\(2(-2)+3(4)=8\\)"
+            },
+            {
+              "explain": "Calculate the squared length of u.",
+              "work": "\\(|\\underset{\\sim}{u}|^2=4+9=13\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{8}{13}(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B projects onto v, C divides by the length instead of its square, and D points along v."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "proj",
+              "note": "Project onto u."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{8}{13}(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac25(-2\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac{8}{\\sqrt{13}}(2\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)",
+            "\\(\\dfrac{8}{13}(-2\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)"
+          ],
+          "answer": 0
         }
       ]
     }

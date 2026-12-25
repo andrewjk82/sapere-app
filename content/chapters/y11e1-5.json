@@ -505,6 +505,124 @@
             "\\(y=f(x+3)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "dane2022-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A Year 12 Biology class consists of 10 girls and 15 boys. In how many ways can a group of three boys and two girls be chosen from this class for a group to work on an investigation project?",
+          "hint": "Choose the boys and girls separately, then multiply.",
+          "steps": [
+            {
+              "explain": "The order of people in a group does not matter, so use combinations.",
+              "work": "\\(\\dbinom{n}{r}=\\dfrac{n!}{r!\\,(n-r)!}\\)"
+            },
+            {
+              "explain": "Choose 3 boys from 15.",
+              "work": "\\(\\dbinom{15}{3}=\\dfrac{15\\times14\\times13}{6}=455\\)"
+            },
+            {
+              "explain": "Choose 2 girls from 10.",
+              "work": "\\(\\dbinom{10}{2}=\\dfrac{10\\times9}{2}=45\\)"
+            },
+            {
+              "explain": "Both choices happen together, so multiply.",
+              "work": "\\(455\\times45=20\\,475\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The smaller answers come from adding instead of multiplying, or from choosing too few people."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three boys and two girls",
+              "note": "Multiply the two choices."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "250",
+            "900",
+            "\\(12\\,600\\)",
+            "\\(20\\,475\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "dane2022-e1-q13f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Sara arranges \\(2n+2\\) different objects taken \\(n\\) at a time and Nikki arranges \\(2n\\) different objects taken \\(n\\) at a time. If the number of objects from Sara and Nikki are in the ratio of \\(18:5\\), find the value of \\(n\\).",
+          "hint": "Arrangements are permutations. Divide the two expressions.",
+          "steps": [
+            {
+              "explain": "Order matters in an arrangement, so use permutations.",
+              "work": "\\({}^{n}P_r=\\dfrac{n!}{(n-r)!}\\)"
+            },
+            {
+              "explain": "Write Sara's number of arrangements.",
+              "work": "\\({}^{2n+2}P_n=\\dfrac{(2n+2)!}{(n+2)!}\\)"
+            },
+            {
+              "explain": "Write Nikki's number of arrangements.",
+              "work": "\\({}^{2n}P_n=\\dfrac{(2n)!}{n!}\\)"
+            },
+            {
+              "explain": "Form the ratio.",
+              "work": "\\(\\dfrac{(2n+2)!}{(n+2)!}\\times\\dfrac{n!}{(2n)!}=\\dfrac{18}{5}\\)"
+            },
+            {
+              "explain": "Cancel the factorials.",
+              "work": "\\(\\dfrac{(2n+2)(2n+1)}{(n+2)(n+1)}=\\dfrac{18}{5}\\)"
+            },
+            {
+              "explain": "Cancel n + 1.",
+              "work": "\\(\\dfrac{2(2n+1)}{n+2}=\\dfrac{18}{5}\\)"
+            },
+            {
+              "explain": "Cross multiply.",
+              "work": "\\(10(2n+1)=18(n+2)\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(20n+10=18n+36\\Rightarrow n=13\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not give the ratio 18 : 5 when substituted."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ratio",
+              "note": "Permutations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "13f",
+            "origin": "teacher"
+          },
+          "options": [
+            "13",
+            "11",
+            "5",
+            "9"
+          ],
+          "answer": 0
         }
       ]
     }

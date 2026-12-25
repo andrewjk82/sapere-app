@@ -4176,6 +4176,108 @@
             "Line D"
           ],
           "answer": 1
+        },
+        {
+          "id": "dane2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\tan^{-1}(x^4)\\) with respect to \\(x\\)?",
+          "hint": "Inverse tan of a function needs the chain rule.",
+          "steps": [
+            {
+              "explain": "Recall the derivative of inverse tan of a function u.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)"
+            },
+            {
+              "explain": "Here the inside function is x to the fourth. Differentiate it.",
+              "work": "\\(u=x^4,\\quad u'=4x^3\\)"
+            },
+            {
+              "explain": "Substitute u and its derivative into the formula.",
+              "work": "\\(\\dfrac{4x^3}{1+(x^4)^2}\\)"
+            },
+            {
+              "explain": "Simplify the power of a power.",
+              "work": "\\(\\dfrac{4x^3}{1+x^8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A forgets the chain rule, C does not square u, and D puts u in the numerator instead of its derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{1+x^8}\\)",
+            "\\(\\dfrac{4x^3}{1+x^8}\\)",
+            "\\(\\dfrac{4x^3}{1+x^4}\\)",
+            "\\(\\dfrac{x^4}{1+x^8}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "dane2022-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain and range of the function \\(y=6\\cos^{-1}(3x)\\)?",
+          "hint": "The input of inverse cosine lies between −1 and 1.",
+          "steps": [
+            {
+              "explain": "Inverse cosine accepts inputs from −1 to 1, so the inside 3x must lie there.",
+              "work": "\\(-1\\le3x\\le1\\)"
+            },
+            {
+              "explain": "Divide every part by 3 to get the domain.",
+              "work": "\\(-\\dfrac13\\le x\\le\\dfrac13\\)"
+            },
+            {
+              "explain": "Inverse cosine gives outputs from 0 to π.",
+              "work": "\\(0\\le\\cos^{-1}(3x)\\le\\pi\\)"
+            },
+            {
+              "explain": "Multiply every part by 6 to get the range.",
+              "work": "\\(0\\le y\\le6\\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B halves the stretch. C and D swap the domain and range."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain and range",
+              "note": "Transform the basic inverse cosine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "Domain \\(\\left[-\\dfrac13,\\dfrac13\\right]\\), Range \\([0,6\\pi]\\)",
+            "Domain \\(\\left[-\\dfrac13,\\dfrac13\\right]\\), Range \\([0,3\\pi]\\)",
+            "Domain \\([0,6\\pi]\\), Range \\(\\left[-\\dfrac13,\\dfrac13\\right]\\)",
+            "Domain \\([0,3\\pi]\\), Range \\(\\left[-\\dfrac13,\\dfrac13\\right]\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8003,6 +8105,120 @@
             "0"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Correct to 3 significant figures, find the value of \\(\\displaystyle\\int_1^{\\sqrt3}\\dfrac{dx}{\\sqrt{3-x^2}}\\)",
+          "hint": "This is a standard inverse sine integral. Use radians.",
+          "steps": [
+            {
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+C\\)"
+            },
+            {
+              "explain": "Here a² = 3, so a = √3.",
+              "work": "\\(\\left[\\sin^{-1}\\dfrac{x}{\\sqrt3}\\right]_1^{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit, then subtract the value at the lower limit.",
+              "work": "\\(\\sin^{-1}1-\\sin^{-1}\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Evaluate each with the calculator in radian mode.",
+              "work": "\\(1.5708-0.6155\\)"
+            },
+            {
+              "explain": "Round to 3 significant figures.",
+              "work": "\\(\\approx0.955\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The integrand is positive and the limits increase, so negative answers are impossible. D comes from a wrong lower limit."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "3 significant figures",
+              "note": "Radian mode."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-1.05\\)",
+            "\\(-0.955\\)",
+            "\\(0.955\\)",
+            "\\(1.05\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "dane2022-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the curve that passes through the point \\(\\left(0,-\\dfrac\\pi2\\right)\\) which has a gradient function \\(f'(x)=-\\dfrac{3}{\\sqrt{16-9x^2}}\\)",
+          "hint": "Write the denominator as 4² − (3x)².",
+          "steps": [
+            {
+              "explain": "Write the denominator as a difference of squares.",
+              "work": "\\(\\sqrt{16-9x^2}=\\sqrt{4^2-(3x)^2}\\)"
+            },
+            {
+              "explain": "Recall the integral of this form, where the numerator is the derivative of the inside function.",
+              "work": "\\(\\displaystyle\\int\\dfrac{g'(x)}{\\sqrt{a^2-[g(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{g(x)}{a}+C\\)"
+            },
+            {
+              "explain": "Here g(x) = 3x, g'(x) = 3 and a = 4.",
+              "work": "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}+C\\)"
+            },
+            {
+              "explain": "Substitute the point to find C.",
+              "work": "\\(-\\dfrac\\pi2=-\\sin^{-1}0+C\\)"
+            },
+            {
+              "explain": "Since inverse sine of zero is zero,",
+              "work": "\\(C=-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Write the equation.",
+              "work": "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong constant, C has an extra 3, and D inverts the fraction inside."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through",
+              "note": "Use the point to find C."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}+\\dfrac\\pi2\\)",
+            "\\(f(x)=-3\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(f(x)=-\\sin^{-1}\\dfrac{4x}{3}-\\dfrac\\pi2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8913,6 +9129,238 @@
             "\\(-\\ln|A\\cos x|\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "dane2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u=2x-1\\) find \\(\\displaystyle\\int2x(2x-1)^3\\,dx\\)",
+          "hint": "Write 2x and dx in terms of u.",
+          "steps": [
+            {
+              "explain": "Set up the substitution and differentiate it.",
+              "work": "\\(u=2x-1,\\quad du=2\\,dx\\)"
+            },
+            {
+              "explain": "Rearrange to replace the other parts.",
+              "work": "\\(2x=u+1,\\quad dx=\\dfrac{du}{2}\\)"
+            },
+            {
+              "explain": "Substitute everything.",
+              "work": "\\(\\displaystyle\\dfrac12\\int(u+1)u^3\\,du\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(\\displaystyle\\dfrac12\\int(u^4+u^3)\\,du\\)"
+            },
+            {
+              "explain": "Integrate each power.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{u^5}{5}+\\dfrac{u^4}{4}\\right)+C\\)"
+            },
+            {
+              "explain": "Multiply through and replace u.",
+              "work": "\\(\\dfrac{(2x-1)^5}{10}+\\dfrac{(2x-1)^4}{8}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the factor one half, C has a sign error, and D integrates the factors separately."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change every x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{(2x-1)^5}{10}+\\dfrac{(2x-1)^4}{8}+C\\)",
+            "\\(\\dfrac{(2x-1)^5}{5}+\\dfrac{(2x-1)^4}{4}+C\\)",
+            "\\(\\dfrac{(2x-1)^5}{10}-\\dfrac{(2x-1)^4}{8}+C\\)",
+            "\\(\\dfrac{x^2(2x-1)^4}{4}+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q12c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\cos x\\sin^2x\\,dx\\)",
+          "hint": "cos x is the derivative of sin x.",
+          "steps": [
+            {
+              "explain": "Notice that cos x is the derivative of sin x, so let u = sin x.",
+              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\displaystyle\\int u^2\\,du\\)"
+            },
+            {
+              "explain": "Integrate the power.",
+              "work": "\\(\\dfrac{u^3}{3}+C\\)"
+            },
+            {
+              "explain": "Replace u.",
+              "work": "\\(\\dfrac{\\sin^3x}{3}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses the wrong function, C has a wrong sign, and D forgets to divide by 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sin^3x}{3}+C\\)",
+            "\\(\\dfrac{\\cos^3x}{3}+C\\)",
+            "\\(-\\dfrac{\\sin^3x}{3}+C\\)",
+            "\\(\\sin^3x+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer the following.",
+          "parts": [
+            {
+              "id": "dane2022-e1-q14ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{\\sec^2x}{\\tan x}=\\dfrac{\\text{cosec}\\,x}{\\cos x}\\)",
+              "hint": "Write everything in sine and cosine.",
+              "steps": [
+                {
+                  "explain": "Write sec² and tan in terms of sine and cosine.",
+                  "work": "\\(\\dfrac{1}{\\cos^2x}\\div\\dfrac{\\sin x}{\\cos x}\\)"
+                },
+                {
+                  "explain": "Change the division into multiplication by the reciprocal.",
+                  "work": "\\(\\dfrac{1}{\\cos^2x}\\times\\dfrac{\\cos x}{\\sin x}\\)"
+                },
+                {
+                  "explain": "Cancel one factor of cos x.",
+                  "work": "\\(\\dfrac{1}{\\sin x\\cos x}\\)"
+                },
+                {
+                  "explain": "Split the fraction.",
+                  "work": "\\(\\dfrac{1}{\\sin x}\\times\\dfrac{1}{\\cos x}\\)"
+                },
+                {
+                  "explain": "One over sine is cosec.",
+                  "work": "\\(\\dfrac{\\text{cosec}\\,x}{\\cos x}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Use sine and cosine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "Both sides equal \\(\\dfrac{1}{\\sin x\\cos x}\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2022-e1-q14aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Use the substitution \\(u=\\tan x\\) to find the exact value of the integral \\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\text{cosec}\\,x}{\\cos x}\\,dx\\)",
+              "hint": "Use part (i) to rewrite the integrand.",
+              "steps": [
+                {
+                  "explain": "By part (i) the integrand can be replaced.",
+                  "work": "\\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\sec^2x}{\\tan x}\\,dx\\)"
+                },
+                {
+                  "explain": "Let u = tan x.",
+                  "work": "\\(du=\\sec^2x\\,dx\\)"
+                },
+                {
+                  "explain": "Change the limits.",
+                  "work": "\\(u=\\dfrac{1}{\\sqrt3}\\ \\text{to}\\ u=\\sqrt3\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\displaystyle\\int_{\\frac{1}{\\sqrt3}}^{\\sqrt3}\\dfrac{du}{u}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\ln\\sqrt3-\\ln\\dfrac{1}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Use the log laws.",
+                  "work": "\\(2\\ln\\sqrt3=\\ln3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B takes only one limit, C doubles too often, and D subtracts wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "exact value",
+                  "note": "Change the limits."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\ln3\\)",
+                "\\(\\ln\\sqrt3\\)",
+                "\\(2\\ln3\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12074,6 +12522,160 @@
             "\\(x+\\dfrac18\\sin8x+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "dane2022-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A region is bounded by the line \\(y=x+1\\) and a curve of the form \\(y=(x+1)^n\\), where \\(n\\) can be an even integer and \\(n\\ge2\\). This region is rotated about the \\(x\\)-axis to form a solid of revolution.",
+          "parts": [
+            {
+              "id": "dane2022-e1-q14bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show the volume of the solid formed is \\(V_n=\\pi\\left(\\dfrac13-\\dfrac{1}{2n+1}\\right)\\)",
+              "hint": "Outer radius squared minus inner radius squared.",
+              "steps": [
+                {
+                  "explain": "Find where the line and curve meet.",
+                  "work": "\\((x+1)^n=x+1\\Rightarrow x=-1\\ \\text{or}\\ 0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 235\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90.0 170.0 L200.0 60.0 L200.0 60.0 L197.2 70.6 L194.5 80.4 L191.8 89.5 L189.0 97.8 L186.2 105.5 L183.5 112.6 L180.8 119.0 L178.0 124.9 L175.2 130.3 L172.5 135.2 L169.8 139.6 L167.0 143.6 L164.2 147.2 L161.5 150.4 L158.8 153.2 L156.0 155.7 L153.2 158.0 L150.5 159.9 L147.8 161.6 L145.0 163.1 L142.2 164.4 L139.5 165.5 L136.8 166.4 L134.0 167.2 L131.2 167.8 L128.5 168.3 L125.8 168.8 L123.0 169.1 L120.2 169.4 L117.5 169.6 L114.8 169.7 L112.0 169.8 L109.2 169.9 L106.5 169.9 L103.8 170.0 L101.0 170.0 L98.2 170.0 L95.5 170.0 L92.8 170.0 L90.0 170.0Z\" fill=\"#fca5a5\" fill-opacity=\"0.7\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"362.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"370.0,170.0 361.0,173.6 361.0,166.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,10.0 203.6,19.0 196.4,19.0\" fill=\"#1e293b\"/><line x1=\"40.5\" y1=\"219.5\" x2=\"244.0\" y2=\"16.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"-28.8,20.3 -26.6,31.1 -24.4,41.3 -22.2,50.9 -20.0,60.0 -17.8,68.5 -15.6,76.6 -13.4,84.1 -11.2,91.2 -9.0,97.8 -6.8,104.0 -4.6,109.8 -2.4,115.2 -0.2,120.3 2.0,124.9 4.2,129.3 6.4,133.3 8.6,137.0 10.8,140.4 13.0,143.6 15.2,146.5 17.4,149.1 19.6,151.5 21.8,153.7 24.0,155.7 26.2,157.6 28.4,159.2 30.6,160.6 32.8,162.0 35.0,163.1 37.2,164.2 39.4,165.1 41.6,165.9 43.8,166.6 46.0,167.2 48.2,167.7 50.4,168.2 52.6,168.5 54.8,168.8 57.0,169.1 59.2,169.3 61.4,169.5 63.6,169.6 65.8,169.7 68.0,169.8 70.2,169.9 72.4,169.9 74.6,170.0 76.8,170.0 79.0,170.0 81.2,170.0 83.4,170.0 85.6,170.0 87.8,170.0 90.0,170.0 92.2,170.0 94.4,170.0 96.6,170.0 98.8,170.0 101.0,170.0 103.2,170.0 105.4,170.0 107.6,169.9 109.8,169.9 112.0,169.8 114.2,169.7 116.4,169.6 118.6,169.5 120.8,169.3 123.0,169.1 125.2,168.8 127.4,168.5 129.6,168.2 131.8,167.7 134.0,167.2 136.2,166.6 138.4,165.9 140.6,165.1 142.8,164.2 145.0,163.1 147.2,162.0 149.4,160.6 151.6,159.2 153.8,157.6 156.0,155.7 158.2,153.7 160.4,151.5 162.6,149.1 164.8,146.5 167.0,143.6 169.2,140.4 171.4,137.0 173.6,133.3 175.8,129.3 178.0,124.9 180.2,120.3 182.4,115.2 184.6,109.8 186.8,104.0 189.0,97.8 191.2,91.2 193.4,84.1 195.6,76.6 197.8,68.5 200.0,60.0 202.2,50.9 204.4,41.3 206.6,31.1 208.8,20.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"200.0\" cy=\"60.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"90.0\" y=\"188.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"212.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"376.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"186.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"285.8\" y=\"20.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x + 1</text><text x=\"73.5\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = (x + 1)ⁿ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Between these values the line is above the curve.",
+                  "work": "\\(x+1\\ge(x+1)^n\\)"
+                },
+                {
+                  "explain": "Use the volume formula for a region between two curves.",
+                  "work": "\\(V=\\displaystyle\\pi\\int_{-1}^{0}\\left[(x+1)^2-(x+1)^{2n}\\right]dx\\)"
+                },
+                {
+                  "explain": "Integrate each term.",
+                  "work": "\\(\\pi\\left[\\dfrac{(x+1)^3}{3}-\\dfrac{(x+1)^{2n+1}}{2n+1}\\right]_{-1}^{0}\\)"
+                },
+                {
+                  "explain": "Substitute the limits. The lower limit gives zero.",
+                  "work": "\\(V_n=\\pi\\left(\\dfrac13-\\dfrac{1}{2n+1}\\right)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show",
+                  "note": "Washer method."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "\\(V=\\pi\\int_{-1}^{0}\\left[(x+1)^2-(x+1)^{2n}\\right]dx=\\pi\\left(\\dfrac13-\\dfrac1{2n+1}\\right)\\).",
+              "manual": true
+            },
+            {
+              "id": "dane2022-e1-q14bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\displaystyle\\lim_{n\\to\\infty}V_n\\)",
+              "hint": "What happens to 1/(2n + 1)?",
+              "steps": [
+                {
+                  "explain": "As n grows, the second fraction shrinks.",
+                  "work": "\\(\\dfrac{1}{2n+1}\\to0\\)"
+                },
+                {
+                  "explain": "Keep the first term.",
+                  "work": "\\(V_n\\to\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "Zero would mean both terms vanish, but one third does not depend on n."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "lim",
+                  "note": "Limit of the fraction."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac\\pi3\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(0\\)",
+                "\\(\\pi\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2022-e1-q14biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain this result geometrically.",
+              "hint": "Think about the shape of the curve for large n.",
+              "steps": [
+                {
+                  "explain": "For x between −1 and 0, the number x + 1 lies between 0 and 1.",
+                  "work": "\\((x+1)^n\\to0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 235\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90.0 170.0 L200.0 60.0 L200.0 60.0 L197.2 70.6 L194.5 80.4 L191.8 89.5 L189.0 97.8 L186.2 105.5 L183.5 112.6 L180.8 119.0 L178.0 124.9 L175.2 130.3 L172.5 135.2 L169.8 139.6 L167.0 143.6 L164.2 147.2 L161.5 150.4 L158.8 153.2 L156.0 155.7 L153.2 158.0 L150.5 159.9 L147.8 161.6 L145.0 163.1 L142.2 164.4 L139.5 165.5 L136.8 166.4 L134.0 167.2 L131.2 167.8 L128.5 168.3 L125.8 168.8 L123.0 169.1 L120.2 169.4 L117.5 169.6 L114.8 169.7 L112.0 169.8 L109.2 169.9 L106.5 169.9 L103.8 170.0 L101.0 170.0 L98.2 170.0 L95.5 170.0 L92.8 170.0 L90.0 170.0Z\" fill=\"#fca5a5\" fill-opacity=\"0.7\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"362.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"370.0,170.0 361.0,173.6 361.0,166.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"215.0\" x2=\"200.0\" y2=\"17.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,10.0 203.6,19.0 196.4,19.0\" fill=\"#1e293b\"/><line x1=\"40.5\" y1=\"219.5\" x2=\"244.0\" y2=\"16.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"-28.8,20.3 -26.6,31.1 -24.4,41.3 -22.2,50.9 -20.0,60.0 -17.8,68.5 -15.6,76.6 -13.4,84.1 -11.2,91.2 -9.0,97.8 -6.8,104.0 -4.6,109.8 -2.4,115.2 -0.2,120.3 2.0,124.9 4.2,129.3 6.4,133.3 8.6,137.0 10.8,140.4 13.0,143.6 15.2,146.5 17.4,149.1 19.6,151.5 21.8,153.7 24.0,155.7 26.2,157.6 28.4,159.2 30.6,160.6 32.8,162.0 35.0,163.1 37.2,164.2 39.4,165.1 41.6,165.9 43.8,166.6 46.0,167.2 48.2,167.7 50.4,168.2 52.6,168.5 54.8,168.8 57.0,169.1 59.2,169.3 61.4,169.5 63.6,169.6 65.8,169.7 68.0,169.8 70.2,169.9 72.4,169.9 74.6,170.0 76.8,170.0 79.0,170.0 81.2,170.0 83.4,170.0 85.6,170.0 87.8,170.0 90.0,170.0 92.2,170.0 94.4,170.0 96.6,170.0 98.8,170.0 101.0,170.0 103.2,170.0 105.4,170.0 107.6,169.9 109.8,169.9 112.0,169.8 114.2,169.7 116.4,169.6 118.6,169.5 120.8,169.3 123.0,169.1 125.2,168.8 127.4,168.5 129.6,168.2 131.8,167.7 134.0,167.2 136.2,166.6 138.4,165.9 140.6,165.1 142.8,164.2 145.0,163.1 147.2,162.0 149.4,160.6 151.6,159.2 153.8,157.6 156.0,155.7 158.2,153.7 160.4,151.5 162.6,149.1 164.8,146.5 167.0,143.6 169.2,140.4 171.4,137.0 173.6,133.3 175.8,129.3 178.0,124.9 180.2,120.3 182.4,115.2 184.6,109.8 186.8,104.0 189.0,97.8 191.2,91.2 193.4,84.1 195.6,76.6 197.8,68.5 200.0,60.0 202.2,50.9 204.4,41.3 206.6,31.1 208.8,20.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90.0\" cy=\"170.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"200.0\" cy=\"60.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"90.0\" y=\"188.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"212.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"376.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"186.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"285.8\" y=\"20.4\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = x + 1</text><text x=\"73.5\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = (x + 1)ⁿ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So the curve presses down onto the x-axis and the region approaches a triangle.",
+                  "work": "\\(\\text{vertices }(-1,0),(0,0),(0,1)\\)"
+                },
+                {
+                  "explain": "Rotating this triangle about the x-axis gives a cone.",
+                  "work": "\\(r=1,\\quad h=1\\)"
+                },
+                {
+                  "explain": "Use the cone volume.",
+                  "work": "\\(V=\\dfrac13\\pi r^2h=\\dfrac\\pi3\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "geometrically",
+                  "note": "Describe the cone."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14biii",
+                "origin": "teacher"
+              },
+              "answer": "As \\(n\\to\\infty\\) the curve flattens onto the \\(x\\)-axis for \\(-1<x<0\\), so the region becomes the triangle under \\(y=x+1\\); rotating it gives a cone with \\(r=1\\), \\(h=1\\), volume \\(\\dfrac\\pi3\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     }

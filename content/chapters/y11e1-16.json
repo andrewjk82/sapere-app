@@ -4924,6 +4924,112 @@
           },
           "answer": "\\(\\cos2\\theta=1-2\\sin^2\\theta=1-\\dfrac29=\\dfrac79\\).",
           "manual": true
+        },
+        {
+          "id": "dane2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What is the value of \\(\\sin2x\\) given that \\(\\sin x=0.8\\) and \\(x\\) is obtuse?",
+          "hint": "Find cos x first and watch its sign in the second quadrant.",
+          "steps": [
+            {
+              "explain": "Use the double angle formula. We need both sin x and cos x.",
+              "work": "\\(\\sin2x=2\\sin x\\cos x\\)"
+            },
+            {
+              "explain": "Write 0.8 as a fraction and use the Pythagorean identity.",
+              "work": "\\(\\cos^2x=1-\\left(\\dfrac45\\right)^2=\\dfrac{9}{25}\\)"
+            },
+            {
+              "explain": "An obtuse angle is in the second quadrant, where cosine is negative.",
+              "work": "\\(\\cos x=-\\dfrac35\\)"
+            },
+            {
+              "explain": "Substitute into the double angle formula.",
+              "work": "\\(\\sin2x=2\\times\\dfrac45\\times\\left(-\\dfrac35\\right)\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\sin2x=-\\dfrac{24}{25}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "D misses the negative sign, and A and C leave out the factor 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "obtuse",
+              "note": "Cosine is negative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{12}{25}\\)",
+            "\\(-\\dfrac{24}{25}\\)",
+            "\\(\\dfrac{12}{25}\\)",
+            "\\(\\dfrac{24}{25}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "dane2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin^24x}{4x^2}\\)",
+          "hint": "Use the limit of sin θ over θ.",
+          "steps": [
+            {
+              "explain": "Recall the standard limit.",
+              "work": "\\(\\displaystyle\\lim_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1\\)"
+            },
+            {
+              "explain": "Split the square into two factors and match each with 4x.",
+              "work": "\\(\\dfrac{\\sin4x}{4x}\\times\\dfrac{\\sin4x}{4x}\\times\\dfrac{16x^2}{4x^2}\\)"
+            },
+            {
+              "explain": "Simplify the last fraction.",
+              "work": "\\(\\dfrac{16x^2}{4x^2}=4\\)"
+            },
+            {
+              "explain": "Take the limit of each factor.",
+              "work": "\\(1\\times1\\times4=4\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "1 ignores the leftover factor, 16 forgets the 4 in the denominator, and one quarter inverts it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "lim",
+              "note": "Match the angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "4",
+            "1",
+            "16",
+            "\\(\\dfrac14\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12235,6 +12341,69 @@
             "number": "11e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2022-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt3\\sin\\theta-\\cos\\theta-1=0\\) for \\([0,2\\pi]\\).",
+          "hint": "Write the left side as a single sine.",
+          "steps": [
+            {
+              "explain": "Write the trig terms in the form R sin(θ − α).",
+              "work": "\\(R\\sin(\\theta-\\alpha)=R\\sin\\theta\\cos\\alpha-R\\cos\\theta\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match the coefficients.",
+              "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
+            },
+            {
+              "explain": "Find R and α.",
+              "work": "\\(R=2,\\quad\\alpha=\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Rewrite the equation.",
+              "work": "\\(2\\sin\\left(\\theta-\\dfrac\\pi6\\right)=1\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(\\sin\\left(\\theta-\\dfrac\\pi6\\right)=\\dfrac12\\)"
+            },
+            {
+              "explain": "Find both angles in range.",
+              "work": "\\(\\theta-\\dfrac\\pi6=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6\\)"
+            },
+            {
+              "explain": "Add π/6.",
+              "work": "\\(\\theta=\\dfrac\\pi3,\\ \\pi\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets to add α back, C misses the second quadrant angle, and D uses the wrong sign for α."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta=\\dfrac\\pi3\\) or \\(\\pi\\)",
+            "\\(\\theta=\\dfrac\\pi6\\) or \\(\\dfrac{5\\pi}6\\)",
+            "\\(\\theta=\\dfrac\\pi3\\) only",
+            "\\(\\theta=\\dfrac{2\\pi}3\\) or \\(\\pi\\)"
+          ],
+          "answer": 0
         }
       ]
     }

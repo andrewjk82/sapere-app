@@ -1666,6 +1666,244 @@
             "number": "11f",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2022-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Laura projects an arrow at an angle of \\(45^\\circ\\) to the horizontal with an initial velocity of \\(50\\ \\mathrm{m\\,s^{-1}}\\). What is the horizontal speed of the arrow?",
+          "hint": "Resolve the velocity into its horizontal component.",
+          "steps": [
+            {
+              "explain": "The initial velocity is split into horizontal and vertical components using a right-angled triangle.",
+              "work": "\\(\\dot x=V\\cos\\theta\\)"
+            },
+            {
+              "explain": "Substitute V = 50 and θ = 45°.",
+              "work": "\\(\\dot x=50\\cos45^\\circ\\)"
+            },
+            {
+              "explain": "Use the exact value of cos 45°.",
+              "work": "\\(\\cos45^\\circ=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(\\dot x=\\dfrac{50}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B multiplies by √2 and would exceed the launch speed. A and C drop the 50."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "horizontal speed",
+              "note": "Use cosine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(50\\sqrt2\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(\\dfrac{1}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)",
+            "\\(\\dfrac{50}{\\sqrt2}\\ \\mathrm{m\\,s^{-1}}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "dane2022-e1-q14c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is projected horizontally from a point \\(P\\), \\(h\\) metres above \\(O\\), with a velocity of \\(V\\) metres per second. The only acceleration that the particle undergoes is the acceleration due to gravity vertically in a downward direction. There is no horizontal acceleration. Take \\(g=10\\ \\mathrm{m/s^2}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 235\" width=\"100%\" height=\"auto\" style=\"max-width:375px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"200.0\" x2=\"342.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,200.0 341.0,203.6 341.0,196.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"222.0\" x2=\"80.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,12.0 83.6,21.0 76.4,21.0\" fill=\"#1e293b\"/><polyline points=\"80.0,70.0 82.5,70.0 84.9,70.1 87.3,70.3 89.8,70.5 92.2,70.7 94.7,71.1 97.2,71.5 99.6,71.9 102.0,72.4 104.5,73.0 107.0,73.6 109.4,74.3 111.8,75.0 114.3,75.8 116.8,76.7 119.2,77.6 121.7,78.6 124.1,79.7 126.6,80.8 129.0,81.9 131.4,83.2 133.9,84.4 136.3,85.8 138.8,87.2 141.2,88.7 143.7,90.2 146.2,91.8 148.6,93.4 151.1,95.1 153.5,96.9 155.9,98.7 158.4,100.6 160.9,102.5 163.3,104.5 165.8,106.6 168.2,108.7 170.7,110.9 173.1,113.1 175.6,115.4 178.0,117.8 180.4,120.2 182.9,122.6 185.4,125.2 187.8,127.8 190.2,130.4 192.7,133.1 195.2,135.9 197.6,138.8 200.1,141.7 202.5,144.6 204.9,147.6 207.4,150.7 209.9,153.8 212.3,157.0 214.8,160.3 217.2,163.6 219.7,167.0 222.1,170.4 224.6,173.9 227.0,177.4 229.5,181.0 231.9,184.7 234.4,188.5 236.8,192.2 239.2,196.1 241.7,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"227.8\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 226.0,73.6 226.0,66.4\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"79.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,72.0 39.6,81.0 32.4,81.0\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"191.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,199.0 32.4,190.0 39.6,190.0\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"200.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"190.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"22.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"94.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"358.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"280.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "dane2022-e1-q14ci",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the displacement vector \\(\\underset{\\sim}{s}\\) of the particle at time \\(t\\).",
+              "hint": "Integrate each component twice.",
+              "steps": [
+                {
+                  "explain": "Horizontally there is no acceleration.",
+                  "work": "\\(\\ddot x=0\\Rightarrow\\dot x=V\\Rightarrow x=Vt\\)"
+                },
+                {
+                  "explain": "Vertically the acceleration is −10.",
+                  "work": "\\(\\dot y=-10t\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 235\" width=\"100%\" height=\"auto\" style=\"max-width:375px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"200.0\" x2=\"342.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,200.0 341.0,203.6 341.0,196.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"222.0\" x2=\"80.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,12.0 83.6,21.0 76.4,21.0\" fill=\"#1e293b\"/><polyline points=\"80.0,70.0 82.5,70.0 84.9,70.1 87.3,70.3 89.8,70.5 92.2,70.7 94.7,71.1 97.2,71.5 99.6,71.9 102.0,72.4 104.5,73.0 107.0,73.6 109.4,74.3 111.8,75.0 114.3,75.8 116.8,76.7 119.2,77.6 121.7,78.6 124.1,79.7 126.6,80.8 129.0,81.9 131.4,83.2 133.9,84.4 136.3,85.8 138.8,87.2 141.2,88.7 143.7,90.2 146.2,91.8 148.6,93.4 151.1,95.1 153.5,96.9 155.9,98.7 158.4,100.6 160.9,102.5 163.3,104.5 165.8,106.6 168.2,108.7 170.7,110.9 173.1,113.1 175.6,115.4 178.0,117.8 180.4,120.2 182.9,122.6 185.4,125.2 187.8,127.8 190.2,130.4 192.7,133.1 195.2,135.9 197.6,138.8 200.1,141.7 202.5,144.6 204.9,147.6 207.4,150.7 209.9,153.8 212.3,157.0 214.8,160.3 217.2,163.6 219.7,167.0 222.1,170.4 224.6,173.9 227.0,177.4 229.5,181.0 231.9,184.7 234.4,188.5 236.8,192.2 239.2,196.1 241.7,200.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"227.8\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 226.0,73.6 226.0,66.4\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"79.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,72.0 39.6,81.0 32.4,81.0\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"191.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,199.0 32.4,190.0 39.6,190.0\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"200.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"190.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"22.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"94.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"358.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"280.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><line x1=\"242.0\" y1=\"200.0\" x2=\"320.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−40 m</text><text x=\"322.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+40 m</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The particle starts with no vertical velocity. Integrate again with y = h at t = 0.",
+                  "work": "\\(y=h-5t^2\\)"
+                },
+                {
+                  "explain": "Combine into a vector.",
+                  "work": "\\(\\underset{\\sim}{s}=Vt\\,\\underset{\\sim}{i}+(h-5t^2)\\,\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the one half, C is the velocity, and D ignores the starting height."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "displacement",
+                  "note": "Two components."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(Vt\\,\\underset{\\sim}{i}+(h-5t^2)\\,\\underset{\\sim}{j}\\)",
+                "\\(Vt\\,\\underset{\\sim}{i}+(h-10t^2)\\,\\underset{\\sim}{j}\\)",
+                "\\(V\\,\\underset{\\sim}{i}-10t\\,\\underset{\\sim}{j}\\)",
+                "\\(Vt\\,\\underset{\\sim}{i}-5t^2\\,\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2022-e1-q14cii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "A package of supplies is dropped from a plane to a disabled sailboat \\((S)\\) in the ocean. The plane is travelling at a constant velocity of 252 km/h and is 150 m above sea level and directly due west of the disabled sailboat. How long will it take the package to hit the water?",
+              "hint": "Set the height to zero.",
+              "steps": [
+                {
+                  "explain": "Use the vertical equation with h = 150.",
+                  "work": "\\(y=150-5t^2\\)"
+                },
+                {
+                  "explain": "The package hits the water when y = 0.",
+                  "work": "\\(5t^2=150\\)"
+                },
+                {
+                  "explain": "Divide by 5.",
+                  "work": "\\(t^2=30\\)"
+                },
+                {
+                  "explain": "Take the positive root.",
+                  "work": "\\(t=\\sqrt{30}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "15 comes from using 10t², and 30 forgets the square root."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "hit the water",
+                  "note": "Vertical motion only."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt{30}\\) s",
+                "\\(\\sqrt{15}\\) s",
+                "\\(30\\) s",
+                "\\(15\\) s"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "dane2022-e1-q14ciii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "A current is causing the sailboat to drift at a speed of \\(0.5\\) m/s in the same direction as the plane is travelling. Between what two values (distances) can the plane drop the package so that it lands at most 40 m from the disabled sailboat?",
+              "hint": "Both the package and the boat move east.",
+              "steps": [
+                {
+                  "explain": "Convert the plane speed to metres per second.",
+                  "work": "\\(252\\ \\text{km/h}=\\dfrac{252000}{3600}=70\\ \\text{m/s}\\)"
+                },
+                {
+                  "explain": "Find how far the package travels forward while falling.",
+                  "work": "\\(x=70\\sqrt{30}\\approx383.4\\ \\text{m}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 235\" width=\"100%\" height=\"auto\" style=\"max-width:375px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"200.0\" x2=\"342.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,200.0 341.0,203.6 341.0,196.4\" fill=\"#1e293b\"/><line x1=\"80.0\" y1=\"222.0\" x2=\"80.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"80.0,12.0 83.6,21.0 76.4,21.0\" fill=\"#1e293b\"/><polyline points=\"80.0,70.0 82.5,70.0 84.9,70.1 87.3,70.3 89.8,70.5 92.2,70.7 94.7,71.1 97.2,71.5 99.6,71.9 102.0,72.4 104.5,73.0 107.0,73.6 109.4,74.3 111.8,75.0 114.3,75.8 116.8,76.7 119.2,77.6 121.7,78.6 124.1,79.7 126.6,80.8 129.0,81.9 131.4,83.2 133.9,84.4 136.3,85.8 138.8,87.2 141.2,88.7 143.7,90.2 146.2,91.8 148.6,93.4 151.1,95.1 153.5,96.9 155.9,98.7 158.4,100.6 160.9,102.5 163.3,104.5 165.8,106.6 168.2,108.7 170.7,110.9 173.1,113.1 175.6,115.4 178.0,117.8 180.4,120.2 182.9,122.6 185.4,125.2 187.8,127.8 190.2,130.4 192.7,133.1 195.2,135.9 197.6,138.8 200.1,141.7 202.5,144.6 204.9,147.6 207.4,150.7 209.9,153.8 212.3,157.0 214.8,160.3 217.2,163.6 219.7,167.0 222.1,170.4 224.6,173.9 227.0,177.4 229.5,181.0 231.9,184.7 234.4,188.5 236.8,192.2 239.2,196.1 241.7,200.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"227.8\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"235.0,70.0 226.0,73.6 226.0,66.4\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"79.2\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,72.0 39.6,81.0 32.4,81.0\" fill=\"#1e293b\"/><line x1=\"36.0\" y1=\"135.0\" x2=\"36.0\" y2=\"191.8\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"36.0,199.0 32.4,190.0 39.6,190.0\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"200.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"190.0\" y=\"60.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V</text><text x=\"22.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"94.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"358.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"280.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><line x1=\"242.0\" y1=\"200.0\" x2=\"320.0\" y2=\"200.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−40 m</text><text x=\"322.0\" y=\"186.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+40 m</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find how far the boat drifts in the same time.",
+                  "work": "\\(0.5\\sqrt{30}\\approx2.7\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Let d be the distance to the boat at the drop. The boat is then this far ahead on landing.",
+                  "work": "\\(d+2.7\\)"
+                },
+                {
+                  "explain": "The landing must be within 40 m of the boat.",
+                  "work": "\\(-40\\le383.4-(d+2.7)\\le40\\)"
+                },
+                {
+                  "explain": "Solve for d.",
+                  "work": "\\(340.7\\le d\\le420.7\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B ignores the drift and C adds it in the wrong direction."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "at most 40 m",
+                  "note": "Include the drift."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Danebank School",
+                "grade": "12",
+                "number": "14ciii",
+                "origin": "teacher"
+              },
+              "options": [
+                "Between 340.7 m and 420.7 m",
+                "Between 343.4 m and 423.4 m",
+                "Between 346.1 m and 426.1 m",
+                "Between 380.7 m and 383.4 m"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5636,6 +5874,61 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A circular metal plate is heated so that its diameter is increasing at a constant rate of \\(0.005\\) m/s. At what rate is the area of the circular surface of the plate increasing when its diameter is 6 metres? (Answer in \\(\\mathrm{m^2/s}\\), correct to 2 significant figures.)",
+          "hint": "Link area to diameter, then use the chain rule.",
+          "steps": [
+            {
+              "explain": "Write the area in terms of the diameter x. The radius is half the diameter.",
+              "work": "\\(A=\\pi\\left(\\dfrac x2\\right)^2=\\dfrac{\\pi x^2}{4}\\)"
+            },
+            {
+              "explain": "Differentiate with respect to x.",
+              "work": "\\(\\dfrac{dA}{dx}=\\dfrac{\\pi x}{2}\\)"
+            },
+            {
+              "explain": "Use the chain rule.",
+              "work": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dx}\\times\\dfrac{dx}{dt}\\)"
+            },
+            {
+              "explain": "Substitute x = 6 and dx/dt = 0.005.",
+              "work": "\\(\\dfrac{dA}{dt}=3\\pi\\times0.005\\)"
+            },
+            {
+              "explain": "Evaluate and round to 2 significant figures.",
+              "work": "\\(\\approx0.047\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "0.094 uses the diameter as the radius. The others drop π or a factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "diameter",
+              "note": "Halve it for the radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "0.047",
+            "0.094",
+            "0.019",
+            "0.030"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7902,6 +8195,57 @@
             "number": "13d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "dane2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A particle moves in a straight line. Its position at any time \\(t\\) is given by \\(x=3\\cos2t+4\\sin2t\\). What is the acceleration of the particle in terms of \\(x\\)?",
+          "hint": "Differentiate twice and look for x again.",
+          "steps": [
+            {
+              "explain": "Velocity is the first derivative of position.",
+              "work": "\\(\\dot x=-6\\sin2t+8\\cos2t\\)"
+            },
+            {
+              "explain": "Acceleration is the derivative of velocity.",
+              "work": "\\(\\ddot x=-12\\cos2t-16\\sin2t\\)"
+            },
+            {
+              "explain": "Take out a common factor of −4.",
+              "work": "\\(\\ddot x=-4(3\\cos2t+4\\sin2t)\\)"
+            },
+            {
+              "explain": "The bracket is exactly x.",
+              "work": "\\(\\ddot x=-4x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "This is simple harmonic motion with n = 2, so acceleration is −n²x. The other options do not match."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of \\(x\\)",
+              "note": "Replace the trig terms with x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Danebank School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Danebank School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ddot x=-3x\\)",
+            "\\(\\ddot x=-4x\\)",
+            "\\(\\ddot x=-16x^2\\)",
+            "\\(\\ddot x=-6\\cos2x+8\\sin2x\\)"
+          ],
+          "answer": 1
         }
       ]
     }
