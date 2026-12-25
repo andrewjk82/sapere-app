@@ -1260,6 +1260,104 @@
             "\\(252\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "abbotsleigh2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the coefficient of \\(y^4\\) in \\((1+2y)^6\\).",
+          "hint": "Use the general term of the binomial expansion.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_{r+1}=\\binom{6}{r}(2y)^r\\)"
+            },
+            {
+              "explain": "The power of y is 4, so choose r = 4.",
+              "work": "\\(\\binom{6}{4}2^4y^4\\)"
+            },
+            {
+              "explain": "Evaluate each factor.",
+              "work": "\\(15\\times16=240\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "15 forgets the power of 2, and 60 uses only 2²."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficient",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "240",
+            "60",
+            "15",
+            "480"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q13a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the binomial theorem to find the term independent of \\(x\\) in the expansion of \\(\\left(\\dfrac2x-x^2\\right)^{12}\\).",
+          "hint": "Write the general term and set the power of x to zero.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_{k+1}=\\binom{12}{k}\\left(\\dfrac2x\\right)^{12-k}(-x^2)^k\\)"
+            },
+            {
+              "explain": "Collect the powers of x.",
+              "work": "\\(x^{-(12-k)+2k}=x^{3k-12}\\)"
+            },
+            {
+              "explain": "The term has no x when the power is zero.",
+              "work": "\\(3k-12=0\\Rightarrow k=4\\)"
+            },
+            {
+              "explain": "Evaluate the term. The even power makes the sign positive.",
+              "work": "\\(\\binom{12}{4}2^8=495\\times256=126720\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have a sign error or leave out the power of 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent of",
+              "note": "Power zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          },
+          "options": [
+            "126 720",
+            "−126 720",
+            "495",
+            "7 920"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -5541,6 +5639,57 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2022-e1-q1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many distinct arrangements of the letters of the word ARRANGEMENT are possible?",
+          "hint": "Count the letters, then find which letters repeat.",
+          "steps": [
+            {
+              "explain": "Count how many letters the word has, because this fixes the size of the factorial.",
+              "work": "\\(\\text{A R R A N G E M E N T}\\ \\Rightarrow 11\\ \\text{letters}\\)"
+            },
+            {
+              "explain": "Find the repeated letters. Swapping two identical letters does not make a new arrangement.",
+              "work": "\\(\\text{A}\\times2,\\ \\text{R}\\times2,\\ \\text{N}\\times2,\\ \\text{E}\\times2\\)"
+            },
+            {
+              "explain": "Divide 11! by 2! once for each repeated letter.",
+              "work": "\\(\\dfrac{11!}{2!\\,2!\\,2!\\,2!}\\)"
+            },
+            {
+              "explain": "Evaluate the top and the bottom.",
+              "work": "\\(\\dfrac{39916800}{16}=2494800\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other numbers divide by too few factors of 2!, so identical letters are counted as different."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distinct arrangements",
+              "note": "Divide by repeats."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "2 494 800",
+            "4 989 600",
+            "9 979 200",
+            "39 916 800"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -7604,6 +7753,113 @@
             "\\(75\\,537\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q11d",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "A group of people is to be chosen for a survey.",
+          "parts": [
+            {
+              "id": "abbotsleigh2022-e1-q11di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "There are 16 adults and 9 children living in a building and six of these people are to be chosen at random to complete a survey. How many ways can the six people be chosen?",
+              "hint": "Order does not matter.",
+              "steps": [
+                {
+                  "explain": "Count everyone who can be chosen.",
+                  "work": "\\(16+9=25\\)"
+                },
+                {
+                  "explain": "Order does not matter, so use a combination.",
+                  "work": "\\(\\binom{25}{6}=177100\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The larger number counts different orders. The others split the group by type."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "six of these people",
+                  "note": "Combination."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "11di",
+                "origin": "teacher"
+              },
+              "options": [
+                "177 100",
+                "127 512 000",
+                "65 520",
+                "8 080"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2022-e1-q11dii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "The six people chosen to complete the survey are to comprise four adults and two children. How many different groups of people are possible with this restriction?",
+              "hint": "Choose adults and children separately, then multiply.",
+              "steps": [
+                {
+                  "explain": "Choose 4 of the 16 adults.",
+                  "work": "\\(\\binom{16}{4}=1820\\)"
+                },
+                {
+                  "explain": "Choose 2 of the 9 children.",
+                  "work": "\\(\\binom{9}{2}=36\\)"
+                },
+                {
+                  "explain": "Both choices happen together, so multiply.",
+                  "work": "\\(1820\\times36=65520\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "1856 adds instead of multiplying."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "four adults",
+                  "note": "Multiply."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "11dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "65 520",
+                "1 856",
+                "177 100",
+                "3 144 960"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          }
         }
       ]
     },

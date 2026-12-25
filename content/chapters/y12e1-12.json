@@ -2997,6 +2997,108 @@
             "\\(14.5\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the exact value of \\(\\displaystyle\\int_0^4\\dfrac{dx}{x^2+16}\\)?",
+          "hint": "This is an inverse tangent integral with a = 4.",
+          "steps": [
+            {
+              "explain": "Match the standard form. Here a² = 16.",
+              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\)"
+            },
+            {
+              "explain": "Write the integral with a = 4.",
+              "work": "\\(\\left[\\dfrac14\\tan^{-1}\\dfrac{x}{4}\\right]_0^4\\)"
+            },
+            {
+              "explain": "Substitute both limits.",
+              "work": "\\(\\dfrac14\\left(\\tan^{-1}1-\\tan^{-1}0\\right)\\)"
+            },
+            {
+              "explain": "Use the exact values.",
+              "work": "\\(\\dfrac14\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{16}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "π/4 forgets the factor 1/a. A negative answer is impossible because the integrand is positive."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "a = 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac{\\pi}{16}\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "abbotsleigh2022-e1-q7",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is the derivative of \\(y=x^2\\sin^{-1}(2x)\\)?",
+          "hint": "Use the product rule, and the chain rule on the inverse sine.",
+          "steps": [
+            {
+              "explain": "Split into two functions for the product rule.",
+              "work": "\\(u=x^2,\\quad v=\\sin^{-1}(2x)\\)"
+            },
+            {
+              "explain": "Differentiate each. The chain rule gives a factor of 2.",
+              "work": "\\(u'=2x,\\quad v'=\\dfrac{2}{\\sqrt{1-(2x)^2}}\\)"
+            },
+            {
+              "explain": "Apply the product rule.",
+              "work": "\\(y'=u'v+uv'\\)"
+            },
+            {
+              "explain": "Substitute and simplify the square.",
+              "work": "\\(y'=2x\\sin^{-1}(2x)+\\dfrac{2x^2}{\\sqrt{1-4x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others drop the factor 2 or square 2x wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x\\sin^{-1}(2x)+\\dfrac{x^2}{\\sqrt{1-4x^2}}\\)",
+            "\\(2x\\sin^{-1}(2x)+\\dfrac{2x^2}{\\sqrt{1-4x^2}}\\)",
+            "\\(2x\\sin^{-1}(2x)+\\dfrac{2x^2}{\\sqrt{1-2x^2}}\\)",
+            "\\(2x\\sin^{-1}(2x)+\\dfrac{x^2}{\\sqrt{1-2x^2}}\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -5803,6 +5905,107 @@
             "\\(0.54\\)",
             "\\(0.66\\)",
             "\\(0.14\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q11f",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use the substitution \\(x=\\cos2\\theta\\) to show that \\(\\displaystyle\\int\\sqrt{\\dfrac{1-x}{1+x}}\\,dx=\\int-4\\sin^2\\theta\\,d\\theta\\).",
+          "hint": "Use the double-angle formulae for cos 2θ.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution to replace dx.",
+              "work": "\\(dx=-2\\sin2\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Rewrite the top and bottom inside the root using the double-angle formulae.",
+              "work": "\\(1-\\cos2\\theta=2\\sin^2\\theta\\)\n\\(1+\\cos2\\theta=2\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Simplify the root, taking θ in the first quadrant.",
+              "work": "\\(\\sqrt{\\dfrac{2\\sin^2\\theta}{2\\cos^2\\theta}}=\\tan\\theta\\)"
+            },
+            {
+              "explain": "Expand sin 2θ.",
+              "work": "\\(dx=-4\\sin\\theta\\cos\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Multiply. The cos θ cancels.",
+              "work": "\\(\\tan\\theta\\times(-4\\sin\\theta\\cos\\theta)=-4\\sin^2\\theta\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\sqrt{\\dfrac{1-\\cos2\\theta}{1+\\cos2\\theta}}=\\tan\\theta\\) and \\(dx=-4\\sin\\theta\\cos\\theta\\,d\\theta\\), so the integrand becomes \\(-4\\sin^2\\theta\\).",
+          "manual": true
+        },
+        {
+          "id": "abbotsleigh2022-e1-q12c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=1+x\\) to find \\(\\displaystyle\\int_{-1}^0\\dfrac{x}{\\sqrt{1+x}}\\,dx\\).",
+          "hint": "Change the limits as well as the variable.",
+          "steps": [
+            {
+              "explain": "Express x and dx in terms of u.",
+              "work": "\\(x=u-1,\\quad dx=du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=-1\\to u=0,\\quad x=0\\to u=1\\)"
+            },
+            {
+              "explain": "Rewrite the integral and split the fraction.",
+              "work": "\\(\\int_0^1\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac23-2=-\\dfrac43\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The value must be negative because x is negative. The others integrate wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac43\\)",
+            "\\(\\dfrac43\\)",
+            "\\(-\\dfrac23\\)",
+            "\\(-\\dfrac83\\)"
           ],
           "answer": 0
         }
@@ -9585,6 +9788,53 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2022-e1-q13e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int2\\cos5x\\sin6x\\,dx\\).",
+          "hint": "Turn the product into a sum.",
+          "steps": [
+            {
+              "explain": "Use the product-to-sum formula.",
+              "work": "\\(2\\cos A\\sin B=\\sin(A+B)-\\sin(A-B)\\)"
+            },
+            {
+              "explain": "Put A = 5x and B = 6x. The sine of a negative angle changes sign.",
+              "work": "\\(\\sin11x+\\sin x\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(-\\dfrac{1}{11}\\cos11x-\\cos x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have sign errors or multiply by 11 instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product to sum."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "13e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac{1}{11}\\cos11x-\\cos x+C\\)",
+            "\\(\\dfrac{1}{11}\\cos11x+\\cos x+C\\)",
+            "\\(-\\dfrac{1}{11}\\cos11x+\\cos x+C\\)",
+            "\\(-11\\cos11x-\\cos x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     }

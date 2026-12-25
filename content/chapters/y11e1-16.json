@@ -4363,6 +4363,57 @@
             "number": "16a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbotsleigh2022-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\tan\\theta=t\\) then which of the following is equivalent to \\(\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}\\)?",
+          "hint": "Recall the t-formulae for the double angle.",
+          "steps": [
+            {
+              "explain": "Replace the bottom using the Pythagorean identity.",
+              "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
+            },
+            {
+              "explain": "Divide by sec² θ, which is the same as multiplying by cos² θ.",
+              "work": "\\(2\\tan\\theta\\cos^2\\theta\\)"
+            },
+            {
+              "explain": "Write tan θ as sin θ over cos θ and cancel one cos θ.",
+              "work": "\\(2\\sin\\theta\\cos\\theta\\)"
+            },
+            {
+              "explain": "This is the double-angle formula for sine.",
+              "work": "\\(\\sin2\\theta\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "tan 2θ has 1 − tan² θ underneath, and cos 2θ has 1 − tan² θ on top."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent to",
+              "note": "Use sec²θ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cot2\\theta\\)",
+            "\\(\\tan2\\theta\\)",
+            "\\(\\cos2\\theta\\)",
+            "\\(\\sin2\\theta\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -6881,6 +6932,108 @@
             "\\(x=0,\\ \\dfrac{\\pi}{2},\\ 2\\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q14a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\tan2x+\\tan x\\).",
+          "parts": [
+            {
+              "id": "abbotsleigh2022-e1-q14ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\tan2x+\\tan x=\\dfrac{\\sin3x}{\\cos2x\\cos x}\\).",
+              "hint": "Write both tangents as sine over cosine.",
+              "steps": [
+                {
+                  "explain": "Write each tangent as a fraction.",
+                  "work": "\\(\\dfrac{\\sin2x}{\\cos2x}+\\dfrac{\\sin x}{\\cos x}\\)"
+                },
+                {
+                  "explain": "Add over a common denominator.",
+                  "work": "\\(\\dfrac{\\sin2x\\cos x+\\cos2x\\sin x}{\\cos2x\\cos x}\\)"
+                },
+                {
+                  "explain": "The top is the sine of a sum.",
+                  "work": "\\(\\dfrac{\\sin3x}{\\cos2x\\cos x}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compound angle."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "14ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{\\sin2x\\cos x+\\cos2x\\sin x}{\\cos2x\\cos x}=\\dfrac{\\sin3x}{\\cos2x\\cos x}\\).",
+              "manual": true
+            },
+            {
+              "id": "abbotsleigh2022-e1-q14aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve the equation \\(\\tan2x+\\tan x=0\\) for \\(0<x<\\dfrac\\pi2\\).",
+              "hint": "A fraction is zero when its top is zero.",
+              "steps": [
+                {
+                  "explain": "Use the previous part.",
+                  "work": "\\(\\sin3x=0\\)"
+                },
+                {
+                  "explain": "Give the range for 3x.",
+                  "work": "\\(0<3x<\\dfrac{3\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(3x=\\pi\\Rightarrow x=\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not make sin 3x zero."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solve",
+                  "note": "sin 3x = 0."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "14aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac\\pi3\\)",
+                "\\(x=\\dfrac\\pi6\\)",
+                "\\(x=\\dfrac\\pi4\\)",
+                "\\(x=\\dfrac{2\\pi}{5}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10244,6 +10397,121 @@
             "\\(4\\cos\\left(x+\\dfrac{5\\pi}{3}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "abbotsleigh2022-e1-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expression \\(\\cos\\theta-\\sin\\theta\\).",
+          "parts": [
+            {
+              "id": "abbotsleigh2022-e1-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\cos\\theta-\\sin\\theta\\) in the form \\(R\\cos(\\theta+\\alpha)\\), where \\(0<\\alpha<\\dfrac\\pi2\\).",
+              "hint": "Expand R cos(θ + α) and compare.",
+              "steps": [
+                {
+                  "explain": "Expand the target form.",
+                  "work": "\\(R\\cos\\theta\\cos\\alpha-R\\sin\\theta\\sin\\alpha\\)"
+                },
+                {
+                  "explain": "Match the coefficients.",
+                  "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=1\\)"
+                },
+                {
+                  "explain": "Square and add for R, divide for α.",
+                  "work": "\\(R=\\sqrt2,\\quad\\tan\\alpha=1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have the wrong amplitude or angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in the form",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\sqrt2\\cos\\left(\\theta+\\dfrac\\pi4\\right)\\)",
+                "\\(2\\cos\\left(\\theta+\\dfrac\\pi4\\right)\\)",
+                "\\(\\sqrt2\\cos\\left(\\theta+\\dfrac\\pi3\\right)\\)",
+                "\\(\\cos\\left(\\theta+\\dfrac\\pi4\\right)\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "abbotsleigh2022-e1-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence solve the equation \\(\\cos\\theta-\\sin\\theta=1\\) for \\(0\\le\\theta\\le2\\pi\\).",
+              "hint": "Solve for θ + π/4 over the shifted domain.",
+              "steps": [
+                {
+                  "explain": "Use the previous part.",
+                  "work": "\\(\\cos\\left(\\theta+\\dfrac\\pi4\\right)=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Shift the domain.",
+                  "work": "\\(\\dfrac\\pi4\\le\\theta+\\dfrac\\pi4\\le\\dfrac{9\\pi}{4}\\)"
+                },
+                {
+                  "explain": "List every angle in that range.",
+                  "work": "\\(\\dfrac\\pi4,\\ \\dfrac{7\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Subtract π/4.",
+                  "work": "\\(\\theta=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss end points or use the wrong quadrants."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solve the equation",
+                  "note": "Shift the domain."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+                "school": "Abbotsleigh",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\theta=0,\\ \\dfrac{3\\pi}{2},\\ 2\\pi\\)",
+                "\\(\\theta=\\dfrac{\\pi}{2},\\ \\pi\\)",
+                "\\(\\theta=0,\\ \\dfrac{\\pi}{2},\\ 2\\pi\\)",
+                "\\(\\theta=\\dfrac{3\\pi}{2}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Abbotsleigh 2022 Trial HSC Mathematics Extension 1",
+            "school": "Abbotsleigh",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
         }
       ]
     }
