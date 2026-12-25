@@ -5220,6 +5220,44 @@
           },
           "answer": "\\(\\dfrac{\\cos\\theta}{1-\\sin\\theta}-\\dfrac{\\sin\\theta}{\\cos\\theta}=\\dfrac{\\cos^2\\theta-\\sin\\theta+\\sin^2\\theta}{\\cos\\theta(1-\\sin\\theta)}=\\dfrac{1-\\sin\\theta}{\\cos\\theta(1-\\sin\\theta)}=\\sec\\theta\\)",
           "manual": true
+        },
+        {
+          "id": "huntershill2023-adv-q17",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Prove that \\((\\sec x+\\tan x)(\\sec x-\\tan x)=1\\)",
+          "hint": "Expand as a difference of squares.",
+          "steps": [
+            {
+              "explain": "Expand the difference of squares.",
+              "work": "\\(\\sec^2x-\\tan^2x\\)"
+            },
+            {
+              "explain": "Write both over cos squared.",
+              "work": "\\(\\dfrac{1-\\sin^2x}{\\cos^2x}\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\dfrac{\\cos^2x}{\\cos^2x}=1\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove",
+              "note": "Start on the left."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "17",
+            "origin": "teacher"
+          },
+          "answer": "\\(\\sec^2x-\\tan^2x=\\dfrac{1-\\sin^2x}{\\cos^2x}=1\\)",
+          "manual": true
         }
       ]
     },
@@ -8224,6 +8262,164 @@
             "\\(x=\\dfrac{\\pi}{3},\\ \\pi\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2023-adv-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many solutions does the equation \\(|\\sin2x|=1\\) have for \\(0\\le x\\le2\\pi\\).",
+          "hint": "Solve \\(\\sin 2x=\\pm1\\) with \\(2x\\) up to \\(4\\pi\\).",
+          "steps": [
+            {
+              "explain": "Split into two cases.",
+              "work": "\\(\\sin2x=\\pm1\\)"
+            },
+            {
+              "explain": "In 0 to \\(4\\pi\\) these occur at odd multiples of \\(\\dfrac{\\pi }{2}\\).",
+              "work": "\\(2x=\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\dfrac{7\\pi}{2}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(x=\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss a case or one period."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solutions",
+              "note": "Double the domain."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "1",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "huntershill2023-adv-q27",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Over a 24 hour period, the depth of water in a river is modelled by the function \\(h(t)=10+6\\sin\\left(\\dfrac{\\pi t}{12}\\right)\\), \\(0\\le t\\le24\\). Where \\(h\\) is the depth of the water in metres, and \\(t\\) is the time, in hours, after 6am.",
+          "parts": [
+            {
+              "id": "huntershill2023-adv-q27a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the maximum depth of the water in the river.",
+              "hint": "The largest sine value is 1.",
+              "steps": [
+                {
+                  "explain": "Maximum of sine is 1.",
+                  "work": "\\(h=10+6(1)\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(16 m\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "6 is the amplitude. 10 is the mean. 4 is the minimum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "maximum",
+                  "note": "\\(\\sin = 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "27a",
+                "origin": "teacher"
+              },
+              "options": [
+                "16 m",
+                "6 m",
+                "10 m",
+                "4 m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q27b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "At what times during the day is the water at a depth of 7m?",
+              "hint": "Solve for \\(t\\), then add to 6 am.",
+              "steps": [
+                {
+                  "explain": "Set the depth to 7.",
+                  "work": "\\(\\sin\\dfrac{\\pi t}{12}=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Solve in 0 to \\(2\\pi\\).",
+                  "work": "\\(\\dfrac{\\pi t}{12}=\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Find t.",
+                  "work": "\\(t=14,\\ 22\\)"
+                },
+                {
+                  "explain": "Count from 6 am.",
+                  "work": "8 pm and 4 am."
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2 pm and 10 pm forget that t starts at 6 am."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "times",
+                  "note": "t after \\(6am\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "27b",
+                "origin": "teacher"
+              },
+              "options": [
+                "8 pm and 4 am",
+                "2 pm and 10 pm",
+                "1 pm and 5 pm",
+                "6 pm and 2 am"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "27",
+            "origin": "teacher"
+          }
         }
       ]
     },

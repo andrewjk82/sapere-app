@@ -15015,6 +15015,61 @@
             "7, 11, 43"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2023-adv-q11",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the sum of the arithmetic series \\(10+17+24+\\cdots+1074\\).",
+          "hint": "Find the number of terms first.",
+          "steps": [
+            {
+              "explain": "Read a and d.",
+              "work": "\\(a=10,\\ d=7\\)"
+            },
+            {
+              "explain": "Find n from the last term.",
+              "work": "\\(1074=10+(n-1)7\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(n=153\\)"
+            },
+            {
+              "explain": "Use the sum formula.",
+              "work": "\\(S=\\dfrac{153}{2}(10+1074)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(S=82\\,926\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong n or forget the half."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum",
+              "note": "Find n first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "11",
+            "origin": "teacher"
+          },
+          "options": [
+            "82 926",
+            "81 842",
+            "165 852",
+            "82 388"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -22218,6 +22273,219 @@
             "\\(n=127\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "huntershill2023-adv-q24",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "For the series \\(S(x)=\\log_{10}x^2+\\log_{10}x^4+\\log_{10}x^6+\\cdots+\\log_{10}x^{2n}\\):",
+          "parts": [
+            {
+              "id": "huntershill2023-adv-q24a",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(S_n=n(n+1)\\log_{10}x\\)",
+              "hint": "Use the power law on every term.",
+              "steps": [
+                {
+                  "explain": "Bring each power to the front.",
+                  "work": "\\((2+4+6+\\cdots+2n)\\log_{10}x\\)"
+                },
+                {
+                  "explain": "Sum the arithmetic series.",
+                  "work": "\\(\\dfrac n2(2+2n)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(S_n=n(n+1)\\log_{10}x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Power law."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "24a",
+                "origin": "teacher"
+              },
+              "answer": "\\(S_n=(2+4+\\cdots+2n)\\log_{10}x=n(n+1)\\log_{10}x\\)",
+              "manual": true
+            },
+            {
+              "id": "huntershill2023-adv-q24b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, write \\(\\log_{10}4+\\log_{10}16+\\log_{10}64+\\cdots+\\log_{10}4096\\) in the form \\(a\\log_{10}b\\) where \\(a\\) and \\(b\\) are integers.",
+              "hint": "Here \\(x=2\\).",
+              "steps": [
+                {
+                  "explain": "The terms are powers of 2 with even exponents.",
+                  "work": "\\(x=2\\)"
+                },
+                {
+                  "explain": "Find n from the last term.",
+                  "work": "\\(4096=2^{12}\\Rightarrow n=6\\)"
+                },
+                {
+                  "explain": "Use the formula.",
+                  "work": "\\(6\\times7\\log_{10}2=42\\log_{10}2\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong n or formula."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "\\(x = 2\\), \\(n = 6\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "24b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(42\\log_{10}2\\)",
+                "\\(21\\log_{10}2\\)",
+                "\\(56\\log_{10}2\\)",
+                "\\(30\\log_{10}2\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "24",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "huntershill2023-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the series \\(1-\\tan^2\\theta+\\tan^4\\theta-\\cdots\\)",
+          "parts": [
+            {
+              "id": "huntershill2023-adv-q26a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Given that \\(\\theta\\) is \\(\\dfrac{2\\pi}{3}\\), find the sum of the first four terms of the series. Give your answer as an exact value.",
+              "hint": "Find the common ratio.",
+              "steps": [
+                {
+                  "explain": "The ratio is minus tan squared.",
+                  "work": "\\(r=-\\tan^2\\dfrac{2\\pi}{3}=-3\\)"
+                },
+                {
+                  "explain": "Write four terms.",
+                  "work": "\\(1-3+9-27\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(-20\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong sign or ratio."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first four",
+                  "note": "\\(r = -3\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "−20",
+                "20",
+                "−8",
+                "40"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find what values of \\(\\theta\\) in the interval \\(-\\dfrac{\\pi}{2}<\\theta<\\dfrac{\\pi}{2}\\) does the limiting sum of the series exist?",
+              "hint": "A limiting sum needs \\(|r|<1\\).",
+              "steps": [
+                {
+                  "explain": "Require the ratio to be less than 1 in size.",
+                  "work": "\\(\\tan^2\\theta<1\\)"
+                },
+                {
+                  "explain": "Take the square root.",
+                  "work": "\\(-1<\\tan\\theta<1\\)"
+                },
+                {
+                  "explain": "Find the angles.",
+                  "work": "\\(-\\dfrac{\\pi}{4}<\\theta<\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have wrong ends."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "limiting sum",
+                  "note": "\\(|r| < 1\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{\\pi}{4}<\\theta<\\dfrac{\\pi}{4}\\)",
+                "\\(-\\dfrac{\\pi}{3}<\\theta<\\dfrac{\\pi}{3}\\)",
+                "\\(0<\\theta<\\dfrac{\\pi}{4}\\)",
+                "\\(-\\dfrac{\\pi}{4}\\le\\theta\\le\\dfrac{\\pi}{4}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },

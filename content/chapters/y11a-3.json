@@ -26300,6 +26300,53 @@
             "\\([-8,\\infty)\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "huntershill2023-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which inequality gives the domain of \\(y=\\sqrt{4x-5}\\)?",
+          "hint": "The inside of a square root cannot be negative.",
+          "steps": [
+            {
+              "explain": "Require the inside to be zero or more.",
+              "work": "\\(4x-5\\ge0\\)"
+            },
+            {
+              "explain": "Add 5.",
+              "work": "\\(4x\\ge5\\)"
+            },
+            {
+              "explain": "Divide by 4.",
+              "work": "\\(x\\ge\\dfrac54\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and D point the wrong way. B leaves out \\(x = \\dfrac{5}{4}\\)."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Zero is allowed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x<\\dfrac54\\)",
+            "\\(x>\\dfrac54\\)",
+            "\\(x\\ge\\dfrac54\\)",
+            "\\(x\\le\\dfrac54\\)"
+          ],
+          "answer": 2
         }
       ]
     },

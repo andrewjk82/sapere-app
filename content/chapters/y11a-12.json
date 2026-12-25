@@ -4653,6 +4653,163 @@
             "\\(\\dfrac{11}{30}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "huntershill2023-adv-q13",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Steven picks two notes at random from five \\(\\$5\\), three \\(\\$10\\) and two \\(\\$20\\) notes.",
+          "parts": [
+            {
+              "id": "huntershill2023-adv-q13a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability that Steven has picked a total of \\(\\$20\\) or more?",
+              "hint": "Count the pairs that are under \\(\\$20\\).",
+              "steps": [
+                {
+                  "explain": "Count all pairs.",
+                  "work": "\\(\\binom{10}{2}=45\\)"
+                },
+                {
+                  "explain": "Pairs under $20 are two fives or a five and a ten.",
+                  "work": "\\(10+15=25\\)"
+                },
+                {
+                  "explain": "Subtract from 1.",
+                  "work": "\\(1-\\dfrac{25}{45}=\\dfrac49\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{5}{9}\\) is under $20. The others miscount."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "total",
+                  "note": "Use the complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "13a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac49\\)",
+                "\\(\\dfrac59\\)",
+                "\\(\\dfrac12\\)",
+                "\\(\\dfrac13\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q13b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Given that at least one of the notes is a \\(\\$10\\) note, what is the probability that Steven has picked a total of \\(\\$20\\) or more?",
+              "hint": "Only count pairs that contain a \\(\\$10\\) note.",
+              "steps": [
+                {
+                  "explain": "Pairs with at least one $10: all pairs less those with none.",
+                  "work": "\\(45-\\binom72=24\\)"
+                },
+                {
+                  "explain": "Among them, \\(10 + \\)10 gives 3 pairs.",
+                  "work": "\\(3\\)"
+                },
+                {
+                  "explain": "\\(10 + \\)20 gives 6 pairs.",
+                  "work": "\\(6\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{9}{24}=\\dfrac38\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "\\(\\dfrac{4}{9}\\) ignores the condition. The others count only one kind of pair."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Given",
+                  "note": "Shrink the sample space."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "13b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac38\\)",
+                "\\(\\dfrac49\\)",
+                "\\(\\dfrac18\\)",
+                "\\(\\dfrac23\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q13c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By determining the modal value, qualitatively compare the modal value of this experiment with the expected value. Give a reason to justify your comparison. (You do NOT have to calculate the expected value)",
+              "hint": "List the probability of each total.",
+              "steps": [
+                {
+                  "explain": "List the pairs for each total.",
+                  "work": "\\(10:10,\\ 15:15,\\ 20:3,\\ 25:10,\\ 30:6,\\ 40:1\\)"
+                },
+                {
+                  "explain": "The most common total is the mode.",
+                  "work": "\\(\\text{Mode}=\\$15\\)"
+                },
+                {
+                  "explain": "Only $10 is below the mode, but many larger totals are above it.",
+                  "work": "\\(P(\\text{total}>15)=\\dfrac{20}{45}>P(\\text{total}<15)=\\dfrac{10}{45}\\)"
+                },
+                {
+                  "explain": "So the expected value is greater than the mode.",
+                  "work": "The mean is pulled towards the larger totals."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "modal value",
+                  "note": "Most likely total."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "13c",
+                "origin": "teacher"
+              },
+              "answer": "The modal total is \\(\\$15\\) (\\(\\$5\\) and \\(\\$10\\)), with probability \\(\\dfrac{15}{45}\\). The expected value is higher, because the totals above \\(\\$15\\) (up to \\(\\$40\\)) have a combined probability much larger than the only total below it (\\(\\$10\\)), which pulls the mean up.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "13",
+            "origin": "teacher"
+          }
         }
       ]
     },

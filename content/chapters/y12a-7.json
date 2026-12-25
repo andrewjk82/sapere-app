@@ -21740,6 +21740,168 @@
             "number": "16",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "huntershill2023-adv-q19",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A new species of bird is introduced to an ecosystem. The population of the species can be modelled by \\(P=30-25(1.8)^{-0.3t}\\), where \\(P\\) is the population of that species, measured in thousands, \\(t\\) years after it is introduced.",
+          "parts": [
+            {
+              "id": "huntershill2023-adv-q19a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "What is the population of this species 5 years after it is introduced?",
+              "hint": "Put \\(t=5\\); \\(P\\) is in thousands.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t = 5\\).",
+                  "work": "\\(P=30-25(1.8)^{-1.5}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(P\\approx19.648\\)"
+                },
+                {
+                  "explain": "Convert from thousands.",
+                  "work": "\\(19\\,648\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "10 352 is the subtracted part. The others are slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "5 years",
+                  "note": "Thousands."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "19a",
+                "origin": "teacher"
+              },
+              "options": [
+                "19 648",
+                "20 352",
+                "5 000",
+                "10 352"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q19b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "At what rate is the population increasing 5 years after it is introduced?",
+              "hint": "Differentiate the exponential.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\dfrac{dP}{dt}=25\\times0.3\\ln1.8\\times(1.8)^{-0.3t}\\)"
+                },
+                {
+                  "explain": "Substitute \\(t = 5\\).",
+                  "work": "\\(7.5\\ln1.8\\times1.8^{-1.5}\\approx1.825\\)"
+                },
+                {
+                  "explain": "Convert from thousands.",
+                  "work": "\\(1825\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "4408 forgets the power term. The others drop a factor."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "rate",
+                  "note": "Derivative of aˣ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "19b",
+                "origin": "teacher"
+              },
+              "options": [
+                "About 1825 birds per year",
+                "About 4408 birds per year",
+                "About 3105 birds per year",
+                "About 548 birds per year"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "huntershill2023-adv-q19c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "How long after the species is introduced will the population reach 27 000? (Answer to the nearest year)",
+              "hint": "Set \\(P=27\\) and use logs.",
+              "steps": [
+                {
+                  "explain": "Set P to 27.",
+                  "work": "\\(27=30-25(1.8)^{-0.3t}\\)"
+                },
+                {
+                  "explain": "Isolate the power.",
+                  "work": "\\((1.8)^{-0.3t}=0.12\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(-0.3t\\ln1.8=\\ln0.12\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(t\\approx12.02\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others come from log or sign slips."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "27 000",
+                  "note": "27 in thousands."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+                "school": "Hunters Hill",
+                "grade": "12",
+                "number": "19c",
+                "origin": "teacher"
+              },
+              "options": [
+                "12 years",
+                "9 years",
+                "18 years",
+                "4 years"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hunters Hill 2023 Trial HSC Mathematics Advanced",
+            "school": "Hunters Hill",
+            "grade": "12",
+            "number": "19",
+            "origin": "teacher"
+          }
         }
       ]
     }
