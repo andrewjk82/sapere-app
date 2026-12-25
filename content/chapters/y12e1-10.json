@@ -1853,6 +1853,220 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Rylie has a boat which moves at a top speed of \\(12\\ \\mathrm{m\\,s^{-1}}\\) in still water. From point \\(R\\), he wants to go due north to point \\(D\\) on the opposite side of the river, as shown in the diagram. Today the current in the river is flowing at \\(5\\ \\mathrm{m\\,s^{-1}}\\). From \\(R\\), he steers the boat due north toward \\(D\\) at top speed. Due to the current he drifts down the river and arrives at point \\(E\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"75.0\" x2=\"345.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"205.0\" x2=\"345.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M150.0 75.0 L150.0 35.0 L188.0 35.0 L188.0 75.0Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"150.0,75.0 150.0,35.0 188.0,35.0 188.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"169.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">D</text><text x=\"214.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Dock</text><text x=\"302.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">E</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><line x1=\"35.0\" y1=\"98.0\" x2=\"112.0\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"120.0,98.0 110.0,102.0 110.0,94.0\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">River current</text><text x=\"55.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text><line x1=\"170.0\" y1=\"205.0\" x2=\"170.0\" y2=\"83.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"170.0,76.0 173.6,85.0 166.4,85.0\" fill=\"#1e293b\"/><text x=\"135.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Boat</text><text x=\"135.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Speed</text><text x=\"138.0\" y=\"167.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 ms⁻¹</text><line x1=\"170.0\" y1=\"205.0\" x2=\"300.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"287.0\" y1=\"88.0\" x2=\"294.9\" y2=\"80.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,75.0 296.2,83.9 291.1,78.8\" fill=\"#1e293b\"/><text x=\"285.0\" y=\"155.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Velocity</text><text x=\"285.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">vector</text><line x1=\"350.0\" y1=\"140.0\" x2=\"350.0\" y2=\"82.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,76.0 353.2,84.0 346.8,84.0\" fill=\"#1e293b\"/><line x1=\"350.0\" y1=\"140.0\" x2=\"350.0\" y2=\"197.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,204.0 346.8,196.0 353.2,196.0\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">120 m</text><line x1=\"420.0\" y1=\"180.0\" x2=\"420.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"420.0,100.0 424.0,110.0 416.0,110.0\" fill=\"#1e293b\"/><text x=\"450.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">North</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "gosford2022-e1-q12ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Taking \\(R\\) as the origin, write down Rylie's velocity vector, \\(\\underset{\\sim}{v}\\), in the form \\(\\underset{\\sim}{v}=x\\underset{\\sim}{i}+y\\underset{\\sim}{j}\\) and find the magnitude of this vector.",
+              "hint": "East is i and north is j.",
+              "steps": [
+                {
+                  "explain": "The current flows east, so it gives the i component.",
+                  "work": "\\(x=5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"45.0\" y1=\"75.0\" x2=\"345.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"205.0\" x2=\"345.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M150.0 75.0 L150.0 35.0 L188.0 35.0 L188.0 75.0Z\" fill=\"#fff\" fill-opacity=\"1\"/><polyline points=\"150.0,75.0 150.0,35.0 188.0,35.0 188.0,75.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"169.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">D</text><text x=\"214.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Dock</text><text x=\"302.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">E</text><text x=\"170.0\" y=\"228.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"17\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">R</text><line x1=\"35.0\" y1=\"98.0\" x2=\"112.0\" y2=\"98.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"120.0,98.0 110.0,102.0 110.0,94.0\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"115.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">River current</text><text x=\"55.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text><line x1=\"170.0\" y1=\"205.0\" x2=\"170.0\" y2=\"83.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"170.0,76.0 173.6,85.0 166.4,85.0\" fill=\"#1e293b\"/><text x=\"135.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Boat</text><text x=\"135.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Speed</text><text x=\"138.0\" y=\"167.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 ms⁻¹</text><line x1=\"170.0\" y1=\"205.0\" x2=\"300.0\" y2=\"75.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"287.0\" y1=\"88.0\" x2=\"294.9\" y2=\"80.1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"300.0,75.0 296.2,83.9 291.1,78.8\" fill=\"#1e293b\"/><text x=\"285.0\" y=\"155.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Velocity</text><text x=\"285.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">vector</text><line x1=\"350.0\" y1=\"140.0\" x2=\"350.0\" y2=\"82.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,76.0 353.2,84.0 346.8,84.0\" fill=\"#1e293b\"/><line x1=\"350.0\" y1=\"140.0\" x2=\"350.0\" y2=\"197.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"350.0,204.0 346.8,196.0 353.2,196.0\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">120 m</text><line x1=\"420.0\" y1=\"180.0\" x2=\"420.0\" y2=\"108.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"420.0,100.0 424.0,110.0 416.0,110.0\" fill=\"#1e293b\"/><text x=\"450.0\" y=\"143.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">North</text><line x1=\"35.0\" y1=\"98.0\" x2=\"111.2\" y2=\"98.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,98.0 109.0,102.4 109.0,93.6\" fill=\"#dc2626\"/><text x=\"55.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The boat is steered north, so it gives the j component.",
+                  "work": "\\(y=12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"210.0\" x2=\"70.0\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"70.0,50.0 74.0,60.0 66.0,60.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"50.0\" x2=\"129.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 127.0,54.0 127.0,46.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"133.9\" y2=\"57.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 136.8,60.8 129.4,57.7\" fill=\"#dc2626\"/><text x=\"36.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 ms⁻¹</text><text x=\"104.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text><text x=\"140.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">13 ms⁻¹</text><polyline points=\"70.0,172.0 70.7,172.0 71.5,172.0 72.2,172.1 73.0,172.1 73.7,172.2 74.5,172.3 75.2,172.4 76.0,172.5 76.7,172.6 77.4,172.7 78.2,172.9 78.9,173.1 79.6,173.2 80.4,173.4 81.1,173.7 81.8,173.9 82.5,174.1 83.2,174.4 83.9,174.6 84.6,174.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Add the two velocities.",
+                  "work": "\\(\\underset{\\sim}{v}=5\\underset{\\sim}{i}+12\\underset{\\sim}{j}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"210.0\" x2=\"70.0\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"70.0,50.0 74.0,60.0 66.0,60.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"50.0\" x2=\"129.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 127.0,54.0 127.0,46.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"133.9\" y2=\"57.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 136.8,60.8 129.4,57.7\" fill=\"#dc2626\"/><text x=\"36.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 ms⁻¹</text><text x=\"104.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text><text x=\"140.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">13 ms⁻¹</text><polyline points=\"70.0,172.0 70.7,172.0 71.5,172.0 72.2,172.1 73.0,172.1 73.7,172.2 74.5,172.3 75.2,172.4 76.0,172.5 76.7,172.6 77.4,172.7 78.2,172.9 78.9,173.1 79.6,173.2 80.4,173.4 81.1,173.7 81.8,173.9 82.5,174.1 83.2,174.4 83.9,174.6 84.6,174.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use Pythagoras for the magnitude.",
+                  "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{5^2+12^2}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(=\\sqrt{169}=13\\ \\mathrm{m\\,s^{-1}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B swaps east and north. C adds the speeds. D sends the current west."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "velocity vector",
+                  "note": "Add velocities."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(5\\underset{\\sim}{i}+12\\underset{\\sim}{j}\\), magnitude \\(13\\)",
+                "\\(12\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\), magnitude \\(13\\)",
+                "\\(5\\underset{\\sim}{i}+12\\underset{\\sim}{j}\\), magnitude \\(17\\)",
+                "\\(-5\\underset{\\sim}{i}+12\\underset{\\sim}{j}\\), magnitude \\(13\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-e1-q12aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the bearing, to the nearest degree, of Rylie's velocity vector and how far does he travel from \\(R\\) to \\(E\\)?",
+              "hint": "A bearing is measured clockwise from north.",
+              "steps": [
+                {
+                  "explain": "The angle θ is measured from north towards east.",
+                  "work": "\\(\\tan\\theta=\\dfrac{5}{12}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"210.0\" x2=\"70.0\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"70.0,50.0 74.0,60.0 66.0,60.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"50.0\" x2=\"129.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 127.0,54.0 127.0,46.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"210.0\" x2=\"133.9\" y2=\"57.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"137.0,50.0 136.8,60.8 129.4,57.7\" fill=\"#dc2626\"/><text x=\"36.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">12 ms⁻¹</text><text x=\"104.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5 ms⁻¹</text><text x=\"140.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">13 ms⁻¹</text><polyline points=\"70.0,172.0 70.7,172.0 71.5,172.0 72.2,172.1 73.0,172.1 73.7,172.2 74.5,172.3 75.2,172.4 76.0,172.5 76.7,172.6 77.4,172.7 78.2,172.9 78.9,173.1 79.6,173.2 80.4,173.4 81.1,173.7 81.8,173.9 82.5,174.1 83.2,174.4 83.9,174.6 84.6,174.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve for θ.",
+                  "work": "\\(\\theta=22.6^\\circ\\)"
+                },
+                {
+                  "explain": "Write as a three figure bearing.",
+                  "work": "\\(\\text{bearing}=023^\\circ\\)"
+                },
+                {
+                  "explain": "The river is 120 m wide. Find the time to cross using the northward speed.",
+                  "work": "\\(t=\\dfrac{120}{12}=10\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "Distance travelled is speed along the path times time.",
+                  "work": "\\(RE=13\\times10\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(RE=130\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B measures from east. C is the river width. D uses sin instead of tan."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "bearing",
+                  "note": "Clockwise from north."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(023^\\circ\\), \\(130\\) m",
+                "\\(067^\\circ\\), \\(130\\) m",
+                "\\(023^\\circ\\), \\(120\\) m",
+                "\\(025^\\circ\\), \\(132\\) m"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "gosford2022-e1-q12aiii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "On what bearing should Rylie have pointed the boat, so that he arrived at the dock, \\(D\\), with the boat travelling at a speed of \\(12\\ \\mathrm{m\\,s^{-1}}\\)?",
+              "hint": "The boat must cancel the current with its westward part.",
+              "steps": [
+                {
+                  "explain": "To reach D the resultant must point due north.",
+                  "work": "\\(\\text{eastward velocity}=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"180.0\" y1=\"210.0\" x2=\"180.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"180.0,60.0 184.0,70.0 176.0,70.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"121.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 123.0,56.0 123.0,64.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"210.0\" x2=\"116.3\" y2=\"67.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 120.7,67.5 113.4,70.8\" fill=\"#dc2626\"/><text x=\"230.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">northward</text><text x=\"147.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">current 5</text><text x=\"100.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">boat 12</text><polyline points=\"180.0,170.0 179.1,170.0 178.3,170.0 177.4,170.1 176.6,170.1 175.7,170.2 174.9,170.3 174.0,170.5 173.2,170.6 172.3,170.7 171.5,170.9 170.6,171.1 169.8,171.3 169.0,171.5 168.2,171.8 167.3,172.1 166.5,172.3 165.7,172.6 164.9,172.9 164.1,173.3 163.3,173.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The boat must point west of north so it cancels the current.",
+                  "work": "\\(12\\sin\\theta=5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"180.0\" y1=\"210.0\" x2=\"180.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"180.0,60.0 184.0,70.0 176.0,70.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"121.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 123.0,56.0 123.0,64.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"210.0\" x2=\"116.3\" y2=\"67.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 120.7,67.5 113.4,70.8\" fill=\"#dc2626\"/><text x=\"230.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">northward</text><text x=\"147.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">current 5</text><text x=\"100.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">boat 12</text><polyline points=\"180.0,170.0 179.1,170.0 178.3,170.0 177.4,170.1 176.6,170.1 175.7,170.2 174.9,170.3 174.0,170.5 173.2,170.6 172.3,170.7 171.5,170.9 170.6,171.1 169.8,171.3 169.0,171.5 168.2,171.8 167.3,172.1 166.5,172.3 165.7,172.6 164.9,172.9 164.1,173.3 163.3,173.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Make sin θ the subject. The boat speed 12 is the hypotenuse.",
+                  "work": "\\(\\sin\\theta=\\dfrac{5}{12}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 235\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"180.0\" y1=\"210.0\" x2=\"180.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"180.0,60.0 184.0,70.0 176.0,70.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"121.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 123.0,56.0 123.0,64.0\" fill=\"#1e293b\"/><line x1=\"180.0\" y1=\"210.0\" x2=\"116.3\" y2=\"67.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"113.0,60.0 120.7,67.5 113.4,70.8\" fill=\"#dc2626\"/><text x=\"230.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">northward</text><text x=\"147.0\" y=\"46.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">current 5</text><text x=\"100.0\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">boat 12</text><polyline points=\"180.0,170.0 179.1,170.0 178.3,170.0 177.4,170.1 176.6,170.1 175.7,170.2 174.9,170.3 174.0,170.5 173.2,170.6 172.3,170.7 171.5,170.9 170.6,171.1 169.8,171.3 169.0,171.5 168.2,171.8 167.3,172.1 166.5,172.3 165.7,172.6 164.9,172.9 164.1,173.3 163.3,173.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">θ</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\theta=24.6^\\circ\\)"
+                },
+                {
+                  "explain": "A bearing west of north is 360° minus the angle.",
+                  "work": "\\(360^\\circ-24.6^\\circ=335.4^\\circ\\)"
+                },
+                {
+                  "explain": "Round to the nearest degree.",
+                  "work": "\\(335^\\circ\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B uses tan instead of sin. C points the boat with the current. D measures from west."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "pointed the boat",
+                  "note": "Sine, not tan."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "12aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(335^\\circ\\)",
+                "\\(337^\\circ\\)",
+                "\\(025^\\circ\\)",
+                "\\(295^\\circ\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6086,6 +6300,73 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-e1-q13c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A projectile \\(P\\) is fired from level ground at \\(30\\ \\mathrm{m/s}\\), at an angle of \\(60^\\circ\\). By considering the equations \\(\\ddot x=0\\) and \\(\\ddot y=-g\\), find the position vector after \\(t\\) seconds. Assume that \\(g=10\\ \\mathrm{m/s^2}\\).",
+          "hint": "Integrate each acceleration twice and use the initial values.",
+          "steps": [
+            {
+              "explain": "Resolve the initial velocity horizontally.",
+              "work": "\\(\\dot x(0)=30\\cos60^\\circ=15\\)"
+            },
+            {
+              "explain": "Resolve it vertically.",
+              "work": "\\(\\dot y(0)=30\\sin60^\\circ=15\\sqrt3\\)"
+            },
+            {
+              "explain": "Integrate the horizontal acceleration.",
+              "work": "\\(\\dot x=C_1=15\\)"
+            },
+            {
+              "explain": "Integrate again. The projectile starts at x = 0.",
+              "work": "\\(x=15t\\)"
+            },
+            {
+              "explain": "Integrate the vertical acceleration.",
+              "work": "\\(\\dot y=-10t+C_2\\)"
+            },
+            {
+              "explain": "Use the initial vertical velocity.",
+              "work": "\\(\\dot y=-10t+15\\sqrt3\\)"
+            },
+            {
+              "explain": "Integrate again. It starts at ground level, so the constant is 0.",
+              "work": "\\(y=15\\sqrt3\\,t-5t^2\\)"
+            },
+            {
+              "explain": "Write the position vector.",
+              "work": "\\(\\underset{\\sim}{r}(t)=15t\\,\\underset{\\sim}{i}+(15\\sqrt3\\,t-5t^2)\\,\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B swaps sine and cosine. C forgets the half when integrating −10t. D is the vertical velocity."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "position vector",
+              "note": "Integrate twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(15t\\,\\underset{\\sim}{i}+(15\\sqrt3\\,t-5t^2)\\,\\underset{\\sim}{j}\\)",
+            "\\(15\\sqrt3\\,t\\,\\underset{\\sim}{i}+(15t-5t^2)\\,\\underset{\\sim}{j}\\)",
+            "\\(15t\\,\\underset{\\sim}{i}+(15\\sqrt3\\,t-10t^2)\\,\\underset{\\sim}{j}\\)",
+            "\\(15t\\,\\underset{\\sim}{i}+(15\\sqrt3-10t)\\,\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 0
         }
       ]
     },

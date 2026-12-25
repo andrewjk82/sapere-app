@@ -4507,6 +4507,179 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of \\(\\tan^{-1}(x^4)\\) with respect to \\(x\\)?",
+          "hint": "Use the inverse tan derivative with the chain rule.",
+          "steps": [
+            {
+              "explain": "State the general rule for the derivative of inverse tan of a function.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}f(x)=\\dfrac{f'(x)}{1+[f(x)]^2}\\)"
+            },
+            {
+              "explain": "Identify the inside function.",
+              "work": "\\(f(x)=x^4\\)"
+            },
+            {
+              "explain": "Differentiate the inside function with the power rule.",
+              "work": "\\(f'(x)=4x^3\\)"
+            },
+            {
+              "explain": "Square the inside function. The powers multiply.",
+              "work": "\\([f(x)]^2=(x^4)^2=x^8\\)"
+            },
+            {
+              "explain": "Substitute both into the rule.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{4x^3}{1+x^8}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A forgets the derivative of the inside. C does not square the inside. D uses the function instead of its derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{1+x^8}\\)",
+            "\\(\\dfrac{4x^3}{1+x^8}\\)",
+            "\\(\\dfrac{4x^3}{1+x^4}\\)",
+            "\\(\\dfrac{x^4}{1+x^8}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "gosford2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Differentiate \\(\\log_e\\left(\\cos^{-1}x\\right)\\).",
+          "hint": "Chain rule: derivative of the inside over the inside.",
+          "steps": [
+            {
+              "explain": "State the rule for the log of a function.",
+              "work": "\\(\\dfrac{d}{dx}\\log_ef(x)=\\dfrac{f'(x)}{f(x)}\\)"
+            },
+            {
+              "explain": "Identify the inside function.",
+              "work": "\\(f(x)=\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Recall the derivative of inverse cosine.",
+              "work": "\\(f'(x)=\\dfrac{-1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Substitute into the rule.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{-1}{\\sqrt{1-x^2}}\\times\\dfrac1{\\cos^{-1}x}\\)"
+            },
+            {
+              "explain": "Write as a single fraction.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{-1}{\\cos^{-1}x\\,\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign wrong. C multiplies by the inside instead of dividing. D forgets the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{-1}{\\cos^{-1}x\\,\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{1}{\\cos^{-1}x\\,\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{-\\cos^{-1}x}{\\sqrt{1-x^2}}\\)",
+            "\\(\\dfrac{1}{\\cos^{-1}x}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gosford2022-e1-q11f",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the equation of the curve \\(f(x)\\) that passes through the point \\(\\left(0,-\\dfrac\\pi2\\right)\\) and has \\(f'(x)=-\\dfrac{3}{\\sqrt{16-9x^2}}\\).",
+          "hint": "Write the root in the form √(a² − (3x)²).",
+          "steps": [
+            {
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
+            },
+            {
+              "explain": "Write the denominator as a difference of squares.",
+              "work": "\\(16-9x^2=4^2-(3x)^2\\)"
+            },
+            {
+              "explain": "The numerator 3 is exactly the derivative of 3x.",
+              "work": "\\(a=4,\\ f(x)=3x,\\ f'(x)=3\\)"
+            },
+            {
+              "explain": "Integrate, keeping the minus sign.",
+              "work": "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}+C\\)"
+            },
+            {
+              "explain": "Substitute the point.",
+              "work": "\\(-\\dfrac\\pi2=-\\sin^{-1}0+C\\)"
+            },
+            {
+              "explain": "Solve for C.",
+              "work": "\\(C=-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Write the equation.",
+              "work": "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the minus sign. C has an extra factor of 3. D has the wrong constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through",
+              "note": "Find C."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "11f",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(f(x)=\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(f(x)=-3\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)",
+            "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}+\\dfrac\\pi2\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -8685,6 +8858,65 @@
             "\\(\\dfrac43(29\\sqrt{29}-2\\sqrt2)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following integrals is obtained when the substitution \\(u=(\\ln x)^2\\) is applied to \\(\\displaystyle\\int_e^{e^2}\\dfrac{(\\ln x)^3}{x}\\,dx\\)?",
+          "hint": "Differentiate u, then split the cube as a square times a first power.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution with the chain rule.",
+              "work": "\\(u=(\\ln x)^2\\)\n\\(du=2(\\ln x)\\cdot\\dfrac1x\\,dx\\)"
+            },
+            {
+              "explain": "Make the part that appears in the integral the subject.",
+              "work": "\\(\\dfrac{\\ln x}{x}\\,dx=\\dfrac12\\,du\\)"
+            },
+            {
+              "explain": "Split the integrand so that part is visible.",
+              "work": "\\(\\dfrac{(\\ln x)^3}{x}=(\\ln x)^2\\cdot\\dfrac{\\ln x}{x}\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=e:\\ u=(\\ln e)^2=1\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=e^2:\\ u=(\\ln e^2)^2=4\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral in u.",
+              "work": "\\(\\dfrac12\\int_1^4u\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the factor upside down. C and D do not replace (ln x)² by u correctly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\displaystyle\\int_1^4u\\,du\\)",
+            "\\(2\\displaystyle\\int_1^4u\\,du\\)",
+            "\\(2\\displaystyle\\int_1^4u^{\\frac32}\\,du\\)",
+            "\\(\\displaystyle\\int_1^4u^6\\,du\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -9885,6 +10117,77 @@
           },
           "answer": "\\(du=(1+\\ln x)\\,dx\\), the integral becomes \\(\\displaystyle\\int_0^{\\ln4}\\dfrac{2}{(u+1)^2}du=2-\\dfrac{2}{1+\\ln4}=\\dfrac{2\\ln4}{1+\\ln4}=\\dfrac{\\ln16}{1+\\ln4}\\).",
           "manual": true
+        },
+        {
+          "id": "gosford2022-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the substitution \\(u^2=x+1\\), where \\(u>0\\), find \\(\\displaystyle\\int_0^3\\dfrac{x+2}{\\sqrt{x+1}}\\,dx\\).",
+          "hint": "Replace x, dx, the square root and the limits.",
+          "steps": [
+            {
+              "explain": "Make x the subject of the substitution.",
+              "work": "\\(x=u^2-1\\)"
+            },
+            {
+              "explain": "Differentiate to find dx.",
+              "work": "\\(dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the numerator and the square root in u.",
+              "work": "\\(x+2=u^2+1\\)\n\\(\\sqrt{x+1}=u\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0:\\ u=1\\)\n\\(x=3:\\ u=2\\)"
+            },
+            {
+              "explain": "Substitute everything into the integral.",
+              "work": "\\(\\int_1^2\\dfrac{u^2+1}{u}\\cdot2u\\,du\\)"
+            },
+            {
+              "explain": "The u cancels.",
+              "work": "\\(2\\int_1^2(u^2+1)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac{u^3}{3}+u\\right]_1^2\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(2\\left(\\left(\\dfrac83+2\\right)-\\left(\\dfrac13+1\\right)\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2\\times\\dfrac{10}{3}=\\dfrac{20}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the factor of 2. C adds the lower limit. D does not come from the integral."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Change the limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{20}{3}\\)",
+            "\\(\\dfrac{10}{3}\\)",
+            "\\(\\dfrac{32}{3}\\)",
+            "\\(8\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13428,6 +13731,69 @@
           },
           "answer": "\\(\\dfrac12\\left[\\dfrac{\\sin4x}{4}-\\dfrac{\\sin10x}{10}\\right]_0^{\\frac\\pi2}=0\\).",
           "manual": true
+        },
+        {
+          "id": "gosford2022-e1-q12b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\sin^2x\\cos^2x\\,dx\\).",
+          "hint": "Use sin 2x = 2 sin x cos x first.",
+          "steps": [
+            {
+              "explain": "Group the product inside one square.",
+              "work": "\\(\\sin^2x\\cos^2x=(\\sin x\\cos x)^2\\)"
+            },
+            {
+              "explain": "Use the double angle formula.",
+              "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
+            },
+            {
+              "explain": "Square it.",
+              "work": "\\((\\sin x\\cos x)^2=\\dfrac14\\sin^22x\\)"
+            },
+            {
+              "explain": "Reduce the square with sin²A = (1 − cos 2A)/2, where A = 2x.",
+              "work": "\\(\\sin^22x=\\dfrac12(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "Combine the constants.",
+              "work": "\\(\\int\\dfrac18(1-\\cos4x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate term by term.",
+              "work": "\\(\\dfrac18\\left(x-\\dfrac14\\sin4x\\right)+c\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\dfrac x8-\\dfrac{1}{32}\\sin4x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the sign wrong. C misses a factor of one half. D treats powers as if they could be raised."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Reduce powers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac x8-\\dfrac{1}{32}\\sin4x+c\\)",
+            "\\(\\dfrac x8+\\dfrac{1}{32}\\sin4x+c\\)",
+            "\\(\\dfrac x4-\\dfrac{1}{16}\\sin4x+c\\)",
+            "\\(\\dfrac13\\sin^3x\\cos^3x+c\\)"
+          ],
+          "answer": 0
         }
       ]
     }

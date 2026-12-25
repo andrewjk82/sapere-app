@@ -9717,6 +9717,57 @@
             "\\(20\\,475\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "gosford2022-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A Year 12 Biology class consists of 10 girls and 15 boys. In how many ways can a group of three boys and two girls be chosen from this class for a group to work on an investigation project?",
+          "hint": "Order does not matter. Choose boys and girls separately, then multiply.",
+          "steps": [
+            {
+              "explain": "A group has no order, so use combinations.",
+              "work": "\\(\\dbinom{n}{r}=\\dfrac{n!}{r!(n-r)!}\\)"
+            },
+            {
+              "explain": "Choose 3 boys from 15.",
+              "work": "\\(\\dbinom{15}{3}=\\dfrac{15\\times14\\times13}{3\\times2\\times1}=455\\)"
+            },
+            {
+              "explain": "Choose 2 girls from 10.",
+              "work": "\\(\\dbinom{10}{2}=\\dfrac{10\\times9}{2\\times1}=45\\)"
+            },
+            {
+              "explain": "Each boy selection can go with each girl selection, so multiply.",
+              "work": "\\(455\\times45=20\\,475\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C come from adding, or from using the wrong numbers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "chosen",
+              "note": "Combinations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "250",
+            "900",
+            "12 600",
+            "20 475"
+          ],
+          "answer": 3
         }
       ]
     },

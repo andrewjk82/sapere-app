@@ -13041,6 +13041,61 @@
             "\\(\\dfrac{8}{13}(-2\\underset{\\sim}{i}+4\\underset{\\sim}{j})\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given \\(\\underset{\\sim}{a}=5\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\) and \\(\\underset{\\sim}{b}=4\\underset{\\sim}{i}-2\\underset{\\sim}{j}\\), which of the following represents \\(\\mathrm{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}\\)?",
+          "hint": "Projection of a onto b is a multiple of b.",
+          "steps": [
+            {
+              "explain": "Write the projection formula.",
+              "work": "\\(\\mathrm{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a}=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}\\,\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Find the dot product by multiplying matching components.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=5\\times4+5\\times(-2)\\)\n\\(=20-10=10\\)"
+            },
+            {
+              "explain": "Find the square of the length of b.",
+              "work": "\\(|\\underset{\\sim}{b}|^2=4^2+(-2)^2=20\\)"
+            },
+            {
+              "explain": "Divide to find the scale factor.",
+              "work": "\\(\\dfrac{10}{20}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Multiply b by the scale factor.",
+              "work": "\\(\\dfrac12(4\\underset{\\sim}{i}-2\\underset{\\sim}{j})=2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A multiplies b by the dot product and does not divide. B and D use the wrong scale factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "represents",
+              "note": "Dot product over length squared."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(40\\underset{\\sim}{i}-20\\underset{\\sim}{j}\\)",
+            "\\(20\\underset{\\sim}{i}-10\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}-\\underset{\\sim}{j}\\)",
+            "\\(\\dfrac45\\underset{\\sim}{i}-\\dfrac25\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

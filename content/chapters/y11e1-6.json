@@ -2136,6 +2136,73 @@
             "\\(x>1\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the inequality \\(\\dfrac{2x}{x-1}\\ge1\\).",
+          "hint": "Multiply by the square of the denominator, and remember x cannot be 1.",
+          "steps": [
+            {
+              "explain": "The denominator cannot be zero.",
+              "work": "\\(x\\ne1\\)"
+            },
+            {
+              "explain": "Multiply both sides by (x − 1)². It is positive, so the sign stays.",
+              "work": "\\(2x(x-1)\\ge(x-1)^2\\)"
+            },
+            {
+              "explain": "Bring everything to one side.",
+              "work": "\\(2x(x-1)-(x-1)^2\\ge0\\)"
+            },
+            {
+              "explain": "Take out the common factor x − 1.",
+              "work": "\\((x-1)\\left[2x-(x-1)\\right]\\ge0\\)"
+            },
+            {
+              "explain": "Simplify the second bracket.",
+              "work": "\\((x-1)(x+1)\\ge0\\)"
+            },
+            {
+              "explain": "The parabola is on or above the axis outside its roots.",
+              "work": "\\(x\\le-1\\ \\text{or}\\ x\\ge1\\)"
+            },
+            {
+              "explain": "Remove x = 1.",
+              "work": "\\(x\\le-1\\ \\text{or}\\ x>1\\)"
+            },
+            {
+              "explain": "Check with x = −2, which should work.",
+              "work": "\\(\\dfrac{-4}{-3}=\\dfrac43\\ge1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the region where the inequality fails. C multiplies by x − 1 without care. D loses x ≤ −1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve the inequality",
+              "note": "Exclude x = 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\le-1\\) or \\(x>1\\)",
+            "\\(-1\\le x<1\\)",
+            "\\(x\\ge-1\\)",
+            "\\(x>1\\) only"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -15020,6 +15087,61 @@
             "\\(x^2+4x+y^2+6y=12\\)",
             "\\(x^2-4x+y^2+6y=12\\)",
             "\\(x^2+4x+y^2-6y=12\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "gosford2022-e1-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A curve is described by the parametric equations \\(x=\\dfrac t2\\), \\(y=3t^2\\). What is the cartesian equation of the curve?",
+          "hint": "Make t the subject of one equation and substitute into the other.",
+          "steps": [
+            {
+              "explain": "Start with the simpler equation.",
+              "work": "\\(x=\\dfrac t2\\)"
+            },
+            {
+              "explain": "Make t the subject.",
+              "work": "\\(t=2x\\)"
+            },
+            {
+              "explain": "Substitute into the equation for y.",
+              "work": "\\(y=3(2x)^2\\)"
+            },
+            {
+              "explain": "Square the bracket before multiplying.",
+              "work": "\\(y=3\\times4x^2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(y=12x^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses t = x/2. A swaps x and y. C does not use y = 3t²."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cartesian equation",
+              "note": "Eliminate t."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=12y^2\\)",
+            "\\(y=\\dfrac{3x^2}{4}\\)",
+            "\\(y=\\dfrac2x\\)",
+            "\\(y=12x^2\\)"
           ],
           "answer": 3
         }

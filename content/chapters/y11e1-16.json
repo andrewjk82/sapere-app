@@ -2538,6 +2538,187 @@
             "\\(\\dfrac{\\sqrt6+\\sqrt2}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "gosford2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given that \\(\\alpha\\) and \\(\\beta\\) are both acute angles, evaluate \\(\\sin(\\alpha+\\beta)\\) if \\(\\sin\\alpha=\\dfrac8{17}\\) and \\(\\sin\\beta=\\dfrac45\\).",
+          "hint": "Draw a right triangle for each angle to find the cosines.",
+          "steps": [
+            {
+              "explain": "Draw a right triangle for each angle using opposite over hypotenuse.",
+              "work": "\\(\\sin\\alpha=\\dfrac8{17},\\ \\sin\\beta=\\dfrac45\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"60.0,50.0 60.0,150.0 210.0,150.0 60.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60.0,140.0 70.0,140.0 70.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><text x=\"135.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15</text><text x=\"146.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">17</text><text x=\"178.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><polyline points=\"300.0,50.0 300.0,150.0 450.0,150.0 300.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"300.0,140.0 310.0,140.0 310.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"375.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"386.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"418.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "Use Pythagoras for the adjacent side of α.",
+              "work": "\\(\\sqrt{17^2-8^2}=\\sqrt{225}=15\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"60.0,50.0 60.0,150.0 210.0,150.0 60.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60.0,140.0 70.0,140.0 70.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><text x=\"135.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15</text><text x=\"146.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">17</text><text x=\"178.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><polyline points=\"300.0,50.0 300.0,150.0 450.0,150.0 300.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"300.0,140.0 310.0,140.0 310.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"375.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"386.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"418.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "Use Pythagoras for the adjacent side of β.",
+              "work": "\\(\\sqrt{5^2-4^2}=\\sqrt9=3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"100%\" height=\"auto\" style=\"max-width:460px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polyline points=\"60.0,50.0 60.0,150.0 210.0,150.0 60.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"60.0,140.0 70.0,140.0 70.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"47.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><text x=\"135.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">15</text><text x=\"146.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">17</text><text x=\"178.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">α</text><polyline points=\"300.0,50.0 300.0,150.0 450.0,150.0 300.0,50.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"300.0,140.0 310.0,140.0 310.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"375.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"386.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><text x=\"418.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "Both angles are acute, so both cosines are positive.",
+              "work": "\\(\\cos\\alpha=\\dfrac{15}{17},\\ \\cos\\beta=\\dfrac35\\)"
+            },
+            {
+              "explain": "Write the compound angle formula.",
+              "work": "\\(\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(=\\dfrac8{17}\\cdot\\dfrac35+\\dfrac{15}{17}\\cdot\\dfrac45\\)"
+            },
+            {
+              "explain": "Add the fractions.",
+              "work": "\\(=\\dfrac{24}{85}+\\dfrac{60}{85}=\\dfrac{84}{85}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is larger than 1, which is impossible for a sine. C is the difference. D is not from the formula."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acute",
+              "note": "Positive cosines."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{108}{85}\\)",
+            "\\(\\dfrac{84}{85}\\)",
+            "\\(\\dfrac{36}{85}\\)",
+            "\\(\\dfrac{28}{85}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "gosford2022-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the expansion of \\(\\cos(A-B)\\).",
+          "parts": [
+            {
+              "id": "gosford2022-e1-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\cos(A-B)=\\cos A\\cos B\\,(1+\\tan A\\tan B)\\).",
+              "hint": "Take cos A cos B out as a factor.",
+              "steps": [
+                {
+                  "explain": "Write the compound angle formula.",
+                  "work": "\\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\)"
+                },
+                {
+                  "explain": "Take cos A cos B out of both terms. The second term must be divided by it.",
+                  "work": "\\(=\\cos A\\cos B\\left(1+\\dfrac{\\sin A\\sin B}{\\cos A\\cos B}\\right)\\)"
+                },
+                {
+                  "explain": "Split the fraction into two ratios.",
+                  "work": "\\(=\\cos A\\cos B\\left(1+\\dfrac{\\sin A}{\\cos A}\\cdot\\dfrac{\\sin B}{\\cos B}\\right)\\)"
+                },
+                {
+                  "explain": "Each ratio is a tangent.",
+                  "work": "\\(=\\cos A\\cos B\\,(1+\\tan A\\tan B)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "Follows from the compound angle formula.",
+              "manual": true
+            },
+            {
+              "id": "gosford2022-e1-q13aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Suppose that \\(0<B<\\dfrac\\pi2\\) and \\(B<A<\\pi\\). Deduce that if \\(\\tan A\\tan B=-1\\), then \\(A-B=\\dfrac\\pi2\\).",
+              "hint": "Substitute into part (i), then find the possible range of A − B.",
+              "steps": [
+                {
+                  "explain": "Substitute tan A tan B = −1 into the result of part (i).",
+                  "work": "\\(\\cos(A-B)=\\cos A\\cos B\\,(1+(-1))\\)"
+                },
+                {
+                  "explain": "The bracket is zero.",
+                  "work": "\\(\\cos(A-B)=0\\)"
+                },
+                {
+                  "explain": "Find the lower bound. B < A.",
+                  "work": "\\(A-B>0\\)"
+                },
+                {
+                  "explain": "Find the upper bound. A < π and B > 0.",
+                  "work": "\\(A-B<\\pi\\)"
+                },
+                {
+                  "explain": "Solve cos θ = 0 for θ between 0 and π.",
+                  "work": "\\(A-B=\\dfrac\\pi2\\)"
+                },
+                {
+                  "explain": "It is the only solution in that interval, so the result follows.",
+                  "work": "\\(A-B=\\dfrac\\pi2\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Check the range."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Gosford High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\cos(A-B)=0\\) and \\(0<A-B<\\pi\\), so \\(A-B=\\dfrac\\pi2\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13103,6 +13284,132 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "gosford2022-e1-q10",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The expression \\(2\\cos x-3\\sin x\\) is written in the form \\(R\\cos(x+\\theta)\\), where \\(R>0\\) and \\(0\\le\\theta\\le\\dfrac\\pi2\\). What is the value of \\(\\tan\\theta\\)?",
+          "hint": "Expand R cos(x + θ) and match the coefficients.",
+          "steps": [
+            {
+              "explain": "Expand with the compound angle formula.",
+              "work": "\\(R\\cos(x+\\theta)=R\\cos x\\cos\\theta-R\\sin x\\sin\\theta\\)"
+            },
+            {
+              "explain": "Match the coefficient of cos x.",
+              "work": "\\(R\\cos\\theta=2\\)"
+            },
+            {
+              "explain": "Match the coefficient of sin x. Both sides carry a minus sign.",
+              "work": "\\(R\\sin\\theta=3\\)"
+            },
+            {
+              "explain": "Divide the second equation by the first.",
+              "work": "\\(\\dfrac{R\\sin\\theta}{R\\cos\\theta}=\\dfrac32\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\tan\\theta=\\dfrac32\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B are negative, but θ is in the first quadrant. C is upside down."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "written in the form",
+              "note": "Match coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac32\\)",
+            "\\(-\\dfrac23\\)",
+            "\\(\\dfrac23\\)",
+            "\\(\\dfrac32\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "gosford2022-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\sqrt3\\sin\\theta+\\cos\\theta-\\sqrt3=0\\) for \\(\\theta\\in[0,2\\pi]\\).",
+          "hint": "Write the left side as a single sine.",
+          "steps": [
+            {
+              "explain": "Move the constant to the right.",
+              "work": "\\(\\sqrt3\\sin\\theta+\\cos\\theta=\\sqrt3\\)"
+            },
+            {
+              "explain": "Use the auxiliary angle form.",
+              "work": "\\(r\\sin(\\theta+\\alpha)=r\\sin\\theta\\cos\\alpha+r\\cos\\theta\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match coefficients.",
+              "work": "\\(r\\cos\\alpha=\\sqrt3,\\ r\\sin\\alpha=1\\)"
+            },
+            {
+              "explain": "Find r.",
+              "work": "\\(r=\\sqrt{3+1}=2\\)"
+            },
+            {
+              "explain": "Find α.",
+              "work": "\\(\\tan\\alpha=\\dfrac1{\\sqrt3},\\ \\alpha=\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Rewrite the equation.",
+              "work": "\\(\\sin\\left(\\theta+\\dfrac\\pi6\\right)=\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Adjust the interval for θ + π/6.",
+              "work": "\\(\\dfrac\\pi6\\le\\theta+\\dfrac\\pi6\\le\\dfrac{13\\pi}{6}\\)"
+            },
+            {
+              "explain": "Find the angles in that interval.",
+              "work": "\\(\\theta+\\dfrac\\pi6=\\dfrac\\pi3,\\ \\dfrac{2\\pi}3\\)"
+            },
+            {
+              "explain": "Subtract π/6.",
+              "work": "\\(\\theta=\\dfrac\\pi6,\\ \\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B does not subtract α. C misses one solution. D subtracts with the wrong sign for one value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Adjust the interval."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\theta=\\dfrac\\pi6,\\ \\dfrac\\pi2\\)",
+            "\\(\\theta=\\dfrac\\pi3,\\ \\dfrac{2\\pi}{3}\\)",
+            "\\(\\theta=\\dfrac\\pi2\\) only",
+            "\\(\\theta=\\dfrac\\pi2,\\ \\dfrac{5\\pi}{6}\\)"
+          ],
+          "answer": 0
         }
       ]
     }

@@ -213,6 +213,7 @@ export const PAPERS = [
   ['fortst2021-e1', 'Fort Street High School', 2021, 12, 'Task 4', E1],
   ['girraween2021-e1', 'Girraween High School', 2021, 12, 'Trial', E1],
   ['glenwood2021-e1', 'Glenwood High School', 2021, 12, 'Trial', E1],
+  ['gosford2022-e1', 'Gosford High School', 2022, 12, 'Trial', E1],
   ['sydneyboys2020-ext2', 'Sydney Boys High School', 2020, 12, 'Trial', E2],
   ['sydneyboys2020-adv', 'Sydney Boys High School', 2020, 12, 'Trial', A],
   ['y12adv-task1', 'School not recorded', null, 12, 'Task 1', A],
