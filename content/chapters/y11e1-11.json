@@ -7139,6 +7139,116 @@
             "number": "11d",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-e1-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Answer parts (i) and (ii).",
+          "parts": [
+            {
+              "id": "sydneygirls2021-e1-q11ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\((x-3)\\) is a factor of the polynomial \\(P(x)=x^3-4x^2+x+6\\).",
+              "hint": "Evaluate P(3).",
+              "steps": [
+                {
+                  "explain": "By the factor theorem, x − 3 is a factor exactly when P(3) = 0.",
+                  "work": "\\(x-3=0\\Rightarrow x=3\\)"
+                },
+                {
+                  "explain": "Substitute 3 into the polynomial.",
+                  "work": "\\(P(3)=3^3-4(3)^2+3+6\\)"
+                },
+                {
+                  "explain": "Work out each term.",
+                  "work": "\\(27-36+3+6=0\\)"
+                },
+                {
+                  "explain": "The remainder is zero, so it is a factor.",
+                  "work": "\\((x-3)\\ \\text{is a factor}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factor theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(3)=27-36+3+6=0\\), so \\((x-3)\\) is a factor.",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2021-e1-q11aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Hence, express \\(P(x)\\) in factored form.",
+              "hint": "Divide by x − 3 and factorise the quadratic.",
+              "steps": [
+                {
+                  "explain": "Divide P(x) by x − 3 using long division.",
+                  "work": "\\(P(x)=(x-3)(x^2-x-2)\\)"
+                },
+                {
+                  "explain": "Check the constant term.",
+                  "work": "\\((-3)(-2)=6\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic: two numbers with product −2 and sum −1.",
+                  "work": "\\(x^2-x-2=(x-2)(x+1)\\)"
+                },
+                {
+                  "explain": "Write the full factored form.",
+                  "work": "\\(P(x)=(x-3)(x-2)(x+1)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B, C and D expand to a different polynomial."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "factored form",
+                  "note": "Divide then factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x-3)(x-2)(x+1)\\)",
+                "\\((x-3)(x+2)(x-1)\\)",
+                "\\((x-3)(x-2)(x-1)\\)",
+                "\\((x-3)(x+3)(x-2)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12362,6 +12472,61 @@
             "\\(2\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneygirls2021-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which group of three numbers could be the roots of the polynomial equation \\(x^3+px^2-26x+24=0\\)?",
+          "hint": "Check the product and the sum of products in pairs.",
+          "steps": [
+            {
+              "explain": "For a monic cubic the product of the roots is minus the constant term.",
+              "work": "\\(\\alpha\\beta\\gamma=-24\\)"
+            },
+            {
+              "explain": "The sum of the products in pairs equals the coefficient of x.",
+              "work": "\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=-26\\)"
+            },
+            {
+              "explain": "Test the products: A gives 24, B gives −24, C gives 24 and D gives −24.",
+              "work": "\\(\\text{only B and D remain}\\)"
+            },
+            {
+              "explain": "Test B with the pairs.",
+              "work": "\\((1)(-6)+(-6)(4)+(4)(1)=-6-24+4=-26\\)"
+            },
+            {
+              "explain": "Test D with the pairs.",
+              "work": "\\(3+24+8=35\\ne-26\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C have the wrong product. D has the wrong sum of pairs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "roots of the polynomial",
+              "note": "Use two root relations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2, 3, 4\\)",
+            "\\(1, -6, 4\\)",
+            "\\(-1, -2, 12\\)",
+            "\\(-1, -3, -8\\)"
+          ],
+          "answer": 1
         }
       ]
     }

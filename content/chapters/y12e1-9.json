@@ -3735,6 +3735,67 @@
             "number": "1e",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-e1-q12a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the diagram below, \\(OABC\\) is a parallelogram. \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\). \\(P\\) is the point on \\(AB\\) such that \\(AP=\\dfrac{1}{4}AB\\). \\(Q\\) is the point on \\(OC\\) such that \\(OQ=\\dfrac{2}{3}OC\\). Find \\(\\overrightarrow{PQ}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\), giving your answer in simplest form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"190.0\" x2=\"115.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"40.0\" x2=\"375.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"375.0\" y1=\"40.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"40.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"213.3\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"78.4\" y2=\"113.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"82.0,106.0 81.1,116.7 74.0,113.2\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"106.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"385.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"310.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"180.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"213.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"56.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a̰</text></svg>"
+          },
+          "hint": "Walk from P to Q through A and O.",
+          "steps": [
+            {
+              "explain": "Go from P to Q along sides we know: P to A, A to O, O to Q.",
+              "work": "\\(\\overrightarrow{PQ}=\\overrightarrow{PA}+\\overrightarrow{AO}+\\overrightarrow{OQ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"190.0\" x2=\"115.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"40.0\" x2=\"375.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"375.0\" y1=\"40.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"190.0\" x2=\"40.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"213.3\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"78.4\" y2=\"113.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"82.0,106.0 81.1,116.7 74.0,113.2\" fill=\"#1e293b\"/><text x=\"30.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"106.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"385.0\" y=\"32.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"310.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"180.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">P</text><text x=\"213.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Q</text><text x=\"56.0\" y=\"118.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"15\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a̰</text><line x1=\"180.0\" y1=\"40.0\" x2=\"122.2\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"115.0,40.0 124.0,36.4 124.0,43.6\" fill=\"#dc2626\"/><line x1=\"115.0\" y1=\"40.0\" x2=\"43.2\" y2=\"183.6\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40.0,190.0 40.8,180.3 47.2,183.6\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"206.1\" y2=\"190.0\" stroke=\"#059669\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"213.3,190.0 204.3,193.6 204.3,186.4\" fill=\"#059669\"/><text x=\"148.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−¼ c̰</text><text x=\"100.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−a̰</text><text x=\"130.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#059669\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">⅔ c̰</text></svg>"
+              }
+            },
+            {
+              "explain": "AB is equal to OC in a parallelogram, so AP is a quarter of c and PA is its negative.",
+              "work": "\\(\\overrightarrow{PA}=-\\dfrac{1}{4}\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "AO is the reverse of a.",
+              "work": "\\(\\overrightarrow{AO}=-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "OQ is two thirds of c.",
+              "work": "\\(\\overrightarrow{OQ}=\\dfrac{2}{3}\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "Add and collect the c terms.",
+              "work": "\\(\\left(\\dfrac{2}{3}-\\dfrac{1}{4}\\right)\\underset{\\sim}{c}-\\underset{\\sim}{a}=\\dfrac{5}{12}\\underset{\\sim}{c}-\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the vector QP. C adds the fractions. D has the wrong direction for a."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in terms of",
+              "note": "Add vectors head to tail."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{5}{12}\\underset{\\sim}{c}-\\underset{\\sim}{a}\\)",
+            "\\(\\underset{\\sim}{a}-\\dfrac{5}{12}\\underset{\\sim}{c}\\)",
+            "\\(\\dfrac{11}{12}\\underset{\\sim}{c}-\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{5}{12}\\underset{\\sim}{c}+\\underset{\\sim}{a}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14116,6 +14177,57 @@
             "\\(11^\\circ\\)",
             "\\(101^\\circ\\)",
             "\\(135^\\circ\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the cartesian plane, a vector perpendicular to the line \\(3x+2y+1=0\\) is",
+          "hint": "Compare the direction of the line with each vector using the dot product.",
+          "steps": [
+            {
+              "explain": "Rearrange the line to find its gradient.",
+              "work": "\\(y=-\\dfrac{3}{2}x-\\dfrac{1}{2}\\)\n\\(m=-\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "A vector along the line goes 2 across and 3 down.",
+              "work": "\\(\\underset{\\sim}{d}=2\\underset{\\sim}{i}-3\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "A perpendicular vector has zero dot product with this direction.",
+              "work": "\\((3,2)\\cdot(2,-3)=6-6=0\\)"
+            },
+            {
+              "explain": "So 3i + 2j is perpendicular. The coefficients of x and y always give a normal vector.",
+              "work": "\\(\\underset{\\sim}{n}=3\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "C is along the line. B and D give a dot product of ±2 with the direction, not zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular to the line",
+              "note": "Normal vector (a, b)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(3\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)",
+            "\\(-\\dfrac{1}{2}\\underset{\\sim}{i}+\\dfrac{1}{3}\\underset{\\sim}{j}\\)",
+            "\\(2\\underset{\\sim}{i}-3\\underset{\\sim}{j}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{i}-\\dfrac{1}{3}\\underset{\\sim}{j}\\)"
           ],
           "answer": 0
         }

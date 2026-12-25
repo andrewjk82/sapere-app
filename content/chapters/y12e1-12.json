@@ -12090,6 +12090,61 @@
             "\\(\\dfrac{2}{3}(x+6)^{\\frac{3}{2}}-\\sqrt{x+6}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-e1-q11d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate: \\(\\displaystyle\\int\\dfrac{2x}{\\sqrt{25-x^2}}\\,dx\\)",
+          "hint": "The top is nearly the derivative of the inside of the root.",
+          "steps": [
+            {
+              "explain": "Let u be the expression under the root.",
+              "work": "\\(u=25-x^2\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(du=-2x\\,dx\\)\n\\(2x\\,dx=-du\\)"
+            },
+            {
+              "explain": "Rewrite the integral in u.",
+              "work": "\\(-\\int u^{-\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(-2u^{\\frac{1}{2}}+C\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(-2\\sqrt{25-x^2}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C loses the factor 2. D integrates without the x on top."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Substitution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\sqrt{25-x^2}+C\\)",
+            "\\(2\\sqrt{25-x^2}+C\\)",
+            "\\(-\\sqrt{25-x^2}+C\\)",
+            "\\(2\\sin^{-1}\\dfrac{x}{5}+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17985,6 +18040,112 @@
             "\\(-\\dfrac{1}{3}\\)",
             "\\(1\\)",
             "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-e1-q5",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\cos^2\\dfrac{2x}{5}\\,dx\\)?",
+          "hint": "Use the double angle formula to remove the square.",
+          "steps": [
+            {
+              "explain": "Cosine squared cannot be integrated directly, so use the double angle identity.",
+              "work": "\\(\\cos^2A=\\dfrac{1}{2}(1+\\cos2A)\\)"
+            },
+            {
+              "explain": "Here A = 2x/5, so 2A = 4x/5.",
+              "work": "\\(\\dfrac{1}{2}+\\dfrac{1}{2}\\cos\\dfrac{4x}{5}\\)"
+            },
+            {
+              "explain": "Integrate the constant term.",
+              "work": "\\(\\int\\dfrac{1}{2}\\,dx=\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Integrate the cosine: divide by the coefficient 4/5.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{5}{4}\\sin\\dfrac{4x}{5}=\\dfrac{5}{8}\\sin\\dfrac{4x}{5}\\)"
+            },
+            {
+              "explain": "Add the constant of integration.",
+              "work": "\\(\\dfrac{x}{2}+\\dfrac{5}{8}\\sin\\dfrac{4x}{5}+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and C have the wrong sign. B multiplies by 4/5 instead of dividing."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Reduce the power."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x}{2}-\\dfrac{2}{5}\\sin\\dfrac{4x}{5}+C\\)",
+            "\\(\\dfrac{x}{2}+\\dfrac{2}{5}\\sin\\dfrac{4x}{5}+C\\)",
+            "\\(\\dfrac{x}{2}-\\dfrac{5}{8}\\sin\\dfrac{4x}{5}+C\\)",
+            "\\(\\dfrac{x}{2}+\\dfrac{5}{8}\\sin\\dfrac{4x}{5}+C\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneygirls2021-e1-q11b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Evaluate \\(\\displaystyle\\lim_{x\\to0}\\left(\\dfrac{\\sin\\dfrac{x}{3}}{4x}\\right)\\)",
+          "hint": "Make the bottom match the angle of the sine.",
+          "steps": [
+            {
+              "explain": "Use the standard limit: sin u over u tends to 1.",
+              "work": "\\(\\lim_{u\\to0}\\dfrac{\\sin u}{u}=1\\)"
+            },
+            {
+              "explain": "Here u = x/3, so write the expression with x/3 underneath.",
+              "work": "\\(\\dfrac{\\sin\\frac{x}{3}}{\\frac{x}{3}}\\times\\dfrac{\\frac{x}{3}}{4x}\\)"
+            },
+            {
+              "explain": "The first factor tends to 1.",
+              "work": "\\(\\dfrac{\\sin\\frac{x}{3}}{\\frac{x}{3}}\\to1\\)"
+            },
+            {
+              "explain": "Simplify the second factor.",
+              "work": "\\(\\dfrac{\\frac{x}{3}}{4x}=\\dfrac{1}{12}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C multiply by 3. D ignores the 3."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Standard limit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{1}{4}\\)"
           ],
           "answer": 0
         }

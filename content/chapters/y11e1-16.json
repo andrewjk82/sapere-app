@@ -7307,6 +7307,57 @@
             "number": "11a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneygirls2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\dfrac{\\cot\\dfrac{\\theta}{2}-\\tan\\dfrac{\\theta}{2}}{\\cot\\dfrac{\\theta}{2}+\\tan\\dfrac{\\theta}{2}}=\\)",
+          "hint": "Let t = tan(θ/2).",
+          "steps": [
+            {
+              "explain": "Use the substitution t = tan(θ/2), so cot(θ/2) is 1/t.",
+              "work": "\\(t=\\tan\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "Substitute into the fraction.",
+              "work": "\\(\\dfrac{\\frac{1}{t}-t}{\\frac{1}{t}+t}\\)"
+            },
+            {
+              "explain": "Multiply the top and bottom by t to clear the small fractions.",
+              "work": "\\(\\dfrac{1-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "This is the t-formula for cosine.",
+              "work": "\\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the reciprocal. C and D involve 2t, which does not appear."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cot",
+              "note": "t-formulae."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\cos\\theta\\)",
+            "\\(\\sec\\theta\\)",
+            "\\(\\tan\\theta\\)",
+            "\\(\\cot\\theta\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -17128,6 +17179,127 @@
             "\\(2\\sin\\left(x-\\dfrac{\\pi}{6}\\right)\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneygirls2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "A particle is moving in a straight line and is oscillating backwards and forwards. At time \\(t\\) seconds, it has displacement \\(x\\) metres from a fixed point \\(O\\) on the line, where \\(x=A\\cos\\left(\\dfrac{\\pi}{4}t+\\alpha\\right)\\), \\(A>0\\), and \\(0<\\alpha<\\dfrac{\\pi}{2}\\). After 1 second the particle is 2 metres to the right of \\(O\\), and after 3 seconds it is 4 metres to the left of \\(O\\). Given that \\(A\\cos\\alpha-A\\sin\\alpha=2\\sqrt2\\) and \\(A\\cos\\alpha+A\\sin\\alpha=4\\sqrt2\\):",
+          "parts": [
+            {
+              "id": "sydneygirls2021-e1-q13ai",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Solve the equations simultaneously, to find the values of \\(A\\) and \\(\\alpha\\) in exact form.",
+              "hint": "Add and subtract the two equations.",
+              "steps": [
+                {
+                  "explain": "Add the equations to remove the sine terms.",
+                  "work": "\\(2A\\cos\\alpha=6\\sqrt2\\)\n\\(A\\cos\\alpha=3\\sqrt2\\)"
+                },
+                {
+                  "explain": "Subtract the first from the second.",
+                  "work": "\\(2A\\sin\\alpha=2\\sqrt2\\)\n\\(A\\sin\\alpha=\\sqrt2\\)"
+                },
+                {
+                  "explain": "Square and add to find A.",
+                  "work": "\\(A^2=18+2=20\\)\n\\(A=2\\sqrt5\\)"
+                },
+                {
+                  "explain": "Divide to find α.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt2}{3\\sqrt2}=\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "α is acute, so take the principal value.",
+                  "work": "\\(\\alpha=\\tan^{-1}\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B inverts the ratio. C and D do not satisfy A² = 20."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simultaneously",
+                  "note": "Square and divide."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=2\\sqrt5,\\ \\alpha=\\tan^{-1}\\dfrac{1}{3}\\)",
+                "\\(A=2\\sqrt5,\\ \\alpha=\\tan^{-1}3\\)",
+                "\\(A=\\sqrt{20}+\\sqrt2,\\ \\alpha=\\dfrac{\\pi}{4}\\)",
+                "\\(A=4\\sqrt2,\\ \\alpha=\\tan^{-1}\\dfrac{1}{3}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneygirls2021-e1-q13aii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that the particle first passes through \\(O\\) after \\(\\dfrac{4}{\\pi}\\tan^{-1}3\\) seconds.",
+              "hint": "The first zero of cosine is at π/2.",
+              "steps": [
+                {
+                  "explain": "At O the displacement is zero.",
+                  "work": "\\(\\cos\\left(\\dfrac{\\pi}{4}t+\\alpha\\right)=0\\)"
+                },
+                {
+                  "explain": "Since t ≥ 0 and α is acute, the first solution is π/2.",
+                  "work": "\\(\\dfrac{\\pi}{4}t+\\alpha=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Make the time term the subject.",
+                  "work": "\\(\\dfrac{\\pi}{4}t=\\dfrac{\\pi}{2}-\\tan^{-1}\\dfrac{1}{3}\\)"
+                },
+                {
+                  "explain": "In a right triangle with sides 1 and 3 the two acute angles add to π/2.",
+                  "work": "\\(\\dfrac{\\pi}{2}-\\tan^{-1}\\dfrac{1}{3}=\\tan^{-1}3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 200\" width=\"100%\" height=\"auto\" style=\"max-width:280px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M40.0 30.0 L40.0 170.0 L250.0 170.0Z\" fill=\"#e2e8f0\" fill-opacity=\"1\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"250.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"250.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M40 158 h12 v12\" fill=\"none\" stroke=\"#0f172a\"/><text x=\"28.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"145.0\" y=\"188.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><polyline points=\"40.0,58.0 42.0,57.9 43.9,57.7 45.8,57.4 47.7,56.9 49.6,56.3 51.4,55.6 53.1,54.7 54.8,53.7 56.5,52.7 58.0,51.4 59.5,50.1 60.8,48.7 62.1,47.2 63.2,45.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">tan⁻¹ 3</text><polyline points=\"212.0,170.0 212.1,168.0 212.2,166.0 212.5,164.1 212.8,162.1 213.3,160.2 213.9,158.3 214.5,156.4 215.3,154.5 216.1,152.7 217.1,151.0 218.1,149.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">tan⁻¹ ⅓</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Multiply by 4/π.",
+                  "work": "\\(t=\\dfrac{4}{\\pi}\\tan^{-1}3\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "first passes through",
+                  "note": "First zero of cosine."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=0\\) first when \\(\\dfrac{\\pi}{4}t+\\alpha=\\dfrac{\\pi}{2}\\), so \\(\\dfrac{\\pi}{4}t=\\dfrac{\\pi}{2}-\\tan^{-1}\\dfrac13=\\tan^{-1}3\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     }

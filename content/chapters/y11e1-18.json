@@ -678,6 +678,120 @@
             "\\(4^{n-2}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneygirls2021-e1-q12c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the expansion of \\((1+x)^{n-1}\\) for integers \\(n>2\\).",
+          "parts": [
+            {
+              "id": "sydneygirls2021-e1-q12ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that: \\(\\displaystyle n\\binom{n-1}{1}+n\\binom{n-1}{2}+\\ldots+n\\binom{n-1}{n-2}=n\\left(2^{n-1}-2\\right)\\)",
+              "hint": "Put x = 1 in the expansion.",
+              "steps": [
+                {
+                  "explain": "Write out the binomial expansion.",
+                  "work": "\\((1+x)^{n-1}=1+\\binom{n-1}{1}x+\\dots+\\binom{n-1}{n-2}x^{n-2}+x^{n-1}\\)"
+                },
+                {
+                  "explain": "Put x = 1 so that all powers of x equal 1.",
+                  "work": "\\(2^{n-1}=1+\\binom{n-1}{1}+\\dots+\\binom{n-1}{n-2}+1\\)"
+                },
+                {
+                  "explain": "Take the first and last terms to the left side.",
+                  "work": "\\(2^{n-1}-2=\\binom{n-1}{1}+\\dots+\\binom{n-1}{n-2}\\)"
+                },
+                {
+                  "explain": "Multiply both sides by n.",
+                  "work": "\\(n\\left(2^{n-1}-2\\right)=n\\binom{n-1}{1}+\\dots+n\\binom{n-1}{n-2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute x = 1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(x=1\\): \\(2^{n-1}=1+\\dbinom{n-1}{1}+\\ldots+\\dbinom{n-1}{n-2}+1\\). Subtract 2 and multiply by \\(n\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneygirls2021-e1-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find the smallest positive integer \\(n\\) such that: \\(\\displaystyle n\\binom{n-1}{1}+n\\binom{n-1}{2}+\\ldots+n\\binom{n-1}{n-2}>5000\\)",
+              "hint": "Use part (i) and test values of n.",
+              "steps": [
+                {
+                  "explain": "By part (i) the left side is a simple expression.",
+                  "work": "\\(n\\left(2^{n-1}-2\\right)>5000\\)"
+                },
+                {
+                  "explain": "It increases with n, so test values. For n = 8.",
+                  "work": "\\(8\\times126=1008\\)"
+                },
+                {
+                  "explain": "For n = 9.",
+                  "work": "\\(9\\times254=2286\\)"
+                },
+                {
+                  "explain": "For n = 10.",
+                  "work": "\\(10\\times510=5100>5000\\)"
+                },
+                {
+                  "explain": "So the smallest value is 10.",
+                  "work": "\\(n=10\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "9 gives less than 5000. 11 and 13 work but are not the smallest."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "smallest positive integer",
+                  "note": "Trial and error."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+                "school": "Sydney Girls",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(n=10\\)",
+                "\\(n=9\\)",
+                "\\(n=11\\)",
+                "\\(n=13\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Girls 2021 Task 4 Mathematics Extension 1",
+            "school": "Sydney Girls",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     }
