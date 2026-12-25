@@ -4612,18 +4612,18 @@
           "hint": "Find how many subscribed to at least one.",
           "steps": [
             {
-              "explain": "Use the addition rule to count at least one.",
+              "explain": "Count how many are in at least one group.",
               "work": "\\(24+38-12=50\\)"
             },
             {
-              "explain": "Subtract from the total.",
+              "explain": "Subtract from the total to get those in neither.",
               "work": "\\(60-50=10\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"10.0\" y=\"10.0\" width=\"320.0\" height=\"150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><circle cx=\"130\" cy=\"85\" r=\"60\" fill=\"#bfdbfe\" fill-opacity=\".5\" stroke=\"#1e293b\"/><circle cx=\"200\" cy=\"85\" r=\"60\" fill=\"#fde68a\" fill-opacity=\".5\" stroke=\"#1e293b\"/><text x=\"95.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"238.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"105.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"165.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"225.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">26</text><text x=\"300.0\" y=\"145.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text></svg>"
               }
             },
             {
-              "explain": "Write as a probability.",
+              "explain": "Write as a fraction.",
               "work": "\\(\\dfrac{10}{60}=\\dfrac16\\)"
             },
             {
@@ -6039,15 +6039,15 @@
               "hint": "Matt must fail first.",
               "steps": [
                 {
-                  "explain": "A double four has one outcome out of 16.",
+                  "explain": "Find the probability of winning on one turn.",
                   "work": "\\(P(W)=\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "Matt fails on his first throw.",
+                  "explain": "Find the probability of not winning.",
                   "work": "\\(\\dfrac{15}{16}\\)"
                 },
                 {
-                  "explain": "Then Ingrid succeeds.",
+                  "explain": "Multiply: miss once, then win.",
                   "work": "\\(\\dfrac{15}{16}\\times\\dfrac1{16}=\\dfrac{15}{256}\\)"
                 }
               ],
@@ -6077,15 +6077,15 @@
               "hint": "For his second throw, both must fail first.",
               "steps": [
                 {
-                  "explain": "Matt wins at once.",
+                  "explain": "Winning on the first turn.",
                   "work": "\\(\\dfrac1{16}\\)"
                 },
                 {
-                  "explain": "Or both fail once and then Matt wins.",
+                  "explain": "Winning on the third turn after two misses.",
                   "work": "\\(\\left(\\dfrac{15}{16}\\right)^2\\times\\dfrac1{16}=\\dfrac{225}{4096}\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add the two.",
                   "work": "\\(\\dfrac{256+225}{4096}=\\dfrac{481}{4096}\\)"
                 },
                 {
@@ -6124,11 +6124,11 @@
               "hint": "Sum an infinite geometric series.",
               "steps": [
                 {
-                  "explain": "Matt wins on his \\(1st\\), \\(2nd\\), \\(3rd\\) turn and so on.",
+                  "explain": "Write the infinite series of winning chances.",
                   "work": "\\(\\dfrac1{16}+\\left(\\dfrac{15}{16}\\right)^2\\dfrac1{16}+\\ldots\\)"
                 },
                 {
-                  "explain": "Read a and r.",
+                  "explain": "Read the first term and ratio.",
                   "work": "\\(a=\\dfrac1{16},\\ r=\\dfrac{225}{256}\\)"
                 },
                 {
@@ -15773,19 +15773,19 @@
               "hint": "List the 8 outcomes.",
               "steps": [
                 {
-                  "explain": "There are eight equally likely outcomes.",
+                  "explain": "Count all outcomes of three tosses.",
                   "work": "\\(2^3=8\\)"
                 },
                 {
-                  "explain": "Count three heads and two heads.",
+                  "explain": "Group them by the number of heads.",
                   "work": "\\(1\\ \\text{and}\\ 3\\)"
                 },
                 {
-                  "explain": "Count one head and no heads.",
+                  "explain": "Note the matching pairs.",
                   "work": "\\(3\\ \\text{and}\\ 1\\)"
                 },
                 {
-                  "explain": "Divide by 8.",
+                  "explain": "Write the probabilities.",
                   "work": "\\(\\dfrac18,\\ \\dfrac38,\\ \\dfrac38,\\ \\dfrac18\\)"
                 },
                 {
@@ -15824,7 +15824,7 @@
               "hint": "\\(E(X)=\\sum xP(x)\\).",
               "steps": [
                 {
-                  "explain": "Multiply each amount by its probability.",
+                  "explain": "Multiply each value by its probability.",
                   "work": "\\(E(X)=\\dfrac{-4-6+6+3}{8}\\)"
                 },
                 {
@@ -15836,7 +15836,7 @@
                   "work": "\\(500\\times\\left(-\\dfrac18\\right)=-62.5\\)"
                 },
                 {
-                  "explain": "A negative value is a loss.",
+                  "explain": "A negative result is a loss.",
                   "work": "Loss of $62.50."
                 },
                 {
@@ -15875,11 +15875,11 @@
               "hint": "Conditional probability.",
               "steps": [
                 {
-                  "explain": "The condition covers \\(x = -4\\) and \\(x = -2\\).",
+                  "explain": "Find the probability of the condition.",
                   "work": "\\(P(X\\le-2)=\\dfrac12\\)"
                 },
                 {
-                  "explain": "The event inside is \\(x = -4\\).",
+                  "explain": "Find the probability of both events.",
                   "work": "\\(P(X=-4)=\\dfrac18\\)"
                 },
                 {

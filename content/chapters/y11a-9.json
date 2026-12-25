@@ -7061,7 +7061,7 @@
           "hint": "Normal gradient is the negative reciprocal.",
           "steps": [
             {
-              "explain": "Find the point.",
+              "explain": "Find the \\(y\\) coordinate.",
               "work": "\\(y=2\\sqrt4=4\\)"
             },
             {
@@ -7069,11 +7069,11 @@
               "work": "\\(y'=x^{-\\frac12}\\)"
             },
             {
-              "explain": "Gradient of the tangent at \\(x = 4\\).",
+              "explain": "Substitute for the tangent gradient.",
               "work": "\\(m_T=\\dfrac12\\)"
             },
             {
-              "explain": "Gradient of the normal.",
+              "explain": "Take the negative reciprocal for the normal.",
               "work": "\\(m_N=-2\\)"
             },
             {

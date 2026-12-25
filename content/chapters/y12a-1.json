@@ -14969,11 +14969,11 @@
           "hint": "\\(T_n=S_n-S_{n-1}\\).",
           "steps": [
             {
-              "explain": "The first term is the first sum.",
+              "explain": "The first term equals the first sum.",
               "work": "\\(T_1=S_1=5\\)"
             },
             {
-              "explain": "Find the sum of two terms.",
+              "explain": "Read the sum of two terms.",
               "work": "\\(S_2=14\\)"
             },
             {
@@ -14981,7 +14981,7 @@
               "work": "\\(T_2=14-5=9\\)"
             },
             {
-              "explain": "Find the common difference.",
+              "explain": "Find the difference.",
               "work": "\\(d=4\\)"
             },
             {
@@ -22481,15 +22481,15 @@
           "hint": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\).",
           "steps": [
             {
-              "explain": "Read a and r.",
+              "explain": "Read the first term and ratio.",
               "work": "\\(a=4,\\ r=2\\)"
             },
             {
-              "explain": "Write the equation.",
+              "explain": "Use the sum formula.",
               "work": "\\(508=\\dfrac{4(2^n-1)}{2-1}\\)"
             },
             {
-              "explain": "Divide by 4.",
+              "explain": "Simplify.",
               "work": "\\(127=2^n-1\\)"
             },
             {
@@ -22497,7 +22497,7 @@
               "work": "\\(2^n=128\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Write as a power of 2.",
               "work": "\\(n=7\\)"
             },
             {

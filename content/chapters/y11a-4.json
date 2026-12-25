@@ -7363,15 +7363,15 @@
               "hint": "Add the degrees.",
               "steps": [
                 {
-                  "explain": "Expand \\(f(x)\\).",
+                  "explain": "Read the inner function.",
                   "work": "\\(f(x)=x^2-1\\)"
                 },
                 {
-                  "explain": "Multiply by \\(g(x)\\).",
+                  "explain": "Substitute it into the outer function and expand.",
                   "work": "\\((x^2-1)x^3=x^5-x^3\\)"
                 },
                 {
-                  "explain": "The highest power is 5.",
+                  "explain": "The degree is the highest power.",
                   "work": "Degree 5."
                 },
                 {
@@ -7410,19 +7410,19 @@
               "hint": "Find \\(F(-x)\\).",
               "steps": [
                 {
-                  "explain": "Name the product.",
+                  "explain": "Write the composite function.",
                   "work": "\\(F(x)=x^5-x^3\\)"
                 },
                 {
-                  "explain": "Replace x with −x.",
+                  "explain": "Replace \\(x\\) with \\(-x\\).",
                   "work": "\\(F(-x)=(-x)^5-(-x)^3=-x^5+x^3\\)"
                 },
                 {
-                  "explain": "Take out −1.",
+                  "explain": "Take out the negative sign.",
                   "work": "\\(F(-x)=-(x^5-x^3)=-F(x)\\)"
                 },
                 {
-                  "explain": "Conclude.",
+                  "explain": "\\(F(-x)=-F(x)\\) is the test for an odd function.",
                   "work": "The function is odd."
                 }
               ],
