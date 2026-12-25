@@ -24415,6 +24415,53 @@
           },
           "answer": "\\(\\dfrac{1+\\tan^2x}{1+\\cot^2x}=\\dfrac{\\sec^2x}{\\operatorname{cosec}^2x}=\\dfrac{\\sin^2x}{\\cos^2x}=\\tan^2x\\)",
           "manual": true
+        },
+        {
+          "id": "hurlstone2022-adv-q15a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(\\cos\\alpha=-\\dfrac45\\) and \\(\\sin\\alpha<0\\), find the exact value of \\(\\tan\\alpha\\).",
+          "hint": "Which quadrant has both negative?",
+          "steps": [
+            {
+              "explain": "Cosine and sine are both negative, so \\(\\alpha\\) is in the third quadrant.",
+              "work": "\\(\\text{Quadrant III}\\)"
+            },
+            {
+              "explain": "Find sine from Pythagoras.",
+              "work": "\\(\\sin\\alpha=-\\dfrac35\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\tan\\alpha=\\dfrac{-\\frac{3}{5}}{-\\frac{4}{5}}=\\dfrac34\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong sign or ratio."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact",
+              "note": "Signs give the quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac34\\)",
+            "\\(-\\dfrac34\\)",
+            "\\(\\dfrac43\\)",
+            "\\(-\\dfrac35\\)"
+          ],
+          "answer": 0
         }
       ]
     },

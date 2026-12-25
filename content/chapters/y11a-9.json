@@ -7111,6 +7111,53 @@
             "\\(x+2y-12=0\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hurlstone2022-adv-q11d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The equation of a curve \\(C\\) is given by \\(y=x^2+ax+b\\), where \\(a\\) and \\(b\\) are constants. The tangent to \\(C\\) at \\((0,5)\\) passes through \\((5,20)\\). Find the values of \\(a\\) and \\(b\\).",
+          "hint": "The tangent gradient at \\(x=0\\) is \\(a\\).",
+          "steps": [
+            {
+              "explain": "The curve passes through (0, 5).",
+              "work": "\\(b=5\\)"
+            },
+            {
+              "explain": "The gradient of the tangent is found from the two points.",
+              "work": "\\(m=\\dfrac{20-5}{5-0}=3\\)"
+            },
+            {
+              "explain": "The derivative at 0 equals this.",
+              "work": "\\(y'=2x+a\\Rightarrow a=3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use the wrong gradient or intercept."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Gradient at 0 is a."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=3\\), \\(b=5\\)",
+            "\\(a=5\\), \\(b=3\\)",
+            "\\(a=-2\\), \\(b=5\\)",
+            "\\(a=4\\), \\(b=5\\)"
+          ],
+          "answer": 0
         }
       ]
     },

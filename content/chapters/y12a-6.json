@@ -20859,6 +20859,100 @@
             "number": "31",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2022-adv-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the value of the derivative of \\(y=2\\sin3x-3\\tan x\\) at \\(x=0\\)?",
+          "hint": "Differentiate first, then substitute.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=6\\cos3x-3\\sec^2x\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\).",
+              "work": "\\(6(1)-3(1)\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(3\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss the factor 3 from the chain rule or mix signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at",
+              "note": "Differentiate first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "−1",
+            "0",
+            "3",
+            "−9"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "hurlstone2022-adv-q15e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Differentiate \\(\\dfrac{\\sin x}{x}\\).",
+          "hint": "Quotient rule.",
+          "steps": [
+            {
+              "explain": "Name top and bottom.",
+              "work": "\\(u=\\sin x,\\ v=x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(u'=\\cos x,\\ v'=1\\)"
+            },
+            {
+              "explain": "Apply the rule.",
+              "work": "\\(\\dfrac{x\\cos x-\\sin x}{x^2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong order or sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "\\(u'v -\\) uv′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "15e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{x\\cos x-\\sin x}{x^2}\\)",
+            "\\(\\dfrac{\\sin x-x\\cos x}{x^2}\\)",
+            "\\(\\cos x\\)",
+            "\\(\\dfrac{x\\cos x+\\sin x}{x^2}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -37663,6 +37757,138 @@
             "number": "29",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2022-adv-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the derivative of the function \\(y=\\left(e^{2x+1}\\right)^3\\)?",
+          "hint": "Use the index law first.",
+          "steps": [
+            {
+              "explain": "Multiply the indices.",
+              "work": "\\(y=e^{6x+3}\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=6e^{6x+3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others forget the chain rule."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Simplify first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "10",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(2e^{2x+1}\\right)^3\\)",
+            "\\(3\\left(e^{2x+1}\\right)^2\\)",
+            "\\(3\\left(e^{2}\\right)^2\\)",
+            "\\(6\\left(e^{6x+3}\\right)\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "hurlstone2022-adv-q16a",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "By first writing the function \\(y=7^x\\) in logarithmic form, show that its derivative is \\(7^x\\ln7\\).",
+          "hint": "Differentiate \\(x\\) with respect to \\(y\\).",
+          "steps": [
+            {
+              "explain": "Write as a logarithm.",
+              "work": "\\(x=\\log_7y=\\dfrac{\\ln y}{\\ln7}\\)"
+            },
+            {
+              "explain": "Differentiate with respect to y.",
+              "work": "\\(\\dfrac{dx}{dy}=\\dfrac{1}{y\\ln7}\\)"
+            },
+            {
+              "explain": "Take the reciprocal.",
+              "work": "\\(\\dfrac{dy}{dx}=y\\ln7\\)"
+            },
+            {
+              "explain": "Replace y.",
+              "work": "\\(7^x\\ln7\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show",
+              "note": "Invert \\(dx/dy\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "16a",
+            "origin": "teacher"
+          },
+          "answer": "\\(x=\\dfrac{\\ln y}{\\ln7}\\Rightarrow\\dfrac{dx}{dy}=\\dfrac{1}{y\\ln7}\\Rightarrow\\dfrac{dy}{dx}=y\\ln7=7^x\\ln7\\)",
+          "manual": true
+        },
+        {
+          "id": "hurlstone2022-adv-q16d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the gradient of the curve \\(y=xe^x\\) at the point where \\(x=\\ln2\\).",
+          "hint": "Product rule.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(y'=e^x(x+1)\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(e^{\\ln2}(\\ln2+1)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2(1+\\ln2)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "2 ln 2 is the y value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient",
+              "note": "\\(e^{\\ln 2} = 2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "16d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2(1+\\ln2)\\)",
+            "\\(2\\ln2\\)",
+            "\\(2+\\ln2\\)",
+            "\\(1+\\ln2\\)"
+          ],
+          "answer": 0
         }
       ]
     },

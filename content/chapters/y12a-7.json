@@ -8675,6 +8675,61 @@
             "number": "17",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2022-adv-q16b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A particle is accelerating according to the function \\(a=-\\dfrac{3}{t^2}\\) ms\\(^{-2}\\). If, when \\(t=0.5\\) s, its velocity, \\(v=6\\) ms\\(^{-1}\\) and its displacement, \\(x=1\\) m, find the particle's displacement function in simplest form.",
+          "hint": "Integrate twice, finding each constant.",
+          "steps": [
+            {
+              "explain": "Integrate the acceleration.",
+              "work": "\\(v=\\dfrac3t+c_1\\)"
+            },
+            {
+              "explain": "Use \\(v = 6\\) at \\(t = 0.5\\).",
+              "work": "\\(c_1=0\\)"
+            },
+            {
+              "explain": "Integrate the velocity.",
+              "work": "\\(x=3\\ln t+c_2\\)"
+            },
+            {
+              "explain": "Use \\(x = 1\\) at \\(t = 0.5\\).",
+              "work": "\\(c_2=1+3\\ln2\\)"
+            },
+            {
+              "explain": "Combine the logs.",
+              "work": "\\(x=3\\ln(2t)+1\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss a constant."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "displacement",
+              "note": "Two constants."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone 2022 Trial HSC Mathematics Advanced",
+            "school": "Hurlstone",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=3\\ln(2t)+1\\)",
+            "\\(x=3\\ln t+1\\)",
+            "\\(x=\\dfrac3t-5\\)",
+            "\\(x=3\\ln(2t)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
