@@ -23,7 +23,29 @@
                 "Is a function"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A function gives exactly one output for every input.",
+                  "work": "\\(\\text{one }x\\to\\text{one }y\\)"
+                },
+                {
+                  "explain": "Start from the equation of the relation that was given.",
+                  "work": "\\(x^2+y^2=9\\)"
+                },
+                {
+                  "explain": "Choose an input and solve the equation for the output.",
+                  "work": "\\(x=0:\\ y^2=9\\Rightarrow y=\\pm3\\)"
+                },
+                {
+                  "explain": "Count how many outputs this single input produces.",
+                  "work": "\\((0,3)\\ \\text{and}\\ (0,-3)\\)"
+                },
+                {
+                  "explain": "Two outputs for one input fails the vertical line test.",
+                  "work": "Not a function."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q1b",
@@ -34,7 +56,29 @@
                 "Not a function"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A function gives exactly one output for every input.",
+                  "work": "\\(\\text{one }x\\to\\text{one }y\\)"
+                },
+                {
+                  "explain": "Start from the equation of the relation that was given.",
+                  "work": "\\(y=x^3-3x\\)"
+                },
+                {
+                  "explain": "Choose an input and solve the equation for the output.",
+                  "work": "\\(x=1:\\ y=1-3=-2\\)"
+                },
+                {
+                  "explain": "Count how many outputs this single input produces.",
+                  "work": "\\(\\text{only one value of }y\\)"
+                },
+                {
+                  "explain": "Every input gives one value, so it passes the test.",
+                  "work": "It is a function."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q1c",
@@ -45,7 +89,29 @@
                 "Is a function"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A function gives exactly one output for every input.",
+                  "work": "\\(\\text{one }x\\to\\text{one }y\\)"
+                },
+                {
+                  "explain": "Start from the equation of the relation that was given.",
+                  "work": "\\(x=y^2\\)"
+                },
+                {
+                  "explain": "Choose an input and solve the equation for the output.",
+                  "work": "\\(x=4:\\ y^2=4\\Rightarrow y=\\pm2\\)"
+                },
+                {
+                  "explain": "Count how many outputs this single input produces.",
+                  "work": "\\((4,2)\\ \\text{and}\\ (4,-2)\\)"
+                },
+                {
+                  "explain": "Two outputs for one input fails the vertical line test.",
+                  "work": "Not a function."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q1d",
@@ -56,7 +122,29 @@
                 "Not a function"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A function gives exactly one output for every input.",
+                  "work": "\\(\\text{one }x\\to\\text{one }y\\)"
+                },
+                {
+                  "explain": "Start from the equation of the relation that was given.",
+                  "work": "\\(y=2\\)"
+                },
+                {
+                  "explain": "Choose an input and solve the equation for the output.",
+                  "work": "\\(x=5:\\ y=2\\)"
+                },
+                {
+                  "explain": "Count how many outputs this single input produces.",
+                  "work": "\\(\\text{only one value of }y\\)"
+                },
+                {
+                  "explain": "Every input gives one value, so it passes the test.",
+                  "work": "It is a function."
+                }
+              ]
             }
           ],
           "steps": [
@@ -91,14 +179,66 @@
               "type": "short",
               "stem": "a) For the function \\( f(x) = x^2 + 5x \\), find the values of \\( f(3) \\) and \\( f(-2) \\). (Format: 'f(3) = A, f(-2) = B')",
               "answer": "f(3) = 24, f(-2) = -6",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "To evaluate a function, replace the variable with the number.",
+                  "work": "\\(f(x)=x^2+5x\\)"
+                },
+                {
+                  "explain": "Substitute three for every variable in the rule.",
+                  "work": "\\(f(3)=3^2+5(3)\\)"
+                },
+                {
+                  "explain": "Work out the square and product, then add.",
+                  "work": "\\(f(3)=9+15=24\\)"
+                },
+                {
+                  "explain": "Substitute negative two, keeping it inside brackets.",
+                  "work": "\\(f(-2)=(-2)^2+5(-2)\\)"
+                },
+                {
+                  "explain": "Work out both terms and combine them.",
+                  "work": "\\(f(-2)=4-10=-6\\)"
+                },
+                {
+                  "explain": "State both values in the order that was asked.",
+                  "work": "\\(f(3)=24,\\ f(-2)=-6\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q3b",
               "type": "short",
               "stem": "b) For the function \\( f(x) = x^3 - 2x^2 + 4 \\), find the values of \\( f(3) \\) and \\( f(-2) \\). (Format: 'f(3) = A, f(-2) = B')",
               "answer": "f(3) = 13, f(-2) = -12",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "To evaluate a function, replace the variable with the number.",
+                  "work": "\\(f(x)=x^3-2x^2+4\\)"
+                },
+                {
+                  "explain": "Substitute three for every variable in the rule.",
+                  "work": "\\(f(3)=3^3-2(3)^2+4\\)"
+                },
+                {
+                  "explain": "Evaluate the powers first and then add.",
+                  "work": "\\(f(3)=27-18+4=13\\)"
+                },
+                {
+                  "explain": "Substitute negative two, keeping it inside brackets.",
+                  "work": "\\(f(-2)=(-2)^3-2(-2)^2+4\\)"
+                },
+                {
+                  "explain": "A negative cube is negative, but a square is positive.",
+                  "work": "\\(f(-2)=-8-8+4=-12\\)"
+                },
+                {
+                  "explain": "State both values in the order that was asked.",
+                  "work": "\\(f(3)=13,\\ f(-2)=-12\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -125,7 +265,7 @@
             {
               "id": "y11a-3j-q4a",
               "type": "mc",
-              "stem": "a) \\( f(x) = \\frac{1}{x-5} \\)",
+              "stem": "a) \\( f(x) = \\dfrac{1}{x-5} \\)",
               "options": [
                 "All real \\( x \\) except \\( x = 5 \\)",
                 "\\( x > 5 \\)",
@@ -133,7 +273,29 @@
                 "\\( x \\ge 5 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The natural domain is every input that gives an output.",
+                  "work": "\\(f(x)=\\dfrac{1}{x-5}\\)"
+                },
+                {
+                  "explain": "A fraction is undefined when its denominator is zero.",
+                  "work": "\\(x-5\\ne0\\)"
+                },
+                {
+                  "explain": "Solve this condition to find the excluded value.",
+                  "work": "\\(x\\ne5\\)"
+                },
+                {
+                  "explain": "Test the excluded value to see the problem.",
+                  "work": "\\(f(5)=\\dfrac10\\ \\text{(undefined)}\\)"
+                },
+                {
+                  "explain": "Every other real number can be used safely.",
+                  "work": "All real \\(x\\) except \\(x=5\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q4b",
@@ -146,7 +308,29 @@
                 "\\( x \\le 3 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The natural domain is every input that gives an output.",
+                  "work": "\\(f(x)=\\sqrt{x-3}\\)"
+                },
+                {
+                  "explain": "A square root needs a value that is not negative.",
+                  "work": "\\(x-3\\ge0\\)"
+                },
+                {
+                  "explain": "Add three to both sides of the inequality.",
+                  "work": "\\(x\\ge3\\)"
+                },
+                {
+                  "explain": "Check the end value, which is allowed here.",
+                  "work": "\\(f(3)=\\sqrt0=0\\)"
+                },
+                {
+                  "explain": "State the domain found from this inequality.",
+                  "work": "\\(x\\ge3\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q4c",
@@ -159,12 +343,34 @@
                 "All real \\( x \\) except \\( x = -2.5 \\)"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The natural domain is every input that gives an output.",
+                  "work": "\\(f(x)=\\sqrt{2x+5}\\)"
+                },
+                {
+                  "explain": "A square root needs a value that is not negative.",
+                  "work": "\\(2x+5\\ge0\\)"
+                },
+                {
+                  "explain": "Subtract five from both sides of the inequality.",
+                  "work": "\\(2x\\ge-5\\)"
+                },
+                {
+                  "explain": "Divide by positive two, keeping the direction.",
+                  "work": "\\(x\\ge-2.5\\)"
+                },
+                {
+                  "explain": "Check that the end value gives a zero root.",
+                  "work": "\\(f(-2.5)=\\sqrt0=0\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q4d",
               "type": "mc",
-              "stem": "d) \\( f(x) = \\frac{1}{\\sqrt{4-x}} \\)",
+              "stem": "d) \\( f(x) = \\dfrac{1}{\\sqrt{4-x}} \\)",
               "options": [
                 "\\( x < 4 \\)",
                 "\\( x \\le 4 \\)",
@@ -172,7 +378,29 @@
                 "All real \\( x \\) except \\( x = 4 \\)"
               ],
               "answer": 0,
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The natural domain is every input that gives an output.",
+                  "work": "\\(f(x)=\\dfrac{1}{\\sqrt{4-x}}\\)"
+                },
+                {
+                  "explain": "The value under the root cannot be negative.",
+                  "work": "\\(4-x\\ge0\\)"
+                },
+                {
+                  "explain": "The root is in the denominator, so cannot be zero.",
+                  "work": "\\(4-x>0\\)"
+                },
+                {
+                  "explain": "Add the variable to both sides to solve.",
+                  "work": "\\(4>x\\)"
+                },
+                {
+                  "explain": "Write the inequality with the variable first.",
+                  "work": "\\(x<4\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -205,14 +433,58 @@
               "type": "short",
               "stem": "a) For \\( F(x) = 3x + 2 \\), write down the expressions for \\( F(a) - 1 \\) and \\( F(a-1) \\). (Format: 'F(a)-1 = X, F(a-1) = Y')",
               "answer": "F(a)-1 = 3a+1, F(a-1) = 3a-1",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The first expression takes one away from the output.",
+                  "work": "\\(F(a)-1\\)"
+                },
+                {
+                  "explain": "Substitute the letter into the function first.",
+                  "work": "\\(F(a)=3a+2\\)"
+                },
+                {
+                  "explain": "Subtract one from this whole expression.",
+                  "work": "\\(F(a)-1=3a+1\\)"
+                },
+                {
+                  "explain": "The second expression changes the input instead.",
+                  "work": "\\(F(a-1)=3(a-1)+2\\)"
+                },
+                {
+                  "explain": "Expand the bracket and collect the constants.",
+                  "work": "\\(F(a-1)=3a-1\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q5b",
               "type": "short",
               "stem": "b) For \\( F(x) = x^2 - 4x - 5 \\), write down the expressions for \\( F(a) - 1 \\) and \\( F(a-1) \\). (Format: 'F(a)-1 = X, F(a-1) = Y')",
               "answer": "F(a)-1 = a^2-4a-6, F(a-1) = a^2-6a",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Substitute the letter into the function to begin.",
+                  "work": "\\(F(a)=a^2-4a-5\\)"
+                },
+                {
+                  "explain": "Subtract one from the output for the first.",
+                  "work": "\\(F(a)-1=a^2-4a-6\\)"
+                },
+                {
+                  "explain": "Replace the input with the whole bracket for the second.",
+                  "work": "\\(F(a-1)=(a-1)^2-4(a-1)-5\\)"
+                },
+                {
+                  "explain": "Expand both of the brackets carefully.",
+                  "work": "\\(a^2-2a+1-4a+4-5\\)"
+                },
+                {
+                  "explain": "Collect like terms to simplify the expression.",
+                  "work": "\\(F(a-1)=a^2-6a\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -241,14 +513,58 @@
               "type": "short",
               "stem": "a) For the line \\( y = 3x + 6 \\), find the intercepts. (Format: 'x-intercept: A, y-intercept: B')",
               "answer": "x-intercept: -2, y-intercept: 6",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The horizontal intercept occurs where the height is zero.",
+                  "work": "\\(y=0:\\ 0=3x+6\\)"
+                },
+                {
+                  "explain": "Solve this equation for the variable.",
+                  "work": "\\(3x=-6\\Rightarrow x=-2\\)"
+                },
+                {
+                  "explain": "The vertical intercept occurs where the input is zero.",
+                  "work": "\\(x=0:\\ y=3(0)+6\\)"
+                },
+                {
+                  "explain": "Work out the value of the height.",
+                  "work": "\\(y=6\\)"
+                },
+                {
+                  "explain": "Plot these two points and rule the line through them.",
+                  "work": "\\((-2,0),\\ (0,6)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q6b",
               "type": "short",
               "stem": "b) For the line \\( x - 2y + 8 = 0 \\), find the intercepts. (Format: 'x-intercept: A, y-intercept: B')",
               "answer": "x-intercept: -8, y-intercept: 4",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "The horizontal intercept occurs where the height is zero.",
+                  "work": "\\(y=0:\\ x+8=0\\)"
+                },
+                {
+                  "explain": "Solve this equation for the variable.",
+                  "work": "\\(x=-8\\)"
+                },
+                {
+                  "explain": "The vertical intercept occurs where the input is zero.",
+                  "work": "\\(x=0:\\ -2y+8=0\\)"
+                },
+                {
+                  "explain": "Solve for the height by dividing.",
+                  "work": "\\(y=4\\)"
+                },
+                {
+                  "explain": "Plot these two points and rule the line through them.",
+                  "work": "\\((-8,0),\\ (0,4)\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -283,7 +599,29 @@
                 "Slope is -4, passes through (1, -4)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A line through the origin has this general form.",
+                  "work": "\\(y=mx\\)"
+                },
+                {
+                  "explain": "Compare the given equation with that form.",
+                  "work": "\\(y=4x\\Rightarrow m=4\\)"
+                },
+                {
+                  "explain": "Choose a convenient input to find a point.",
+                  "work": "\\(x=1:\\ y=4(1)=4\\)"
+                },
+                {
+                  "explain": "This gives a second point on the line.",
+                  "work": "\\((1,4)\\)"
+                },
+                {
+                  "explain": "Join it to the origin to sketch the line.",
+                  "work": "Slope 4 through \\((1,4)\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q7b",
@@ -296,7 +634,29 @@
                 "Slope is 1/3, passes through (3, 1)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Rearrange the equation to make the height the subject.",
+                  "work": "\\(3y=-x\\)"
+                },
+                {
+                  "explain": "Divide both sides of the equation by three.",
+                  "work": "\\(y=-\\dfrac13x\\)"
+                },
+                {
+                  "explain": "The coefficient of the variable is the slope.",
+                  "work": "\\(m=-\\dfrac13\\)"
+                },
+                {
+                  "explain": "Choose an input that avoids any fractions.",
+                  "work": "\\(x=3:\\ y=-1\\)"
+                },
+                {
+                  "explain": "Join this point to the origin to sketch.",
+                  "work": "Slope \\(-\\dfrac13\\) through \\((3,-1)\\)."
+                }
+              ]
             }
           ],
           "steps": [
@@ -329,7 +689,29 @@
                 "A horizontal line passing through (0, 2)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "This equation fixes the height and allows any input.",
+                  "work": "\\(y=-2\\)"
+                },
+                {
+                  "explain": "Every point on the line has the same height.",
+                  "work": "\\((0,-2),\\ (3,-2),\\ (-5,-2)\\)"
+                },
+                {
+                  "explain": "Points at equal height form a flat line.",
+                  "work": "\\(\\text{gradient}=0\\)"
+                },
+                {
+                  "explain": "Find where it crosses the vertical axis.",
+                  "work": "\\(x=0:\\ y=-2\\)"
+                },
+                {
+                  "explain": "Describe the line with these two facts.",
+                  "work": "Horizontal line through \\((0,-2)\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q8b",
@@ -342,7 +724,29 @@
                 "A line through the origin with slope 4"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Rearrange to see which variable is fixed.",
+                  "work": "\\(x-4=0\\Rightarrow x=4\\)"
+                },
+                {
+                  "explain": "Every point on the line has this same input.",
+                  "work": "\\((4,0),\\ (4,3),\\ (4,-5)\\)"
+                },
+                {
+                  "explain": "Points with equal input form an upright line.",
+                  "work": "\\(\\text{vertical}\\)"
+                },
+                {
+                  "explain": "Find where it crosses the horizontal axis.",
+                  "work": "\\(y=0:\\ x=4\\)"
+                },
+                {
+                  "explain": "Describe the line with these two facts.",
+                  "work": "Vertical line through \\((4,0)\\)."
+                }
+              ]
             }
           ],
           "steps": [
@@ -369,28 +773,148 @@
               "type": "short",
               "stem": "a) For \\( y = x^2 + 4x - 1 \\), express in vertex form and state the vertex. (Format: 'y = (x+A)^2 - B, vertex: (X, Y)')",
               "answer": "y = (x+2)^2 - 5, vertex: (-2, -5)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the quadratic and complete the square.",
+                  "work": "\\(y=x^2+4x-1\\)"
+                },
+                {
+                  "explain": "Halve the coefficient of the linear term and square it.",
+                  "work": "\\(\\left(\\dfrac42\\right)^2=4\\)"
+                },
+                {
+                  "explain": "Add and subtract this number to keep the value.",
+                  "work": "\\(y=(x^2+4x+4)-4-1\\)"
+                },
+                {
+                  "explain": "Write the first three terms as a perfect square.",
+                  "work": "\\(y=(x+2)^2-4-1\\)"
+                },
+                {
+                  "explain": "Collect the constants to reach vertex form.",
+                  "work": "\\(y=(x+2)^2-5\\)"
+                },
+                {
+                  "explain": "Read the vertex from where the square is zero.",
+                  "work": "\\((-2,-5)\\)"
+                },
+                {
+                  "explain": "Check by substituting the vertex into the original.",
+                  "work": "\\(4-8-1=-5\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q10b",
               "type": "short",
               "stem": "b) For \\( y = -x^2 + 4x - 2 \\), express in vertex form and state the vertex. (Format: 'y = -(x-A)^2 + B, vertex: (X, Y)')",
               "answer": "y = -(x-2)^2 + 2, vertex: (2, 2)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the quadratic and complete the square.",
+                  "work": "\\(y=-(x^2-4x)-2\\)"
+                },
+                {
+                  "explain": "Halve the coefficient of the linear term and square it.",
+                  "work": "\\(\\left(\\dfrac{-4}{2}\\right)^2=4\\)"
+                },
+                {
+                  "explain": "Add and subtract this number to keep the value.",
+                  "work": "\\(y=-(x^2-4x+4-4)-2\\)"
+                },
+                {
+                  "explain": "Write the first three terms as a perfect square.",
+                  "work": "\\(y=-\\left((x-2)^2-4\\right)-2\\)"
+                },
+                {
+                  "explain": "Collect the constants to reach vertex form.",
+                  "work": "\\(y=-(x-2)^2+2\\)"
+                },
+                {
+                  "explain": "Read the vertex from where the square is zero.",
+                  "work": "\\((2,2)\\)"
+                },
+                {
+                  "explain": "Check by substituting the vertex into the original.",
+                  "work": "\\(-4+8-2=2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q10c",
               "type": "short",
               "stem": "c) For \\( y = -x^2 + 2x - 4 \\), express in vertex form and state the vertex. (Format: 'y = -(x-A)^2 - B, vertex: (X, Y)')",
               "answer": "y = -(x-1)^2 - 3, vertex: (1, -3)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the quadratic and complete the square.",
+                  "work": "\\(y=-(x^2-2x)-4\\)"
+                },
+                {
+                  "explain": "Halve the coefficient of the linear term and square it.",
+                  "work": "\\(\\left(\\dfrac{-2}{2}\\right)^2=1\\)"
+                },
+                {
+                  "explain": "Add and subtract this number to keep the value.",
+                  "work": "\\(y=-(x^2-2x+1-1)-4\\)"
+                },
+                {
+                  "explain": "Write the first three terms as a perfect square.",
+                  "work": "\\(y=-\\left((x-1)^2-1\\right)-4\\)"
+                },
+                {
+                  "explain": "Collect the constants to reach vertex form.",
+                  "work": "\\(y=-(x-1)^2-3\\)"
+                },
+                {
+                  "explain": "Read the vertex from where the square is zero.",
+                  "work": "\\((1,-3)\\)"
+                },
+                {
+                  "explain": "Check by substituting the vertex into the original.",
+                  "work": "\\(-1+2-4=-3\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q10d",
               "type": "short",
               "stem": "d) For \\( y = x^2 + 8x + 18 \\), express in vertex form and state the vertex. (Format: 'y = (x+A)^2 + B, vertex: (X, Y)')",
               "answer": "y = (x+4)^2 + 2, vertex: (-4, 2)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the quadratic and complete the square.",
+                  "work": "\\(y=x^2+8x+18\\)"
+                },
+                {
+                  "explain": "Halve the coefficient of the linear term and square it.",
+                  "work": "\\(\\left(\\dfrac82\\right)^2=16\\)"
+                },
+                {
+                  "explain": "Add and subtract this number to keep the value.",
+                  "work": "\\(y=(x^2+8x+16)-16+18\\)"
+                },
+                {
+                  "explain": "Write the first three terms as a perfect square.",
+                  "work": "\\(y=(x+4)^2-16+18\\)"
+                },
+                {
+                  "explain": "Collect the constants to reach vertex form.",
+                  "work": "\\(y=(x+4)^2+2\\)"
+                },
+                {
+                  "explain": "Read the vertex from where the square is zero.",
+                  "work": "\\((-4,2)\\)"
+                },
+                {
+                  "explain": "Check by substituting the vertex into the original.",
+                  "work": "\\(16-32+18=2\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -427,28 +951,116 @@
               "type": "short",
               "stem": "a) For \\( y = -x^2 - 4x + 1 \\), find the number of \\( x \\)-intercepts and the vertex. (Format: 'N intercepts, vertex: (X, Y)')",
               "answer": "2 intercepts, vertex: (-2, 5)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Identify the three coefficients of the quadratic.",
+                  "work": "\\(a=-1,\\ b=-4,\\ c=1\\)"
+                },
+                {
+                  "explain": "Substitute them into the discriminant formula.",
+                  "work": "\\(\\Delta=(-4)^2-4(-1)(1)=20\\)"
+                },
+                {
+                  "explain": "The sign of this value counts the intercepts.",
+                  "work": "\\(\\Delta>0:\\ 2\\ \\text{intercepts}\\)"
+                },
+                {
+                  "explain": "The axis of symmetry uses the first two coefficients.",
+                  "work": "\\(x=-\\dfrac{b}{2a}=-\\dfrac{-4}{-2}=-2\\)"
+                },
+                {
+                  "explain": "Substitute this input to find the vertex height.",
+                  "work": "\\(y=-4+8+1=5\\Rightarrow(-2,5)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q11b",
               "type": "short",
               "stem": "b) For \\( y = x^2 - 6x + 4 \\), find the number of \\( x \\)-intercepts and the vertex. (Format: 'N intercepts, vertex: (X, Y)')",
               "answer": "2 intercepts, vertex: (3, -5)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Identify the three coefficients of the quadratic.",
+                  "work": "\\(a=1,\\ b=-6,\\ c=4\\)"
+                },
+                {
+                  "explain": "Substitute them into the discriminant formula.",
+                  "work": "\\(\\Delta=(-6)^2-4(1)(4)=20\\)"
+                },
+                {
+                  "explain": "The sign of this value counts the intercepts.",
+                  "work": "\\(\\Delta>0:\\ 2\\ \\text{intercepts}\\)"
+                },
+                {
+                  "explain": "The axis of symmetry uses the first two coefficients.",
+                  "work": "\\(x=-\\dfrac{-6}{2}=3\\)"
+                },
+                {
+                  "explain": "Substitute this input to find the vertex height.",
+                  "work": "\\(y=9-18+4=-5\\Rightarrow(3,-5)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q11c",
               "type": "short",
               "stem": "c) For \\( y = x^2 - 6x + 12 \\), find the number of \\( x \\)-intercepts and the vertex. (Format: 'N intercepts, vertex: (X, Y)')",
               "answer": "0 intercepts, vertex: (3, 3)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Identify the three coefficients of the quadratic.",
+                  "work": "\\(a=1,\\ b=-6,\\ c=12\\)"
+                },
+                {
+                  "explain": "Substitute them into the discriminant formula.",
+                  "work": "\\(\\Delta=(-6)^2-4(1)(12)=-12\\)"
+                },
+                {
+                  "explain": "The sign of this value counts the intercepts.",
+                  "work": "\\(\\Delta<0:\\ 0\\ \\text{intercepts}\\)"
+                },
+                {
+                  "explain": "The axis of symmetry uses the first two coefficients.",
+                  "work": "\\(x=-\\dfrac{-6}{2}=3\\)"
+                },
+                {
+                  "explain": "Substitute this input to find the vertex height.",
+                  "work": "\\(y=9-18+12=3\\Rightarrow(3,3)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q11d",
               "type": "short",
               "stem": "d) For \\( y = -x^2 + 8x - 20 \\), find the number of \\( x \\)-intercepts and the vertex. (Format: 'N intercepts, vertex: (X, Y)')",
               "answer": "0 intercepts, vertex: (4, -4)",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Identify the three coefficients of the quadratic.",
+                  "work": "\\(a=-1,\\ b=8,\\ c=-20\\)"
+                },
+                {
+                  "explain": "Substitute them into the discriminant formula.",
+                  "work": "\\(\\Delta=8^2-4(-1)(-20)=-16\\)"
+                },
+                {
+                  "explain": "The sign of this value counts the intercepts.",
+                  "work": "\\(\\Delta<0:\\ 0\\ \\text{intercepts}\\)"
+                },
+                {
+                  "explain": "The axis of symmetry uses the first two coefficients.",
+                  "work": "\\(x=-\\dfrac{8}{-2}=4\\)"
+                },
+                {
+                  "explain": "Substitute this input to find the vertex height.",
+                  "work": "\\(y=-16+32-20=-4\\Rightarrow(4,-4)\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -485,14 +1097,62 @@
               "type": "short",
               "stem": "a) Find the \\( x \\)-intercepts of the cubic \\( y = (x-2)(x-4)(x-7) \\). (Format: 'x = A, B, C' in ascending order)",
               "answer": "x = 2, 4, 7",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Intercepts on the horizontal axis occur at zero height.",
+                  "work": "\\((x-2)(x-4)(x-7)=0\\)"
+                },
+                {
+                  "explain": "A product is zero when any factor is zero.",
+                  "work": "\\(x-2=0\\ \\Rightarrow x=2\\)"
+                },
+                {
+                  "explain": "Set the second factor equal to zero.",
+                  "work": "\\(x-4=0\\Rightarrow x=4\\)"
+                },
+                {
+                  "explain": "Set the third factor equal to zero.",
+                  "work": "\\(x-7=0\\Rightarrow x=7\\)"
+                },
+                {
+                  "explain": "List the intercepts in ascending order as asked.",
+                  "work": "\\(x=2,\\ 4,\\ 7\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q12b",
               "type": "short",
               "stem": "b) Find the \\( x \\)-intercepts of the cubic \\( y = x^2(x-4) \\) and identify which intercept is a tangent point. (Format: 'intercepts: A and B, tangent at x = C')",
               "answer": "intercepts: 0 and 4, tangent at x = 0",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Intercepts on the horizontal axis occur at zero height.",
+                  "work": "\\(x^2(x-4)=0\\)"
+                },
+                {
+                  "explain": "Set the squared factor equal to zero.",
+                  "work": "\\(x^2=0\\Rightarrow x=0\\)"
+                },
+                {
+                  "explain": "Set the other factor equal to zero.",
+                  "work": "\\(x-4=0\\Rightarrow x=4\\)"
+                },
+                {
+                  "explain": "A repeated factor makes the curve touch the axis.",
+                  "work": "\\(x=0\\ \\text{occurs twice}\\)"
+                },
+                {
+                  "explain": "Check that the sign does not change there.",
+                  "work": "\\(x=-1:\\ y=-5,\\quad x=1:\\ y=-3\\)"
+                },
+                {
+                  "explain": "State both intercepts and the point of contact.",
+                  "work": "Intercepts 0 and 4, tangent at \\(x=0\\)."
+                }
+              ]
             }
           ],
           "steps": [
@@ -519,14 +1179,58 @@
               "type": "short",
               "stem": "a) Find the center and radius of the circle \\( x^2 + y^2 = 4 \\). (Format: 'center: (X, Y), radius: R')",
               "answer": "center: (0, 0), radius: 2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Recall the equation of a circle with any centre.",
+                  "work": "\\((x-h)^2+(y-k)^2=r^2\\)"
+                },
+                {
+                  "explain": "Write the given equation in that same form.",
+                  "work": "\\((x-0)^2+(y-0)^2=4\\)"
+                },
+                {
+                  "explain": "Compare the brackets to read the centre.",
+                  "work": "\\((h,k)=(0,0)\\)"
+                },
+                {
+                  "explain": "Compare the right side to find the radius.",
+                  "work": "\\(r^2=4\\)"
+                },
+                {
+                  "explain": "A radius is a length, so take the positive root.",
+                  "work": "\\(r=2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q13b",
               "type": "short",
               "stem": "b) Find the center and radius of the circle \\( x^2 + y^2 = 16 \\). (Format: 'center: (X, Y), radius: R')",
               "answer": "center: (0, 0), radius: 4",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Recall the equation of a circle with any centre.",
+                  "work": "\\((x-h)^2+(y-k)^2=r^2\\)"
+                },
+                {
+                  "explain": "Write the given equation in that same form.",
+                  "work": "\\((x-0)^2+(y-0)^2=16\\)"
+                },
+                {
+                  "explain": "Compare the brackets to read the centre.",
+                  "work": "\\((h,k)=(0,0)\\)"
+                },
+                {
+                  "explain": "Compare the right side to find the radius.",
+                  "work": "\\(r^2=16\\)"
+                },
+                {
+                  "explain": "A radius is a length, so take the positive root.",
+                  "work": "\\(r=4\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -559,7 +1263,29 @@
                 "Domain: \\( x \\ge 0 \\), Range: \\( 0 \\le y \\le 5 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Square both sides to recognise the circle.",
+                  "work": "\\(x^2+y^2=25\\)"
+                },
+                {
+                  "explain": "This circle is centred at the origin.",
+                  "work": "\\(\\text{centre }(0,0)\\)"
+                },
+                {
+                  "explain": "The sign of the root selects one half only.",
+                  "work": "\\(y\\ge0:\\ \\text{upper half}\\)"
+                },
+                {
+                  "explain": "Read the set of horizontal values on that half.",
+                  "work": "\\(-5\\le x\\le5\\)"
+                },
+                {
+                  "explain": "Read the set of vertical values on that half.",
+                  "work": "\\(0\\le y\\le5\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q14b",
@@ -572,7 +1298,29 @@
                 "Domain: \\( 0 \\le x \\le 4 \\), Range: \\( 0 \\le y \\le 4 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Square both sides to recognise the circle.",
+                  "work": "\\(x^2+y^2=16\\)"
+                },
+                {
+                  "explain": "This circle is centred at the origin.",
+                  "work": "\\(\\text{centre }(0,0)\\)"
+                },
+                {
+                  "explain": "The sign of the root selects one half only.",
+                  "work": "\\(x\\ge0:\\ \\text{right half}\\)"
+                },
+                {
+                  "explain": "Read the set of horizontal values on that half.",
+                  "work": "\\(0\\le x\\le4\\)"
+                },
+                {
+                  "explain": "Read the set of vertical values on that half.",
+                  "work": "\\(-4\\le y\\le4\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q14c",
@@ -585,7 +1333,29 @@
                 "Domain: \\( -3 \\le x \\le 0 \\), Range: \\( 0 \\le y \\le 3 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Square both sides to recognise the circle.",
+                  "work": "\\(x^2+y^2=9\\)"
+                },
+                {
+                  "explain": "This circle is centred at the origin.",
+                  "work": "\\(\\text{centre }(0,0)\\)"
+                },
+                {
+                  "explain": "The sign of the root selects one half only.",
+                  "work": "\\(x\\le0:\\ \\text{left half}\\)"
+                },
+                {
+                  "explain": "Read the set of horizontal values on that half.",
+                  "work": "\\(-3\\le x\\le0\\)"
+                },
+                {
+                  "explain": "Read the set of vertical values on that half.",
+                  "work": "\\(-3\\le y\\le3\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q14d",
@@ -598,7 +1368,29 @@
                 "Domain: \\( 0 \\le x \\le 2 \\), Range: \\( -2 \\le y \\le 0 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Square both sides to recognise the circle.",
+                  "work": "\\(x^2+y^2=4\\)"
+                },
+                {
+                  "explain": "This circle is centred at the origin.",
+                  "work": "\\(\\text{centre }(0,0)\\)"
+                },
+                {
+                  "explain": "The sign of the root selects one half only.",
+                  "work": "\\(y\\le0:\\ \\text{lower half}\\)"
+                },
+                {
+                  "explain": "Read the set of horizontal values on that half.",
+                  "work": "\\(-2\\le x\\le2\\)"
+                },
+                {
+                  "explain": "Read the set of vertical values on that half.",
+                  "work": "\\(-2\\le y\\le0\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -637,7 +1429,29 @@
                 "Domain: \\( x \\neq 0 \\), Range: \\( y \\neq 0 \\), Asymptotes: \\( y = x, y = -x \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Division by zero is not allowed in this rule.",
+                  "work": "\\(x\\ne0\\)"
+                },
+                {
+                  "explain": "A fraction with a nonzero top is never zero.",
+                  "work": "\\(y=\\dfrac6x\\ne0\\)"
+                },
+                {
+                  "explain": "The curve grows without limit near the excluded input.",
+                  "work": "\\(x\\to0:\\ |y|\\to\\infty\\)"
+                },
+                {
+                  "explain": "Far from the origin the height approaches zero.",
+                  "work": "\\(x\\to\\pm\\infty:\\ y\\to0\\)"
+                },
+                {
+                  "explain": "Combine these facts to describe the hyperbola.",
+                  "work": "\\(x\\neq0\\), \\(y\\neq0\\), asymptotes \\(x=0\\) and \\(y=0\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q15b",
@@ -650,7 +1464,29 @@
                 "Quadrants 3 and 4"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Multiply the two coordinates of a point on the curve.",
+                  "work": "\\(xy=-6\\)"
+                },
+                {
+                  "explain": "A negative product needs coordinates of opposite sign.",
+                  "work": "\\(x>0\\Rightarrow y<0\\)"
+                },
+                {
+                  "explain": "Positive inputs therefore give a branch below the axis.",
+                  "work": "\\(\\text{quadrant 4}\\)"
+                },
+                {
+                  "explain": "Negative inputs give positive heights instead.",
+                  "work": "\\(x<0\\Rightarrow y>0\\ (\\text{quadrant 2})\\)"
+                },
+                {
+                  "explain": "State the two quadrants holding the branches.",
+                  "work": "Quadrants 2 and 4."
+                }
+              ]
             }
           ],
           "steps": [
@@ -683,7 +1519,29 @@
                 "y-intercept: (0, 0), Domain: all real x, Range: \\( y > 0 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The vertical intercept is found by using zero input.",
+                  "work": "\\(y=4^0\\)"
+                },
+                {
+                  "explain": "Any positive number to power zero is one.",
+                  "work": "\\((0,1)\\)"
+                },
+                {
+                  "explain": "A power of four can use every real index.",
+                  "work": "\\(\\text{domain: all real }x\\)"
+                },
+                {
+                  "explain": "A positive base never gives zero or negative values.",
+                  "work": "\\(4^x>0\\)"
+                },
+                {
+                  "explain": "Put the three features together for this question.",
+                  "work": "\\((0,1)\\), all real \\(x\\), \\(y>0\\)."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q16b",
@@ -696,7 +1554,29 @@
                 "It is a vertical stretch of \\( y = 2^x \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Compare the two rules by looking at the input.",
+                  "work": "\\(y=2^{-x}\\ \\text{and}\\ y=2^x\\)"
+                },
+                {
+                  "explain": "The second rule has the input made negative.",
+                  "work": "\\(f(-x)\\)"
+                },
+                {
+                  "explain": "Replacing the input by its negative reflects sideways.",
+                  "work": "\\(\\text{mirror in the }y\\text{-axis}\\)"
+                },
+                {
+                  "explain": "Test a matching pair of points to confirm.",
+                  "work": "\\(2^{-(-1)}=2,\\quad2^1=2\\)"
+                },
+                {
+                  "explain": "Both curves share the point on the axis.",
+                  "work": "\\((0,1)\\)"
+                }
+              ]
             }
           ],
           "steps": [
@@ -729,7 +1609,29 @@
                 "They have different slopes but the same y-intercept."
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Write each line in gradient and intercept form.",
+                  "work": "\\(y=mx+c\\)"
+                },
+                {
+                  "explain": "Read the gradient from each of the three lines.",
+                  "work": "\\(m=3,\\ 3,\\ 3\\)"
+                },
+                {
+                  "explain": "Equal gradients mean the lines never meet.",
+                  "work": "\\(\\text{parallel}\\)"
+                },
+                {
+                  "explain": "Read the three vertical intercepts for this question.",
+                  "work": "\\(c=0,\\ 2,\\ -2\\)"
+                },
+                {
+                  "explain": "So each line is a vertical shift of another.",
+                  "work": "Parallel lines, translated vertically."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17b",
@@ -742,7 +1644,29 @@
                 "\\( 1/3 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Gradient and intercept form shows the slope directly.",
+                  "work": "\\(y=mx+c\\)"
+                },
+                {
+                  "explain": "Read the coefficient of the first line.",
+                  "work": "\\(y=-\\dfrac13x\\Rightarrow m=-\\dfrac13\\)"
+                },
+                {
+                  "explain": "Adding two changes only the intercept.",
+                  "work": "\\(y=-\\dfrac13x+2\\)"
+                },
+                {
+                  "explain": "Subtracting two also leaves the slope unchanged.",
+                  "work": "\\(y=-\\dfrac13x-2\\)"
+                },
+                {
+                  "explain": "All three lines share the same slope.",
+                  "work": "\\(m=-\\dfrac13\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17c",
@@ -755,7 +1679,29 @@
                 "(0, -3)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The vertex form of a parabola shows its turning point.",
+                  "work": "\\(y=(x-h)^2+k\\)"
+                },
+                {
+                  "explain": "Rewrite the rule to match that form.",
+                  "work": "\\(y=(x-(-3))^2+0\\)"
+                },
+                {
+                  "explain": "Read both values of the turning point.",
+                  "work": "\\(h=-3,\\ k=0\\)"
+                },
+                {
+                  "explain": "The square is smallest when the bracket vanishes.",
+                  "work": "\\(x+3=0\\Rightarrow x=-3\\)"
+                },
+                {
+                  "explain": "Substitute to confirm the height there.",
+                  "work": "\\(y=0\\Rightarrow(-3,0)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17d",
@@ -767,8 +1713,30 @@
                 "0",
                 "1/3"
               ],
-              "answer": 3,
-              "xp": 1
+              "answer": 0,
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The vertical intercept is where the input is zero.",
+                  "work": "\\(x+y=3\\)"
+                },
+                {
+                  "explain": "Substitute zero into the chosen line.",
+                  "work": "\\(0+y=3\\)"
+                },
+                {
+                  "explain": "Solve for the height at that point.",
+                  "work": "\\(y=3\\)"
+                },
+                {
+                  "explain": "Write this as a point on the axis.",
+                  "work": "\\((0,3)\\)"
+                },
+                {
+                  "explain": "The other lines cross at different heights.",
+                  "work": "\\(0\\ \\text{and}\\ -2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17e",
@@ -781,7 +1749,29 @@
                 "It opens downwards"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Both curves are parabolas with their vertex at the origin.",
+                  "work": "\\(y=x^2,\\ y=3x^2\\)"
+                },
+                {
+                  "explain": "Compare the heights at the same input.",
+                  "work": "\\(x=1:\\ 1\\ \\text{and}\\ 3\\)"
+                },
+                {
+                  "explain": "Try another input to see the pattern.",
+                  "work": "\\(x=2:\\ 4\\ \\text{and}\\ 12\\)"
+                },
+                {
+                  "explain": "Every height is three times as large.",
+                  "work": "\\(3x^2=3\\times x^2\\)"
+                },
+                {
+                  "explain": "A taller curve at each input looks narrower.",
+                  "work": "It is narrower and steeper."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17f",
@@ -793,8 +1783,30 @@
                 "0",
                 "1/2"
               ],
-              "answer": 2,
-              "xp": 1
+              "answer": 0,
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The horizontal intercept is where the height is zero.",
+                  "work": "\\(x-y=2\\)"
+                },
+                {
+                  "explain": "Substitute zero for the height for this question.",
+                  "work": "\\(x-0=2\\)"
+                },
+                {
+                  "explain": "Simplify to find the input value.",
+                  "work": "\\(x=2\\)"
+                },
+                {
+                  "explain": "Write this as a point on the axis.",
+                  "work": "\\((2,0)\\)"
+                },
+                {
+                  "explain": "Check that the point satisfies the line.",
+                  "work": "\\(2-0=2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17g",
@@ -807,7 +1819,29 @@
                 "6 and 4"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A circle at the origin has this standard equation.",
+                  "work": "\\(x^2+y^2=r^2\\)"
+                },
+                {
+                  "explain": "Compare the first circle with that form.",
+                  "work": "\\(r^2=9\\)"
+                },
+                {
+                  "explain": "Take the positive root for its radius.",
+                  "work": "\\(r=3\\)"
+                },
+                {
+                  "explain": "Compare the second circle in the same way.",
+                  "work": "\\(r^2=4\\)"
+                },
+                {
+                  "explain": "Take the positive root for the second radius.",
+                  "work": "\\(r=2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17h",
@@ -820,7 +1854,29 @@
                 "The y-axis"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A reflection in this kind of line swaps coordinates.",
+                  "work": "\\((a,b)\\to(b,a)\\)"
+                },
+                {
+                  "explain": "Choose a point that lies on the first line.",
+                  "work": "\\(y=4x:\\ (1,4)\\)"
+                },
+                {
+                  "explain": "Swap the two coordinates of that point.",
+                  "work": "\\((4,1)\\)"
+                },
+                {
+                  "explain": "Check that it lies on the second line.",
+                  "work": "\\(4=4(1)\\)"
+                },
+                {
+                  "explain": "Swapping coordinates is reflection in this line.",
+                  "work": "\\(y=x\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17i",
@@ -833,7 +1889,29 @@
                 "They rise at the same rate"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Compare the three curves at the same positive input.",
+                  "work": "\\(x=1:\\ 1.5,\\ 2.5,\\ 3.5\\)"
+                },
+                {
+                  "explain": "Try a larger input to see the gap grow.",
+                  "work": "\\(x=2:\\ 2.25,\\ 6.25,\\ 12.25\\)"
+                },
+                {
+                  "explain": "All three pass through the same point first.",
+                  "work": "\\(a^0=1\\)"
+                },
+                {
+                  "explain": "A larger base grows faster for positive inputs.",
+                  "work": "\\(3.5>2.5>1.5\\)"
+                },
+                {
+                  "explain": "Choose the curve with the largest base.",
+                  "work": "\\(y=3.5^x\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17j",
@@ -846,7 +1924,29 @@
                 "0"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The vertical intercept occurs when the input is zero.",
+                  "work": "\\(y=6-2x\\)"
+                },
+                {
+                  "explain": "Substitute zero for the variable for this question.",
+                  "work": "\\(y=6-2(0)\\)"
+                },
+                {
+                  "explain": "The product with zero disappears for this question.",
+                  "work": "\\(y=6-0\\)"
+                },
+                {
+                  "explain": "State the height where the line crosses.",
+                  "work": "\\(y=6\\)"
+                },
+                {
+                  "explain": "This matches the constant term of the rule.",
+                  "work": "\\((0,6)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17k",
@@ -859,7 +1959,29 @@
                 "1 and 5"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Intercepts on the horizontal axis have zero height.",
+                  "work": "\\(x^2-5x=0\\)"
+                },
+                {
+                  "explain": "Take out the common factor from both terms.",
+                  "work": "\\(x(x-5)=0\\)"
+                },
+                {
+                  "explain": "Set the first factor equal to zero.",
+                  "work": "\\(x=0\\)"
+                },
+                {
+                  "explain": "Set the second factor equal to zero.",
+                  "work": "\\(x-5=0\\Rightarrow x=5\\)"
+                },
+                {
+                  "explain": "Check the second value in the rule.",
+                  "work": "\\(25-25=0\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17l",
@@ -872,7 +1994,29 @@
                 "None of them"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The sign of the squared term decides the opening.",
+                  "work": "\\(y=ax^2+c\\)"
+                },
+                {
+                  "explain": "A negative coefficient makes the parabola open downward.",
+                  "work": "\\(a<0\\)"
+                },
+                {
+                  "explain": "Check the first rule in the list.",
+                  "work": "\\(x^2-4:\\ a=1\\ (\\text{up})\\)"
+                },
+                {
+                  "explain": "Check the other three rules in turn.",
+                  "work": "\\(4-x^2,\\ 9-x^2,\\ -4-x^2:\\ a=-1\\)"
+                },
+                {
+                  "explain": "List every parabola that opens downward.",
+                  "work": "The last three open downwards."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17m",
@@ -885,7 +2029,29 @@
                 "(1, 3)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The vertex form shows the turning point directly.",
+                  "work": "\\(y=(x-h)^2+k\\)"
+                },
+                {
+                  "explain": "Rewrite the bracket to match that form.",
+                  "work": "\\(y=(x-(-1))^2+(-3)\\)"
+                },
+                {
+                  "explain": "Read the two values from the form.",
+                  "work": "\\(h=-1,\\ k=-3\\)"
+                },
+                {
+                  "explain": "The square is smallest when the bracket is zero.",
+                  "work": "\\(x=-1\\)"
+                },
+                {
+                  "explain": "Substitute to confirm the lowest height.",
+                  "work": "\\(y=0-3=-3\\Rightarrow(-1,-3)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17n",
@@ -898,7 +2064,29 @@
                 "-1 and -8"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Zeroes are the inputs that give zero output.",
+                  "work": "\\(x^2-6x+8=0\\)"
+                },
+                {
+                  "explain": "Find two numbers with this product and sum.",
+                  "work": "\\((-2)(-4)=8,\\ -2-4=-6\\)"
+                },
+                {
+                  "explain": "Write the quadratic in factorised form.",
+                  "work": "\\((x-2)(x-4)=0\\)"
+                },
+                {
+                  "explain": "Set each factor equal to zero.",
+                  "work": "\\(x=2\\quad\\text{or}\\quad x=4\\)"
+                },
+                {
+                  "explain": "Check one of the zeroes by substitution.",
+                  "work": "\\(4-12+8=0\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17o",
@@ -911,7 +2099,29 @@
                 "\\( y \\le 0 \\)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Square both sides to recognise the underlying circle.",
+                  "work": "\\(x^2+y^2=9\\)"
+                },
+                {
+                  "explain": "The radius of this circle is three.",
+                  "work": "\\(r=3\\)"
+                },
+                {
+                  "explain": "The negative sign keeps only the lower half.",
+                  "work": "\\(y\\le0\\)"
+                },
+                {
+                  "explain": "Find the lowest point of the semicircle.",
+                  "work": "\\(x=0:\\ y=-3\\)"
+                },
+                {
+                  "explain": "Find the highest points at both ends.",
+                  "work": "\\(x=\\pm3:\\ y=0\\Rightarrow-3\\le y\\le0\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17p",
@@ -924,7 +2134,29 @@
                 "Quadrants 3 and 4"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Multiply the two coordinates of a point on the curve.",
+                  "work": "\\(xy=-2\\)"
+                },
+                {
+                  "explain": "A negative product needs coordinates of opposite sign.",
+                  "work": "\\(x>0\\Rightarrow y<0\\)"
+                },
+                {
+                  "explain": "Positive inputs therefore give a branch below the axis.",
+                  "work": "\\(\\text{quadrant 4}\\)"
+                },
+                {
+                  "explain": "Negative inputs give positive heights instead.",
+                  "work": "\\(x<0\\Rightarrow y>0\\ (\\text{quadrant 2})\\)"
+                },
+                {
+                  "explain": "State the two quadrants holding the branches.",
+                  "work": "Quadrants 2 and 4."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17q",
@@ -937,7 +2169,29 @@
                 "All real x"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "A square root needs a value that is not negative.",
+                  "work": "\\(2-x\\ge0\\)"
+                },
+                {
+                  "explain": "Add the variable to both sides.",
+                  "work": "\\(2\\ge x\\)"
+                },
+                {
+                  "explain": "Write the inequality with the variable first.",
+                  "work": "\\(x\\le2\\)"
+                },
+                {
+                  "explain": "Check the end value, which gives zero.",
+                  "work": "\\(x=2:\\ \\sqrt0=0\\)"
+                },
+                {
+                  "explain": "Check a larger value, which is not allowed.",
+                  "work": "\\(x=3:\\ \\sqrt{-1}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17r",
@@ -950,7 +2204,29 @@
                 "(0, -2)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "This is the basic cubic moved sideways.",
+                  "work": "\\(y=(x+2)^3\\)"
+                },
+                {
+                  "explain": "The basic cubic has its inflection at the origin.",
+                  "work": "\\(y=x^3:\\ (0,0)\\)"
+                },
+                {
+                  "explain": "Adding two inside moves the graph left.",
+                  "work": "\\(2\\ \\text{units left}\\)"
+                },
+                {
+                  "explain": "Move the special point in the same way.",
+                  "work": "\\((0,0)\\to(-2,0)\\)"
+                },
+                {
+                  "explain": "Substitute to confirm the point is on the curve.",
+                  "work": "\\((-2+2)^3=0\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17s",
@@ -963,7 +2239,29 @@
                 "(-2, 0)"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "An even power is never negative for real inputs.",
+                  "work": "\\(x^4\\ge0\\)"
+                },
+                {
+                  "explain": "So the smallest value happens at zero input.",
+                  "work": "\\(x=0\\)"
+                },
+                {
+                  "explain": "Substitute that input into the rule.",
+                  "work": "\\(y=0^4-2=-2\\)"
+                },
+                {
+                  "explain": "Subtracting two moves the graph down.",
+                  "work": "\\((0,0)\\to(0,-2)\\)"
+                },
+                {
+                  "explain": "State the turning point of the curve.",
+                  "work": "\\((0,-2)\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q17t",
@@ -976,7 +2274,29 @@
                 "They do not have the same graph"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Write the fraction base as a negative power.",
+                  "work": "\\(\\dfrac13=3^{-1}\\)"
+                },
+                {
+                  "explain": "Replace the base in the second rule.",
+                  "work": "\\(\\left(\\dfrac13\\right)^x=(3^{-1})^x\\)"
+                },
+                {
+                  "explain": "Multiply the indices using the power law.",
+                  "work": "\\((3^{-1})^x=3^{-x}\\)"
+                },
+                {
+                  "explain": "Both rules now look exactly the same.",
+                  "work": "\\(\\left(\\dfrac13\\right)^x=3^{-x}\\)"
+                },
+                {
+                  "explain": "Equal rules for every input give one graph.",
+                  "work": "So the graphs are identical."
+                }
+              ]
             }
           ],
           "steps": [
@@ -996,21 +2316,87 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "x = km",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Direct variation means one quantity is a multiple of another.",
+                  "work": "\\(x\\propto m\\)"
+                },
+                {
+                  "explain": "Replace the variation sign using a constant.",
+                  "work": "\\(x=km\\)"
+                },
+                {
+                  "explain": "Here the length change depends on the mass.",
+                  "work": "\\(x:\\ \\text{change in length},\\ m:\\ \\text{mass}\\)"
+                },
+                {
+                  "explain": "Zero mass should give zero change.",
+                  "work": "\\(m=0\\Rightarrow x=0\\)"
+                },
+                {
+                  "explain": "Write the required algebraic statement for this question.",
+                  "work": "\\(x=km\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q18b",
               "type": "short",
               "stem": "b) For a certain spring, \\( x = 3\\text{ cm} \\) when \\( m = 4\\text{ kg} \\). Evaluate \\( k \\) and write its value with units. (Format: 'k = C cm/kg')",
               "answer": "k = 0.75 cm/kg",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation.",
+                  "work": "\\(x=km\\)"
+                },
+                {
+                  "explain": "Substitute the measured length and mass.",
+                  "work": "\\(3=k\\times4\\)"
+                },
+                {
+                  "explain": "Divide both sides by the mass.",
+                  "work": "\\(k=\\dfrac34=0.75\\)"
+                },
+                {
+                  "explain": "Divide the units in the same way.",
+                  "work": "\\(\\text{cm}\\div\\text{kg}\\)"
+                },
+                {
+                  "explain": "State the constant together with its units.",
+                  "work": "\\(k=0.75\\ \\text{cm per kg}\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q18c",
               "type": "short",
               "stem": "c) What will be the change in length of the spring in cm when \\( m = 6\\text{ kg} \\)?",
               "answer": "4.5",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the equation with the constant just found.",
+                  "work": "\\(x=km\\)"
+                },
+                {
+                  "explain": "The constant comes from three centimetres for four kilograms.",
+                  "work": "\\(k=0.75\\)"
+                },
+                {
+                  "explain": "Substitute the new mass into the equation.",
+                  "work": "\\(x=0.75\\times6\\)"
+                },
+                {
+                  "explain": "Multiply to find the change in length.",
+                  "work": "\\(x=4.5\\)"
+                },
+                {
+                  "explain": "Check the ratio is the same as before.",
+                  "work": "\\(\\dfrac{4.5}{6}=0.75\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q18d",
@@ -1023,7 +2409,29 @@
                 "It remains unchanged"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the direct variation equation.",
+                  "work": "\\(x=km\\)"
+                },
+                {
+                  "explain": "Replace the mass with twice the mass.",
+                  "work": "\\(x_{new}=k(2m)\\)"
+                },
+                {
+                  "explain": "Rearrange the order of the factors.",
+                  "work": "\\(x_{new}=2(km)\\)"
+                },
+                {
+                  "explain": "Recognise the original length change inside.",
+                  "work": "\\(x_{new}=2x\\)"
+                },
+                {
+                  "explain": "So the change in length doubles.",
+                  "work": "It is doubled."
+                }
+              ]
             }
           ],
           "steps": [
@@ -1060,7 +2468,29 @@
                 "Distance is independent of time"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Start with the formula that links the quantities.",
+                  "work": "\\(D=S\\times T\\)"
+                },
+                {
+                  "explain": "Hold the speed fixed as a constant.",
+                  "work": "\\(D=kT\\)"
+                },
+                {
+                  "explain": "This has the form of direct variation.",
+                  "work": "\\(D\\propto T\\)"
+                },
+                {
+                  "explain": "Test by doubling the time taken.",
+                  "work": "\\(S(2T)=2D\\)"
+                },
+                {
+                  "explain": "Describe the relationship in words for this question.",
+                  "work": "Distance varies directly with time."
+                }
+              ]
             },
             {
               "id": "y11a-3j-q19b",
@@ -1073,7 +2503,29 @@
                 "There is no inverse variation in this formula"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Inverse variation has a constant divided by a variable.",
+                  "work": "\\(y=\\dfrac kx\\)"
+                },
+                {
+                  "explain": "Start with the distance formula for this question.",
+                  "work": "\\(D=S\\times T\\)"
+                },
+                {
+                  "explain": "Hold the distance fixed at a constant value.",
+                  "work": "\\(S\\times T=D\\)"
+                },
+                {
+                  "explain": "Make the speed the subject of the formula.",
+                  "work": "\\(S=\\dfrac DT\\)"
+                },
+                {
+                  "explain": "So speed varies inversely with the time.",
+                  "work": "\\(S\\propto\\dfrac1T\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q19c",
@@ -1086,7 +2538,29 @@
                 "It remains unchanged"
               ],
               "answer": 0,
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "Use the inverse relationship with constant distance.",
+                  "work": "\\(S=\\dfrac DT\\)"
+                },
+                {
+                  "explain": "Replace the time with twice the time.",
+                  "work": "\\(S_{new}=\\dfrac{D}{2T}\\)"
+                },
+                {
+                  "explain": "Take the factor of one half outside.",
+                  "work": "\\(S_{new}=\\dfrac12\\times\\dfrac DT\\)"
+                },
+                {
+                  "explain": "Recognise the original speed in this expression.",
+                  "work": "\\(S_{new}=\\dfrac12S\\)"
+                },
+                {
+                  "explain": "So the speed becomes half as large.",
+                  "work": "It will be halved."
+                }
+              ]
             }
           ],
           "steps": [
@@ -1115,21 +2589,87 @@
               "type": "short",
               "stem": "a) Write this algebraically using \\( k \\) as the constant of proportionality.",
               "answer": "R = kV^2",
-              "xp": 1
+              "xp": 1,
+              "steps": [
+                {
+                  "explain": "The range is proportional to the square of speed.",
+                  "work": "\\(R\\propto V^2\\)"
+                },
+                {
+                  "explain": "Replace the variation sign using a constant.",
+                  "work": "\\(R=kV^2\\)"
+                },
+                {
+                  "explain": "The square applies only to the speed.",
+                  "work": "\\(V^2=V\\times V\\)"
+                },
+                {
+                  "explain": "A zero speed should give zero range.",
+                  "work": "\\(V=0\\Rightarrow R=0\\)"
+                },
+                {
+                  "explain": "Write the required algebraic statement for this question.",
+                  "work": "\\(R=kV^2\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q20b",
               "type": "short",
               "stem": "b) It is found that \\( R = 4.802\\text{ m} \\) when \\( V = 8\\text{ m s}^{-1} \\). Evaluate \\( k \\) correct to four significant figures.",
               "answer": "0.07503",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Start with the variation equation for the range.",
+                  "work": "\\(R=kV^2\\)"
+                },
+                {
+                  "explain": "Substitute the measured range and speed.",
+                  "work": "\\(4.802=k\\times8^2\\)"
+                },
+                {
+                  "explain": "Work out the square of the speed.",
+                  "work": "\\(4.802=64k\\)"
+                },
+                {
+                  "explain": "Divide both sides by this number.",
+                  "work": "\\(k=\\dfrac{4.802}{64}=0.07503125\\)"
+                },
+                {
+                  "explain": "Round to four significant figures as asked.",
+                  "work": "\\(k\\approx0.07503\\)"
+                }
+              ]
             },
             {
               "id": "y11a-3j-q20c",
               "type": "short",
               "stem": "c) What is \\( R \\) when \\( V = 12\\text{ m s}^{-1} \\)? Give your answer correct to 2 decimal places.",
               "answer": "10.80",
-              "xp": 2
+              "xp": 2,
+              "steps": [
+                {
+                  "explain": "Use the variation equation with the constant found.",
+                  "work": "\\(R=kV^2\\)"
+                },
+                {
+                  "explain": "Keep the unrounded constant for accuracy.",
+                  "work": "\\(k=0.07503125\\)"
+                },
+                {
+                  "explain": "Substitute the new speed into the equation.",
+                  "work": "\\(R=0.07503125\\times12^2\\)"
+                },
+                {
+                  "explain": "Work out the square and then multiply.",
+                  "work": "\\(R=0.07503125\\times144=10.8045\\)"
+                },
+                {
+                  "explain": "Round the range to two decimal places.",
+                  "work": "\\(R\\approx10.80\\ \\text{m}\\)"
+                }
+              ]
             }
           ],
           "steps": [
