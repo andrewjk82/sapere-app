@@ -1207,6 +1207,67 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-e1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The graph of \\(y=f(x)\\) has been drawn to scale for \\(0\\le x\\le8\\). Which of the following integrals has the greatest value?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"150.0\" x2=\"393.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"400.0,150.0 392.0,153.2 392.0,146.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"212.0\" x2=\"45.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,10.0 48.2,18.0 41.8,18.0\" fill=\"#1e293b\"/><text x=\"408.0\" y=\"154.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"45.0\" y=\"8.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><text x=\"33.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><line x1=\"85.0\" y1=\"147.0\" x2=\"85.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"125.0\" y1=\"147.0\" x2=\"125.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"165.0\" y1=\"147.0\" x2=\"165.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"205.0\" y1=\"147.0\" x2=\"205.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"245.0\" y1=\"147.0\" x2=\"245.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"245.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><line x1=\"285.0\" y1=\"147.0\" x2=\"285.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"325.0\" y1=\"147.0\" x2=\"325.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"325.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7</text><line x1=\"365.0\" y1=\"147.0\" x2=\"365.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><path d=\"M45 70 C55 52 68 34 85 34 C100 34 105 55 109 80 C113 110 118 135 125 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M125 150 C140 182 172 204 205 204 C240 204 270 182 285 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M285 150 C292 136 308 130 327 131 C347 132 360 140 365 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"155.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = f(x)</text></svg>"
+          },
+          "hint": "Area above the axis counts positive, below counts negative.",
+          "steps": [
+            {
+              "explain": "A definite integral adds signed area: above the axis is positive and below is negative.",
+              "work": "\\(\\displaystyle\\int f\\,dx=A_{\\text{above}}-A_{\\text{below}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M45 70 C55 52 68 34 85 34 C100 34 105 55 109 80 C113 110 118 135 125 150 L45 150 Z\" fill=\"#bbf7d0\"/><path d=\"M125 150 C140 182 172 204 205 204 C240 204 270 182 285 150 Z\" fill=\"#fecaca\"/><path d=\"M285 150 C292 136 308 130 327 131 C347 132 360 140 365 150 Z\" fill=\"#bbf7d0\"/><line x1=\"10.0\" y1=\"150.0\" x2=\"393.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"400.0,150.0 392.0,153.2 392.0,146.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"212.0\" x2=\"45.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,10.0 48.2,18.0 41.8,18.0\" fill=\"#1e293b\"/><text x=\"408.0\" y=\"154.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"45.0\" y=\"8.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text><text x=\"33.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><line x1=\"85.0\" y1=\"147.0\" x2=\"85.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><line x1=\"125.0\" y1=\"147.0\" x2=\"125.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"165.0\" y1=\"147.0\" x2=\"165.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><line x1=\"205.0\" y1=\"147.0\" x2=\"205.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><line x1=\"245.0\" y1=\"147.0\" x2=\"245.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"245.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5</text><line x1=\"285.0\" y1=\"147.0\" x2=\"285.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6</text><line x1=\"325.0\" y1=\"147.0\" x2=\"325.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"325.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">7</text><line x1=\"365.0\" y1=\"147.0\" x2=\"365.0\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"365.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">8</text><path d=\"M45 70 C55 52 68 34 85 34 C100 34 105 55 109 80 C113 110 118 135 125 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M125 150 C140 182 172 204 205 204 C240 204 270 182 285 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M285 150 C292 136 308 130 327 131 C347 132 360 140 365 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"155.0\" y=\"62.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = f(x)</text><text x=\"80.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"18\" font-weight=\"600\" fill=\"#059669\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+</text><text x=\"205.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"18\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−</text><text x=\"330.0\" y=\"145.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">+</text></svg>"
+              }
+            },
+            {
+              "explain": "From 0 to 2 the curve is above the axis, so the integral keeps growing.",
+              "work": "\\(\\displaystyle\\int_0^2f>\\int_0^1f\\)"
+            },
+            {
+              "explain": "From 2 to 6 the curve is below, removing a large area.",
+              "work": "\\(\\text{area below is large}\\)"
+            },
+            {
+              "explain": "From 6 to 8 only a small positive area is added back, far less than what was removed.",
+              "work": "\\(\\text{small gain}<\\text{large loss}\\)"
+            },
+            {
+              "explain": "So the integral from 0 to 2 is the greatest.",
+              "work": "\\(\\displaystyle\\int_0^2f(x)\\,dx\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A stops too early. C and D include the large negative area."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "greatest value",
+              "note": "Signed area."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^1f(x)\\,dx\\)",
+            "\\(\\displaystyle\\int_0^2f(x)\\,dx\\)",
+            "\\(\\displaystyle\\int_0^7f(x)\\,dx\\)",
+            "\\(\\displaystyle\\int_0^8f(x)\\,dx\\)"
+          ],
+          "answer": 1
         }
       ]
     }

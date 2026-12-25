@@ -1978,6 +1978,65 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sth2021-e1-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the equation of the line which is parallel to \\(2x+y-3=0\\) and passes through \\((2,1)\\). Leave your answer in general form.",
+          "hint": "Parallel lines have the same gradient.",
+          "steps": [
+            {
+              "explain": "Make y the subject to read the gradient.",
+              "work": "\\(y=-2x+3\\)\n\\(m=-2\\)"
+            },
+            {
+              "explain": "A parallel line has the same gradient. Use point-gradient form.",
+              "work": "\\(y-y_1=m(x-x_1)\\)"
+            },
+            {
+              "explain": "Substitute the point (2, 1).",
+              "work": "\\(y-1=-2(x-2)\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(y-1=-2x+4\\)"
+            },
+            {
+              "explain": "Move everything to one side.",
+              "work": "\\(2x+y-5=0\\)"
+            },
+            {
+              "explain": "Check the point.",
+              "work": "\\(2(2)+1-5=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B has the wrong sign. C is perpendicular. D has gradient 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallel",
+              "note": "Same gradient."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2x+y-5=0\\)",
+            "\\(2x+y+5=0\\)",
+            "\\(x-2y=0\\)",
+            "\\(2x-y-3=0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -3502,6 +3561,57 @@
           ],
           "manual": true,
           "xp": 4
+        },
+        {
+          "id": "sth2021-e1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following expressions is a correct factorisation of \\(x^3-27\\)?",
+          "hint": "This is a difference of two cubes.",
+          "steps": [
+            {
+              "explain": "Recognise both terms as cubes.",
+              "work": "\\(x^3-27=x^3-3^3\\)"
+            },
+            {
+              "explain": "Use the difference of cubes formula.",
+              "work": "\\(a^3-b^3=(a-b)(a^2+ab+b^2)\\)"
+            },
+            {
+              "explain": "Substitute a = x and b = 3.",
+              "work": "\\((x-3)(x^2+3x+9)\\)"
+            },
+            {
+              "explain": "Check by expanding: the middle terms cancel.",
+              "work": "\\(x^3+3x^2+9x-3x^2-9x-27=x^3-27\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and D leave x or x² terms behind when expanded."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "factorisation",
+              "note": "Difference of cubes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\((x-3)(x^2-3x+9)\\)",
+            "\\((x-3)(x^2-6x+9)\\)",
+            "\\((x-3)(x^2+3x+9)\\)",
+            "\\((x-3)(x^2+6x+9)\\)"
+          ],
+          "answer": 2
         }
       ]
     },

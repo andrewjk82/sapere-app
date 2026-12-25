@@ -17775,6 +17775,124 @@
             "\\(60t+\\dfrac{50e^{kt}}{k}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "sth2021-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A salad, which is initially at a temperature of \\(25^\\circ C\\), is placed in a refrigerator that has a constant temperature of \\(3^\\circ C\\). The cooling rate of the salad is proportional to the difference between the temperature in the refrigerator and the temperature, \\(T\\), of the salad. That is \\(T\\) satisfies the equation \\(\\dfrac{dT}{dt}=-k(T-3)\\) where \\(t\\) is the number of minutes after the salad is placed in the refrigerator.",
+          "parts": [
+            {
+              "id": "sth2021-e1-q13ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(T=3+Ae^{-kt}\\) satisfies this equation.",
+              "hint": "Differentiate T.",
+              "steps": [
+                {
+                  "explain": "Differentiate the proposed solution. The constant 3 disappears.",
+                  "work": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}\\)"
+                },
+                {
+                  "explain": "Rearrange the solution to express the exponential part.",
+                  "work": "\\(Ae^{-kt}=T-3\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{dT}{dt}=-k(T-3)\\)"
+                },
+                {
+                  "explain": "This matches the given equation.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "satisfies",
+                  "note": "Differentiate and substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}=-k(T-3)\\).",
+              "manual": true
+            },
+            {
+              "id": "sth2021-e1-q13aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The temperature of the salad is \\(11^\\circ C\\) after \\(10\\) minutes. Find the temperature of the salad after \\(15\\) minutes, correct to \\(1\\) decimal place.",
+              "hint": "Find A from the start and k from the 10 minute reading.",
+              "steps": [
+                {
+                  "explain": "At t = 0 the temperature is 25.",
+                  "work": "\\(25=3+A\\Rightarrow A=22\\)"
+                },
+                {
+                  "explain": "Use T = 11 at t = 10.",
+                  "work": "\\(11=3+22e^{-10k}\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{-10k}=\\dfrac{8}{22}=\\dfrac{4}{11}\\)"
+                },
+                {
+                  "explain": "Take logarithms.",
+                  "work": "\\(k=-\\dfrac1{10}\\ln\\dfrac4{11}\\)"
+                },
+                {
+                  "explain": "At t = 15 the exponential is the 10 minute value to the power 1.5.",
+                  "work": "\\(T=3+22\\left(\\dfrac4{11}\\right)^{\\frac32}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(T\\approx7.8^\\circ C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B assumes a straight line drop. C and D use wrong powers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "after",
+                  "note": "Cooling is exponential."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(7.8^\\circ C\\)",
+                "\\(7.0^\\circ C\\)",
+                "\\(5.9^\\circ C\\)",
+                "\\(9.5^\\circ C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13a",
+            "origin": "teacher"
+          }
         }
       ]
     }

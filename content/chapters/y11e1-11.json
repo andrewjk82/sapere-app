@@ -7304,6 +7304,120 @@
             "\\(Q(a)\\ne0\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2021-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which polynomial has a multiple zero at \\(x=2\\)",
+          "hint": "A multiple zero makes both P(x) and P′(x) zero.",
+          "steps": [
+            {
+              "explain": "A multiple zero means P(2) = 0 and also P′(2) = 0.",
+              "work": "\\(P(2)=0,\\ P'(2)=0\\)"
+            },
+            {
+              "explain": "Test each polynomial at x = 2.",
+              "work": "\\(A:16\\qquad B:4\\qquad C:0\\qquad D:20\\)"
+            },
+            {
+              "explain": "Only C vanishes. Check its derivative.",
+              "work": "\\(P'(x)=3x^2-10x+8\\)"
+            },
+            {
+              "explain": "Substitute x = 2.",
+              "work": "\\(12-20+8=0\\)"
+            },
+            {
+              "explain": "So x = 2 is a double zero.",
+              "work": "\\(P(x)=(x-2)^2(x-1)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and D are not even zero at x = 2."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "multiple zero",
+              "note": "Test P and P′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x^3+3x^2-4\\)",
+            "\\(x^3-3x+2\\)",
+            "\\(x^3-5x^2+8x-4\\)",
+            "\\(x^3+3x^2+x-2\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2021-e1-q13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let \\(P(x)=x^3+ax^2+bx+5\\) where \\(a\\) and \\(b\\) are real numbers. Find the values of \\(a\\) and \\(b\\) given that \\((x-1)^2\\) is a factor of \\(P(x)\\).",
+          "hint": "A repeated factor makes P(1) and P′(1) zero.",
+          "steps": [
+            {
+              "explain": "Because (x − 1)² is a factor, x = 1 is a double zero.",
+              "work": "\\(P(1)=0,\\ P'(1)=0\\)"
+            },
+            {
+              "explain": "Use P(1) = 0.",
+              "work": "\\(1+a+b+5=0\\Rightarrow a+b=-6\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(P'(x)=3x^2+2ax+b\\)"
+            },
+            {
+              "explain": "Use P′(1) = 0.",
+              "work": "\\(3+2a+b=0\\Rightarrow 2a+b=-3\\)"
+            },
+            {
+              "explain": "Subtract the first equation from the second.",
+              "work": "\\(a=3\\)"
+            },
+            {
+              "explain": "Back substitute.",
+              "work": "\\(b=-9\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B satisfies only the first equation. C swaps the values. D has the wrong sign of b."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is a factor",
+              "note": "Use the derivative too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(a=3,\\ b=-9\\)",
+            "\\(a=-3,\\ b=-3\\)",
+            "\\(a=-9,\\ b=3\\)",
+            "\\(a=3,\\ b=9\\)"
+          ],
+          "answer": 0
         }
       ]
     },

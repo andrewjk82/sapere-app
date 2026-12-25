@@ -5105,6 +5105,124 @@
             "\\(\\dfrac{y+x\\sqrt{1-y^2}}{\\sqrt{1+x^2}}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the domain of \\(y=\\cos^{-1}\\left(\\dfrac{3x}{2}\\right)\\)?",
+          "hint": "The input of inverse cosine lies from −1 to 1.",
+          "steps": [
+            {
+              "explain": "Inverse cosine only accepts inputs between −1 and 1, including both ends.",
+              "work": "\\(-1\\le\\dfrac{3x}{2}\\le1\\)"
+            },
+            {
+              "explain": "Multiply all three parts by 2.",
+              "work": "\\(-2\\le3x\\le2\\)"
+            },
+            {
+              "explain": "Divide by 3.",
+              "work": "\\(-\\dfrac23\\le x\\le\\dfrac23\\)"
+            },
+            {
+              "explain": "The end values are allowed, so use square brackets.",
+              "work": "\\(x\\in\\left[-\\dfrac23,\\dfrac23\\right]\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B leaves out the ends. C and D invert the fraction."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Solve −1 ≤ inside ≤ 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x\\in\\left[-\\dfrac23,\\dfrac23\\right]\\)",
+            "\\(x\\in\\left(-\\dfrac23,\\dfrac23\\right)\\)",
+            "\\(x\\in\\left[-\\dfrac32,\\dfrac32\\right]\\)",
+            "\\(x\\in\\left(-\\dfrac32,\\dfrac32\\right)\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-e1-q14d",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the six solutions of the equation: \\(\\sin(2\\cos^{-1}(\\cot(2\\tan^{-1}x)))=0\\). Give your answers as simplified surds.",
+          "hint": "Simplify the inside to an expression in x first.",
+          "steps": [
+            {
+              "explain": "Let α = tan⁻¹x, so tan α = x, and use the double angle formula for tangent.",
+              "work": "\\(\\cot2\\alpha=\\dfrac{1-\\tan^2\\alpha}{2\\tan\\alpha}=\\dfrac{1-x^2}{2x}\\)"
+            },
+            {
+              "explain": "Call this c. The equation becomes a sine of twice an inverse cosine.",
+              "work": "\\(\\beta=\\cos^{-1}c,\\quad\\sin2\\beta=0\\)"
+            },
+            {
+              "explain": "Inverse cosine gives β from 0 to π, so 2β runs from 0 to 2π. The sine is zero at 0, π and 2π.",
+              "work": "\\(\\beta=0,\\ \\dfrac{\\pi}{2},\\ \\pi\\)"
+            },
+            {
+              "explain": "So the value of c is 1, 0 or −1.",
+              "work": "\\(c=1,\\ 0,\\ -1\\)"
+            },
+            {
+              "explain": "Case c = 0.",
+              "work": "\\(1-x^2=0\\Rightarrow x=\\pm1\\)"
+            },
+            {
+              "explain": "Case c = 1.",
+              "work": "\\(x^2+2x-1=0\\Rightarrow x=-1\\pm\\sqrt2\\)"
+            },
+            {
+              "explain": "Case c = −1.",
+              "work": "\\(x^2-2x-1=0\\Rightarrow x=1\\pm\\sqrt2\\)"
+            },
+            {
+              "explain": "Collect the six values.",
+              "work": "\\(x=\\pm1,\\ \\pm(\\sqrt2+1),\\ \\pm(\\sqrt2-1)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other sets do not make c equal to −1, 0 or 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "six solutions",
+              "note": "c must be −1, 0 or 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "14d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\pm1,\\ \\pm(\\sqrt2+1),\\ \\pm(\\sqrt2-1)\\)",
+            "\\(x=\\pm1,\\ \\pm\\sqrt2,\\ \\pm\\sqrt3\\)",
+            "\\(x=0,\\ \\pm1,\\ \\pm(\\sqrt2+1)\\)",
+            "\\(x=\\pm1,\\ \\pm(\\sqrt3+2),\\ \\pm(\\sqrt3-2)\\)"
+          ],
+          "answer": 0
         }
       ]
     }

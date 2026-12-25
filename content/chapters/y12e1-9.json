@@ -6847,6 +6847,57 @@
             "\\(28\\underset{\\sim}{i}+96\\underset{\\sim}{j}\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "sth2021-e1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which one of the following vectors is parallel to the vector \\(\\overrightarrow{OP}=-2\\underset{\\sim}{i}+\\underset{\\sim}{j}\\)?",
+          "hint": "A parallel vector is a multiple of the given one.",
+          "steps": [
+            {
+              "explain": "Parallel vectors are scalar multiples of each other.",
+              "work": "\\(\\overrightarrow{OD}=\\lambda\\overrightarrow{OP}\\)"
+            },
+            {
+              "explain": "Compare the horizontal components of option D.",
+              "work": "\\(12=\\lambda(-2)\\Rightarrow\\lambda=-6\\)"
+            },
+            {
+              "explain": "Check the vertical component with the same multiplier.",
+              "work": "\\(-6\\times1=-6\\)"
+            },
+            {
+              "explain": "Both components agree. A negative multiplier means opposite direction, which is still parallel.",
+              "work": "\\(\\overrightarrow{OD}=-6\\overrightarrow{OP}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "For A, B and C the two components need different multipliers."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is parallel",
+              "note": "One multiplier for both components."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\overrightarrow{OA}=-12\\underset{\\sim}{i}+8\\underset{\\sim}{j}\\)",
+            "\\(\\overrightarrow{OB}=-\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)",
+            "\\(\\overrightarrow{OC}=2\\underset{\\sim}{i}+\\underset{\\sim}{j}\\)",
+            "\\(\\overrightarrow{OD}=12\\underset{\\sim}{i}-6\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 3
         }
       ]
     },
@@ -14689,6 +14740,180 @@
             "school": "Sydney Grammar School",
             "grade": "12",
             "number": "11a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sth2021-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Given that \\(|\\underset{\\sim}{u}|=|\\underset{\\sim}{v}|=3\\) and the angle between them is \\(150^\\circ\\). What is the value of \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}\\)?",
+          "hint": "Use the length-and-angle form of the dot product.",
+          "steps": [
+            {
+              "explain": "The dot product is the product of the lengths and the cosine of the angle.",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(3\\times3\\times\\cos150^\\circ\\)"
+            },
+            {
+              "explain": "150° is in the second quadrant, where cosine is negative.",
+              "work": "\\(\\cos150^\\circ=-\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Multiply.",
+              "work": "\\(-\\dfrac{9\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A ignores the angle. B uses cos 120°. D has no basis in the formula."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between them",
+              "note": "Cosine is negative here."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(9\\)",
+            "\\(-4.5\\)",
+            "\\(-\\dfrac{9\\sqrt3}{2}\\)",
+            "\\(8\\sqrt3\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2021-e1-q12d",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "\\(\\Delta ABC\\) is a right-angled triangle with \\(M\\) being the midpoint of the hypotenuse \\(AC\\), as shown below. Let \\(\\overrightarrow{AM}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{BM}=\\underset{\\sim}{b}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"268.2\" y1=\"46.8\" x2=\"129.6\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"129.6\" y1=\"217.8\" x2=\"39.6\" y2=\"142.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"39.6\" y1=\"142.2\" x2=\"268.2\" y2=\"46.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"268.2\" cy=\"46.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"129.6\" cy=\"217.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"39.6\" cy=\"142.2\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"153.9\" cy=\"94.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"282.2\" y=\"42.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"144.6\" y=\"225.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"24.6\" y=\"138.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"144.9\" y=\"84.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "sth2021-e1-q12di",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{BC}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\).",
+              "hint": "Travel through M.",
+              "steps": [
+                {
+                  "explain": "Go from A to B through M.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{AM}+\\overrightarrow{MB}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"268.2\" y1=\"46.8\" x2=\"129.6\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"129.6\" y1=\"217.8\" x2=\"39.6\" y2=\"142.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"39.6\" y1=\"142.2\" x2=\"268.2\" y2=\"46.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"268.2\" y1=\"46.8\" x2=\"161.3\" y2=\"91.4\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"153.9,94.5 161.6,87.0 164.7,94.3\" fill=\"#dc2626\"/><line x1=\"129.6\" y1=\"217.8\" x2=\"152.4\" y2=\"102.3\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"153.9,94.5 155.9,105.1 148.0,103.5\" fill=\"#2563eb\"/><text x=\"205.1\" y=\"61.7\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">a</text><text x=\"154.8\" y=\"156.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">b</text><polyline points=\"137.2,208.5 128.0,200.8 120.4,210.1\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"268.2\" cy=\"46.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"129.6\" cy=\"217.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"39.6\" cy=\"142.2\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"153.9\" cy=\"94.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"282.2\" y=\"42.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"144.6\" y=\"225.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"24.6\" y=\"138.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"144.9\" y=\"84.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text></svg>"
+                  }
+                },
+                {
+                  "explain": "MB is the reverse of BM.",
+                  "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)"
+                },
+                {
+                  "explain": "Go from B to C through M.",
+                  "work": "\\(\\overrightarrow{BC}=\\overrightarrow{BM}+\\overrightarrow{MC}\\)"
+                },
+                {
+                  "explain": "M is the midpoint of AC, so MC equals AM.",
+                  "work": "\\(\\overrightarrow{BC}=\\underset{\\sim}{b}+\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other options have at least one direction reversed."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "in terms of",
+                  "note": "Use the midpoint."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\), \\(\\overrightarrow{BC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\), \\(\\overrightarrow{BC}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\), \\(\\overrightarrow{BC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
+                "\\(\\overrightarrow{AB}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\), \\(\\overrightarrow{BC}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sth2021-e1-q12dii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Prove that \\(M\\) is equidistant from the three vertices of \\(\\Delta ABC\\).",
+              "hint": "The angle at B is the right angle. Use a dot product.",
+              "steps": [
+                {
+                  "explain": "The hypotenuse is AC, so the right angle is at B and the two sides there are perpendicular.",
+                  "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=0\\)"
+                },
+                {
+                  "explain": "Substitute the expressions from part (i).",
+                  "work": "\\((\\underset{\\sim}{a}-\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})=0\\)"
+                },
+                {
+                  "explain": "Expand. The two middle terms cancel.",
+                  "work": "\\(|\\underset{\\sim}{a}|^2-|\\underset{\\sim}{b}|^2=0\\)"
+                },
+                {
+                  "explain": "Lengths are positive.",
+                  "work": "\\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|\\)"
+                },
+                {
+                  "explain": "So AM = BM, and MC = AM because M is the midpoint. All three distances are equal.",
+                  "work": "\\(MA=MB=MC\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"268.2\" y1=\"46.8\" x2=\"129.6\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"129.6\" y1=\"217.8\" x2=\"39.6\" y2=\"142.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"39.6\" y1=\"142.2\" x2=\"268.2\" y2=\"46.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"153.9\" y1=\"94.5\" x2=\"268.2\" y2=\"46.8\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"153.9\" y1=\"94.5\" x2=\"129.6\" y2=\"217.8\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"153.9\" y1=\"94.5\" x2=\"39.6\" y2=\"142.2\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><polyline points=\"137.2,208.5 128.0,200.8 120.4,210.1\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"268.2\" cy=\"46.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"129.6\" cy=\"217.8\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"39.6\" cy=\"142.2\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"153.9\" cy=\"94.5\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"282.2\" y=\"42.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"144.6\" y=\"225.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"24.6\" y=\"138.2\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">C</text><text x=\"144.9\" y=\"84.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">M</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "equidistant",
+                  "note": "Perpendicular means zero dot product."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Sydney Technical High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=(\\underset{\\sim}{a}-\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})=|\\underset{\\sim}{a}|^2-|\\underset{\\sim}{b}|^2=0\\), so \\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|\\), giving \\(MA=MB=MC\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12d",
             "origin": "teacher"
           }
         }

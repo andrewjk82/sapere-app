@@ -6847,6 +6847,108 @@
             "\\(\\dfrac{1}{2x\\sqrt{2x-1}}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the correct expression for \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{16-x^2}}\\)?",
+          "hint": "Compare with the standard inverse sine form.",
+          "steps": [
+            {
+              "explain": "Write 16 as a square.",
+              "work": "\\(\\sqrt{16-x^2}=\\sqrt{4^2-x^2}\\)"
+            },
+            {
+              "explain": "The reference sheet gives this standard integral.",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+c\\)"
+            },
+            {
+              "explain": "Put a = 4.",
+              "work": "\\(\\sin^{-1}\\dfrac x4+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B use 4x. D has the wrong sign for this integral."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correct expression",
+              "note": "a = 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sin^{-1}4x+c\\)",
+            "\\(\\cos^{-1}4x+c\\)",
+            "\\(\\sin^{-1}\\dfrac x4+c\\)",
+            "\\(\\cos^{-1}\\dfrac x4+c\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sth2021-e1-q11g",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) if \\(y=e^{-x}\\sin^{-1}x\\)",
+          "hint": "Use the product rule.",
+          "steps": [
+            {
+              "explain": "y is a product, so use the product rule.",
+              "work": "\\(y'=u'v+uv'\\)"
+            },
+            {
+              "explain": "Differentiate the exponential with the chain rule.",
+              "work": "\\(u=e^{-x}\\Rightarrow u'=-e^{-x}\\)"
+            },
+            {
+              "explain": "Differentiate inverse sine.",
+              "work": "\\(v=\\sin^{-1}x\\Rightarrow v'=\\dfrac{1}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(y'=-e^{-x}\\sin^{-1}x+\\dfrac{e^{-x}}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "Take out the common factor.",
+              "work": "\\(y'=e^{-x}\\left(\\dfrac{1}{\\sqrt{1-x^2}}-\\sin^{-1}x\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B loses the minus sign. C multiplies the derivatives. D uses the inverse tangent derivative."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11g",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{-x}\\left(\\dfrac{1}{\\sqrt{1-x^2}}-\\sin^{-1}x\\right)\\)",
+            "\\(e^{-x}\\left(\\dfrac{1}{\\sqrt{1-x^2}}+\\sin^{-1}x\\right)\\)",
+            "\\(-\\dfrac{e^{-x}}{\\sqrt{1-x^2}}\\)",
+            "\\(e^{-x}\\left(\\dfrac{1}{1+x^2}-\\sin^{-1}x\\right)\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -12318,6 +12420,60 @@
             "\\(2\\sin^{-1}\\dfrac{x}{5}+C\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sth2021-e1-q12b",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(u=2e^x\\) to show that \\(\\displaystyle\\int_{\\ln\\left(\\frac12\\right)}^{\\ln\\left(\\frac{\\sqrt3}{2}\\right)}\\dfrac{e^x}{1+4e^{2x}}\\,dx=\\dfrac{\\pi}{24}\\)",
+          "hint": "Change dx and the limits together.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution so that e^x dx can be replaced.",
+              "work": "\\(u=2e^x\\)\n\\(du=2e^x\\,dx\\Rightarrow e^x\\,dx=\\dfrac12du\\)"
+            },
+            {
+              "explain": "Change the lower limit.",
+              "work": "\\(x=\\ln\\dfrac12\\Rightarrow u=2\\times\\dfrac12=1\\)"
+            },
+            {
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\ln\\dfrac{\\sqrt3}{2}\\Rightarrow u=\\sqrt3\\)"
+            },
+            {
+              "explain": "Write the denominator in u, since 4e^(2x) is u squared.",
+              "work": "\\(1+4e^{2x}=1+u^2\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\dfrac12\\displaystyle\\int_1^{\\sqrt3}\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac12\\big[\\tan^{-1}u\\big]_1^{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{24}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "u = 2eˣ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          },
+          "answer": "\\(u=2e^x\\), \\(du=2e^x\\,dx\\), limits \\(1\\) to \\(\\sqrt3\\): \\(\\dfrac12\\displaystyle\\int_1^{\\sqrt3}\\dfrac{du}{1+u^2}=\\dfrac12\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{24}\\).",
+          "manual": true
         }
       ]
     },

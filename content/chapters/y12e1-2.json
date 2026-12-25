@@ -5196,6 +5196,64 @@
           },
           "answer": "\\(n=1\\): \\(6-1=5\\). Assume \\(6^k-1=5m\\). Then \\(6^{k+1}-1=6(5m+1)-1=5(6m+1)\\), divisible by 5. Hence true for all positive integers \\(n\\) by induction.",
           "manual": true
+        },
+        {
+          "id": "sth2021-e1-q13d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use mathematical induction to prove that \\(3^{2n+1}+2^{n+2}\\) is divisible by \\(7\\) for integers \\(n\\ge1\\).",
+          "hint": "Use the assumption to replace the power of 3.",
+          "steps": [
+            {
+              "explain": "Step 1: test n = 1.",
+              "work": "\\(3^3+2^3=35=7\\times5\\)"
+            },
+            {
+              "explain": "Step 2: assume it is true for n = k, with p an integer.",
+              "work": "\\(3^{2k+1}+2^{k+2}=7p\\)\n\\(3^{2k+1}=7p-2^{k+2}\\)"
+            },
+            {
+              "explain": "Step 3: write the expression for n = k + 1.",
+              "work": "\\(3^{2k+3}+2^{k+3}\\)"
+            },
+            {
+              "explain": "Split off 3² so the assumption can be used.",
+              "work": "\\(9\\times3^{2k+1}+2^{k+3}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(9(7p-2^{k+2})+2\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Collect the powers of 2.",
+              "work": "\\(63p-7\\times2^{k+2}\\)"
+            },
+            {
+              "explain": "Take out 7. The bracket is an integer.",
+              "work": "\\(7\\left(9p-2^{k+2}\\right)\\)"
+            },
+            {
+              "explain": "So it holds for k + 1 whenever it holds for k, and by induction for all n ≥ 1.",
+              "work": "The statement is proved."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by",
+              "note": "Show a factor of 7."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "13d",
+            "origin": "teacher"
+          },
+          "answer": "\\(n=1\\): \\(27+8=35\\). Assume \\(3^{2k+1}+2^{k+2}=7p\\). Then \\(3^{2k+3}+2^{k+3}=9(7p-2^{k+2})+2^{k+3}=7(9p-2^{k+2})\\). Hence true for all \\(n\\ge1\\).",
+          "manual": true
         }
       ]
     }

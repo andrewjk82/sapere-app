@@ -12512,6 +12512,53 @@
             "\\(70\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sth2021-e1-q11e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Peter and May are two of ten candidates for a committee. How many ways can a committee of five be chosen, if Peter refuses to be on the same committee as May?",
+          "hint": "Subtract the committees containing both.",
+          "steps": [
+            {
+              "explain": "Count all committees of five from ten.",
+              "work": "\\(\\dbinom{10}{5}=252\\)"
+            },
+            {
+              "explain": "Count the committees with both Peter and May: they take two places, so choose 3 more from the other 8.",
+              "work": "\\(\\dbinom{8}{3}=56\\)"
+            },
+            {
+              "explain": "These are the forbidden ones, so subtract.",
+              "work": "\\(252-56=196\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B counts only the forbidden committees. C ignores the restriction. D counts only committees with exactly one of them."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "refuses",
+              "note": "Complement counting."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(196\\)",
+            "\\(56\\)",
+            "\\(252\\)",
+            "\\(140\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -14511,6 +14558,61 @@
             "\\(\\dfrac{5}{8}\\)",
             "\\(\\dfrac{33}{323}\\)",
             "\\(\\dfrac{415}{646}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sth2021-e1-q11c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(2\\) cards are chosen at random, without replacement, from a standard \\(52\\)-deck of playing cards. Find the probability of choosing at least \\(1\\) heart.",
+          "hint": "Find the probability of no hearts first.",
+          "steps": [
+            {
+              "explain": "'At least one' is easiest as one minus the chance of none.",
+              "work": "\\(P(\\ge1)=1-P(0)\\)"
+            },
+            {
+              "explain": "There are 39 non-hearts among 52 cards.",
+              "work": "\\(\\dfrac{39}{52}=\\dfrac34\\)"
+            },
+            {
+              "explain": "After one non-heart is gone, 38 of 51 cards are non-hearts.",
+              "work": "\\(\\dfrac{38}{51}\\)"
+            },
+            {
+              "explain": "Multiply for no hearts.",
+              "work": "\\(\\dfrac34\\times\\dfrac{38}{51}=\\dfrac{19}{34}\\)"
+            },
+            {
+              "explain": "Subtract from 1.",
+              "work": "\\(1-\\dfrac{19}{34}=\\dfrac{15}{34}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is the chance of no hearts. C assumes replacement. D is the chance of two hearts."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least",
+              "note": "Use the complement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Technical High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Sydney Technical High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{15}{34}\\)",
+            "\\(\\dfrac{19}{34}\\)",
+            "\\(\\dfrac{7}{16}\\)",
+            "\\(\\dfrac{1}{17}\\)"
           ],
           "answer": 0
         }
