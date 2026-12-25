@@ -5059,7 +5059,7 @@
               "keyPoints": [
                 {
                   "text": "speed",
-                  "note": "√(ẋ² \\(+\\) ẏ²)."
+                  "note": "\\(\\sqrt{\\dot x^2+\\dot y^2}\\)."
                 }
               ],
               "timeLimit": 60,
@@ -7218,7 +7218,7 @@
             },
             {
               "explain": "Substitute both.",
-              "work": "\\(\\tan\\alpha=\\dfrac{\\frac12Ut\\sin\\theta}{\\frac32Ut\\cos\\theta}\\)"
+              "work": "\\(\\tan\\alpha=\\left(\\dfrac12Ut\\sin\\theta\\right)\\div\\left(\\dfrac32Ut\\cos\\theta\\right)\\)"
             },
             {
               "explain": "Cancel U and t and use sine over cosine.",

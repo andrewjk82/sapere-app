@@ -7412,7 +7412,7 @@
           "hint": "Do not divide by sin x.",
           "steps": [
             {
-              "explain": "Write sin 2x with the double angle formula.",
+              "explain": "Write \\(\\sin 2x\\) with the double angle formula.",
               "work": "\\(2\\sin x\\cos x=\\sqrt2\\sin x\\)"
             },
             {
@@ -11028,7 +11028,7 @@
               "work": "\\(\\sin x\\times\\dfrac{1}{\\sqrt2}+\\cos x\\times\\dfrac{1}{\\sqrt2}=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Since cos 45° and \\(\\sin 45^\\circ\\) both equal 1/√2, this is the sine of a sum.",
+              "explain": "Since \\(\\cos 45^\\circ\\) and \\(\\sin 45^\\circ\\) both equal \\(\\dfrac{1}{\\sqrt2}\\), this is the sine of a sum.",
               "work": "\\(\\sin(x+45^\\circ)=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
@@ -11036,7 +11036,7 @@
               "work": "\\(45^\\circ\\le x+45^\\circ\\le405^\\circ\\)"
             },
             {
-              "explain": "Sine equals √3/2 at 60° and 120° in this range.",
+              "explain": "Sine equals \\(\\dfrac{\\sqrt3}{2}\\) at \\(60^\\circ\\) and \\(120^\\circ\\) in this range.",
               "work": "\\(x+45^\\circ=60^\\circ,\\ 120^\\circ\\)"
             },
             {
@@ -11079,7 +11079,7 @@
           "hint": "Use the t-formulae.",
           "steps": [
             {
-              "explain": "Use the half angle substitution \\(t = \\tan (\\theta /2)\\).",
+              "explain": "Use the half angle substitution \\(t = \\tan\\dfrac{\\theta}{2}\\).",
               "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\quad\\cos\\theta=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
@@ -11110,7 +11110,7 @@
           "keyPoints": [
             {
               "text": "value of",
-              "note": "\\(t = \\tan (\\theta /2)\\)."
+              "note": "\\(t = \\tan\\dfrac{\\theta}{2}\\)."
             }
           ],
           "timeLimit": 60,
@@ -11393,10 +11393,10 @@
           "type": "mc",
           "difficulty": "hard",
           "stem": "Use \\(t\\) formulae to solve \\(\\sin x-7\\cos x=5\\), for \\(0\\le x\\le2\\pi\\).",
-          "hint": "Let \\(t = \\tan (x/2)\\).",
+          "hint": "Let \\(t = \\tan\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Use \\(t = \\tan (x/2)\\) to write sine and cosine.",
+              "explain": "Use \\(t = \\tan\\dfrac{x}{2}\\) to write sine and cosine.",
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
@@ -11431,7 +11431,7 @@
           "keyPoints": [
             {
               "text": "t",
-              "note": "\\(t = \\tan (x/2)\\)."
+              "note": "\\(t = \\tan\\dfrac{x}{2}\\)."
             }
           ],
           "timeLimit": 60,

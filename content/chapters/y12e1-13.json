@@ -3115,7 +3115,7 @@
                 },
                 {
                   "explain": "Multiply.",
-                  "work": "\\(-\\dfrac{117}{1220}\\approx-0.096\\ \\text{rad/s}\\)"
+                  "work": "\\(-\\dfrac{117}{1220}\\approx-0.096\\ \\mathrm{rad\\,s^{-1}}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6364,7 +6364,7 @@
           "keyPoints": [
             {
               "text": "about the \\(y\\)-axis",
-              "note": "π∫x² dy."
+              "note": "\\(\\pi\\int x^2\\,dy\\)."
             }
           ],
           "timeLimit": 60,
@@ -6704,7 +6704,7 @@
                   "work": "\\(\\pi\\left(ab^2-\\dfrac{b^3}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Take out \\(b^2/3\\).",
+                  "explain": "Take out \\(\\dfrac{b^2}{3}\\).",
                   "work": "\\(\\dfrac{\\pi b^2}{3}(3a-b)\\)"
                 }
               ],

@@ -3346,11 +3346,11 @@
               "steps": [
                 {
                   "explain": "Differentiate inverse cosine of 1/x with the chain rule.",
-                  "work": "\\(-\\dfrac{1}{\\sqrt{1-\\frac{1}{x^2}}}\\times\\dfrac{d}{dx}\\left(\\dfrac1x\\right)\\)"
+                  "work": "\\(-\\dfrac{1}{\\sqrt{1-x^{-2}}}\\times\\dfrac{d}{dx}\\left(\\dfrac1x\\right)\\)"
                 },
                 {
                   "explain": "The derivative of 1/x is negative.",
-                  "work": "\\(-\\dfrac{1}{\\sqrt{1-\\frac{1}{x^2}}}\\times\\left(-\\dfrac{1}{x^2}\\right)\\)"
+                  "work": "\\(-\\dfrac{1}{\\sqrt{1-x^{-2}}}\\times\\left(-\\dfrac{1}{x^2}\\right)\\)"
                 },
                 {
                   "explain": "Simplify the root for \\(x > 1\\).",

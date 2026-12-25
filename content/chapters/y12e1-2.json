@@ -1420,7 +1420,7 @@
           "keyPoints": [
             {
               "text": "induction",
-              "note": "Factor out (−1)^k(k+1)."
+              "note": "Factor out \\((-1)^k(k+1)\\)."
             }
           ],
           "timeLimit": 60,
@@ -1474,7 +1474,7 @@
           "keyPoints": [
             {
               "text": "induction",
-              "note": "Add 3^k."
+              "note": "Add \\(3^k\\)."
             }
           ],
           "timeLimit": 60,
@@ -2877,7 +2877,7 @@
           "type": "review",
           "difficulty": "medium",
           "stem": "Prove by mathematical induction that \\(4^n+14\\) is divisible by 6 for all positive integers \\(n\\), \\(n\\ge1\\).",
-          "hint": "Replace 4^k using the assumption.",
+          "hint": "Replace \\(4^k\\) using the assumption.",
           "steps": [
             {
               "explain": "Check the first case \\(n = 1\\).",
@@ -2915,7 +2915,7 @@
           "keyPoints": [
             {
               "text": "induction",
-              "note": "Use 4^k \\(= 6M - 14\\)."
+              "note": "Use \\(4^k = 6M-14\\)."
             }
           ],
           "timeLimit": 60,
@@ -2990,7 +2990,7 @@
           "type": "review",
           "difficulty": "medium",
           "stem": "Use mathematical induction to prove that \\(7^{2n}+7^n+4\\) is divisible by 6 for integers \\(n\\ge0\\).",
-          "hint": "Substitute for 7^k from the assumption.",
+          "hint": "Substitute for \\(7^k\\) from the assumption.",
           "steps": [
             {
               "explain": "Check \\(n = 0\\).",
