@@ -1887,6 +1887,57 @@
             "origin": "teacher",
             "part": "d(i)"
           }
+        },
+        {
+          "id": "girraween2022-adv-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The midpoint of the line joining \\((0,-5)\\) to \\((d,0)\\) is",
+          "hint": "Average the \\(x\\) values, and separately the \\(y\\) values.",
+          "steps": [
+            {
+              "explain": "The midpoint formula averages each coordinate on its own.",
+              "work": "\\(M=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Average the x values.",
+              "work": "\\(\\dfrac{0+d}{2}=\\dfrac d2\\)"
+            },
+            {
+              "explain": "Average the y values.",
+              "work": "\\(\\dfrac{-5+0}{2}=\\dfrac{-5}{2}\\)"
+            },
+            {
+              "explain": "Write the point.",
+              "work": "\\(\\left(\\dfrac d2,\\dfrac{-5}{2}\\right)\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options mix an x value with a y value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "midpoint",
+              "note": "x with x, y with y."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\left(\\dfrac{d-5}{2},0\\right)\\)",
+            "\\(\\left(0,\\dfrac{5-d}{2}\\right)\\)",
+            "\\(\\left(\\dfrac d2,\\dfrac{-5}{2}\\right)\\)",
+            "\\(\\left(\\dfrac{5+d}{2},0\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     },

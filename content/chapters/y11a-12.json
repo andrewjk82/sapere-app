@@ -14776,6 +14776,125 @@
             "number": "22",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2022-adv-q18",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Class 7C has 18 boys and 12 girls in it and 7K is made up of 12 boys and 16 girls. If you pick one of their class and a pupil from it at random,",
+          "parts": [
+            {
+              "id": "girraween2022-adv-q18a",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "What is the probability that you select a girl?",
+              "hint": "Each class is chosen with probability one half.",
+              "steps": [
+                {
+                  "explain": "Each class is equally likely.",
+                  "work": "\\(P(7C)=P(7K)=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Chance of a girl in each class.",
+                  "work": "\\(\\dfrac{12}{30}=\\dfrac25,\\quad\\dfrac{16}{28}=\\dfrac47\\)"
+                },
+                {
+                  "explain": "Multiply along each path.",
+                  "work": "\\(\\dfrac12\\times\\dfrac25=\\dfrac15,\\quad\\dfrac12\\times\\dfrac47=\\dfrac27\\)"
+                },
+                {
+                  "explain": "Add the paths.",
+                  "work": "\\(\\dfrac15+\\dfrac27=\\dfrac{17}{35}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "14 over 29 pools the two classes. 34 over 35 forgets the halves. 8 over 35 multiplies the two chances."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "select",
+                  "note": "Two-stage experiment."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "18a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{17}{35}\\)",
+                "\\(\\dfrac{14}{29}\\)",
+                "\\(\\dfrac{34}{35}\\)",
+                "\\(\\dfrac{8}{35}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2022-adv-q18b",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "What is the probability that the student is from 7C given a girl is selected?",
+              "hint": "Divide the 7C girl path by all girl paths.",
+              "steps": [
+                {
+                  "explain": "Use conditional probability.",
+                  "work": "\\(P(7C|G)=\\dfrac{P(7C\\cap G)}{P(G)}\\)"
+                },
+                {
+                  "explain": "The 7C and girl path.",
+                  "work": "\\(\\dfrac15\\)"
+                },
+                {
+                  "explain": "All girl paths, from part (a).",
+                  "work": "\\(\\dfrac{17}{35}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac15\\div\\dfrac{17}{35}=\\dfrac{7}{17}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "10 over 17 is for 7K. One fifth is the joint chance. Two fifths is the chance of a girl within 7C."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "given",
+                  "note": "Restrict to girls."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "18b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{7}{17}\\)",
+                "\\(\\dfrac{10}{17}\\)",
+                "\\(\\dfrac15\\)",
+                "\\(\\dfrac25\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "18",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -6270,6 +6270,53 @@
             "3.1"
           ],
           "answer": 0
+        },
+        {
+          "id": "girraween2022-adv-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Let \\(a=e^x\\) which expression is equal to \\(\\log_e(a^2)\\)?",
+          "hint": "Use the power law of logarithms.",
+          "steps": [
+            {
+              "explain": "Substitute a.",
+              "work": "\\(\\log_e\\left((e^x)^2\\right)\\)"
+            },
+            {
+              "explain": "Simplify the power.",
+              "work": "\\(\\log_e e^{2x}\\)"
+            },
+            {
+              "explain": "A log and an exponential with the same base undo each other.",
+              "work": "\\(2x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first two are still exponentials. \\(x^{2}\\) squares the exponent instead of doubling it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal to",
+              "note": "Log undoes exponential."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "6",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(e^{2x}\\)",
+            "\\(e^{x^2}\\)",
+            "\\(2x\\)",
+            "\\(x^2\\)"
+          ],
+          "answer": 2
         }
       ]
     },

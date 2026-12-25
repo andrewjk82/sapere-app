@@ -36059,6 +36059,228 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2022-adv-q12",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "girraween2022-adv-q12a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Differentiate \\(3+\\sin2x\\).",
+              "hint": "Use the chain rule.",
+              "steps": [
+                {
+                  "explain": "The constant 3 differentiates to zero.",
+                  "work": "\\(\\dfrac{d}{dx}3=0\\)"
+                },
+                {
+                  "explain": "The derivative of \\(\\sin 2x\\) is \\(\\cos 2x\\) times 2.",
+                  "work": "\\(\\dfrac{d}{dx}\\sin2x=2\\cos2x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the factor 2. C has the wrong sign. D keeps the constant."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2\\cos2x\\)",
+                "\\(\\cos2x\\)",
+                "\\(-2\\cos2x\\)",
+                "\\(3+2\\cos2x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2022-adv-q12b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, find \\(\\displaystyle\\int\\dfrac{\\cos2x}{3+\\sin2x}\\,dx\\)",
+              "hint": "Make the top the derivative of the bottom.",
+              "steps": [
+                {
+                  "explain": "From part (a) the derivative of the denominator is \\(2 \\cos 2x\\).",
+                  "work": "\\(u=3+\\sin2x,\\quad u'=2\\cos2x\\)"
+                },
+                {
+                  "explain": "Put in the factor 2 and balance with one half.",
+                  "work": "\\(\\dfrac12\\int\\dfrac{2\\cos2x}{3+\\sin2x}\\,dx\\)"
+                },
+                {
+                  "explain": "This is a logarithm.",
+                  "work": "\\(\\dfrac12\\ln|3+\\sin2x|+C\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C have the wrong constant. D integrates top and bottom separately."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Logarithmic integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "12b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln|3+\\sin2x|+C\\)",
+                "\\(\\ln|3+\\sin2x|+C\\)",
+                "\\(2\\ln|3+\\sin2x|+C\\)",
+                "\\(\\dfrac{\\sin2x}{3x-\\cos2x}+C\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2022-adv-q26",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Answer parts (a) and (b).",
+          "parts": [
+            {
+              "id": "girraween2022-adv-q26a",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Differentiate \\(\\log_e(\\cos x)\\) with respect to \\(x\\).",
+              "hint": "The derivative of \\(\\ln u\\) is \\(u'\\div u\\).",
+              "steps": [
+                {
+                  "explain": "Name the inside.",
+                  "work": "\\(u=\\cos x,\\quad u'=-\\sin x\\)"
+                },
+                {
+                  "explain": "Divide the derivative by the function.",
+                  "work": "\\(\\dfrac{-\\sin x}{\\cos x}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-\\tan x\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B loses the sign. C forgets the chain rule. D is upside down."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Differentiate",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "26a",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\tan x\\)",
+                "\\(\\tan x\\)",
+                "\\(\\dfrac{1}{\\cos x}\\)",
+                "\\(-\\cot x\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2022-adv-q26b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx\\)",
+              "hint": "Reverse part (a).",
+              "steps": [
+                {
+                  "explain": "From part (a) the integral of \\(\\tan x\\) is \\(-\\ln (\\cos x)\\).",
+                  "work": "\\(\\Big[-\\ln\\cos x\\Big]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
+                },
+                {
+                  "explain": "\\(\\ln 1\\) is zero.",
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Use the power law.",
+                  "work": "\\(\\dfrac12\\ln2\\approx0.35\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the wrong sign. \\(\\ln 2\\) misses the square root. 1 is tan of the upper limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "evaluate",
+                  "note": "Exact values."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "26b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12\\ln2\\)",
+                "\\(-\\dfrac12\\ln2\\)",
+                "\\(\\ln2\\)",
+                "\\(1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "26",
+            "origin": "teacher"
+          }
         }
       ]
     },

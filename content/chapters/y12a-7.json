@@ -14267,6 +14267,233 @@
             "number": "28",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "girraween2022-adv-q22",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "The velocity of a particle moving along the \\(x\\)-axis is given by: \\(\\dot x=8-8e^{-2t}\\) where \\(t\\) is the time in seconds and \\(x\\) is the displacement in metres.",
+          "parts": [
+            {
+              "id": "girraween2022-adv-q22a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the particle is initially at rest.",
+              "hint": "Put \\(t=0\\).",
+              "steps": [
+                {
+                  "explain": "Initially means \\(t = 0\\).",
+                  "work": "\\(\\dot x=8-8e^0\\)"
+                },
+                {
+                  "explain": "e⁰ equals 1.",
+                  "work": "\\(\\dot x=8-8=0\\)"
+                },
+                {
+                  "explain": "Zero velocity means at rest.",
+                  "work": "Proved."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "\\(t = 0\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "22a",
+                "origin": "teacher"
+              },
+              "answer": "At \\(t=0\\), \\(\\dot x=8-8e^0=0\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2022-adv-q22b",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the acceleration of the particle is always positive.",
+              "hint": "Differentiate the velocity.",
+              "steps": [
+                {
+                  "explain": "Differentiate.",
+                  "work": "\\(\\ddot x=16e^{-2t}\\)"
+                },
+                {
+                  "explain": "An exponential is always positive.",
+                  "work": "\\(e^{-2t}>0\\)"
+                },
+                {
+                  "explain": "So the acceleration is positive.",
+                  "work": "\\(\\ddot x>0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Exponentials are positive."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "22b",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\ddot x=16e^{-2t}>0\\) for all \\(t\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2022-adv-q22c",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why the particle is moving in the positive direction for all \\(t>0\\).",
+              "hint": "Use parts (a) and (b).",
+              "steps": [
+                {
+                  "explain": "\\(At t = 0\\) the velocity is zero.",
+                  "work": "\\(\\dot x(0)=0\\)"
+                },
+                {
+                  "explain": "The acceleration is always positive, so velocity keeps increasing.",
+                  "work": "\\(\\ddot x>0\\)"
+                },
+                {
+                  "explain": "A value that increases from zero is positive afterwards.",
+                  "work": "\\(\\dot x>0\\ \\text{for}\\ t>0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"180.0\" x2=\"331.1\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"337.5,180.0 329.5,183.2 329.5,176.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"192.0\" x2=\"45.0\" y2=\"31.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,25.5 48.2,33.5 41.8,33.5\" fill=\"#1e293b\"/><text x=\"345.5\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"31.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"35.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"45.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 8</text><polyline points=\"45.0,180.0 46.4,175.6 47.8,171.4 49.2,167.4 50.5,163.5 51.9,159.7 53.3,156.1 54.7,152.6 56.1,149.3 57.5,146.0 58.9,142.9 60.3,139.9 61.7,137.0 63.0,134.2 64.4,131.5 65.8,128.9 67.2,126.4 68.6,124.0 70.0,121.7 71.4,119.4 72.8,117.3 74.1,115.2 75.5,113.2 76.9,111.2 78.3,109.4 79.7,107.6 81.1,105.9 82.5,104.2 83.8,102.6 85.2,101.0 86.6,99.5 88.0,98.1 89.4,96.7 90.8,95.4 92.2,94.1 93.6,92.9 95.0,91.7 96.3,90.5 97.7,89.4 99.1,88.3 100.5,87.3 101.9,86.3 103.3,85.4 104.7,84.4 106.1,83.6 107.4,82.7 108.8,81.9 110.2,81.1 111.6,80.3 113.0,79.6 114.4,78.9 115.8,78.2 117.2,77.5 118.5,76.9 119.9,76.3 121.3,75.7 122.7,75.1 124.1,74.6 125.5,74.0 126.9,73.5 128.2,73.0 129.6,72.6 131.0,72.1 132.4,71.7 133.8,71.2 135.2,70.8 136.6,70.4 138.0,70.1 139.3,69.7 140.7,69.3 142.1,69.0 143.5,68.7 144.9,68.4 146.3,68.1 147.7,67.8 149.1,67.5 150.4,67.2 151.8,66.9 153.2,66.7 154.6,66.5 156.0,66.2 157.4,66.0 158.8,65.8 160.2,65.6 161.6,65.4 162.9,65.2 164.3,65.0 165.7,64.8 167.1,64.6 168.5,64.5 169.9,64.3 171.3,64.1 172.7,64.0 174.0,63.8 175.4,63.7 176.8,63.6 178.2,63.4 179.6,63.3 181.0,63.2 182.4,63.1 183.8,63.0 185.1,62.9 186.5,62.8 187.9,62.7 189.3,62.6 190.7,62.5 192.1,62.4 193.5,62.3 194.9,62.2 196.2,62.1 197.6,62.0 199.0,62.0 200.4,61.9 201.8,61.8 203.2,61.8 204.6,61.7 206.0,61.6 207.3,61.6 208.7,61.5 210.1,61.5 211.5,61.4 212.9,61.4 214.3,61.3 215.7,61.3 217.1,61.2 218.4,61.2 219.8,61.1 221.2,61.1 222.6,61.1 224.0,61.0 225.4,61.0 226.8,60.9 228.2,60.9 229.5,60.9 230.9,60.8 232.3,60.8 233.7,60.8 235.1,60.8 236.5,60.7 237.9,60.7 239.2,60.7 240.6,60.7 242.0,60.6 243.4,60.6 244.8,60.6 246.2,60.6 247.6,60.5 249.0,60.5 250.3,60.5 251.7,60.5 253.1,60.5 254.5,60.4 255.9,60.4 257.3,60.4 258.7,60.4 260.1,60.4 261.5,60.4 262.8,60.4 264.2,60.3 265.6,60.3 267.0,60.3 268.4,60.3 269.8,60.3 271.2,60.3 272.6,60.3 273.9,60.3 275.3,60.3 276.7,60.2 278.1,60.2 279.5,60.2 280.9,60.2 282.3,60.2 283.6,60.2 285.0,60.2 286.4,60.2 287.8,60.2 289.2,60.2 290.6,60.2 292.0,60.2 293.4,60.2 294.8,60.2 296.1,60.1 297.5,60.1 298.9,60.1 300.3,60.1 301.7,60.1 303.1,60.1 304.5,60.1 305.9,60.1 307.2,60.1 308.6,60.1 310.0,60.1 311.4,60.1 312.8,60.1 314.2,60.1 315.6,60.1 317.0,60.1 318.3,60.1 319.7,60.1 321.1,60.1 322.5,60.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Explain",
+                  "note": "Link to (a) and (b)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "22c",
+                "origin": "teacher"
+              },
+              "answer": "It starts at rest and its acceleration is always positive, so the velocity increases from \\(0\\) and stays positive.",
+              "manual": true
+            },
+            {
+              "id": "girraween2022-adv-q22d",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "As \\(t\\to\\infty\\), the velocity of the particle approaches a constant. Find the value of the constant.",
+              "hint": "What happens to \\(e^{-2t}\\)?",
+              "steps": [
+                {
+                  "explain": "The exponential term dies away.",
+                  "work": "\\(e^{-2t}\\to0\\)"
+                },
+                {
+                  "explain": "So the velocity approaches 8.",
+                  "work": "\\(\\dot x\\to8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"180.0\" x2=\"331.1\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"337.5,180.0 329.5,183.2 329.5,176.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"192.0\" x2=\"45.0\" y2=\"31.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,25.5 48.2,33.5 41.8,33.5\" fill=\"#1e293b\"/><text x=\"345.5\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"31.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"35.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"45.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 8</text><polyline points=\"45.0,180.0 46.4,175.6 47.8,171.4 49.2,167.4 50.5,163.5 51.9,159.7 53.3,156.1 54.7,152.6 56.1,149.3 57.5,146.0 58.9,142.9 60.3,139.9 61.7,137.0 63.0,134.2 64.4,131.5 65.8,128.9 67.2,126.4 68.6,124.0 70.0,121.7 71.4,119.4 72.8,117.3 74.1,115.2 75.5,113.2 76.9,111.2 78.3,109.4 79.7,107.6 81.1,105.9 82.5,104.2 83.8,102.6 85.2,101.0 86.6,99.5 88.0,98.1 89.4,96.7 90.8,95.4 92.2,94.1 93.6,92.9 95.0,91.7 96.3,90.5 97.7,89.4 99.1,88.3 100.5,87.3 101.9,86.3 103.3,85.4 104.7,84.4 106.1,83.6 107.4,82.7 108.8,81.9 110.2,81.1 111.6,80.3 113.0,79.6 114.4,78.9 115.8,78.2 117.2,77.5 118.5,76.9 119.9,76.3 121.3,75.7 122.7,75.1 124.1,74.6 125.5,74.0 126.9,73.5 128.2,73.0 129.6,72.6 131.0,72.1 132.4,71.7 133.8,71.2 135.2,70.8 136.6,70.4 138.0,70.1 139.3,69.7 140.7,69.3 142.1,69.0 143.5,68.7 144.9,68.4 146.3,68.1 147.7,67.8 149.1,67.5 150.4,67.2 151.8,66.9 153.2,66.7 154.6,66.5 156.0,66.2 157.4,66.0 158.8,65.8 160.2,65.6 161.6,65.4 162.9,65.2 164.3,65.0 165.7,64.8 167.1,64.6 168.5,64.5 169.9,64.3 171.3,64.1 172.7,64.0 174.0,63.8 175.4,63.7 176.8,63.6 178.2,63.4 179.6,63.3 181.0,63.2 182.4,63.1 183.8,63.0 185.1,62.9 186.5,62.8 187.9,62.7 189.3,62.6 190.7,62.5 192.1,62.4 193.5,62.3 194.9,62.2 196.2,62.1 197.6,62.0 199.0,62.0 200.4,61.9 201.8,61.8 203.2,61.8 204.6,61.7 206.0,61.6 207.3,61.6 208.7,61.5 210.1,61.5 211.5,61.4 212.9,61.4 214.3,61.3 215.7,61.3 217.1,61.2 218.4,61.2 219.8,61.1 221.2,61.1 222.6,61.1 224.0,61.0 225.4,61.0 226.8,60.9 228.2,60.9 229.5,60.9 230.9,60.8 232.3,60.8 233.7,60.8 235.1,60.8 236.5,60.7 237.9,60.7 239.2,60.7 240.6,60.7 242.0,60.6 243.4,60.6 244.8,60.6 246.2,60.6 247.6,60.5 249.0,60.5 250.3,60.5 251.7,60.5 253.1,60.5 254.5,60.4 255.9,60.4 257.3,60.4 258.7,60.4 260.1,60.4 261.5,60.4 262.8,60.4 264.2,60.3 265.6,60.3 267.0,60.3 268.4,60.3 269.8,60.3 271.2,60.3 272.6,60.3 273.9,60.3 275.3,60.3 276.7,60.2 278.1,60.2 279.5,60.2 280.9,60.2 282.3,60.2 283.6,60.2 285.0,60.2 286.4,60.2 287.8,60.2 289.2,60.2 290.6,60.2 292.0,60.2 293.4,60.2 294.8,60.2 296.1,60.1 297.5,60.1 298.9,60.1 300.3,60.1 301.7,60.1 303.1,60.1 304.5,60.1 305.9,60.1 307.2,60.1 308.6,60.1 310.0,60.1 311.4,60.1 312.8,60.1 314.2,60.1 315.6,60.1 317.0,60.1 318.3,60.1 319.7,60.1 321.1,60.1 322.5,60.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "0 is the initial velocity. 16 is the initial acceleration. −8 ignores the first term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "approaches",
+                  "note": "Limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "22d",
+                "origin": "teacher"
+              },
+              "options": [
+                "8",
+                "0",
+                "16",
+                "−8"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2022-adv-q22e",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Sketch the graph of the particle's velocity as a function of time.",
+              "hint": "Use the start value and the limit.",
+              "steps": [
+                {
+                  "explain": "Draw the asymptote.",
+                  "work": "\\(v=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"180.0\" x2=\"331.1\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"337.5,180.0 329.5,183.2 329.5,176.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"192.0\" x2=\"45.0\" y2=\"31.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,25.5 48.2,33.5 41.8,33.5\" fill=\"#1e293b\"/><text x=\"345.5\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"31.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"35.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"45.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 8</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Start at the origin.",
+                  "work": "\\((0,0)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"180.0\" x2=\"331.1\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"337.5,180.0 329.5,183.2 329.5,176.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"192.0\" x2=\"45.0\" y2=\"31.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,25.5 48.2,33.5 41.8,33.5\" fill=\"#1e293b\"/><text x=\"345.5\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"31.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"35.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"45.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 8</text><polyline points=\"45.0,180.0 46.4,175.6 47.8,171.4 49.2,167.4 50.5,163.5 51.9,159.7 53.3,156.1 54.7,152.6 56.1,149.3 57.5,146.0 58.9,142.9 60.3,139.9 61.7,137.0 63.0,134.2 64.4,131.5 65.8,128.9 67.2,126.4 68.6,124.0 70.0,121.7 71.4,119.4 72.8,117.3 74.1,115.2 75.5,113.2 76.9,111.2 78.3,109.4 79.7,107.6 81.1,105.9 82.5,104.2 83.8,102.6 85.2,101.0 86.6,99.5 88.0,98.1 89.4,96.7 90.8,95.4 92.2,94.1 93.6,92.9 95.0,91.7 96.3,90.5 97.7,89.4 99.1,88.3 100.5,87.3 101.9,86.3 103.3,85.4 104.7,84.4 106.1,83.6 107.4,82.7 108.8,81.9 110.2,81.1 111.6,80.3 113.0,79.6 114.4,78.9 115.8,78.2 117.2,77.5 118.5,76.9 119.9,76.3 121.3,75.7 122.7,75.1 124.1,74.6 125.5,74.0 126.9,73.5 128.2,73.0 129.6,72.6 131.0,72.1 132.4,71.7 133.8,71.2 135.2,70.8 136.6,70.4 138.0,70.1 139.3,69.7 140.7,69.3 142.1,69.0 143.5,68.7 144.9,68.4 146.3,68.1 147.7,67.8 149.1,67.5 150.4,67.2 151.8,66.9 153.2,66.7 154.6,66.5 156.0,66.2 157.4,66.0 158.8,65.8 160.2,65.6 161.6,65.4 162.9,65.2 164.3,65.0 165.7,64.8 167.1,64.6 168.5,64.5 169.9,64.3 171.3,64.1 172.7,64.0 174.0,63.8 175.4,63.7 176.8,63.6 178.2,63.4 179.6,63.3 181.0,63.2 182.4,63.1 183.8,63.0 185.1,62.9 186.5,62.8 187.9,62.7 189.3,62.6 190.7,62.5 192.1,62.4 193.5,62.3 194.9,62.2 196.2,62.1 197.6,62.0 199.0,62.0 200.4,61.9 201.8,61.8 203.2,61.8 204.6,61.7 206.0,61.6 207.3,61.6 208.7,61.5 210.1,61.5 211.5,61.4 212.9,61.4 214.3,61.3 215.7,61.3 217.1,61.2 218.4,61.2 219.8,61.1 221.2,61.1 222.6,61.1 224.0,61.0 225.4,61.0 226.8,60.9 228.2,60.9 229.5,60.9 230.9,60.8 232.3,60.8 233.7,60.8 235.1,60.8 236.5,60.7 237.9,60.7 239.2,60.7 240.6,60.7 242.0,60.6 243.4,60.6 244.8,60.6 246.2,60.6 247.6,60.5 249.0,60.5 250.3,60.5 251.7,60.5 253.1,60.5 254.5,60.4 255.9,60.4 257.3,60.4 258.7,60.4 260.1,60.4 261.5,60.4 262.8,60.4 264.2,60.3 265.6,60.3 267.0,60.3 268.4,60.3 269.8,60.3 271.2,60.3 272.6,60.3 273.9,60.3 275.3,60.3 276.7,60.2 278.1,60.2 279.5,60.2 280.9,60.2 282.3,60.2 283.6,60.2 285.0,60.2 286.4,60.2 287.8,60.2 289.2,60.2 290.6,60.2 292.0,60.2 293.4,60.2 294.8,60.2 296.1,60.1 297.5,60.1 298.9,60.1 300.3,60.1 301.7,60.1 303.1,60.1 304.5,60.1 305.9,60.1 307.2,60.1 308.6,60.1 310.0,60.1 311.4,60.1 312.8,60.1 314.2,60.1 315.6,60.1 317.0,60.1 318.3,60.1 319.7,60.1 321.1,60.1 322.5,60.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                },
+                {
+                  "explain": "Draw an increasing curve that flattens towards 8.",
+                  "work": "Concave down.",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"22.5\" y1=\"180.0\" x2=\"331.1\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"337.5,180.0 329.5,183.2 329.5,176.8\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"192.0\" x2=\"45.0\" y2=\"31.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"45.0,25.5 48.2,33.5 41.8,33.5\" fill=\"#1e293b\"/><text x=\"345.5\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"33.0\" y=\"31.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"35.0\" y=\"195.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"45.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"33.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = 8</text><polyline points=\"45.0,180.0 46.4,175.6 47.8,171.4 49.2,167.4 50.5,163.5 51.9,159.7 53.3,156.1 54.7,152.6 56.1,149.3 57.5,146.0 58.9,142.9 60.3,139.9 61.7,137.0 63.0,134.2 64.4,131.5 65.8,128.9 67.2,126.4 68.6,124.0 70.0,121.7 71.4,119.4 72.8,117.3 74.1,115.2 75.5,113.2 76.9,111.2 78.3,109.4 79.7,107.6 81.1,105.9 82.5,104.2 83.8,102.6 85.2,101.0 86.6,99.5 88.0,98.1 89.4,96.7 90.8,95.4 92.2,94.1 93.6,92.9 95.0,91.7 96.3,90.5 97.7,89.4 99.1,88.3 100.5,87.3 101.9,86.3 103.3,85.4 104.7,84.4 106.1,83.6 107.4,82.7 108.8,81.9 110.2,81.1 111.6,80.3 113.0,79.6 114.4,78.9 115.8,78.2 117.2,77.5 118.5,76.9 119.9,76.3 121.3,75.7 122.7,75.1 124.1,74.6 125.5,74.0 126.9,73.5 128.2,73.0 129.6,72.6 131.0,72.1 132.4,71.7 133.8,71.2 135.2,70.8 136.6,70.4 138.0,70.1 139.3,69.7 140.7,69.3 142.1,69.0 143.5,68.7 144.9,68.4 146.3,68.1 147.7,67.8 149.1,67.5 150.4,67.2 151.8,66.9 153.2,66.7 154.6,66.5 156.0,66.2 157.4,66.0 158.8,65.8 160.2,65.6 161.6,65.4 162.9,65.2 164.3,65.0 165.7,64.8 167.1,64.6 168.5,64.5 169.9,64.3 171.3,64.1 172.7,64.0 174.0,63.8 175.4,63.7 176.8,63.6 178.2,63.4 179.6,63.3 181.0,63.2 182.4,63.1 183.8,63.0 185.1,62.9 186.5,62.8 187.9,62.7 189.3,62.6 190.7,62.5 192.1,62.4 193.5,62.3 194.9,62.2 196.2,62.1 197.6,62.0 199.0,62.0 200.4,61.9 201.8,61.8 203.2,61.8 204.6,61.7 206.0,61.6 207.3,61.6 208.7,61.5 210.1,61.5 211.5,61.4 212.9,61.4 214.3,61.3 215.7,61.3 217.1,61.2 218.4,61.2 219.8,61.1 221.2,61.1 222.6,61.1 224.0,61.0 225.4,61.0 226.8,60.9 228.2,60.9 229.5,60.9 230.9,60.8 232.3,60.8 233.7,60.8 235.1,60.8 236.5,60.7 237.9,60.7 239.2,60.7 240.6,60.7 242.0,60.6 243.4,60.6 244.8,60.6 246.2,60.6 247.6,60.5 249.0,60.5 250.3,60.5 251.7,60.5 253.1,60.5 254.5,60.4 255.9,60.4 257.3,60.4 258.7,60.4 260.1,60.4 261.5,60.4 262.8,60.4 264.2,60.3 265.6,60.3 267.0,60.3 268.4,60.3 269.8,60.3 271.2,60.3 272.6,60.3 273.9,60.3 275.3,60.3 276.7,60.2 278.1,60.2 279.5,60.2 280.9,60.2 282.3,60.2 283.6,60.2 285.0,60.2 286.4,60.2 287.8,60.2 289.2,60.2 290.6,60.2 292.0,60.2 293.4,60.2 294.8,60.2 296.1,60.1 297.5,60.1 298.9,60.1 300.3,60.1 301.7,60.1 303.1,60.1 304.5,60.1 305.9,60.1 307.2,60.1 308.6,60.1 310.0,60.1 311.4,60.1 312.8,60.1 314.2,60.1 315.6,60.1 317.0,60.1 318.3,60.1 319.7,60.1 321.1,60.1 322.5,60.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Sketch",
+                  "note": "Show the asymptote."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "22e",
+                "origin": "teacher"
+              },
+              "answer": "Starts at the origin and increases, concave down, towards the asymptote \\(\\dot x=8\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 300,
+          "xp": 5,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "22",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20615,6 +20842,159 @@
             "\\(\\ln\\left(\\dfrac{25}{4}\\right)\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "girraween2022-adv-q34",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Under certain climatic conditions the number \\(N\\) of blue-green algae satisfies the equation \\(N(t)=Ae^{0.15t}\\) where \\(t\\) is measured in days and \\(A\\) is a constant.",
+          "parts": [
+            {
+              "id": "girraween2022-adv-q34a",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that the number of algae increases at a rate proportional to the number.",
+              "hint": "Differentiate.",
+              "steps": [
+                {
+                  "explain": "Differentiate N.",
+                  "work": "\\(N'(t)=0.15Ae^{0.15t}\\)"
+                },
+                {
+                  "explain": "Recognise N inside the result.",
+                  "work": "\\(N'(t)=0.15N\\)"
+                },
+                {
+                  "explain": "The rate is a constant times N.",
+                  "work": "Proportional."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Compare with N."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "34a",
+                "origin": "teacher"
+              },
+              "answer": "\\(N'(t)=0.15Ae^{0.15t}=0.15N\\).",
+              "manual": true
+            },
+            {
+              "id": "girraween2022-adv-q34b",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "When \\(t=3\\) the number of algae was estimated to be \\(1.7\\times10^8\\). Evaluate \\(A\\).",
+              "hint": "Substitute and solve.",
+              "steps": [
+                {
+                  "explain": "Substitute \\(t = 3\\).",
+                  "work": "\\(1.7\\times10^8=Ae^{0.45}\\)"
+                },
+                {
+                  "explain": "Divide by the exponential.",
+                  "work": "\\(A=\\dfrac{1.7\\times10^8}{e^{0.45}}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(A\\approx1.08\\times10^8\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "2.67 multiplies instead of dividing. 1.70 ignores growth. The last has the wrong power."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "Initial value."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "34b",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(1.08\\times10^8\\)",
+                "\\(2.67\\times10^8\\)",
+                "\\(1.70\\times10^8\\)",
+                "\\(1.08\\times10^7\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "girraween2022-adv-q34c",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "The number of algae doubles every \\(x\\) days. Find the value of \\(x\\).",
+              "hint": "Solve \\(e^{0.15x}=2\\).",
+              "steps": [
+                {
+                  "explain": "Doubling means \\(N(x)\\) is twice A.",
+                  "work": "\\(Ae^{0.15x}=2A\\)"
+                },
+                {
+                  "explain": "Divide by A.",
+                  "work": "\\(e^{0.15x}=2\\)"
+                },
+                {
+                  "explain": "Take logs.",
+                  "work": "\\(0.15x=\\ln2\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(x\\approx4.6\\ \\text{days}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values divide the wrong numbers."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "doubles",
+                  "note": "Use logs."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+                "school": "Girraween",
+                "grade": "12",
+                "number": "34c",
+                "origin": "teacher"
+              },
+              "options": [
+                "4.6",
+                "2.0",
+                "6.9",
+                "13.3"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Girraween 2022 Trial HSC Mathematics Advanced",
+            "school": "Girraween",
+            "grade": "12",
+            "number": "34",
+            "origin": "teacher"
+          }
         }
       ]
     }
