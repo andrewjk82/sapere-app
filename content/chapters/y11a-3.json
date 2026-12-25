@@ -19503,16 +19503,24 @@
           "hint": "The root is in the denominator.",
           "steps": [
             {
-              "explain": "A square root needs its inside to be zero or more.",
+              "explain": "A square root needs a value inside that is not negative.",
               "work": "\\(x+3\\ge0\\)"
             },
             {
-              "explain": "It is also in the denominator, so it cannot be zero.",
-              "work": "\\(x+3\\ne0\\)"
+              "explain": "A denominator is also not allowed to equal zero.",
+              "work": "\\(\\sqrt{x+3}\\ne0\\Rightarrow x+3\\ne0\\)"
             },
             {
-              "explain": "Combine both conditions.",
-              "work": "\\(x+3>0\\Rightarrow x>-3\\)"
+              "explain": "Combine both conditions into one strict inequality.",
+              "work": "\\(x+3>0\\)"
+            },
+            {
+              "explain": "Subtract three from both sides of the inequality.",
+              "work": "\\(x>-3\\)"
+            },
+            {
+              "explain": "Check a value just inside the domain works.",
+              "work": "\\(f(-2)=\\dfrac{1}{\\sqrt1}=1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -33361,29 +33369,42 @@
           "hint": "Complete the square first.",
           "steps": [
             {
-              "explain": "Complete the square in both variables.",
-              "work": "\\((x+3)^2+(y+1)^2=-6+9+1\\)"
+              "explain": "Complete the square for both variables, adding to each side.",
+              "work": "\\((x+3)^2+(y+1)^2=-6+9+1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text></svg>"
+              }
             },
             {
-              "explain": "Simplify the right side.",
-              "work": "\\((x+3)^2+(y+1)^2=4\\)"
+              "explain": "Add the numbers on the right hand side.",
+              "work": "\\((x+3)^2+(y+1)^2=4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text></svg>"
+              }
             },
             {
-              "explain": "Read the centre and radius.",
+              "explain": "Read the centre and radius of the original circle.",
               "work": "\\((-3,-1),\\quad r=2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text></svg>"
               }
             },
             {
-              "explain": "Reflecting changes the sign of one coordinate of the centre.",
-              "work": "\\((3,-1),\\quad r=2\\)",
+              "explain": "Reflection in the vertical axis changes the horizontal sign.",
+              "work": "\\((-3,-1)\\to(3,-1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text><circle cx=\"242\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"242.0\" cy=\"94.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"242.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −1)</text><line x1=\"242.0\" y1=\"94.0\" x2=\"290.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
               }
             },
             {
-              "explain": "Write the new equation with the same radius.",
+              "explain": "The size of the circle does not change on reflection.",
+              "work": "\\(r=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text><circle cx=\"242\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"242.0\" cy=\"94.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"242.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −1)</text><line x1=\"242.0\" y1=\"94.0\" x2=\"290.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the equation of the reflected circle and sketch.",
               "work": "\\((x-3)^2+(y+1)^2=4\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 175\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"21.2\" y1=\"70.0\" x2=\"312.4\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"318.8,70.0 310.8,73.2 310.8,66.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"161.2\" x2=\"170.0\" y2=\"18.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.4 173.2,20.4 166.8,20.4\" fill=\"#1e293b\"/><text x=\"326.8\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"159.0\" y=\"18.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"98\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"98.0\" cy=\"94.0\" r=\"3.5\" fill=\"#94a3b8\"/><text x=\"98.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, −1)</text><circle cx=\"242\" cy=\"94\" r=\"48\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"242.0\" cy=\"94.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"242.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −1)</text><line x1=\"242.0\" y1=\"94.0\" x2=\"290.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"

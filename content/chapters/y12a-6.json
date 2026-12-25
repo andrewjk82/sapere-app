@@ -37219,12 +37219,24 @@
               "hint": "Use the chain rule.",
               "steps": [
                 {
-                  "explain": "The derivative of a constant is zero.",
+                  "explain": "Differentiate the sum one term at a time.",
+                  "work": "\\(\\dfrac{d}{dx}(3+\\sin2x)\\)"
+                },
+                {
+                  "explain": "The derivative of a constant term is always zero.",
                   "work": "\\(\\dfrac{d}{dx}3=0\\)"
                 },
                 {
-                  "explain": "Differentiate \\(\\sin2x\\) with the chain rule; the 2 comes out.",
+                  "explain": "Use the chain rule on the sine of a multiple angle.",
+                  "work": "\\(\\dfrac{d}{dx}\\sin2x=\\cos2x\\times2\\)"
+                },
+                {
+                  "explain": "Write the constant in front of the cosine.",
                   "work": "\\(\\dfrac{d}{dx}\\sin2x=2\\cos2x\\)"
+                },
+                {
+                  "explain": "Add the two derivatives to get the final result.",
+                  "work": "\\(0+2\\cos2x=2\\cos2x\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -37262,16 +37274,24 @@
               "hint": "Make the top the derivative of the bottom.",
               "steps": [
                 {
-                  "explain": "Name the denominator and differentiate it.",
+                  "explain": "The numerator is related to the derivative of the denominator.",
                   "work": "\\(u=3+\\sin2x,\\quad u'=2\\cos2x\\)"
                 },
                 {
-                  "explain": "Multiply and divide by 2 so the numerator is that derivative.",
+                  "explain": "Put a two inside the integral and balance with one half.",
                   "work": "\\(\\dfrac12\\int\\dfrac{2\\cos2x}{3+\\sin2x}\\,dx\\)"
                 },
                 {
-                  "explain": "Use the logarithm rule and add the constant.",
+                  "explain": "Recall the rule for a derivative over its function.",
+                  "work": "\\(\\int\\dfrac{u'}{u}\\,dx=\\ln|u|+C\\)"
+                },
+                {
+                  "explain": "Apply the rule to this integral.",
                   "work": "\\(\\dfrac12\\ln|3+\\sin2x|+C\\)"
+                },
+                {
+                  "explain": "Check by differentiating the answer with the chain rule.",
+                  "work": "\\(\\dfrac12\\times\\dfrac{2\\cos2x}{3+\\sin2x}=\\dfrac{\\cos2x}{3+\\sin2x}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -37326,15 +37346,23 @@
               "hint": "The derivative of \\(\\ln u\\) is \\(u'\\div u\\).",
               "steps": [
                 {
-                  "explain": "Name the inside of the logarithm and differentiate it.",
-                  "work": "\\(u=\\cos x,\\quad u'=-\\sin x\\)"
+                  "explain": "Name the function inside the logarithm first.",
+                  "work": "\\(u=\\cos x\\)"
                 },
                 {
-                  "explain": "The derivative of \\(\\ln u\\) is \\(\\dfrac{u'}{u}\\).",
+                  "explain": "Differentiate the inside function on its own.",
+                  "work": "\\(u'=-\\sin x\\)"
+                },
+                {
+                  "explain": "The derivative of a logarithm divides this by the inside.",
+                  "work": "\\(\\dfrac{d}{dx}\\log_e u=\\dfrac{u'}{u}\\)"
+                },
+                {
+                  "explain": "Substitute the two expressions into the rule.",
                   "work": "\\(\\dfrac{-\\sin x}{\\cos x}\\)"
                 },
                 {
-                  "explain": "Sine over cosine is tangent.",
+                  "explain": "Sine divided by cosine is the tangent function.",
                   "work": "\\(-\\tan x\\)"
                 },
                 {
@@ -37373,20 +37401,24 @@
               "hint": "Reverse part (a).",
               "steps": [
                 {
-                  "explain": "By part (a), the integral of tangent is \\(-\\ln\\cos x\\).",
+                  "explain": "Part a shows how to integrate the tangent function.",
+                  "work": "\\(\\int\\tan x\\,dx=-\\ln\\cos x+C\\)"
+                },
+                {
+                  "explain": "Write the definite integral with its limits.",
                   "work": "\\(\\Big[-\\ln\\cos x\\Big]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the upper limit and the lower limit.",
                   "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
                 },
                 {
-                  "explain": "\\(\\ln1=0\\), so only one term remains.",
-                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}\\)"
+                  "explain": "The logarithm of one is zero.",
+                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+0\\)"
                 },
                 {
-                  "explain": "Use log laws to simplify.",
-                  "work": "\\(\\dfrac12\\ln2\\approx0.35\\)"
+                  "explain": "Use the power law to simplify the logarithm.",
+                  "work": "\\(-\\ln2^{-\\frac12}=\\dfrac12\\ln2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

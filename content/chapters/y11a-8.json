@@ -6279,16 +6279,24 @@
           "hint": "Use the power law of logarithms.",
           "steps": [
             {
-              "explain": "Put the inner function into the outer one.",
-              "work": "\\(\\log_e\\left((e^x)^2\\right)\\)"
+              "explain": "Replace the letter inside the logarithm with its exponential.",
+              "work": "\\(\\log_e(a^2)=\\log_e\\left((e^x)^2\\right)\\)"
             },
             {
-              "explain": "Use the index law to write the square as one power.",
+              "explain": "Multiply the powers when a power is raised again.",
+              "work": "\\((e^x)^2=e^{2x}\\)"
+            },
+            {
+              "explain": "Write the logarithm with the simplified expression inside.",
               "work": "\\(\\log_e e^{2x}\\)"
             },
             {
-              "explain": "A logarithm undoes the exponential.",
-              "work": "\\(2x\\)"
+              "explain": "A logarithm undoes an exponential of the same base.",
+              "work": "\\(\\log_e e^{k}=k\\)"
+            },
+            {
+              "explain": "Apply this rule to read off the answer.",
+              "work": "\\(\\log_e(a^2)=2x\\)"
             },
             {
               "explain": "Why are the other options wrong?",

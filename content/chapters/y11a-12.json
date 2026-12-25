@@ -15367,19 +15367,23 @@
               "hint": "Each class is chosen with probability one half.",
               "steps": [
                 {
-                  "explain": "Each box is equally likely to be chosen.",
+                  "explain": "Each class is chosen with the same chance.",
                   "work": "\\(P(7C)=P(7K)=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Find the chance of the flavour within each box.",
+                  "explain": "Find the fraction of girls in each of the classes.",
                   "work": "\\(\\dfrac{12}{30}=\\dfrac25,\\quad\\dfrac{16}{28}=\\dfrac47\\)"
                 },
                 {
-                  "explain": "Multiply along each branch.",
-                  "work": "\\(\\dfrac12\\times\\dfrac25=\\dfrac15,\\quad\\dfrac12\\times\\dfrac47=\\dfrac27\\)"
+                  "explain": "Multiply along the branch for the first class.",
+                  "work": "\\(\\dfrac12\\times\\dfrac25=\\dfrac15\\)"
                 },
                 {
-                  "explain": "Add the two branches.",
+                  "explain": "Multiply along the branch for the second class.",
+                  "work": "\\(\\dfrac12\\times\\dfrac47=\\dfrac27\\)"
+                },
+                {
+                  "explain": "Add the two branches that end with a girl.",
                   "work": "\\(\\dfrac15+\\dfrac27=\\dfrac{17}{35}\\)"
                 },
                 {
@@ -15418,20 +15422,24 @@
               "hint": "Divide the 7C girl path by all girl paths.",
               "steps": [
                 {
-                  "explain": "Use the conditional probability formula.",
+                  "explain": "Write the conditional probability formula for this case.",
                   "work": "\\(P(7C|G)=\\dfrac{P(7C\\cap G)}{P(G)}\\)"
                 },
                 {
-                  "explain": "Take the branch that satisfies both conditions.",
-                  "work": "\\(\\dfrac15\\)"
+                  "explain": "Use the branch for the first class and a girl.",
+                  "work": "\\(P(7C\\cap G)=\\dfrac15\\)"
                 },
                 {
-                  "explain": "Use the total from part (a).",
-                  "work": "\\(\\dfrac{17}{35}\\)"
+                  "explain": "Use the total probability of a girl from part a.",
+                  "work": "\\(P(G)=\\dfrac{17}{35}\\)"
                 },
                 {
-                  "explain": "Divide, which means multiply by the reciprocal.",
-                  "work": "\\(\\dfrac15\\div\\dfrac{17}{35}=\\dfrac{7}{17}\\)"
+                  "explain": "Substitute both values into the formula.",
+                  "work": "\\(P(7C|G)=\\dfrac15\\div\\dfrac{17}{35}\\)"
+                },
+                {
+                  "explain": "Multiply by the reciprocal and simplify the result.",
+                  "work": "\\(\\dfrac15\\times\\dfrac{35}{17}=\\dfrac{7}{17}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -1896,19 +1896,23 @@
           "hint": "Average the \\(x\\) values, and separately the \\(y\\) values.",
           "steps": [
             {
-              "explain": "The midpoint is the average of the two end points, coordinate by coordinate.",
+              "explain": "A midpoint is found by averaging the coordinates of the two ends.",
               "work": "\\(M=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)\\)"
             },
             {
-              "explain": "Average the \\(x\\) coordinates.",
+              "explain": "Name the coordinates of the two given end points.",
+              "work": "\\((x_1,y_1)=(0,-5),\\quad(x_2,y_2)=(d,0)\\)"
+            },
+            {
+              "explain": "Average the two horizontal coordinates from these points.",
               "work": "\\(\\dfrac{0+d}{2}=\\dfrac d2\\)"
             },
             {
-              "explain": "Average the \\(y\\) coordinates.",
+              "explain": "Average the two vertical coordinates in the same way.",
               "work": "\\(\\dfrac{-5+0}{2}=\\dfrac{-5}{2}\\)"
             },
             {
-              "explain": "Write the two results as a point.",
+              "explain": "Put the two averages together as an ordered pair.",
               "work": "\\(\\left(\\dfrac d2,\\dfrac{-5}{2}\\right)\\)"
             },
             {
