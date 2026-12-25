@@ -14138,15 +14138,15 @@
               "hint": "Multiply each value by its probability and add.",
               "steps": [
                 {
-                  "explain": "Use the formula for the expected value.",
+                  "explain": "The expected value is the sum of value times probability.",
                   "work": "\\(E(X)=\\sum xP(x)\\)"
                 },
                 {
-                  "explain": "Multiply each value by its probability.",
+                  "explain": "Work out each product.",
                   "work": "\\(0.8+0.3+1.08+1.15\\)"
                 },
                 {
-                  "explain": "Add.",
+                  "explain": "Add them.",
                   "work": "\\(E(X)=3.33\\)"
                 },
                 {
@@ -14185,15 +14185,15 @@
               "hint": "Use \\(E(X^2)-[E(X)]^2\\).",
               "steps": [
                 {
-                  "explain": "Find the expected value of X squared.",
+                  "explain": "Square each value before multiplying by its probability.",
                   "work": "\\(E(X^2)=4(0.4)+9(0.1)+16(0.27)+25(0.23)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Add to get \\(E(X^2)\\).",
                   "work": "\\(E(X^2)=12.57\\)"
                 },
                 {
-                  "explain": "Subtract the square of the mean.",
+                  "explain": "Use variance equals \\(E(X^2)\\) minus the mean squared.",
                   "work": "\\(Var(X)=12.57-3.33^2\\)"
                 },
                 {

@@ -21189,15 +21189,15 @@
               "work": "\\(\\dfrac{d}{dx}(x^2-8x)=2x-8=2(x-4)\\)"
             },
             {
-              "explain": "Rewrite the numerator.",
+              "explain": "Write the numerator as a multiple of that derivative.",
               "work": "\\(6(x-4)=3(2x-8)\\)"
             },
             {
-              "explain": "Take the 3 outside.",
+              "explain": "Take the multiple outside the integral.",
               "work": "\\(3\\int\\dfrac{2x-8}{x^2-8x}\\,dx\\)"
             },
             {
-              "explain": "This is a logarithm.",
+              "explain": "Use the logarithm rule.",
               "work": "\\(3\\ln|x^2-8x|+C\\)"
             },
             {
@@ -25975,19 +25975,19 @@
           "hint": "Change to base \\(e\\) first.",
           "steps": [
             {
-              "explain": "Use the change of base rule.",
+              "explain": "Change the logarithm to base \\(e\\).",
               "work": "\\(y=\\dfrac{\\ln4x}{\\ln2}\\)"
             },
             {
-              "explain": "Split the logarithm.",
+              "explain": "Split the logarithm of the product.",
               "work": "\\(y=\\dfrac{\\ln4+\\ln x}{\\ln2}\\)"
             },
             {
-              "explain": "\\(\\ln 4\\) and \\(\\ln 2\\) are constants, so differentiate only \\(\\ln x\\).",
+              "explain": "The constant differentiates to zero.",
               "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{\\ln2}\\times\\dfrac1x\\)"
             },
             {
-              "explain": "Write as one fraction.",
+              "explain": "Simplify.",
               "work": "\\(\\dfrac{1}{x\\ln2}\\)"
             },
             {

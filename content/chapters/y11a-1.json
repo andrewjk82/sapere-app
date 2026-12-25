@@ -23385,15 +23385,15 @@
           "hint": "Factorise both denominators first.",
           "steps": [
             {
-              "explain": "Factorise the two denominators.",
+              "explain": "Factorise both denominators.",
               "work": "\\(x^2-4=(x-2)(x+2),\\quad x^2-x-2=(x-2)(x+1)\\)"
             },
             {
-              "explain": "Cancel the common factor x + 1 in the second fraction.",
+              "explain": "Cancel the common factor.",
               "work": "\\(\\dfrac{2x}{(x-2)(x+2)}-\\dfrac{1}{x-2}\\)"
             },
             {
-              "explain": "Write both over the common denominator.",
+              "explain": "Write over a common denominator.",
               "work": "\\(\\dfrac{2x-(x+2)}{(x-2)(x+2)}\\)"
             },
             {
@@ -23401,7 +23401,7 @@
               "work": "\\(\\dfrac{x-2}{(x-2)(x+2)}\\)"
             },
             {
-              "explain": "Cancel x − 2.",
+              "explain": "Cancel the common factor again.",
               "work": "\\(\\dfrac{1}{x+2}\\)"
             },
             {

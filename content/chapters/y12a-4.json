@@ -25139,7 +25139,7 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
-                  "explain": "Name the two factors.",
+                  "explain": "Name the two factors of the product.",
                   "work": "\\(u=3x^2,\\quad v=e^{2x+1}\\)"
                 },
                 {
@@ -25151,7 +25151,7 @@
                   "work": "\\(u'v+uv'=6xe^{2x+1}+6x^2e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Take out the common factor.",
                   "work": "\\(6xe^{2x+1}(x+1)\\)"
                 }
               ],
@@ -25181,11 +25181,11 @@
               "hint": "Reverse part (a) and divide by \\(6\\).",
               "steps": [
                 {
-                  "explain": "Reverse the derivative from part (a).",
+                  "explain": "Reverse part (a) to get an integral.",
                   "work": "\\(\\int6x(x+1)e^{2x+1}\\,dx=3x^2e^{2x+1}\\)"
                 },
                 {
-                  "explain": "Divide both sides by 6.",
+                  "explain": "Divide by 6.",
                   "work": "\\(\\int x(x+1)e^{2x+1}\\,dx=\\dfrac12x^2e^{2x+1}\\)"
                 },
                 {
@@ -25193,7 +25193,7 @@
                   "work": "\\(\\dfrac12\\times4\\times e^5=2e^5\\)"
                 },
                 {
-                  "explain": "Substitute the lower limit and subtract.",
+                  "explain": "Subtract the value at the lower limit.",
                   "work": "\\(2e^5-\\dfrac12e^3\\)"
                 },
                 {
