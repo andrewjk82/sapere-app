@@ -5434,6 +5434,57 @@
             "\\(6\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "sydneyboys2022-ext2-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The polynomial \\(Q(z)\\) has real coefficients and \\(z=-3+2i\\) is a zero of \\(Q(z)\\). Which quadratic polynomial must be a factor of \\(Q(z)\\)?",
+          "hint": "Real coefficients force a second zero.",
+          "steps": [
+            {
+              "explain": "With real coefficients, non-real zeros come in conjugate pairs.",
+              "work": "\\(z=-3-2i\\ \\text{is also a zero}\\)"
+            },
+            {
+              "explain": "Add the two zeros.",
+              "work": "\\((-3+2i)+(-3-2i)=-6\\)"
+            },
+            {
+              "explain": "Multiply them.",
+              "work": "\\((-3+2i)(-3-2i)=9+4=13\\)"
+            },
+            {
+              "explain": "Build the quadratic from sum and product.",
+              "work": "\\(z^2-(-6)z+13=z^2+6z+13\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong sign for the sum or the wrong product."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "factor",
+              "note": "Conjugate pair."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "1",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(z^2+6z+13\\)",
+            "\\(z^2+6z+5\\)",
+            "\\(z^2-6z+13\\)",
+            "\\(z^2-6z+5\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13190,6 +13241,203 @@
             "school": "St George Girls High School",
             "grade": "12",
             "number": "12c",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q15b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(P(z)=z^7-1\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q15bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Write your solutions to \\(P(z)=0\\) on an Argand diagram.",
+              "hint": "Roots of unity are equally spaced.",
+              "steps": [
+                {
+                  "explain": "Each root has modulus one and the arguments step by a seventh of a turn.",
+                  "work": "\\(z=e^{\\frac{2\\pi k}{7}i},\\quad k=0,1,\\ldots,6\\)"
+                },
+                {
+                  "explain": "Plot them on the unit circle.",
+                  "work": "\\(7\\ \\text{points}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 310\" width=\"100%\" height=\"auto\" style=\"max-width:335px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"160.0\" x2=\"297.8\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"305.0,160.0 296.0,163.6 296.0,156.4\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"300.0\" x2=\"160.0\" y2=\"27.2\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"160.0,20.0 163.6,29.0 156.4,29.0\" fill=\"#94a3b8\"/><circle cx=\"160.0\" cy=\"160.0\" r=\"110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"270.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"270.0\" cy=\"160.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"290.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"160.0\" y1=\"160.0\" x2=\"228.6\" y2=\"74.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"228.6\" cy=\"74.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"241.1\" y=\"63.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₁</text><line x1=\"160.0\" y1=\"160.0\" x2=\"135.5\" y2=\"52.8\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"135.5\" cy=\"52.8\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"131.1\" y=\"38.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₂</text><line x1=\"160.0\" y1=\"160.0\" x2=\"60.9\" y2=\"112.3\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"60.9\" cy=\"112.3\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"42.9\" y=\"108.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₃</text><line x1=\"160.0\" y1=\"160.0\" x2=\"60.9\" y2=\"207.7\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"60.9\" cy=\"207.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"42.9\" y=\"221.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₄</text><line x1=\"160.0\" y1=\"160.0\" x2=\"135.5\" y2=\"267.2\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"135.5\" cy=\"267.2\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"131.1\" y=\"291.7\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₅</text><line x1=\"160.0\" y1=\"160.0\" x2=\"228.6\" y2=\"246.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"228.6\" cy=\"246.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"241.1\" y=\"266.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z₆</text><text x=\"312.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"182.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Argand",
+                  "note": "Equal spacing."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15bi",
+                "origin": "teacher"
+              },
+              "answer": "Seven points equally spaced on the unit circle, starting at \\(1\\), at arguments \\(\\dfrac{2\\pi k}{7}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q15bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(P(z)=z^3(z-1)\\left[\\left(z+\\dfrac1z\\right)^3+\\left(z+\\dfrac1z\\right)^2-2\\left(z+\\dfrac1z\\right)-1\\right]\\)",
+              "hint": "Expand the bracket.",
+              "steps": [
+                {
+                  "explain": "Cube.",
+                  "work": "\\(\\left(z+\\dfrac{1}{z}\\right)^3=z^3+3z+3z^{-1}+z^{-3}\\)"
+                },
+                {
+                  "explain": "Square.",
+                  "work": "\\(\\left(z+\\dfrac{1}{z}\\right)^2=z^2+2+z^{-2}\\)"
+                },
+                {
+                  "explain": "Add all terms of the bracket.",
+                  "work": "\\(z^3+z^2+z+1+z^{-1}+z^{-2}+z^{-3}\\)"
+                },
+                {
+                  "explain": "Multiply by z cubed.",
+                  "work": "\\(z^6+z^5+z^4+z^3+z^2+z+1\\)"
+                },
+                {
+                  "explain": "Multiply by z minus one.",
+                  "work": "\\(z^7-1=P(z)\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Expand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15bii",
+                "origin": "teacher"
+              },
+              "answer": "The bracket equals \\(z^3+z^2+z+1+z^{-1}+z^{-2}+z^{-3}\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q15biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, solve the equation \\(x^3+x^2-2x-1=0\\)",
+              "hint": "Let x be z plus one over z.",
+              "steps": [
+                {
+                  "explain": "The bracket is the cubic with this substitution.",
+                  "work": "\\(x=z+\\dfrac1z\\)"
+                },
+                {
+                  "explain": "Its zeros come from the non-real seventh roots.",
+                  "work": "\\(z=e^{\\frac{2\\pi k}{7}i}\\)"
+                },
+                {
+                  "explain": "For a number on the unit circle",
+                  "work": "\\(z+\\dfrac{1}{z}=2\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Conjugate pairs give the same value, so take three.",
+                  "work": "\\(x=2\\cos\\dfrac{2\\pi k}{7},\\ k=1,2,3\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss the factor two or use the wrong angles."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "x = z + 1/z."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=2\\cos\\dfrac{2\\pi}{7},\\ 2\\cos\\dfrac{4\\pi}{7},\\ 2\\cos\\dfrac{6\\pi}{7}\\)",
+                "\\(x=\\cos\\dfrac{2\\pi}{7},\\ \\cos\\dfrac{4\\pi}{7},\\ \\cos\\dfrac{6\\pi}{7}\\)",
+                "\\(x=2\\cos\\dfrac{\\pi}{7},\\ 2\\cos\\dfrac{3\\pi}{7},\\ 2\\cos\\dfrac{5\\pi}{7}\\)",
+                "\\(x=2\\sin\\dfrac{2\\pi}{7},\\ 2\\sin\\dfrac{4\\pi}{7},\\ 2\\sin\\dfrac{6\\pi}{7}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q15biv",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Hence prove that \\(\\mathrm{cosec}\\dfrac{\\pi}{14}\\,\\mathrm{cosec}\\dfrac{3\\pi}{14}\\,\\mathrm{cosec}\\dfrac{5\\pi}{14}=8\\).",
+              "hint": "Use the product of the roots.",
+              "steps": [
+                {
+                  "explain": "The product of the three roots is one.",
+                  "work": "\\(8\\cos\\dfrac{2\\pi}{7}\\cos\\dfrac{4\\pi}{7}\\cos\\dfrac{6\\pi}{7}=1\\)"
+                },
+                {
+                  "explain": "Two of the cosines are negatives of others.",
+                  "work": "\\(\\cos\\dfrac{4\\pi}{7}=-\\cos\\dfrac{3\\pi}{7},\\quad\\cos\\dfrac{6\\pi}{7}=-\\cos\\dfrac{\\pi}{7}\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(8\\cos\\dfrac{\\pi}{7}\\cos\\dfrac{2\\pi}{7}\\cos\\dfrac{3\\pi}{7}=1\\)"
+                },
+                {
+                  "explain": "Change to sines of complementary angles.",
+                  "work": "\\(8\\sin\\dfrac{5\\pi}{14}\\sin\\dfrac{3\\pi}{14}\\sin\\dfrac{\\pi}{14}=1\\)"
+                },
+                {
+                  "explain": "Take reciprocals.",
+                  "work": "\\(\\text{cosec product}=8\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "prove",
+                  "note": "Product of roots."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15biv",
+                "origin": "teacher"
+              },
+              "answer": "Product of roots is \\(1\\): \\(8\\cos\\dfrac{\\pi}{7}\\cos\\dfrac{2\\pi}{7}\\cos\\dfrac{3\\pi}{7}=1\\), and \\(\\sin\\dfrac{\\pi}{14}=\\cos\\dfrac{3\\pi}{7}\\) etc.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "15b",
             "origin": "teacher"
           }
         }

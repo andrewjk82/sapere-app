@@ -8341,6 +8341,261 @@
             "\\(\\dfrac{\\pi^2}{8}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-ext2-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following integrals is equivalent to zero?",
+          "hint": "Think about the signed area in each.",
+          "steps": [
+            {
+              "explain": "The absolute value of sine is never negative, so A is positive.",
+              "work": "\\(A=4\\)"
+            },
+            {
+              "explain": "On this interval x is not negative, so B is just the integral of sine over a full period.",
+              "work": "\\(\\int_0^{2\\pi}\\sin x\\,dx=0\\)"
+            },
+            {
+              "explain": "In C and D the negative half is multiplied by larger values of x, so the total is negative.",
+              "work": "\\(C=-2\\pi,\\quad D=-4\\pi^2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Only B has equal areas above and below the axis."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "zero",
+              "note": "Signed area."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\displaystyle\\int_0^{2\\pi}|\\sin x|\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{2\\pi}\\sin|x|\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{2\\pi}x\\sin x\\,dx\\)",
+            "\\(\\displaystyle\\int_0^{2\\pi}x^2\\sin x\\,dx\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sydneyboys2022-ext2-q12d",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the two integrals \\(I=\\displaystyle\\int_{-1}^{1}\\dfrac{1}{\\left(1+x^2\\right)^2}\\,dx\\) and \\(J=-\\displaystyle\\int_{-1}^{1}\\dfrac{t^2}{\\left(1+t^2\\right)^2}\\,dt\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q12di",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Explain why the use of the substitution \\(x=\\dfrac1t\\) does not demonstrate that \\(I=J\\).",
+              "hint": "Check the substitution across the whole interval.",
+              "steps": [
+                {
+                  "explain": "The substitution must be defined and continuous over the whole interval.",
+                  "work": "\\(-1\\le t\\le1\\)"
+                },
+                {
+                  "explain": "It breaks down in the middle.",
+                  "work": "\\(t=0\\Rightarrow x\\ \\text{undefined}\\)"
+                },
+                {
+                  "explain": "So the change of variable is not allowed. In fact I is positive and J is negative.",
+                  "work": "\\(I\\ne J\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "does not demonstrate",
+                  "note": "Discontinuity."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12di",
+                "origin": "teacher"
+              },
+              "answer": "\\(x=\\dfrac1t\\) is not defined at \\(t=0\\), so it is not continuous on \\([-1,1]\\) and the substitution is not valid.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q12dii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Evaluate \\(I\\).",
+              "hint": "Use a tangent substitution and symmetry.",
+              "steps": [
+                {
+                  "explain": "The integrand is even.",
+                  "work": "\\(I=2\\int_0^1\\dfrac{dx}{(1+x^2)^2}\\)"
+                },
+                {
+                  "explain": "Substitute a tangent.",
+                  "work": "\\(x=\\tan\\theta\\Rightarrow I=2\\int_0^{\\frac{\\pi}{4}}\\cos^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Use the double angle.",
+                  "work": "\\(I=\\int_0^{\\frac{\\pi}{4}}(1+\\cos2\\theta)\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac{\\pi}{4}+\\dfrac12\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others miss the doubling or a sign."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "x = tan θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12dii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}+\\dfrac12\\)",
+                "\\(\\dfrac{\\pi}{8}+\\dfrac14\\)",
+                "\\(\\dfrac{\\pi}{4}-\\dfrac12\\)",
+                "\\(\\dfrac{\\pi}{2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q12diii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Evaluate \\(J\\).",
+              "hint": "The same substitution gives sine squared.",
+              "steps": [
+                {
+                  "explain": "Use the same substitution.",
+                  "work": "\\(J=-2\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Use the double angle.",
+                  "work": "\\(J=-\\int_0^{\\frac{\\pi}{4}}(1-\\cos2\\theta)\\,d\\theta\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(\\dfrac12-\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "J must be negative and counts both halves."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Evaluate",
+                  "note": "x = tan θ."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "12diii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac12-\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{4}-\\dfrac12\\)",
+                "\\(\\dfrac{\\pi}{4}+\\dfrac12\\)",
+                "\\(\\dfrac14-\\dfrac{\\pi}{8}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12d",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q14b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{\\cos x}{\\sin x\\sqrt{1+\\sin x}}\\,dx\\).",
+          "hint": "Substitute for the whole square root.",
+          "steps": [
+            {
+              "explain": "Let u be the root.",
+              "work": "\\(u=\\sqrt{1+\\sin x},\\quad u^2=1+\\sin x\\)"
+            },
+            {
+              "explain": "Differentiate.",
+              "work": "\\(2u\\,du=\\cos x\\,dx,\\quad\\sin x=u^2-1\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\dfrac{2u\\,du}{(u^2-1)u}=\\int\\dfrac{2}{u^2-1}\\,du\\)"
+            },
+            {
+              "explain": "Partial fractions.",
+              "work": "\\(\\int\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u+1}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate and return to x.",
+              "work": "\\(\\ln\\left|\\dfrac{\\sqrt{1+\\sin x}-1}{\\sqrt{1+\\sin x}+1}\\right|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others invert the fraction or keep a wrong factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = √(1 + sin x)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln\\left|\\dfrac{\\sqrt{1+\\sin x}-1}{\\sqrt{1+\\sin x}+1}\\right|+C\\)",
+            "\\(\\ln\\left|\\dfrac{\\sqrt{1+\\sin x}+1}{\\sqrt{1+\\sin x}-1}\\right|+C\\)",
+            "\\(2\\ln\\left|\\sqrt{1+\\sin x}-1\\right|+C\\)",
+            "\\(\\dfrac12\\ln\\left|\\dfrac{\\sqrt{1+\\sin x}-1}{\\sqrt{1+\\sin x}+1}\\right|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -13556,6 +13811,57 @@
             "number": "11b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q12bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{5}{(x+2)(x-3)}\\,dx\\)",
+          "hint": "Use partial fractions.",
+          "steps": [
+            {
+              "explain": "Set up.",
+              "work": "\\(\\dfrac{5}{(x+2)(x-3)}=\\dfrac{A}{x-3}+\\dfrac{B}{x+2}\\)"
+            },
+            {
+              "explain": "Solve with the cover-up method.",
+              "work": "\\(A=1,\\ B=-1\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\ln|x-3|-\\ln|x+2|+C\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(\\ln\\left|\\dfrac{x-3}{x+2}\\right|+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others invert the fraction or keep a spare factor."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Partial fractions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12bii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln\\left|\\dfrac{x-3}{x+2}\\right|+C\\)",
+            "\\(\\ln\\left|\\dfrac{x+2}{x-3}\\right|+C\\)",
+            "\\(5\\ln\\left|\\dfrac{x-3}{x+2}\\right|+C\\)",
+            "\\(\\ln|(x-3)(x+2)|+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -16557,6 +16863,112 @@
             "\\(x-\\ln\\left(x^2+2x+10\\right)-8\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)",
             "\\(x+\\ln\\left(x^2+2x+10\\right)-\\dfrac83\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)",
             "\\(x-2\\ln\\left(x^2+2x+10\\right)+\\dfrac83\\tan^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-ext2-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is equivalent to \\(\\displaystyle\\int\\dfrac{2-x}{\\sqrt{4-x^2}}\\,dx\\)?",
+          "hint": "Split the numerator.",
+          "steps": [
+            {
+              "explain": "Split into two integrals.",
+              "work": "\\(\\int\\dfrac{2}{\\sqrt{4-x^2}}\\,dx-\\int\\dfrac{x}{\\sqrt{4-x^2}}\\,dx\\)"
+            },
+            {
+              "explain": "The first is an inverse sine.",
+              "work": "\\(2\\sin^{-1}\\dfrac x2\\)"
+            },
+            {
+              "explain": "For the second, the derivative of the root is the negative of this integrand.",
+              "work": "\\(-\\int\\dfrac{x}{\\sqrt{4-x^2}}\\,dx=\\sqrt{4-x^2}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac x2+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "There is no fraction of derivative over function, so no logarithm, and the factor two is needed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Split the top."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\ln\\left(4-x^2\\right)}{4}+C\\)",
+            "\\(\\dfrac{\\ln\\left(4-x^2\\right)}{4}-4\\sin^{-1}\\left(\\dfrac x2\\right)+C\\)",
+            "\\(\\sqrt{4-x^2}-\\sin^{-1}\\left(\\dfrac x2\\right)+C\\)",
+            "\\(\\sqrt{4-x^2}+2\\sin^{-1}\\left(\\dfrac x2\\right)+C\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-ext2-q12cii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_{-1}^{1}\\dfrac{\\sin\\frac{2\\pi}{5}}{x^2+2x\\cos\\frac{2\\pi}{5}+1}\\,dx\\). (Hint: Express the denominator in the form \\((x+a)^2+b^2\\))",
+          "hint": "Complete the square and use half angle formulas.",
+          "steps": [
+            {
+              "explain": "Complete the square, writing c and s for the cosine and sine.",
+              "work": "\\((x+c)^2+s^2\\)"
+            },
+            {
+              "explain": "The integral is an inverse tangent.",
+              "work": "\\(\\left[\\tan^{-1}\\dfrac{x+c}{s}\\right]_{-1}^{1}\\)"
+            },
+            {
+              "explain": "At the upper limit use a half angle formula.",
+              "work": "\\(\\dfrac{1+c}{s}=\\cot\\dfrac{\\pi}{5}=\\tan\\dfrac{3\\pi}{10}\\)"
+            },
+            {
+              "explain": "At the lower limit.",
+              "work": "\\(\\dfrac{c-1}{s}=-\\tan\\dfrac{\\pi}{5}\\)"
+            },
+            {
+              "explain": "Subtract the two angles.",
+              "work": "\\(\\dfrac{3\\pi}{10}+\\dfrac{\\pi}{5}=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others use only one limit or the wrong half angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hint",
+              "note": "Half angles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12cii",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\dfrac{2\\pi}{5}\\)",
+            "\\(\\dfrac{\\pi}{5}\\)",
+            "\\(\\pi\\)"
           ],
           "answer": 0
         }
@@ -20687,6 +21099,65 @@
             "\\(\\dfrac{\\pi}{4}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-ext2-q12ci",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Evaluate \\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}e^x\\sin x\\,dx\\).",
+          "hint": "Integrate by parts twice.",
+          "steps": [
+            {
+              "explain": "Let the integral be I and integrate by parts.",
+              "work": "\\(I=e^x\\sin x-\\int e^x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "By parts again.",
+              "work": "\\(\\int e^x\\cos x\\,dx=e^x\\cos x+I\\)"
+            },
+            {
+              "explain": "Solve for I.",
+              "work": "\\(I=\\dfrac{e^x(\\sin x-\\cos x)}{2}\\)"
+            },
+            {
+              "explain": "Upper limit.",
+              "work": "\\(\\dfrac{e^{\\frac{\\pi}{2}}}{2}\\)"
+            },
+            {
+              "explain": "Lower limit.",
+              "work": "\\(-\\dfrac{e^{-\\frac{\\pi}{2}}}{2}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{e^{\\frac{\\pi}{2}}+e^{-\\frac{\\pi}{2}}}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The integrand is not odd, so the value is not zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Parts twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12ci",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{e^{\\frac{\\pi}{2}}+e^{-\\frac{\\pi}{2}}}{2}\\)",
+            "\\(\\dfrac{e^{\\frac{\\pi}{2}}-e^{-\\frac{\\pi}{2}}}{2}\\)",
+            "\\(e^{\\frac{\\pi}{2}}+e^{-\\frac{\\pi}{2}}\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -23357,6 +23828,53 @@
             "number": "14b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q12bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find \\(\\displaystyle\\int\\sec^3x\\tan x\\,dx\\)",
+          "hint": "Spot the derivative of secant.",
+          "steps": [
+            {
+              "explain": "Let u be the secant.",
+              "work": "\\(u=\\sec x,\\quad du=\\sec x\\tan x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite.",
+              "work": "\\(\\int u^2\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac13\\sec^3x+C\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Differentiate the others: they do not give the integrand."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "u = sec x."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "12bi",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac13\\sec^3x+C\\)",
+            "\\(\\dfrac14\\sec^4x+C\\)",
+            "\\(\\sec^3x+C\\)",
+            "\\(\\dfrac13\\tan^3x+C\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -31435,6 +31953,198 @@
             "school": "St George Girls High School",
             "grade": "12",
             "number": "15a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q16a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(S_n=1-\\dfrac13+\\dfrac15-\\ldots+(-1)^n\\dfrac{1}{2n+1}\\), where \\(n\\in\\mathbb{Z}^+\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q16ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "State the sum of \\(1-x^2+x^4-\\ldots+(-1)^nx^{2n}\\).",
+              "hint": "Count the terms of the geometric series.",
+              "steps": [
+                {
+                  "explain": "The series has this ratio and number of terms.",
+                  "work": "\\(r=-x^2,\\quad n+1\\ \\text{terms}\\)"
+                },
+                {
+                  "explain": "Use the sum formula.",
+                  "work": "\\(\\dfrac{1-(-x^2)^{n+1}}{1+x^2}\\)"
+                },
+                {
+                  "explain": "Simplify the sign.",
+                  "work": "\\(\\dfrac{1+(-1)^nx^{2n+2}}{1+x^2}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a wrong sign or count, or are the infinite sum."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "State",
+                  "note": "Geometric series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1+(-1)^nx^{2n+2}}{1+x^2}\\)",
+                "\\(\\dfrac{1-(-1)^nx^{2n+2}}{1+x^2}\\)",
+                "\\(\\dfrac{1+(-1)^nx^{2n}}{1+x^2}\\)",
+                "\\(\\dfrac{1}{1+x^2}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find a real constant \\(A\\), so that \\(S_n=A+(-1)^n\\displaystyle\\int_0^1\\dfrac{x^{2n+2}}{1+x^2}\\,dx\\).",
+              "hint": "Integrate both sides from 0 to 1.",
+              "steps": [
+                {
+                  "explain": "Integrating the left side gives the sum.",
+                  "work": "\\(\\int_0^1\\left(1-x^2+\\ldots\\right)dx=S_n\\)"
+                },
+                {
+                  "explain": "Integrate the right side in two pieces.",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{1+x^2}+(-1)^n\\int_0^1\\dfrac{x^{2n+2}}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "The first piece is",
+                  "work": "\\(A=\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are not the value of that integral."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "constant",
+                  "note": "Integrate the series."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(A=\\dfrac{\\pi}{4}\\)",
+                "\\(A=\\dfrac{\\pi}{2}\\)",
+                "\\(A=1\\)",
+                "\\(A=\\ln2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16aiii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Deduce that \\(|S_n-A|<\\dfrac{1}{2n+3}\\).",
+              "hint": "Drop the denominator to get a bigger integrand.",
+              "steps": [
+                {
+                  "explain": "From the previous part",
+                  "work": "\\(|S_n-A|=\\int_0^1\\dfrac{x^{2n+2}}{1+x^2}\\,dx\\)"
+                },
+                {
+                  "explain": "The denominator is more than one.",
+                  "work": "\\(\\dfrac{x^{2n+2}}{1+x^2}<x^{2n+2},\\quad0<x\\le1\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(|S_n-A|<\\int_0^1x^{2n+2}\\,dx=\\dfrac{1}{2n+3}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Bound the integrand."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16aiii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{x^{2n+2}}{1+x^2}<x^{2n+2}\\) for \\(0<x\\le1\\), then integrate.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16aiv",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find \\(1-\\dfrac13+\\dfrac15-\\dfrac17+\\ldots\\)",
+              "hint": "Let n grow in the previous part.",
+              "steps": [
+                {
+                  "explain": "The error bound goes to zero.",
+                  "work": "\\(\\dfrac{1}{2n+3}\\to0\\)"
+                },
+                {
+                  "explain": "So the sum approaches the constant.",
+                  "work": "\\(\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others are not the limit."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Find",
+                  "note": "Limit."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{\\pi}{4}\\)",
+                "\\(\\dfrac{\\pi}{2}\\)",
+                "\\(\\ln2\\)",
+                "\\(\\dfrac{2}{3}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "16a",
             "origin": "teacher"
           }
         }

@@ -5169,6 +5169,389 @@
             "\\(2+3i\\) only"
           ],
           "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-ext2-q11a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(z\\) and \\(w\\) be complex numbers such that \\(z=3-4i\\) and \\(w=4+5i\\). Find the following in \\(x+iy\\) form where \\(x,y\\in\\mathbb{R}\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(4z-3w\\)",
+              "hint": "Expand each then subtract.",
+              "steps": [
+                {
+                  "explain": "Multiply.",
+                  "work": "\\(4z=12-16i,\\quad3w=12+15i\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(4z-3w=-31i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(4z-3w\\)",
+                  "note": "Subtract parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-31i\\)",
+                "\\(24-31i\\)",
+                "\\(-i\\)",
+                "\\(-31\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q11aii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(\\dfrac wz\\)",
+              "hint": "Multiply by the conjugate of z.",
+              "steps": [
+                {
+                  "explain": "Multiply top and bottom.",
+                  "work": "\\(\\dfrac{(4+5i)(3+4i)}{(3-4i)(3+4i)}\\)"
+                },
+                {
+                  "explain": "Expand the top.",
+                  "work": "\\(12+16i+15i-20=-8+31i\\)"
+                },
+                {
+                  "explain": "The bottom is",
+                  "work": "\\(9+16=25\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(-\\dfrac{8}{25}+\\dfrac{31}{25}i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others use the wrong conjugate or denominator."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\dfrac wz\\)",
+                  "note": "Realise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-\\dfrac{8}{25}+\\dfrac{31}{25}i\\)",
+                "\\(\\dfrac{32}{25}+\\dfrac{1}{25}i\\)",
+                "\\(-\\dfrac87+\\dfrac{31}{7}i\\)",
+                "\\(-\\dfrac{8}{25}-\\dfrac{31}{25}i\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q11aiii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "\\(\\bar zw-z\\bar w\\)",
+              "hint": "The second product is the conjugate of the first.",
+              "steps": [
+                {
+                  "explain": "First product.",
+                  "work": "\\(\\bar zw=(3+4i)(4+5i)=-8+31i\\)"
+                },
+                {
+                  "explain": "The second is its conjugate.",
+                  "work": "\\(z\\bar w=-8-31i\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(62i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others add instead or reverse the order."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\bar zw-z\\bar w\\)",
+                  "note": "Twice the imaginary part."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(62i\\)",
+                "\\(-16\\)",
+                "\\(-62i\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q11aiv",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "\\(\\sqrt z\\), where \\(\\sqrt z=a+ib\\), \\(a>0\\).",
+              "hint": "Square a + ib and compare.",
+              "steps": [
+                {
+                  "explain": "Compare parts.",
+                  "work": "\\(a^2-b^2=3,\\quad2ab=-4\\)"
+                },
+                {
+                  "explain": "The modulus gives",
+                  "work": "\\(a^2+b^2=5\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(a^2=4,\\ b^2=1\\)"
+                },
+                {
+                  "explain": "The first part is positive and the product negative.",
+                  "work": "\\(2-i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not square to z."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\sqrt z\\)",
+                  "note": "Compare parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11aiv",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(2-i\\)",
+                "\\(2+i\\)",
+                "\\(1-2i\\)",
+                "\\(\\sqrt3-2i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Given a complex number \\(z\\), such that \\(z=(2i+1)t^2-(1+5i)t-3(2+i)\\). Find the value(s) of \\(t\\) if \\(z\\) is a non-zero real number and \\(t\\) is a real number.",
+          "hint": "The imaginary part is zero but the real part is not.",
+          "steps": [
+            {
+              "explain": "Separate the real and imaginary parts.",
+              "work": "\\(z=(t^2-t-6)+(2t^2-5t-3)i\\)"
+            },
+            {
+              "explain": "A real number has no imaginary part.",
+              "work": "\\((2t+1)(t-3)=0\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(t=-\\dfrac12\\ \\text{or}\\ 3\\)"
+            },
+            {
+              "explain": "Check the real part at three.",
+              "work": "\\(9-3-6=0\\)"
+            },
+            {
+              "explain": "That makes z zero, which is not allowed.",
+              "work": "\\(t=-\\dfrac12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Three gives zero, which is excluded."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "non-zero",
+              "note": "Check the real part."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(t=-\\dfrac12\\)",
+            "\\(t=3\\)",
+            "\\(t=-\\dfrac12,\\ 3\\)",
+            "\\(t=-2,\\ 3\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sydneyboys2022-ext2-q11e",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(S=i+2i^2+3i^3+4i^4+\\ldots+100i^{100}\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q11ei",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Find and simplify \\(S-iS\\).",
+              "hint": "Line up like powers before subtracting.",
+              "steps": [
+                {
+                  "explain": "Multiply the sum by i and shift it one place.",
+                  "work": "\\(iS=i^2+2i^3+\\ldots+99i^{100}+100i^{101}\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(S-iS=i+i^2+\\ldots+i^{100}-100i^{101}\\)"
+                },
+                {
+                  "explain": "Powers of i add to zero in groups of four.",
+                  "work": "\\(i+i^2+\\ldots+i^{100}=0\\)"
+                },
+                {
+                  "explain": "The last power is",
+                  "work": "\\(i^{101}=i\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(S-iS=-100i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error or lose the last term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "simplify",
+                  "note": "Shift and subtract."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11ei",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-100i\\)",
+                "\\(100i\\)",
+                "\\(-100\\)",
+                "\\(0\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "sydneyboys2022-ext2-q11eii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, find and simplify \\(S\\).",
+              "hint": "Factorise the left side and divide.",
+              "steps": [
+                {
+                  "explain": "Factorise.",
+                  "work": "\\(S(1-i)=-100i\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by the conjugate.",
+                  "work": "\\(S=\\dfrac{-100i(1+i)}{2}\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(S=50-50i\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by 1 − i."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "11eii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(50-50i\\)",
+                "\\(-50-50i\\)",
+                "\\(50+50i\\)",
+                "\\(-100i\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18200,6 +18583,112 @@
           },
           "answer": "\\(i=e^{\\frac{\\pi}{2}i}\\) so \\(i^i=e^{-\\frac{\\pi}{2}}\\), which is real.",
           "manual": true
+        },
+        {
+          "id": "sydneyboys2022-ext2-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(z=e^{\\frac{7\\pi}{12}i}\\), which of the following is equivalent to \\(\\mathrm{Im}\\left(z^3+1\\right)\\)?",
+          "hint": "Cube first; adding a real number does not change the imaginary part.",
+          "steps": [
+            {
+              "explain": "Cube by multiplying the argument by three.",
+              "work": "\\(z^3=e^{\\frac{7\\pi}{4}i}\\)"
+            },
+            {
+              "explain": "Write in trigonometric form.",
+              "work": "\\(\\cos\\dfrac{7\\pi}{4}+i\\sin\\dfrac{7\\pi}{4}=\\dfrac{\\sqrt2}{2}-\\dfrac{\\sqrt2}{2}i\\)"
+            },
+            {
+              "explain": "The extra one is real, so it only changes the real part.",
+              "work": "\\(\\mathrm{Im}(z^3+1)=\\mathrm{Im}(z^3)\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(-\\dfrac{\\sqrt2}{2}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong sign or add one to the imaginary part."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "de Moivre."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt2}{2}\\)",
+            "\\(\\dfrac{2+\\sqrt2}{2}\\)",
+            "\\(-\\dfrac{\\sqrt2}{2}\\)",
+            "\\(-\\dfrac{2+\\sqrt2}{2}\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "sydneyboys2022-ext2-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact values of \\(r\\) and \\(\\theta\\), where \\(r\\in\\mathbb{R}^+\\), \\(-\\pi<\\theta\\le\\pi\\), and \\(re^{i\\theta}=-1-\\sqrt5-i\\sqrt{10-2\\sqrt5}\\).",
+          "hint": "Find the modulus, then the quadrant.",
+          "steps": [
+            {
+              "explain": "Square and add the two parts.",
+              "work": "\\(r^2=(1+\\sqrt5)^2+10-2\\sqrt5=16\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(r=4\\)"
+            },
+            {
+              "explain": "Find the cosine.",
+              "work": "\\(\\cos\\theta=-\\dfrac{1+\\sqrt5}{4}\\)"
+            },
+            {
+              "explain": "The acute angle with this cosine size is",
+              "work": "\\(\\dfrac{\\pi}{5}\\)"
+            },
+            {
+              "explain": "Both parts are negative, so the angle is in the third quadrant.",
+              "work": "\\(\\theta=-\\left(\\pi-\\dfrac{\\pi}{5}\\right)=-\\dfrac{4\\pi}{5}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others have the wrong quadrant or forget the square root."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact values",
+              "note": "Third quadrant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(r=4,\\ \\theta=-\\dfrac{4\\pi}{5}\\)",
+            "\\(r=4,\\ \\theta=\\dfrac{4\\pi}{5}\\)",
+            "\\(r=4,\\ \\theta=-\\dfrac{\\pi}{5}\\)",
+            "\\(r=16,\\ \\theta=-\\dfrac{4\\pi}{5}\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -30812,6 +31301,159 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is an equation of a circle on an Argand diagram that goes through the points represented by the numbers \\(2-i\\) and \\(-3+4i\\)?",
+          "hint": "Test both points in each equation.",
+          "steps": [
+            {
+              "explain": "The right side of a circle equation is the radius itself, not its square. Test centre negative three minus i.",
+              "work": "\\(|z-(-3-i)|=5\\)"
+            },
+            {
+              "explain": "First point.",
+              "work": "\\(|(2-i)+3+i|=|5|=5\\)"
+            },
+            {
+              "explain": "Second point.",
+              "work": "\\(|(-3+4i)+3+i|=|5i|=5\\)"
+            },
+            {
+              "explain": "Both points are five units from the centre.",
+              "work": "\\(|z+3+i|=5\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "Option A misses the first point, and radius twenty-five is too large for B and C."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "goes through",
+              "note": "Substitute."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(|z-3+i|=5\\)",
+            "\\(|z-3-i|=25\\)",
+            "\\(|z+3+i|=25\\)",
+            "\\(|z+3+i|=5\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "sydneyboys2022-ext2-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The complex number \\(z\\) satisfies \\(|z-4-6i|-|z+2|=0\\). What is the minimum value of \\(|z|\\)?",
+          "hint": "The equation says z is equally far from two points.",
+          "steps": [
+            {
+              "explain": "The points z are the perpendicular bisector of the segment joining these two points.",
+              "work": "\\(4+6i\\quad\\text{and}\\quad-2\\)"
+            },
+            {
+              "explain": "Square both distances.",
+              "work": "\\((x-4)^2+(y-6)^2=(x+2)^2+y^2\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(x+y=4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 300\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"230.0\" x2=\"312.8\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"320.0,230.0 311.0,233.6 311.0,226.4\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"290.0\" x2=\"110.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"110.0,12.0 113.6,21.0 106.4,21.0\" fill=\"#1e293b\"/><line x1=\"58.8\" y1=\"50.8\" x2=\"289.2\" y2=\"281.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"238.0\" y2=\"38.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"46.0\" cy=\"230.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"238.0\" cy=\"38.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"230.0\" x2=\"174.0\" y2=\"166.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"174.0\" cy=\"166.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"46.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"268.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 + 6i</text><text x=\"190.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"98.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"254.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"96.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"289.2\" y=\"299.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y = 4</text></svg>"
+              }
+            },
+            {
+              "explain": "The smallest modulus is the perpendicular distance from the origin to this line.",
+              "work": "\\(\\dfrac{4}{\\sqrt2}=2\\sqrt2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 300\" width=\"100%\" height=\"auto\" style=\"max-width:345px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"230.0\" x2=\"312.8\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"320.0,230.0 311.0,233.6 311.0,226.4\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"290.0\" x2=\"110.0\" y2=\"19.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"110.0,12.0 113.6,21.0 106.4,21.0\" fill=\"#1e293b\"/><line x1=\"58.8\" y1=\"50.8\" x2=\"289.2\" y2=\"281.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"238.0\" y2=\"38.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"46.0\" cy=\"230.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"238.0\" cy=\"38.0\" r=\"4\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"230.0\" x2=\"174.0\" y2=\"166.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"174.0\" cy=\"166.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"46.0\" y=\"249.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"268.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 + 6i</text><text x=\"190.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"98.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"254.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"96.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"289.2\" y=\"299.2\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y = 4</text></svg>"
+              }
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others are not the perpendicular distance."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "minimum",
+              "note": "Perpendicular distance."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(2\\sqrt2\\)",
+            "\\(3\\)",
+            "\\(2\\sqrt3\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "sydneyboys2022-ext2-q11d",
+          "type": "review",
+          "difficulty": "medium",
+          "stem": "Sketch the region in the complex plane where \\(0<\\arg(z-1-i)\\le\\dfrac{\\pi}{3}\\) and \\(|z-1-i|<\\sqrt2\\)",
+          "hint": "Both conditions are measured from the same point.",
+          "steps": [
+            {
+              "explain": "Both conditions are measured from one point.",
+              "work": "\\(\\text{centre }1+i\\)"
+            },
+            {
+              "explain": "The angle condition gives the part between two rays. The lower ray is excluded and the upper one included.",
+              "work": "\\(0<\\theta\\le\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "The distance condition gives the inside of a circle, boundary excluded.",
+              "work": "\\(r<\\sqrt2\\)"
+            },
+            {
+              "explain": "Shade the overlap and mark open points at the vertex and at both ends of the arc.",
+              "work": "\\(\\text{sector}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 285\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M 165.0 155.0 L 271.1 155.0 L 270.9 149.4 L 270.5 143.9 L 269.8 138.4 L 268.7 132.9 L 267.5 127.5 L 265.9 122.2 L 264.0 117.0 L 261.9 111.9 L 259.5 106.8 L 256.9 102.0 L 254.0 97.2 L 250.8 92.7 L 247.4 88.3 L 243.8 84.0 L 240.0 80.0 L 236.0 76.2 L 231.7 72.6 L 227.3 69.2 L 222.8 66.0 L 218.0 63.1 Z\" fill=\"#dbeafe\"/><line x1=\"20.0\" y1=\"230.0\" x2=\"332.8\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"340.0,230.0 331.0,233.6 331.0,226.4\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"275.0\" x2=\"90.0\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,15.0 93.6,24.0 86.4,24.0\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"155.0\" x2=\"271.1\" y2=\"155.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"165.0\" y1=\"155.0\" x2=\"218.0\" y2=\"63.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"271.1\" y1=\"155.0\" x2=\"270.9\" y2=\"149.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"270.5\" y1=\"143.9\" x2=\"269.8\" y2=\"138.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268.7\" y1=\"132.9\" x2=\"267.5\" y2=\"127.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"265.9\" y1=\"122.2\" x2=\"264.0\" y2=\"117.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"261.9\" y1=\"111.9\" x2=\"259.5\" y2=\"106.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"256.9\" y1=\"102.0\" x2=\"254.0\" y2=\"97.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.8\" y1=\"92.7\" x2=\"247.4\" y2=\"88.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"243.8\" y1=\"84.0\" x2=\"240.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"236.0\" y1=\"76.2\" x2=\"231.7\" y2=\"72.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"227.3\" y1=\"69.2\" x2=\"222.8\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"155.0\" r=\"4\" fill=\"white\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"271.1\" cy=\"155.0\" r=\"4\" fill=\"white\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"218.0\" cy=\"63.1\" r=\"4\" fill=\"white\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><polyline points=\"190.0,155.0 189.9,152.8 189.6,150.7 189.1,148.5 188.5,146.4 187.7,144.4 186.7,142.5 185.5,140.7 184.2,138.9 182.7,137.3 181.1,135.8 179.3,134.5 177.5,133.3\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"211.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><text x=\"143.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + i</text><text x=\"221.2\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"78.0\" y=\"247.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"335.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"110.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "region",
+              "note": "Sector."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "answer": "The sector with vertex \\(1+i\\) (excluded), radius \\(\\sqrt2\\), between the angles \\(0\\) (dashed, excluded) and \\(\\dfrac{\\pi}{3}\\) (solid, included); the arc is excluded.",
+          "manual": true
         }
       ]
     },

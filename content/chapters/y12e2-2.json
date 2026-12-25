@@ -19399,6 +19399,191 @@
             "number": "14a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q16b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Suppose that for \\(a_i>0\\) for all \\(i>0\\) such that \\(i\\in\\mathbb{Z}\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q16bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "By considering \\(a_1a_2-\\left(\\dfrac{a_1+a_2}{2}\\right)^2\\), show that \\(a_1a_2\\le\\left(\\dfrac{a_1+a_2}{2}\\right)^2\\).",
+              "hint": "Expand the difference.",
+              "steps": [
+                {
+                  "explain": "Use a common denominator.",
+                  "work": "\\(\\dfrac{4a_1a_2-(a_1+a_2)^2}{4}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(-\\dfrac{(a_1-a_2)^2}{4}\\)"
+                },
+                {
+                  "explain": "A negative of a square is not positive.",
+                  "work": "\\(\\le0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "considering",
+                  "note": "Perfect square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16bi",
+                "origin": "teacher"
+              },
+              "answer": "The difference equals \\(-\\dfrac{(a_1-a_2)^2}{4}\\le0\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16bii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Prove by induction that for all positive integers \\(m\\): \\(a_1\\times a_2\\times\\ldots\\times a_{2^m}\\le\\left(\\dfrac{a_1+a_2+\\ldots+a_{2^m}}{2^m}\\right)^{2^m}\\).",
+              "hint": "Split the terms into two equal blocks.",
+              "steps": [
+                {
+                  "explain": "The first case is the previous part.",
+                  "work": "\\(m=1\\)"
+                },
+                {
+                  "explain": "Assume it holds for k. Let P and Q be the averages of the two halves of the larger set.",
+                  "work": "\\(P=\\dfrac{a_1+\\ldots+a_{2^k}}{2^k},\\quad Q=\\dfrac{a_{2^k+1}+\\ldots+a_{2^{k+1}}}{2^k}\\)"
+                },
+                {
+                  "explain": "Apply the assumption to each half.",
+                  "work": "\\(\\text{product}\\le P^{2^k}Q^{2^k}=(PQ)^{2^k}\\)"
+                },
+                {
+                  "explain": "Apply the previous part to P and Q.",
+                  "work": "\\(PQ\\le\\left(\\dfrac{P+Q}{2}\\right)^2\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\((PQ)^{2^k}\\le\\left(\\dfrac{P+Q}{2}\\right)^{2^{k+1}}\\)"
+                },
+                {
+                  "explain": "The number in brackets is the average of all the terms, so the statement holds for the next case.",
+                  "work": "\\(\\text{proved by induction}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "induction",
+                  "note": "Two halves."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16bii",
+                "origin": "teacher"
+              },
+              "answer": "\\(m=1\\) is part (i). Split \\(2^{k+1}\\) terms into two blocks of \\(2^k\\), apply the assumption to each, then part (i) to the two averages.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16biii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "If \\(n<2^m\\), let \\(b_i=a_i\\) for all \\(i=1,2,\\ldots,n\\) and let \\(b_{n+1}=\\ldots=b_{2^m}=A\\), where \\(A=\\dfrac1n\\displaystyle\\sum_{i=1}^na_i\\). By applying part (ii) to the \\(b_i\\), or otherwise, show that \\(a_1\\times\\ldots\\times a_n\\times A^{2^m-n}\\le A^{2^m}\\).",
+              "hint": "Find the average of the new numbers.",
+              "steps": [
+                {
+                  "explain": "Add the new numbers.",
+                  "work": "\\(\\sum b_i=nA+(2^m-n)A=2^mA\\)"
+                },
+                {
+                  "explain": "So their average is A.",
+                  "work": "\\(\\dfrac{\\sum b_i}{2^m}=A\\)"
+                },
+                {
+                  "explain": "Apply the inequality to them.",
+                  "work": "\\(a_1\\cdots a_n\\,A^{2^m-n}\\le A^{2^m}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "applying",
+                  "note": "Average is A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16biii",
+                "origin": "teacher"
+              },
+              "answer": "The average of the \\(b_i\\) is \\(\\dfrac{nA+(2^m-n)A}{2^m}=A\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q16biv",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Deduce the inequality \\(\\dfrac{a_1+\\ldots+a_n}{n}\\ge\\sqrt[n]{a_1\\cdots a_n}\\).",
+              "hint": "Cancel the common power.",
+              "steps": [
+                {
+                  "explain": "Divide by the positive power.",
+                  "work": "\\(a_1\\cdots a_n\\le A^n\\)"
+                },
+                {
+                  "explain": "Take the root.",
+                  "work": "\\(\\sqrt[n]{a_1\\cdots a_n}\\le A\\)"
+                },
+                {
+                  "explain": "Write A in full.",
+                  "work": "\\(\\dfrac{a_1+\\ldots+a_n}{n}\\ge\\sqrt[n]{a_1\\cdots a_n}\\)"
+                },
+                {
+                  "explain": "When n is itself a power of two this is the second part directly.",
+                  "work": "\\(n=2^m\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Deduce",
+                  "note": "Cancel and root."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "16biv",
+                "origin": "teacher"
+              },
+              "answer": "Divide by \\(A^{2^m-n}>0\\) to get \\(a_1\\cdots a_n\\le A^n\\); take the \\(n\\)th root.",
+              "manual": true
+            }
+          ],
+          "timeLimit": 240,
+          "xp": 4,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "16b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25192,6 +25377,60 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q14a",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Use mathematical induction to prove \\(\\dfrac{1}{\\sqrt1}+\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt3}+\\ldots+\\dfrac{1}{\\sqrt n}>\\sqrt n\\), where \\(n\\in\\mathbb{Z}\\) and \\(n>1\\).",
+          "hint": "The first case is n = 2.",
+          "steps": [
+            {
+              "explain": "Test the first case.",
+              "work": "\\(1+\\dfrac{1}{\\sqrt2}\\approx1.707>\\sqrt2\\approx1.414\\)"
+            },
+            {
+              "explain": "Assume it holds for some k.",
+              "work": "\\(\\dfrac{1}{\\sqrt1}+\\ldots+\\dfrac{1}{\\sqrt k}>\\sqrt k\\)"
+            },
+            {
+              "explain": "Add the next term to both sides.",
+              "work": "\\(\\text{LHS}_{k+1}>\\sqrt k+\\dfrac{1}{\\sqrt{k+1}}\\)"
+            },
+            {
+              "explain": "Use one denominator.",
+              "work": "\\(=\\dfrac{\\sqrt{k(k+1)}+1}{\\sqrt{k+1}}\\)"
+            },
+            {
+              "explain": "The root is bigger than k.",
+              "work": "\\(\\sqrt{k(k+1)}>k\\)"
+            },
+            {
+              "explain": "So",
+              "work": "\\(>\\dfrac{k+1}{\\sqrt{k+1}}=\\sqrt{k+1}\\)"
+            },
+            {
+              "explain": "By induction the statement holds for every integer above one.",
+              "work": "\\(\\text{proved}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "induction",
+              "note": "Compare with √(k+1)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "answer": "True for \\(n=2\\). Step: \\(\\sqrt k+\\dfrac{1}{\\sqrt{k+1}}=\\dfrac{\\sqrt{k(k+1)}+1}{\\sqrt{k+1}}>\\sqrt{k+1}\\).",
+          "manual": true
         }
       ]
     },

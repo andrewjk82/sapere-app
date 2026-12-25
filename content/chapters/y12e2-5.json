@@ -752,6 +752,178 @@
             "number": "16c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sydneyboys2022-ext2-q15a",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Let \\(t=\\tan\\dfrac x2\\).",
+          "parts": [
+            {
+              "id": "sydneyboys2022-ext2-q15ai",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{1}{1+k\\sin x}\\,dx=\\dfrac{2}{\\sqrt{1-k^2}}\\tan^{-1}\\left(\\sqrt{\\dfrac{1-k}{1+k}}\\right)\\), where \\(0<k<1\\).",
+              "hint": "Substitute, then complete the square.",
+              "steps": [
+                {
+                  "explain": "Substitute, changing the limits to zero and one.",
+                  "work": "\\(\\int_0^1\\dfrac{1}{1+\\frac{2kt}{1+t^2}}\\cdot\\dfrac{2\\,dt}{1+t^2}\\)"
+                },
+                {
+                  "explain": "Simplify and complete the square.",
+                  "work": "\\(2\\int_0^1\\dfrac{dt}{(t+k)^2+(1-k^2)}\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{2}{\\sqrt{1-k^2}}\\left[\\tan^{-1}\\dfrac{t+k}{\\sqrt{1-k^2}}\\right]_0^1\\)"
+                },
+                {
+                  "explain": "Call the two angles A and B.",
+                  "work": "\\(\\tan A=\\dfrac{1+k}{\\sqrt{1-k^2}},\\quad\\tan B=\\dfrac{k}{\\sqrt{1-k^2}}\\)"
+                },
+                {
+                  "explain": "Numerator of the difference formula.",
+                  "work": "\\(\\tan A-\\tan B=\\dfrac{1}{\\sqrt{1-k^2}}\\)"
+                },
+                {
+                  "explain": "Denominator.",
+                  "work": "\\(1+\\tan A\\tan B=\\dfrac{1+k}{1-k^2}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\tan(A-B)=\\sqrt{\\dfrac{1-k}{1+k}}\\)"
+                },
+                {
+                  "explain": "Both angles are acute, which gives the result.",
+                  "work": "\\(\\text{shown}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Complete the square."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15ai",
+                "origin": "teacher"
+              },
+              "answer": "With \\(t=\\tan\\dfrac x2\\) the integral is \\(2\\int_0^1\\dfrac{dt}{(t+k)^2+1-k^2}\\); combine the two inverse tangents.",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q15aii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Let \\(I_n=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^nx}{2+\\sin x}\\,dx\\), where \\(n=0,1,2,\\ldots\\). Show that \\(I_{n+1}+2I_n=\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\).",
+              "hint": "Add the integrands.",
+              "steps": [
+                {
+                  "explain": "Put both under one integral.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^nx}{2+\\sin x}\\,dx\\)"
+                },
+                {
+                  "explain": "Factorise and cancel.",
+                  "work": "\\(\\dfrac{\\sin^nx(\\sin x+2)}{2+\\sin x}=\\sin^nx\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Factorise."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\dfrac{\\sin^nx(\\sin x+2)}{2+\\sin x}=\\sin^nx\\).",
+              "manual": true
+            },
+            {
+              "id": "sydneyboys2022-ext2-q15aiii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Using parts (i) and (ii), find the value of \\(I_2\\). Give your answer in the form \\(m\\pi+1\\), where \\(m\\) is irrational in simplest form.",
+              "hint": "Find the first integral with k one half.",
+              "steps": [
+                {
+                  "explain": "Take out a factor two.",
+                  "work": "\\(I_0=\\dfrac12\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\frac12\\sin x}\\)"
+                },
+                {
+                  "explain": "Use the first part.",
+                  "work": "\\(I_0=\\dfrac12\\cdot\\dfrac{4}{\\sqrt3}\\cdot\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Step up once.",
+                  "work": "\\(I_1=\\dfrac{\\pi}{2}-2I_0\\)"
+                },
+                {
+                  "explain": "Step up again.",
+                  "work": "\\(I_2=1-2I_1\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(I_2=1-\\pi+\\dfrac{4\\pi}{3\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Rationalise.",
+                  "work": "\\(\\left(\\dfrac{4\\sqrt3-9}{9}\\right)\\pi+1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have an arithmetic or sign slip."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find the value",
+                  "note": "Climb from I₀."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+                "school": "Sydney Boys High School",
+                "grade": "12",
+                "number": "15aiii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\left(\\dfrac{4\\sqrt3-9}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{4\\sqrt3-3}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{2\\sqrt3-9}{9}\\right)\\pi+1\\)",
+                "\\(\\left(\\dfrac{9-4\\sqrt3}{9}\\right)\\pi+1\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Sydney Boys 2022 Trial HSC Mathematics Extension 2",
+            "school": "Sydney Boys High School",
+            "grade": "12",
+            "number": "15a",
+            "origin": "teacher"
+          }
         }
       ]
     },
