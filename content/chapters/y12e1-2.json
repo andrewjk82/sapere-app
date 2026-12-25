@@ -3200,24 +3200,36 @@
           "hint": "Multiply the assumed result by the next bracket.",
           "steps": [
             {
-              "explain": "Step 1: test n = 1 on the left side.",
+              "explain": "The left side is a product, so each step multiplies by one more bracket.",
+              "work": "\\(P(n)\\)"
+            },
+            {
+              "explain": "Step 1: test \\(n = 1\\) on the left side.",
               "work": "\\(1-\\dfrac{1}{2^2}=\\dfrac34\\)"
             },
             {
-              "explain": "The right side for n = 1 is the same, so the statement is true for n = 1.",
+              "explain": "The right side for \\(n = 1\\) is the same, so the statement is true for \\(n = 1\\).",
               "work": "\\(\\dfrac{1+2}{2+2}=\\dfrac34\\)"
             },
             {
-              "explain": "Step 2: assume it is true for n = k.",
+              "explain": "Step 2: assume it is true for \\(n = k\\).",
               "work": "\\(\\left(1-\\dfrac{1}{2^2}\\right)\\ldots\\left(1-\\dfrac{1}{(k+1)^2}\\right)=\\dfrac{k+2}{2k+2}\\)"
             },
             {
-              "explain": "Step 3: state what must be shown for n = k + 1.",
+              "explain": "Step 3: state what must be shown for \\(n = k + 1\\).",
               "work": "\\(\\text{RHS}=\\dfrac{k+3}{2k+4}\\)"
             },
             {
-              "explain": "The left side for k + 1 is the assumed product times one more bracket.",
+              "explain": "The new bracket uses \\(n=k+1\\).",
+              "work": "\\((n+1)^2=(k+2)^2\\)"
+            },
+            {
+              "explain": "The left side for \\(k + 1\\) is the assumed product times one more bracket.",
               "work": "\\(\\dfrac{k+2}{2k+2}\\times\\left(1-\\dfrac{1}{(k+2)^2}\\right)\\)"
+            },
+            {
+              "explain": "Expand \\((k+2)^2\\) and subtract 1.",
+              "work": "\\(k^2+4k+4-1\\)"
             },
             {
               "explain": "Combine the bracket into one fraction.",
@@ -3228,18 +3240,18 @@
               "work": "\\(\\dfrac{(k+1)(k+3)}{(k+2)^2}\\)"
             },
             {
-              "explain": "Cancel k + 1 and one factor of k + 2.",
+              "explain": "Cancel \\(k + 1\\) and one factor of \\(k + 2\\).",
               "work": "\\(\\dfrac{k+2}{2(k+1)}\\times\\dfrac{(k+1)(k+3)}{(k+2)^2}=\\dfrac{k+3}{2(k+2)}\\)"
             },
             {
-              "explain": "This is the required right side, so by mathematical induction the statement is true for all n ≥ 1.",
+              "explain": "This is the required right side, so by mathematical induction the statement is true for all \\(n \\ge 1\\).",
               "work": "\\(\\dfrac{k+3}{2k+4}\\)"
             }
           ],
           "keyPoints": [
             {
               "text": "mathematical induction",
-              "note": "Factorise k² + 4k + 3."
+              "note": "Factorise \\(k^2 + 4k + 3\\)."
             }
           ],
           "timeLimit": 60,

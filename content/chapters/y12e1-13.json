@@ -4910,6 +4910,10 @@
           "hint": "Write the cone volume using h only, then use the chain rule.",
           "steps": [
             {
+              "explain": "Height and radius change together, so write \\(V\\) in one variable.",
+              "work": "\\(\\dfrac{dV}{dt}=1.5\\)"
+            },
+            {
               "explain": "Use the right-angled triangle formed by the height and the radius.",
               "work": "\\(\\tan60^\\circ=\\dfrac{r}{h}\\Rightarrow r=\\sqrt3h\\)",
               "figure": {
@@ -4919,6 +4923,10 @@
             {
               "explain": "Write the volume of a cone. Remember the factor of one third.",
               "work": "\\(V=\\dfrac13\\pi r^2h\\)"
+            },
+            {
+              "explain": "Square \\(\\sqrt3h\\).",
+              "work": "\\((\\sqrt3h)^2=3h^2\\)"
             },
             {
               "explain": "Substitute r in terms of h.",
@@ -4933,7 +4941,7 @@
               "work": "\\(\\dfrac{dh}{dt}=\\dfrac{dV}{dt}\\div\\dfrac{dV}{dh}\\)"
             },
             {
-              "explain": "Substitute dV/dt = 1.5 and h = 0.5.",
+              "explain": "Substitute \\(\\dfrac{dV}{dt}\\) \\(= 1.5\\) and \\(h = 0.5\\).",
               "work": "\\(\\dfrac{dh}{dt}=\\dfrac{1.5}{3\\pi(0.25)}=\\dfrac{2}{\\pi}\\)"
             },
             {
@@ -4948,7 +4956,7 @@
           "keyPoints": [
             {
               "text": "semi-vertex angle",
-              "note": "r = √3 h, V = πh³."
+              "note": "\\(r = \\sqrt{3} h\\), \\(V = \\pi h^3\\)."
             }
           ],
           "timeLimit": 60,
@@ -11439,6 +11447,10 @@
           "hint": "Recognise the shape of the graph first.",
           "steps": [
             {
+              "explain": "Identify the shape formed before using any integral.",
+              "work": "\\(y=\\sqrt{9-(x-1)^2}\\)"
+            },
+            {
               "explain": "Square both sides to recognise the curve. It is the top half of a circle.",
               "work": "\\((x-1)^2+y^2=9,\\quad y\\ge0\\)",
               "figure": {
@@ -11446,15 +11458,19 @@
               }
             },
             {
-              "explain": "The centre is (1, 0) and the radius is 3, so x runs from −2 to 4.",
+              "explain": "The centre is (1, 0) and the radius is 3, so x runs from \\(-2\\) to 4.",
               "work": "\\(-2\\le x\\le4\\)"
+            },
+            {
+              "explain": "A semicircle spun about its diameter sweeps out a ball.",
+              "work": "\\(\\text{solid: sphere, radius 3}\\)"
             },
             {
               "explain": "Rotating a semicircle about its diameter makes a sphere of radius 3.",
               "work": "\\(V=\\dfrac43\\pi r^3\\)"
             },
             {
-              "explain": "Substitute r = 3.",
+              "explain": "Substitute \\(r = 3\\).",
               "work": "\\(V=\\dfrac43\\pi(3)^3=36\\pi\\)"
             },
             {
@@ -11497,7 +11513,11 @@
           "hint": "Square x, then split the fraction into two integrals.",
           "steps": [
             {
-              "explain": "For rotation about the y-axis, the volume uses x².",
+              "explain": "The curve is already written with \\(x\\) in terms of \\(y\\).",
+              "work": "\\(x=\\sqrt{\\dfrac{1+2y}{1+y^2}}\\)"
+            },
+            {
+              "explain": "For rotation about the y-axis, the volume uses \\(x^2\\).",
               "work": "\\(V=\\pi\\displaystyle\\int_0^1x^2\\,dy\\)"
             },
             {
@@ -11509,11 +11529,19 @@
               "work": "\\(V=\\pi\\displaystyle\\int_0^1\\left(\\dfrac{1}{1+y^2}+\\dfrac{2y}{1+y^2}\\right)dy\\)"
             },
             {
+              "explain": "The logarithm rule is:",
+              "work": "\\(\\int\\dfrac{f'(y)}{f(y)}dy=\\ln|f(y)|\\)"
+            },
+            {
               "explain": "The first part is inverse tangent. In the second, the top is the derivative of the bottom, giving a logarithm.",
               "work": "\\(V=\\pi\\left[\\tan^{-1}y+\\ln(1+y^2)\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits. Both terms are zero at y = 0.",
+              "explain": "At \\(y=0\\): \\(\\tan^{-1}0=0\\) and \\(\\ln1=0\\).",
+              "work": "\\(\\ln(1+1)=\\ln2\\)"
+            },
+            {
+              "explain": "Substitute the limits. Both terms are zero at \\(y = 0\\).",
               "work": "\\(V=\\pi\\left(\\tan^{-1}1+\\ln2\\right)\\)"
             },
             {
@@ -11522,13 +11550,13 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B doubles the logarithm. C forgets π. D uses π/2 for inverse tangent 1."
+              "work": "B doubles the logarithm. C forgets \\(\\pi\\). D uses \\(\\dfrac{\\pi }{2}\\) for inverse tangent 1."
             }
           ],
           "keyPoints": [
             {
               "text": "exact",
-              "note": "V = π∫x² dy."
+              "note": "\\(V =\\) π∫x² dy."
             }
           ],
           "timeLimit": 60,

@@ -5307,6 +5307,10 @@
           "hint": "Read the domain and the range from the graph.",
           "steps": [
             {
+              "explain": "Test the graph's end points against \\(y=A\\cos^{-1}(Bx)\\).",
+              "work": "\\(0\\le y\\le\\pi\\)"
+            },
+            {
               "explain": "Read the end points of the curve.",
               "work": "\\(\\left(-\\dfrac{\\pi}{3},\\pi\\right)\\ \\text{ and }\\ \\left(\\dfrac{\\pi}{3},0\\right)\\)",
               "figure": {
@@ -5314,15 +5318,19 @@
               }
             },
             {
-              "explain": "The heights run from 0 to π, which is the usual range of inverse cosine, so the graph is not stretched vertically.",
+              "explain": "The heights run from 0 to \\(\\pi\\), which is the usual range of inverse cosine, so the graph is not stretched vertically.",
               "work": "\\(A=1\\)"
             },
             {
-              "explain": "Inverse cosine needs an input from −1 to 1.",
+              "explain": "The domain of \\(\\cos^{-1}u\\) is from \\(-1\\) to 1.",
+              "work": "\\(u=Bx\\)"
+            },
+            {
+              "explain": "Inverse cosine needs an input from \\(-1\\) to 1.",
               "work": "\\(-1\\le Bx\\le1\\)"
             },
             {
-              "explain": "The right end of the domain, x = π/3, must make the input equal to 1.",
+              "explain": "The right end of the domain, \\(x = \\dfrac{\\pi }{3}\\), must make the input equal to 1.",
               "work": "\\(B\\times\\dfrac{\\pi}{3}=1\\Rightarrow B=\\dfrac{3}{\\pi}\\)"
             },
             {
@@ -5334,7 +5342,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B has the fraction upside down. C and D keep the domain from −1 to 1."
+              "work": "B has the fraction upside down. C and D keep the domain from \\(-1\\) to 1."
             }
           ],
           "keyPoints": [

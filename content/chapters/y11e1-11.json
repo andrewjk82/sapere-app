@@ -3054,10 +3054,14 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "When \\(x^4+2x^3-5x^2+x+3\\) is divided by \\(x^2+x-2\\), the remainder is in the form \\(Ax+B\\). What is the sum of \\(A\\) and \\(B\\)?",
-          "hint": "Factorise the divisor and substitute a zero that gives A + B directly.",
+          "hint": "Factorise the divisor and substitute a zero that gives \\(A + B\\) directly.",
           "steps": [
             {
-              "explain": "Write the division identity, with Q(x) the quotient.",
+              "explain": "We only need \\(A+B\\), so we do not have to do the whole division.",
+              "work": "\\(P(x)=x^4+2x^3-5x^2+x+3\\)"
+            },
+            {
+              "explain": "Write the division identity, with \\(Q(x)\\) the quotient.",
               "work": "\\(P(x)=(x^2+x-2)Q(x)+Ax+B\\)"
             },
             {
@@ -3065,11 +3069,15 @@
               "work": "\\(x^2+x-2=(x+2)(x-1)\\)"
             },
             {
-              "explain": "Choose x = 1. The divisor becomes zero and the remainder becomes A + B.",
+              "explain": "Choose \\(x = 1\\). The divisor becomes zero and the remainder becomes \\(A + B\\).",
               "work": "\\(P(1)=A+B\\)"
             },
             {
-              "explain": "Substitute x = 1 into the polynomial.",
+              "explain": "Find each term at \\(x=1\\).",
+              "work": "\\(1^4=1,\\quad2(1)^3=2,\\quad-5(1)^2=-5\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) into the polynomial.",
               "work": "\\(P(1)=1+2-5+1+3\\)"
             },
             {
@@ -3077,7 +3085,7 @@
               "work": "\\(A+B=2\\)"
             },
             {
-              "explain": "Check by long division: the remainder is 7x − 5.",
+              "explain": "Check by long division: the remainder is \\(7x - 5\\).",
               "work": "\\(7+(-5)=2\\)"
             },
             {
@@ -3088,7 +3096,7 @@
           "keyPoints": [
             {
               "text": "sum of",
-              "note": "P(1) equals A + B."
+              "note": "\\(P(1)\\) equals \\(A + B\\)."
             }
           ],
           "timeLimit": 60,
@@ -3116,11 +3124,15 @@
           "hint": "Use the remainder theorem.",
           "steps": [
             {
-              "explain": "The remainder theorem says the remainder on dividing by x − a is P(a).",
+              "explain": "Dividing by a linear expression, use the remainder theorem instead of long division.",
+              "work": "\\(R=P(a)\\)"
+            },
+            {
+              "explain": "The remainder theorem says the remainder on dividing by \\(x - a\\) is \\(P(a)\\).",
               "work": "\\(x+3=x-(-3)\\)"
             },
             {
-              "explain": "So substitute x = −3.",
+              "explain": "So substitute \\(x = -3\\).",
               "work": "\\(P(-3)=4(-3)^5+9(-3)+2\\)"
             },
             {
@@ -3136,14 +3148,18 @@
               "work": "\\(-972-27+2=-997\\)"
             },
             {
+              "explain": "The remainder is a single number.",
+              "work": "\\(R=-997\\)"
+            },
+            {
               "explain": "Why are the other options wrong?",
-              "work": "B and D have arithmetic slips. C substitutes x = 3 style signs."
+              "work": "B and D have arithmetic slips. C substitutes \\(x = 3\\) style signs."
             }
           ],
           "keyPoints": [
             {
               "text": "remainder",
-              "note": "P(−3)."
+              "note": "\\(P(-3)\\)."
             }
           ],
           "timeLimit": 60,
@@ -12967,7 +12983,11 @@
           "hint": "Use the product of the roots to find the fourth root.",
           "steps": [
             {
-              "explain": "There are four roots. Three are −1, so call the fourth one β.",
+              "explain": "A triple zero means the factor \\((x+1)\\) appears three times.",
+              "work": "\\((x+1)^3\\)"
+            },
+            {
+              "explain": "There are four roots. Three are \\(-1\\), so call the fourth one \\(\\beta\\).",
               "work": "\\(\\text{roots: }-1,-1,-1,\\beta\\)"
             },
             {
@@ -12975,11 +12995,11 @@
               "work": "\\((-1)^3\\beta=-2\\)"
             },
             {
-              "explain": "Solve for β.",
+              "explain": "Solve for \\(\\beta\\).",
               "work": "\\(\\beta=2\\)"
             },
             {
-              "explain": "The sum of the roots equals minus the coefficient of x³.",
+              "explain": "The sum of the roots equals minus the coefficient of \\(x^3\\).",
               "work": "\\(-a=-1-1-1+2=-1\\)"
             },
             {
@@ -12987,7 +13007,11 @@
               "work": "\\(a=1\\)"
             },
             {
-              "explain": "Use P(−1) = 0 to find b.",
+              "explain": "Put \\(x=-1\\) into each term, using \\(a=1\\).",
+              "work": "\\((-1)^4+(-1)^3-3+b(-1)-2=0\\)"
+            },
+            {
+              "explain": "Use \\(P(-1) = 0\\) to find b.",
               "work": "\\(1-1-3-b-2=0\\)"
             },
             {
@@ -13000,7 +13024,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "The other pairs do not make x = −1 a zero three times."
+              "work": "The other pairs do not make \\(x = -1 a\\) zero three times."
             }
           ],
           "keyPoints": [

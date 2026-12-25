@@ -18153,8 +18153,12 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Solve \\(\\sin x-3\\cos x=3\\) for \\(0^\\circ\\le x\\le360^\\circ\\).",
-          "hint": "Write the left side as R sin(x − α).",
+          "hint": "Write the left side as \\(R \\sin (x - \\alpha )\\).",
           "steps": [
+            {
+              "explain": "A sum of sine and cosine can be written as one sine wave.",
+              "work": "\\(R\\sin(x-\\alpha)\\)"
+            },
             {
               "explain": "Set the left side equal to the auxiliary angle form.",
               "work": "\\(\\sin x-3\\cos x=R\\sin(x-\\alpha)=R\\cos\\alpha\\sin x-R\\sin\\alpha\\cos x\\)"
@@ -18164,7 +18168,11 @@
               "work": "\\(R\\cos\\alpha=1,\\quad R\\sin\\alpha=3\\)"
             },
             {
-              "explain": "Find R and α.",
+              "explain": "Square and add for \\(R\\), divide for \\(\\alpha\\).",
+              "work": "\\(R^2=1^2+3^2,\\quad\\tan\\alpha=3\\)"
+            },
+            {
+              "explain": "Find R and \\(\\alpha\\).",
               "work": "\\(R=\\sqrt{10},\\quad\\alpha=\\tan^{-1}3\\approx71.57^\\circ\\)"
             },
             {
@@ -18172,20 +18180,24 @@
               "work": "\\(\\sin(x-\\alpha)=\\dfrac{3}{\\sqrt{10}}\\)"
             },
             {
+              "explain": "Adjust the domain: \\(x-\\alpha\\) runs from \\(-71.57^\\circ\\) to \\(288.43^\\circ\\).",
+              "work": "\\(\\sin\\theta=\\dfrac{3}{\\sqrt{10}}\\approx0.9487\\)"
+            },
+            {
               "explain": "Find both angles whose sine is this value.",
               "work": "\\(x-\\alpha\\approx71.57^\\circ,\\ 108.43^\\circ\\)"
             },
             {
-              "explain": "Add α to each.",
+              "explain": "Add \\(\\alpha\\) to each.",
               "work": "\\(x\\approx143.1^\\circ,\\ 180^\\circ\\)"
             },
             {
-              "explain": "Check x = 180°.",
+              "explain": "Check \\(x =\\) \\(180^\\circ\\).",
               "work": "\\(\\sin180^\\circ-3\\cos180^\\circ=0+3=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B forgets to add α. C misses a solution. D uses the wrong auxiliary angle."
+              "work": "B forgets to add \\(\\alpha\\). C misses a solution. D uses the wrong auxiliary angle."
             }
           ],
           "keyPoints": [

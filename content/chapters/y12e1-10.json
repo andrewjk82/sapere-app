@@ -12666,6 +12666,10 @@
               "hint": "At P the height is the negative of the horizontal distance.",
               "steps": [
                 {
+                  "explain": "\\(PM=OM\\) with \\(P\\) below \\(O\\) means the point is \\((d,-d)\\).",
+                  "work": "\\(d=OM\\)"
+                },
+                {
                   "explain": "P is as far below O as M is to the right of O, so the height at P is minus the horizontal distance.",
                   "work": "\\(y=-x\\)",
                   "figure": {
@@ -12677,11 +12681,15 @@
                   "work": "\\(Vt\\sin\\theta-\\dfrac12gt^2=-Vt\\cos\\theta\\)"
                 },
                 {
+                  "explain": "Divide both sides by \\(V\\) terms only after factorising.",
+                  "work": "\\(V\\sin\\theta+V\\cos\\theta=\\dfrac12gt\\)"
+                },
+                {
                   "explain": "Bring all terms to one side and factorise out t.",
                   "work": "\\(t\\left(V(\\sin\\theta+\\cos\\theta)-\\dfrac12gt\\right)=0\\)"
                 },
                 {
-                  "explain": "t = 0 is the start, so at P:",
+                  "explain": "\\(t = 0\\) is the start, so at P:",
                   "work": "\\(t=\\dfrac{2V(\\sin\\theta+\\cos\\theta)}{g}\\)"
                 },
                 {
@@ -12691,6 +12699,10 @@
                 {
                   "explain": "Expand.",
                   "work": "\\(OM=\\dfrac{V^2}{g}\\left(2\\sin\\theta\\cos\\theta+2\\cos^2\\theta\\right)\\)"
+                },
+                {
+                  "explain": "These come from the double angle formulas.",
+                  "work": "\\(\\cos2\\theta=2\\cos^2\\theta-1\\)"
                 },
                 {
                   "explain": "Use the double angle identities.",
@@ -12704,7 +12716,7 @@
               "keyPoints": [
                 {
                   "text": "Show that",
-                  "note": "Set y = −x."
+                  "note": "Set \\(y = -x\\)."
                 }
               ],
               "timeLimit": 60,
@@ -12727,6 +12739,10 @@
               "hint": "Find OS by setting the height to zero.",
               "steps": [
                 {
+                  "explain": "\\(OS\\) is the range on level ground.",
+                  "work": "\\(y=0\\)"
+                },
+                {
                   "explain": "S is where the object returns to the level of O, so the height is zero.",
                   "work": "\\(Vt\\sin\\theta-\\dfrac12gt^2=0\\)",
                   "figure": {
@@ -12742,12 +12758,20 @@
                   "work": "\\(OS=V\\cos\\theta\\times\\dfrac{2V\\sin\\theta}{g}=\\dfrac{V^2}{g}\\sin2\\theta\\)"
                 },
                 {
-                  "explain": "Form the ratio. The factor V²/g cancels.",
+                  "explain": "Divide the two distances.",
+                  "work": "\\(\\dfrac{OM}{OS}=\\dfrac43\\)"
+                },
+                {
+                  "explain": "Form the ratio. The factor \\(V^{2}/g\\) cancels.",
                   "work": "\\(\\dfrac{\\sin2\\theta+\\cos2\\theta+1}{\\sin2\\theta}=\\dfrac43\\)"
                 },
                 {
                   "explain": "Cross multiply.",
                   "work": "\\(3\\sin2\\theta+3\\cos2\\theta+3=4\\sin2\\theta\\)"
+                },
+                {
+                  "explain": "Subtract \\(3\\sin2\\theta+3\\cos2\\theta\\) from both sides.",
+                  "work": "\\(3=\\sin2\\theta-3\\cos2\\theta\\)"
                 },
                 {
                   "explain": "Collect the terms.",
@@ -12777,10 +12801,14 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "Find the value of \\(\\theta\\).",
-              "hint": "Part (a) has the same form with x = 2θ.",
+              "hint": "Part (a) has the same form with \\(x = 2\\theta\\).",
               "steps": [
                 {
-                  "explain": "Compare with part (a): the equation is the same with x replaced by 2θ.",
+                  "explain": "Parts (a) and (b) give the same equation in a new variable.",
+                  "work": "\\(\\sin2\\theta-3\\cos2\\theta=3\\)"
+                },
+                {
+                  "explain": "Compare with part (a): the equation is the same with x replaced by \\(2\\theta\\).",
                   "work": "\\(\\sin x-3\\cos x=3,\\quad x=2\\theta\\)"
                 },
                 {
@@ -12792,7 +12820,7 @@
                   "work": "\\(\\theta\\approx71.6^\\circ\\ \\text{ or }\\ 90^\\circ\\)"
                 },
                 {
-                  "explain": "At 90° the object goes straight up, so there is no point S away from O. Reject it.",
+                  "explain": "\\(At 90^\\circ\\) the object goes straight up, so there is no point S away from O. Reject it.",
                   "work": "\\(\\theta\\ne90^\\circ\\)"
                 },
                 {

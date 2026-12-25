@@ -7099,8 +7099,12 @@
           "type": "mc",
           "difficulty": "easy",
           "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{9-4x^2}}\\,dx\\).",
-          "hint": "Write 4x² as (2x)² and compare with the inverse sine integral.",
+          "hint": "Write \\(4x^2\\) as \\((2x)^{2}\\) and compare with the inverse sine integral.",
           "steps": [
+            {
+              "explain": "The form suggests an inverse sine.",
+              "work": "\\(\\sqrt{9-4x^2}\\)"
+            },
             {
               "explain": "Write both terms under the root as squares.",
               "work": "\\(9-4x^2=3^2-(2x)^2\\)"
@@ -7110,16 +7114,20 @@
               "work": "\\(\\displaystyle\\int\\dfrac{f'(x)}{\\sqrt{a^2-[f(x)]^2}}\\,dx=\\sin^{-1}\\dfrac{f(x)}{a}+C\\)"
             },
             {
-              "explain": "Here f(x) = 2x, so its derivative 2 is needed on top. Multiply by 2 and divide by 2.",
+              "explain": "Here \\(f(x) = 2x\\), so its derivative 2 is needed on top. Multiply by 2 and divide by 2.",
               "work": "\\(\\dfrac12\\displaystyle\\int\\dfrac{2}{\\sqrt{9-(2x)^2}}\\,dx\\)"
             },
             {
-              "explain": "Apply the standard integral with a = 3.",
+              "explain": "Apply the standard integral with \\(a = 3\\).",
               "work": "\\(\\dfrac12\\sin^{-1}\\left(\\dfrac{2x}{3}\\right)+C\\)"
             },
             {
               "explain": "Check by differentiating.",
               "work": "\\(\\dfrac12\\times\\dfrac{2}{\\sqrt{9-4x^2}}=\\dfrac{1}{\\sqrt{9-4x^2}}\\)"
+            },
+            {
+              "explain": "The derivative matches the integrand.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{2x}{3}=\\dfrac{2}{\\sqrt{9-4x^2}}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7129,7 +7137,7 @@
           "keyPoints": [
             {
               "text": "Find",
-              "note": "a = 3 and f(x) = 2x."
+              "note": "\\(a = 3\\) and \\(f(x) = 2x\\)."
             }
           ],
           "timeLimit": 60,
@@ -7160,14 +7168,18 @@
               "type": "review",
               "difficulty": "medium",
               "stem": "Differentiate \\(\\tan^{-1}\\left(\\dfrac1x\\right)\\), \\(x\\ne0\\), and hence show that \\(\\dfrac{d}{dx}\\left(\\tan^{-1}x+\\tan^{-1}\\left(\\dfrac1x\\right)\\right)=0\\).",
-              "hint": "Chain rule with u = 1/x.",
+              "hint": "Chain rule with \\(u =\\) \\(\\dfrac{1}{x}\\).",
               "steps": [
                 {
-                  "explain": "Use the chain rule. The derivative of inverse tangent of u is u′ over 1 + u².",
+                  "explain": "Differentiate each inverse tangent separately, then add.",
+                  "work": "\\(y=\\tan^{-1}x+\\tan^{-1}\\dfrac1x\\)"
+                },
+                {
+                  "explain": "Use the chain rule. The derivative of inverse tangent of u is \\(u'\\) over \\(1 + u^2\\).",
                   "work": "\\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{u'}{1+u^2}\\)"
                 },
                 {
-                  "explain": "Here u is 1/x.",
+                  "explain": "Here u is \\(\\dfrac{1}{x}\\).",
                   "work": "\\(u=x^{-1},\\quad u'=-x^{-2}\\)"
                 },
                 {
@@ -7175,7 +7187,11 @@
                   "work": "\\(\\dfrac{-x^{-2}}{1+x^{-2}}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by x².",
+                  "explain": "\\(x^{-2}\\times x^2=1\\) and \\((1+x^{-2})x^2=x^2+1\\).",
+                  "work": "\\(-\\dfrac{1}{1+x^2}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by \\(x^2\\).",
                   "work": "\\(\\dfrac{-1}{x^2+1}\\)"
                 },
                 {
@@ -7213,11 +7229,15 @@
               "hint": "A function with zero derivative is constant. Test one value.",
               "steps": [
                 {
+                  "explain": "A function whose derivative is zero on an interval is constant there.",
+                  "work": "\\(x>0\\)"
+                },
+                {
                   "explain": "Name the sum.",
                   "work": "\\(f(x)=\\tan^{-1}x+\\tan^{-1}\\dfrac1x\\)"
                 },
                 {
-                  "explain": "Part (i) shows the derivative is zero for every x > 0, an unbroken interval.",
+                  "explain": "Part (i) shows the derivative is zero for every \\(x > 0\\), an unbroken interval.",
                   "work": "\\(f'(x)=0\\)"
                 },
                 {
@@ -7225,15 +7245,19 @@
                   "work": "\\(f(x)=c\\)"
                 },
                 {
-                  "explain": "Find the constant by choosing an easy value, x = 1.",
+                  "explain": "Use the exact value.",
+                  "work": "\\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Find the constant by choosing an easy value, \\(x = 1\\).",
                   "work": "\\(f(1)=\\tan^{-1}1+\\tan^{-1}1\\)"
                 },
                 {
-                  "explain": "Each term is π/4.",
+                  "explain": "Each term is \\(\\dfrac{\\pi }{4}\\).",
                   "work": "\\(f(1)=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Therefore the identity holds for all x > 0.",
+                  "explain": "Therefore the identity holds for all \\(x > 0\\).",
                   "work": "\\(\\tan^{-1}x+\\tan^{-1}\\dfrac1x=\\dfrac{\\pi}{2}\\)"
                 }
               ],
@@ -18966,19 +18990,27 @@
           "type": "mc",
           "difficulty": "medium",
           "stem": "Evaluate \\(\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\cos^2(2\\theta)\\,d\\theta\\).",
-          "hint": "Replace cos² using the double angle identity.",
+          "hint": "Replace \\(\\cos ^2\\) using the double angle identity.",
           "steps": [
             {
-              "explain": "A squared cosine cannot be integrated directly, so use the identity for cos².",
+              "explain": "Use the double angle formula in reverse.",
+              "work": "\\(\\cos2A=2\\cos^2A-1\\)"
+            },
+            {
+              "explain": "A squared cosine cannot be integrated directly, so use the identity for \\(\\cos ^2\\).",
               "work": "\\(\\cos^2A=\\dfrac12(1+\\cos2A)\\)"
             },
             {
-              "explain": "Here A = 2θ.",
+              "explain": "Here \\(A = 2\\theta\\).",
               "work": "\\(\\cos^22\\theta=\\dfrac12(1+\\cos4\\theta)\\)"
             },
             {
               "explain": "Rewrite the integral.",
               "work": "\\(\\dfrac12\\displaystyle\\int_0^{\\frac{\\pi}{2}}(1+\\cos4\\theta)\\,d\\theta\\)"
+            },
+            {
+              "explain": "The integral of \\(\\cos4\\theta\\) is \\(\\dfrac14\\sin4\\theta\\).",
+              "work": "\\(\\int\\cos4\\theta\\,d\\theta=\\dfrac14\\sin4\\theta\\)"
             },
             {
               "explain": "Integrate each term.",

@@ -2729,12 +2729,20 @@
           "hint": "Write the general term and set the power of x to zero.",
           "steps": [
             {
+              "explain": "'Independent of \\(x\\)' means the constant term.",
+              "work": "\\(\\dfrac{1}{x^2}=x^{-2}\\)"
+            },
+            {
               "explain": "Write the general term of the binomial expansion.",
               "work": "\\(T_{r+1}={}^6C_r(2x)^{6-r}\\left(x^{-2}\\right)^r\\)"
             },
             {
               "explain": "Separate the number from the powers of x.",
               "work": "\\({}^6C_r\\,2^{6-r}x^{6-r}x^{-2r}\\)"
+            },
+            {
+              "explain": "When multiplying powers, add the indices.",
+              "work": "\\(6-r-2r=6-3r\\)"
             },
             {
               "explain": "Add the indices.",
@@ -2745,7 +2753,7 @@
               "work": "\\(6-3r=0\\Rightarrow r=2\\)"
             },
             {
-              "explain": "Substitute r = 2.",
+              "explain": "Substitute \\(r = 2\\).",
               "work": "\\({}^6C_2\\times2^4\\)"
             },
             {
@@ -2754,7 +2762,7 @@
             },
             {
               "explain": "Why are the other options wrong?",
-              "work": "B uses 2² instead of 2⁴. C takes r = 3. D leaves out the power of 2."
+              "work": "B uses \\(2^2\\) instead of 2⁴. C takes \\(r = 3\\). D leaves out the power of 2."
             }
           ],
           "keyPoints": [
@@ -7427,6 +7435,10 @@
           "hint": "Think of the worst case: how many can you draw without having 15 of one colour?",
           "steps": [
             {
+              "explain": "'Smallest number that will contain' is a worst case question.",
+              "work": "\\(\\text{goal: 15 of one colour}\\)"
+            },
+            {
               "explain": "Look at the worst possible draw, the one that delays 15 of a colour as long as possible.",
               "work": "Take as many balls as possible with no colour reaching 15."
             },
@@ -7441,6 +7453,10 @@
             {
               "explain": "The next ball must be red, yellow or green, and it makes 15 of that colour.",
               "work": "\\(n=42+1=43\\)"
+            },
+            {
+              "explain": "Three colours act as three boxes.",
+              "work": "\\(15-1=14\\)"
             },
             {
               "explain": "This is the pigeonhole principle with three boxes.",
@@ -7482,16 +7498,28 @@
           "hint": "Split into cases by how the runners are grouped into finishing places.",
           "steps": [
             {
+              "explain": "Equal times are allowed, so this is more than the usual \\(4!\\).",
+              "work": "\\(4\\ \\text{runners}\\)"
+            },
+            {
               "explain": "Runners who tie form one group. Count the ways to group the four and then order the groups.",
-              "work": "Cases: 1+1+1+1, 2+1+1, 2+2, 3+1, 4"
+              "work": "Cases: \\(1+1+1+1\\), \\(2+1+1\\), \\(2+2\\), \\(3+1\\), 4"
             },
             {
               "explain": "No ties: order four runners.",
               "work": "\\(4!=24\\)"
             },
             {
+              "explain": "Choose the tied pair first.",
+              "work": "\\({}^4C_2=6,\\quad3!=6\\)"
+            },
+            {
               "explain": "One pair ties: choose the pair, then order three groups.",
               "work": "\\({}^4C_2\\times3!=36\\)"
+            },
+            {
+              "explain": "Choose who ties for first; the other two tie for second.",
+              "work": "\\({}^4C_2\\times1=6\\)"
             },
             {
               "explain": "Two pairs: choosing the first-placed pair fixes the order.",
@@ -12841,11 +12869,19 @@
           "hint": "Treat the three as one block.",
           "steps": [
             {
+              "explain": "People who must sit together are first treated as one object.",
+              "work": "\\(10-3=7\\ \\text{others}\\)"
+            },
+            {
               "explain": "Join the three people into one block so they stay together.",
               "work": "\\(\\text{1 block}+7\\text{ others}=8\\text{ objects}\\)"
             },
             {
-              "explain": "Around a circle, n objects can be arranged in (n − 1)! ways.",
+              "explain": "Rotations of a round table are the same arrangement.",
+              "work": "\\(\\dfrac{n!}{n}=(n-1)!\\)"
+            },
+            {
+              "explain": "Around a circle, n objects can be arranged in \\((n -\\) 1)! ways.",
               "work": "\\((8-1)!=7!=5040\\)"
             },
             {
@@ -12868,7 +12904,7 @@
           "keyPoints": [
             {
               "text": "round table",
-              "note": "(n − 1)! for a circle."
+              "note": "\\((n -\\) 1)! for a circle."
             }
           ],
           "timeLimit": 60,

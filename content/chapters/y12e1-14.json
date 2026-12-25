@@ -18192,15 +18192,19 @@
               "hint": "Differentiate the given form.",
               "steps": [
                 {
+                  "explain": "'By differentiation' means differentiate the form and recover the equation.",
+                  "work": "\\(\\dfrac{dT}{dt}=-k(T-23)\\)"
+                },
+                {
                   "explain": "Start with the proposed solution.",
                   "work": "\\(T=23+Ae^{-kt}\\)"
                 },
                 {
-                  "explain": "Differentiate. The constant 23 disappears and the exponential brings down −k.",
+                  "explain": "Differentiate. The constant 23 disappears and the exponential brings down \\(-k\\).",
                   "work": "\\(\\dfrac{dT}{dt}=-kAe^{-kt}\\)"
                 },
                 {
-                  "explain": "From the solution, the exponential term equals T − 23.",
+                  "explain": "From the solution, the exponential term equals \\(T - 23\\).",
                   "work": "\\(Ae^{-kt}=T-23\\)"
                 },
                 {
@@ -18211,7 +18215,7 @@
               "keyPoints": [
                 {
                   "text": "by differentiation",
-                  "note": "Replace Ae^(−kt) with T − 23."
+                  "note": "Replace \\(Ae^{-kt}\\) with \\(T - 23\\)."
                 }
               ],
               "timeLimit": 60,
@@ -18231,19 +18235,31 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "Find the exact values of \\(A\\) and \\(k\\).",
-              "hint": "Use the temperature at t = 0, then at t = 10.",
+              "hint": "Use the temperature at \\(t = 0\\), then at \\(t = 10\\).",
               "steps": [
                 {
-                  "explain": "At t = 0 the temperature is 90.",
+                  "explain": "Use the two temperatures given.",
+                  "work": "\\(T(0)=90,\\quad T(10)=70\\)"
+                },
+                {
+                  "explain": "At \\(t = 0\\) the temperature is 90.",
                   "work": "\\(90=23+Ae^0\\)"
+                },
+                {
+                  "explain": "Recall \\(e^0=1\\), so subtract 23.",
+                  "work": "\\(90-23=67\\)"
                 },
                 {
                   "explain": "So:",
                   "work": "\\(A=67\\)"
                 },
                 {
-                  "explain": "At t = 10 the temperature is 70.",
+                  "explain": "At \\(t = 10\\) the temperature is 70.",
                   "work": "\\(70=23+67e^{-10k}\\)"
+                },
+                {
+                  "explain": "Subtract 23, then divide by 67.",
+                  "work": "\\(47=67e^{-10k}\\)"
                 },
                 {
                   "explain": "Isolate the exponential.",
@@ -18254,7 +18270,7 @@
                   "work": "\\(-10k=\\ln\\dfrac{47}{67}\\)"
                 },
                 {
-                  "explain": "Divide by −10 and flip the fraction to remove the minus sign.",
+                  "explain": "Divide by \\(-10\\) and flip the fraction to remove the minus sign.",
                   "work": "\\(k=\\dfrac1{10}\\ln\\dfrac{67}{47}\\)"
                 },
                 {
@@ -18290,11 +18306,19 @@
               "type": "mc",
               "difficulty": "medium",
               "stem": "How long will it take for the iron to cool down to \\(40^\\circ\\)C? Give your answer to the nearest minute.",
-              "hint": "Set T = 40 and solve for t.",
+              "hint": "Set \\(T = 40\\) and solve for t.",
               "steps": [
+                {
+                  "explain": "Use the values of \\(A\\) and \\(k\\) just found.",
+                  "work": "\\(T=23+67e^{-kt}\\)"
+                },
                 {
                   "explain": "Set the temperature to 40.",
                   "work": "\\(40=23+67e^{-kt}\\)"
+                },
+                {
+                  "explain": "Subtract 23, then divide by 67.",
+                  "work": "\\(17=67e^{-kt}\\)"
                 },
                 {
                   "explain": "Isolate the exponential.",
