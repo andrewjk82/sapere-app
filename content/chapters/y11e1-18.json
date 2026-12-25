@@ -514,6 +514,115 @@
           },
           "answer": "Differentiate both sides and put \\(x=1\\).",
           "manual": true
+        },
+        {
+          "id": "cgs2021-e1-q7c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the binomial expansion \\(\\dbinom{n}{0}+\\dbinom{n}{1}x+\\dbinom{n}{2}x^2+\\ldots+\\dbinom{n}{r}x^r+\\ldots+\\dbinom{n}{n}x^n=(1+x)^n\\).",
+          "parts": [
+            {
+              "id": "cgs2021-e1-q7ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(1-\\dbinom{n}{1}+\\dbinom{n}{2}-\\ldots+(-1)^n\\dbinom{n}{n}=0\\).",
+              "hint": "Which value of x makes the signs alternate?",
+              "steps": [
+                {
+                  "explain": "The signs alternate, so choose x = −1.",
+                  "work": "\\(x=-1\\)"
+                },
+                {
+                  "explain": "Substitute on the left.",
+                  "work": "\\(\\dbinom{n}{0}-\\dbinom{n}{1}+\\dbinom{n}{2}-\\ldots+(-1)^n\\dbinom{n}{n}\\)"
+                },
+                {
+                  "explain": "Substitute on the right.",
+                  "work": "\\((1-1)^n=0\\)"
+                },
+                {
+                  "explain": "Note that the first coefficient equals 1.",
+                  "work": "\\(\\dbinom{n}{0}=1\\)"
+                },
+                {
+                  "explain": "So the required result follows for positive n.",
+                  "work": "\\(1-\\dbinom{n}{1}+\\ldots+(-1)^n\\dbinom{n}{n}=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "x = −1."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "7ci",
+                "origin": "teacher"
+              },
+              "answer": "Put \\(x=-1\\): the right side is \\(0^n=0\\).",
+              "manual": true
+            },
+            {
+              "id": "cgs2021-e1-q7cii",
+              "type": "review",
+              "difficulty": "hard",
+              "stem": "Show that \\(1-\\dfrac12\\dbinom{n}{1}+\\dfrac13\\dbinom{n}{2}-\\ldots+(-1)^n\\dfrac{1}{n+1}\\dbinom{n}{n}=\\dfrac{1}{n+1}\\).",
+              "hint": "Integration produces the factors 1/2, 1/3 and so on.",
+              "steps": [
+                {
+                  "explain": "Integrate both sides of the expansion with respect to x. This creates the divisors.",
+                  "work": "\\(x+\\dbinom{n}{1}\\dfrac{x^2}{2}+\\ldots+\\dbinom{n}{n}\\dfrac{x^{n+1}}{n+1}=\\dfrac{(1+x)^{n+1}}{n+1}+C\\)"
+                },
+                {
+                  "explain": "Find the constant by putting x = 0.",
+                  "work": "\\(0=\\dfrac{1}{n+1}+C\\Rightarrow C=-\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "Now substitute x = −1. The power of zero on the right vanishes.",
+                  "work": "\\(\\text{RHS}=-\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "Substitute x = −1 on the left. The signs alternate.",
+                  "work": "\\(-1+\\dfrac12\\dbinom{n}{1}-\\dfrac13\\dbinom{n}{2}+\\ldots\\)"
+                },
+                {
+                  "explain": "Multiply both sides by −1.",
+                  "work": "\\(1-\\dfrac12\\dbinom{n}{1}+\\dfrac13\\dbinom{n}{2}-\\ldots+(-1)^n\\dfrac{1}{n+1}\\dbinom{n}{n}=\\dfrac{1}{n+1}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Integrate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "7cii",
+                "origin": "teacher"
+              },
+              "answer": "Integrate, giving \\(C=-\\dfrac{1}{n+1}\\), then put \\(x=-1\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "7c",
+            "origin": "teacher"
+          }
         }
       ]
     }

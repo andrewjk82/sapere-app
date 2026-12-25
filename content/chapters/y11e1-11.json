@@ -1724,6 +1724,132 @@
             "\\(a=8,\\ b=6\\)"
           ],
           "answer": 3
+        },
+        {
+          "id": "cgs2021-e1-q6a",
+          "type": "multipart",
+          "difficulty": "easy",
+          "stem": "Let \\(P(x)=x^3+5x^2+x-15\\).",
+          "parts": [
+            {
+              "id": "cgs2021-e1-q6ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(P(-3)=0\\).",
+              "hint": "Substitute x = −3 carefully with brackets.",
+              "steps": [
+                {
+                  "explain": "Substitute −3 for every x, using brackets.",
+                  "work": "\\(P(-3)=(-3)^3+5(-3)^2+(-3)-15\\)"
+                },
+                {
+                  "explain": "Work out the cube. An odd power keeps the minus sign.",
+                  "work": "\\((-3)^3=-27\\)"
+                },
+                {
+                  "explain": "Work out the square and multiply by 5.",
+                  "work": "\\(5\\times9=45\\)"
+                },
+                {
+                  "explain": "Add the four terms.",
+                  "work": "\\(-27+45-3-15\\)"
+                },
+                {
+                  "explain": "The total is zero, as required.",
+                  "work": "\\(P(-3)=0\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "6ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(-3)=-27+45-3-15=0\\).",
+              "manual": true
+            },
+            {
+              "id": "cgs2021-e1-q6aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, factorise the polynomial \\(P(x)\\) as \\(A(x)B(x)\\), where \\(B(x)\\) is a quadratic polynomial.",
+              "hint": "Because P(−3) = 0, you already know one factor.",
+              "steps": [
+                {
+                  "explain": "By the factor theorem, P(−3) = 0 means x + 3 is a factor.",
+                  "work": "\\(P(x)=(x+3)B(x)\\)"
+                },
+                {
+                  "explain": "Divide. Start with the leading term.",
+                  "work": "\\(x^3\\div x=x^2,\\quad x^2(x+3)=x^3+3x^2\\)"
+                },
+                {
+                  "explain": "Subtract and take the next term.",
+                  "work": "\\(5x^2-3x^2=2x^2\\)"
+                },
+                {
+                  "explain": "The next term of the quotient is 2x.",
+                  "work": "\\(2x(x+3)=2x^2+6x\\)"
+                },
+                {
+                  "explain": "Subtract again.",
+                  "work": "\\(x-6x=-5x\\)"
+                },
+                {
+                  "explain": "The last term is −5, and the remainder is zero.",
+                  "work": "\\(-5(x+3)=-5x-15\\)"
+                },
+                {
+                  "explain": "Write the factorised form.",
+                  "work": "\\(P(x)=(x+3)(x^2+2x-5)\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others do not expand back to P(x)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Polynomial division."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "6aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\((x+3)(x^2+2x-5)\\)",
+                "\\((x-3)(x^2+8x+25)\\)",
+                "\\((x+3)(x^2+2x+5)\\)",
+                "\\((x+3)(x^2-2x-5)\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "6a",
+            "origin": "teacher"
+          }
         }
       ]
     },

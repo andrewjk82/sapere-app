@@ -7521,6 +7521,69 @@
             "\\(x=\\cos\\dfrac\\pi8,\\ \\cos\\dfrac{3\\pi}8\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "cgs2021-e1-q8b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve the equation \\(\\cos3x-\\cos2x+\\cos x=0\\) for \\(0\\le x\\le2\\pi\\).",
+          "hint": "Combine the first and last cosines with a sum to product formula.",
+          "steps": [
+            {
+              "explain": "Group cos 3x with cos x, because their average angle is 2x, which matches the middle term.",
+              "work": "\\((\\cos3x+\\cos x)-\\cos2x=0\\)"
+            },
+            {
+              "explain": "Use the sum to product formula.",
+              "work": "\\(\\cos3x+\\cos x=2\\cos2x\\cos x\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(2\\cos2x\\cos x-\\cos2x=0\\)"
+            },
+            {
+              "explain": "Take out the common factor. Do not divide by it.",
+              "work": "\\(\\cos2x(2\\cos x-1)=0\\)"
+            },
+            {
+              "explain": "Solve cos 2x = 0 with 2x between 0 and 4π.",
+              "work": "\\(2x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2},\\ \\dfrac{5\\pi}{2},\\ \\dfrac{7\\pi}{2}\\)"
+            },
+            {
+              "explain": "Halve.",
+              "work": "\\(x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
+            },
+            {
+              "explain": "Solve the second factor.",
+              "work": "\\(\\cos x=\\dfrac12\\Rightarrow x=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The others miss one of the two factors."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Factorise."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "8b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac\\pi3,\\ \\dfrac{3\\pi}4,\\ \\dfrac{5\\pi}4,\\ \\dfrac{5\\pi}3,\\ \\dfrac{7\\pi}4\\)",
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac\\pi3,\\ \\dfrac{3\\pi}4,\\ \\dfrac{5\\pi}3\\)",
+            "\\(x=\\dfrac\\pi2,\\ \\dfrac\\pi3,\\ \\dfrac{5\\pi}3\\)",
+            "\\(x=\\dfrac\\pi4,\\ \\dfrac{3\\pi}4,\\ \\dfrac{5\\pi}4,\\ \\dfrac{7\\pi}4\\)"
+          ],
+          "answer": 0
         }
       ]
     },

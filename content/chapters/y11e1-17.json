@@ -8771,6 +8771,65 @@
             "3920"
           ],
           "answer": 0
+        },
+        {
+          "id": "cgs2021-e1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A company has a board of twelve directors. Six of these were selected at random to be candidates in the election for the positions of President, Vice-President and Treasurer. In how many ways can these three senior positions be filled?",
+          "hint": "Choose the six candidates first, then arrange three of them in the positions.",
+          "steps": [
+            {
+              "explain": "There are two stages: choosing the candidates, then filling the positions.",
+              "work": "\\(\\text{stage 1, then stage 2}\\)"
+            },
+            {
+              "explain": "The six candidates form a group, so order does not matter in stage 1.",
+              "work": "\\(^{12}C_6=\\dfrac{12!}{6!\\,6!}\\)"
+            },
+            {
+              "explain": "The three positions are different, so order matters in stage 2.",
+              "work": "\\(^{6}P_3=\\dfrac{6!}{3!}\\)"
+            },
+            {
+              "explain": "Each choice in stage 1 can go with each choice in stage 2, so multiply.",
+              "work": "\\(\\dfrac{12!}{6!\\,6!}\\times\\dfrac{6!}{3!}\\)"
+            },
+            {
+              "explain": "Cancel one 6!.",
+              "work": "\\(\\dfrac{12!}{6!\\,3!}\\)"
+            },
+            {
+              "explain": "Recognise a permutation, since the number of permutations of 6 from 12 is 12! over 6!.",
+              "work": "\\(\\dfrac{^{12}P_6}{3!}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The first choice ignores the step of picking six candidates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "three senior positions",
+              "note": "Two stages."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(^{12}P_3\\)",
+            "\\(\\dfrac{12!}{3!}\\)",
+            "\\(\\dfrac{^{12}P_6}{3!}\\)",
+            "\\(\\dfrac{^{12}P_6}{3!\\,3!}\\)"
+          ],
+          "answer": 2
         }
       ]
     },

@@ -2528,6 +2528,193 @@
             "number": "12b",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "cgs2021-e1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Peter draws a vector from the origin to the point \\(A(-2,5)\\). He then draws a vector \\(-3\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\) from \\(A\\), ending at point \\(B\\). How far is point \\(B\\) from the origin?",
+          "hint": "Add the two vectors to find the position of B.",
+          "steps": [
+            {
+              "explain": "Write the first vector in component form.",
+              "work": "\\(\\overrightarrow{OA}=-2\\underset{\\sim}{i}+5\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Going from A to B adds the second vector.",
+              "work": "\\(\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Add the matching components.",
+              "work": "\\(\\overrightarrow{OB}=(-2-3)\\underset{\\sim}{i}+(5+2)\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\overrightarrow{OB}=-5\\underset{\\sim}{i}+7\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "The distance from the origin is the length of this vector.",
+              "work": "\\(|\\overrightarrow{OB}|=\\sqrt{(-5)^2+7^2}\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(\\sqrt{25+49}=\\sqrt{74}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values use only one of the vectors or subtract them."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "from the origin",
+              "note": "Length of OB."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\sqrt{10}\\) units",
+            "\\(\\sqrt{74}\\) units",
+            "\\(\\sqrt{13}\\) units",
+            "\\(\\sqrt{34}\\) units"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "cgs2021-e1-q9a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "In the diagram, \\(\\overrightarrow{OA}=3\\mathbf{a}\\) and \\(\\overrightarrow{OB}=6\\mathbf{b}\\), and \\(X\\) is where \\(AB\\) meets \\(OY\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"80.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"40.0\" x2=\"250.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"70.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"20.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"20.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"170.4\" y1=\"58.9\" x2=\"163.3\" y2=\"59.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"154.6,61.1 164.9,55.2 166.1,63.9\" fill=\"#1e293b\"/><line x1=\"274.7\" y1=\"122.5\" x2=\"277.2\" y2=\"115.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"280.3,107.5 280.6,119.3 272.3,116.3\" fill=\"#1e293b\"/><line x1=\"168.0\" y1=\"190.0\" x2=\"160.8\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"152.0,190.0 163.0,185.6 163.0,194.4\" fill=\"#1e293b\"/><text x=\"62.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"256.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"317.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"8.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Y</text><text x=\"164.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">X</text><text x=\"150.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5a − b</text><text x=\"294.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6b</text><text x=\"165.0\" y=\"206.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3a</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "cgs2021-e1-q9ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Express \\(\\overrightarrow{AB}\\) in terms of \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).",
+              "hint": "Go from A to B through O.",
+              "steps": [
+                {
+                  "explain": "Read the two vectors from the diagram.",
+                  "work": "\\(\\overrightarrow{OA}=3\\mathbf{a},\\quad\\overrightarrow{OB}=6\\mathbf{b}\\)"
+                },
+                {
+                  "explain": "Go from A back to O, then from O to B.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{AO}+\\overrightarrow{OB}\\)"
+                },
+                {
+                  "explain": "Reversing a vector changes its sign.",
+                  "work": "\\(\\overrightarrow{AO}=-3\\mathbf{a}\\)"
+                },
+                {
+                  "explain": "Add.",
+                  "work": "\\(\\overrightarrow{AB}=-3\\mathbf{a}+6\\mathbf{b}\\)"
+                },
+                {
+                  "explain": "Write the answer.",
+                  "work": "\\(6\\mathbf{b}-3\\mathbf{a}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The others have a sign error."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "\\(\\overrightarrow{AB}\\)",
+                  "note": "B minus A."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "9ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(6\\mathbf{b}-3\\mathbf{a}\\)",
+                "\\(3\\mathbf{a}-6\\mathbf{b}\\)",
+                "\\(3\\mathbf{a}+6\\mathbf{b}\\)",
+                "\\(6\\mathbf{b}+5\\mathbf{a}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "cgs2021-e1-q9aii",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "\\(X\\) is the point on \\(AB\\) such that \\(AX:XB=1:2\\) and \\(\\overrightarrow{BY}=5\\mathbf{a}-\\mathbf{b}\\). Prove \\(\\overrightarrow{OX}=\\dfrac25\\overrightarrow{OY}\\).",
+              "hint": "Find OX and OY separately.",
+              "steps": [
+                {
+                  "explain": "AX is one third of AB since the ratio is 1 to 2.",
+                  "work": "\\(\\overrightarrow{AX}=\\dfrac13\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "Go from O to X through A.",
+                  "work": "\\(\\overrightarrow{OX}=3\\mathbf{a}+\\dfrac13(6\\mathbf{b}-3\\mathbf{a})\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"80.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"40.0\" x2=\"250.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"70.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"20.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"305.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"20.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"170.4\" y1=\"58.9\" x2=\"163.3\" y2=\"59.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"154.6,61.1 164.9,55.2 166.1,63.9\" fill=\"#1e293b\"/><line x1=\"274.7\" y1=\"122.5\" x2=\"277.2\" y2=\"115.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"280.3,107.5 280.6,119.3 272.3,116.3\" fill=\"#1e293b\"/><line x1=\"168.0\" y1=\"190.0\" x2=\"160.8\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"152.0,190.0 163.0,185.6 163.0,194.4\" fill=\"#1e293b\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"148.3\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"148.3\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">A</text><text x=\"256.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">O</text><text x=\"317.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">B</text><text x=\"8.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">Y</text><text x=\"164.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">X</text><text x=\"150.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">5a − b</text><text x=\"294.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">6b</text><text x=\"165.0\" y=\"206.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3a</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\overrightarrow{OX}=2\\mathbf{a}+2\\mathbf{b}\\)"
+                },
+                {
+                  "explain": "Go from O to Y through B.",
+                  "work": "\\(\\overrightarrow{OY}=6\\mathbf{b}+(5\\mathbf{a}-\\mathbf{b})\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\overrightarrow{OY}=5\\mathbf{a}+5\\mathbf{b}\\)"
+                },
+                {
+                  "explain": "Compare: both are multiples of a + b.",
+                  "work": "\\(\\dfrac25\\overrightarrow{OY}=2\\mathbf{a}+2\\mathbf{b}=\\overrightarrow{OX}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Prove",
+                  "note": "Common multiple."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+                "school": "Cheltenham Girls High School",
+                "grade": "12",
+                "number": "9aii",
+                "origin": "teacher"
+              },
+              "answer": "\\(\\overrightarrow{OX}=2\\mathbf{a}+2\\mathbf{b}\\) and \\(\\overrightarrow{OY}=5\\mathbf{a}+5\\mathbf{b}\\).",
+              "manual": true
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "9a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9356,6 +9543,124 @@
             "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|>|\\underset{\\sim}{\\mathbf{a}}|+|\\underset{\\sim}{\\mathbf{b}}|\\)",
             "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|<\\sqrt{|\\underset{\\sim}{\\mathbf{a}}|^2+|\\underset{\\sim}{\\mathbf{b}}|^2}\\)",
             "\\(|\\underset{\\sim}{\\mathbf{a}}+\\underset{\\sim}{\\mathbf{b}}|=\\sqrt{|\\underset{\\sim}{\\mathbf{a}}|^2+|\\underset{\\sim}{\\mathbf{b}}|^2}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "cgs2021-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\mathbf{a}=\\begin{pmatrix}k\\\\ 3\\end{pmatrix}\\) and \\(\\mathbf{b}=\\begin{pmatrix}6\\\\ k-6\\end{pmatrix}\\). Find the value of \\(k\\) when vector \\(\\mathbf{a}\\) is perpendicular to vector \\(\\mathbf{b}\\).",
+          "hint": "Perpendicular vectors have a dot product of zero.",
+          "steps": [
+            {
+              "explain": "Two non-zero vectors are perpendicular exactly when their dot product is zero.",
+              "work": "\\(\\mathbf{a}\\cdot\\mathbf{b}=0\\)"
+            },
+            {
+              "explain": "Multiply the top components together and the bottom components together.",
+              "work": "\\(6k+3(k-6)=0\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(6k+3k-18=0\\)"
+            },
+            {
+              "explain": "Collect the terms in k.",
+              "work": "\\(9k=18\\)"
+            },
+            {
+              "explain": "Divide by 9.",
+              "work": "\\(k=2\\)"
+            },
+            {
+              "explain": "Check the dot product with this value.",
+              "work": "\\(2\\times6+3\\times(-4)=0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other values do not make the dot product zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "1",
+            "\\(-1\\)",
+            "2",
+            "\\(-2\\)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "cgs2021-e1-q6c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the angle between the vectors \\(\\underset{\\sim}{a}=\\begin{pmatrix}3\\\\ -5\\end{pmatrix}\\) and \\(\\underset{\\sim}{b}=\\begin{pmatrix}-1\\\\ 4\\end{pmatrix}\\), correct to the nearest degree.",
+          "hint": "Use the dot product formula for the cosine of the angle.",
+          "steps": [
+            {
+              "explain": "The angle between two vectors satisfies this formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\)"
+            },
+            {
+              "explain": "Find the dot product.",
+              "work": "\\(3(-1)+(-5)(4)=-23\\)"
+            },
+            {
+              "explain": "Find the length of a.",
+              "work": "\\(\\sqrt{3^2+(-5)^2}=\\sqrt{34}\\)"
+            },
+            {
+              "explain": "Find the length of b.",
+              "work": "\\(\\sqrt{(-1)^2+4^2}=\\sqrt{17}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\cos\\theta=\\dfrac{-23}{\\sqrt{578}}\\)"
+            },
+            {
+              "explain": "Take the inverse cosine. The negative value means the angle is obtuse.",
+              "work": "\\(\\theta=163.07\\ldots^\\circ\\approx163^\\circ\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "17° forgets the negative sign."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between",
+              "note": "cos formula."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Cheltenham Girls High School 2021 Trial HSC Mathematics Extension 1",
+            "school": "Cheltenham Girls High School",
+            "grade": "12",
+            "number": "6c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(163^\\circ\\)",
+            "\\(17^\\circ\\)",
+            "\\(107^\\circ\\)",
+            "\\(73^\\circ\\)"
           ],
           "answer": 0
         }
