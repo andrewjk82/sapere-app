@@ -11344,6 +11344,172 @@
             "4"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Let \\(P(x)=x^3+bx^2+6x+d\\), where \\(b\\) and \\(d\\) are real numbers. Given that \\((x-2)^2\\) is a factor of \\(P(x)\\), which of the following are possible values of \\(b\\) and \\(d\\)?",
+          "hint": "A double factor means P(2) = 0 and P′(2) = 0.",
+          "steps": [
+            {
+              "explain": "A double root makes the derivative zero there.",
+              "work": "\\(P'(x)=3x^2+2bx+6\\)"
+            },
+            {
+              "explain": "Use P′(2) = 0.",
+              "work": "\\(12+4b+6=0\\ \\Rightarrow\\ b=-\\dfrac92\\)"
+            },
+            {
+              "explain": "Use P(2) = 0.",
+              "work": "\\(8+4b+12+d=0\\)"
+            },
+            {
+              "explain": "Substitute b.",
+              "work": "\\(8-18+12+d=0\\ \\Rightarrow\\ d=-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A, B and C do not make both P(2) and P′(2) zero."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "factor of",
+              "note": "P and P′ both vanish."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(b=-6\\) , \\(d=4\\)",
+            "\\(b=6\\) , \\(d=-4\\)",
+            "\\(b=\\dfrac92\\) , \\(d=2\\)",
+            "\\(b=-\\dfrac92\\) , \\(d=-2\\)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "normanhurstboys2021-e1-q11b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The polynomial equation \\(P(x)=ax^3+12x^2+cx+d\\) has roots \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\), where \\(a\\), \\(c\\) and \\(d\\) are real numbers.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-e1-q11bi",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Given that \\(\\alpha+\\beta+\\gamma=6\\) and \\(\\alpha^2+\\beta^2+\\gamma^2=32\\), find the values of \\(a\\) and \\(c\\).",
+              "hint": "Use the sum of roots, then the square of the sum.",
+              "steps": [
+                {
+                  "explain": "Use the sum of roots.",
+                  "work": "\\(-\\dfrac{12}{a}=6\\ \\Rightarrow\\ a=-2\\)"
+                },
+                {
+                  "explain": "Write the sum of squares.",
+                  "work": "\\(32=6^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)\\)"
+                },
+                {
+                  "explain": "Find the sum of pairs.",
+                  "work": "\\(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=2\\)"
+                },
+                {
+                  "explain": "This equals c over a.",
+                  "work": "\\(\\dfrac{c}{a}=2\\ \\Rightarrow\\ c=-4\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B and C have sign errors. D inverts the sum of roots."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find the values",
+                  "note": "Root sums."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "11bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(a=-2\\), \\(c=-4\\)",
+                "\\(a=2\\), \\(c=4\\)",
+                "\\(a=-2\\), \\(c=4\\)",
+                "\\(a=-\\dfrac12\\), \\(c=-1\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-e1-q11bii",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Given that the polynomial can be expressed as \\(P(x)=(x+2)Q(x)\\) where \\(Q(x)\\) is a polynomial, find the value of \\(d\\).",
+              "hint": "x + 2 is a factor, so P(−2) = 0.",
+              "steps": [
+                {
+                  "explain": "Substitute a and c.",
+                  "work": "\\(P(x)=-2x^3+12x^2-4x+d\\)"
+                },
+                {
+                  "explain": "Use the factor theorem.",
+                  "work": "\\(P(-2)=16+48+8+d=0\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(d=-72\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the sign reversed. C and D drop or change a term."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "find the value of",
+                  "note": "Factor theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "11bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(-72\\)",
+                "\\(72\\)",
+                "\\(-56\\)",
+                "\\(-40\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          }
         }
       ]
     }

@@ -13189,6 +13189,168 @@
             "number": "13c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurstboys2021-e1-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following is the unit vector perpendicular to \\(\\underset{\\sim}{p}=-6\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)?",
+          "hint": "The dot product with p must be 0 and the length must be 1.",
+          "steps": [
+            {
+              "explain": "A perpendicular direction has zero dot product with p.",
+              "work": "\\((-6)(1)+(2)(3)=0\\)"
+            },
+            {
+              "explain": "Find the length of that direction.",
+              "work": "\\(\\sqrt{1^2+3^2}=\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Divide by the length.",
+              "work": "\\(\\underset{\\sim}{q}=\\dfrac{1}{\\sqrt{10}}\\underset{\\sim}{i}+\\dfrac{3}{\\sqrt{10}}\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A is not a unit vector. C is not perpendicular. D is parallel to p."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector perpendicular",
+              "note": "Dot product zero."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "7",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{q}=\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)",
+            "\\(\\underset{\\sim}{q}=\\dfrac{1}{\\sqrt{10}}\\underset{\\sim}{i}+\\dfrac{3}{\\sqrt{10}}\\underset{\\sim}{j}\\)",
+            "\\(\\underset{\\sim}{q}=\\dfrac{1}{\\sqrt{10}}\\underset{\\sim}{i}+\\dfrac{-3}{\\sqrt{10}}\\underset{\\sim}{j}\\)",
+            "\\(\\underset{\\sim}{q}=\\dfrac{-3}{\\sqrt{10}}\\underset{\\sim}{i}+\\dfrac{1}{\\sqrt{10}}\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "normanhurstboys2021-e1-q12c",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The position of jet ski relative to a stationary ship is plotted on the ship's radar. One unit on the radar represents a distance of 1 metre along the sea level, and the origin represents the ship's position. The jet ski travels at a constant speed and is observed at point \\(A\\) on a position vector of \\(-20\\underset{\\sim}{i}+36\\underset{\\sim}{j}\\). One second later, the the jet ski is observed at point \\(B\\) on a position vector of \\(-2\\underset{\\sim}{i}+51\\underset{\\sim}{j}\\). A crew member on the ship observes the motion of the jet ski using binoculars for ten seconds starting from point \\(A\\), without taking his eyes off of the jet ski.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-e1-q12ci",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "Find the position vector of the jet ski after the ten seconds.",
+              "hint": "Find the movement in one second, then take ten of them from A.",
+              "steps": [
+                {
+                  "explain": "Find the displacement in one second.",
+                  "work": "\\(\\overrightarrow{AB}=18\\underset{\\sim}{i}+15\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Add ten of these to A.",
+                  "work": "\\((-20+180)\\underset{\\sim}{i}+(36+150)\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(160\\underset{\\sim}{i}+186\\underset{\\sim}{j}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the start. C adds ten times B. D uses nine seconds."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "position vector",
+                  "note": "Start plus 10 moves."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12ci",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(160\\underset{\\sim}{i}+186\\underset{\\sim}{j}\\)",
+                "\\(180\\underset{\\sim}{i}+150\\underset{\\sim}{j}\\)",
+                "\\(-40\\underset{\\sim}{i}+546\\underset{\\sim}{j}\\)",
+                "\\(142\\underset{\\sim}{i}+171\\underset{\\sim}{j}\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-e1-q12cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find the angle through which the crew member's binoculars moves through during this ten second interval, correct to the nearest minute.",
+              "hint": "Find the angle between the two position vectors.",
+              "steps": [
+                {
+                  "explain": "The crew member is at the origin, so use OA and the final position OC.",
+                  "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=(-20)(160)+(36)(186)=3496\\)"
+                },
+                {
+                  "explain": "Find the lengths.",
+                  "work": "\\(|\\overrightarrow{OA}|=\\sqrt{1696},\\quad|\\overrightarrow{OC}|=\\sqrt{60196}\\)"
+                },
+                {
+                  "explain": "Use the cosine formula.",
+                  "work": "\\(\\cos\\theta=\\dfrac{3496}{\\sqrt{1696}\\sqrt{60196}}\\approx0.3460\\)"
+                },
+                {
+                  "explain": "Convert to degrees and minutes.",
+                  "work": "\\(\\theta\\approx69^\\circ45'\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other values use wrong vectors or the supplementary angle."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "angle",
+                  "note": "Dot product from the origin."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "12cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(69^\\circ45'\\)",
+                "\\(60^\\circ56'\\)",
+                "\\(49^\\circ18'\\)",
+                "\\(110^\\circ15'\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "12c",
+            "origin": "teacher"
+          }
         }
       ]
     },

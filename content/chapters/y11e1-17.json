@@ -2375,6 +2375,60 @@
             "\\(\\dfrac{32}{3}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-e1-q11d",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "The coefficients of the \\(x^{17}\\) and the \\(x^{27}\\) terms are equal in the expansion of \\(\\left(px^3-\\dfrac{q}{x^2}\\right)^9\\). Prove that \\(p-6q=0\\), where \\(p\\) and \\(q\\) are positive integers.",
+          "hint": "Write the general term and find r for each power.",
+          "steps": [
+            {
+              "explain": "Write the general term.",
+              "work": "\\(T_r=\\dbinom9r(px^3)^{9-r}\\left(-\\dfrac{q}{x^2}\\right)^r\\)"
+            },
+            {
+              "explain": "Collect the powers of x.",
+              "work": "\\(x^{3(9-r)}x^{-2r}=x^{27-5r}\\)"
+            },
+            {
+              "explain": "Find r for each term.",
+              "work": "\\(27-5r=27\\Rightarrow r=0,\\qquad27-5r=17\\Rightarrow r=2\\)"
+            },
+            {
+              "explain": "Write the two coefficients.",
+              "work": "\\(p^9,\\qquad\\dbinom92p^7q^2=36p^7q^2\\)"
+            },
+            {
+              "explain": "Set them equal.",
+              "work": "\\(p^9=36p^7q^2\\)"
+            },
+            {
+              "explain": "Divide by p⁷, which is not zero.",
+              "work": "\\(p^2=36q^2\\)"
+            },
+            {
+              "explain": "Both are positive, so take the positive root.",
+              "work": "\\(p=6q\\ \\Rightarrow\\ p-6q=0\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "coefficients",
+              "note": "General term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "answer": "The general term is C(9, r) (−1)^r p^(9−r) q^r x^(27−5r). The x²⁷ term has r = 0 and the x¹⁷ term has r = 2, so p⁹ = 36p⁷q², giving p² = 36q² and, as p and q are positive, p = 6q.",
+          "manual": true
         }
       ]
     },
@@ -11348,6 +11402,117 @@
             "\\({}^{16}C_8\\times3!\\times(2!)^4\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "normanhurstboys2021-e1-q11a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A class of fifteen mathematics students are seated around a circular table to discuss mathematical problems.",
+          "parts": [
+            {
+              "id": "normanhurstboys2021-e1-q11ai",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "In how many different ways can the students be arranged?",
+              "hint": "Fix one student to remove rotations.",
+              "steps": [
+                {
+                  "explain": "Rotations of a circle give the same seating, so fix one student.",
+                  "work": "\\((15-1)!\\)"
+                },
+                {
+                  "explain": "Arrange the other 14.",
+                  "work": "\\(14!\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B counts a straight line. C divides by 2 as for a necklace. D fixes two students."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "different ways",
+                  "note": "(n − 1)!."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(14!\\)",
+                "\\(15!\\)",
+                "\\(\\dfrac{15!}{2}\\)",
+                "\\(13!\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "normanhurstboys2021-e1-q11aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "If the seats are randomly assigned, find the probability that four particular students, Aidan, Christopher, Daniel and Matthew, are not all seated together as a group of four? Give your answer in the simplest form.",
+              "hint": "Count the seatings where the four are together, then subtract from 1.",
+              "steps": [
+                {
+                  "explain": "Treat the four as one block, leaving 12 objects around the table.",
+                  "work": "\\((12-1)!=11!\\)"
+                },
+                {
+                  "explain": "Arrange the four inside the block.",
+                  "work": "\\(4!\\)"
+                },
+                {
+                  "explain": "Divide by all seatings.",
+                  "work": "\\(P(\\text{together})=\\dfrac{11!\\times4!}{14!}=\\dfrac{24}{12\\times13\\times14}=\\dfrac1{91}\\)"
+                },
+                {
+                  "explain": "Take the complement.",
+                  "work": "\\(1-\\dfrac1{91}=\\dfrac{90}{91}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is the probability that they are together. C and D are miscounts."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "not all seated together",
+                  "note": "Complement."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+                "school": "Normanhurst Boys",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{90}{91}\\)",
+                "\\(\\dfrac{1}{91}\\)",
+                "\\(\\dfrac{362}{364}\\)",
+                "\\(\\dfrac{14}{15}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13247,6 +13412,53 @@
             "\\(\\dfrac{55}{323}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-e1-q3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The letters in the word CALCULUS were randomly rearranged. What is the probability that C is at the start and end of the new arrangement?",
+          "hint": "There are two C's among eight letters. Look only at where they can go.",
+          "steps": [
+            {
+              "explain": "The word has 8 letters and two of them are C.",
+              "work": "\\(C,A,L,C,U,L,U,S\\)"
+            },
+            {
+              "explain": "Choose the 2 positions for the two C's; every pair is equally likely.",
+              "work": "\\(\\dbinom82=28\\)"
+            },
+            {
+              "explain": "Only one pair, the first and last positions, is wanted.",
+              "work": "\\(P=\\dfrac1{28}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B is twice the answer, as if the C's were different in only the favourable case. D halves it."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "start and end",
+              "note": "Choose positions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "3",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac16\\)",
+            "\\(\\dfrac1{14}\\)",
+            "\\(\\dfrac1{28}\\)",
+            "\\(\\dfrac1{56}\\)"
+          ],
+          "answer": 2
         }
       ]
     }

@@ -6051,6 +6051,57 @@
             "\\(6\\tan^{-1}2x+c\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is equivalent to \\(\\int\\sin3x\\sin5x\\,dx\\)?",
+          "hint": "Turn the product into a difference of cosines.",
+          "steps": [
+            {
+              "explain": "Use the products-to-sums identity.",
+              "work": "\\(\\sin A\\sin B=\\dfrac12\\left[\\cos(A-B)-\\cos(A+B)\\right]\\)"
+            },
+            {
+              "explain": "Substitute A = 5x and B = 3x.",
+              "work": "\\(\\dfrac12\\left(\\cos2x-\\cos8x\\right)\\)"
+            },
+            {
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{\\sin2x}{2}-\\dfrac{\\sin8x}{8}\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac14\\sin2x-\\dfrac1{16}\\sin8x+c\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "D forgets the half. A and B have the signs reversed."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent",
+              "note": "Products to sums."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac1{16}\\sin8x-\\dfrac14\\sin2x+c\\)",
+            "\\(\\dfrac18\\sin8x-\\dfrac12\\sin2x+c\\)",
+            "\\(\\dfrac14\\sin2x-\\dfrac1{16}\\sin8x+c\\)",
+            "\\(\\dfrac12\\sin2x-\\dfrac18\\sin8x+c\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -10982,6 +11033,57 @@
             "27",
             "42",
             "66"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "normanhurstboys2021-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following integrals is equivalent to the integral \\(I\\)? Use the substitution \\(u=3-2x^2\\). \\(I=\\int_0^2\\dfrac{5x}{(3-2x^2)^4}\\,dx\\)",
+          "hint": "Find du, change the limits, and use the minus sign to swap them.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=-4x\\,dx\\ \\Rightarrow\\ 5x\\,dx=-\\dfrac54du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=3,\\qquad x=2\\Rightarrow u=-5\\)"
+            },
+            {
+              "explain": "Rewrite the integral.",
+              "work": "\\(I=-\\dfrac54\\int_3^{-5}u^{-4}\\,du\\)"
+            },
+            {
+              "explain": "Swapping the limits changes the sign.",
+              "work": "\\(I=\\dfrac54\\int_{-5}^{3}\\dfrac{1}{u^4}\\,du\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B swaps the limits but keeps the minus. C and D wrongly replace x as well as using du."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equivalent to the integral",
+              "note": "Change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys 2021 Trial HSC Mathematics Extension 1",
+            "school": "Normanhurst Boys",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac54\\int_{-5}^{3}\\dfrac{1}{u^4}\\,du\\)",
+            "\\(-\\dfrac54\\int_{-5}^{3}\\dfrac{1}{u^4}\\,du\\)",
+            "\\(\\dfrac{5}{\\sqrt2}\\int_{-5}^{3}\\dfrac{\\sqrt{3-u}}{u^4}\\,du\\)",
+            "\\(-\\dfrac{5}{\\sqrt2}\\int_{-5}^{3}\\dfrac{\\sqrt{3-u}}{u^4}\\,du\\)"
           ],
           "answer": 0
         }
