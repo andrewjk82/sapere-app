@@ -104,6 +104,73 @@
             "\\(\\dfrac{1}{2}\\sin^2x\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q14c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "For what values of \\(x\\) \\((x\\ne0)\\) does the geometric series \\(1+\\dfrac{2x}{x+1}+\\left(\\dfrac{2x}{x+1}\\right)^2+\\ldots\\) have a limiting sum?",
+          "hint": "A limiting sum needs |r| < 1.",
+          "steps": [
+            {
+              "explain": "Identify the common ratio.",
+              "work": "\\(r=\\dfrac{2x}{x+1}\\)"
+            },
+            {
+              "explain": "Condition for a limiting sum.",
+              "work": "\\(\\left|\\dfrac{2x}{x+1}\\right|<1\\)"
+            },
+            {
+              "explain": "Multiply by |x + 1|, which is positive.",
+              "work": "\\(|2x|<|x+1|\\)"
+            },
+            {
+              "explain": "Both sides are non negative, so square.",
+              "work": "\\(4x^2<(x+1)^2\\)"
+            },
+            {
+              "explain": "Rearrange.",
+              "work": "\\(3x^2-2x-1<0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((3x+1)(x-1)<0\\)"
+            },
+            {
+              "explain": "The parabola is below zero between the roots.",
+              "work": "\\(-\\dfrac13<x<1\\)"
+            },
+            {
+              "explain": "Exclude x = 0 as stated.",
+              "work": "\\(x\\ne0\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B ignores the denominator. C uses only r > −1. D uses only r < 1."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting sum",
+              "note": "|r| < 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "14c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac13<x<1\\), \\(x\\ne0\\)",
+            "\\(-1<x<1\\), \\(x\\ne0\\)",
+            "\\(x<-1\\) or \\(x>-\\dfrac13\\)",
+            "\\(x<1\\), \\(x\\ne0\\)"
+          ],
+          "answer": 0
         }
       ]
     }

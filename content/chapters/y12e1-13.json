@@ -3532,6 +3532,128 @@
             "\\(\\dfrac1{19}\\) cm s\\(^{-1}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q13b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "A cubic block of ice of side length \\(8\\) cm is melting at a constant rate of \\(2\\ \\mathrm{cm^3/min}\\). After time \\(t\\) minutes the cubic block of ice has edge length \\(x\\) cm and volume \\(V\\ \\mathrm{cm^3}\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q13bi",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(\\dfrac{dx}{dt}=\\dfrac{-2}{3x^2}\\).",
+              "hint": "Link dV/dt and dx/dt.",
+              "steps": [
+                {
+                  "explain": "Volume of a cube.",
+                  "work": "\\(V=x^3\\)"
+                },
+                {
+                  "explain": "Differentiate with respect to x.",
+                  "work": "\\(\\dfrac{dV}{dx}=3x^2\\)"
+                },
+                {
+                  "explain": "The volume decreases, so the rate is negative.",
+                  "work": "\\(\\dfrac{dV}{dt}=-2\\)"
+                },
+                {
+                  "explain": "Chain rule.",
+                  "work": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dx}\\cdot\\dfrac{dx}{dt}\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(-2=3x^2\\dfrac{dx}{dt}\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(\\dfrac{dx}{dt}=\\dfrac{-2}{3x^2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13bi",
+                "origin": "teacher"
+              },
+              "answer": "Chain rule with \\(V=x^3\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q13bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find an expression for \\(x\\) as a function of \\(t\\).",
+              "hint": "Separate the variables and use x = 8 at t = 0.",
+              "steps": [
+                {
+                  "explain": "Separate.",
+                  "work": "\\(3x^2\\,dx=-2\\,dt\\)"
+                },
+                {
+                  "explain": "Integrate.",
+                  "work": "\\(x^3=-2t+C\\)"
+                },
+                {
+                  "explain": "At t = 0, x = 8.",
+                  "work": "\\(512=C\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(x^3=512-2t\\)"
+                },
+                {
+                  "explain": "Take the cube root.",
+                  "work": "\\(x=\\sqrt[3]{512-2t}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B would grow. C and D do not satisfy the equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Initial value."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\sqrt[3]{512-2t}\\)",
+                "\\(x=\\sqrt[3]{512+2t}\\)",
+                "\\(x=8-\\sqrt[3]{2t}\\)",
+                "\\(x=\\sqrt{64-2t}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "13b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7926,6 +8048,129 @@
             "15"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q12a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The area enclosed by the curve \\(y=2\\sqrt x\\), the line \\(y=-2x+4\\), and the \\(y\\) axis is revolved about the \\(y\\) axis.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"37.5\" y1=\"200.0\" x2=\"405.3\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"412.5,200.0 403.5,203.6 403.5,196.4\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"225.2\" x2=\"90.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,6.8 93.6,15.8 86.4,15.8\" fill=\"#1e293b\"/><polyline points=\"90.0,200.0 90.0,198.1 90.2,196.2 90.3,194.3 90.6,192.4 90.9,190.6 91.4,188.7 91.9,186.8 92.4,184.9 93.1,183.0 93.8,181.1 94.6,179.2 95.5,177.3 96.4,175.4 97.4,173.5 98.5,171.7 99.7,169.8 101.0,167.9 102.3,166.0 103.7,164.1 105.2,162.2 106.7,160.3 108.4,158.4 110.1,156.5 111.9,154.6 113.7,152.8 115.7,150.9 117.7,149.0 119.8,147.1 121.9,145.2 124.2,143.3 126.5,141.4 128.9,139.5 131.3,137.6 133.9,135.7 136.5,133.9 139.2,132.0 142.0,130.1 144.8,128.2 147.8,126.3 150.8,124.4 153.8,122.5 157.0,120.6 160.2,118.7 163.5,116.8 166.9,115.0 170.3,113.1 173.9,111.2 177.5,109.3 181.2,107.4 184.9,105.5 188.8,103.6 192.7,101.7 196.7,99.8 200.7,97.9 204.9,96.0 209.1,94.2 213.4,92.3 217.7,90.4 222.2,88.5 226.7,86.6 231.3,84.7 236.0,82.8 240.7,80.9 245.5,79.0 250.4,77.2 255.4,75.3 260.4,73.4 265.6,71.5 270.8,69.6 276.0,67.7 281.4,65.8 286.8,63.9 292.3,62.0 297.9,60.1 303.6,58.2 309.3,56.4 315.1,54.5 321.0,52.6 327.0,50.7 333.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"319.7\" y1=\"53.0\" x2=\"337.0\" y2=\"47.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"343.9,45.4 336.4,51.6 334.3,44.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"269.0\" y2=\"232.4\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"273.8,237.8 265.1,233.5 270.4,228.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"64.8\" y2=\"3.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"60.0,-1.6 68.7,2.7 63.3,7.5\" fill=\"#1e293b\"/><text x=\"281.2\" y=\"42.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = 2√x</text><text x=\"43.5\" y=\"84.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −2x + 4</text><text x=\"410.5\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"102.0\" y=\"14.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text></svg>"
+          },
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q12ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show \\(y=2\\sqrt x\\) and \\(y=-2x+4\\) intersect at the coordinate \\((1,2)\\).",
+              "hint": "Substitute x = 1 into both.",
+              "steps": [
+                {
+                  "explain": "Substitute x = 1 into the curve.",
+                  "work": "\\(y=2\\sqrt1=2\\)"
+                },
+                {
+                  "explain": "Substitute x = 1 into the line.",
+                  "work": "\\(y=-2(1)+4=2\\)"
+                },
+                {
+                  "explain": "The point lies on both.",
+                  "work": "\\((1,2)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90.0 200.0 L90.0 200.0 L90.2 195.8 L90.8 191.6 L91.7 187.4 L93.0 183.2 L94.7 179.0 L96.8 174.8 L99.2 170.6 L102.0 166.4 L105.2 162.2 L108.8 158.0 L112.7 153.8 L117.0 149.6 L121.7 145.4 L126.8 141.2 L132.2 137.0 L138.0 132.8 L144.2 128.6 L150.8 124.4 L157.7 120.2 L165.0 116.0 L90.0 116.0Z\" fill=\"#bfdbfe\" fill-opacity=\"1\"/><path d=\"M90.0 116.0 L165.0 116.0 L90.0 32.0Z\" fill=\"#fde68a\" fill-opacity=\"1\"/><line x1=\"90.0\" y1=\"116.0\" x2=\"165.0\" y2=\"116.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"191.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">(1, 2)</text><circle cx=\"165.0\" cy=\"116.0\" r=\"#dc2626\" fill=\"4\"/><text x=\"79.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"79.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"37.5\" y1=\"200.0\" x2=\"405.3\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"412.5,200.0 403.5,203.6 403.5,196.4\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"225.2\" x2=\"90.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,6.8 93.6,15.8 86.4,15.8\" fill=\"#1e293b\"/><polyline points=\"90.0,200.0 90.0,198.1 90.2,196.2 90.3,194.3 90.6,192.4 90.9,190.6 91.4,188.7 91.9,186.8 92.4,184.9 93.1,183.0 93.8,181.1 94.6,179.2 95.5,177.3 96.4,175.4 97.4,173.5 98.5,171.7 99.7,169.8 101.0,167.9 102.3,166.0 103.7,164.1 105.2,162.2 106.7,160.3 108.4,158.4 110.1,156.5 111.9,154.6 113.7,152.8 115.7,150.9 117.7,149.0 119.8,147.1 121.9,145.2 124.2,143.3 126.5,141.4 128.9,139.5 131.3,137.6 133.9,135.7 136.5,133.9 139.2,132.0 142.0,130.1 144.8,128.2 147.8,126.3 150.8,124.4 153.8,122.5 157.0,120.6 160.2,118.7 163.5,116.8 166.9,115.0 170.3,113.1 173.9,111.2 177.5,109.3 181.2,107.4 184.9,105.5 188.8,103.6 192.7,101.7 196.7,99.8 200.7,97.9 204.9,96.0 209.1,94.2 213.4,92.3 217.7,90.4 222.2,88.5 226.7,86.6 231.3,84.7 236.0,82.8 240.7,80.9 245.5,79.0 250.4,77.2 255.4,75.3 260.4,73.4 265.6,71.5 270.8,69.6 276.0,67.7 281.4,65.8 286.8,63.9 292.3,62.0 297.9,60.1 303.6,58.2 309.3,56.4 315.1,54.5 321.0,52.6 327.0,50.7 333.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"319.7\" y1=\"53.0\" x2=\"337.0\" y2=\"47.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"343.9,45.4 336.4,51.6 334.3,44.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"269.0\" y2=\"232.4\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"273.8,237.8 265.1,233.5 270.4,228.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"64.8\" y2=\"3.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"60.0,-1.6 68.7,2.7 63.3,7.5\" fill=\"#1e293b\"/><text x=\"281.2\" y=\"42.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = 2√x</text><text x=\"43.5\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −2x + 4</text><text x=\"410.5\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"102.0\" y=\"14.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text></svg>"
+                  }
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "intersect",
+                  "note": "Substitute."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "12ai",
+                "origin": "teacher"
+              },
+              "answer": "\\((1,2)\\) satisfies both equations.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q12aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "Find the volume of the solid of revolution about the y axis.",
+              "hint": "Split at y = 2 and use x in terms of y.",
+              "steps": [
+                {
+                  "explain": "Make x the subject of the curve.",
+                  "work": "\\(x=\\dfrac{y^2}4\\)"
+                },
+                {
+                  "explain": "Make x the subject of the line.",
+                  "work": "\\(x=\\dfrac{4-y}2\\)"
+                },
+                {
+                  "explain": "The curve bounds the region from y = 0 to 2 (blue); the line from 2 to 4 (yellow).",
+                  "work": "\\(V=\\pi\\int_0^2x^2\\,dy+\\pi\\int_2^4x^2\\,dy\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><path d=\"M90.0 200.0 L90.0 200.0 L90.2 195.8 L90.8 191.6 L91.7 187.4 L93.0 183.2 L94.7 179.0 L96.8 174.8 L99.2 170.6 L102.0 166.4 L105.2 162.2 L108.8 158.0 L112.7 153.8 L117.0 149.6 L121.7 145.4 L126.8 141.2 L132.2 137.0 L138.0 132.8 L144.2 128.6 L150.8 124.4 L157.7 120.2 L165.0 116.0 L90.0 116.0Z\" fill=\"#bfdbfe\" fill-opacity=\"1\"/><path d=\"M90.0 116.0 L165.0 116.0 L90.0 32.0Z\" fill=\"#fde68a\" fill-opacity=\"1\"/><line x1=\"90.0\" y1=\"116.0\" x2=\"165.0\" y2=\"116.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"191.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">(1, 2)</text><circle cx=\"165.0\" cy=\"116.0\" r=\"#dc2626\" fill=\"4\"/><text x=\"79.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"79.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><line x1=\"37.5\" y1=\"200.0\" x2=\"405.3\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"412.5,200.0 403.5,203.6 403.5,196.4\" fill=\"#1e293b\"/><line x1=\"90.0\" y1=\"225.2\" x2=\"90.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"90.0,6.8 93.6,15.8 86.4,15.8\" fill=\"#1e293b\"/><polyline points=\"90.0,200.0 90.0,198.1 90.2,196.2 90.3,194.3 90.6,192.4 90.9,190.6 91.4,188.7 91.9,186.8 92.4,184.9 93.1,183.0 93.8,181.1 94.6,179.2 95.5,177.3 96.4,175.4 97.4,173.5 98.5,171.7 99.7,169.8 101.0,167.9 102.3,166.0 103.7,164.1 105.2,162.2 106.7,160.3 108.4,158.4 110.1,156.5 111.9,154.6 113.7,152.8 115.7,150.9 117.7,149.0 119.8,147.1 121.9,145.2 124.2,143.3 126.5,141.4 128.9,139.5 131.3,137.6 133.9,135.7 136.5,133.9 139.2,132.0 142.0,130.1 144.8,128.2 147.8,126.3 150.8,124.4 153.8,122.5 157.0,120.6 160.2,118.7 163.5,116.8 166.9,115.0 170.3,113.1 173.9,111.2 177.5,109.3 181.2,107.4 184.9,105.5 188.8,103.6 192.7,101.7 196.7,99.8 200.7,97.9 204.9,96.0 209.1,94.2 213.4,92.3 217.7,90.4 222.2,88.5 226.7,86.6 231.3,84.7 236.0,82.8 240.7,80.9 245.5,79.0 250.4,77.2 255.4,75.3 260.4,73.4 265.6,71.5 270.8,69.6 276.0,67.7 281.4,65.8 286.8,63.9 292.3,62.0 297.9,60.1 303.6,58.2 309.3,56.4 315.1,54.5 321.0,52.6 327.0,50.7 333.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"319.7\" y1=\"53.0\" x2=\"337.0\" y2=\"47.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"343.9,45.4 336.4,51.6 334.3,44.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"269.0\" y2=\"232.4\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"273.8,237.8 265.1,233.5 270.4,228.7\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"116.0\" x2=\"64.8\" y2=\"3.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"60.0,-1.6 68.7,2.7 63.3,7.5\" fill=\"#1e293b\"/><text x=\"281.2\" y=\"42.5\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = 2√x</text><text x=\"43.5\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y = −2x + 4</text><text x=\"410.5\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"102.0\" y=\"14.8\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"14\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Find the lower volume.",
+                  "work": "\\(\\pi\\int_0^2\\dfrac{y^4}{16}\\,dy=\\dfrac\\pi{16}\\left[\\dfrac{y^5}5\\right]_0^2=\\dfrac{2\\pi}5\\)"
+                },
+                {
+                  "explain": "Find the upper volume.",
+                  "work": "\\(\\pi\\int_2^4\\dfrac{(4-y)^2}4\\,dy=\\dfrac\\pi4\\left[-\\dfrac{(4-y)^3}3\\right]_2^4=\\dfrac{2\\pi}3\\)"
+                },
+                {
+                  "explain": "Add them.",
+                  "work": "\\(\\dfrac{2\\pi}5+\\dfrac{2\\pi}3=\\dfrac{16\\pi}{15}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B is only the lower part. C and D do not come from these integrals."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "volume",
+                  "note": "Two pieces."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "12aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{16\\pi}{15}\\)",
+                "\\(\\dfrac{2\\pi}{5}\\)",
+                "\\(\\dfrac{4\\pi}{15}\\)",
+                "\\(\\dfrac{32\\pi}{15}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "12a",
+            "origin": "teacher"
+          }
         }
       ]
     }

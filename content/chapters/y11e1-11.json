@@ -5631,6 +5631,128 @@
             "number": "11c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-e1-q11a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the polynomial \\(P(x)=x(x-a)-b(b-a)\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q11ai",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\((x-b)\\) is a factor of \\(P(x)\\).",
+              "hint": "Use the factor theorem.",
+              "steps": [
+                {
+                  "explain": "x − b is a factor exactly when P(b) = 0.",
+                  "work": "\\(P(b)=0\\)"
+                },
+                {
+                  "explain": "Substitute x = b.",
+                  "work": "\\(P(b)=b(b-a)-b(b-a)\\)"
+                },
+                {
+                  "explain": "The two terms cancel.",
+                  "work": "\\(P(b)=0\\)"
+                },
+                {
+                  "explain": "So it is a factor.",
+                  "work": "\\((x-b)\\ \\text{is a factor}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "factor",
+                  "note": "Factor theorem."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "11ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(P(b)=0\\)",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q11aii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "By division or otherwise, find the other factor.",
+              "hint": "P(x) is a monic quadratic.",
+              "steps": [
+                {
+                  "explain": "Expand P(x).",
+                  "work": "\\(P(x)=x^2-ax-b(b-a)\\)"
+                },
+                {
+                  "explain": "The product of the two factors has constant −b(b − a).",
+                  "work": "\\(P(x)=(x-b)(x+k)\\)"
+                },
+                {
+                  "explain": "Expand the factorised form.",
+                  "work": "\\(x^2+(k-b)x-bk\\)"
+                },
+                {
+                  "explain": "Match the x coefficient.",
+                  "work": "\\(k-b=-a\\)"
+                },
+                {
+                  "explain": "Solve for k.",
+                  "work": "\\(k=b-a\\)"
+                },
+                {
+                  "explain": "Check the constant.",
+                  "work": "\\(-bk=-b(b-a)\\)"
+                },
+                {
+                  "explain": "So the other factor is",
+                  "work": "\\(x+b-a\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "The other choices do not expand back to P(x)."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "other factor",
+                  "note": "Compare coefficients."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "11aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x+b-a\\)",
+                "\\(x-b+a\\)",
+                "\\(x+b+a\\)",
+                "\\(x-a\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11a",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9590,6 +9712,61 @@
             "number": "14c",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-e1-q2",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The equation \\(x^3+2x^2-3x+6=0\\) has roots \\(\\alpha,\\beta\\) and \\(\\gamma\\). What is the value of \\(\\dfrac1\\alpha+\\dfrac1\\beta+\\dfrac1\\gamma\\)?",
+          "hint": "Combine over a common denominator.",
+          "steps": [
+            {
+              "explain": "Add the fractions.",
+              "work": "\\(\\dfrac1\\alpha+\\dfrac1\\beta+\\dfrac1\\gamma=\\dfrac{\\beta\\gamma+\\alpha\\gamma+\\alpha\\beta}{\\alpha\\beta\\gamma}\\)"
+            },
+            {
+              "explain": "Identify the coefficients.",
+              "work": "\\(a=1,\\ b=2,\\ c=-3,\\ d=6\\)"
+            },
+            {
+              "explain": "Sum of the roots two at a time.",
+              "work": "\\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=\\dfrac ca=-3\\)"
+            },
+            {
+              "explain": "Product of the roots.",
+              "work": "\\(\\alpha\\beta\\gamma=-\\dfrac da=-6\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{-3}{-6}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The negative answers lose a sign. 1/3 uses the sum of the roots wrongly."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "value of",
+              "note": "Vieta."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "2",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-\\dfrac12\\)",
+            "\\(-\\dfrac13\\)",
+            "\\(\\dfrac13\\)",
+            "\\(\\dfrac12\\)"
+          ],
+          "answer": 3
         }
       ]
     }

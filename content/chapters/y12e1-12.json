@@ -4680,6 +4680,364 @@
             "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}+\\dfrac\\pi2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q11b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Evaluate and find the exact value of \\(\\displaystyle\\int_{\\sqrt2}^{\\sqrt6}\\dfrac{1}{2+x^2}\\,dx\\).",
+          "hint": "Use the inverse tan integral with a² = 2.",
+          "steps": [
+            {
+              "explain": "Recall the standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\left(\\dfrac{x}{a}\\right)\\)"
+            },
+            {
+              "explain": "Here a² = 2.",
+              "work": "\\(a=\\sqrt2\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(\\dfrac1{\\sqrt2}\\left[\\tan^{-1}\\dfrac{x}{\\sqrt2}\\right]_{\\sqrt2}^{\\sqrt6}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\dfrac1{\\sqrt2}\\left(\\tan^{-1}\\sqrt3-\\tan^{-1}1\\right)\\)"
+            },
+            {
+              "explain": "Use exact values.",
+              "work": "\\(\\dfrac1{\\sqrt2}\\left(\\dfrac\\pi3-\\dfrac\\pi4\\right)\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\dfrac{\\pi}{12\\sqrt2}\\)"
+            },
+            {
+              "explain": "Rationalise.",
+              "work": "\\(\\dfrac{\\sqrt2\\,\\pi}{24}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B and C lose the factor 1/√2. D is twice the value."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Inverse tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11b",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\sqrt2\\,\\pi}{24}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{24}\\)",
+            "\\(\\dfrac{\\sqrt2\\,\\pi}{12}\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q12b",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "Consider the function \\(f(x)=\\sec x\\) over the domain \\(0\\le x<\\dfrac\\pi2\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q12bi",
+              "type": "mc",
+              "difficulty": "easy",
+              "stem": "State the domain of \\(f^{-1}(x)\\).",
+              "hint": "Domain of the inverse is the range of f.",
+              "steps": [
+                {
+                  "explain": "At x = 0 the secant is 1.",
+                  "work": "\\(\\sec0=1\\)"
+                },
+                {
+                  "explain": "As x approaches π/2, cos x approaches 0 from above.",
+                  "work": "\\(\\sec x\\to\\infty\\)"
+                },
+                {
+                  "explain": "So the range of f is",
+                  "work": "\\(y\\ge1\\)"
+                },
+                {
+                  "explain": "The inverse swaps domain and range.",
+                  "work": "\\(x\\ge1\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "D is the range of the inverse."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "domain",
+                  "note": "Swap."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "12bi",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x\\ge1\\)",
+                "\\(x>0\\)",
+                "\\(-1\\le x\\le1\\)",
+                "\\(0\\le x<\\dfrac\\pi2\\)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "hornsby2022-e1-q12bii",
+              "type": "review",
+              "difficulty": "easy",
+              "stem": "Show that \\(f^{-1}(x)=\\cos^{-1}\\left(\\dfrac1x\\right)\\).",
+              "hint": "Swap x and y first.",
+              "steps": [
+                {
+                  "explain": "Start from the function.",
+                  "work": "\\(y=\\sec x\\)"
+                },
+                {
+                  "explain": "Swap x and y for the inverse.",
+                  "work": "\\(x=\\sec y\\)"
+                },
+                {
+                  "explain": "Write secant as 1 over cosine.",
+                  "work": "\\(x=\\dfrac1{\\cos y}\\)"
+                },
+                {
+                  "explain": "Make cos y the subject.",
+                  "work": "\\(\\cos y=\\dfrac1x\\)"
+                },
+                {
+                  "explain": "y lies from 0 to π/2, inside the range of inverse cosine.",
+                  "work": "\\(y=\\cos^{-1}\\dfrac1x\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Swap x and y."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "12bii",
+                "origin": "teacher"
+              },
+              "answer": "Swap \\(x\\) and \\(y\\) and solve for \\(y\\).",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q12biii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence find \\(\\dfrac{d}{dx}f^{-1}(x)\\).",
+              "hint": "Chain rule with u = 1/x.",
+              "steps": [
+                {
+                  "explain": "Use the inverse cosine derivative with u = 1/x.",
+                  "work": "\\(\\dfrac{d}{dx}\\cos^{-1}u=\\dfrac{-u'}{\\sqrt{1-u^2}}\\)"
+                },
+                {
+                  "explain": "Differentiate u.",
+                  "work": "\\(u'=-\\dfrac1{x^2}\\)"
+                },
+                {
+                  "explain": "Substitute; the minus signs cancel.",
+                  "work": "\\(\\dfrac{1/x^2}{\\sqrt{1-\\frac{1}{x^2}}}\\)"
+                },
+                {
+                  "explain": "Simplify the root. x > 1, so √(x²) = x.",
+                  "work": "\\(\\sqrt{1-\\frac{1}{x^2}}=\\dfrac{\\sqrt{x^2-1}}{x}\\)"
+                },
+                {
+                  "explain": "Divide.",
+                  "work": "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B has the sign wrong. C and D miss the chain rule."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence find",
+                  "note": "Chain rule."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "12biii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{1}{x\\sqrt{x^2-1}}\\)",
+                "\\(\\dfrac{-1}{x\\sqrt{x^2-1}}\\)",
+                "\\(\\dfrac{1}{\\sqrt{x^2-1}}\\)",
+                "\\(\\dfrac{-1}{\\sqrt{1-x^2}}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 180,
+          "xp": 3,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "12b",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2022-e1-q13c",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the derivative of \\(\\dfrac{2x}{4+x^2}+\\tan^{-1}\\dfrac x2\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q13ci",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\dfrac{d}{dx}\\left(\\dfrac{2x}{4+x^2}+\\tan^{-1}\\dfrac x2\\right)=\\dfrac{16}{(4+x^2)^2}\\).",
+              "hint": "Quotient rule for the first term.",
+              "steps": [
+                {
+                  "explain": "Apply the quotient rule to the first term.",
+                  "work": "\\(\\dfrac{2(4+x^2)-2x(2x)}{(4+x^2)^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{8-2x^2}{(4+x^2)^2}\\)"
+                },
+                {
+                  "explain": "Differentiate the inverse tan term.",
+                  "work": "\\(\\dfrac{\\frac12}{1+\\frac{x^2}{4}}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{2}{4+x^2}\\)"
+                },
+                {
+                  "explain": "Use the common denominator.",
+                  "work": "\\(\\dfrac{8-2x^2+2(4+x^2)}{(4+x^2)^2}\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(\\dfrac{16}{(4+x^2)^2}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Add the parts."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13ci",
+                "origin": "teacher"
+              },
+              "answer": "Differentiate both terms and add.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q13cii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, evaluate \\(\\displaystyle\\int_0^{2\\sqrt3}\\dfrac{dx}{(4+x^2)^2}\\).",
+              "hint": "Divide the result of part (i) by 16.",
+              "steps": [
+                {
+                  "explain": "Reverse part (i).",
+                  "work": "\\(\\int\\dfrac{dx}{(4+x^2)^2}=\\dfrac1{16}\\left(\\dfrac{2x}{4+x^2}+\\tan^{-1}\\dfrac x2\\right)\\)"
+                },
+                {
+                  "explain": "At the upper limit the fraction is",
+                  "work": "\\(\\dfrac{4\\sqrt3}{16}=\\dfrac{\\sqrt3}4\\)"
+                },
+                {
+                  "explain": "And the inverse tan is",
+                  "work": "\\(\\tan^{-1}\\sqrt3=\\dfrac\\pi3\\)"
+                },
+                {
+                  "explain": "At 0 both terms vanish.",
+                  "work": "\\(0\\)"
+                },
+                {
+                  "explain": "Subtract.",
+                  "work": "\\(\\dfrac1{16}\\left(\\dfrac{\\sqrt3}4+\\dfrac\\pi3\\right)\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{3\\sqrt3+4\\pi}{192}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B forgets the 1/16. C and D lose a term or combine wrongly."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Divide by 16."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13cii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(\\dfrac{3\\sqrt3+4\\pi}{192}\\)",
+                "\\(\\dfrac{3\\sqrt3+4\\pi}{12}\\)",
+                "\\(\\dfrac{\\pi}{48}\\)",
+                "\\(\\dfrac{\\sqrt3+\\pi}{64}\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "13c",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8917,6 +9275,65 @@
             "\\(\\displaystyle\\int_1^4u^6\\,du\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q14a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(f'(x)=\\cot x+x\\) and \\(f\\left(\\dfrac\\pi2\\right)=0\\), find an expression for \\(f(x)\\).",
+          "hint": "Write cot x as cos x over sin x.",
+          "steps": [
+            {
+              "explain": "Rewrite cot.",
+              "work": "\\(\\cot x=\\dfrac{\\cos x}{\\sin x}\\)"
+            },
+            {
+              "explain": "The top is the derivative of the bottom.",
+              "work": "\\(\\int\\dfrac{\\cos x}{\\sin x}\\,dx=\\ln|\\sin x|\\)"
+            },
+            {
+              "explain": "Integrate x.",
+              "work": "\\(\\int x\\,dx=\\dfrac{x^2}2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(f(x)=\\ln|\\sin x|+\\dfrac{x^2}2+C\\)"
+            },
+            {
+              "explain": "Substitute π/2. sin is 1 and ln 1 = 0.",
+              "work": "\\(0=0+\\dfrac{\\pi^2}8+C\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(C=-\\dfrac{\\pi^2}8\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B uses cos. C has the sign wrong. D differentiates."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expression",
+              "note": "Find C."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "14a",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\ln|\\sin x|+\\dfrac{x^2}2-\\dfrac{\\pi^2}8\\)",
+            "\\(\\ln|\\cos x|+\\dfrac{x^2}2-\\dfrac{\\pi^2}8\\)",
+            "\\(\\ln|\\sin x|+\\dfrac{x^2}2+\\dfrac{\\pi^2}8\\)",
+            "\\(-\\mathrm{cosec}^2x+1\\)"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -10186,6 +10603,73 @@
             "\\(\\dfrac{10}{3}\\)",
             "\\(\\dfrac{32}{3}\\)",
             "\\(8\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q11d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Use the substitution \\(x=u^2-1\\) \\((u>0)\\) to evaluate \\(\\displaystyle\\int_0^3x\\sqrt{x+1}\\,dx\\).",
+          "hint": "Change x, dx and the limits.",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(dx=2u\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the square root. u is positive.",
+              "work": "\\(\\sqrt{x+1}=\\sqrt{u^2}=u\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0:\\ u=1\\)\n\\(x=3:\\ u=2\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_1^2(u^2-1)\\cdot u\\cdot2u\\,du\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(2\\int_1^2(u^4-u^2)\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(2\\left[\\dfrac{u^5}5-\\dfrac{u^3}3\\right]_1^2\\)"
+            },
+            {
+              "explain": "Substitute limits.",
+              "work": "\\(2\\left(\\dfrac{32}5-\\dfrac83-\\dfrac15+\\dfrac13\\right)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(2\\times\\dfrac{58}{15}=\\dfrac{116}{15}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the 2. C and D miss a term."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "substitution",
+              "note": "Limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11d",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{116}{15}\\)",
+            "\\(\\dfrac{58}{15}\\)",
+            "\\(\\dfrac{32}{5}\\)",
+            "\\(\\dfrac{14}{3}\\)"
           ],
           "answer": 0
         }
@@ -13792,6 +14276,65 @@
             "\\(\\dfrac x8+\\dfrac{1}{32}\\sin4x+c\\)",
             "\\(\\dfrac x4-\\dfrac{1}{16}\\sin4x+c\\)",
             "\\(\\dfrac13\\sin^3x\\cos^3x+c\\)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q11c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area bounded by the \\(y=\\cos^2(3x)\\), the \\(x\\)-axis and the ordinates at \\(x=\\dfrac\\pi6\\) and \\(x=\\dfrac\\pi3\\).",
+          "hint": "Use the double angle formula to reduce the square.",
+          "steps": [
+            {
+              "explain": "The curve is a square, so it never goes below the axis.",
+              "work": "\\(A=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\cos^23x\\,dx\\)"
+            },
+            {
+              "explain": "Use the identity with angle 3x.",
+              "work": "\\(\\cos^23x=\\dfrac12(1+\\cos6x)\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(A=\\dfrac12\\left[x+\\dfrac{\\sin6x}{6}\\right]_{\\frac\\pi6}^{\\frac\\pi3}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(A=\\dfrac12\\left(\\dfrac\\pi3+\\dfrac{\\sin2\\pi}6-\\dfrac\\pi6-\\dfrac{\\sin\\pi}6\\right)\\)"
+            },
+            {
+              "explain": "Both sines are zero.",
+              "work": "\\(A=\\dfrac12\\times\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(A=\\dfrac\\pi{12}\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "B forgets the half. C halves twice. D keeps a non zero sine."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Double angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11c",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{24}\\)",
+            "\\(\\dfrac{\\pi}{12}+\\dfrac16\\)"
           ],
           "answer": 0
         }

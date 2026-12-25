@@ -3595,6 +3595,76 @@
           },
           "answer": "True for \\(n=0\\) (value 6). Assuming \\(7^{2k}+7^k+4=6M\\), the next case is \\(6(7\\cdot7^{2k}+7M-4)\\).",
           "manual": true
+        },
+        {
+          "id": "hornsby2022-e1-q11e",
+          "type": "review",
+          "difficulty": "hard",
+          "stem": "Prove, by Mathematical Induction, that \\(5^{2n+1}+2^{2n+1}\\) is divisible by \\(7\\) for all integers \\(n\\ge0\\).",
+          "hint": "Use the assumption to replace one power.",
+          "steps": [
+            {
+              "explain": "Test n = 0.",
+              "work": "\\(5^1+2^1=7\\)"
+            },
+            {
+              "explain": "7 is divisible by 7, so it is true for n = 0.",
+              "work": "\\(7=7\\times1\\)"
+            },
+            {
+              "explain": "Assume true for n = k, with M an integer.",
+              "work": "\\(5^{2k+1}+2^{2k+1}=7M\\)"
+            },
+            {
+              "explain": "Make one power the subject.",
+              "work": "\\(5^{2k+1}=7M-2^{2k+1}\\)"
+            },
+            {
+              "explain": "Write the case n = k + 1.",
+              "work": "\\(5^{2k+3}+2^{2k+3}\\)"
+            },
+            {
+              "explain": "Split off the extra powers.",
+              "work": "\\(=25\\times5^{2k+1}+4\\times2^{2k+1}\\)"
+            },
+            {
+              "explain": "Substitute the assumption.",
+              "work": "\\(=25(7M-2^{2k+1})+4\\times2^{2k+1}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(=175M-21\\times2^{2k+1}\\)"
+            },
+            {
+              "explain": "Factor out 7.",
+              "work": "\\(=7(25M-3\\times2^{2k+1})\\)"
+            },
+            {
+              "explain": "The bracket is an integer, so it is divisible by 7.",
+              "work": "\\(7\\mid5^{2k+3}+2^{2k+3}\\)"
+            },
+            {
+              "explain": "True for n = 0 and truth for k implies k + 1, so true for all n ≥ 0.",
+              "work": "\\(\\text{proven by induction}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(7\\)",
+              "note": "Factor out 7."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "11e",
+            "origin": "teacher"
+          },
+          "answer": "Proven by induction.",
+          "manual": true
         }
       ]
     }

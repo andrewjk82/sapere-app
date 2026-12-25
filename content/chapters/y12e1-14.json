@@ -1250,6 +1250,69 @@
           },
           "answer": "Substituting \\(y\\), \\(y'\\) and \\(y''\\) gives \\(0\\).",
           "manual": true
+        },
+        {
+          "id": "hornsby2022-e1-q9",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "What are the values of \\(p\\) for which \\(y=e^{1-px}\\) satisfies the equation \\(\\dfrac{d^2y}{dx^2}-\\dfrac{dy}{dx}-2y=0\\)?",
+          "hint": "Differentiate twice and substitute.",
+          "steps": [
+            {
+              "explain": "Differentiate once.",
+              "work": "\\(\\dfrac{dy}{dx}=-pe^{1-px}\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(\\dfrac{d^2y}{dx^2}=p^2e^{1-px}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
+              "work": "\\(p^2e^{1-px}+pe^{1-px}-2e^{1-px}=0\\)"
+            },
+            {
+              "explain": "Take out the exponential.",
+              "work": "\\((p^2+p-2)e^{1-px}=0\\)"
+            },
+            {
+              "explain": "The exponential is never zero.",
+              "work": "\\(p^2+p-2=0\\)"
+            },
+            {
+              "explain": "Factorise.",
+              "work": "\\((p+2)(p-1)=0\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(p=1,\\ p=-2\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other pairs do not satisfy the quadratic."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "satisfies",
+              "note": "Substitute."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "9",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(p=1,\\ p=2\\)",
+            "\\(p=-1,\\ p=2\\)",
+            "\\(p=1,\\ p=-2\\)",
+            "\\(p=-1,\\ p=-2\\)"
+          ],
+          "answer": 2
         }
       ]
     },
@@ -3881,6 +3944,67 @@
             "\\(\\dfrac{dy}{dx}=-\\dfrac xy+y^2\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q8",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which differential equation is represented by the following slope field?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 400\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"384.8\" x2=\"24.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"376.0\" x2=\"384.8\" y2=\"376.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"384.8\" x2=\"46.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"354.0\" x2=\"384.8\" y2=\"354.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"384.8\" x2=\"68.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"332.0\" x2=\"384.8\" y2=\"332.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"384.8\" x2=\"90.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"310.0\" x2=\"384.8\" y2=\"310.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"384.8\" x2=\"112.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"288.0\" x2=\"384.8\" y2=\"288.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"384.8\" x2=\"134.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"266.0\" x2=\"384.8\" y2=\"266.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"384.8\" x2=\"156.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"244.0\" x2=\"384.8\" y2=\"244.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"384.8\" x2=\"178.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"222.0\" x2=\"384.8\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"384.8\" x2=\"200.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"200.0\" x2=\"384.8\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"384.8\" x2=\"222.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"178.0\" x2=\"384.8\" y2=\"178.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"384.8\" x2=\"244.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"156.0\" x2=\"384.8\" y2=\"156.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"384.8\" x2=\"266.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"134.0\" x2=\"384.8\" y2=\"134.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"384.8\" x2=\"288.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"112.0\" x2=\"384.8\" y2=\"112.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"384.8\" x2=\"310.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"90.0\" x2=\"384.8\" y2=\"90.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"332.0\" y1=\"384.8\" x2=\"332.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"68.0\" x2=\"384.8\" y2=\"68.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"354.0\" y1=\"384.8\" x2=\"354.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"46.0\" x2=\"384.8\" y2=\"46.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"384.8\" x2=\"376.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"24.0\" x2=\"384.8\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"200.0\" x2=\"384.2\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"391.4,200.0 382.4,203.6 382.4,196.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"384.8\" x2=\"200.0\" y2=\"15.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,8.6 203.6,17.6 196.4,17.6\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"46.0\" x2=\"58.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"37.5\" y1=\"81.5\" x2=\"54.5\" y2=\"98.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"40.6\" y1=\"123.3\" x2=\"51.4\" y2=\"144.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"42.2\" y1=\"166.6\" x2=\"49.8\" y2=\"189.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"43.1\" y1=\"210.4\" x2=\"48.9\" y2=\"233.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"43.6\" y1=\"254.2\" x2=\"48.4\" y2=\"277.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"298.2\" x2=\"48.0\" y2=\"321.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"44.3\" y1=\"342.1\" x2=\"47.7\" y2=\"365.9\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"54.5\" x2=\"98.5\" y2=\"37.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"78.0\" y1=\"90.0\" x2=\"102.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"125.5\" x2=\"98.5\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"84.6\" y1=\"167.3\" x2=\"95.4\" y2=\"188.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"210.6\" x2=\"93.8\" y2=\"233.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"87.1\" y1=\"254.4\" x2=\"92.9\" y2=\"277.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"87.6\" y1=\"298.2\" x2=\"92.4\" y2=\"321.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"342.2\" x2=\"92.0\" y2=\"365.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"128.6\" y1=\"56.7\" x2=\"139.4\" y2=\"35.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"125.5\" y1=\"98.5\" x2=\"142.5\" y2=\"81.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"122.0\" y1=\"134.0\" x2=\"146.0\" y2=\"134.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"125.5\" y1=\"169.5\" x2=\"142.5\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"128.6\" y1=\"211.3\" x2=\"139.4\" y2=\"232.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"130.2\" y1=\"254.6\" x2=\"137.8\" y2=\"277.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"131.1\" y1=\"298.4\" x2=\"136.9\" y2=\"321.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"131.6\" y1=\"342.2\" x2=\"136.4\" y2=\"365.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.2\" y1=\"57.4\" x2=\"181.8\" y2=\"34.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"172.6\" y1=\"100.7\" x2=\"183.4\" y2=\"79.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"169.5\" y1=\"142.5\" x2=\"186.5\" y2=\"125.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"178.0\" x2=\"190.0\" y2=\"178.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"169.5\" y1=\"213.5\" x2=\"186.5\" y2=\"230.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"172.6\" y1=\"255.3\" x2=\"183.4\" y2=\"276.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.2\" y1=\"298.6\" x2=\"181.8\" y2=\"321.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"175.1\" y1=\"342.4\" x2=\"180.9\" y2=\"365.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"219.1\" y1=\"57.6\" x2=\"224.9\" y2=\"34.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"218.2\" y1=\"101.4\" x2=\"225.8\" y2=\"78.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"216.6\" y1=\"144.7\" x2=\"227.4\" y2=\"123.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"213.5\" y1=\"186.5\" x2=\"230.5\" y2=\"169.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"222.0\" x2=\"234.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"213.5\" y1=\"257.5\" x2=\"230.5\" y2=\"274.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"216.6\" y1=\"299.3\" x2=\"227.4\" y2=\"320.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"218.2\" y1=\"342.6\" x2=\"225.8\" y2=\"365.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"263.6\" y1=\"57.8\" x2=\"268.4\" y2=\"34.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"263.1\" y1=\"101.6\" x2=\"268.9\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"262.2\" y1=\"145.4\" x2=\"269.8\" y2=\"122.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"188.7\" x2=\"271.4\" y2=\"167.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"257.5\" y1=\"230.5\" x2=\"274.5\" y2=\"213.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"266.0\" x2=\"278.0\" y2=\"266.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"257.5\" y1=\"301.5\" x2=\"274.5\" y2=\"318.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"343.3\" x2=\"271.4\" y2=\"364.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"308.0\" y1=\"57.8\" x2=\"312.0\" y2=\"34.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"307.6\" y1=\"101.8\" x2=\"312.4\" y2=\"78.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"307.1\" y1=\"145.6\" x2=\"312.9\" y2=\"122.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"306.2\" y1=\"189.4\" x2=\"313.8\" y2=\"166.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"304.6\" y1=\"232.7\" x2=\"315.4\" y2=\"211.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"301.5\" y1=\"274.5\" x2=\"318.5\" y2=\"257.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"310.0\" x2=\"322.0\" y2=\"310.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"301.5\" y1=\"345.5\" x2=\"318.5\" y2=\"362.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.3\" y1=\"57.9\" x2=\"355.7\" y2=\"34.1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"101.8\" x2=\"356.0\" y2=\"78.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"351.6\" y1=\"145.8\" x2=\"356.4\" y2=\"122.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"351.1\" y1=\"189.6\" x2=\"356.9\" y2=\"166.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"350.2\" y1=\"233.4\" x2=\"357.8\" y2=\"210.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"348.6\" y1=\"276.7\" x2=\"359.4\" y2=\"255.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"345.5\" y1=\"318.5\" x2=\"362.5\" y2=\"301.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"354.0\" x2=\"366.0\" y2=\"354.0\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"25.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"200.0\" y=\"380.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"69.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"200.0\" y=\"336.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"113.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"200.0\" y=\"292.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"157.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"200.0\" y=\"248.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"245.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"200.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"289.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"200.0\" y=\"116.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"333.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"200.0\" y=\"72.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"377.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"200.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"400.4\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"188.0\" y=\"14.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text></svg>"
+          },
+          "hint": "Find where the line elements are flat.",
+          "steps": [
+            {
+              "explain": "The line elements are flat along a diagonal line.",
+              "work": "\\(y=-x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 400\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"24.0\" y1=\"384.8\" x2=\"24.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"376.0\" x2=\"384.8\" y2=\"376.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"384.8\" x2=\"46.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"354.0\" x2=\"384.8\" y2=\"354.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"384.8\" x2=\"68.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"332.0\" x2=\"384.8\" y2=\"332.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"384.8\" x2=\"90.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"310.0\" x2=\"384.8\" y2=\"310.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112.0\" y1=\"384.8\" x2=\"112.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"288.0\" x2=\"384.8\" y2=\"288.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"384.8\" x2=\"134.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"266.0\" x2=\"384.8\" y2=\"266.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"384.8\" x2=\"156.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"244.0\" x2=\"384.8\" y2=\"244.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"384.8\" x2=\"178.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"222.0\" x2=\"384.8\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"384.8\" x2=\"200.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"200.0\" x2=\"384.8\" y2=\"200.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"384.8\" x2=\"222.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"178.0\" x2=\"384.8\" y2=\"178.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"384.8\" x2=\"244.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"156.0\" x2=\"384.8\" y2=\"156.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"384.8\" x2=\"266.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"134.0\" x2=\"384.8\" y2=\"134.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"384.8\" x2=\"288.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"112.0\" x2=\"384.8\" y2=\"112.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"384.8\" x2=\"310.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"90.0\" x2=\"384.8\" y2=\"90.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"332.0\" y1=\"384.8\" x2=\"332.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"68.0\" x2=\"384.8\" y2=\"68.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"354.0\" y1=\"384.8\" x2=\"354.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"46.0\" x2=\"384.8\" y2=\"46.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"376.0\" y1=\"384.8\" x2=\"376.0\" y2=\"15.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"24.0\" x2=\"384.8\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"15.2\" y1=\"200.0\" x2=\"384.2\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"391.4,200.0 382.4,203.6 382.4,196.4\" fill=\"#1e293b\"/><line x1=\"200.0\" y1=\"384.8\" x2=\"200.0\" y2=\"15.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"200.0,8.6 203.6,17.6 196.4,17.6\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"46.0\" x2=\"58.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"37.5\" y1=\"81.5\" x2=\"54.5\" y2=\"98.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"40.6\" y1=\"123.3\" x2=\"51.4\" y2=\"144.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"42.2\" y1=\"166.6\" x2=\"49.8\" y2=\"189.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"43.1\" y1=\"210.4\" x2=\"48.9\" y2=\"233.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"43.6\" y1=\"254.2\" x2=\"48.4\" y2=\"277.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"298.2\" x2=\"48.0\" y2=\"321.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"44.3\" y1=\"342.1\" x2=\"47.7\" y2=\"365.9\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"54.5\" x2=\"98.5\" y2=\"37.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"78.0\" y1=\"90.0\" x2=\"102.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"125.5\" x2=\"98.5\" y2=\"142.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"84.6\" y1=\"167.3\" x2=\"95.4\" y2=\"188.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"210.6\" x2=\"93.8\" y2=\"233.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"87.1\" y1=\"254.4\" x2=\"92.9\" y2=\"277.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"87.6\" y1=\"298.2\" x2=\"92.4\" y2=\"321.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"342.2\" x2=\"92.0\" y2=\"365.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"128.6\" y1=\"56.7\" x2=\"139.4\" y2=\"35.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"125.5\" y1=\"98.5\" x2=\"142.5\" y2=\"81.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"122.0\" y1=\"134.0\" x2=\"146.0\" y2=\"134.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"125.5\" y1=\"169.5\" x2=\"142.5\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"128.6\" y1=\"211.3\" x2=\"139.4\" y2=\"232.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"130.2\" y1=\"254.6\" x2=\"137.8\" y2=\"277.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"131.1\" y1=\"298.4\" x2=\"136.9\" y2=\"321.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"131.6\" y1=\"342.2\" x2=\"136.4\" y2=\"365.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.2\" y1=\"57.4\" x2=\"181.8\" y2=\"34.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"172.6\" y1=\"100.7\" x2=\"183.4\" y2=\"79.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"169.5\" y1=\"142.5\" x2=\"186.5\" y2=\"125.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"178.0\" x2=\"190.0\" y2=\"178.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"169.5\" y1=\"213.5\" x2=\"186.5\" y2=\"230.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"172.6\" y1=\"255.3\" x2=\"183.4\" y2=\"276.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.2\" y1=\"298.6\" x2=\"181.8\" y2=\"321.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"175.1\" y1=\"342.4\" x2=\"180.9\" y2=\"365.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"219.1\" y1=\"57.6\" x2=\"224.9\" y2=\"34.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"218.2\" y1=\"101.4\" x2=\"225.8\" y2=\"78.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"216.6\" y1=\"144.7\" x2=\"227.4\" y2=\"123.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"213.5\" y1=\"186.5\" x2=\"230.5\" y2=\"169.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"222.0\" x2=\"234.0\" y2=\"222.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"213.5\" y1=\"257.5\" x2=\"230.5\" y2=\"274.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"216.6\" y1=\"299.3\" x2=\"227.4\" y2=\"320.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"218.2\" y1=\"342.6\" x2=\"225.8\" y2=\"365.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"263.6\" y1=\"57.8\" x2=\"268.4\" y2=\"34.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"263.1\" y1=\"101.6\" x2=\"268.9\" y2=\"78.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"262.2\" y1=\"145.4\" x2=\"269.8\" y2=\"122.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"188.7\" x2=\"271.4\" y2=\"167.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"257.5\" y1=\"230.5\" x2=\"274.5\" y2=\"213.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"266.0\" x2=\"278.0\" y2=\"266.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"257.5\" y1=\"301.5\" x2=\"274.5\" y2=\"318.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"343.3\" x2=\"271.4\" y2=\"364.7\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"308.0\" y1=\"57.8\" x2=\"312.0\" y2=\"34.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"307.6\" y1=\"101.8\" x2=\"312.4\" y2=\"78.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"307.1\" y1=\"145.6\" x2=\"312.9\" y2=\"122.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"306.2\" y1=\"189.4\" x2=\"313.8\" y2=\"166.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"304.6\" y1=\"232.7\" x2=\"315.4\" y2=\"211.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"301.5\" y1=\"274.5\" x2=\"318.5\" y2=\"257.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"310.0\" x2=\"322.0\" y2=\"310.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"301.5\" y1=\"345.5\" x2=\"318.5\" y2=\"362.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.3\" y1=\"57.9\" x2=\"355.7\" y2=\"34.1\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"101.8\" x2=\"356.0\" y2=\"78.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"351.6\" y1=\"145.8\" x2=\"356.4\" y2=\"122.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"351.1\" y1=\"189.6\" x2=\"356.9\" y2=\"166.4\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"350.2\" y1=\"233.4\" x2=\"357.8\" y2=\"210.6\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"348.6\" y1=\"276.7\" x2=\"359.4\" y2=\"255.3\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"345.5\" y1=\"318.5\" x2=\"362.5\" y2=\"301.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"354.0\" x2=\"366.0\" y2=\"354.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"25.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"200.0\" y=\"380.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−4</text><text x=\"69.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"200.0\" y=\"336.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−3</text><text x=\"113.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"200.0\" y=\"292.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−2</text><text x=\"157.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"200.0\" y=\"248.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">−1</text><text x=\"245.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"200.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">1</text><text x=\"289.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"200.0\" y=\"116.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">2</text><text x=\"333.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"200.0\" y=\"72.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">3</text><text x=\"377.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"200.0\" y=\"28.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"11\" font-weight=\"600\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">4</text><text x=\"400.4\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">x</text><text x=\"188.0\" y=\"14.6\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"2.5\" paint-order=\"stroke\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "So the gradient is zero when x + y = 0.",
+              "work": "\\(\\dfrac{dy}{dx}=0\\ \\text{when}\\ x+y=0\\)"
+            },
+            {
+              "explain": "This leaves the options built from x + y.",
+              "work": "\\(A:\\ \\dfrac{dy}{dx}=-x-y\\)\n\\(B:\\ \\dfrac{dy}{dx}=x+y\\)"
+            },
+            {
+              "explain": "In the first quadrant the elements slope upwards.",
+              "work": "\\(x>0,\\ y>0:\\ \\dfrac{dy}{dx}>0\\)"
+            },
+            {
+              "explain": "Only B is positive there.",
+              "work": "\\(\\dfrac{dy}{dx}=x+y\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A gives negative slopes in the first quadrant. C and D are flat on y = x instead."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "slope field",
+              "note": "Zero slopes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "8",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac{dy}{dx}+x+y=0\\)",
+            "\\(\\dfrac{dy}{dx}-x-y=0\\)",
+            "\\(\\dfrac{dy}{dx}+x-y=0\\)",
+            "\\(\\dfrac{dy}{dx}-x+y=0\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -12994,6 +13118,144 @@
             "school": "Gosford High School",
             "grade": "12",
             "number": "14a",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2022-e1-q13a",
+          "type": "multipart",
+          "difficulty": "medium",
+          "stem": "The rate of change of the share price \\(\\$P\\) of company \\(X\\) over a twelve month period can be modelled by the differential equation \\(\\dfrac{dP}{dt}=k(P-6)\\) where \\(k\\) is a constant and \\(t\\) is the time in months. The price increases from \\(\\$10\\) per share to \\(\\$16\\) per share over 4 months.",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q13ai",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "By solving the differential equation show that \\(P=6+4e^{kt}\\).",
+              "hint": "Separate the variables, then use t = 0.",
+              "steps": [
+                {
+                  "explain": "Separate the variables.",
+                  "work": "\\(\\dfrac{dP}{P-6}=k\\,dt\\)"
+                },
+                {
+                  "explain": "Integrate both sides.",
+                  "work": "\\(\\ln|P-6|=kt+c\\)"
+                },
+                {
+                  "explain": "Exponentiate.",
+                  "work": "\\(P-6=Ae^{kt}\\)"
+                },
+                {
+                  "explain": "Use the starting price.",
+                  "work": "\\(10-6=Ae^0\\)"
+                },
+                {
+                  "explain": "Find A.",
+                  "work": "\\(A=4\\)"
+                },
+                {
+                  "explain": "Write P.",
+                  "work": "\\(P=6+4e^{kt}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "solving the differential equation",
+                  "note": "Separate."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13ai",
+                "origin": "teacher"
+              },
+              "answer": "\\(P=6+4e^{kt}\\)",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q13aii",
+              "type": "mc",
+              "difficulty": "hard",
+              "stem": "After \\(T\\) months the share price is increasing at ten times the initial rate of increase. Find \\(T\\) correct to two decimal places.",
+              "hint": "First find k from t = 4.",
+              "steps": [
+                {
+                  "explain": "Use P = 16 at t = 4.",
+                  "work": "\\(16=6+4e^{4k}\\)"
+                },
+                {
+                  "explain": "Isolate the exponential.",
+                  "work": "\\(e^{4k}=\\dfrac52\\)"
+                },
+                {
+                  "explain": "Solve for k.",
+                  "work": "\\(k=\\dfrac14\\ln\\dfrac52\\)"
+                },
+                {
+                  "explain": "The initial rate is at P = 10.",
+                  "work": "\\(\\left.\\dfrac{dP}{dt}\\right|_{t=0}=4k\\)"
+                },
+                {
+                  "explain": "The rate at time T is",
+                  "work": "\\(\\dfrac{dP}{dt}=4ke^{kT}\\)"
+                },
+                {
+                  "explain": "Set it to ten times the initial rate.",
+                  "work": "\\(4ke^{kT}=40k\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(e^{kT}=10\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(T=\\dfrac{\\ln10}{k}=\\dfrac{4\\ln10}{\\ln 2.5}\\)"
+                },
+                {
+                  "explain": "Evaluate.",
+                  "work": "\\(T\\approx10.05\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B multiplies the price by ten instead of the rate. C and D are not from this equation."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "ten times",
+                  "note": "Rates, not prices."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "13aii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(10.05\\)",
+                "\\(13.78\\)",
+                "\\(2.51\\)",
+                "\\(12.00\\)"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "13a",
             "origin": "teacher"
           }
         }

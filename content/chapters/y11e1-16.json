@@ -2719,6 +2719,57 @@
             "number": "13a",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2022-e1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "\\(\\sin(3x+x)-\\sin(3x-x)=\\)",
+          "hint": "Expand both with the compound angle formulas.",
+          "steps": [
+            {
+              "explain": "Expand the first term.",
+              "work": "\\(\\sin(3x+x)=\\sin3x\\cos x+\\cos3x\\sin x\\)"
+            },
+            {
+              "explain": "Expand the second term.",
+              "work": "\\(\\sin(3x-x)=\\sin3x\\cos x-\\cos3x\\sin x\\)"
+            },
+            {
+              "explain": "Subtract, changing both signs.",
+              "work": "\\(\\sin3x\\cos x+\\cos3x\\sin x-\\sin3x\\cos x+\\cos3x\\sin x\\)"
+            },
+            {
+              "explain": "The sin 3x cos x terms cancel.",
+              "work": "\\(2\\cos3x\\sin x\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "The other options keep the wrong terms or signs."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sin(3x+x)-\\sin(3x-x)",
+              "note": "Expand."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "5",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(-2\\sin3x\\sin x\\)",
+            "\\(2\\cos3x\\sin x\\)",
+            "\\(2\\cos3x\\cos x\\)",
+            "\\(2\\sin3x\\sin x\\)"
+          ],
+          "answer": 1
         }
       ]
     },
@@ -5359,6 +5410,136 @@
             "\\(-\\dfrac{4\\sqrt2}{3}\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "hornsby2022-e1-q14b",
+          "type": "multipart",
+          "difficulty": "hard",
+          "stem": "Consider the expression \\(\\cos4x\\).",
+          "parts": [
+            {
+              "id": "hornsby2022-e1-q14bi",
+              "type": "review",
+              "difficulty": "medium",
+              "stem": "Show that \\(\\cos4x=8\\left(\\cos^4x-\\cos^2x\\right)+1\\).",
+              "hint": "Write 4x as 2 × 2x.",
+              "steps": [
+                {
+                  "explain": "Use the double angle formula with angle 2x.",
+                  "work": "\\(\\cos4x=2\\cos^22x-1\\)"
+                },
+                {
+                  "explain": "Use it again for cos 2x.",
+                  "work": "\\(\\cos2x=2\\cos^2x-1\\)"
+                },
+                {
+                  "explain": "Substitute.",
+                  "work": "\\(\\cos4x=2(2\\cos^2x-1)^2-1\\)"
+                },
+                {
+                  "explain": "Expand the square.",
+                  "work": "\\(2(4\\cos^4x-4\\cos^2x+1)-1\\)"
+                },
+                {
+                  "explain": "Expand.",
+                  "work": "\\(8\\cos^4x-8\\cos^2x+1\\)"
+                },
+                {
+                  "explain": "Factor out 8.",
+                  "work": "\\(8(\\cos^4x-\\cos^2x)+1\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Show that",
+                  "note": "Double twice."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "14bi",
+                "origin": "teacher"
+              },
+              "answer": "Apply the double angle formula twice.",
+              "manual": true
+            },
+            {
+              "id": "hornsby2022-e1-q14bii",
+              "type": "mc",
+              "difficulty": "medium",
+              "stem": "Hence, or otherwise, solve \\(\\cos^2x-\\cos^4x=\\dfrac1{16}\\) for \\(0\\le x\\le\\dfrac\\pi2\\).",
+              "hint": "Use part (i) to replace the left side.",
+              "steps": [
+                {
+                  "explain": "From part (i), rearrange.",
+                  "work": "\\(\\cos^2x-\\cos^4x=\\dfrac{1-\\cos4x}8\\)"
+                },
+                {
+                  "explain": "Set equal to 1/16.",
+                  "work": "\\(\\dfrac{1-\\cos4x}8=\\dfrac1{16}\\)"
+                },
+                {
+                  "explain": "Multiply by 8.",
+                  "work": "\\(1-\\cos4x=\\dfrac12\\)"
+                },
+                {
+                  "explain": "So",
+                  "work": "\\(\\cos4x=\\dfrac12\\)"
+                },
+                {
+                  "explain": "The interval for 4x is",
+                  "work": "\\(0\\le4x\\le2\\pi\\)"
+                },
+                {
+                  "explain": "Solve.",
+                  "work": "\\(4x=\\dfrac\\pi3,\\ \\dfrac{5\\pi}3\\)"
+                },
+                {
+                  "explain": "Divide by 4.",
+                  "work": "\\(x=\\dfrac\\pi{12},\\ \\dfrac{5\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Why are the other options wrong?",
+                  "work": "B gives 4x, not x. C is wrong. D misses a solution."
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence",
+                  "note": "Use part (i)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+                "school": "Hornsby Girls High School",
+                "grade": "12",
+                "number": "14bii",
+                "origin": "teacher"
+              },
+              "options": [
+                "\\(x=\\dfrac\\pi{12},\\ \\dfrac{5\\pi}{12}\\)",
+                "\\(x=\\dfrac\\pi{3},\\ \\dfrac{5\\pi}{3}\\)",
+                "\\(x=\\dfrac\\pi{6},\\ \\dfrac{\\pi}{3}\\)",
+                "\\(x=\\dfrac\\pi{12}\\) only"
+              ],
+              "answer": 0
+            }
+          ],
+          "timeLimit": 120,
+          "xp": 2,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "14b",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13410,6 +13591,65 @@
             "\\(\\theta=\\dfrac\\pi2,\\ \\dfrac{5\\pi}{6}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "hornsby2022-e1-q4",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "\\(\\sqrt3\\cos2\\theta-\\sin2\\theta\\) in the form \\(R\\cos(2\\theta+\\alpha)\\) where \\(R\\) is positive and \\(\\alpha\\) is in radians is",
+          "hint": "Expand R cos(2θ + α) and match coefficients.",
+          "steps": [
+            {
+              "explain": "Expand.",
+              "work": "\\(R\\cos(2\\theta+\\alpha)=R\\cos2\\theta\\cos\\alpha-R\\sin2\\theta\\sin\\alpha\\)"
+            },
+            {
+              "explain": "Match coefficients.",
+              "work": "\\(R\\cos\\alpha=\\sqrt3,\\ R\\sin\\alpha=1\\)"
+            },
+            {
+              "explain": "Square and add.",
+              "work": "\\(R^2=3+1=4\\)"
+            },
+            {
+              "explain": "R is positive.",
+              "work": "\\(R=2\\)"
+            },
+            {
+              "explain": "Divide for tan α.",
+              "work": "\\(\\tan\\alpha=\\dfrac1{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Both ratios positive, so first quadrant.",
+              "work": "\\(\\alpha=\\dfrac\\pi6\\)"
+            },
+            {
+              "explain": "Why are the other options wrong?",
+              "work": "A and B have R = 1/2. D has the wrong angle."
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in the form",
+              "note": "Auxiliary angle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2022 Trial HSC Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "number": "4",
+            "origin": "teacher"
+          },
+          "options": [
+            "\\(\\dfrac12\\cos\\left(2\\theta+\\dfrac\\pi6\\right)\\)",
+            "\\(\\dfrac12\\cos\\left(2\\theta+\\dfrac\\pi3\\right)\\)",
+            "\\(2\\cos\\left(2\\theta+\\dfrac\\pi6\\right)\\)",
+            "\\(2\\cos\\left(2\\theta+\\dfrac\\pi3\\right)\\)"
+          ],
+          "answer": 2
         }
       ]
     }
