@@ -17,7 +17,33 @@
           "answer": "1,2,4,7,14,28",
           "solution": "Factors",
           "timeLimit": 60,
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A factor divides the number with no remainder.",
+              "work": "\\(28\\div n\\ \\text{is whole}\\)"
+            },
+            {
+              "explain": "Test one and find its partner factor.",
+              "work": "\\(1\\times28=28\\)"
+            },
+            {
+              "explain": "Test two and find its partner factor.",
+              "work": "\\(2\\times14=28\\)"
+            },
+            {
+              "explain": "Test four and find its partner factor.",
+              "work": "\\(4\\times7=28\\)"
+            },
+            {
+              "explain": "Check the numbers three, five and six.",
+              "work": "\\(\\text{none divides }28\\)"
+            },
+            {
+              "explain": "List all the factors in increasing order.",
+              "work": "\\(1,2,4,7,14,28\\)"
+            }
+          ]
         }
       ]
     },
@@ -39,7 +65,29 @@
           "answer": 1,
           "hint": "45 is not a perfect square.",
           "solution": "$\\sqrt{45} = 3\\sqrt{5}$, which is an irrational number.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rational number is a fraction of integers.",
+              "work": "\\(\\dfrac pq,\\ q\\ne0\\)"
+            },
+            {
+              "explain": "Start with the number that was given.",
+              "work": "\\(\\sqrt{45}\\)"
+            },
+            {
+              "explain": "Simplify it as far as possible.",
+              "work": "\\(\\sqrt{9\\times5}=3\\sqrt5\\)"
+            },
+            {
+              "explain": "Decide whether it can be written as a fraction.",
+              "work": "\\(\\sqrt5\\ \\text{is not a fraction}\\)"
+            },
+            {
+              "explain": "A multiple of an irrational surd stays irrational.",
+              "work": "Irrational"
+            }
+          ]
         },
         {
           "id": "s2a_2",
@@ -54,7 +102,29 @@
           "answer": 0,
           "hint": "Calculate the cube root.",
           "solution": "$\\sqrt[3]{64} = 4$, which is an integer (Rational).",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rational number is a fraction of integers.",
+              "work": "\\(\\dfrac pq,\\ q\\ne0\\)"
+            },
+            {
+              "explain": "Start with the number that was given.",
+              "work": "\\(\\sqrt[3]{64}\\)"
+            },
+            {
+              "explain": "Simplify it as far as possible.",
+              "work": "\\(4^3=64\\Rightarrow\\sqrt[3]{64}=4\\)"
+            },
+            {
+              "explain": "Decide whether it can be written as a fraction.",
+              "work": "\\(4=\\dfrac41\\)"
+            },
+            {
+              "explain": "It is a whole number, so it is rational.",
+              "work": "Rational"
+            }
+          ]
         },
         {
           "id": "s2a_3",
@@ -69,7 +139,29 @@
           "answer": 0,
           "hint": "32/100 and simplify.",
           "solution": "$0.32 = \\frac{32}{100} = \\frac{8}{25}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the decimal by its place value.",
+              "work": "\\(0.32\\)"
+            },
+            {
+              "explain": "Two decimal places means hundredths for this question.",
+              "work": "\\(\\dfrac{32}{100}\\)"
+            },
+            {
+              "explain": "Find the largest common factor of both numbers.",
+              "work": "\\(32=4\\times8,\\ 100=4\\times25\\)"
+            },
+            {
+              "explain": "Divide top and bottom by this factor.",
+              "work": "\\(\\dfrac8{25}\\)"
+            },
+            {
+              "explain": "Check by dividing the new fraction.",
+              "work": "\\(8\\div25=0.32\\)"
+            }
+          ]
         },
         {
           "id": "s2a_4",
@@ -84,7 +176,29 @@
           "answer": 1,
           "hint": "Adding a rational to an irrational results in an irrational.",
           "solution": "$\\pi$ is irrational, so $\\pi + 2$ is also irrational.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rational number is a fraction of integers.",
+              "work": "\\(\\dfrac pq,\\ q\\ne0\\)"
+            },
+            {
+              "explain": "Start with the number that was given.",
+              "work": "\\(\\pi+2\\)"
+            },
+            {
+              "explain": "Simplify it as far as possible.",
+              "work": "\\(\\pi=3.14159\\ldots\\)"
+            },
+            {
+              "explain": "Decide whether it can be written as a fraction.",
+              "work": "\\(\\text{the decimals never repeat}\\)"
+            },
+            {
+              "explain": "Adding a rational number keeps it irrational.",
+              "work": "Irrational"
+            }
+          ]
         },
         {
           "id": "s2a_6",
@@ -99,7 +213,29 @@
           "answer": 0,
           "hint": "Square brackets mean inclusive.",
           "solution": "Notation $[-2, 7]$ means $x$ is between -2 and 7, including both.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\([-2,7]\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(-2\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(7\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\(-2\\le x\\le7\\)"
+            }
+          ]
         },
         {
           "id": "s2a_7",
@@ -114,7 +250,29 @@
           "answer": 0,
           "hint": "Check which endpoint is included.",
           "solution": "-3 is not included ($>$), 4 is included ($\\le$).",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\(-3<x\\le4\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(-3\\ \\text{excluded: }(\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(4\\ \\text{included: }]\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\((-3,4]\\)"
+            }
+          ]
         },
         {
           "id": "s2a_8",
@@ -129,7 +287,29 @@
           "answer": 0,
           "hint": "Infinity means no boundary on one side.",
           "solution": "Up to and including -4.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\((-\\infty,-4]\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(\\text{no lower bound}\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(-4\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\(x\\le-4\\)"
+            }
+          ]
         },
         {
           "id": "s2a_9",
@@ -144,7 +324,29 @@
           "answer": 0,
           "hint": "Calculate the square root of 1.44.",
           "solution": "$\\sqrt{1.44} = 1.2 = 6/5$. Rational.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rational number is a fraction of integers.",
+              "work": "\\(\\dfrac pq,\\ q\\ne0\\)"
+            },
+            {
+              "explain": "Start with the number that was given.",
+              "work": "\\(\\sqrt{1.44}\\)"
+            },
+            {
+              "explain": "Simplify it as far as possible.",
+              "work": "\\(1.2^2=1.44\\)"
+            },
+            {
+              "explain": "Decide whether it can be written as a fraction.",
+              "work": "\\(1.2=\\dfrac65\\)"
+            },
+            {
+              "explain": "It equals a fraction, so it is rational.",
+              "work": "Rational"
+            }
+          ]
         },
         {
           "id": "s2a_10",
@@ -159,7 +361,29 @@
           "answer": 1,
           "hint": "Multiple of an irrational.",
           "solution": "Product of rational and irrational is irrational.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rational number is a fraction of integers.",
+              "work": "\\(\\dfrac pq,\\ q\\ne0\\)"
+            },
+            {
+              "explain": "Start with the number that was given.",
+              "work": "\\(3\\sqrt7\\)"
+            },
+            {
+              "explain": "Simplify it as far as possible.",
+              "work": "\\(7\\ \\text{is not a perfect square}\\)"
+            },
+            {
+              "explain": "Decide whether it can be written as a fraction.",
+              "work": "\\(\\sqrt7\\ \\text{is irrational}\\)"
+            },
+            {
+              "explain": "A nonzero multiple of it is also irrational.",
+              "work": "Irrational"
+            }
+          ]
         },
         {
           "id": "s2a_11",
@@ -174,7 +398,29 @@
           "answer": 0,
           "hint": "Check the symbols.",
           "solution": "$-4$ is included, $6$ is not.",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\(-4\\le x<6\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(-4\\ \\text{included: }[\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(6\\ \\text{excluded: })\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\([-4,6)\\)"
+            }
+          ]
         },
         {
           "id": "s2a_13",
@@ -189,7 +435,29 @@
           "answer": 0,
           "hint": "Round brackets mean strictly greater/less.",
           "solution": "$-5 < x < 3$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\((-5,3)\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(-5\\ \\text{excluded}\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(3\\ \\text{excluded}\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\(-5<x<3\\)"
+            }
+          ]
         },
         {
           "id": "s2a_14",
@@ -204,7 +472,29 @@
           "answer": 0,
           "hint": "Square brackets mean inclusive.",
           "solution": "$-5 \\le x \\le 3$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\([-5,3]\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(-5\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(3\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\(-5\\le x\\le3\\)"
+            }
+          ]
         },
         {
           "id": "s2a_16",
@@ -219,7 +509,29 @@
           "answer": 0,
           "hint": "Up to -5, inclusive.",
           "solution": "$x \\le -5$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Read the given interval or inequality carefully.",
+              "work": "\\((-\\infty,-5]\\)"
+            },
+            {
+              "explain": "Square brackets and equal signs include the endpoint.",
+              "work": "\\([a,\\ \\le\\)"
+            },
+            {
+              "explain": "Now look at the left hand endpoint.",
+              "work": "\\(\\text{no lower bound}\\)"
+            },
+            {
+              "explain": "Then look at the right hand endpoint.",
+              "work": "\\(-5\\ \\text{included}\\)"
+            },
+            {
+              "explain": "Combine both ends to write the answer.",
+              "work": "\\(x\\le-5\\)"
+            }
+          ]
         },
         {
           "id": "y11a-2a-q1a",
@@ -5555,7 +5867,29 @@
           "answer": 0,
           "hint": "Find largest square factor (16).",
           "solution": "$\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Look for the largest square factor inside.",
+              "work": "\\(\\sqrt{48}\\)"
+            },
+            {
+              "explain": "Write the number as square times remainder.",
+              "work": "\\(48=16\\times3\\)"
+            },
+            {
+              "explain": "Split the root into a product of roots.",
+              "work": "\\(\\sqrt{16}\\times\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Take the square root of the square factor.",
+              "work": "\\(4\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Multiply the outside numbers to finish.",
+              "work": "\\(4\\sqrt{3}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_2",
@@ -5570,7 +5904,29 @@
           "answer": 0,
           "hint": "150 = 25 x 6.",
           "solution": "$\\sqrt{150} = \\sqrt{25 \\times 6} = 5\\sqrt{6}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Look for the largest square factor inside.",
+              "work": "\\(\\sqrt{150}\\)"
+            },
+            {
+              "explain": "Write the number as square times remainder.",
+              "work": "\\(150=25\\times6\\)"
+            },
+            {
+              "explain": "Split the root into a product of roots.",
+              "work": "\\(\\sqrt{25}\\times\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Take the square root of the square factor.",
+              "work": "\\(5\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Multiply the outside numbers to finish.",
+              "work": "\\(5\\sqrt{6}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_3",
@@ -5585,7 +5941,29 @@
           "answer": 0,
           "hint": "24 = 4 x 6.",
           "solution": "$3\\sqrt{4 \\times 6} = 3 \\times 2\\sqrt{6} = 6\\sqrt{6}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Look for the largest square factor inside.",
+              "work": "\\(3\\sqrt{24}\\)"
+            },
+            {
+              "explain": "Write the number as square times remainder.",
+              "work": "\\(24=4\\times6\\)"
+            },
+            {
+              "explain": "Split the root into a product of roots.",
+              "work": "\\(3\\sqrt{4}\\times\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Take the square root of the square factor.",
+              "work": "\\(3\\times2\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Multiply the outside numbers to finish.",
+              "work": "\\(6\\sqrt{6}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_4",
@@ -5600,7 +5978,29 @@
           "answer": 0,
           "hint": "80 = 16 x 5.",
           "solution": "$2\\sqrt{16 \\times 5} = 2 \\times 4\\sqrt{5} = 8\\sqrt{5}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "Look for the largest square factor inside.",
+              "work": "\\(2\\sqrt{80}\\)"
+            },
+            {
+              "explain": "Write the number as square times remainder.",
+              "work": "\\(80=16\\times5\\)"
+            },
+            {
+              "explain": "Split the root into a product of roots.",
+              "work": "\\(2\\sqrt{16}\\times\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Take the square root of the square factor.",
+              "work": "\\(2\\times4\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Multiply the outside numbers to finish.",
+              "work": "\\(8\\sqrt{5}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_9",
@@ -5615,7 +6015,33 @@
           "answer": 0,
           "hint": "$3\\sqrt{3} - 2\\sqrt{3}$.",
           "solution": "$3\\sqrt{3} - 2\\sqrt{3} = \\sqrt{3}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{27}-\\sqrt{12}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{27}=3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(-1\\sqrt{12}=-2\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(3\\sqrt{3}-2\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(1\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Check that no square factor remains inside.",
+              "work": "\\(1\\sqrt{3}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_10",
@@ -5630,7 +6056,37 @@
           "answer": 0,
           "hint": "Convert everything to $\\sqrt{2}$ form.",
           "solution": "$3\\sqrt{2} + 4(5\\sqrt{2}) - 4\\sqrt{2} = 3\\sqrt{2} + 20\\sqrt{2} - 4\\sqrt{2} = 19\\sqrt{2}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(3\\sqrt{2}+4\\sqrt{50}-\\sqrt{32}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(3\\sqrt{2}=3\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(4\\sqrt{50}=20\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Simplify term number 3 by removing its square factor.",
+              "work": "\\(-1\\sqrt{32}=-4\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(3\\sqrt{2}+20\\sqrt{2}-4\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(19\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Check that no square factor remains inside.",
+              "work": "\\(19\\sqrt{2}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_11",
@@ -5645,7 +6101,37 @@
           "answer": 0,
           "hint": "Simplify to $\\sqrt{6}$ terms.",
           "solution": "$3\\sqrt{6} - 2\\sqrt{6} + 5\\sqrt{6} = 6\\sqrt{6}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{54}-\\sqrt{24}+\\sqrt{150}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{54}=3\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(-1\\sqrt{24}=-2\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Simplify term number 3 by removing its square factor.",
+              "work": "\\(1\\sqrt{150}=5\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(3\\sqrt{6}-2\\sqrt{6}+5\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(6\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Check that no square factor remains inside.",
+              "work": "\\(6\\sqrt{6}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_14",
@@ -5660,7 +6146,33 @@
           "answer": 0,
           "hint": "$7\\sqrt{2} - 6\\sqrt{2}$.",
           "solution": "$\\sqrt{2}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{98}-\\sqrt{72}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{98}=7\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(-1\\sqrt{72}=-6\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(7\\sqrt{2}-6\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(1\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Check that no square factor remains inside.",
+              "work": "\\(1\\sqrt{2}\\)"
+            }
+          ]
         },
         {
           "id": "s2bc_15",
@@ -5675,7 +6187,37 @@
           "answer": 0,
           "hint": "$6\\sqrt{5} - 2\\sqrt{5} + 3\\sqrt{5}$.",
           "solution": "$7\\sqrt{5}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(2\\sqrt{45}-\\sqrt{20}+3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(2\\sqrt{45}=6\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(-1\\sqrt{20}=-2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Simplify term number 3 by removing its square factor.",
+              "work": "\\(3\\sqrt{5}=3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(6\\sqrt{5}-2\\sqrt{5}+3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(7\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Check that no square factor remains inside.",
+              "work": "\\(7\\sqrt{5}\\)"
+            }
+          ]
         },
         {
           "id": "DrDBa7gxvKNSv8JPTRaJ",
@@ -5690,7 +6232,37 @@
           ],
           "answer": 1,
           "solution": "$5\\sqrt{3} = \\sqrt{25 \\times 3} = \\sqrt{75}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{12}+\\sqrt{27}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{12}=2\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(1\\sqrt{27}=3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(2\\sqrt{3}+3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(5\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Move the coefficient back inside the root.",
+              "work": "\\(5\\sqrt{3}=\\sqrt{25\\times3}\\)"
+            },
+            {
+              "explain": "Compare both sides to read the value.",
+              "work": "\\(x=75\\)"
+            }
+          ]
         },
         {
           "id": "hircY9W5PAe05munthlw",
@@ -5705,7 +6277,37 @@
           ],
           "answer": 0,
           "solution": "$8\\sqrt{2} = \\sqrt{64 \\times 2} = \\sqrt{128}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{18}+\\sqrt{50}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{18}=3\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(1\\sqrt{50}=5\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(3\\sqrt{2}+5\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(8\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Move the coefficient back inside the root.",
+              "work": "\\(8\\sqrt{2}=\\sqrt{64\\times2}\\)"
+            },
+            {
+              "explain": "Compare both sides to read the value.",
+              "work": "\\(x=128\\)"
+            }
+          ]
         },
         {
           "id": "u7Kg66CNIq3U1J81kcwX",
@@ -5720,7 +6322,37 @@
           ],
           "answer": 3,
           "solution": "$5\\sqrt{5} = \\sqrt{125}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Unlike surds cannot be combined until simplified.",
+              "work": "\\(\\sqrt{20}+\\sqrt{45}\\)"
+            },
+            {
+              "explain": "Simplify term number 1 by removing its square factor.",
+              "work": "\\(1\\sqrt{20}=2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Simplify term number 2 by removing its square factor.",
+              "work": "\\(1\\sqrt{45}=3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Now every term contains the same surd.",
+              "work": "\\(2\\sqrt{5}+3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Add and subtract the coefficients only.",
+              "work": "\\(5\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Move the coefficient back inside the root.",
+              "work": "\\(5\\sqrt{5}=\\sqrt{25\\times5}\\)"
+            },
+            {
+              "explain": "Compare both sides to read the value.",
+              "work": "\\(x=125\\)"
+            }
+          ]
         },
         {
           "id": "y11a-excel-algebra-q30",
@@ -8112,7 +8744,29 @@
           "answer": 0,
           "hint": "Multiply by $\\sqrt{7}/\\sqrt{7}$.",
           "solution": "$\\frac{5\\sqrt{7}}{7}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac5{\\sqrt7}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the same surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt7}{\\sqrt7}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(5\\sqrt7\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(\\sqrt7\\times\\sqrt7=7\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{5\\sqrt7}{7}\\)"
+            }
+          ]
         },
         {
           "id": "s2f_2",
@@ -8127,7 +8781,29 @@
           "answer": 0,
           "hint": "Multiply by $\\sqrt{5}/\\sqrt{5}$.",
           "solution": "$\\frac{\\sqrt{15}}{2(5)} = \\frac{\\sqrt{15}}{10}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac{\\sqrt3}{2\\sqrt5}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the same surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt5}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(\\sqrt{15}\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(2\\times5=10\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{\\sqrt{15}}{10}\\)"
+            }
+          ]
         },
         {
           "id": "s2f_9",
@@ -8142,7 +8818,29 @@
           "answer": 0,
           "hint": "Simple rationalize.",
           "solution": "$\\frac{\\sqrt{5}}{5}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac1{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the same surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt5}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(1\\times\\sqrt5=\\sqrt5\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(\\sqrt5\\times\\sqrt5=5\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{\\sqrt5}{5}\\)"
+            }
+          ]
         },
         {
           "id": "s2f_10",
@@ -8157,7 +8855,29 @@
           "answer": 0,
           "hint": "Multiply by $\\sqrt{2}$.",
           "solution": "$\\frac{3\\sqrt{2}}{2}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac3{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the same surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt2}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(3\\sqrt2\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(\\sqrt2\\times\\sqrt2=2\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{3\\sqrt2}{2}\\)"
+            }
+          ]
         },
         {
           "id": "s2f_11",
@@ -8172,7 +8892,29 @@
           "answer": 0,
           "hint": "Multiply by $\\sqrt{3}$.",
           "solution": "$\\frac{\\sqrt{3}}{5(3)} = \\frac{\\sqrt{3}}{15}$",
-          "xp": 1
+          "xp": 1,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac1{5\\sqrt3}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the same surd.",
+              "work": "\\(\\times\\dfrac{\\sqrt3}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(\\sqrt3\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(5\\times3=15\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{\\sqrt3}{15}\\)"
+            }
+          ]
         },
         {
           "id": "7G4vdwp1VFhbJBviPVvX",
@@ -8187,7 +8929,29 @@
           ],
           "answer": 0,
           "solution": "$\\frac{7 - 2\\sqrt{35} + 5}{7-5} = \\frac{12-2\\sqrt{35}}{2} = 6-\\sqrt{35}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac{\\sqrt7-\\sqrt5}{\\sqrt7+\\sqrt5}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt7-\\sqrt5}{\\sqrt7-\\sqrt5}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\((\\sqrt7-\\sqrt5)^2=12-2\\sqrt{35}\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(7-5=2\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(6-\\sqrt{35}\\)"
+            }
+          ]
         },
         {
           "id": "7PWANcOG1dBONfrPJLoS",
@@ -8202,7 +8966,29 @@
           ],
           "answer": 0,
           "solution": "$\\frac{3\\sqrt{7}(2\\sqrt{5}+\\sqrt{7})}{4(5)-7} = \\frac{6\\sqrt{35}+21}{13}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac{3\\sqrt7}{2\\sqrt5-\\sqrt7}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{2\\sqrt5+\\sqrt7}{2\\sqrt5+\\sqrt7}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(6\\sqrt{35}+21\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(20-7=13\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{6\\sqrt{35}+21}{13}\\)"
+            }
+          ]
         },
         {
           "id": "8hwsLMjjcg85OSPzvTGz",
@@ -8217,7 +9003,29 @@
           ],
           "answer": 1,
           "solution": "$\\frac{\\sqrt{5}-2}{5-4} = \\sqrt{5}-2$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac1{\\sqrt5+2}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt5-2}{\\sqrt5-2}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(\\sqrt5-2\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(5-4=1\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\sqrt5-2\\)"
+            }
+          ]
         },
         {
           "id": "ACeWrQJdv7DeTii0U1YB",
@@ -8232,7 +9040,29 @@
           ],
           "answer": 3,
           "solution": "$\\frac{3(\\sqrt{5}+2) + 3(\\sqrt{5}-2)}{1} = 3\\sqrt{5} + 6 + 3\\sqrt{5} - 6 = 6\\sqrt{5}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Rationalise each fraction using its own conjugate.",
+              "work": "\\(\\dfrac3{\\sqrt5-2}+\\dfrac3{\\sqrt5+2}\\)"
+            },
+            {
+              "explain": "Multiply the first fraction by the conjugate.",
+              "work": "\\(\\dfrac{3(\\sqrt5+2)}{5-4}=3\\sqrt5+6\\)"
+            },
+            {
+              "explain": "Multiply the second fraction by the conjugate.",
+              "work": "\\(\\dfrac{3(\\sqrt5-2)}{5-4}=3\\sqrt5-6\\)"
+            },
+            {
+              "explain": "Add the two simplified expressions together.",
+              "work": "\\((3\\sqrt5+6)+(3\\sqrt5-6)\\)"
+            },
+            {
+              "explain": "The constant terms cancel each other out.",
+              "work": "\\(6\\sqrt5\\)"
+            }
+          ]
         },
         {
           "id": "HhxnyWC55OAkDS0RTyYA",
@@ -8247,7 +9077,29 @@
           ],
           "answer": 2,
           "solution": "$\\frac{6(\\sqrt{5}+\\sqrt{2})}{3} = 2(\\sqrt{5}+\\sqrt{2})$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac6{\\sqrt5-\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt5+\\sqrt2}{\\sqrt5+\\sqrt2}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(6(\\sqrt5+\\sqrt2)\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(5-2=3\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(2(\\sqrt5+\\sqrt2)\\)"
+            }
+          ]
         },
         {
           "id": "jCcLLG95XjfarL72lz07",
@@ -8296,7 +9148,29 @@
           ],
           "answer": 1,
           "solution": "$\\frac{(3\\sqrt{2}+1)^2}{17} = \\frac{18 + 6\\sqrt{2} + 1}{17} = \\frac{19+6\\sqrt{2}}{17}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac{3\\sqrt2+1}{3\\sqrt2-1}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{3\\sqrt2+1}{3\\sqrt2+1}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\((3\\sqrt2+1)^2=19+6\\sqrt2\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(18-1=17\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{19+6\\sqrt2}{17}\\)"
+            }
+          ]
         },
         {
           "id": "MWXqOOtHG83Cdp1DcpB8",
@@ -8311,7 +9185,29 @@
           ],
           "answer": 0,
           "solution": "$\\frac{3 - \\sqrt{3}}{3-1} = \\frac{3-\\sqrt{3}}{2}$",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac{\\sqrt3}{\\sqrt3+1}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt3-1}{\\sqrt3-1}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(3-\\sqrt3\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(3-1=2\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{3-\\sqrt3}{2}\\)"
+            }
+          ]
         },
         {
           "id": "Q53HP9x4DCaUUCKm3OYC",
@@ -8326,7 +9222,29 @@
           ],
           "answer": 2,
           "solution": "$\\frac{\\sqrt{5}-\\sqrt{2}}{5-2} = \\frac{\\sqrt{5}-\\sqrt{2}}{3}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "A rationalised fraction has no surd below.",
+              "work": "\\(\\dfrac1{\\sqrt5+\\sqrt2}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\times\\dfrac{\\sqrt5-\\sqrt2}{\\sqrt5-\\sqrt2}\\)"
+            },
+            {
+              "explain": "Expand or multiply the numerator carefully.",
+              "work": "\\(\\sqrt5-\\sqrt2\\)"
+            },
+            {
+              "explain": "Work out the denominator, removing the surd.",
+              "work": "\\(5-2=3\\)"
+            },
+            {
+              "explain": "Write the simplified fraction as the answer.",
+              "work": "\\(\\dfrac{\\sqrt5-\\sqrt2}{3}\\)"
+            }
+          ]
         },
         {
           "id": "bbwvZDKtjrmIKqmJLoaZ",
@@ -8374,7 +9292,29 @@
           ],
           "answer": 1,
           "solution": "$\\frac{2(\\sqrt{3}+1)}{3-1} = \\frac{2(\\sqrt{3}+1)}{2} = 1 + \\sqrt{3}$. So $a=1, b=1$.",
-          "xp": 3
+          "xp": 3,
+          "steps": [
+            {
+              "explain": "Rationalise the left side of the equation.",
+              "work": "\\(\\dfrac2{\\sqrt3-1}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\dfrac{2(\\sqrt3+1)}{(\\sqrt3-1)(\\sqrt3+1)}\\)"
+            },
+            {
+              "explain": "Use difference of two squares below.",
+              "work": "\\(\\dfrac{2(\\sqrt3+1)}{3-1}\\)"
+            },
+            {
+              "explain": "Cancel the common factor of two.",
+              "work": "\\(1+\\sqrt3\\)"
+            },
+            {
+              "explain": "Compare with the given form term by term.",
+              "work": "\\(a=1,\\ b=1\\)"
+            }
+          ]
         },
         {
           "id": "y11a-2-excel-algebra-q08",
@@ -11510,7 +12450,29 @@
           "answer": 0,
           "hint": "Distribute the $\\sqrt{5}$.",
           "solution": "$3\\sqrt{5} - (\\sqrt{5})^2 = 3\\sqrt{5} - 5$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\(\\sqrt5(3-\\sqrt5)\\)"
+            },
+            {
+              "explain": "Distribute the outside surd across the bracket.",
+              "work": "\\(\\sqrt5\\times3-\\sqrt5\\times\\sqrt5\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(3\\sqrt5-5\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(3\\sqrt5-5\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(3\\sqrt5-5\\)"
+            }
+          ]
         },
         {
           "id": "s2e_2",
@@ -11525,7 +12487,29 @@
           "answer": 0,
           "hint": "$\\sqrt{3} \\times \\sqrt{6} = \\sqrt{18} = 3\\sqrt{2}$.",
           "solution": "$2\\sqrt{18} + 8\\sqrt{3} = 2(3\\sqrt{2}) + 8\\sqrt{3} = 6\\sqrt{2} + 8\\sqrt{3}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\(2\\sqrt3(\\sqrt6+4)\\)"
+            },
+            {
+              "explain": "Distribute the outside surd across the bracket.",
+              "work": "\\(2\\sqrt{18}+8\\sqrt3\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(2\\times3\\sqrt2+8\\sqrt3\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(6\\sqrt2+8\\sqrt3\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(6\\sqrt2+8\\sqrt3\\)"
+            }
+          ]
         },
         {
           "id": "s2e_3",
@@ -11540,7 +12524,29 @@
           "answer": 0,
           "hint": "Use FOIL.",
           "solution": "$3 - \\sqrt{3} + 4\\sqrt{3} - 4 = -1 + 3\\sqrt{3}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt3+4)(\\sqrt3-1)\\)"
+            },
+            {
+              "explain": "Set out all four products before simplifying.",
+              "work": "\\(\\sqrt3\\sqrt3-\\sqrt3+4\\sqrt3-4\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(3-\\sqrt3+4\\sqrt3-4\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(-1+3\\sqrt3\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(-1+3\\sqrt3\\)"
+            }
+          ]
         },
         {
           "id": "s2e_4",
@@ -11555,7 +12561,29 @@
           "answer": 0,
           "hint": "Use FOIL.",
           "solution": "$6(5) - 4\\sqrt{5} + 9\\sqrt{5} - 6 = 30 + 5\\sqrt{5} - 6 = 24 + 5\\sqrt{5}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((2\\sqrt5+3)(3\\sqrt5-2)\\)"
+            },
+            {
+              "explain": "Set out all four products before simplifying.",
+              "work": "\\(6\\sqrt{25}-4\\sqrt5+9\\sqrt5-6\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(30-4\\sqrt5+9\\sqrt5-6\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(24+5\\sqrt5\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(24+5\\sqrt5\\)"
+            }
+          ]
         },
         {
           "id": "s2e_5",
@@ -11570,7 +12598,29 @@
           "answer": 0,
           "hint": "Difference of squares.",
           "solution": "$11 - 9 = 2$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt{11}-3)(\\sqrt{11}+3)\\)"
+            },
+            {
+              "explain": "Use the difference of two squares rule.",
+              "work": "\\((\\sqrt{11})^2-3^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(11-9\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(2\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(2\\)"
+            }
+          ]
         },
         {
           "id": "s2e_6",
@@ -11585,7 +12635,29 @@
           "answer": 0,
           "hint": "$a^2 - 2ab + b^2$.",
           "solution": "$6 - 2(2\\sqrt{6}) + 4 = 10 - 4\\sqrt{6}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt6-2)^2\\)"
+            },
+            {
+              "explain": "Use the perfect square rule for brackets.",
+              "work": "\\((\\sqrt6)^2-2(\\sqrt6)(2)+2^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(6-4\\sqrt6+4\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(10-4\\sqrt6\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(10-4\\sqrt6\\)"
+            }
+          ]
         },
         {
           "id": "s2e_7",
@@ -11600,7 +12672,29 @@
           "answer": 0,
           "hint": "$9 + 2(3)(2\\sqrt{2}) + (2\\sqrt{2})^2$.",
           "solution": "$9 + 12\\sqrt{2} + 8 = 17 + 12\\sqrt{2}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((3+2\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Use the perfect square rule for brackets.",
+              "work": "\\(3^2+2(3)(2\\sqrt2)+(2\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(9+12\\sqrt2+8\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(17+12\\sqrt2\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(17+12\\sqrt2\\)"
+            }
+          ]
         },
         {
           "id": "s2e_8",
@@ -11615,7 +12709,29 @@
           "answer": 0,
           "hint": "FOIL.",
           "solution": "$3\\sqrt{5} - 5 + 6 - 2\\sqrt{5} = \\sqrt{5} + 1$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt5+2)(3-\\sqrt5)\\)"
+            },
+            {
+              "explain": "Set out all four products before simplifying.",
+              "work": "\\(3\\sqrt5-\\sqrt5\\sqrt5+6-2\\sqrt5\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(3\\sqrt5-5+6-2\\sqrt5\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(\\sqrt5+1\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(\\sqrt5+1\\)"
+            }
+          ]
         },
         {
           "id": "s2e_9",
@@ -11630,7 +12746,29 @@
           "answer": 0,
           "hint": "FOIL.",
           "solution": "$6(3) + 10\\sqrt{3} - 3\\sqrt{3} - 5 = 18 + 7\\sqrt{3} - 5 = 13 + 7\\sqrt{3}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((2\\sqrt3-1)(3\\sqrt3+5)\\)"
+            },
+            {
+              "explain": "Set out all four products before simplifying.",
+              "work": "\\(6\\sqrt9+10\\sqrt3-3\\sqrt3-5\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(18+10\\sqrt3-3\\sqrt3-5\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(13+7\\sqrt3\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(13+7\\sqrt3\\)"
+            }
+          ]
         },
         {
           "id": "s2e_10",
@@ -11645,7 +12783,29 @@
           "answer": 0,
           "hint": "Difference of squares.",
           "solution": "$10 - 9 = 1$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt{10}-3)(\\sqrt{10}+3)\\)"
+            },
+            {
+              "explain": "Use the difference of two squares rule.",
+              "work": "\\((\\sqrt{10})^2-3^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(10-9\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(1\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(1\\)"
+            }
+          ]
         },
         {
           "id": "s2e_11",
@@ -11660,7 +12820,29 @@
           "answer": 0,
           "hint": "$7 - 2(2\\sqrt{7}) + 4$.",
           "solution": "$11 - 4\\sqrt{7}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt7-2)^2\\)"
+            },
+            {
+              "explain": "Use the perfect square rule for brackets.",
+              "work": "\\((\\sqrt7)^2-2(\\sqrt7)(2)+2^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(7-4\\sqrt7+4\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(11-4\\sqrt7\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(11-4\\sqrt7\\)"
+            }
+          ]
         },
         {
           "id": "s2e_12",
@@ -11675,7 +12857,29 @@
           "answer": 0,
           "hint": "$5 + 2\\sqrt{10} + 2$.",
           "solution": "$7 + 2\\sqrt{10}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((\\sqrt5+\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Use the perfect square rule for brackets.",
+              "work": "\\((\\sqrt5)^2+2\\sqrt5\\sqrt2+(\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(5+2\\sqrt{10}+2\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(7+2\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(7+2\\sqrt{10}\\)"
+            }
+          ]
         },
         {
           "id": "s2e_13",
@@ -11690,7 +12894,29 @@
           "answer": 0,
           "hint": "$16 - 2(4)(3\\sqrt{2}) + 18$.",
           "solution": "$16 - 24\\sqrt{2} + 18 = 34 - 24\\sqrt{2}$",
-          "xp": 2
+          "xp": 2,
+          "steps": [
+            {
+              "explain": "Multiply every term of one by every term.",
+              "work": "\\((4-3\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Use the perfect square rule for brackets.",
+              "work": "\\(4^2-2(4)(3\\sqrt2)+(3\\sqrt2)^2\\)"
+            },
+            {
+              "explain": "Simplify each product, using root times root.",
+              "work": "\\(16-24\\sqrt2+18\\)"
+            },
+            {
+              "explain": "Collect the whole numbers and like surds.",
+              "work": "\\(34-24\\sqrt2\\)"
+            },
+            {
+              "explain": "Check that no like terms remain unsimplified.",
+              "work": "\\(34-24\\sqrt2\\)"
+            }
+          ]
         }
       ]
     }
