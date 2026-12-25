@@ -4054,19 +4054,23 @@
               "hint": "Take the constant out, then reverse the limits.",
               "steps": [
                 {
-                  "explain": "A constant factor can be taken outside the integral.",
+                  "explain": "A constant factor can be taken outside of an integral.",
                   "work": "\\(3\\int_1^5f(x)\\,dx=12\\)"
                 },
                 {
-                  "explain": "Divide by 3.",
+                  "explain": "Divide both sides by three in this question.",
                   "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
                 },
                 {
-                  "explain": "Reversing the limits changes the sign.",
+                  "explain": "Swapping the limits of an integral changes its sign.",
                   "work": "\\(\\int_5^1f(x)\\,dx=-\\int_1^5f(x)\\,dx\\)"
                 },
                 {
-                  "explain": "So state the value.",
+                  "explain": "Substitute the value that was found above.",
+                  "work": "\\(\\int_5^1f(x)\\,dx=-(4)\\)"
+                },
+                {
+                  "explain": "This matches the result that had to be shown.",
                   "work": "\\(\\int_5^1f(x)\\,dx=-4\\)"
                 }
               ],
@@ -4096,23 +4100,23 @@
               "hint": "The two integrals join into one from 1 to 5.",
               "steps": [
                 {
-                  "explain": "Write the integral of the sum as asked.",
+                  "explain": "Adjacent intervals of the same function join into one integral.",
                   "work": "\\(\\int_1^5\\big(x+f(x)\\big)dx\\)"
                 },
                 {
-                  "explain": "Split it into two integrals.",
+                  "explain": "An integral of a sum splits into two integrals.",
                   "work": "\\(\\int_1^5x\\,dx+\\int_1^5f(x)\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate the first by integrating \\(x\\).",
+                  "explain": "Integrate the first part and substitute the limits.",
                   "work": "\\(\\left[\\dfrac{x^2}{2}\\right]_1^5=\\dfrac{25-1}{2}=12\\)"
                 },
                 {
-                  "explain": "Use the value found in part (a).",
+                  "explain": "Use the value of the second integral found before.",
                   "work": "\\(\\int_1^5f(x)\\,dx=4\\)"
                 },
                 {
-                  "explain": "Add the two results.",
+                  "explain": "Add the two results together in this question.",
                   "work": "\\(12+4=16\\)"
                 },
                 {
@@ -22786,27 +22790,27 @@
               "hint": "Seven function values make six strips.",
               "steps": [
                 {
-                  "explain": "Find the width of each strip.",
+                  "explain": "Seven function values make six strips of equal width.",
                   "work": "\\(h=\\dfrac{6-2}{6}=\\dfrac23\\)"
                 },
                 {
-                  "explain": "List the \\(x\\) values from 2 to 6.",
+                  "explain": "List the horizontal values by adding the width each time.",
                   "work": "\\(x=2,\\ \\dfrac83,\\ \\dfrac{10}3,\\ 4,\\ \\dfrac{14}3,\\ \\dfrac{16}3,\\ 6\\)"
                 },
                 {
-                  "explain": "Find the function value at each.",
+                  "explain": "Take the reciprocal of each value to get the heights.",
                   "work": "\\(y=\\dfrac12,\\ \\dfrac38,\\ \\dfrac3{10},\\ \\dfrac14,\\ \\dfrac3{14},\\ \\dfrac3{16},\\ \\dfrac16\\)"
                 },
                 {
-                  "explain": "Write the trapezoidal rule.",
+                  "explain": "Write the trapezoidal rule with the end heights counted once.",
                   "work": "\\(A\\approx\\dfrac h2\\left[\\text{first}+\\text{last}+2\\times\\text{others}\\right]\\)"
                 },
                 {
-                  "explain": "Substitute the values.",
+                  "explain": "Substitute the width and the sums of the heights.",
                   "work": "\\(A\\approx\\dfrac13\\left[0.66667+2\\times1.32679\\right]\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate and round to three decimal places.",
                   "work": "\\(A\\approx1.107\\)"
                 },
                 {
@@ -22845,20 +22849,24 @@
               "hint": "The integral of \\(1\\div x\\) is \\(\\ln x\\).",
               "steps": [
                 {
-                  "explain": "The integral of one over \\(x\\) is \\(\\ln x\\).",
-                  "work": "\\(\\Big[\\ln x\\Big]_2^6\\)"
+                  "explain": "The primitive of a reciprocal is the natural logarithm.",
+                  "work": "\\(\\int_2^6\\dfrac1x\\,dx=\\Big[\\ln x\\Big]_2^6\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the upper limit and subtract the lower value.",
                   "work": "\\(\\ln6-\\ln2\\)"
                 },
                 {
-                  "explain": "Combine with the log law.",
+                  "explain": "Combine the logarithms using the quotient law.",
+                  "work": "\\(\\ln\\dfrac62\\)"
+                },
+                {
+                  "explain": "Simplify the fraction inside the logarithm.",
                   "work": "\\(\\ln3\\)"
                 },
                 {
-                  "explain": "Write as a decimal.",
-                  "work": "\\(1.099\\)"
+                  "explain": "Evaluate on the calculator to three decimal places.",
+                  "work": "\\(\\ln3\\approx1.099\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22896,19 +22904,23 @@
               "hint": "Think about the shape of the curve.",
               "steps": [
                 {
-                  "explain": "The second derivative shows the concavity.",
-                  "work": "\\(y''=\\dfrac{2}{x^3}>0\\ \\text{for}\\ x>0\\)"
+                  "explain": "Find the second derivative to decide the shape of the curve.",
+                  "work": "\\(y''=\\dfrac{2}{x^3}\\)"
                 },
                 {
-                  "explain": "So the curve is concave up.",
-                  "work": "It bends upwards."
+                  "explain": "It is positive over the whole interval, so the curve is concave up.",
+                  "work": "\\(y''>0\\ \\text{for}\\ x>0\\)"
                 },
                 {
-                  "explain": "Each straight top of a trapezium lies above the curve.",
-                  "work": "Each strip includes extra area."
+                  "explain": "Each straight chord then lies above the curve.",
+                  "work": "The trapezium tops are above the curve."
                 },
                 {
-                  "explain": "Therefore the estimate is larger than the exact value.",
+                  "explain": "So every strip includes some extra area.",
+                  "work": "Each strip overestimates the area."
+                },
+                {
+                  "explain": "This explains why the first answer is larger.",
                   "work": "\\(1.107>1.099\\)"
                 }
               ],
@@ -25087,20 +25099,24 @@
           "hint": "\\(x^2\\) is a multiple of the derivative of the bracket.",
           "steps": [
             {
-              "explain": "The derivative of the bracket is \\(12x^2\\), close to the factor outside.",
+              "explain": "The factor outside is related to the derivative of the bracket.",
               "work": "\\(\\dfrac{d}{dx}(4x^3-5)=12x^2\\)"
             },
             {
-              "explain": "Multiply and divide by 2 so the exact derivative appears.",
+              "explain": "Write six as half of twelve so the derivative appears inside.",
               "work": "\\(\\dfrac12\\int12x^2(4x^3-5)^3\\,dx\\)"
             },
             {
-              "explain": "Use the reverse chain rule: raise the power by 1 and divide.",
+              "explain": "Reverse the chain rule by raising the power and dividing by it.",
               "work": "\\(\\dfrac12\\times\\dfrac{(4x^3-5)^4}{4}+C\\)"
             },
             {
-              "explain": "Simplify and add the constant.",
+              "explain": "Multiply the two fractions in front together.",
               "work": "\\(\\dfrac{(4x^3-5)^4}{8}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating, which returns the original integrand.",
+              "work": "\\(\\dfrac{4(4x^3-5)^3\\times12x^2}{8}=6x^2(4x^3-5)^3\\)"
             },
             {
               "explain": "Why are the other options wrong?",

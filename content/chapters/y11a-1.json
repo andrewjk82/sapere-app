@@ -23330,23 +23330,23 @@
               "work": "\\(x^2-4=(x-2)(x+2)\\)"
             },
             {
-              "explain": "Factorise the second denominator.",
+              "explain": "Factorise the second denominator into two brackets.",
               "work": "\\(x^2-x-2=(x-2)(x+1)\\)"
             },
             {
-              "explain": "Cancel the common factor \\(x+1\\).",
+              "explain": "Cancel the common factor in the second fraction.",
               "work": "\\(\\dfrac{x+1}{(x-2)(x+1)}=\\dfrac{1}{x-2}\\)"
             },
             {
-              "explain": "Write both fractions over a common denominator.",
-              "work": "\\(\\dfrac{2x-(x+2)}{(x-2)(x+2)}\\)"
+              "explain": "Rewrite the second fraction over the first denominator.",
+              "work": "\\(\\dfrac{1}{x-2}=\\dfrac{x+2}{(x-2)(x+2)}\\)"
             },
             {
-              "explain": "Simplify the numerator.",
-              "work": "\\(\\dfrac{x-2}{(x-2)(x+2)}\\)"
+              "explain": "Subtract the numerators now that the denominators match.",
+              "work": "\\(\\dfrac{2x-(x+2)}{(x-2)(x+2)}=\\dfrac{x-2}{(x-2)(x+2)}\\)"
             },
             {
-              "explain": "Cancel the common factor \\(x-2\\).",
+              "explain": "Cancel the common factor to reach the simplest form.",
               "work": "\\(\\dfrac{1}{x+2}\\)"
             },
             {

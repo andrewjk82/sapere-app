@@ -33282,24 +33282,28 @@
           "hint": "Complete the square, then reflect the centre.",
           "steps": [
             {
-              "explain": "Group the \\(x\\) terms and the \\(y\\) terms.",
+              "explain": "Group the terms of each variable and move the constant across.",
               "work": "\\((x^2-2x)+(y^2+8y)=-8\\)"
             },
             {
-              "explain": "Complete both squares, adding the same numbers to the right side.",
+              "explain": "Complete both squares, adding the same numbers to each side.",
               "work": "\\((x-1)^2+(y+4)^2=-8+1+16\\)"
             },
             {
-              "explain": "Simplify the right side.",
+              "explain": "Add the numbers on the right hand side.",
               "work": "\\((x-1)^2+(y+4)^2=9\\)"
             },
             {
-              "explain": "Read the centre and radius.",
-              "work": "\\(\\text{centre}(1,-4),\\quad r=3\\)"
+              "explain": "Read the centre and radius from the standard form.",
+              "work": "\\(\\text{centre}\\ (1,-4),\\quad r=3\\)"
             },
             {
-              "explain": "Change the sign of the centre's \\(y\\) coordinate for the reflection asked for.",
-              "work": "\\(\\text{centre}(1,4),\\quad r=3\\)"
+              "explain": "Reflection in the horizontal axis changes the sign of the height.",
+              "work": "\\((1,-4)\\to(1,4)\\)"
+            },
+            {
+              "explain": "A reflection does not change size, so the radius stays.",
+              "work": "\\(\\text{centre}\\ (1,4),\\quad r=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",

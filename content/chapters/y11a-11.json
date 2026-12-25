@@ -8062,23 +8062,27 @@
           "hint": "Take both the positive and negative square root.",
           "steps": [
             {
-              "explain": "Take the square root of both sides, remembering both signs.",
+              "explain": "Take the square root of both sides, keeping both signs.",
               "work": "\\(\\sin\\left(x+\\dfrac{\\pi}{6}\\right)=\\pm\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Let \\(u=x+\\dfrac{\\pi}{6}\\) and change the range of \\(x\\) into a range for \\(u\\).",
+              "explain": "Let the angle be a new letter and find its range.",
               "work": "\\(u=x+\\dfrac{\\pi}{6},\\quad\\dfrac{\\pi}{6}\\le u\\le\\dfrac{13\\pi}{6}\\)"
             },
             {
-              "explain": "List all angles in that range with sine of the required size.",
+              "explain": "The reference angle for this sine value is a quarter of pi.",
+              "work": "\\(\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Both signs are allowed, so take one angle in every quadrant.",
               "work": "\\(u=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}\\)"
             },
             {
-              "explain": "Change back to \\(x\\).",
+              "explain": "Subtract the shift to return to the original variable.",
               "work": "\\(x=u-\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Subtract from each value.",
+              "explain": "Carry out the subtraction for each angle using twelfths.",
               "work": "\\(x=\\dfrac{\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{19\\pi}{12}\\)"
             },
             {

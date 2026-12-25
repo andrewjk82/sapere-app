@@ -14702,24 +14702,24 @@
           "hint": "Find \\(a\\) and \\(d\\), then use \\(T_n=a+(n-1)d\\).",
           "steps": [
             {
-              "explain": "The first term is the first number in the sequence.",
+              "explain": "The first term of the series is the first number listed.",
               "work": "\\(a=2\\)"
             },
             {
-              "explain": "Subtract one term from the next to get the common difference.",
+              "explain": "Subtract the first term from the second to find the common difference.",
               "work": "\\(d=7-2=5\\)"
             },
             {
-              "explain": "Write the formula for the \\(n\\)th term of an arithmetic sequence.",
+              "explain": "Write the formula for a general term of an arithmetic sequence.",
               "work": "\\(T_n=a+(n-1)d\\)"
             },
             {
-              "explain": "Substitute \\(n=15\\).",
+              "explain": "Substitute the term number, first term and common difference.",
               "work": "\\(T_{15}=2+14\\times5\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(T_{15}=72\\)"
+              "explain": "Multiply before adding to get the fifteenth term.",
+              "work": "\\(T_{15}=2+70=72\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -48489,27 +48489,27 @@
           "hint": "This is a geometric series. Count the terms carefully.",
           "steps": [
             {
-              "explain": "Write out the series so the first and last terms are clear.",
+              "explain": "Write out the start and end of the sum to see the pattern.",
               "work": "\\(3^2+3^3+\\cdots+3^{10}\\)"
             },
             {
-              "explain": "The first term is \\(3^2\\) and each term is 3 times the one before.",
-              "work": "\\(a=9,\\quad r=3\\)"
+              "explain": "It is geometric, so identify the first term and common ratio.",
+              "work": "\\(a=3^2=9,\\quad r=3\\)"
             },
             {
-              "explain": "Count the terms from power 2 to power 10, including both ends.",
+              "explain": "Count the terms from the lower limit to the upper limit.",
               "work": "\\(n=10-2+1=9\\)"
             },
             {
-              "explain": "Write the sum formula for a geometric series.",
+              "explain": "Write the formula for the sum of a geometric series.",
               "work": "\\(S_n=\\dfrac{a(r^n-1)}{r-1}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(S_9=\\dfrac{9(3^9-1)}{2}\\)"
+              "explain": "Substitute the first term, ratio and number of terms.",
+              "work": "\\(S_9=\\dfrac{9(3^9-1)}{3-1}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate the power and finish the arithmetic.",
               "work": "\\(S_9=\\dfrac{9\\times19682}{2}=88569\\)"
             },
             {

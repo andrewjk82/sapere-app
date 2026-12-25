@@ -14312,24 +14312,24 @@
               "hint": "Use the quotient rule.",
               "steps": [
                 {
-                  "explain": "Velocity is the derivative of position.",
+                  "explain": "Velocity is the derivative of displacement with respect to time.",
                   "work": "\\(v=\\dfrac{dx}{dt}\\)"
                 },
                 {
-                  "explain": "Name the top and bottom for the quotient rule.",
+                  "explain": "Name the numerator and denominator for the quotient rule.",
                   "work": "\\(u=20\\ln(1+t),\\quad w=(1+t)^2\\)"
                 },
                 {
-                  "explain": "Differentiate each.",
+                  "explain": "Differentiate both of these expressions in this question.",
                   "work": "\\(u'=\\dfrac{20}{1+t},\\quad w'=2(1+t)\\)"
                 },
                 {
-                  "explain": "Substitute into the rule.",
+                  "explain": "Substitute into the quotient rule in this question.",
                   "work": "\\(v=\\dfrac{20(1+t)-40(1+t)\\ln(1+t)}{(1+t)^4}\\)"
                 },
                 {
-                  "explain": "Cancel a factor of \\(1+t\\).",
-                  "work": "\\(v=\\dfrac{20(1-2\\ln(1+t))}{(1+t)^3}\\)"
+                  "explain": "Cancel one factor of the bracket and take out twenty.",
+                  "work": "\\(v=\\dfrac{20\\big(1-2\\ln(1+t)\\big)}{(1+t)^3}\\)"
                 }
               ],
               "keyPoints": [
@@ -14358,24 +14358,24 @@
               "hint": "Let \\(t\\) become very large.",
               "steps": [
                 {
-                  "explain": "Look at what position approaches for large \\(t\\).",
+                  "explain": "The squared denominator grows much faster than the logarithm.",
                   "work": "\\(x\\to0\\ \\text{as}\\ t\\to\\infty\\)"
                 },
                 {
-                  "explain": "The position stays positive.",
+                  "explain": "The displacement is never negative for positive time.",
                   "work": "\\(x\\to0^+\\)"
                 },
                 {
-                  "explain": "The velocity also approaches zero.",
-                  "work": "\\(v\\to0\\)"
+                  "explain": "The velocity also has a faster growing denominator.",
+                  "work": "\\(v\\to0\\ \\text{as}\\ t\\to\\infty\\)"
                 },
                 {
-                  "explain": "Find the sign of the velocity for large \\(t\\).",
-                  "work": "\\(1-2\\ln(1+t)<0,\\ v\\to0^-\\)"
+                  "explain": "For large time the bracket in the numerator is negative.",
+                  "work": "\\(1-2\\ln(1+t)<0\\Rightarrow v\\to0^-\\)"
                 },
                 {
-                  "explain": "Describe the motion using both facts.",
-                  "work": "The particle approaches the origin again, moving ever more slowly."
+                  "explain": "Put the two limits into words about the motion.",
+                  "work": "The particle returns towards the origin, ever more slowly."
                 }
               ],
               "keyPoints": [
@@ -20784,16 +20784,24 @@
               "hint": "Make the top the derivative of the bottom.",
               "steps": [
                 {
-                  "explain": "The derivative of the denominator is 2.",
+                  "explain": "The derivative of the denominator is a constant.",
                   "work": "\\(\\dfrac{d}{dx}(2x+3)=2\\)"
                 },
                 {
-                  "explain": "Multiply and divide by 2 so the numerator is that derivative.",
+                  "explain": "Put two in the numerator and balance it with one half.",
                   "work": "\\(\\dfrac12\\int\\dfrac{2}{2x+3}\\,dx\\)"
                 },
                 {
-                  "explain": "Use the logarithm rule and add the constant.",
+                  "explain": "Use the rule for a derivative divided by its function.",
+                  "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C\\)"
+                },
+                {
+                  "explain": "Apply the rule to this integral.",
                   "work": "\\(\\dfrac12\\ln|2x+3|+C\\)"
+                },
+                {
+                  "explain": "Check by differentiating the answer with the chain rule.",
+                  "work": "\\(\\dfrac12\\times\\dfrac{2}{2x+3}=\\dfrac{1}{2x+3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -20831,24 +20839,24 @@
               "hint": "Evaluate the integral and write it as the log of a square root.",
               "steps": [
                 {
-                  "explain": "Substitute the limits into the primitive from part (a).",
+                  "explain": "Use the primitive found in part a between the two limits.",
                   "work": "\\(\\dfrac12\\Big[\\ln(2x+3)\\Big]_0^3\\)"
                 },
                 {
-                  "explain": "Evaluate at both ends: at \\(x=3\\) the inside is 9, at \\(x=0\\) it is 3.",
+                  "explain": "Substitute the upper limit and subtract the lower limit value.",
                   "work": "\\(\\dfrac12(\\ln9-\\ln3)\\)"
                 },
                 {
-                  "explain": "Use \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+                  "explain": "Combine the two logarithms using the quotient law.",
                   "work": "\\(\\dfrac12\\ln3\\)"
                 },
                 {
-                  "explain": "Move the half into the logarithm as a square root.",
+                  "explain": "Move the half inside the logarithm as a square root.",
                   "work": "\\(\\ln\\sqrt3\\)"
                 },
                 {
-                  "explain": "Compare with the given form to find \\(P\\).",
-                  "work": "\\(\\sqrt P=\\sqrt3\\Rightarrow P=3\\)"
+                  "explain": "Compare with the given form to read the value.",
+                  "work": "\\(\\ln\\sqrt P=\\ln\\sqrt3\\Rightarrow P=3\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

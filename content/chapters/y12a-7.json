@@ -21251,20 +21251,24 @@
               "hint": "Substitute \\(t=3\\) and solve for \\(N_0\\).",
               "steps": [
                 {
-                  "explain": "Substitute the given population and time into the model.",
+                  "explain": "Substitute the measured count and time into the model.",
+                  "work": "\\(1.5\\times10^8=N_0e^{0.15\\times3}\\)"
+                },
+                {
+                  "explain": "Multiply out the exponent in this question.",
                   "work": "\\(1.5\\times10^8=N_0e^{0.45}\\)"
                 },
                 {
-                  "explain": "Divide to make \\(N_0\\) the subject.",
+                  "explain": "Divide both sides by the exponential term.",
                   "work": "\\(N_0=\\dfrac{1.5\\times10^8}{e^{0.45}}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the quotient on the calculator.",
                   "work": "\\(N_0\\approx9.564\\times10^7\\)"
                 },
                 {
-                  "explain": "Round to two significant figures.",
-                  "work": "\\(9.6\\times10^7\\)"
+                  "explain": "Round to two significant figures in this question.",
+                  "work": "\\(N_0\\approx9.6\\times10^7\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21302,23 +21306,23 @@
               "hint": "Solve \\(e^{0.15x}=2\\).",
               "steps": [
                 {
-                  "explain": "Doubling means the population is twice the starting value.",
+                  "explain": "Doubling means the count becomes twice the starting value.",
                   "work": "\\(2N_0=N_0e^{0.15x}\\)"
                 },
                 {
-                  "explain": "Divide by \\(N_0\\).",
+                  "explain": "Divide both sides by the starting count.",
                   "work": "\\(e^{0.15x}=2\\)"
                 },
                 {
-                  "explain": "Take natural logarithms.",
+                  "explain": "Take the natural logarithm of both sides.",
                   "work": "\\(0.15x=\\ln2\\)"
                 },
                 {
-                  "explain": "Divide by 0.15.",
+                  "explain": "Divide both sides by the rate constant.",
                   "work": "\\(x=\\dfrac{\\ln2}{0.15}\\approx4.62\\)"
                 },
                 {
-                  "explain": "Round as required.",
+                  "explain": "Round to one decimal place as requested.",
                   "work": "\\(x=4.6\\)"
                 },
                 {
