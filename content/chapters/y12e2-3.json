@@ -8646,27 +8646,27 @@
           "hint": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)), use \\(i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1,\\ i^{5}=i\\), then equate REAL and IMAGINARY parts.",
           "steps": [
             {
-              "explain": "By De Moivre's theorem.",
-              "work": "\\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\)"
+              "explain": "Raise the unit complex number to the fifth power.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\)"
             },
             {
-              "explain": "Expand the left side with the binomial theorem; the coefficients are \\(1,5,10,10,5,1\\) and the powers of \\(i\\) are \\(i^{0}=1,\\ i^{1}=i,\\ i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1,\\ i^{5}=i\\).",
-              "work": "\\(\\cos^{5}\\theta+5i\\cos^{4}\\theta\\sin\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta-10i\\cos^{2}\\theta\\sin^{3}\\theta+5\\cos\\theta\\sin^{4}\\theta+i\\sin^{5}\\theta\\)"
+              "explain": "Expand with the binomial theorem, writing \\(c\\) and \\(s\\).",
+              "work": "\\(c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
             },
             {
-              "explain": "Equate REAL parts (the terms without \\(i\\)).",
-              "work": "\\(\\cos5\\theta=\\cos^{5}\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta+5\\cos\\theta\\sin^{4}\\theta\\)"
+              "explain": "Take the real terms for cosine.",
+              "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
             },
             {
-              "explain": "Equate IMAGINARY parts (the coefficients of \\(i\\)).",
-              "work": "\\(\\sin5\\theta=5\\cos^{4}\\theta\\sin\\theta-10\\cos^{2}\\theta\\sin^{3}\\theta+\\sin^{5}\\theta\\)"
+              "explain": "Take the imaginary terms for sine.",
+              "work": "\\(\\sin5\\theta=5c^4s-10c^2s^3+s^5\\)"
+            },
+            {
+              "explain": "Here \\(c\\) and \\(s\\) mean cosine and sine.",
+              "work": "\\(c=\\cos\\theta,\\ s=\\sin\\theta\\)"
             },
             {
               "explain": "Why not the others: B ignores the signs from \\(i^{2}\\) and \\(i^{3}\\); C swaps real and imaginary parts; D uses the wrong coefficient (5 instead of 10).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -8700,23 +8700,27 @@
           "hint": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Use the part (i) results, then divide TOP and BOTTOM by \\(\\cos^{5}\\theta\\) so that every \\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\) becomes \\(t\\).",
           "steps": [
             {
-              "explain": "Write the quotient using part (i).",
-              "work": "\\(\\tan5\\theta=\\dfrac{5\\cos^{4}\\theta\\sin\\theta-10\\cos^{2}\\theta\\sin^{3}\\theta+\\sin^{5}\\theta}{\\cos^{5}\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta+5\\cos\\theta\\sin^{4}\\theta}\\)"
+              "explain": "Tangent is sine divided by cosine.",
+              "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\)"
             },
             {
-              "explain": "Divide every term (top and bottom) by \\(\\cos^{5}\\theta\\). Each term has total degree 5, so \\(\\sin^{a}\\theta\\cos^{5-a}\\theta\\div\\cos^{5}\\theta=\\tan^{a}\\theta\\).",
-              "work": "\\(=\\dfrac{5\\tan\\theta-10\\tan^{3}\\theta+\\tan^{5}\\theta}{1-10\\tan^{2}\\theta+5\\tan^{4}\\theta}\\)"
+              "explain": "Use the two expansions from before.",
+              "work": "\\(\\dfrac{5c^4s-10c^2s^3+s^5}{c^5-10c^3s^2+5cs^4}\\)"
             },
             {
-              "explain": "Replace \\(\\tan\\theta\\) by \\(t\\).",
-              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
+              "explain": "Divide top and bottom by cosine to the fifth.",
+              "work": "\\(\\dfrac{5\\tan\\theta-10\\tan^3\\theta+\\tan^5\\theta}{1-10\\tan^2\\theta+5\\tan^4\\theta}\\)"
+            },
+            {
+              "explain": "Replace tangent with the letter \\(t\\).",
+              "work": "\\(t=\\tan\\theta\\)"
+            },
+            {
+              "explain": "Write the final expression for this question.",
+              "work": "\\(\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}\\)"
             },
             {
               "explain": "Why not the others: B is upside down (that is \\(\\cot5\\theta\\)); C has the wrong signs; D has \\(t^{4}\\) with coefficient 1 instead of 5 in the denominator.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

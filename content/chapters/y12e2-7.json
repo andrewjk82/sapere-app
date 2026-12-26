@@ -11919,27 +11919,27 @@
           "hint": "For SHM about the origin: \\(v^{2}=n^{2}\\left(a^{2}-x^{2}\\right)\\) where \\(a\\) is the amplitude. Use it to find \\(n\\), then the period \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Write the SHM speed formula. Amplitude \\(a=3\\), speed \\(v=4\\) when displacement \\(x=1\\).",
-              "work": "\\(v^{2}=n^{2}\\left(a^{2}-x^{2}\\right)\\ \\Rightarrow\\ 4^{2}=n^{2}(3^{2}-1^{2})\\)"
+              "explain": "Use the speed formula for simple harmonic motion.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(16=8n^{2}\\ \\Rightarrow\\ n^{2}=2\\)"
+              "explain": "Substitute the amplitude, speed and position.",
+              "work": "\\(16=n^2(9-1)\\)"
             },
             {
-              "explain": "\\(n\\) is positive.",
-              "work": "\\(n=\\sqrt{2}\\)"
+              "explain": "Solve for the constant for this question.",
+              "work": "\\(n^2=2\\Rightarrow n=\\sqrt2\\)"
             },
             {
-              "explain": "Period.",
-              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{\\sqrt{2}}=\\sqrt{2}\\,\\pi\\)"
+              "explain": "The period is two pi over this constant.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Rationalise the denominator for this question.",
+              "work": "\\(T=\\sqrt2\\,\\pi\\)"
             },
             {
               "explain": "Why not the others: \\(\\sqrt{3}\\pi\\) uses \\(n^{2}=\\dfrac{4}{3}\\); the options with a denominator 2 or 3 divide again by mistake.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -12030,27 +12030,27 @@
           "hint": "Use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\tfrac{1}{2}v^{2}\\right)\\). Differentiate HALF of \\(v^{2}\\) with respect to \\(x\\).",
           "steps": [
             {
-              "explain": "Formula for acceleration from \\(v^{2}\\) as a function of \\(x\\).",
-              "work": "\\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\)"
+              "explain": "Acceleration comes from differentiating half the square of speed.",
+              "work": "\\(\\ddot x=\\dfrac d{dx}\\left(\\dfrac12v^2\\right)\\)"
             },
             {
-              "explain": "Halve \\(v^{2}\\) first.",
-              "work": "\\(\\dfrac{1}{2}v^{2}=\\dfrac{1}{2}(8+2x-x^{2})=4+x-\\dfrac{1}{2}x^{2}\\)"
+              "explain": "Halve the given expression for this question.",
+              "work": "\\(\\dfrac12v^2=4+x-\\dfrac12x^2\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\).",
-              "work": "\\(\\ddot{x}=\\dfrac{d}{dx}\\left(4+x-\\dfrac{1}{2}x^{2}\\right)=1-x\\)"
+              "explain": "Differentiate the constant and linear terms.",
+              "work": "\\(\\dfrac d{dx}(4+x)=1\\)"
             },
             {
-              "explain": "This has the SHM form \\(\\ddot{x}=-n^{2}(x-c)\\) with centre \\(x=1\\) (where \\(\\ddot{x}=0\\)).",
-              "work": "\\(\\ddot{x}=-(x-1)\\)"
+              "explain": "Differentiate the squared term for this question.",
+              "work": "\\(\\dfrac d{dx}\\left(-\\dfrac12x^2\\right)=-x\\)"
+            },
+            {
+              "explain": "Combine the results for this question.",
+              "work": "\\(\\ddot x=1-x\\)"
             },
             {
               "explain": "Why not the others: \\(x-1\\) has the wrong sign (SHM acceleration points TOWARDS the centre); \\(2-2x\\) forgets the \\(\\dfrac{1}{2}\\) (that is \\(\\dfrac{d}{dx}v^{2}\\)); \\(1+x\\) has a sign slip.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -12084,30 +12084,30 @@
           "hint": "Amplitude = half the distance between the two endpoints. Period: write \\(\\ddot{x}=-n^{2}(x-c)\\) and use \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Endpoints (from part i): \\(x=-2\\) and \\(x=4\\). Distance between them \\(=4-(-2)=6\\).",
-              "work": "\\(\\text{total distance}=6\\)"
+              "explain": "The particle is at rest at the ends of the motion.",
+              "work": "\\(8+2x-x^2=0\\)"
             },
             {
-              "explain": "Amplitude is the distance from the centre to an endpoint, i.e. HALF of 6 (the centre is \\(x=1\\)).",
-              "work": "\\(a=\\dfrac{6}{2}=3\\ \\text{m}\\)",
+              "explain": "Factorise to find the end points.",
+              "work": "\\(x=-2,\\ x=4\\)"
+            },
+            {
+              "explain": "The amplitude is half the distance between them.",
+              "work": "\\(a=\\dfrac62=3\\ \\text{m}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 150\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\"><line x1=\"71.4\" y1=\"82.0\" x2=\"284.6\" y2=\"82.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"113.0\" y1=\"76.0\" x2=\"113.0\" y2=\"88.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"113.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"191.0\" y1=\"76.0\" x2=\"191.0\" y2=\"88.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"269.0\" y1=\"76.0\" x2=\"269.0\" y2=\"88.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"269.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><circle cx=\"191.0\" cy=\"82.0\" r=\"5.5\" fill=\"#047857\"/><text x=\"191.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">centre</text><line x1=\"113.0\" y1=\"48.0\" x2=\"269.0\" y2=\"48.0\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"113.0\" y1=\"42.0\" x2=\"113.0\" y2=\"54.0\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"42.0\" x2=\"269.0\" y2=\"54.0\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">endpoints are 6 apart</text><line x1=\"191.0\" y1=\"122.0\" x2=\"269.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"122.0\" x2=\"262.9\" y2=\"118.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"269.0\" y1=\"122.0\" x2=\"262.9\" y2=\"125.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">a = 3</text><line x1=\"191.0\" y1=\"122.0\" x2=\"113.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"113.0\" y1=\"122.0\" x2=\"119.1\" y2=\"125.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"113.0\" y1=\"122.0\" x2=\"119.1\" y2=\"118.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">a = 3</text></svg>"
               }
             },
             {
-              "explain": "Acceleration from part ii: \\(\\ddot{x}=1-x=-1\\,(x-1)\\). Compare with \\(\\ddot{x}=-n^{2}(x-c)\\): \\(n^{2}=1\\), so \\(n=1\\).",
-              "work": "\\(\\ddot{x}=-1\\,(x-1)\\ \\Rightarrow\\ n=1\\)"
+              "explain": "Compare the acceleration with the standard form.",
+              "work": "\\(\\ddot x=-1(x-1)\\Rightarrow n=1\\)"
             },
             {
-              "explain": "Period.",
-              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{1}=2\\pi\\ \\text{seconds}\\)"
+              "explain": "Calculate the period from the constant.",
+              "work": "\\(T=2\\pi\\ \\text{s}\\)"
             },
             {
               "explain": "Why not the others: 6 is the total distance (not the amplitude); \\(\\pi\\) would need \\(n=2\\); 4 is the distance from the origin to the endpoint, but the centre is \\(x=1\\), not 0.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
