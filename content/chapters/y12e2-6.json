@@ -3805,32 +3805,40 @@
         {
           "id": "newington2025-e2-q11b",
           "type": "mc",
-          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to find \\(\\displaystyle\\int\\dfrac{1+\\tan\\frac{x}{2}}{1+\\sin x}\\,dx\\).",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to find \\(\\displaystyle\\int\\dfrac{1+\\tan\\dfrac{x}{2}}{1+\\sin x}\\,dx\\).",
           "difficulty": "hard",
           "options": [
             "\\(2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
             "\\(\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
-            "\\(\\dfrac{2}{1+\\tan\\frac{x}{2}}+c\\)",
-            "\\(-\\dfrac{2}{1+\\tan\\frac{x}{2}}+c\\)"
+            "\\(\\dfrac{2}{1+\\tan\\dfrac{x}{2}}+c\\)",
+            "\\(-\\dfrac{2}{1+\\tan\\dfrac{x}{2}}+c\\)"
           ],
           "answer": 0,
           "hint": "t-formulae: \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Put everything over \\(1+t^{2}\\); \\(1+\\sin x\\) becomes \\((1+t)^{2}\\) over \\(1+t^{2}\\), so most factors cancel.",
           "steps": [
             {
-              "explain": "With \\(t=\\tan\\dfrac x2\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dt=\\dfrac12\\left(1+t^{2}\\right)dx\\Rightarrow dx=\\dfrac{2}{1+t^{2}}dt\\).",
+              "explain": "Write down the substitution facts. With \\(t=\\tan\\dfrac{x}{2}\\) we need \\(\\sin x\\) and \\(dx\\) in terms of \\(t\\).",
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\qquad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Denominator: \\(1+\\sin x=1+\\dfrac{2t}{1+t^{2}}=\\dfrac{1+t^{2}+2t}{1+t^{2}}=\\dfrac{(1+t)^{2}}{1+t^{2}}\\).",
+              "explain": "Work out the denominator by writing \\(1\\) over the same denominator and adding.",
+              "work": "\\(\\begin{aligned}1+\\sin x=\\dfrac{1+t^{2}}{1+t^{2}}+\\dfrac{2t}{1+t^{2}}\\\\ =\\dfrac{t^{2}+2t+1}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The top is a perfect square.",
               "work": "\\(1+\\sin x=\\dfrac{(1+t)^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "Substitute and simplify (dividing by a fraction = multiplying by its reciprocal).",
-              "work": "\\(\\begin{aligned}\\int\\dfrac{1+t}{\\frac{(1+t)^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt&=\\int(1+t)\\cdot\\dfrac{1+t^{2}}{(1+t)^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\int\\dfrac{2}{1+t}\\,dt\\end{aligned}\\)"
+              "explain": "The numerator of the integrand is \\(1+\\tan\\dfrac{x}{2}=1+t\\). Dividing by a fraction means multiplying by its flip.",
+              "work": "\\(\\dfrac{1+\\tan\\dfrac{x}{2}}{1+\\sin x}=(1+t)\\times\\dfrac{1+t^{2}}{(1+t)^{2}}\\)"
             },
             {
-              "explain": "Integrate and substitute back \\(t=\\tan\\dfrac x2\\).",
-              "work": "\\(=2\\ln|1+t|+c=2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)"
+              "explain": "Multiply by \\(dx\\). The factor \\(1+t^{2}\\) cancels and one factor of \\(1+t\\) cancels.",
+              "work": "\\(\\begin{aligned}\\int(1+t)\\times\\dfrac{1+t^{2}}{(1+t)^{2}}\\times\\dfrac{2\\,dt}{1+t^{2}}\\\\ =\\int\\dfrac{2}{1+t}\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate using \\(\\int\\dfrac{1}{1+t}\\,dt=\\ln|1+t|\\), then change \\(t\\) back to \\(x\\).",
+              "work": "\\(\\begin{aligned}=2\\ln|1+t|+c\\\\ =2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(2\\) in \\(dx\\); C and D integrate \\(\\dfrac{2}{(1+t)}\\) as a power (wrong rule).",
@@ -3871,20 +3879,24 @@
           "hint": "Differentiate \\(u=1+xe^{-x}\\) (product rule) and compare \\(du\\) with the numerator. You may need to divide top and bottom by \\(e^{x}\\) to make the denominator look like \\(u\\).",
           "steps": [
             {
-              "explain": "Differentiate \\(u=1+xe^{-x}\\) with the product rule: \\(\\dfrac{d}{dx}(xe^{-x})=e^{-x}-xe^{-x}=(1-x)e^{-x}\\).",
+              "explain": "We are told to use \\(u=1+xe^{-x}\\). Differentiate \\(xe^{-x}\\) with the product rule.",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(xe^{-x}\\right)=1\\cdot e^{-x}+x\\cdot(-e^{-x})\\\\ =(1-x)e^{-x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So this is what \\(du\\) must look like.",
               "work": "\\(du=(1-x)e^{-x}\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integrand: divide top and bottom by \\(e^{x}\\) (multiply by \\(e^{-x}/e^{-x}\\)).",
-              "work": "\\(\\begin{aligned}\\dfrac{1-x}{e^{x}+x}&=\\dfrac{(1-x)e^{-x}}{1+xe^{-x}}\\end{aligned}\\)"
+              "explain": "Our integrand has \\(e^{x}\\) instead. Multiply top and bottom by \\(e^{-x}\\), which does not change its value.",
+              "work": "\\(\\begin{aligned}\\dfrac{1-x}{e^{x}+x}=\\dfrac{(1-x)e^{-x}}{(e^{x}+x)e^{-x}}\\\\ =\\dfrac{(1-x)e^{-x}}{1+xe^{-x}}\\end{aligned}\\)"
             },
             {
-              "explain": "Now numerator \\(\\times dx\\) is exactly \\(du\\), and the denominator is \\(u\\).",
-              "work": "\\(\\int\\dfrac{(1-x)e^{-x}}{1+xe^{-x}}\\,dx=\\int\\dfrac{du}{u}\\)"
+              "explain": "Now the top with \\(dx\\) is exactly \\(du\\), and the bottom is \\(u\\).",
+              "work": "\\(\\int\\dfrac{(1-x)e^{-x}\\,dx}{1+xe^{-x}}=\\int\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Integrate and substitute back.",
-              "work": "\\(=\\ln|u|+c=\\ln\\left|1+xe^{-x}\\right|+c\\)"
+              "explain": "Integrate, then replace \\(u\\) by the expression in \\(x\\).",
+              "work": "\\(\\begin{aligned}=\\ln|u|+c\\\\ =\\ln\\left|1+xe^{-x}\\right|+c\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B leaves the integrand's denominator unchanged; C has the wrong sign; D integrates \\(\\dfrac1u\\) as a power.",
@@ -3915,28 +3927,39 @@
           "type": "review",
           "stem": "Use the substitution \\(u=\\dfrac{\\pi}{2}-x\\) to show that \\(\\displaystyle\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\sin x}\\,dx=\\pi-2\\).",
           "difficulty": "hard",
-          "answer": "\\(u=\\tfrac\\pi2-x\\): \\(\\sin x=\\cos u\\), \\(dx=-du\\), \\(x=0\\to u=\\tfrac\\pi2\\), \\(x=\\pi\\to u=-\\tfrac\\pi2\\). \\(I=\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\dfrac{\\cos u}{1+\\cos u}du=\\int_{-\\pi/2}^{\\pi/2}\\left(1-\\dfrac{1}{1+\\cos u}\\right)du\\). With \\(1+\\cos u=2\\cos^{2}\\tfrac u2\\): \\(\\int\\dfrac{du}{1+\\cos u}=\\tan\\tfrac u2\\). So \\(I=\\pi-\\left[\\tan\\tfrac u2\\right]_{-\\pi/2}^{\\pi/2}=\\pi-(1-(-1))=\\pi-2\\).",
+          "answer": "\\(u=\\dfrac\\pi2-x\\): \\(\\sin x=\\cos u\\), \\(dx=-du\\), \\(x=0\\to u=\\dfrac\\pi2\\), \\(x=\\pi\\to u=-\\dfrac\\pi2\\). \\(I=\\displaystyle\\int_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{\\cos u}{1+\\cos u}du=\\int_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}\\left(1-\\dfrac{1}{1+\\cos u}\\right)du\\). With \\(1+\\cos u=2\\cos^{2}\\dfrac u2\\): \\(\\int\\dfrac{du}{1+\\cos u}=\\tan\\dfrac u2\\). So \\(I=\\pi-\\left[\\tan\\dfrac u2\\right]_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}=\\pi-(1-(-1))=\\pi-2\\).",
           "hint": "Change EVERYTHING: the integrand (\\(\\sin(\\dfrac\\pi2-u)=\\cos u\\)), \\(dx\\to-du\\) and the limits. The minus from \\(dx=-du\\) is absorbed by swapping the limits. Then write \\(\\dfrac{\\cos u}{1+\\cos u}=1-\\dfrac{1}{1+\\cos u}\\) and use \\(1+\\cos u=2\\cos^{2}\\dfrac u2\\).",
           "steps": [
             {
-              "explain": "From \\(u=\\dfrac{\\pi}{2}-x\\): \\(x=\\dfrac\\pi2-u\\), \\(dx=-du\\), and \\(\\sin x=\\sin\\left(\\dfrac\\pi2-u\\right)=\\cos u\\).",
-              "work": "\\(\\sin x=\\cos u,\\qquad dx=-du\\)"
+              "explain": "Follow the given substitution \\(u=\\dfrac{\\pi}{2}-x\\). Write \\(x\\), \\(dx\\) and \\(\\sin x\\) in terms of \\(u\\).",
+              "work": "\\(\\begin{aligned}x=\\dfrac{\\pi}{2}-u,\\qquad dx=-du\\\\ \\sin x=\\sin\\left(\\dfrac{\\pi}{2}-u\\right)=\\cos u\\end{aligned}\\)"
             },
             {
-              "explain": "New limits: \\(x=0\\Rightarrow u=\\dfrac\\pi2\\); \\(x=\\pi\\Rightarrow u=\\dfrac\\pi2-\\pi=-\\dfrac\\pi2\\).",
-              "work": "\\(I=\\int_{u=\\pi/2}^{-\\pi/2}\\dfrac{\\cos u}{1+\\cos u}(-du)=\\int_{-\\pi/2}^{\\pi/2}\\dfrac{\\cos u}{1+\\cos u}\\,du\\)"
+              "explain": "Change the limits. It moves the middle of the interval, \\(\\dfrac{\\pi}{2}\\), to \\(u=0\\).",
+              "work": "\\(\\begin{aligned}x=0\\Rightarrow u=\\dfrac{\\pi}{2}\\\\ x=\\pi\\Rightarrow u=-\\dfrac{\\pi}{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 215\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><polygon points=\"40.0,180.0 44.7,168.1 49.4,157.3 54.1,147.5 58.8,138.7 63.6,130.7 68.3,123.3 73.0,116.7 77.7,110.6 82.4,105.1 87.1,100.0 91.8,95.4 96.5,91.2 101.3,87.3 106.0,83.8 110.7,80.6 115.4,77.7 120.1,75.0 124.8,72.7 129.5,70.5 134.2,68.6 139.0,66.9 143.7,65.4 148.4,64.1 153.1,63.0 157.8,62.1 162.5,61.3 167.2,60.7 171.9,60.3 176.7,60.1 181.4,60.0 186.1,60.1 190.8,60.3 195.5,60.7 200.2,61.3 204.9,62.1 209.6,63.0 214.4,64.1 219.1,65.4 223.8,66.9 228.5,68.6 233.2,70.5 237.9,72.7 242.6,75.0 247.3,77.7 252.1,80.6 256.8,83.8 261.5,87.3 266.2,91.2 270.9,95.4 275.6,100.0 280.3,105.1 285.0,110.6 289.8,116.7 294.5,123.3 299.2,130.7 303.9,138.7 308.6,147.5 313.3,157.3 318.0,168.1 322.7,180.0\" fill=\"#2563eb\" fill-opacity=\"0.2\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"15.0\" y1=\"180.0\" x2=\"355.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"355.0,180.0 345.9,175.9 345.9,184.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"40.0\" y2=\"20.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,20.0 35.9,29.1 44.1,29.1\" fill=\"#1e293b\"/><text x=\"355.0\" y=\"198.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"322.7\" y=\"198.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><text x=\"181.4\" y=\"188.0\" fill=\"#1e293b\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"177.3\" y1=\"192.0\" x2=\"185.4\" y2=\"192.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"181.4\" y=\"205.0\" fill=\"#1e293b\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><line x1=\"181.4\" y1=\"180.0\" x2=\"181.4\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"230.0\" y=\"35.0\" fill=\"#2563eb\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = sin x / (1 + sin x)</text><text x=\"181.4\" y=\"108.0\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">symmetry line</text></svg>"
+              }
             },
             {
-              "explain": "The \\(-du\\) flips the limits back (\\(-\\int_{\\pi/2}^{-\\pi/2}=\\int_{-\\pi/2}^{\\pi/2}\\)). Split the fraction: \\(\\dfrac{\\cos u}{1+\\cos u}=\\dfrac{(1+\\cos u)-1}{1+\\cos u}=1-\\dfrac{1}{1+\\cos u}\\).",
-              "work": "\\(I=\\int_{-\\pi/2}^{\\pi/2}\\left(1-\\dfrac{1}{1+\\cos u}\\right)du\\)"
+              "explain": "Rewrite the integral. The minus from \\(du\\) is used to swap the limits back into the usual order.",
+              "work": "\\(\\begin{aligned}I=\\int_{\\frac{\\pi}{2}}^{-\\dfrac{\\pi}{2}}\\dfrac{\\cos u}{1+\\cos u}(-du)\\\\ =\\int_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{\\cos u}{1+\\cos u}\\,du\\end{aligned}\\)"
             },
             {
-              "explain": "Use \\(1+\\cos u=2\\cos^{2}\\dfrac u2\\), so \\(\\dfrac{1}{1+\\cos u}=\\dfrac12\\sec^{2}\\dfrac u2\\), whose integral is \\(\\tan\\dfrac u2\\).",
-              "work": "\\(\\begin{aligned}I&=\\left[u-\\tan\\dfrac u2\\right]_{-\\pi/2}^{\\pi/2}\\end{aligned}\\)"
+              "explain": "Split the fraction by writing the top as \\((1+\\cos u)-1\\).",
+              "work": "\\(\\dfrac{\\cos u}{1+\\cos u}=1-\\dfrac{1}{1+\\cos u}\\)"
             },
             {
-              "explain": "Evaluate: \\(\\tan\\dfrac\\pi4=1\\) and \\(\\tan\\left(-\\dfrac\\pi4\\right)=-1\\).",
-              "work": "\\(\\begin{aligned}I&=\\left(\\dfrac\\pi2-1\\right)-\\left(-\\dfrac\\pi2-(-1)\\right)\\\\ &=\\pi-2\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Use the identity \\(1+\\cos u=2\\cos^{2}\\dfrac{u}{2}\\) to make the last term easy to integrate.",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{1+\\cos u}=\\dfrac{1}{2}\\sec^{2}\\dfrac{u}{2}\\\\ \\int\\dfrac{1}{2}\\sec^{2}\\dfrac{u}{2}\\,du=\\tan\\dfrac{u}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the integral with its limits.",
+              "work": "\\(I=\\left[u-\\tan\\dfrac{u}{2}\\right]_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "Put in the limits, using \\(\\tan\\dfrac{\\pi}{4}=1\\) and \\(\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-1\\).",
+              "work": "\\(\\begin{aligned}I=\\left(\\dfrac{\\pi}{2}-1\\right)-\\left(-\\dfrac{\\pi}{2}+1\\right)\\\\ =\\pi-2\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -3969,16 +3992,28 @@
           "hint": "Let \\(I=\\int_{0}^{\\pi}\\dfrac{x\\sin x}{1+\\sin x}dx\\). Under \\(u=\\pi-x\\): \\(\\sin(\\pi-u)=\\sin u\\), and the limits just swap back. You will get \\(I\\) in terms of the given integral and \\(I\\) itself: solve for \\(I\\).",
           "steps": [
             {
-              "explain": "Substitute \\(u=\\pi-x\\): \\(x=\\pi-u\\), \\(dx=-du\\), \\(\\sin x=\\sin(\\pi-u)=\\sin u\\). Limits: \\(x=0\\to u=\\pi\\), \\(x=\\pi\\to u=0\\).",
-              "work": "\\(\\begin{aligned}I&=\\int_{u=\\pi}^{0}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}(-du)\\\\ &=\\int_{0}^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}\\,du\\end{aligned}\\)"
+              "explain": "Call the new integral \\(I\\). Use \\(u=\\pi-x\\), then write \\(x\\), \\(dx\\) and \\(\\sin x\\) in terms of \\(u\\).",
+              "work": "\\(\\begin{aligned}x=\\pi-u,\\qquad dx=-du\\\\ \\sin x=\\sin(\\pi-u)=\\sin u\\end{aligned}\\)"
             },
             {
-              "explain": "Split \\((\\pi-u)\\sin u\\) into \\(\\pi\\sin u-u\\sin u\\). The second part is exactly \\(I\\) again (the variable name does not matter).",
-              "work": "\\(\\begin{aligned}I&=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin u}{1+\\sin u}\\,du-\\int_{0}^{\\pi}\\dfrac{u\\sin u}{1+\\sin u}\\,du\\\\ I&=\\pi(\\pi-2)-I\\end{aligned}\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=\\pi,\\qquad x=\\pi\\Rightarrow u=0\\)"
             },
             {
-              "explain": "Use the given result \\(\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\sin x}dx=\\pi-2\\). Now solve for \\(I\\).",
-              "work": "\\(\\begin{aligned}2I&=\\pi(\\pi-2)\\\\ I&=\\dfrac{\\pi(\\pi-2)}{2}\\end{aligned}\\)"
+              "explain": "Substitute, and use the minus sign to swap the limits.",
+              "work": "\\(\\begin{aligned}I=\\int_{\\pi}^{0}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}(-du)\\\\ =\\int_{0}^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split the top into two integrals.",
+              "work": "\\(I=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin u}{1+\\sin u}\\,du-\\int_{0}^{\\pi}\\dfrac{u\\sin u}{1+\\sin u}\\,du\\)"
+            },
+            {
+              "explain": "The second integral is \\(I\\) itself, because the letter used does not matter. The first is the given result \\(\\pi-2\\).",
+              "work": "\\(I=\\pi(\\pi-2)-I\\)"
+            },
+            {
+              "explain": "Add \\(I\\) to both sides and divide by \\(2\\).",
+              "work": "\\(\\begin{aligned}2I=\\pi(\\pi-2)\\\\ I=\\dfrac{\\pi(\\pi-2)}{2}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B forgets to divide by \\(2\\); C has the wrong sign; D drops the factor \\(\\pi\\).",
@@ -19196,19 +19231,35 @@
           "hint": "Integrate by parts with \\(u=\\sin^{-1}x\\) and \\(dv=dx\\). The leftover integral \\(\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx\\) is a reverse chain rule (let \\(w=1-x^{2}\\)).",
           "steps": [
             {
-              "explain": "Parts: \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=\\sin^{-1}x\\), \\(dv=dx\\); then \\(du=\\dfrac{1}{\\sqrt{1-x^{2}}}dx\\), \\(v=x\\).",
+              "explain": "There is only one function, \\(\\sin^{-1}x\\), so use integration by parts with the second factor equal to \\(1\\). The formula is",
+              "work": "\\(\\int u\\,dv=uv-\\int v\\,du\\)"
+            },
+            {
+              "explain": "Choose \\(u=\\sin^{-1}x\\) because we know how to differentiate it, and \\(dv=dx\\). Then differentiate \\(u\\) and integrate \\(dv\\).",
+              "work": "\\(\\begin{aligned}u=\\sin^{-1}x\\ \\Rightarrow\\ du=\\dfrac{dx}{\\sqrt{1-x^{2}}}\\\\ dv=dx\\ \\Rightarrow\\ v=x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(u\\), \\(v\\) and \\(du\\) into the parts formula.",
               "work": "\\(\\int\\sin^{-1}x\\,dx=x\\sin^{-1}x-\\int\\dfrac{x}{\\sqrt{1-x^{2}}}\\,dx\\)"
             },
             {
-              "explain": "Substitute \\(w=1-x^{2}\\), \\(dw=-2x\\,dx\\Rightarrow x\\,dx=-\\dfrac12dw\\).",
-              "work": "\\(\\begin{aligned}\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx&=-\\dfrac12\\int w^{-\\frac12}dw\\\\ &=-\\dfrac12\\cdot2w^{\\frac12}=-\\sqrt{1-x^{2}}\\end{aligned}\\)"
+              "explain": "For the new integral let \\(w=1-x^{2}\\). Its derivative contains the \\(x\\) on top.",
+              "work": "\\(\\begin{aligned}w=1-x^{2}\\\\ dw=-2x\\,dx\\\\ x\\,dx=-\\dfrac{1}{2}\\,dw\\end{aligned}\\)"
             },
             {
-              "explain": "Put it back: the minus in front of the integral CHANGES the sign again.",
-              "work": "\\(\\int\\sin^{-1}x\\,dx=x\\sin^{-1}x-\\left(-\\sqrt{1-x^{2}}\\right)+c=x\\sin^{-1}x+\\sqrt{1-x^{2}}+c\\)"
+              "explain": "Rewrite the new integral in \\(w\\) and use the power rule: add \\(1\\) to the power and divide by the new power.",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{x\\,dx}{\\sqrt{1-x^{2}}}=-\\dfrac{1}{2}\\int w^{-\\dfrac{1}{2}}\\,dw\\\\ =-\\dfrac{1}{2}\\times 2w^{\\frac{1}{2}}\\\\ =-\\sqrt{1-x^{2}}\\end{aligned}\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right]=\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^{2}}}-\\dfrac{x}{\\sqrt{1-x^{2}}}=\\sin^{-1}x\\) ✓. Why not the others: A/B have a spurious \\(\\dfrac12\\); C has the wrong sign.",
+              "explain": "Put this back into the parts result. Subtracting a negative gives a plus.",
+              "work": "\\(\\begin{aligned}\\int\\sin^{-1}x\\,dx=x\\sin^{-1}x-\\left(-\\sqrt{1-x^{2}}\\right)+c\\\\ =x\\sin^{-1}x+\\sqrt{1-x^{2}}+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating the answer with the product rule and chain rule. We should get back \\(\\sin^{-1}x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left[x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right]\\\\ =\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^{2}}}-\\dfrac{x}{\\sqrt{1-x^{2}}}\\\\ =\\sin^{-1}x\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A/B have a spurious \\(\\dfrac12\\); C has the wrong sign.",
               "work": ""
             },
             {
@@ -19246,20 +19297,28 @@
           "hint": "Parts TWICE with \\(dv=dx\\) both times (\\(v=x\\)). The original integral reappears on the right with a minus sign: solve like an equation \\(I=\\ldots-I\\).",
           "steps": [
             {
-              "explain": "Let \\(I=\\int\\cos(\\ln x)\\,dx\\). First parts: \\(u=\\cos(\\ln x)\\), \\(dv=dx\\), so \\(du=-\\sin(\\ln x)\\cdot\\dfrac1x\\,dx\\), \\(v=x\\).",
+              "explain": "Call the integral \\(I\\). There is no formula for \\(\\cos(\\ln x)\\), so use parts with \\(dv=dx\\).",
+              "work": "\\(\\begin{aligned}I=\\int\\cos(\\ln x)\\,dx\\\\ \\int u\\,dv=uv-\\int v\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Choose \\(u=\\cos(\\ln x)\\) and differentiate with the chain rule. Integrate \\(dv=dx\\).",
+              "work": "\\(\\begin{aligned}du=-\\sin(\\ln x)\\times\\dfrac{1}{x}\\,dx\\\\ v=x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the formula. The \\(x\\) and \\(\\dfrac{1}{x}\\) cancel, and the two minus signs give a plus.",
               "work": "\\(I=x\\cos(\\ln x)+\\int\\sin(\\ln x)\\,dx\\)"
             },
             {
-              "explain": "Second parts on \\(\\int\\sin(\\ln x)\\,dx\\): \\(u=\\sin(\\ln x)\\), \\(dv=dx\\), so \\(du=\\cos(\\ln x)\\cdot\\dfrac1x\\,dx\\), \\(v=x\\).",
-              "work": "\\(\\int\\sin(\\ln x)\\,dx=x\\sin(\\ln x)-\\int\\cos(\\ln x)\\,dx=x\\sin(\\ln x)-I\\)"
+              "explain": "Apply parts again to the new integral, with \\(u=\\sin(\\ln x)\\) and \\(dv=dx\\).",
+              "work": "\\(\\begin{aligned}du=\\cos(\\ln x)\\times\\dfrac{1}{x}\\,dx,\\quad v=x\\\\ \\int\\sin(\\ln x)\\,dx=x\\sin(\\ln x)-\\int\\cos(\\ln x)\\,dx\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute: the original integral \\(I\\) reappears on the right.",
-              "work": "\\(\\begin{aligned}I&=x\\cos(\\ln x)+x\\sin(\\ln x)-I\\\\ 2I&=x\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]\\end{aligned}\\)"
+              "explain": "The last integral is \\(I\\) again. Substitute everything back.",
+              "work": "\\(I=x\\cos(\\ln x)+x\\sin(\\ln x)-I\\)"
             },
             {
-              "explain": "Divide by \\(2\\) and add the constant.",
-              "work": "\\(I=\\dfrac{x}{2}\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]+c\\)"
+              "explain": "Add \\(I\\) to both sides and divide by \\(2\\). Add the constant at the end.",
+              "work": "\\(\\begin{aligned}2I=x\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]\\\\ I=\\dfrac{x}{2}\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]+c\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on \\(\\sin\\); C stops after one step; D forgets the factor \\(x\\).",
@@ -27334,24 +27393,32 @@
           "hint": "Integrate by parts TWICE. First \\(u=x^{n}\\), \\(dv=\\sin x\\,dx\\) (so \\(v=-\\cos x\\)). Then again on the new \\(\\int x^{n-1}\\cos x\\,dx\\). Evaluate the boundary terms at \\(0\\) and \\(\\pi\\): \\(\\sin\\pi=0\\), \\(\\cos\\pi=-1\\), \\(0^{n}=0\\) for \\(n\\ge2\\).",
           "steps": [
             {
-              "explain": "First parts: \\(u=x^{n}\\Rightarrow du=nx^{n-1}dx\\); \\(dv=\\sin x\\,dx\\Rightarrow v=-\\cos x\\).",
+              "explain": "Use integration by parts on \\(I_{n}\\). Choose \\(u=x^{n}\\) because differentiating it lowers the power.",
+              "work": "\\(\\begin{aligned}u=x^{n},\\qquad dv=\\sin x\\,dx\\\\ du=nx^{n-1}\\,dx,\\qquad v=-\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(uv-\\int v\\,du\\).",
               "work": "\\(I_{n}=\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}+n\\int_{0}^{\\pi}x^{n-1}\\cos x\\,dx\\)"
             },
             {
-              "explain": "Boundary term: at \\(\\pi\\): \\(-\\pi^{n}\\cos\\pi=-\\pi^{n}(-1)=\\pi^{n}\\); at \\(0\\): \\(0\\) (since \\(n\\ge2\\)).",
-              "work": "\\(\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}=\\pi^{n}\\)"
+              "explain": "Work out the bracket. At \\(\\pi\\), \\(\\cos\\pi=-1\\). At \\(0\\) the term is zero.",
+              "work": "\\(\\begin{aligned}\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}=-\\pi^{n}(-1)-0\\\\ =\\pi^{n}\\end{aligned}\\)"
             },
             {
-              "explain": "Second parts on \\(J=\\int_{0}^{\\pi}x^{n-1}\\cos x\\,dx\\): \\(u=x^{n-1}\\Rightarrow du=(n-1)x^{n-2}dx\\); \\(dv=\\cos x\\,dx\\Rightarrow v=\\sin x\\).",
+              "explain": "The new integral still has a trigonometric factor, so use parts again with \\(u=x^{n-1}\\).",
+              "work": "\\(du=(n-1)x^{n-2}\\,dx,\\qquad v=\\sin x\\)"
+            },
+            {
+              "explain": "Apply the formula to it.",
               "work": "\\(J=\\left[x^{n-1}\\sin x\\right]_{0}^{\\pi}-(n-1)\\int_{0}^{\\pi}x^{n-2}\\sin x\\,dx\\)"
             },
             {
-              "explain": "\\(\\sin\\pi=0\\) and \\(\\sin0=0\\), so the boundary term vanishes, and the remaining integral is \\(I_{n-2}\\).",
-              "work": "\\(J=-(n-1)I_{n-2}\\)"
+              "explain": "Since \\(\\sin\\pi=0\\) and \\(\\sin 0=0\\), the bracket vanishes. The integral left is \\(I_{n-2}\\).",
+              "work": "\\(J=-(n-1)\\,I_{n-2}\\)"
             },
             {
-              "explain": "Combine: \\(I_{n}=\\pi^{n}+nJ=\\pi^{n}-n(n-1)I_{n-2}\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Put \\(J\\) back into the line for \\(I_{n}\\).",
+              "work": "\\(\\begin{aligned}I_{n}=\\pi^{n}+nJ\\\\ =\\pi^{n}-n(n-1)I_{n-2}\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -27384,16 +27451,24 @@
           "hint": "Apply the reduction formula repeatedly: \\(I_{4}\\to I_{2}\\to I_{0}\\), then compute \\(I_{0}=\\int_{0}^{\\pi}\\sin x\\,dx\\) directly. Substitute back up.",
           "steps": [
             {
-              "explain": "Start at the bottom: \\(I_{0}=\\int_{0}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{0}^{\\pi}=1+1=2\\).",
-              "work": "\\(I_{0}=2\\)"
+              "explain": "The formula links \\(I_{4}\\) to \\(I_{2}\\), and \\(I_{2}\\) to \\(I_{0}\\). So work out \\(I_{0}\\) directly first.",
+              "work": "\\(I_{0}=\\int_{0}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{0}^{\\pi}\\)"
             },
             {
-              "explain": "\\(n=2\\): \\(I_{2}=\\pi^{2}-2(1)I_{0}=\\pi^{2}-4\\).",
-              "work": "\\(I_{2}=\\pi^{2}-2\\cdot1\\cdot2=\\pi^{2}-4\\)"
+              "explain": "Evaluate the limits.",
+              "work": "\\(\\begin{aligned}I_{0}=-\\cos\\pi+\\cos 0\\\\ =1+1=2\\end{aligned}\\)"
             },
             {
-              "explain": "\\(n=4\\): \\(I_{4}=\\pi^{4}-4(3)I_{2}=\\pi^{4}-12I_{2}\\).",
-              "work": "\\(\\begin{aligned}I_{4}&=\\pi^{4}-12\\left(\\pi^{2}-4\\right)\\\\ &=\\pi^{4}-12\\pi^{2}+48\\end{aligned}\\)"
+              "explain": "Use the formula with \\(n=2\\).",
+              "work": "\\(\\begin{aligned}I_{2}=\\pi^{2}-2(1)I_{0}\\\\ =\\pi^{2}-4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the formula with \\(n=4\\).",
+              "work": "\\(\\begin{aligned}I_{4}=\\pi^{4}-4(3)I_{2}\\\\ =\\pi^{4}-12I_{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(I_{2}\\) and expand, watching the sign of \\(-12\\times(-4)\\).",
+              "work": "\\(\\begin{aligned}I_{4}=\\pi^{4}-12(\\pi^{2}-4)\\\\ =\\pi^{4}-12\\pi^{2}+48\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B uses \\(-48\\) (forgot \\(-12\\times-4=+48\\)); C drops the constant; D uses \\(6\\) instead of \\(12=4\\times3\\).",
@@ -34576,24 +34651,32 @@
           "hint": "For each option make the substitution that turns the INSIDE of \\(f\\) into a single variable \\(u\\); change the limits and \\(dx\\), then see whether you land on \\(\\int_{a-b}^{a+b}f(u)\\,du\\). Watch for a flipped sign when \\(u=\\text{const}-x\\).",
           "steps": [
             {
-              "explain": "A: let \\(u=x+a\\): \\(du=dx\\); \\(x=-b\\to u=a-b\\), \\(x=b\\to u=a+b\\). Equal.",
-              "work": "\\(\\int_{-b}^{b}f(x+a)dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
+              "explain": "Each option is an integral from a new variable. Substitute in each one, change the limits too, and see whether we get the target integral back.",
+              "work": "\\(\\text{Target: }\\int_{a-b}^{a+b}f(x)\\,dx\\)"
             },
             {
-              "explain": "B: let \\(u=a-x\\): \\(du=-dx\\); \\(x=-b\\to u=a+b\\), \\(x=b\\to u=a-b\\). The minus sign from \\(du\\) FLIPS the limits back: equal.",
-              "work": "\\(\\int_{-b}^{b}f(a-x)dx=-\\int_{a+b}^{a-b}f(u)du=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
+              "explain": "Option A: let \\(u=x+a\\), so \\(du=dx\\). The limits \\(-b\\) and \\(b\\) become \\(a-b\\) and \\(a+b\\). It is equal.",
+              "work": "\\(\\int_{-b}^{b}f(x+a)\\,dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
             },
             {
-              "explain": "C: let \\(u=a+b-x\\): \\(du=-dx\\); \\(x=2b\\to u=a-b\\), \\(x=0\\to u=a+b\\).",
-              "work": "\\(\\begin{aligned}\\int_{2b}^{0}f(\\mathit{a}+b-x)dx&=-\\int_{\\mathit{a}-b}^{\\mathit{a}+b}f(u)\\,du\\end{aligned}\\)"
+              "explain": "Option B: let \\(u=a-x\\), so \\(du=-dx\\). When \\(x=-b\\), \\(u=a+b\\), and when \\(x=b\\), \\(u=a-b\\).",
+              "work": "\\(\\int_{-b}^{b}f(a-x)\\,dx=-\\int_{a+b}^{a-b}f(u)\\,du\\)"
             },
             {
-              "explain": "In \\(u\\) the limits already run \\(a-b\\to a+b\\) (the right way round) so the minus sign from \\(du=-dx\\) is NOT cancelled: \\(\\text{C}=-\\int_{a-b}^{a+b}f(u)\\,du\\), which is NOT equal to the original.",
-              "work": "\\(\\text{C}=-\\displaystyle\\int_{a-b}^{a+b}f(x)\\,dx\\ne\\int_{a-b}^{a+b}f(x)\\,dx\\)"
+              "explain": "Swapping the limits of an integral changes its sign, which removes the minus. So B is equal.",
+              "work": "\\(-\\int_{a+b}^{a-b}f(u)\\,du=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
             },
             {
-              "explain": "D: let \\(u=a+b+x\\): \\(du=dx\\); \\(x=-2b\\to u=a-b\\), \\(x=0\\to u=a+b\\): equal. So C is the odd one out.",
-              "work": ""
+              "explain": "Option C: let \\(u=a+b-x\\), so \\(du=-dx\\). When \\(x=2b\\), \\(u=a-b\\), and when \\(x=0\\), \\(u=a+b\\).",
+              "work": "\\(\\int_{2b}^{0}f(a+b-x)\\,dx=-\\int_{a-b}^{a+b}f(u)\\,du\\)"
+            },
+            {
+              "explain": "This time the limits already run from \\(a-b\\) to \\(a+b\\), so the minus sign stays. C is the negative of the target.",
+              "work": "\\(\\begin{aligned}\\text{C}=-\\int_{a-b}^{a+b}f(x)\\,dx\\\\ \\ne\\int_{a-b}^{a+b}f(x)\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Option D: let \\(u=a+b+x\\), so \\(du=dx\\). The limits \\(-2b\\) and \\(0\\) become \\(a-b\\) and \\(a+b\\), so D is equal. Only C is different.",
+              "work": "\\(\\int_{-2b}^{0}f(a+b+x)\\,dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",

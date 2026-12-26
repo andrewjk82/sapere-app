@@ -1713,20 +1713,28 @@
           "hint": "Real coefficients \\(\\Rightarrow\\) complex roots come in CONJUGATE pairs. The \\(z\\)-coefficient is \\(0\\), so the sum of products of roots two at a time is \\(0\\): that gives the third root.",
           "steps": [
             {
-              "explain": "The polynomial has real coefficients, so the conjugate \\(1-3i\\) is also a root.",
-              "work": "\\(\\text{roots}:\\ 1+3i,\\ 1-3i,\\ \\beta\\)"
+              "explain": "All coefficients \\(1\\), \\(b\\), \\(0\\), \\(d\\) are real, so complex roots come in conjugate pairs.",
+              "work": "\\(1+3i\\ \\text{is a root}\\ \\Rightarrow\\ 1-3i\\ \\text{is a root}\\)"
             },
             {
-              "explain": "The equation is \\(z^{3}+bz^{2}+0\\cdot z+d=0\\): the sum of the products of the roots taken two at a time equals the coefficient of \\(z\\), which is \\(0\\).",
-              "work": "\\(\\alpha\\bar\\alpha+\\beta(\\alpha+\\bar\\alpha)=0\\)"
+              "explain": "A cubic has three roots. Call the third one \\(\\beta\\). Write the equation with its missing \\(z\\) term shown.",
+              "work": "\\(\\begin{aligned}z^{3}+bz^{2}+0z+d=0\\\\ \\text{roots: }1+3i,\\ 1-3i,\\ \\beta\\end{aligned}\\)"
             },
             {
-              "explain": "\\(\\alpha\\bar\\alpha=|1+3i|^{2}=10\\) and \\(\\alpha+\\bar\\alpha=2\\).",
-              "work": "\\(\\begin{aligned}10+2\\beta&=0\\\\ \\beta&=-5\\end{aligned}\\)"
+              "explain": "The sum of the roots taken two at a time equals the coefficient of \\(z\\), which is \\(0\\).",
+              "work": "\\(\\begin{aligned}\\alpha\\bar{\\alpha}+\\alpha\\beta+\\bar{\\alpha}\\beta=0\\\\ \\alpha\\bar{\\alpha}+\\beta(\\alpha+\\bar{\\alpha})=0\\end{aligned}\\)"
             },
             {
-              "explain": "The other two roots are \\(1-3i\\) and \\(-5\\). Check: \\(\\beta=-5\\) is real, as it should be for a cubic with real coefficients.",
-              "work": "\\(1-3i,\\ \\ -5\\)"
+              "explain": "Work out the product and the sum of the conjugate pair.",
+              "work": "\\(\\begin{aligned}\\alpha\\bar{\\alpha}=1^{2}+3^{2}=10\\\\ \\alpha+\\bar{\\alpha}=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute and solve for \\(\\beta\\).",
+              "work": "\\(\\begin{aligned}10+2\\beta=0\\\\ \\beta=-5\\end{aligned}\\)"
+            },
+            {
+              "explain": "State the other two roots. \\(\\beta\\) is real, as the third root of a real cubic must be.",
+              "work": "\\(1-3i\\quad\\text{and}\\quad -5\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of \\(\\beta\\); C uses \\(-1-3i\\) (not a conjugate); D guesses \\(-3\\).",
@@ -1767,16 +1775,24 @@
           "hint": "For \\(z^{3}+bz^{2}+cz+d=0\\): sum of roots \\(=-b\\) and product of roots \\(=-d\\).",
           "steps": [
             {
-              "explain": "Sum of the roots equals \\(-b\\) (coefficient of \\(z^{2}\\), sign changed).",
-              "work": "\\(\\begin{aligned}(1+3i)+(1-3i)+(-5)&=-3\\\\ -b&=-3\\Rightarrow b=3\\end{aligned}\\)"
+              "explain": "We now know all three roots. For \\(z^{3}+bz^{2}+0z+d=0\\), the sum of the roots is \\(-b\\).",
+              "work": "\\((1+3i)+(1-3i)+(-5)=-b\\)"
             },
             {
-              "explain": "Product of the roots equals \\(-d\\) (for a cubic, \\(-\\dfrac{d}{1}\\)).",
-              "work": "\\(\\begin{aligned}(1+3i)(1-3i)(-5)&=10\\times(-5)=-50\\\\ -d&=-50\\Rightarrow d=50\\end{aligned}\\)"
+              "explain": "The imaginary parts cancel.",
+              "work": "\\(\\begin{aligned}2-5=-b\\\\ -3=-b\\\\ b=3\\end{aligned}\\)"
             },
             {
-              "explain": "Check with \\(z=-5\\): \\((-5)^{3}+3(-5)^{2}+50=-125+75+50=0\\) ✓.",
-              "work": "\\(b=3,\\ d=50\\)"
+              "explain": "The product of the three roots of a cubic is \\(-d\\).",
+              "work": "\\((1+3i)(1-3i)(-5)=-d\\)"
+            },
+            {
+              "explain": "Multiply the conjugate pair first.",
+              "work": "\\(\\begin{aligned}(1+9)(-5)=-50\\\\ -d=-50\\\\ d=50\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check that \\(z=-5\\) satisfies the equation with these values.",
+              "work": "\\(\\begin{aligned}(-5)^{3}+3(-5)^{2}+50\\\\ =-125+75+50\\\\ =0\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B, C, D lose or flip the sign from \\(-b\\) and \\(-d\\).",
@@ -10167,24 +10183,32 @@
           "hint": "The sum looks like a binomial expansion \\((1+x)^{n}=\\sum{}^{n}C_{k}x^{k}\\) with \\(x=-\\cos\\theta\\,e^{i\\theta}\\) (since \\(\\cos k\\theta+i\\sin k\\theta=(e^{i\\theta})^{k}\\)). The \\(1\\) in front is the \\(k=0\\) term. Simplify \\(1-\\cos\\theta\\,e^{i\\theta}\\) using \\(1-\\cos^{2}\\theta=\\sin^{2}\\theta\\).",
           "steps": [
             {
-              "explain": "By de Moivre, \\(\\cos k\\theta+i\\sin k\\theta=\\left(\\cos\\theta+i\\sin\\theta\\right)^{k}=e^{ik\\theta}\\). So each term is \\({}^{n}C_{k}(-1)^{k}\\cos^{k}\\theta\\,e^{ik\\theta}={}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\).",
-              "work": "\\((-1)^{k}\\cos^{k}\\theta\\,e^{ik\\theta}=\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\)"
+              "explain": "Use de Moivre's theorem to write the bracket in each term as a power.",
+              "work": "\\(\\cos k\\theta+i\\sin k\\theta=(e^{i\\theta})^{k}\\)"
             },
             {
-              "explain": "The \\(1\\) in front is the \\(k=0\\) term (\\({}^{n}C_{0}(\\cdot)^{0}=1\\)), so the whole LHS is the binomial expansion of \\(\\left(1+x\\right)^{n}\\) with \\(x=-\\cos\\theta\\,e^{i\\theta}\\).",
-              "work": "\\(\\text{LHS}=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}=\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\)"
+              "explain": "So each term is one number raised to the power \\(k\\).",
+              "work": "\\((-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta\\,e^{ik\\theta}={}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\)"
             },
             {
-              "explain": "Simplify the bracket: \\(1-\\cos\\theta(\\cos\\theta+i\\sin\\theta)=1-\\cos^{2}\\theta-i\\sin\\theta\\cos\\theta=\\sin^{2}\\theta-i\\sin\\theta\\cos\\theta\\).",
-              "work": "\\(1-\\cos\\theta\\,e^{i\\theta}=\\sin\\theta\\left(\\sin\\theta-i\\cos\\theta\\right)\\)"
+              "explain": "The \\(1\\) in front is the \\(k=0\\) term, so the whole left side is a binomial expansion.",
+              "work": "\\(\\begin{aligned}\\text{LHS}=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\\\ =\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\end{aligned}\\)"
             },
             {
-              "explain": "Factor \\(-i\\): \\(\\sin\\theta-i\\cos\\theta=-i\\left(\\cos\\theta+i\\sin\\theta\\right)\\) (check: \\(-i\\cos\\theta-i^{2}\\sin\\theta=-i\\cos\\theta+\\sin\\theta\\) ✓).",
+              "explain": "Simplify inside the bracket, using \\(1-\\cos^{2}\\theta=\\sin^{2}\\theta\\).",
+              "work": "\\(\\begin{aligned}1-\\cos\\theta(\\cos\\theta+i\\sin\\theta)\\\\ =\\sin^{2}\\theta-i\\sin\\theta\\cos\\theta\\\\ =\\sin\\theta(\\sin\\theta-i\\cos\\theta)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take out a factor of \\(-i\\) so that \\(\\cos\\theta+i\\sin\\theta\\) appears.",
+              "work": "\\(\\sin\\theta-i\\cos\\theta=-i(\\cos\\theta+i\\sin\\theta)\\)"
+            },
+            {
+              "explain": "So the bracket is now a product.",
               "work": "\\(1-\\cos\\theta\\,e^{i\\theta}=-i\\sin\\theta\\,e^{i\\theta}\\)"
             },
             {
-              "explain": "Raise to the power \\(n\\) and use de Moivre again \\(\\left(e^{i\\theta}\\right)^{n}=\\cos n\\theta+i\\sin n\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\left(-i\\sin\\theta\\,e^{i\\theta}\\right)^{n}=(-i)^{n}\\sin^{n}\\theta\\,e^{in\\theta}\\\\ &=(-i)^{n}\\sin^{n}\\theta\\left(\\cos n\\theta+i\\sin n\\theta\\right)\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Raise it to the power \\(n\\) and use de Moivre once more.",
+              "work": "\\(\\begin{aligned}\\text{LHS}=(-i)^{n}\\sin^{n}\\theta\\,e^{in\\theta}\\\\ =(-i)^{n}\\sin^{n}\\theta(\\cos n\\theta+i\\sin n\\theta)\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10217,23 +10241,35 @@
           "hint": "\\(S\\) is the REAL PART of the left side of the identity (the real parts are the \\(\\cos k\\theta\\) terms). So \\(S=\\operatorname{Re}\\left[(-i)^{n}\\sin^{n}\\theta\\,(\\cos n\\theta+i\\sin n\\theta)\\right]\\). Work out \\((-i)^{n}\\) for \\(n=4m+1\\) and \\(4m+2\\) (powers of \\(-i\\) repeat every \\(4\\)).",
           "steps": [
             {
-              "explain": "Take real parts of the identity: the real part of \\((-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta(\\cos k\\theta+i\\sin k\\theta)\\) is \\((-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta\\cos k\\theta\\). So the real part of LHS is exactly \\(S\\).",
-              "work": "\\(S=\\operatorname{Re}\\left[(-i)^{n}\\sin^{n}\\theta\\left(\\cos n\\theta+i\\sin n\\theta\\right)\\right]\\)"
+              "explain": "\\(S\\) contains only cosines of multiples of \\(\\theta\\). It is the real part of the sum in the identity, because all the other factors are real.",
+              "work": "\\(S=\\text{Re}\\left[(-i)^{n}\\sin^{n}\\theta(\\cos n\\theta+i\\sin n\\theta)\\right]\\)"
             },
             {
-              "explain": "Powers of \\(-i\\) cycle with period \\(4\\): \\((-i)^{1}=-i\\), \\((-i)^{2}=-1\\), \\((-i)^{3}=i\\), \\((-i)^{4}=1\\). So \\((-i)^{4m+1}=-i\\) and \\((-i)^{4m+2}=-1\\).",
+              "explain": "Powers of \\(-i\\) repeat every four.",
+              "work": "\\(\\begin{aligned}(-i)^{1}=-i,\\quad(-i)^{2}=-1\\\\ (-i)^{3}=i,\\quad(-i)^{4}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use this to reduce the two cases.",
               "work": "\\((-i)^{4m+1}=-i,\\qquad(-i)^{4m+2}=-1\\)"
             },
             {
-              "explain": "Case \\(n=4m+1\\): \\((-i)(\\cos n\\theta+i\\sin n\\theta)=-i\\cos n\\theta+\\sin n\\theta\\); real part \\(=\\sin n\\theta\\).",
-              "work": "\\(S=\\sin^{n}\\theta\\,\\sin n\\theta\\)"
+              "explain": "Case \\(n=4m+1\\): multiply out with \\(i^{2}=-1\\) and keep the real part.",
+              "work": "\\(\\begin{aligned}-i(\\cos n\\theta+i\\sin n\\theta)=\\sin n\\theta-i\\cos n\\theta\\\\ S=\\sin^{n}\\theta\\,\\sin n\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Case \\(n=4m+2\\): \\((-1)(\\cos n\\theta+i\\sin n\\theta)=-\\cos n\\theta-i\\sin n\\theta\\); real part \\(=-\\cos n\\theta\\).",
-              "work": "\\(S=-\\sin^{n}\\theta\\,\\cos n\\theta\\)"
+              "explain": "Case \\(n=4m+2\\): multiply by \\(-1\\) and keep the real part.",
+              "work": "\\(\\begin{aligned}-(\\cos n\\theta+i\\sin n\\theta)=-\\cos n\\theta-i\\sin n\\theta\\\\ S=-\\sin^{n}\\theta\\,\\cos n\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Check \\(n=1\\) (\\(m=0\\)): \\(S=1-\\cos^{2}\\theta=\\sin^{2}\\theta=\\sin^{1}\\theta\\sin\\theta\\) ✓. Check \\(n=2\\) at \\(\\theta=\\dfrac\\pi2\\): \\(S=1\\); formula \\(-\\sin^{2}\\dfrac\\pi2\\cos\\pi=1\\) ✓. Why not the others: they swap \\(\\sin\\)/\\(\\cos\\) or drop the sign from \\((-i)^{4m+2}=-1\\).",
+              "explain": "Check the first case with \\(n=1\\) against the original sum.",
+              "work": "\\(\\begin{aligned}S=1-\\cos^{2}\\theta=\\sin^{2}\\theta\\\\ \\sin^{1}\\theta\\,\\sin\\theta=\\sin^{2}\\theta\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the second case with \\(n=2\\) and \\(\\theta=\\dfrac{\\pi}{2}\\).",
+              "work": "\\(S=1,\\qquad -\\sin^{2}\\dfrac{\\pi}{2}\\cos\\pi=1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: they swap \\(\\sin\\)/\\(\\cos\\) or drop the sign from \\((-i)^{4m+2}=-1\\).",
               "work": ""
             },
             {
