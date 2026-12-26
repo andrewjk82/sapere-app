@@ -1393,20 +1393,28 @@
           "hint": "Three points are collinear when \\(\\overrightarrow{AC}\\) is a SCALAR MULTIPLE of \\(\\overrightarrow{AB}\\). Find both vectors with (end) \\(-\\) (start), then compare components.",
           "steps": [
             {
-              "explain": "\\(A=(1,-1,0)\\), \\(B=(0,-3,-1)\\), \\(C=(2,a,b)\\). Compute \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
-              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}-1\\\\-2\\\\-1\\end{pmatrix},\\qquad\\overrightarrow{AC}=\\begin{pmatrix}1\\\\ a+1\\\\ b\\end{pmatrix}\\)"
+              "explain": "Collinear points mean the two vectors from A are parallel to each other.",
+              "work": "\\(\\overrightarrow{AC}=k\\,\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "Collinear: \\(\\overrightarrow{AC}=k\\overrightarrow{AB}\\). The first components give \\(k\\): \\(1=-k\\).",
-              "work": "\\(k=-1\\)"
+              "explain": "Subtract the position of A from that of B to get the first vector.",
+              "work": "\\(\\overrightarrow{AB}=(0,-3,-1)-(1,-1,0)=(-1,-2,-1)\\)"
             },
             {
-              "explain": "Second component: \\(a+1=-1(-2)=2\\). Third component: \\(b=-1(-1)=1\\).",
-              "work": "\\(a=1,\\qquad b=1\\)"
+              "explain": "Subtract the position of A from that of C in the same way.",
+              "work": "\\(\\overrightarrow{AC}=(2-1,\\ a+1,\\ b)=(1,\\ a+1,\\ b)\\)"
             },
             {
-              "explain": "Check: \\(\\overrightarrow{AC}=\\begin{pmatrix}1\\\\ 2\\\\ 1\\end{pmatrix}=-\\overrightarrow{AB}\\) ✓ (all three components match).",
-              "work": ""
+              "explain": "The first components are fully known, so they give the multiplier.",
+              "work": "\\(1=-k,\\qquad k=-1\\)"
+            },
+            {
+              "explain": "Use this multiplier on the second components to find a.",
+              "work": "\\(a+1=-1\\times(-2)=2,\\qquad a=1\\)"
+            },
+            {
+              "explain": "Use it again on the third components to find b.",
+              "work": "\\(b=-1\\times(-1)=1\\)"
             },
             {
               "explain": "Why not the others: A, B, C each have a sign error in \\(a\\) or \\(b\\) (they do not satisfy \\(\\overrightarrow{AC}=-\\overrightarrow{AB}\\)).",
@@ -1447,16 +1455,24 @@
           "hint": "A line through the point \\((x_{0},y_{0},z_{0})\\) with direction \\((d_{1},d_{2},d_{3})\\) is \\(x=x_{0}+\\lambda d_{1}\\), \\(y=y_{0}+\\lambda d_{2}\\), \\(z=z_{0}+\\lambda d_{3}\\).",
           "steps": [
             {
-              "explain": "Point \\((-2,1,2)\\); direction \\(\\underset{\\sim}{v}=(2,-1,3)\\).",
+              "explain": "A line is fixed by one point and a direction, both given here.",
               "work": "\\((x_{0},y_{0},z_{0})=(-2,1,2),\\quad(d_{1},d_{2},d_{3})=(2,-1,3)\\)"
             },
             {
-              "explain": "Add \\(\\lambda\\) times each direction component to the point's coordinates.",
-              "work": "\\(\\begin{aligned}&x&=-2+2\\lambda=2\\lambda-2\\\\ &y&=1-\\lambda\\\\ &z&=2+3\\lambda=3\\lambda+2\\end{aligned}\\)"
+              "explain": "Start at the x value of the point and add lambda lots of the direction.",
+              "work": "\\(x=-2+2\\lambda\\)"
             },
             {
-              "explain": "Check: \\(\\lambda=0\\) gives the point \\((-2,1,2)\\) ✓.",
-              "work": ""
+              "explain": "Do the same for y, whose direction component is negative one.",
+              "work": "\\(y=1-\\lambda\\)"
+            },
+            {
+              "explain": "Do the same for z, whose direction component is three.",
+              "work": "\\(z=2+3\\lambda\\)"
+            },
+            {
+              "explain": "Reorder the terms so the equations look like the chosen option.",
+              "work": "\\(x=2\\lambda-2,\\ y=1-\\lambda,\\ z=3\\lambda+2\\)"
             },
             {
               "explain": "Why not the others: B uses the point's coordinates with the wrong signs; C reverses the direction; D has \\(+\\lambda\\) in \\(y\\) (the \\(j\\)-component of \\(\\underset{\\sim}{v}\\) is \\(-1\\)).",
@@ -1497,20 +1513,28 @@
           "hint": "A point is on the line only if ONE value of \\(\\lambda\\) satisfies all three equations at the same time. Solve each equation for \\(\\lambda\\) and compare.",
           "steps": [
             {
-              "explain": "Point \\((1,2,3)\\): solve each equation for \\(\\lambda\\).",
-              "work": "\\(1=2\\lambda-2\\Rightarrow\\lambda=\\dfrac{3}{2};\\quad2=1-\\lambda\\Rightarrow\\lambda=-1;\\quad3=3\\lambda+2\\Rightarrow\\lambda=\\dfrac{1}{3}\\)"
+              "explain": "A point is on the line only if one lambda fits all coordinates, so test x first.",
+              "work": "\\(1=2\\lambda-2\\Rightarrow\\lambda=\\dfrac32\\)"
             },
             {
-              "explain": "The three values of \\(\\lambda\\) are different, so \\((1,2,3)\\) does NOT lie on the line.",
-              "work": "\\(\\dfrac{3}{2}\\ne-1\\ne\\dfrac{1}{3}\\)"
+              "explain": "Now solve the y equation of the first point for lambda.",
+              "work": "\\(2=1-\\lambda\\Rightarrow\\lambda=-1\\)"
             },
             {
-              "explain": "Point \\((-6,3,-4)\\): solve each equation for \\(\\lambda\\).",
-              "work": "\\(-6=2\\lambda-2\\Rightarrow\\lambda=-2;\\quad3=1-\\lambda\\Rightarrow\\lambda=-2;\\quad-4=3\\lambda+2\\Rightarrow\\lambda=-2\\)"
+              "explain": "Then solve the z equation of the first point for lambda.",
+              "work": "\\(3=3\\lambda+2\\Rightarrow\\lambda=\\dfrac13\\)"
             },
             {
-              "explain": "All three give \\(\\lambda=-2\\), so \\((-6,3,-4)\\) DOES lie on the line.",
-              "work": "\\(\\lambda=-2\\ \\text{for all three}\\)"
+              "explain": "The three values of lambda disagree, so the first point is not on the line.",
+              "work": "\\(\\dfrac32\\ne-1\\ne\\dfrac13\\)"
+            },
+            {
+              "explain": "Repeat the test for the second point with its x and y coordinates.",
+              "work": "\\(-6=2\\lambda-2\\Rightarrow\\lambda=-2,\\ \\ 3=1-\\lambda\\Rightarrow\\lambda=-2\\)"
+            },
+            {
+              "explain": "The z coordinate agrees as well, so the second point lies on the line.",
+              "work": "\\(-4=3\\lambda+2\\Rightarrow\\lambda=-2\\)"
             },
             {
               "explain": "Why not the others: B swaps the points; C ignores that \\((1,2,3)\\) gives three different \\(\\lambda\\); D misses that \\((-6,3,-4)\\) fits all three equations.",
@@ -7913,28 +7937,32 @@
           "hint": "Intersection: set the \\(x\\)-, \\(y\\)- and \\(z\\)-components equal (use different parameters \\(\\lambda\\) and \\(\\mu\\)); solve two equations and CHECK the third. Perpendicular: the DOT PRODUCT of the direction vectors is zero.",
           "steps": [
             {
-              "explain": "Equate the components of the two lines.",
-              "work": "\\(\\begin{aligned}&3+2\\lambda&=-1+\\mu\\quad(1)\\\\ &2-\\lambda&=1+\\mu\\quad(2)\\\\ &-1+\\lambda&=-\\mu\\quad(3)\\end{aligned}\\)"
+              "explain": "An intersection point satisfies both equations, so equate the three components.",
+              "work": "\\(\\begin{aligned}3+2\\lambda=-1+\\mu\\quad(1)\\\\ 2-\\lambda=1+\\mu\\quad(2)\\\\ -1+\\lambda=-\\mu\\quad(3)\\end{aligned}\\)"
             },
             {
-              "explain": "From (3): \\(\\mu=1-\\lambda\\). Substitute into (1): \\(3+2\\lambda=-1+1-\\lambda\\), so \\(3\\lambda=-3\\).",
-              "work": "\\(\\lambda=-1,\\qquad\\mu=1-(-1)=2\\)"
+              "explain": "The third equation is the simplest, so use it to express mu.",
+              "work": "\\(\\mu=1-\\lambda\\)"
             },
             {
-              "explain": "CHECK in (2): left \\(2-(-1)=3\\); right \\(1+2=3\\) ✓. All three equations hold, so the lines intersect.",
-              "work": "\\(\\text{(2): }3=3\\ \\checkmark\\)"
+              "explain": "Substitute this into the first equation and solve for lambda.",
+              "work": "\\(3+2\\lambda=-\\lambda,\\qquad\\lambda=-1\\)"
             },
             {
-              "explain": "Point of intersection: put \\(\\lambda=-1\\) in \\(L_{1}\\) (or \\(\\mu=2\\) in \\(L_{2}\\)).",
-              "work": "\\(\\begin{pmatrix}3-2\\\\ 2+1\\\\-1-1\\end{pmatrix}=\\begin{pmatrix}1\\\\ 3\\\\-2\\end{pmatrix}\\)"
+              "explain": "Find mu, then confirm with the second equation, which has not been used.",
+              "work": "\\(\\mu=2,\\qquad2-(-1)=3=1+2\\ \\checkmark\\)"
             },
             {
-              "explain": "Perpendicular: dot product of the direction vectors.",
-              "work": "\\(\\begin{pmatrix}2\\\\-1\\\\ 1\\end{pmatrix}\\cdot\\begin{pmatrix}1\\\\ 1\\\\-1\\end{pmatrix}=2-1-1=0\\)"
+              "explain": "Put lambda into the first line to get the point of intersection.",
+              "work": "\\((3-2,\\ 2+1,\\ -1-1)=(1,\\ 3,\\ -2)\\)"
             },
             {
-              "explain": "Since the dot product is 0, the lines are perpendicular. They intersect at \\((1,3,-2)\\).",
-              "work": ""
+              "explain": "Perpendicular lines have direction vectors with zero dot product, so calculate it.",
+              "work": "\\((2,-1,1)\\cdot(1,1,-1)=2-1-1=0\\)"
+            },
+            {
+              "explain": "Both facts are now shown, including the coordinates of the point.",
+              "work": "\\(\\text{intersection }(1,3,-2)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -20879,20 +20907,24 @@
           "hint": "In a rectangle \\(OABC\\) the adjacent sides \\(\\overrightarrow{OA}\\) and \\(\\overrightarrow{OC}\\) meet at a RIGHT ANGLE, so their DOT PRODUCT is zero.",
           "steps": [
             {
-              "explain": "Right angle at \\(O\\): \\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=0\\).",
-              "work": "\\(\\begin{pmatrix}3\\\\-2\\\\ 2\\end{pmatrix}\\cdot\\begin{pmatrix}6\\\\ 4\\\\ a\\end{pmatrix}=0\\)"
+              "explain": "Adjacent sides of a rectangle meet at a right angle, so their dot product vanishes.",
+              "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=0\\)"
             },
             {
-              "explain": "Multiply matching components and add.",
-              "work": "\\(3(6)+(-2)(4)+2(a)=18-8+2a=10+2a\\)"
+              "explain": "Write both of the adjacent sides using their components.",
+              "work": "\\((3,-2,2)\\cdot(6,4,a)=0\\)"
             },
             {
-              "explain": "Set equal to zero and solve.",
-              "work": "\\(10+2a=0\\ \\Rightarrow\\ a=-5\\)"
+              "explain": "Multiply the matching components and add the three products.",
+              "work": "\\(3\\times6+(-2)\\times4+2a=0\\)"
             },
             {
-              "explain": "Check: \\(18-8+2(-5)=0\\) ✓.",
-              "work": ""
+              "explain": "Simplify the two known products into a single constant.",
+              "work": "\\(18-8+2a=0,\\qquad10+2a=0\\)"
+            },
+            {
+              "explain": "Solve this linear equation to find the unknown constant.",
+              "work": "\\(a=-5\\)"
             },
             {
               "explain": "Why not the others: \\(-2\\), \\(-3\\), \\(-6\\) give \\(10+2a=6,\\ 4,\\ -2\\), not 0.",
@@ -20933,24 +20965,28 @@
           "hint": "The LARGEST angle is opposite the LONGEST side. Find the three side lengths squared first. Then use the dot product at that vertex (careful: both vectors must START at the vertex).",
           "steps": [
             {
-              "explain": "Side lengths squared: \\(PQ^{2}=(3-6)^{2}+(1-3)^{2}+(1+4)^{2}=9+4+25=38\\); \\(QR^{2}=1+4+4=9\\); \\(PR^{2}=16+16+49=81\\).",
+              "explain": "Find the squared length of each side so they can be compared without roots.",
               "work": "\\(PQ^{2}=38,\\quad QR^{2}=9,\\quad PR^{2}=81\\)"
             },
             {
-              "explain": "The longest side is \\(PR\\) (\\(81\\)), so the largest angle is at \\(Q\\), opposite \\(PR\\). Vectors from \\(Q\\): \\(\\overrightarrow{QP}=(3,2,-5)\\) and \\(\\overrightarrow{QR}=(-1,-2,2)\\).",
-              "work": "\\(\\overrightarrow{QP}\\cdot\\overrightarrow{QR}=3(-1)+2(-2)+(-5)(2)=-3-4-10=-17\\)"
+              "explain": "The largest angle is opposite the longest side, which is PR.",
+              "work": "\\(\\angle PQR\\)"
             },
             {
-              "explain": "Lengths: \\(\\left|\\overrightarrow{QP}\\right|=\\sqrt{38}\\), \\(\\left|\\overrightarrow{QR}\\right|=3\\).",
-              "work": "\\(\\cos Q=\\dfrac{-17}{3\\sqrt{38}}\\approx-0.9193\\)"
+              "explain": "The angle at Q lies between the two vectors that start at Q.",
+              "work": "\\(\\overrightarrow{QP}=(3,2,-5),\\qquad\\overrightarrow{QR}=(-1,-2,2)\\)"
             },
             {
-              "explain": "Inverse cosine (the NEGATIVE cosine means an obtuse angle).",
-              "work": "\\(\\angle PQR\\approx156.817^{\\circ}=156^{\\circ}49'\\)"
+              "explain": "Multiply matching components of these vectors to get the dot product.",
+              "work": "\\(\\overrightarrow{QP}\\cdot\\overrightarrow{QR}=-3-4-10=-17\\)"
             },
             {
-              "explain": "Check with the cosine rule: \\(\\cos Q=\\dfrac{PQ^{2}+QR^{2}-PR^{2}}{2\\cdot PQ\\cdot QR}=\\dfrac{38+9-81}{6\\sqrt{38}}=\\dfrac{-34}{6\\sqrt{38}}\\) ✓ (same value).",
-              "work": ""
+              "explain": "Divide by the product of the two lengths to get the cosine.",
+              "work": "\\(\\cos Q=\\dfrac{-17}{\\sqrt{38}\\times3}\\approx-0.9193\\)"
+            },
+            {
+              "explain": "Take the inverse cosine, then turn the decimal part into minutes.",
+              "work": "\\(Q\\approx156.817^{\\circ}=156^{\\circ}49'\\)"
             },
             {
               "explain": "Why not the others: B (\\(23^{\\circ}11'\\)) is the supplement, from using \\(\\overrightarrow{PQ}\\) and \\(\\overrightarrow{QR}\\) (vectors not both from \\(Q\\)); C and D are not obtained from \\(\\cos Q=-0.919\\).",
@@ -28782,27 +28818,34 @@
           "hint": "The foot of an altitude is a PROJECTION: \\(E\\) is the foot of the perpendicular from \\(B\\) onto \\(OA\\), so \\(|OE|=\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}\\) (length of the projection of \\(\\underset{\\sim}{b}\\) on \\(\\underset{\\sim}{a}\\)). Similarly for \\(F\\) with the roles swapped.",
           "steps": [
             {
-              "explain": "Midpoints: \\(\\overrightarrow{OM}=\\dfrac{1}{2}\\underset{\\sim}{a}\\) and \\(\\overrightarrow{ON}=\\dfrac{1}{2}\\underset{\\sim}{b}\\), so their lengths are half the sides.",
-              "work": "\\(|OM|=\\dfrac{1}{2}|\\underset{\\sim}{a}|,\\qquad|ON|=\\dfrac{1}{2}|\\underset{\\sim}{b}|\\)"
-            },
-            {
-              "explain": "\\(E\\) is the foot of the altitude from \\(B\\) to the line \\(OA\\) (direction \\(\\underset{\\sim}{a}\\)): \\(\\overrightarrow{OE}\\) is the projection of \\(\\underset{\\sim}{b}\\) onto \\(\\underset{\\sim}{a}\\), so its length is the scalar projection \\(\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}\\).",
-              "work": "\\(|OE|=\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}\\)"
-            },
-            {
-              "explain": "\\(F\\) is the foot of the altitude from \\(A\\) to the line \\(OB\\) (direction \\(\\underset{\\sim}{b}\\)): \\(\\overrightarrow{OF}\\) is the projection of \\(\\underset{\\sim}{a}\\) onto \\(\\underset{\\sim}{b}\\).",
-              "work": "\\(|OF|=\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{b}|}\\)",
+              "explain": "M and N are midpoints, so each distance is half of the full side.",
+              "work": "\\(|OM|=\\dfrac12|a|,\\qquad|ON|=\\dfrac12|b|\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -27 380 327\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,250.0 325.0,250.0 253.5,-3.0\" fill=\"#c4cae5\" fill-opacity=\"0.35\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"253.5\" y1=\"-3.0\" x2=\"253.5\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"250.0\" x2=\"158.0\" y2=\"115.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polyline points=\"244.5,250.0 244.5,241.0 253.5,241.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"187.5\" y2=\"250.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"253.5\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"151.8\" y2=\"123.5\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"158.0\" y2=\"115.7\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"250.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"264.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"325.0\" cy=\"250.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"333.0\" y=\"264.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"253.5\" cy=\"-3.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"257.5\" y=\"-11.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"253.5\" cy=\"250.0\" r=\"4\" fill=\"#047857\"/><text x=\"259.5\" y=\"266.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"158.0\" cy=\"115.7\" r=\"4\" fill=\"#dc2626\"/><text x=\"146.0\" y=\"107.7\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><circle cx=\"187.5\" cy=\"250.0\" r=\"4\" fill=\"#d97706\"/><text x=\"187.5\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"151.8\" cy=\"123.5\" r=\"4\" fill=\"#d97706\"/><text x=\"139.8\" y=\"137.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">N</text><text x=\"313.5\" y=\"17.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Not to scale</text></svg>"
               }
             },
             {
-              "explain": "Multiply: in each product the length of the side cancels, leaving half the SAME dot product.",
-              "work": "\\(|OM||OE|=\\dfrac{1}{2}|\\underset{\\sim}{a}|\\cdot\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|}=\\dfrac{1}{2}|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|\\)"
+              "explain": "E is the foot of the altitude, so OE is the projection of b onto a.",
+              "work": "\\(|OE|=\\dfrac{|a\\cdot b|}{|a|}\\)"
             },
             {
-              "explain": "Second product.",
-              "work": "\\(|ON||OF|=\\dfrac{1}{2}|\\underset{\\sim}{b}|\\cdot\\dfrac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{b}|}=\\dfrac{1}{2}|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|=|OM||OE|\\)"
+              "explain": "F is the other foot, so OF is the projection of a onto b.",
+              "work": "\\(|OF|=\\dfrac{|a\\cdot b|}{|b|}\\)"
+            },
+            {
+              "explain": "Multiply OM by OE, and the length of a cancels.",
+              "work": "\\(|OM||OE|=\\dfrac12|a|\\times\\dfrac{|a\\cdot b|}{|a|}=\\dfrac12|a\\cdot b|\\)"
+            },
+            {
+              "explain": "Multiply ON by OF, and the length of b cancels.",
+              "work": "\\(|ON||OF|=\\dfrac12|b|\\times\\dfrac{|a\\cdot b|}{|b|}=\\dfrac12|a\\cdot b|\\)"
+            },
+            {
+              "explain": "Both products equal half the same dot product, so they are equal.",
+              "work": "\\(|OM||OE|=|ON||OF|\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -27 380 327\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,250.0 325.0,250.0 253.5,-3.0\" fill=\"#c4cae5\" fill-opacity=\"0.35\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"253.5\" y1=\"-3.0\" x2=\"253.5\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"250.0\" x2=\"158.0\" y2=\"115.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polyline points=\"244.5,250.0 244.5,241.0 253.5,241.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"187.5\" y2=\"250.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"253.5\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"151.8\" y2=\"123.5\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"158.0\" y2=\"115.7\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"250.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"264.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"325.0\" cy=\"250.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"333.0\" y=\"264.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"253.5\" cy=\"-3.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"257.5\" y=\"-11.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"253.5\" cy=\"250.0\" r=\"4\" fill=\"#047857\"/><text x=\"259.5\" y=\"266.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"158.0\" cy=\"115.7\" r=\"4\" fill=\"#dc2626\"/><text x=\"146.0\" y=\"107.7\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><circle cx=\"187.5\" cy=\"250.0\" r=\"4\" fill=\"#d97706\"/><text x=\"187.5\" y=\"268.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"151.8\" cy=\"123.5\" r=\"4\" fill=\"#d97706\"/><text x=\"139.8\" y=\"137.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">N</text><text x=\"313.5\" y=\"17.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Not to scale</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B projects onto the wrong vector; C claims \\(OE=OF\\), which is false in general (the diagram is not isosceles); D confuses \\(\\overrightarrow{OE}\\) with the vector perpendicular to \\(\\underset{\\sim}{a}\\) (\\(\\overrightarrow{BE}\\) is perpendicular to \\(\\underset{\\sim}{a}\\), not \\(\\overrightarrow{OE}\\)).",
@@ -28846,19 +28889,30 @@
           "hint": "Parallel vectors are scalar multiples of each other. The SIGN of the scalar depends on whether the vectors point the same way (positive) or opposite ways (negative). Look at the diagram: which way does each vector point from the diameter?",
           "steps": [
             {
-              "explain": "The lines through \\(C\\) and \\(D\\) are PARALLEL, so the vector \\(\\overrightarrow{DQ}\\) along its line is a scalar multiple of the vector \\(\\overrightarrow{CP}\\) along the other line.",
-              "work": "\\(\\overrightarrow{DQ}\\parallel\\overrightarrow{CP}\\ \\Rightarrow\\ \\overrightarrow{DQ}=\\lambda\\underset{\\sim}{p}\\)"
-            },
-            {
-              "explain": "Direction: both \\(\\overrightarrow{CP}\\) and \\(\\overrightarrow{DQ}\\) go from a point on the diameter UP to the semicircle, i.e. in the SAME direction (the same side of \\(AB\\)). So the scalar is positive.",
-              "work": "\\(\\lambda>0\\)",
+              "explain": "The question states that the lines through C and D are parallel.",
+              "work": "\\(\\overrightarrow{DQ}\\parallel\\overrightarrow{CP}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><clipPath id=\"kb\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"205\"/></clipPath><g clip-path=\"url(#kb)\"><circle cx=\"200.0\" cy=\"205.0\" r=\"95\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/></g><line x1=\"95.0\" y1=\"205.0\" x2=\"305.0\" y2=\"205.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"152.5\" y1=\"205.0\" x2=\"135.1\" y2=\"135.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"135.1\" y1=\"135.6\" x2=\"132.7\" y2=\"144.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"135.1\" y1=\"135.6\" x2=\"141.4\" y2=\"142.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"247.5\" y1=\"205.0\" x2=\"224.6\" y2=\"113.2\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"224.6\" y1=\"113.2\" x2=\"222.1\" y2=\"121.9\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"224.6\" y1=\"113.2\" x2=\"230.8\" y2=\"119.7\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"205.0\" x2=\"152.5\" y2=\"205.0\" stroke=\"#d97706\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"176.2\" y=\"221.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">c</text><line x1=\"200.0\" y1=\"205.0\" x2=\"135.1\" y2=\"135.6\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"200.0\" y1=\"205.0\" x2=\"224.6\" y2=\"113.2\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"219.0\" y=\"157.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">r</text><text x=\"138.5\" y=\"162.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">p</text><text x=\"263.5\" y=\"162.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">λp</text><circle cx=\"105.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"152.5\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"152.5\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"247.5\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"247.5\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"295.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"295.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"135.1\" cy=\"135.6\" r=\"4.4\" fill=\"#3b4ea8\"/><text x=\"123.1\" y=\"131.6\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"224.6\" cy=\"113.2\" r=\"4.4\" fill=\"#3b4ea8\"/><text x=\"236.6\" y=\"109.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Q</text><line x1=\"125.8\" y1=\"211.0\" x2=\"131.8\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"268.2\" y1=\"211.0\" x2=\"274.2\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>"
               }
             },
             {
-              "explain": "The two lengths are generally DIFFERENT (\\(CP\\ne DQ\\) unless the lines are perpendicular to \\(AB\\)), so \\(\\lambda\\) is not necessarily 1.",
-              "work": ""
+              "explain": "Any two parallel vectors are scalar multiples of each other.",
+              "work": "\\(\\overrightarrow{DQ}=\\lambda\\overrightarrow{CP}\\)"
+            },
+            {
+              "explain": "The vector CP has already been named p, so substitute that name.",
+              "work": "\\(\\overrightarrow{DQ}=\\lambda p\\)"
+            },
+            {
+              "explain": "P and Q are both on the semicircle above the diameter, so both arrows point upwards.",
+              "work": "\\(\\text{same direction}\\)"
+            },
+            {
+              "explain": "Vectors pointing the same way need a positive multiplier.",
+              "work": "\\(\\lambda>0\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><clipPath id=\"kb\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"205\"/></clipPath><g clip-path=\"url(#kb)\"><circle cx=\"200.0\" cy=\"205.0\" r=\"95\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/></g><line x1=\"95.0\" y1=\"205.0\" x2=\"305.0\" y2=\"205.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"152.5\" y1=\"205.0\" x2=\"135.1\" y2=\"135.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"135.1\" y1=\"135.6\" x2=\"132.7\" y2=\"144.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"135.1\" y1=\"135.6\" x2=\"141.4\" y2=\"142.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"247.5\" y1=\"205.0\" x2=\"224.6\" y2=\"113.2\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"224.6\" y1=\"113.2\" x2=\"222.1\" y2=\"121.9\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"224.6\" y1=\"113.2\" x2=\"230.8\" y2=\"119.7\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"205.0\" x2=\"152.5\" y2=\"205.0\" stroke=\"#d97706\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><text x=\"176.2\" y=\"221.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">c</text><line x1=\"200.0\" y1=\"205.0\" x2=\"135.1\" y2=\"135.6\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"200.0\" y1=\"205.0\" x2=\"224.6\" y2=\"113.2\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"219.0\" y=\"157.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">r</text><text x=\"138.5\" y=\"162.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">p</text><text x=\"263.5\" y=\"162.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">λp</text><circle cx=\"105.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"152.5\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"152.5\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"200.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"247.5\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"247.5\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"295.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"295.0\" y=\"222.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"135.1\" cy=\"135.6\" r=\"4.4\" fill=\"#3b4ea8\"/><text x=\"123.1\" y=\"131.6\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"224.6\" cy=\"113.2\" r=\"4.4\" fill=\"#3b4ea8\"/><text x=\"236.6\" y=\"109.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Q</text><line x1=\"125.8\" y1=\"211.0\" x2=\"131.8\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"268.2\" y1=\"211.0\" x2=\"274.2\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>"
+              }
             },
             {
               "explain": "Why not the others: B assumes \\(CP=DQ\\) (only true when the lines are perpendicular to \\(AB\\)); C confuses the direction (the lines are not perpendicular to \\(AB\\)); D reverses the direction of \\(\\overrightarrow{DQ}\\).",
@@ -28902,24 +28956,32 @@
           "hint": "Both \\(P\\) and \\(Q\\) lie on the same circle (centre \\(O\\)), so \\(|\\overrightarrow{OP}|=|\\overrightarrow{OQ}|\\). Write each position vector with \\(\\underset{\\sim}{c}\\), \\(\\underset{\\sim}{p}\\), \\(\\lambda\\) using the given facts (\\(\\overrightarrow{OD}=-\\underset{\\sim}{c}\\) since \\(AC=BD\\)). Square both sides and expand with dot products.",
           "steps": [
             {
-              "explain": "\\(C\\) and \\(D\\) are the same distance from the centre but on opposite sides (\\(AC=BD\\), \\(O\\) midpoint), so \\(\\overrightarrow{OD}=-\\underset{\\sim}{c}\\).",
-              "work": "\\(\\overrightarrow{OD}=-\\underset{\\sim}{c}\\)"
+              "explain": "C and D are equally far from the ends, so they are opposite about the centre.",
+              "work": "\\(\\overrightarrow{OD}=-c\\)"
             },
             {
-              "explain": "Position vectors of \\(P\\) and \\(Q\\): \\(\\overrightarrow{OP}=\\overrightarrow{OC}+\\overrightarrow{CP}\\) and \\(\\overrightarrow{OQ}=\\overrightarrow{OD}+\\overrightarrow{DQ}\\).",
-              "work": "\\(\\overrightarrow{OP}=\\underset{\\sim}{c}+\\underset{\\sim}{p},\\qquad\\overrightarrow{OQ}=-\\underset{\\sim}{c}+\\lambda\\underset{\\sim}{p}\\)"
+              "explain": "Travel from O to the diameter point and then up to the curve.",
+              "work": "\\(\\overrightarrow{OP}=c+p,\\qquad\\overrightarrow{OQ}=-c+\\lambda p\\)"
             },
             {
-              "explain": "\\(P\\) and \\(Q\\) are on the circle, so \\(|OP|^{2}=|OQ|^{2}\\). Expand both using \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}=u^{2}+2\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}+v^{2}\\).",
-              "work": "\\(c^{2}+2\\underset{\\sim}{c}\\cdot\\underset{\\sim}{p}+p^{2}=c^{2}-2\\lambda\\,\\underset{\\sim}{c}\\cdot\\underset{\\sim}{p}+\\lambda^{2}p^{2}\\)"
+              "explain": "P and Q are both on the circle, so they are the same distance from O.",
+              "work": "\\(|c+p|^{2}=|-c+\\lambda p|^{2}\\)"
             },
             {
-              "explain": "Cancel \\(c^{2}\\) and collect: \\(2(1+\\lambda)\\,\\underset{\\sim}{c}\\cdot\\underset{\\sim}{p}+\\left(1-\\lambda^{2}\\right)p^{2}=0\\).",
-              "work": "\\(2(1+\\lambda)\\,\\underset{\\sim}{c}\\cdot\\underset{\\sim}{p}+(1-\\lambda)(1+\\lambda)\\,\\underset{\\sim}{p}\\cdot\\underset{\\sim}{p}=0\\)"
+              "explain": "Expand both sides using the dot product of each vector with itself.",
+              "work": "\\(c^{2}+2c\\cdot p+p^{2}=c^{2}-2\\lambda c\\cdot p+\\lambda^{2}p^{2}\\)"
             },
             {
-              "explain": "Factor out \\((1+\\lambda)\\), which is positive (\\(\\lambda>0\\)), so we may divide by it.",
-              "work": "\\((1-\\lambda)\\,\\underset{\\sim}{p}\\cdot\\underset{\\sim}{p}+2\\,\\underset{\\sim}{c}\\cdot\\underset{\\sim}{p}=0\\)"
+              "explain": "Cancel c squared from both sides and collect the remaining terms.",
+              "work": "\\(2(1+\\lambda)c\\cdot p+(1-\\lambda)(1+\\lambda)p^{2}=0\\)"
+            },
+            {
+              "explain": "Both terms share a bracket, so take it out as a common factor.",
+              "work": "\\((1+\\lambda)\\left[(1-\\lambda)p^{2}+2c\\cdot p\\right]=0\\)"
+            },
+            {
+              "explain": "Lambda is positive, so that factor is not zero and can be divided out.",
+              "work": "\\((1-\\lambda)p\\cdot p+2c\\cdot p=0\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B takes \\(\\overrightarrow{OD}=+\\underset{\\sim}{c}\\) (D is on the OTHER side of \\(O\\)); C claims \\(OP\\perp OQ\\) (not true); D claims \\(\\overrightarrow{OP}=\\overrightarrow{OQ}\\) (they are equal in LENGTH, not as vectors).",

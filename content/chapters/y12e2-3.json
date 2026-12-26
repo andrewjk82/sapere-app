@@ -1307,19 +1307,27 @@
           "hint": "Try small integer factors of 125 (\\(\\pm1,\\pm5,\\dots\\)) to find a real root. Then FACTOR out \\((z-\\text{root})\\), and solve the remaining quadratic with the quadratic formula.",
           "steps": [
             {
-              "explain": "Test \\(z=5\\): \\(125-275+275-125=0\\), so \\(5\\) is a root and \\((z-5)\\) is a factor.",
-              "work": "\\(P(5)=5^{3}-11(5)^{2}+55(5)-125=125-275+275-125=0\\)"
+              "explain": "By the factor theorem, try divisors of 125 until the polynomial gives zero.",
+              "work": "\\(P(5)=125-275+275-125=0\\)"
             },
             {
-              "explain": "Divide: \\(z^{3}-11z^{2}+55z-125=(z-5)\\left(z^{2}+az+25\\right)\\). Compare the \\(z^{2}\\) coefficients: \\(-11=a-5\\), so \\(a=-6\\).",
-              "work": "\\((z-5)\\left(z^{2}-6z+25\\right)=0\\)"
+              "explain": "A zero at five means z minus five is a factor, leaving a quadratic.",
+              "work": "\\((z-5)(z^{2}-6z+25)=0\\)"
             },
             {
-              "explain": "Quadratic formula for \\(z^{2}-6z+25=0\\): \\(\\Delta=36-100=-64\\), \\(\\sqrt{-64}=8i\\).",
+              "explain": "Check the constant term of the factorisation against the original equation.",
+              "work": "\\((-5)(25)=-125\\ \\checkmark\\)"
+            },
+            {
+              "explain": "The quadratic does not factor over the reals, so use the formula.",
+              "work": "\\(z=\\dfrac{6\\pm\\sqrt{36-100}}{2}\\)"
+            },
+            {
+              "explain": "The negative number under the root becomes an imaginary number.",
               "work": "\\(z=\\dfrac{6\\pm8i}{2}=3\\pm4i\\)"
             },
             {
-              "explain": "So the roots are \\(5\\), \\(3+4i\\) and \\(3-4i\\) (a conjugate pair, as expected for real coefficients).",
+              "explain": "Together with the first root this gives all three roots of the cubic.",
               "work": "\\(z=5,\\ 3+4i,\\ 3-4i\\)"
             },
             {
@@ -1355,20 +1363,27 @@
           "hint": "\\(|z|\\) is the distance from the origin: compute it for each root. Then take the triangle with the vertical side \\(BC\\) as the BASE and the horizontal distance from \\(A\\) to the line \\(BC\\) as the HEIGHT.",
           "steps": [
             {
-              "explain": "Modulus of each root: \\(|5|=5\\); \\(|3\\pm4i|=\\sqrt{9+16}=5\\). All three equal 5, so they lie on the circle \\(|z|=5\\).",
-              "work": "\\(|5|=|3+4i|=|3-4i|=5\\ \\Rightarrow\\ k=5\\)"
+              "explain": "A circle centred at the origin needs all three points to have the same modulus.",
+              "work": "\\(|5|=5,\\qquad|3+4i|=\\sqrt{9+16}=5,\\qquad|3-4i|=5\\)"
             },
             {
-              "explain": "\\(B(3,4)\\) and \\(C(3,-4)\\) lie on the vertical line \\(x=3\\): the base \\(BC\\) has length \\(4-(-4)=8\\).",
-              "work": "\\(BC=8\\)"
+              "explain": "All three are five units from the origin, which gives the constant.",
+              "work": "\\(k=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
+              }
             },
             {
-              "explain": "The height is the horizontal distance from \\(A(5,0)\\) to the line \\(x=3\\).",
+              "explain": "The points B and C have the same real part, so BC is vertical.",
+              "work": "\\(BC=4-(-4)=8\\)"
+            },
+            {
+              "explain": "The height is the horizontal distance from point A to the line BC.",
               "work": "\\(h=5-3=2\\)"
             },
             {
-              "explain": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\) (the base and height are marked on the diagram).",
-              "work": "\\(\\text{Area}=\\dfrac{1}{2}\\times8\\times2=8\\)",
+              "explain": "Use half base times height for the area of the triangle.",
+              "work": "\\(\\text{Area}=\\dfrac12\\times8\\times2=8\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
               }
@@ -9719,20 +9734,28 @@
           "hint": "Expand \\((c+is)^{5}\\) with the binomial coefficients \\(1,5,10,10,5,1\\) and \\(i^{2}=-1\\). The REAL part gives \\(\\cos5\\theta\\). Then replace every \\(s^{2}\\) by \\(1-c^{2}\\) and expand \\((1-c^{2})^{2}\\).",
           "steps": [
             {
-              "explain": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Binomial expansion with \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
-              "work": "\\((c+is)^{5}=c^{5}+5c^{4}(is)+10c^{3}(is)^{2}+10c^{2}(is)^{3}+5c(is)^{4}+(is)^{5}\\)"
+              "explain": "De Moivre's theorem gives the fifth power of a unit complex number directly.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\)"
             },
             {
-              "explain": "Real terms only (the even powers of \\(i\\): \\(i^{2}=-1\\), \\(i^{4}=1\\)).",
+              "explain": "Also expand the same power with the binomial theorem, writing c and s for short.",
+              "work": "\\((c+is)^{5}=c^{5}+5ic^{4}s-10c^{3}s^{2}-10ic^{2}s^{3}+5cs^{4}+is^{5}\\)"
+            },
+            {
+              "explain": "The identity involves cosine, so equate only the real parts of both forms.",
               "work": "\\(\\cos5\\theta=c^{5}-10c^{3}s^{2}+5cs^{4}\\)"
             },
             {
-              "explain": "Replace \\(s^{2}=1-c^{2}\\) and \\(s^{4}=\\left(1-c^{2}\\right)^{2}=1-2c^{2}+c^{4}\\).",
-              "work": "\\(=c^{5}-10c^{3}\\left(1-c^{2}\\right)+5c\\left(1-2c^{2}+c^{4}\\right)\\)"
+              "explain": "Only cosines should remain, so replace sine squared using Pythagoras.",
+              "work": "\\(=c^{5}-10c^{3}(1-c^{2})+5c(1-c^{2})^{2}\\)"
             },
             {
-              "explain": "Expand: \\(c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}\\).",
-              "work": "\\(=(1+10+5)c^{5}-(10+10)c^{3}+5c=16c^{5}-20c^{3}+5c\\)"
+              "explain": "Expand both brackets carefully, including the square in the last term.",
+              "work": "\\(=c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}\\)"
+            },
+            {
+              "explain": "Collect the fifth, third and first powers to reach the identity.",
+              "work": "\\(=16c^{5}-20c^{3}+5c\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(s^{2}=1+c^{2}\\) (the identity is \\(1-c^{2}\\)); C uses the imaginary part (that is \\(\\sin5\\theta\\)); D has wrong binomial coefficients.",
@@ -9773,16 +9796,24 @@
           "hint": "\\(\\cos\\varphi=-1\\) when \\(\\varphi=\\pi,3\\pi,5\\pi,\\dots\\) (ODD multiples of \\(\\pi\\)). Here \\(\\varphi=5\\theta\\), and \\(0\\le\\theta\\le2\\pi\\) means \\(0\\le5\\theta\\le10\\pi\\).",
           "steps": [
             {
-              "explain": "Let \\(\\varphi=5\\theta\\). Range: \\(0\\le\\varphi\\le10\\pi\\).",
+              "explain": "Theta runs over one turn, so five theta runs over five turns.",
               "work": "\\(0\\le5\\theta\\le10\\pi\\)"
             },
             {
-              "explain": "\\(\\cos\\varphi=-1\\) at the odd multiples of \\(\\pi\\) in this range.",
+              "explain": "Cosine equals negative one only at the odd multiples of pi.",
               "work": "\\(5\\theta=\\pi,\\ 3\\pi,\\ 5\\pi,\\ 7\\pi,\\ 9\\pi\\)"
             },
             {
-              "explain": "Divide by 5.",
-              "work": "\\(\\theta=\\dfrac\\pi5,\\ \\dfrac{3\\pi}{5},\\ \\pi,\\ \\dfrac{7\\pi}{5},\\ \\dfrac{9\\pi}{5}\\)"
+              "explain": "Divide every value by five to return to theta.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{5},\\ \\dfrac{3\\pi}{5},\\ \\pi,\\ \\dfrac{7\\pi}{5},\\ \\dfrac{9\\pi}{5}\\)"
+            },
+            {
+              "explain": "Check the first of these values in the original equation.",
+              "work": "\\(\\cos\\left(5\\times\\dfrac{\\pi}{5}\\right)=\\cos\\pi=-1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "There is one solution per turn, so five solutions are expected.",
+              "work": "\\(\\text{5 solutions}\\)"
             },
             {
               "explain": "Why not the others: B solves \\(\\cos5\\theta=+1\\) (EVEN multiples of \\(\\pi\\)); C solves \\(\\cos5\\theta=0\\); D includes values where \\(5\\theta\\) is an EVEN multiple of \\(\\pi\\) (\\(\\cos=+1\\)).",
@@ -9823,24 +9854,32 @@
           "hint": "Put \\(x=\\cos\\theta\\): \\(\\cos5\\theta=-1\\) becomes \\(16x^{5}-20x^{3}+5x+1=0\\). Factor out \\((x+1)\\) (since \\(\\theta=\\pi\\) gives \\(x=-1\\)); the quartic left is a perfect square. Use sum \\(=-\\dfrac{b}{a}\\) and product \\(=\\dfrac{c}{a}\\) for \\(ax^{2}+bx+c\\).",
           "steps": [
             {
-              "explain": "\\(\\cos5\\theta=-1\\) means \\(16x^{5}-20x^{3}+5x=-1\\), i.e. \\(16x^{5}-20x^{3}+5x+1=0\\), where \\(x=\\cos\\theta\\).",
+              "explain": "Put x equal to cosine theta, so the equation becomes a polynomial.",
               "work": "\\(16x^{5}-20x^{3}+5x+1=0\\)"
             },
             {
-              "explain": "\\(\\theta=\\pi\\) gives the root \\(x=-1\\), so \\((x+1)\\) is a factor. Division: \\(16x^{5}-20x^{3}+5x+1=(x+1)\\left(16x^{4}-16x^{3}-4x^{2}+4x+1\\right)\\).",
-              "work": "\\(16x^{4}-16x^{3}-4x^{2}+4x+1=\\left(4x^{2}-2x-1\\right)^{2}\\)"
+              "explain": "The solution theta equals pi shows x equals negative one is a root, so factor it.",
+              "work": "\\((x+1)(16x^{4}-16x^{3}-4x^{2}+4x+1)=0\\)"
             },
             {
-              "explain": "Check the square: \\(\\left(4x^{2}-2x-1\\right)^{2}=16x^{4}-16x^{3}+4x^{2}-8x^{2}+4x+1=16x^{4}-16x^{3}-4x^{2}+4x+1\\) ✓.",
-              "work": ""
+              "explain": "The other roots occur in equal pairs, so the quartic is a perfect square.",
+              "work": "\\(16x^{4}-16x^{3}-4x^{2}+4x+1=(4x^{2}-2x-1)^{2}\\)"
             },
             {
-              "explain": "The other four solutions are \\(\\cos\\dfrac\\pi5\\), \\(\\cos\\dfrac{3\\pi}{5}\\), \\(\\cos\\dfrac{7\\pi}{5}=\\cos\\dfrac{3\\pi}{5}\\) and \\(\\cos\\dfrac{9\\pi}{5}=\\cos\\dfrac\\pi5\\): so \\(\\cos\\dfrac\\pi5\\) and \\(\\cos\\dfrac{3\\pi}{5}\\) are the two roots of \\(4x^{2}-2x-1=0\\).",
+              "explain": "The two distinct cosines we need are the roots of this quadratic.",
               "work": "\\(4x^{2}-2x-1=0\\)"
             },
             {
-              "explain": "For \\(ax^{2}+bx+c\\): sum \\(=-\\dfrac{b}{a}=\\dfrac{2}{4}\\) and product \\(=\\dfrac{c}{a}=-\\dfrac{1}{4}\\).",
-              "work": "\\(\\cos\\dfrac\\pi5+\\cos\\dfrac{3\\pi}{5}=\\dfrac{1}{2},\\qquad\\cos\\dfrac\\pi5\\cos\\dfrac{3\\pi}{5}=-\\dfrac{1}{4}\\)"
+              "explain": "For a quadratic the sum of the roots is minus b over a.",
+              "work": "\\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac24=\\dfrac12\\)"
+            },
+            {
+              "explain": "The product of the roots of a quadratic is c over a.",
+              "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=\\dfrac{-1}{4}\\)"
+            },
+            {
+              "explain": "These two values are exactly the results we were asked to show.",
+              "work": "\\(\\text{sum}=\\dfrac12,\\qquad\\text{product}=-\\dfrac14\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the signs of sum and product reversed; C uses \\(\\cos5\\theta=+1\\) (different equation); D skips the factor \\((x+1)\\) and the repeated roots.",

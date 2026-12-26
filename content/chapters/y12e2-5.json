@@ -1421,24 +1421,32 @@
           "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Change the LIMITS too (\\(x=0\\to t=0\\); \\(x=\\dfrac\\pi2\\to t=\\tan\\dfrac\\pi4=1\\)). You will get \\(\\dfrac{2}{(3t+1)(t+3)}\\): use partial fractions.",
           "steps": [
             {
-              "explain": "Substitute \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2}{1+t^{2}}dt\\); limits \\(t=0\\) to \\(t=1\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{1}{3+\\dfrac{10t}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\)"
+              "explain": "The half angle substitution turns sine and dx into rational functions of t.",
+              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}},\\quad\\sin x=\\dfrac{2t}{1+t^{2}}\\)"
             },
             {
-              "explain": "Multiply the top and bottom of the big fraction by \\(1+t^{2}\\): the denominator becomes \\(3(1+t^{2})+10t\\).",
-              "work": "\\(=\\int_{0}^{1}\\dfrac{2}{3t^{2}+10t+3}\\,dt=\\int_{0}^{1}\\dfrac{2}{(3t+1)(t+3)}\\,dt\\)"
+              "explain": "The limits become zero and one, so substitute everything into the integral.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{1}{3+\\frac{10t}{1+t^{2}}}\\times\\dfrac{2}{1+t^{2}}dt\\)"
             },
             {
-              "explain": "Partial fractions: \\(\\dfrac{2}{(3t+1)(t+3)}=\\dfrac{A}{3t+1}+\\dfrac{B}{t+3}\\), so \\(2=A(t+3)+B(3t+1)\\). \\(t=-3\\): \\(2=-8B\\), \\(B=-\\dfrac{1}{4}\\). \\(t=-\\dfrac{1}{3}\\): \\(2=\\dfrac83A\\), \\(A=\\dfrac{3}{4}\\).",
+              "explain": "Multiply out the denominators and then factorise the quadratic.",
+              "work": "\\(=\\int_{0}^{1}\\dfrac{2\\,dt}{3t^{2}+10t+3}=\\int_{0}^{1}\\dfrac{2\\,dt}{(3t+1)(t+3)}\\)"
+            },
+            {
+              "explain": "The factorised form can be split into two simple partial fractions.",
               "work": "\\(\\dfrac{2}{(3t+1)(t+3)}=\\dfrac{3}{4(3t+1)}-\\dfrac{1}{4(t+3)}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{3}{4(3t+1)}dt=\\dfrac{1}{4}\\ln(3t+1)\\) and \\(\\int\\dfrac{1}{4(t+3)}dt=\\dfrac{1}{4}\\ln(t+3)\\).",
-              "work": "\\(=\\dfrac{1}{4}\\left[\\ln(3t+1)-\\ln(t+3)\\right]_{0}^{1}=\\dfrac{1}{4}\\left[\\ln\\dfrac{3t+1}{t+3}\\right]_{0}^{1}\\)"
+              "explain": "Each fraction now integrates to a natural logarithm.",
+              "work": "\\(\\dfrac14\\left[\\ln(3t+1)-\\ln(t+3)\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "At \\(t=1\\): \\(\\ln\\dfrac{4}{4}=\\ln1=0\\). At \\(t=0\\): \\(\\ln\\dfrac{1}{3}\\).",
-              "work": "\\(=\\dfrac{1}{4}\\left(0-\\ln\\dfrac{1}{3}\\right)=\\dfrac{1}{4}\\ln3\\)"
+              "explain": "Substitute one and then zero, and subtract the two results.",
+              "work": "\\(=\\dfrac14\\left(\\ln\\dfrac44-\\ln\\dfrac13\\right)\\)"
+            },
+            {
+              "explain": "The logarithm of one is zero, leaving the exact value.",
+              "work": "\\(=\\dfrac14\\ln3\\)"
             },
             {
               "explain": "Why not the others: \\(\\dfrac{1}{2}\\ln3\\) forgets the \\(\\dfrac{1}{4}\\); \\(\\dfrac{1}{4}\\ln\\dfrac{1}{3}\\) has the wrong sign (the lower limit is subtracted); \\(\\dfrac{1}{8}\\ln3\\) has an arithmetic slip in \\(A\\) and \\(B\\).",

@@ -3257,20 +3257,24 @@
           "hint": "The numerator \\(x\\) is a constant multiple of the DERIVATIVE of \\(1+3x^{2}\\) (which is \\(6x\\)). Let \\(u=1+3x^{2}\\), \\(du=6x\\,dx\\).",
           "steps": [
             {
-              "explain": "Substitute \\(u=1+3x^{2}\\); then \\(du=6x\\,dx\\), so \\(x\\,dx=\\dfrac16du\\).",
-              "work": "\\(\\int\\dfrac{x\\,dx}{\\sqrt{1+3x^{2}}}=\\dfrac{1}{6}\\int u^{-\\frac12}\\,du\\)"
+              "explain": "The top is related to the derivative of the inside, so substitute for the inside.",
+              "work": "\\(u=1+3x^{2},\\qquad du=6x\\,dx\\)"
             },
             {
-              "explain": "Integrate: \\(\\int u^{-\\frac12}du=\\dfrac{u^{\\frac12}}{\\dfrac{1}{2}}=2\\sqrt u\\).",
-              "work": "\\(=\\dfrac{1}{6}\\cdot2\\sqrt u+C=\\dfrac{1}{3}\\sqrt u+C\\)"
+              "explain": "Rearrange so that the x dx in the integral can be replaced.",
+              "work": "\\(x\\,dx=\\dfrac{du}{6}\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(=\\dfrac{1}{3}\\sqrt{1+3x^{2}}+C\\)"
+              "explain": "Write the whole integral in terms of u as a power.",
+              "work": "\\(\\int\\dfrac{x\\,dx}{\\sqrt{1+3x^{2}}}=\\dfrac16\\int u^{-\\frac12}du\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\dfrac{1}{3}\\sqrt{1+3x^{2}}=\\dfrac{1}{3}\\cdot\\dfrac{6x}{2\\sqrt{1+3x^{2}}}=\\dfrac{x}{\\sqrt{1+3x^{2}}}\\) ✓.",
-              "work": ""
+              "explain": "Raise the power by one and divide by the new power.",
+              "work": "\\(=\\dfrac16\\times2u^{\\frac12}+C\\)"
+            },
+            {
+              "explain": "Simplify the constant and return to the original variable x.",
+              "work": "\\(=\\dfrac13\\sqrt{1+3x^{2}}+C\\)"
             },
             {
               "explain": "Why not the others: B forgets that \\(\\int u^{-\\frac12}du=2\\sqrt u\\); C and D have the wrong constant factor.",
@@ -10674,23 +10678,23 @@
           "hint": "Multiply both sides by \\(x^{2}(x-1)\\) to clear the denominators. Then substitute \\(x=1\\) (kills the \\(a\\) and \\(b\\) terms) and compare coefficients of \\(x^{2}\\) and the constant terms.",
           "steps": [
             {
-              "explain": "Multiply by \\(x^{2}(x-1)\\).",
+              "explain": "Multiply both sides by the common denominator to clear the fractions.",
               "work": "\\(1=ax(x-1)+b(x-1)+cx^{2}\\)"
             },
             {
-              "explain": "Let \\(x=1\\): the first two terms vanish.",
-              "work": "\\(1=c(1)^{2}\\ \\Rightarrow\\ c=1\\)"
+              "explain": "Putting x equal to one removes two terms and gives c.",
+              "work": "\\(c=1\\)"
             },
             {
-              "explain": "Compare the coefficient of \\(x^{2}\\): left side 0; right side \\(a+c\\) (from \\(ax\\cdot x\\) and \\(cx^{2}\\)).",
-              "work": "\\(a+c=0\\ \\Rightarrow\\ a=-1\\)"
+              "explain": "Putting x equal to zero removes the other terms and gives b.",
+              "work": "\\(1=b(-1),\\qquad b=-1\\)"
             },
             {
-              "explain": "Compare the constant terms: left side 1; right side \\(-b\\) (from \\(b\\cdot(-1)\\)).",
-              "work": "\\(1=-b\\ \\Rightarrow\\ b=-1\\)"
+              "explain": "There is no x squared term on the left, so those coefficients sum to zero.",
+              "work": "\\(a+c=0,\\qquad a=-1\\)"
             },
             {
-              "explain": "Check with \\(x=2\\): left \\(\\dfrac{1}{4\\cdot1}=\\dfrac{1}{4}\\); right \\(-\\dfrac{1}{2}-\\dfrac{1}{4}+1=\\dfrac{1}{4}\\) ✓.",
+              "explain": "These are the three constants that make the identity true.",
               "work": "\\(a=-1,\\ b=-1,\\ c=1\\)"
             },
             {
@@ -10732,16 +10736,24 @@
           "hint": "Integrate the three partial fractions separately: \\(\\int\\dfrac{dx}{x}=\\ln|x|\\), \\(\\int x^{-2}dx=-\\dfrac{1}{x}\\), \\(\\int\\dfrac{dx}{x-1}=\\ln|x-1|\\). Combine the logs at the end.",
           "steps": [
             {
-              "explain": "Use \\(\\dfrac{1}{x^{2}(x-1)}=-\\dfrac{1}{x}-\\dfrac{1}{x^{2}}+\\dfrac{1}{x-1}\\) from part (i).",
-              "work": "\\(\\int\\left(-\\dfrac{1}{x}-\\dfrac1{x^{2}}+\\dfrac1{x-1}\\right)dx\\)"
+              "explain": "Replace the integrand with the partial fractions found in the previous part.",
+              "work": "\\(\\int\\left(-\\dfrac1x-\\dfrac{1}{x^{2}}+\\dfrac{1}{x-1}\\right)dx\\)"
             },
             {
-              "explain": "Integrate term by term: \\(-\\ln|x|\\); \\(-\\int x^{-2}dx=-\\left(-x^{-1}\\right)=+\\dfrac{1}{x}\\); \\(+\\ln|x-1|\\).",
-              "work": "\\(=-\\ln|x|+\\dfrac{1}{x}+\\ln|x-1|+C\\)"
+              "explain": "The first fraction integrates to a logarithm with a negative sign.",
+              "work": "\\(\\int-\\dfrac1x\\,dx=-\\ln|x|\\)"
             },
             {
-              "explain": "Combine the logs: \\(\\ln|x-1|-\\ln|x|=\\ln\\left|\\dfrac{x-1}{x}\\right|\\).",
-              "work": "\\(=\\dfrac{1}{x}+\\ln\\left|\\dfrac{x-1}{x}\\right|+C\\)"
+              "explain": "The second is a power of x, so raise the power by one.",
+              "work": "\\(\\int-x^{-2}dx=\\dfrac1x\\)"
+            },
+            {
+              "explain": "The third is another logarithm, this time of x minus one.",
+              "work": "\\(\\int\\dfrac{dx}{x-1}=\\ln|x-1|\\)"
+            },
+            {
+              "explain": "Use the logarithm law for a difference to combine the two logs.",
+              "work": "\\(=\\dfrac1x+\\ln\\left|\\dfrac{x-1}{x}\\right|+C\\)"
             },
             {
               "explain": "Why not the others: B has \\(-\\dfrac{1}{x}\\) (\\(\\int-x^{-2}dx=+x^{-1}\\)); C inverts the log (that is the negative); D is not simplified incorrectly (\\(\\ln|x|^{2}\\) is the wrong term).",
@@ -15672,16 +15684,24 @@
           "hint": "Complete the square under the root to get \\(a^{2}-(x-h)^{2}\\), then use \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(3-2x-x^{2}=-\\left(x^{2}+2x\\right)+3=-\\left(x^{2}+2x+1\\right)+1+3\\).",
+              "explain": "Complete the square so the expression looks like a constant minus a square.",
               "work": "\\(3-2x-x^{2}=4-(x+1)^{2}\\)"
             },
             {
-              "explain": "Rewrite: \\(a^{2}=4\\) so \\(a=2\\); \\(u=x+1\\) and \\(du=dx\\).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^{2}-(x+1)^{2}}}\\)"
+              "explain": "This matches the pattern of the standard inverse sine integral.",
+              "work": "\\(u=x+1,\\quad a=2\\)"
             },
             {
-              "explain": "Standard integral.",
+              "explain": "Write down the standard result for that pattern.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac ua+C\\)"
+            },
+            {
+              "explain": "Replace u and a with the values from our integral.",
               "work": "\\(=\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
+            },
+            {
+              "explain": "Differentiating the answer should give back the integrand, which checks it.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{x+1}{2}=\\dfrac{1}{\\sqrt{4-(x+1)^{2}}}\\)"
             },
             {
               "explain": "Why not the others: A and C have \\(x-1\\) (the square gives \\(x+1\\)); C and D have \\(\\sqrt2\\) (that would need \\(a^{2}=2\\), but \\(a^{2}=4\\)).",
@@ -19312,20 +19332,28 @@
           "hint": "Write \\(\\sec^{3}\\theta=\\sec\\theta\\cdot\\sec^{2}\\theta\\) and integrate BY PARTS with \\(u=\\sec\\theta\\), \\(v'=\\sec^{2}\\theta\\). The integral comes back (with \\(\\sec^{3}\\theta\\)) after using \\(\\tan^{2}\\theta=\\sec^{2}\\theta-1\\): move it to the left side.",
           "steps": [
             {
-              "explain": "Let \\(I=\\int\\sec^{3}\\theta\\,d\\theta\\). Parts: \\(u=\\sec\\theta\\Rightarrow u'=\\sec\\theta\\tan\\theta\\); \\(v'=\\sec^{2}\\theta\\Rightarrow v=\\tan\\theta\\).",
+              "explain": "Split the cube so that one factor, sec squared, is easy to integrate.",
+              "work": "\\(u=\\sec\\theta,\\quad dv=\\sec^{2}\\theta\\,d\\theta,\\quad v=\\tan\\theta\\)"
+            },
+            {
+              "explain": "Apply integration by parts with these choices.",
               "work": "\\(I=\\sec\\theta\\tan\\theta-\\int\\sec\\theta\\tan^{2}\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use \\(\\tan^{2}\\theta=\\sec^{2}\\theta-1\\): the integral splits.",
+              "explain": "Replace tan squared using the Pythagorean identity to bring back secants.",
               "work": "\\(I=\\sec\\theta\\tan\\theta-\\int\\sec^{3}\\theta\\,d\\theta+\\int\\sec\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Recognise \\(\\int\\sec^{3}\\theta\\,d\\theta=I\\) and \\(\\int\\sec\\theta\\,d\\theta=\\ln|\\sec\\theta+\\tan\\theta|\\).",
+              "explain": "The middle integral is the one we started with, so call it I.",
               "work": "\\(I=\\sec\\theta\\tan\\theta-I+\\ln|\\sec\\theta+\\tan\\theta|\\)"
             },
             {
-              "explain": "Move \\(I\\) to the left side: \\(2I=\\dots\\) and divide by 2.",
-              "work": "\\(I=\\dfrac{1}{2}\\sec\\theta\\tan\\theta+\\dfrac{1}{2}\\ln|\\sec\\theta+\\tan\\theta|+C\\)"
+              "explain": "Collect both copies of I on the left side of the equation.",
+              "work": "\\(2I=\\sec\\theta\\tan\\theta+\\ln|\\sec\\theta+\\tan\\theta|\\)"
+            },
+            {
+              "explain": "Halve everything and include the constant of integration.",
+              "work": "\\(I=\\dfrac12\\sec\\theta\\tan\\theta+\\dfrac12\\ln|\\sec\\theta+\\tan\\theta|+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign for the logarithm; C forgets to divide by 2; D uses the power rule on \\(\\sec\\theta\\) (not valid).",
@@ -23169,20 +23197,24 @@
           "hint": "Write \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\): the numerator is MINUS the derivative of the denominator, so \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\). Then use the limits.",
           "steps": [
             {
-              "explain": "\\(\\int\\tan x\\,dx=\\int\\dfrac{\\sin x}{\\cos x}dx=-\\ln|\\cos x|\\) (let \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\)).",
-              "work": "\\(\\int_{0}^{\\frac\\pi4}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_{0}^{\\frac\\pi4}\\)"
+              "explain": "Write tan as sine over cosine so the top is related to the bottom.",
+              "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)"
             },
             {
-              "explain": "Substitute the limits: \\(\\cos\\dfrac\\pi4=\\dfrac1{\\sqrt2}\\) and \\(\\cos0=1\\).",
+              "explain": "The top is minus the derivative of the bottom, giving a logarithm.",
+              "work": "\\(\\int\\tan x\\,dx=-\\ln\\cos x\\)"
+            },
+            {
+              "explain": "Now apply the limits of the definite integral.",
+              "work": "\\(\\left[-\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Cosine is one over root two at the top limit and one at zero.",
               "work": "\\(=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
             },
             {
-              "explain": "Simplify: \\(-\\ln\\dfrac1{\\sqrt2}=\\ln\\sqrt2=\\dfrac{1}{2}\\ln2\\) and \\(\\ln1=0\\).",
-              "work": "\\(=\\dfrac{1}{2}\\ln2\\)"
-            },
-            {
-              "explain": "Numerical check: \\(\\dfrac{1}{2}\\ln2\\approx0.347\\), which is reasonable since \\(\\tan x\\) rises from 0 to 1 on an interval of width \\(\\dfrac\\pi4\\approx0.785\\) (average about \\(0.44\\)).",
-              "work": ""
+              "explain": "A root two is two to the power one half, which brings out a half.",
+              "work": "\\(=\\dfrac12\\ln2\\)"
             },
             {
               "explain": "Why not the others: \\(\\ln2\\) forgets the \\(\\dfrac{1}{2}\\); \\(-\\dfrac{1}{2}\\ln2\\) has the wrong sign; 1 is \\(\\tan\\dfrac\\pi4\\), not the integral.",
@@ -27538,20 +27570,28 @@
           "hint": "Integrate by parts with \\(u=(1-\\ln x)^{n}\\) and \\(v'=1\\) (so \\(v=x\\)). The chain rule gives the factor \\(-\\dfrac{1}{x}\\), which cancels the \\(x\\) in \\(vu'\\). Evaluate the boundary term carefully at BOTH limits \\(1\\) and \\(e\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=(1-\\ln x)^{n}\\); \\(u'=n(1-\\ln x)^{n-1}\\cdot\\left(-\\dfrac{1}{x}\\right)\\); \\(v'=1\\); \\(v=x\\).",
-              "work": "\\(I_{n}=\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}-\\int_{1}^{e}x\\cdot n(1-\\ln x)^{n-1}\\left(-\\dfrac{1}{x}\\right)dx\\)"
+              "explain": "Integrate by parts, differentiating the power and integrating the invisible one.",
+              "work": "\\(u=(1-\\ln x)^{n},\\quad dv=dx,\\quad v=x\\)"
             },
             {
-              "explain": "The \\(x\\) cancels with \\(\\dfrac{1}{x}\\), and \\(-\\)(negative) \\(=+\\): the integral becomes \\(+n\\int_{1}^{e}(1-\\ln x)^{n-1}dx=+nI_{n-1}\\).",
-              "work": "\\(I_{n}=\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}+nI_{n-1}\\)"
+              "explain": "Differentiate u with the chain rule, using the derivative of the logarithm.",
+              "work": "\\(du=-\\dfrac{n(1-\\ln x)^{n-1}}{x}dx\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=e\\): \\(e(1-1)^{n}=0\\) (for \\(n\\ge1\\)). At \\(x=1\\): \\(1\\cdot(1-0)^{n}=1\\). So the bracket is \\(0-1=-1\\).",
-              "work": "\\(\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}=0-1=-1\\)"
+              "explain": "The x from v cancels the x in the denominator of du.",
+              "work": "\\(I_{n}=\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}+n\\int_{1}^{e}(1-\\ln x)^{n-1}dx\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(I_{n}=-1+nI_{n-1}\\)"
+              "explain": "The logarithm of e is one, so the upper value vanishes.",
+              "work": "\\(e\\times0-1\\times1=-1\\)"
+            },
+            {
+              "explain": "The remaining integral is the same family with power n minus one.",
+              "work": "\\(n\\int_{1}^{e}(1-\\ln x)^{n-1}dx=nI_{n-1}\\)"
+            },
+            {
+              "explain": "Adding the two pieces gives the required reduction formula.",
+              "work": "\\(I_{n}=-1+nI_{n-1}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on the integral (a minus times the negative \\(u'\\) is a PLUS); C evaluates the lower limit as 0 instead of 1; D chooses \\(u=1\\), \\(v'=(1-\\ln x)^{n}\\), which is not possible (that integral is not elementary).",
@@ -34961,15 +35001,23 @@
           "hint": "Substitute \\(u=5-x\\). Notice \\(1+4=5\\): the substitution sends the interval \\([1,4]\\) onto itself, but in REVERSE order.",
           "steps": [
             {
-              "explain": "Let \\(u=5-x\\). Then \\(du=-dx\\). Limits: \\(x=1\\Rightarrow u=4\\); \\(x=4\\Rightarrow u=1\\).",
-              "work": "\\(\\int_{1}^{4}f(5-x)\\,dx=\\int_{u=4}^{u=1}f(u)\\,(-du)\\)"
+              "explain": "Substitute for the inside of the function so that it becomes a single variable.",
+              "work": "\\(u=5-x,\\qquad du=-dx\\)"
             },
             {
-              "explain": "The minus sign lets us swap the limits back: \\(-\\int_{4}^{1}=\\int_{1}^{4}\\).",
+              "explain": "Change the limits to the matching values of u.",
+              "work": "\\(x=1\\to u=4,\\quad x=4\\to u=1\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral using the new variable and limits.",
+              "work": "\\(\\int_{1}^{4}f(5-x)\\,dx=\\int_{4}^{1}f(u)(-du)\\)"
+            },
+            {
+              "explain": "Swapping the limits of an integral changes its sign, removing the minus.",
               "work": "\\(=\\int_{1}^{4}f(u)\\,du\\)"
             },
             {
-              "explain": "The variable name does not matter: this is the original integral.",
+              "explain": "The name of the variable does not matter, so this is the given integral.",
               "work": "\\(=k\\)"
             },
             {

@@ -2988,20 +2988,24 @@
           "hint": "The acceleration is given in terms of \\(x\\), so use \\(a=v\\dfrac{dv}{dx}=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Integrate with respect to \\(x\\), use the initial condition to find the constant, then take the POSITIVE square root (the velocity is always positive).",
           "steps": [
             {
-              "explain": "Use \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-2e^{-x}\\).",
+              "explain": "Acceleration depends on position, so write it as the derivative of half v squared.",
               "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-2e^{-x}\\)"
             },
             {
-              "explain": "Integrate with respect to \\(x\\): \\(\\int-2e^{-x}dx=2e^{-x}\\) (since \\(\\dfrac{d}{dx}e^{-x}=-e^{-x}\\)).",
+              "explain": "Integrate both sides with respect to the position x.",
               "work": "\\(\\dfrac12v^{2}=2e^{-x}+C\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\), \\(v=2\\): \\(\\dfrac{1}{2}(4)=2e^{0}+C\\), so \\(2=2+C\\).",
-              "work": "\\(C=0\\ \\Rightarrow\\ v^{2}=4e^{-x}\\)"
+              "explain": "The particle starts at zero with velocity two, which fixes the constant.",
+              "work": "\\(2=2+C,\\qquad C=0\\)"
             },
             {
-              "explain": "Take the square root; \\(v>0\\) always, so only the positive root.",
-              "work": "\\(v=2e^{-\\frac x2}\\)"
+              "explain": "Multiply both sides by two to get v squared alone.",
+              "work": "\\(v^{2}=4e^{-x}\\)"
+            },
+            {
+              "explain": "The velocity is always positive, so take the positive square root.",
+              "work": "\\(v=2e^{-\\frac x2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -3034,24 +3038,28 @@
           "hint": "\\(v=\\dfrac{dx}{dt}\\). Separate the variables: put all \\(x\\) terms with \\(dx\\) and all \\(t\\) terms with \\(dt\\), integrate both sides, then use \\(x=0\\) when \\(t=0\\) and solve for \\(x\\).",
           "steps": [
             {
-              "explain": "Write \\(\\dfrac{dx}{dt}=2e^{-\\frac x2}\\) and separate: \\(e^{\\frac x2}dx=2\\,dt\\).",
-              "work": "\\(\\int e^{\\frac x2}dx=\\int2\\,dt\\)"
+              "explain": "Velocity is the rate of change of position with respect to time.",
+              "work": "\\(\\dfrac{dx}{dt}=2e^{-\\frac x2}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int e^{\\frac x2}dx=2e^{\\frac x2}\\).",
+              "explain": "Move all terms with x to one side so we can integrate.",
+              "work": "\\(e^{\\frac x2}dx=2\\,dt\\)"
+            },
+            {
+              "explain": "Integrate each side with respect to its own variable.",
               "work": "\\(2e^{\\frac x2}=2t+C\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\) at \\(t=0\\): \\(2e^{0}=C\\), so \\(C=2\\).",
-              "work": "\\(2e^{\\frac x2}=2t+2\\ \\Rightarrow\\ e^{\\frac x2}=t+1\\)"
+              "explain": "The position is zero at time zero, which gives the constant.",
+              "work": "\\(2=C\\)"
             },
             {
-              "explain": "Take natural logs and multiply by 2.",
-              "work": "\\(\\dfrac{x}{2}=\\ln(t+1)\\ \\Rightarrow\\ x=2\\ln(t+1)\\)"
+              "explain": "Divide both sides by two to isolate the exponential.",
+              "work": "\\(e^{\\frac x2}=t+1\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{dx}{dt}=\\dfrac{2}{t+1}\\) and \\(2e^{-\\frac x2}=2e^{-\\ln(t+1)}=\\dfrac{2}{t+1}\\) ✓.",
-              "work": ""
+              "explain": "Take natural logarithms to undo the exponential and solve for x.",
+              "work": "\\(x=2\\ln(t+1)\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor 2 in \\(\\dfrac{x}{2}=\\ln(t+1)\\); C and D come from wrong integration or the wrong constant.",
@@ -13435,16 +13443,24 @@
           "hint": "Match with the SHM form \\(v^{2}=n^{2}\\left(a^{2}-(x-c)^{2}\\right)\\): the amplitude is \\(a\\) and the centre is \\(c\\). Factor out the coefficient of \\((x-c)^{2}\\) first. Alternatively the particle stops when \\(v=0\\).",
           "steps": [
             {
-              "explain": "Factor out 4 so that the coefficient of \\((x-1)^{2}\\) inside the bracket is \\(-1\\).",
-              "work": "\\(v^{2}=4\\left[\\dfrac{9}{4}-(x-1)^{2}\\right]\\)"
+              "explain": "Compare with the general formula for velocity in simple harmonic motion.",
+              "work": "\\(v^{2}=n^{2}\\left(a^{2}-(x-c)^{2}\\right)\\)"
             },
             {
-              "explain": "Compare with \\(n^{2}\\left(a^{2}-(x-c)^{2}\\right)\\): \\(n^{2}=4\\), centre \\(c=1\\), \\(a^{2}=\\dfrac{9}{4}\\).",
-              "work": "\\(a=\\sqrt{\\dfrac{9}{4}}=\\dfrac{3}{2}=1.5\\)"
+              "explain": "Take out four so the bracket matches the general formula.",
+              "work": "\\(v^{2}=4\\left(\\dfrac94-(x-1)^{2}\\right)\\)"
             },
             {
-              "explain": "Check by finding where \\(v=0\\): \\(4(x-1)^{2}=9\\Rightarrow x-1=\\pm\\dfrac{3}{2}\\), so \\(x=2.5\\) or \\(-0.5\\), which are \\(1.5\\) m either side of the centre \\(x=1\\) ✓.",
-              "work": ""
+              "explain": "The number in front of the squared bracket is the amplitude squared.",
+              "work": "\\(a^{2}=\\dfrac94\\)"
+            },
+            {
+              "explain": "The amplitude is a distance, so take the positive square root.",
+              "work": "\\(a=\\dfrac32=1.5\\)"
+            },
+            {
+              "explain": "Check that the velocity is zero at both ends of the motion.",
+              "work": "\\(x=1\\pm1.5:\\ 9-4(2.25)=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: 3 is \\(\\sqrt9\\) (it ignores the 4 that multiplies \\((x-1)^{2}\\)); 2 is \\(n\\); 2.5 is the position of an extreme, not the amplitude.",
@@ -13488,23 +13504,30 @@
           "hint": "Read three things from the graph: AMPLITUDE \\(a\\) (the maximum), PERIOD \\(T\\) (time between two maxima), and the TIME of a maximum (phase shift). Then \\(x=a\\cos\\left(n(t-t_{0})\\right)\\) with \\(n=\\dfrac{2\\pi}{T}\\).",
           "steps": [
             {
-              "explain": "Amplitude: the graph oscillates between \\(+6\\) and \\(-6\\), centre \\(x=0\\).",
-              "work": "\\(a=6\\)"
-            },
-            {
-              "explain": "Period: the maxima are at \\(t=2\\) and \\(t=18\\), so one full cycle takes \\(18-2=16\\) seconds. (Check: zeros at \\(6\\) and \\(22\\) are also 16 apart.)",
-              "work": "\\(T=16\\ \\Rightarrow\\ n=\\dfrac{2\\pi}{16}=\\dfrac\\pi8\\)"
-            },
-            {
-              "explain": "Phase: a cosine \\(\\cos\\left(n(t-t_{0})\\right)\\) has its MAXIMUM at \\(t=t_{0}\\). The first maximum is at \\(t=2\\), so \\(t_{0}=2\\).",
-              "work": "\\(x=6\\cos\\left(\\dfrac\\pi8(t-2)\\right)\\)",
+              "explain": "The amplitude is the greatest displacement shown on the graph.",
+              "work": "\\(a=6\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"6.0\" y1=\"130.0\" x2=\"414.0\" y2=\"130.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"254.0\" x2=\"50.6\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"126.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"134.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"46.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"54.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"416.0\" y=\"145.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">t</text><text x=\"59.6\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><polyline points=\"50.6,71.2 51.3,70.1 52.0,69.1 52.6,68.0 53.3,67.0 53.9,66.1 54.6,65.1 55.2,64.2 55.9,63.2 56.6,62.4 57.2,61.5 57.9,60.6 58.5,59.8 59.2,59.0 59.8,58.2 60.5,57.5 61.2,56.7 61.8,56.0 62.5,55.4 63.1,54.7 63.8,54.1 64.4,53.5 65.1,52.9 65.8,52.3 66.4,51.8 67.1,51.3 67.7,50.8 68.4,50.4 69.0,49.9 69.7,49.5 70.4,49.2 71.0,48.8 71.7,48.5 72.3,48.2 73.0,47.9 73.7,47.7 74.3,47.5 75.0,47.3 75.6,47.2 76.3,47.0 76.9,46.9 77.6,46.9 78.3,46.8 78.9,46.8 79.6,46.8 80.2,46.8 80.9,46.9 81.5,47.0 82.2,47.1 82.9,47.3 83.5,47.5 84.2,47.7 84.8,47.9 85.5,48.1 86.1,48.4 86.8,48.7 87.5,49.1 88.1,49.5 88.8,49.8 89.4,50.3 90.1,50.7 90.7,51.2 91.4,51.7 92.1,52.2 92.7,52.8 93.4,53.3 94.0,53.9 94.7,54.6 95.3,55.2 96.0,55.9 96.7,56.6 97.3,57.3 98.0,58.1 98.6,58.8 99.3,59.6 99.9,60.5 100.6,61.3 101.3,62.2 101.9,63.1 102.6,64.0 103.2,64.9 103.9,65.9 104.5,66.8 105.2,67.8 105.9,68.9 106.5,69.9 107.2,70.9 107.8,72.0 108.5,73.1 109.1,74.2 109.8,75.4 110.5,76.5 111.1,77.7 111.8,78.9 112.4,80.1 113.1,81.3 113.7,82.5 114.4,83.8 115.1,85.1 115.7,86.3 116.4,87.6 117.0,89.0 117.7,90.3 118.3,91.6 119.0,93.0 119.7,94.3 120.3,95.7 121.0,97.1 121.6,98.5 122.3,99.9 122.9,101.3 123.6,102.8 124.3,104.2 124.9,105.6 125.6,107.1 126.2,108.6 126.9,110.0 127.5,111.5 128.2,113.0 128.9,114.5 129.5,116.0 130.2,117.4 130.8,119.0 131.5,120.5 132.1,122.0 132.8,123.5 133.5,125.0 134.1,126.5 134.8,128.0 135.4,129.5 136.1,131.0 136.7,132.6 137.4,134.1 138.1,135.6 138.7,137.1 139.4,138.6 140.0,140.1 140.7,141.6 141.3,143.1 142.0,144.6 142.7,146.1 143.3,147.6 144.0,149.1 144.6,150.5 145.3,152.0 145.9,153.5 146.6,154.9 147.3,156.4 147.9,157.8 148.6,159.2 149.2,160.6 149.9,162.0 150.5,163.4 151.2,164.8 151.9,166.2 152.5,167.5 153.2,168.9 153.8,170.2 154.5,171.5 155.1,172.8 155.8,174.1 156.5,175.4 157.1,176.7 157.8,177.9 158.4,179.2 159.1,180.4 159.7,181.6 160.4,182.8 161.1,183.9 161.7,185.1 162.4,186.2 163.0,187.3 163.7,188.4 164.3,189.5 165.0,190.5 165.7,191.5 166.3,192.5 167.0,193.5 167.6,194.5 168.3,195.5 169.0,196.4 169.6,197.3 170.3,198.2 170.9,199.0 171.6,199.9 172.2,200.7 172.9,201.5 173.6,202.2 174.2,203.0 174.9,203.7 175.5,204.4 176.2,205.0 176.8,205.7 177.5,206.3 178.2,206.9 178.8,207.5 179.5,208.0 180.1,208.5 180.8,209.0 181.4,209.5 182.1,209.9 182.8,210.3 183.4,210.7 184.1,211.0 184.7,211.4 185.4,211.7 186.0,212.0 186.7,212.2 187.4,212.4 188.0,212.6 188.7,212.8 189.3,212.9 190.0,213.0 190.6,213.1 191.3,213.2 192.0,213.2 192.6,213.2 193.3,213.2 193.9,213.1 194.6,213.0 195.2,212.9 195.9,212.8 196.6,212.6 197.2,212.4 197.9,212.2 198.5,212.0 199.2,211.7 199.8,211.4 200.5,211.1 201.2,210.7 201.8,210.3 202.5,209.9 203.1,209.5 203.8,209.0 204.4,208.5 205.1,208.0 205.8,207.5 206.4,206.9 207.1,206.3 207.7,205.7 208.4,205.1 209.0,204.4 209.7,203.7 210.4,203.0 211.0,202.2 211.7,201.5 212.3,200.7 213.0,199.9 213.6,199.0 214.3,198.2 215.0,197.3 215.6,196.4 216.3,195.5 216.9,194.5 217.6,193.6 218.2,192.6 218.9,191.6 219.6,190.5 220.2,189.5 220.9,188.4 221.5,187.3 222.2,186.2 222.8,185.1 223.5,184.0 224.2,182.8 224.8,181.6 225.5,180.4 226.1,179.2 226.8,178.0 227.4,176.7 228.1,175.5 228.8,174.2 229.4,172.9 230.1,171.6 230.7,170.3 231.4,168.9 232.0,167.6 232.7,166.2 233.4,164.9 234.0,163.5 234.7,162.1 235.3,160.7 236.0,159.3 236.6,157.8 237.3,156.4 238.0,155.0 238.6,153.5 239.3,152.1 239.9,150.6 240.6,149.1 241.2,147.6 241.9,146.2 242.6,144.7 243.2,143.2 243.9,141.7 244.5,140.2 245.2,138.7 245.8,137.2 246.5,135.6 247.2,134.1 247.8,132.6 248.5,131.1 249.1,129.6 249.8,128.1 250.4,126.6 251.1,125.0 251.8,123.5 252.4,122.0 253.1,120.5 253.7,119.0 254.4,117.5 255.0,116.0 255.7,114.5 256.4,113.0 257.0,111.5 257.7,110.1 258.3,108.6 259.0,107.1 259.7,105.7 260.3,104.2 261.0,102.8 261.6,101.4 262.3,100.0 262.9,98.5 263.6,97.1 264.3,95.8 264.9,94.4 265.6,93.0 266.2,91.7 266.9,90.3 267.5,89.0 268.2,87.7 268.9,86.4 269.5,85.1 270.2,83.8 270.8,82.6 271.5,81.4 272.1,80.1 272.8,78.9 273.5,77.7 274.1,76.6 274.8,75.4 275.4,74.3 276.1,73.2 276.7,72.1 277.4,71.0 278.1,69.9 278.7,68.9 279.4,67.9 280.0,66.9 280.7,65.9 281.3,64.9 282.0,64.0 282.7,63.1 283.3,62.2 284.0,61.3 284.6,60.5 285.3,59.7 285.9,58.9 286.6,58.1 287.3,57.3 287.9,56.6 288.6,55.9 289.2,55.2 289.9,54.6 290.5,54.0 291.2,53.4 291.9,52.8 292.5,52.2 293.2,51.7 293.8,51.2 294.5,50.7 295.1,50.3 295.8,49.9 296.5,49.5 297.1,49.1 297.8,48.8 298.4,48.4 299.1,48.2 299.7,47.9 300.4,47.7 301.1,47.5 301.7,47.3 302.4,47.1 303.0,47.0 303.7,46.9 304.3,46.9 305.0,46.8 305.7,46.8 306.3,46.8 307.0,46.9 307.6,46.9 308.3,47.0 308.9,47.2 309.6,47.3 310.3,47.5 310.9,47.7 311.6,47.9 312.2,48.2 312.9,48.5 313.5,48.8 314.2,49.1 314.9,49.5 315.5,49.9 316.2,50.3 316.8,50.8 317.5,51.3 318.1,51.8 318.8,52.3 319.5,52.9 320.1,53.4 320.8,54.0 321.4,54.7 322.1,55.3 322.7,56.0 323.4,56.7 324.1,57.4 324.7,58.2 325.4,59.0 326.0,59.8 326.7,60.6 327.3,61.5 328.0,62.3 328.7,63.2 329.3,64.1 330.0,65.1 330.6,66.0 331.3,67.0 331.9,68.0 332.6,69.0 333.3,70.1 333.9,71.1 334.6,72.2 335.2,73.3 335.9,74.4 336.5,75.6 337.2,76.7 337.9,77.9 338.5,79.1 339.2,80.3 339.8,81.5 340.5,82.8 341.1,84.0 341.8,85.3 342.5,86.6 343.1,87.9 343.8,89.2 344.4,90.5 345.1,91.9 345.7,93.2 346.4,94.6 347.1,96.0 347.7,97.3 348.4,98.7 349.0,100.2 349.7,101.6 350.3,103.0 351.0,104.4 351.7,105.9 352.3,107.3 353.0,108.8 353.6,110.3 354.3,111.7 355.0,113.2 355.6,114.7 356.3,116.2 356.9,117.7 357.6,119.2 358.2,120.7 358.9,122.2 359.6,123.7 360.2,125.2 360.9,126.8 361.5,128.3 362.2,129.8 362.8,131.3 363.5,132.8 364.2,134.3 364.8,135.9 365.5,137.4 366.1,138.9 366.8,140.4 367.4,141.9 368.1,143.4 368.8,144.9 369.4,146.4 370.1,147.8 370.7,149.3 371.4,150.8 372.0,152.3 372.7,153.7 373.4,155.2 374.0,156.6 374.7,158.0 375.3,159.5 376.0,160.9 376.6,162.3 377.3,163.7 378.0,165.0 378.6,166.4 379.3,167.8\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><line x1=\"79.0\" y1=\"127.0\" x2=\"79.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"135.6\" y1=\"127.0\" x2=\"135.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"135.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"192.3\" y1=\"127.0\" x2=\"192.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"249.0\" y1=\"127.0\" x2=\"249.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"249.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><line x1=\"305.6\" y1=\"127.0\" x2=\"305.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"305.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">18</text><line x1=\"362.3\" y1=\"127.0\" x2=\"362.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"362.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">22</text><line x1=\"47.6\" y1=\"46.8\" x2=\"53.6\" y2=\"46.8\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"50.8\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"47.6\" y1=\"213.2\" x2=\"53.6\" y2=\"213.2\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"217.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><circle cx=\"79.0\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"305.6\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"305.6\" y2=\"27.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"41.4\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">period T = 16</text><circle cx=\"192.3\" cy=\"213.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"192.3\" y=\"229.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">min −6</text><text x=\"87.0\" y=\"40.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">max 6</text></svg>"
               }
             },
             {
-              "explain": "Check: \\(x(0)=6\\cos\\left(-\\dfrac\\pi4\\right)=3\\sqrt2\\approx4.2\\) (the graph starts near 4 ✓); \\(x(6)=6\\cos\\dfrac\\pi2=0\\) ✓; \\(x(10)=6\\cos\\pi=-6\\) ✓.",
-              "work": ""
+              "explain": "Read the time for one full cycle from the graph.",
+              "work": "\\(T=16\\)"
+            },
+            {
+              "explain": "The angular frequency is two pi divided by the period.",
+              "work": "\\(n=\\dfrac{2\\pi}{16}=\\dfrac{\\pi}{8}\\)"
+            },
+            {
+              "explain": "The first crest is at two seconds, so shift the cosine by two.",
+              "work": "\\(x=6\\cos\\left(\\dfrac{\\pi}{8}(t-2)\\right)\\)"
+            },
+            {
+              "explain": "Substituting two seconds gives the maximum, which checks the shift.",
+              "work": "\\(x(2)=6\\cos0=6\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"6.0\" y1=\"130.0\" x2=\"414.0\" y2=\"130.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"254.0\" x2=\"50.6\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"126.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"134.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"46.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"54.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"416.0\" y=\"145.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">t</text><text x=\"59.6\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><polyline points=\"50.6,71.2 51.3,70.1 52.0,69.1 52.6,68.0 53.3,67.0 53.9,66.1 54.6,65.1 55.2,64.2 55.9,63.2 56.6,62.4 57.2,61.5 57.9,60.6 58.5,59.8 59.2,59.0 59.8,58.2 60.5,57.5 61.2,56.7 61.8,56.0 62.5,55.4 63.1,54.7 63.8,54.1 64.4,53.5 65.1,52.9 65.8,52.3 66.4,51.8 67.1,51.3 67.7,50.8 68.4,50.4 69.0,49.9 69.7,49.5 70.4,49.2 71.0,48.8 71.7,48.5 72.3,48.2 73.0,47.9 73.7,47.7 74.3,47.5 75.0,47.3 75.6,47.2 76.3,47.0 76.9,46.9 77.6,46.9 78.3,46.8 78.9,46.8 79.6,46.8 80.2,46.8 80.9,46.9 81.5,47.0 82.2,47.1 82.9,47.3 83.5,47.5 84.2,47.7 84.8,47.9 85.5,48.1 86.1,48.4 86.8,48.7 87.5,49.1 88.1,49.5 88.8,49.8 89.4,50.3 90.1,50.7 90.7,51.2 91.4,51.7 92.1,52.2 92.7,52.8 93.4,53.3 94.0,53.9 94.7,54.6 95.3,55.2 96.0,55.9 96.7,56.6 97.3,57.3 98.0,58.1 98.6,58.8 99.3,59.6 99.9,60.5 100.6,61.3 101.3,62.2 101.9,63.1 102.6,64.0 103.2,64.9 103.9,65.9 104.5,66.8 105.2,67.8 105.9,68.9 106.5,69.9 107.2,70.9 107.8,72.0 108.5,73.1 109.1,74.2 109.8,75.4 110.5,76.5 111.1,77.7 111.8,78.9 112.4,80.1 113.1,81.3 113.7,82.5 114.4,83.8 115.1,85.1 115.7,86.3 116.4,87.6 117.0,89.0 117.7,90.3 118.3,91.6 119.0,93.0 119.7,94.3 120.3,95.7 121.0,97.1 121.6,98.5 122.3,99.9 122.9,101.3 123.6,102.8 124.3,104.2 124.9,105.6 125.6,107.1 126.2,108.6 126.9,110.0 127.5,111.5 128.2,113.0 128.9,114.5 129.5,116.0 130.2,117.4 130.8,119.0 131.5,120.5 132.1,122.0 132.8,123.5 133.5,125.0 134.1,126.5 134.8,128.0 135.4,129.5 136.1,131.0 136.7,132.6 137.4,134.1 138.1,135.6 138.7,137.1 139.4,138.6 140.0,140.1 140.7,141.6 141.3,143.1 142.0,144.6 142.7,146.1 143.3,147.6 144.0,149.1 144.6,150.5 145.3,152.0 145.9,153.5 146.6,154.9 147.3,156.4 147.9,157.8 148.6,159.2 149.2,160.6 149.9,162.0 150.5,163.4 151.2,164.8 151.9,166.2 152.5,167.5 153.2,168.9 153.8,170.2 154.5,171.5 155.1,172.8 155.8,174.1 156.5,175.4 157.1,176.7 157.8,177.9 158.4,179.2 159.1,180.4 159.7,181.6 160.4,182.8 161.1,183.9 161.7,185.1 162.4,186.2 163.0,187.3 163.7,188.4 164.3,189.5 165.0,190.5 165.7,191.5 166.3,192.5 167.0,193.5 167.6,194.5 168.3,195.5 169.0,196.4 169.6,197.3 170.3,198.2 170.9,199.0 171.6,199.9 172.2,200.7 172.9,201.5 173.6,202.2 174.2,203.0 174.9,203.7 175.5,204.4 176.2,205.0 176.8,205.7 177.5,206.3 178.2,206.9 178.8,207.5 179.5,208.0 180.1,208.5 180.8,209.0 181.4,209.5 182.1,209.9 182.8,210.3 183.4,210.7 184.1,211.0 184.7,211.4 185.4,211.7 186.0,212.0 186.7,212.2 187.4,212.4 188.0,212.6 188.7,212.8 189.3,212.9 190.0,213.0 190.6,213.1 191.3,213.2 192.0,213.2 192.6,213.2 193.3,213.2 193.9,213.1 194.6,213.0 195.2,212.9 195.9,212.8 196.6,212.6 197.2,212.4 197.9,212.2 198.5,212.0 199.2,211.7 199.8,211.4 200.5,211.1 201.2,210.7 201.8,210.3 202.5,209.9 203.1,209.5 203.8,209.0 204.4,208.5 205.1,208.0 205.8,207.5 206.4,206.9 207.1,206.3 207.7,205.7 208.4,205.1 209.0,204.4 209.7,203.7 210.4,203.0 211.0,202.2 211.7,201.5 212.3,200.7 213.0,199.9 213.6,199.0 214.3,198.2 215.0,197.3 215.6,196.4 216.3,195.5 216.9,194.5 217.6,193.6 218.2,192.6 218.9,191.6 219.6,190.5 220.2,189.5 220.9,188.4 221.5,187.3 222.2,186.2 222.8,185.1 223.5,184.0 224.2,182.8 224.8,181.6 225.5,180.4 226.1,179.2 226.8,178.0 227.4,176.7 228.1,175.5 228.8,174.2 229.4,172.9 230.1,171.6 230.7,170.3 231.4,168.9 232.0,167.6 232.7,166.2 233.4,164.9 234.0,163.5 234.7,162.1 235.3,160.7 236.0,159.3 236.6,157.8 237.3,156.4 238.0,155.0 238.6,153.5 239.3,152.1 239.9,150.6 240.6,149.1 241.2,147.6 241.9,146.2 242.6,144.7 243.2,143.2 243.9,141.7 244.5,140.2 245.2,138.7 245.8,137.2 246.5,135.6 247.2,134.1 247.8,132.6 248.5,131.1 249.1,129.6 249.8,128.1 250.4,126.6 251.1,125.0 251.8,123.5 252.4,122.0 253.1,120.5 253.7,119.0 254.4,117.5 255.0,116.0 255.7,114.5 256.4,113.0 257.0,111.5 257.7,110.1 258.3,108.6 259.0,107.1 259.7,105.7 260.3,104.2 261.0,102.8 261.6,101.4 262.3,100.0 262.9,98.5 263.6,97.1 264.3,95.8 264.9,94.4 265.6,93.0 266.2,91.7 266.9,90.3 267.5,89.0 268.2,87.7 268.9,86.4 269.5,85.1 270.2,83.8 270.8,82.6 271.5,81.4 272.1,80.1 272.8,78.9 273.5,77.7 274.1,76.6 274.8,75.4 275.4,74.3 276.1,73.2 276.7,72.1 277.4,71.0 278.1,69.9 278.7,68.9 279.4,67.9 280.0,66.9 280.7,65.9 281.3,64.9 282.0,64.0 282.7,63.1 283.3,62.2 284.0,61.3 284.6,60.5 285.3,59.7 285.9,58.9 286.6,58.1 287.3,57.3 287.9,56.6 288.6,55.9 289.2,55.2 289.9,54.6 290.5,54.0 291.2,53.4 291.9,52.8 292.5,52.2 293.2,51.7 293.8,51.2 294.5,50.7 295.1,50.3 295.8,49.9 296.5,49.5 297.1,49.1 297.8,48.8 298.4,48.4 299.1,48.2 299.7,47.9 300.4,47.7 301.1,47.5 301.7,47.3 302.4,47.1 303.0,47.0 303.7,46.9 304.3,46.9 305.0,46.8 305.7,46.8 306.3,46.8 307.0,46.9 307.6,46.9 308.3,47.0 308.9,47.2 309.6,47.3 310.3,47.5 310.9,47.7 311.6,47.9 312.2,48.2 312.9,48.5 313.5,48.8 314.2,49.1 314.9,49.5 315.5,49.9 316.2,50.3 316.8,50.8 317.5,51.3 318.1,51.8 318.8,52.3 319.5,52.9 320.1,53.4 320.8,54.0 321.4,54.7 322.1,55.3 322.7,56.0 323.4,56.7 324.1,57.4 324.7,58.2 325.4,59.0 326.0,59.8 326.7,60.6 327.3,61.5 328.0,62.3 328.7,63.2 329.3,64.1 330.0,65.1 330.6,66.0 331.3,67.0 331.9,68.0 332.6,69.0 333.3,70.1 333.9,71.1 334.6,72.2 335.2,73.3 335.9,74.4 336.5,75.6 337.2,76.7 337.9,77.9 338.5,79.1 339.2,80.3 339.8,81.5 340.5,82.8 341.1,84.0 341.8,85.3 342.5,86.6 343.1,87.9 343.8,89.2 344.4,90.5 345.1,91.9 345.7,93.2 346.4,94.6 347.1,96.0 347.7,97.3 348.4,98.7 349.0,100.2 349.7,101.6 350.3,103.0 351.0,104.4 351.7,105.9 352.3,107.3 353.0,108.8 353.6,110.3 354.3,111.7 355.0,113.2 355.6,114.7 356.3,116.2 356.9,117.7 357.6,119.2 358.2,120.7 358.9,122.2 359.6,123.7 360.2,125.2 360.9,126.8 361.5,128.3 362.2,129.8 362.8,131.3 363.5,132.8 364.2,134.3 364.8,135.9 365.5,137.4 366.1,138.9 366.8,140.4 367.4,141.9 368.1,143.4 368.8,144.9 369.4,146.4 370.1,147.8 370.7,149.3 371.4,150.8 372.0,152.3 372.7,153.7 373.4,155.2 374.0,156.6 374.7,158.0 375.3,159.5 376.0,160.9 376.6,162.3 377.3,163.7 378.0,165.0 378.6,166.4 379.3,167.8\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><line x1=\"79.0\" y1=\"127.0\" x2=\"79.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"135.6\" y1=\"127.0\" x2=\"135.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"135.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"192.3\" y1=\"127.0\" x2=\"192.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"249.0\" y1=\"127.0\" x2=\"249.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"249.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><line x1=\"305.6\" y1=\"127.0\" x2=\"305.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"305.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">18</text><line x1=\"362.3\" y1=\"127.0\" x2=\"362.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"362.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">22</text><line x1=\"47.6\" y1=\"46.8\" x2=\"53.6\" y2=\"46.8\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"50.8\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"47.6\" y1=\"213.2\" x2=\"53.6\" y2=\"213.2\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"217.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><circle cx=\"79.0\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"305.6\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"305.6\" y2=\"27.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"41.4\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">period T = 16</text><circle cx=\"192.3\" cy=\"213.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"192.3\" y=\"229.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">min −6</text><text x=\"87.0\" y=\"40.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">max 6</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B uses \\(n=\\dfrac\\pi4\\) (period 8, not 16); C has no shift (it would have a maximum at \\(t=0\\)); D has amplitude 12.",
@@ -13548,23 +13571,31 @@
           "hint": "In ONE full period the particle travels \\(4a=24\\) cm. One minute \\(=60\\) s \\(=3\\) full periods \\((48\\) s\\()\\) plus 12 s. For the extra 12 s trace the motion carefully: it starts at \\(x=3\\sqrt2\\), goes up to 6, down to \\(-6\\), and up again.",
           "steps": [
             {
-              "explain": "Period \\(T=16\\) s. In 60 s there are \\(\\dfrac{60}{16}=3.75\\) periods. Distance for 3 full periods (\\(t=0\\) to 48): \\(3\\times4a=3\\times24=72\\) cm.",
-              "work": "\\(\\text{distance}(0\\to48)=72\\ \\text{cm}\\)"
+              "explain": "Find how many periods fit into the first sixty seconds.",
+              "work": "\\(\\dfrac{60}{16}=3.75\\)"
             },
             {
-              "explain": "The motion at \\(t=48\\) is identical to the motion at \\(t=0\\) (3 periods later). So the last 12 s repeat the first 12 s. Positions: \\(x(0)=3\\sqrt2\\), max 6 at \\(t=2\\), zero at \\(t=6\\), minimum \\(-6\\) at \\(t=10\\), then \\(x(12)=6\\cos\\dfrac{10\\pi}{8}=6\\cos\\dfrac{5\\pi}{4}=-3\\sqrt2\\).",
-              "work": "\\(x(0)=3\\sqrt2\\ \\to\\ 6\\ \\to\\ -6\\ \\to\\ x(12)=-3\\sqrt2\\)"
-            },
-            {
-              "explain": "Distances in the first 12 s: \\(3\\sqrt2\\to6\\): \\(6-3\\sqrt2\\). \\(6\\to-6\\): 12. \\(-6\\to-3\\sqrt2\\): \\(6-3\\sqrt2\\).",
-              "work": "\\((6-3\\sqrt2)+12+(6-3\\sqrt2)=24-6\\sqrt2\\)"
-            },
-            {
-              "explain": "Total in the minute: \\(72+24-6\\sqrt2\\). (The graph shows the motion in one period: max 6, min \\(-6\\), period 16.)",
-              "work": "\\(96-6\\sqrt2\\approx87.5\\ \\text{cm}\\)",
+              "explain": "Each full period covers four amplitudes, so count three whole periods.",
+              "work": "\\(3\\times24=72\\ \\text{cm}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"6.0\" y1=\"130.0\" x2=\"414.0\" y2=\"130.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"254.0\" x2=\"50.6\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"126.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"130.0\" x2=\"407.1\" y2=\"134.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"46.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.6\" y1=\"6.0\" x2=\"54.6\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"416.0\" y=\"145.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">t</text><text x=\"59.6\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><polyline points=\"50.6,71.2 51.3,70.1 52.0,69.1 52.6,68.0 53.3,67.0 53.9,66.1 54.6,65.1 55.2,64.2 55.9,63.2 56.6,62.4 57.2,61.5 57.9,60.6 58.5,59.8 59.2,59.0 59.8,58.2 60.5,57.5 61.2,56.7 61.8,56.0 62.5,55.4 63.1,54.7 63.8,54.1 64.4,53.5 65.1,52.9 65.8,52.3 66.4,51.8 67.1,51.3 67.7,50.8 68.4,50.4 69.0,49.9 69.7,49.5 70.4,49.2 71.0,48.8 71.7,48.5 72.3,48.2 73.0,47.9 73.7,47.7 74.3,47.5 75.0,47.3 75.6,47.2 76.3,47.0 76.9,46.9 77.6,46.9 78.3,46.8 78.9,46.8 79.6,46.8 80.2,46.8 80.9,46.9 81.5,47.0 82.2,47.1 82.9,47.3 83.5,47.5 84.2,47.7 84.8,47.9 85.5,48.1 86.1,48.4 86.8,48.7 87.5,49.1 88.1,49.5 88.8,49.8 89.4,50.3 90.1,50.7 90.7,51.2 91.4,51.7 92.1,52.2 92.7,52.8 93.4,53.3 94.0,53.9 94.7,54.6 95.3,55.2 96.0,55.9 96.7,56.6 97.3,57.3 98.0,58.1 98.6,58.8 99.3,59.6 99.9,60.5 100.6,61.3 101.3,62.2 101.9,63.1 102.6,64.0 103.2,64.9 103.9,65.9 104.5,66.8 105.2,67.8 105.9,68.9 106.5,69.9 107.2,70.9 107.8,72.0 108.5,73.1 109.1,74.2 109.8,75.4 110.5,76.5 111.1,77.7 111.8,78.9 112.4,80.1 113.1,81.3 113.7,82.5 114.4,83.8 115.1,85.1 115.7,86.3 116.4,87.6 117.0,89.0 117.7,90.3 118.3,91.6 119.0,93.0 119.7,94.3 120.3,95.7 121.0,97.1 121.6,98.5 122.3,99.9 122.9,101.3 123.6,102.8 124.3,104.2 124.9,105.6 125.6,107.1 126.2,108.6 126.9,110.0 127.5,111.5 128.2,113.0 128.9,114.5 129.5,116.0 130.2,117.4 130.8,119.0 131.5,120.5 132.1,122.0 132.8,123.5 133.5,125.0 134.1,126.5 134.8,128.0 135.4,129.5 136.1,131.0 136.7,132.6 137.4,134.1 138.1,135.6 138.7,137.1 139.4,138.6 140.0,140.1 140.7,141.6 141.3,143.1 142.0,144.6 142.7,146.1 143.3,147.6 144.0,149.1 144.6,150.5 145.3,152.0 145.9,153.5 146.6,154.9 147.3,156.4 147.9,157.8 148.6,159.2 149.2,160.6 149.9,162.0 150.5,163.4 151.2,164.8 151.9,166.2 152.5,167.5 153.2,168.9 153.8,170.2 154.5,171.5 155.1,172.8 155.8,174.1 156.5,175.4 157.1,176.7 157.8,177.9 158.4,179.2 159.1,180.4 159.7,181.6 160.4,182.8 161.1,183.9 161.7,185.1 162.4,186.2 163.0,187.3 163.7,188.4 164.3,189.5 165.0,190.5 165.7,191.5 166.3,192.5 167.0,193.5 167.6,194.5 168.3,195.5 169.0,196.4 169.6,197.3 170.3,198.2 170.9,199.0 171.6,199.9 172.2,200.7 172.9,201.5 173.6,202.2 174.2,203.0 174.9,203.7 175.5,204.4 176.2,205.0 176.8,205.7 177.5,206.3 178.2,206.9 178.8,207.5 179.5,208.0 180.1,208.5 180.8,209.0 181.4,209.5 182.1,209.9 182.8,210.3 183.4,210.7 184.1,211.0 184.7,211.4 185.4,211.7 186.0,212.0 186.7,212.2 187.4,212.4 188.0,212.6 188.7,212.8 189.3,212.9 190.0,213.0 190.6,213.1 191.3,213.2 192.0,213.2 192.6,213.2 193.3,213.2 193.9,213.1 194.6,213.0 195.2,212.9 195.9,212.8 196.6,212.6 197.2,212.4 197.9,212.2 198.5,212.0 199.2,211.7 199.8,211.4 200.5,211.1 201.2,210.7 201.8,210.3 202.5,209.9 203.1,209.5 203.8,209.0 204.4,208.5 205.1,208.0 205.8,207.5 206.4,206.9 207.1,206.3 207.7,205.7 208.4,205.1 209.0,204.4 209.7,203.7 210.4,203.0 211.0,202.2 211.7,201.5 212.3,200.7 213.0,199.9 213.6,199.0 214.3,198.2 215.0,197.3 215.6,196.4 216.3,195.5 216.9,194.5 217.6,193.6 218.2,192.6 218.9,191.6 219.6,190.5 220.2,189.5 220.9,188.4 221.5,187.3 222.2,186.2 222.8,185.1 223.5,184.0 224.2,182.8 224.8,181.6 225.5,180.4 226.1,179.2 226.8,178.0 227.4,176.7 228.1,175.5 228.8,174.2 229.4,172.9 230.1,171.6 230.7,170.3 231.4,168.9 232.0,167.6 232.7,166.2 233.4,164.9 234.0,163.5 234.7,162.1 235.3,160.7 236.0,159.3 236.6,157.8 237.3,156.4 238.0,155.0 238.6,153.5 239.3,152.1 239.9,150.6 240.6,149.1 241.2,147.6 241.9,146.2 242.6,144.7 243.2,143.2 243.9,141.7 244.5,140.2 245.2,138.7 245.8,137.2 246.5,135.6 247.2,134.1 247.8,132.6 248.5,131.1 249.1,129.6 249.8,128.1 250.4,126.6 251.1,125.0 251.8,123.5 252.4,122.0 253.1,120.5 253.7,119.0 254.4,117.5 255.0,116.0 255.7,114.5 256.4,113.0 257.0,111.5 257.7,110.1 258.3,108.6 259.0,107.1 259.7,105.7 260.3,104.2 261.0,102.8 261.6,101.4 262.3,100.0 262.9,98.5 263.6,97.1 264.3,95.8 264.9,94.4 265.6,93.0 266.2,91.7 266.9,90.3 267.5,89.0 268.2,87.7 268.9,86.4 269.5,85.1 270.2,83.8 270.8,82.6 271.5,81.4 272.1,80.1 272.8,78.9 273.5,77.7 274.1,76.6 274.8,75.4 275.4,74.3 276.1,73.2 276.7,72.1 277.4,71.0 278.1,69.9 278.7,68.9 279.4,67.9 280.0,66.9 280.7,65.9 281.3,64.9 282.0,64.0 282.7,63.1 283.3,62.2 284.0,61.3 284.6,60.5 285.3,59.7 285.9,58.9 286.6,58.1 287.3,57.3 287.9,56.6 288.6,55.9 289.2,55.2 289.9,54.6 290.5,54.0 291.2,53.4 291.9,52.8 292.5,52.2 293.2,51.7 293.8,51.2 294.5,50.7 295.1,50.3 295.8,49.9 296.5,49.5 297.1,49.1 297.8,48.8 298.4,48.4 299.1,48.2 299.7,47.9 300.4,47.7 301.1,47.5 301.7,47.3 302.4,47.1 303.0,47.0 303.7,46.9 304.3,46.9 305.0,46.8 305.7,46.8 306.3,46.8 307.0,46.9 307.6,46.9 308.3,47.0 308.9,47.2 309.6,47.3 310.3,47.5 310.9,47.7 311.6,47.9 312.2,48.2 312.9,48.5 313.5,48.8 314.2,49.1 314.9,49.5 315.5,49.9 316.2,50.3 316.8,50.8 317.5,51.3 318.1,51.8 318.8,52.3 319.5,52.9 320.1,53.4 320.8,54.0 321.4,54.7 322.1,55.3 322.7,56.0 323.4,56.7 324.1,57.4 324.7,58.2 325.4,59.0 326.0,59.8 326.7,60.6 327.3,61.5 328.0,62.3 328.7,63.2 329.3,64.1 330.0,65.1 330.6,66.0 331.3,67.0 331.9,68.0 332.6,69.0 333.3,70.1 333.9,71.1 334.6,72.2 335.2,73.3 335.9,74.4 336.5,75.6 337.2,76.7 337.9,77.9 338.5,79.1 339.2,80.3 339.8,81.5 340.5,82.8 341.1,84.0 341.8,85.3 342.5,86.6 343.1,87.9 343.8,89.2 344.4,90.5 345.1,91.9 345.7,93.2 346.4,94.6 347.1,96.0 347.7,97.3 348.4,98.7 349.0,100.2 349.7,101.6 350.3,103.0 351.0,104.4 351.7,105.9 352.3,107.3 353.0,108.8 353.6,110.3 354.3,111.7 355.0,113.2 355.6,114.7 356.3,116.2 356.9,117.7 357.6,119.2 358.2,120.7 358.9,122.2 359.6,123.7 360.2,125.2 360.9,126.8 361.5,128.3 362.2,129.8 362.8,131.3 363.5,132.8 364.2,134.3 364.8,135.9 365.5,137.4 366.1,138.9 366.8,140.4 367.4,141.9 368.1,143.4 368.8,144.9 369.4,146.4 370.1,147.8 370.7,149.3 371.4,150.8 372.0,152.3 372.7,153.7 373.4,155.2 374.0,156.6 374.7,158.0 375.3,159.5 376.0,160.9 376.6,162.3 377.3,163.7 378.0,165.0 378.6,166.4 379.3,167.8\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><line x1=\"79.0\" y1=\"127.0\" x2=\"79.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"135.6\" y1=\"127.0\" x2=\"135.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"135.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"192.3\" y1=\"127.0\" x2=\"192.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"249.0\" y1=\"127.0\" x2=\"249.0\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"249.0\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><line x1=\"305.6\" y1=\"127.0\" x2=\"305.6\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"305.6\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">18</text><line x1=\"362.3\" y1=\"127.0\" x2=\"362.3\" y2=\"133.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"362.3\" y=\"144.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">22</text><line x1=\"47.6\" y1=\"46.8\" x2=\"53.6\" y2=\"46.8\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"50.8\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"47.6\" y1=\"213.2\" x2=\"53.6\" y2=\"213.2\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.6\" y=\"217.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><circle cx=\"79.0\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"305.6\" cy=\"46.8\" r=\"5\" fill=\"#dc2626\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"305.6\" y2=\"27.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"305.6\" y1=\"27.4\" x2=\"298.7\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"31.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"27.4\" x2=\"85.9\" y2=\"23.4\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"41.4\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">period T = 16</text><circle cx=\"192.3\" cy=\"213.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"192.3\" y=\"229.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">min −6</text><text x=\"87.0\" y=\"40.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">max 6</text></svg>"
               }
+            },
+            {
+              "explain": "The last twelve seconds start at the same place as time zero.",
+              "work": "\\(x(0)=6\\cos\\left(-\\dfrac{\\pi}{4}\\right)=3\\sqrt2\\)"
+            },
+            {
+              "explain": "In those three quarters of a period it passes both extremes.",
+              "work": "\\(3\\sqrt2\\to6\\to-6\\to-3\\sqrt2\\)"
+            },
+            {
+              "explain": "Add the lengths of the three stretches of that last part.",
+              "work": "\\((6-3\\sqrt2)+12+(6-3\\sqrt2)=24-6\\sqrt2\\)"
+            },
+            {
+              "explain": "Add this to the distance from the three whole periods.",
+              "work": "\\(96-6\\sqrt2\\approx87.5\\ \\text{cm}\\)"
             },
             {
               "explain": "Why not the others: 96 forgets the \\(-6\\sqrt2\\) (it treats the last 12 s as a full 24 cm); 90 and \\(72+6\\sqrt2\\) come from wrong end positions.",
@@ -19794,20 +19825,28 @@
           "hint": "Newton’s second law: \\(m\\dfrac{dv}{dt}=-\\dfrac{1}{10}m\\sqrt{1+v}\\) (the force opposes the motion). Cancel \\(m\\), flip to \\(\\dfrac{dt}{dv}\\) and integrate with respect to \\(v\\) from \\(15\\) down to \\(0\\).",
           "steps": [
             {
-              "explain": "The resistance acts against the motion, so the acceleration is negative. Cancel \\(m\\).",
+              "explain": "The only force is the resistance, so divide it by the mass.",
               "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{1}{10}\\sqrt{1+v}\\)"
             },
             {
-              "explain": "Invert: \\(\\dfrac{dt}{dv}=-\\dfrac{10}{\\sqrt{1+v}}\\). Integrate from the start (\\(v=15\\)) to rest (\\(v=0\\)).",
-              "work": "\\(T=\\int_{15}^{0}-\\dfrac{10}{\\sqrt{1+v}}\\,dv=10\\int_{0}^{15}(1+v)^{-\\frac12}dv\\)"
+              "explain": "Separate the variables so each side has one of them.",
+              "work": "\\(dt=-10(1+v)^{-\\frac12}dv\\)"
             },
             {
-              "explain": "\\(\\int(1+v)^{-\\frac12}dv=2\\sqrt{1+v}\\).",
-              "work": "\\(T=10\\left[2\\sqrt{1+v}\\right]_{0}^{15}=20\\left(\\sqrt{16}-\\sqrt1\\right)\\)"
+              "explain": "The speed falls from fifteen to zero, and reversing limits removes the minus.",
+              "work": "\\(T=10\\int_{0}^{15}(1+v)^{-\\frac12}dv\\)"
             },
             {
-              "explain": "Evaluate: \\(\\sqrt{16}=4\\) and \\(\\sqrt1=1\\).",
-              "work": "\\(T=20(4-1)=60\\ \\text{seconds}\\)"
+              "explain": "Raise the power by one and divide by the new power.",
+              "work": "\\(T=10\\left[2\\sqrt{1+v}\\right]_{0}^{15}\\)"
+            },
+            {
+              "explain": "Substitute the limits, using the roots of sixteen and one.",
+              "work": "\\(T=20(\\sqrt{16}-1)=20\\times3=60\\)"
+            },
+            {
+              "explain": "The answer is a time, so state it in seconds.",
+              "work": "\\(60\\ \\text{s}\\)"
             },
             {
               "explain": "Why not the others: 30 forgets the 2 from \\(\\int(1+v)^{-\\frac12}dv\\); 6 forgets the factor 10; 120 doubles \\(\\sqrt{16}\\) wrongly.",
@@ -19848,24 +19887,28 @@
           "hint": "Now we want distance, so use \\(\\ddot x=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-\\dfrac{1}{10}\\sqrt{1+v}\\). Separate variables as \\(\\dfrac{dx}{dv}\\) and integrate. Use the substitution \\(u=1+v\\) for \\(\\int\\dfrac{v}{\\sqrt{1+v}}dv\\).",
           "steps": [
             {
-              "explain": "Acceleration in terms of \\(v\\) and \\(x\\): \\(v\\dfrac{dv}{dx}=-\\dfrac{1}{10}\\sqrt{1+v}\\). Invert to get \\(\\dfrac{dx}{dv}\\).",
-              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{10v}{\\sqrt{1+v}}\\)"
+              "explain": "Distance is wanted, so write acceleration as v times dv over dx.",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{10}\\sqrt{1+v}\\)"
             },
             {
-              "explain": "Distance \\(=\\) integral from \\(v=15\\) to \\(v=0\\); swap the limits to remove the minus sign.",
-              "work": "\\(D=10\\int_{0}^{15}\\dfrac{v}{\\sqrt{1+v}}\\,dv\\)"
+              "explain": "Separate the variables so that dx stands alone.",
+              "work": "\\(dx=-\\dfrac{10v}{\\sqrt{1+v}}dv\\)"
             },
             {
-              "explain": "Let \\(u=1+v\\) (so \\(v=u-1\\), \\(dv=du\\)); limits \\(u=1\\) to \\(16\\). Then \\(\\dfrac{u-1}{\\sqrt u}=u^{\\frac12}-u^{-\\frac12}\\).",
+              "explain": "The speed goes from fifteen to zero, so integrate between those values.",
+              "work": "\\(D=10\\int_{0}^{15}\\dfrac{v}{\\sqrt{1+v}}dv\\)"
+            },
+            {
+              "explain": "Substitute u for one plus v to make two simple powers.",
               "work": "\\(D=10\\int_{1}^{16}\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate: \\(\\dfrac23u^{\\frac32}-2u^{\\frac12}\\).",
+              "explain": "Integrate each power of u separately.",
               "work": "\\(D=10\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_{1}^{16}\\)"
             },
             {
-              "explain": "Upper limit: \\(\\dfrac{2}{3}(64)-2(4)=\\dfrac{128}{3}-8=\\dfrac{104}{3}\\). Lower limit: \\(\\dfrac{2}{3}-2=-\\dfrac{4}{3}\\).",
-              "work": "\\(D=10\\left(\\dfrac{104}{3}+\\dfrac{4}{3}\\right)=10\\times36=360\\ \\text{m}\\)"
+              "explain": "Subtract the value at one from the value at sixteen.",
+              "work": "\\(D=10\\left(\\dfrac{104}{3}+\\dfrac43\\right)=10\\times36=360\\ \\text{m}\\)"
             },
             {
               "explain": "Why not the others: 180 and 36 lose the factor 10 or 2; 450 comes from using \\(\\int v\\,dv\\) incorrectly.",
@@ -28418,24 +28461,28 @@
           "hint": "Use the position vector: the stone is on the ground again when the \\(\\underset{\\sim}{j}\\)-component is 0 (gives the time of flight, then the range from the \\(\\underset{\\sim}{i}\\)-component). Maximum height is when the vertical velocity is 0.",
           "steps": [
             {
-              "explain": "Horizontal: \\(x=Vt\\). Vertical: \\(y=Vt-\\dfrac12gt^{2}=t\\left(V-\\dfrac12gt\\right)\\).",
+              "explain": "Split the position vector into its horizontal and vertical parts.",
               "work": "\\(x=Vt,\\qquad y=Vt-\\dfrac12gt^{2}\\)"
             },
             {
-              "explain": "Time of flight: \\(y=0\\) again when \\(V-\\dfrac12gt=0\\), i.e. \\(t=\\dfrac{2V}{g}\\). Range \\(R=x\\) at that time.",
-              "work": "\\(R=V\\cdot\\dfrac{2V}{g}=\\dfrac{2V^{2}}{g}\\)"
+              "explain": "The stone is on the ground again when the height returns to zero.",
+              "work": "\\(t=\\dfrac{2V}{g}\\)"
             },
             {
-              "explain": "Maximum height: vertical velocity \\(\\dot y=V-gt=0\\) at \\(t=\\dfrac{V}{g}\\) (halfway). Substitute into \\(y\\).",
-              "work": "\\(H=V\\cdot\\dfrac{V}{g}-\\dfrac12g\\cdot\\dfrac{V^{2}}{g^{2}}=\\dfrac{V^{2}}{g}-\\dfrac{V^{2}}{2g}=\\dfrac{V^{2}}{2g}\\)"
+              "explain": "Put this flight time into the horizontal motion to get the range.",
+              "work": "\\(R=V\\times\\dfrac{2V}{g}=\\dfrac{2V^{2}}{g}\\)"
             },
             {
-              "explain": "Ratio.",
-              "work": "\\(\\dfrac{R}{H}=\\dfrac{2V^{2}}{g}\\times\\dfrac{2g}{V^{2}}=4\\)"
+              "explain": "By symmetry the highest point occurs at half the flight time.",
+              "work": "\\(t=\\dfrac Vg\\)"
             },
             {
-              "explain": "So the range is 4 times the maximum height.",
-              "work": ""
+              "explain": "Put this time into the vertical motion to get the maximum height.",
+              "work": "\\(H=\\dfrac{V^{2}}{g}-\\dfrac{V^{2}}{2g}=\\dfrac{V^{2}}{2g}\\)"
+            },
+            {
+              "explain": "Compare the two distances by dividing the range by the height.",
+              "work": "\\(\\dfrac RH=\\dfrac{2V^{2}}{g}\\times\\dfrac{2g}{V^{2}}=4\\)"
             },
             {
               "explain": "Why not the others: 2, 3 and 5 do not match \\(\\dfrac{2V^{2}}{g}\\times\\dfrac{2g}{V^{2}}=4\\) (a common slip is to use \\(H=\\dfrac{V^{2}}{g}\\), which gives 2).",
@@ -32703,20 +32750,32 @@
           "hint": "Separate the variables: \\(\\dfrac{dx}{c^{2}-x^{2}}=a\\,dt\\). Use partial fractions on \\(\\dfrac{1}{c^{2}-x^{2}}=\\dfrac{1}{(c-x)(c+x)}\\), integrate, use \\(x(0)=0\\) for the constant, then make \\(x\\) the subject.",
           "steps": [
             {
-              "explain": "Separate variables: \\(\\dfrac{dx}{c^{2}-x^{2}}=a\\,dt\\). Partial fractions: \\(\\dfrac{1}{(c-x)(c+x)}=\\dfrac{A}{c-x}+\\dfrac{B}{c+x}\\) gives \\(1=A(c+x)+B(c-x)\\); \\(x=c\\): \\(A=\\dfrac1{2c}\\); \\(x=-c\\): \\(B=\\dfrac{1}{2c}\\).",
+              "explain": "The right side involves only x, so turn the derivative upside down.",
+              "work": "\\(\\dfrac{dt}{dx}=\\dfrac{1}{a(c^{2}-x^{2})}\\)"
+            },
+            {
+              "explain": "The difference of squares factorises, so use partial fractions.",
               "work": "\\(\\dfrac{1}{c^{2}-x^{2}}=\\dfrac{1}{2c}\\left(\\dfrac{1}{c-x}+\\dfrac{1}{c+x}\\right)\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{dx}{c-x}=-\\ln(c-x)\\) and \\(\\int\\dfrac{dx}{c+x}=\\ln(c+x)\\).",
-              "work": "\\(\\dfrac{1}{2c}\\ln\\dfrac{c+x}{c-x}=at+C\\)"
+              "explain": "Integrate with respect to x, giving two logarithms that combine.",
+              "work": "\\(at=\\dfrac{1}{2c}\\ln\\dfrac{c+x}{c-x}+C\\)"
             },
             {
-              "explain": "Use \\(x=0\\) at \\(t=0\\): \\(\\ln\\dfrac{c}{c}=0\\), so \\(C=0\\). Multiply by \\(2c\\).",
-              "work": "\\(\\ln\\dfrac{c+x}{c-x}=2act\\ \\Rightarrow\\ \\dfrac{c+x}{c-x}=e^{2act}\\)"
+              "explain": "The particle starts at zero when time is zero, so the constant vanishes.",
+              "work": "\\(C=0\\)"
             },
             {
-              "explain": "Make \\(x\\) the subject: \\(c+x=e^{2act}(c-x)\\), so \\(x\\left(1+e^{2act}\\right)=c\\left(e^{2act}-1\\right)\\).",
-              "work": "\\(x=\\dfrac{c\\left(e^{2act}-1\\right)}{e^{2act}+1}\\)"
+              "explain": "Multiply by two c and use exponentials to remove the logarithm.",
+              "work": "\\(\\dfrac{c+x}{c-x}=e^{2act}\\)"
+            },
+            {
+              "explain": "Cross multiply and gather the x terms on one side.",
+              "work": "\\(x(e^{2act}+1)=c(e^{2act}-1)\\)"
+            },
+            {
+              "explain": "Divide by the bracket to obtain the required formula.",
+              "work": "\\(x=\\dfrac{c(e^{2act}-1)}{e^{2act}+1}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B inverts the fraction (the result would be \\(-x\\)); C uses \\(\\tan^{-1}\\) (that is for \\(c^{2}+x^{2}\\)); D integrates \\(\\dfrac{dx}{dt}\\) as if the right side were constant (it depends on \\(x\\)).",
@@ -32757,24 +32816,32 @@
           "hint": "Rewrite \\(x\\) as \\(\\dfrac{c+x}{c-x}=e^{2act}\\). At \\(t=2\\) the exponent is DOUBLE the one at \\(t=1\\), so the ratio at \\(t=2\\) is the SQUARE of the ratio at \\(t=1\\). This gives an equation in \\(c\\) alone. Then find \\(a\\).",
           "steps": [
             {
-              "explain": "From the formula, \\(\\dfrac{c+x}{c-x}=e^{2act}\\). At \\(t=1\\), \\(x=3\\): \\(\\dfrac{c+3}{c-3}=e^{2ac}\\). At \\(t=2\\), \\(x=\\dfrac{75}{17}\\): \\(\\dfrac{c+\\dfrac{75}{17}}{c-\\dfrac{75}{17}}=\\dfrac{17c+75}{17c-75}=e^{4ac}\\).",
-              "work": "\\(\\dfrac{17c+75}{17c-75}=e^{4ac}=\\left(e^{2ac}\\right)^{2}=\\left(\\dfrac{c+3}{c-3}\\right)^{2}\\)"
+              "explain": "Rearrange the formula at times one and two to isolate the exponentials.",
+              "work": "\\(e^{2ac}=\\dfrac{c+3}{c-3},\\qquad e^{4ac}=\\dfrac{17c+75}{17c-75}\\)"
             },
             {
-              "explain": "Cross-multiply: \\((17c+75)(c-3)^{2}=(17c-75)(c+3)^{2}\\). Expand both sides.",
-              "work": "\\(\\begin{aligned}&\\text{LHS}&=17c^{3}-27c^{2}-297c+675\\\\ &\\text{RHS}&=17c^{3}+27c^{2}-297c-675\\end{aligned}\\)"
+              "explain": "The second exponential is the square of the first, which removes a.",
+              "work": "\\(\\dfrac{17c+75}{17c-75}=\\left(\\dfrac{c+3}{c-3}\\right)^{2}\\)"
             },
             {
-              "explain": "Subtract RHS from LHS: the \\(c^{3}\\) and \\(c\\) terms cancel.",
-              "work": "\\(-54c^{2}+1350=0\\ \\Rightarrow\\ c^{2}=25\\ \\Rightarrow\\ c=5\\ \\ (c>0)\\)"
+              "explain": "Cross multiply and expand both sides fully.",
+              "work": "\\(17c^{3}-27c^{2}-297c+675=17c^{3}+27c^{2}-297c-675\\)"
             },
             {
-              "explain": "Now \\(a\\): with \\(c=5\\) and \\(t=1\\): \\(\\dfrac{5+3}{5-3}=4=e^{10a}\\). Take natural logs.",
-              "work": "\\(10a=\\ln4=2\\ln2\\ \\Rightarrow\\ a=\\dfrac{1}{5}\\ln2\\approx0.139\\)"
+              "explain": "The cubic and linear terms cancel, leaving a simple quadratic.",
+              "work": "\\(-54c^{2}+1350=0\\)"
             },
             {
-              "explain": "Check \\(t=2\\): \\(e^{20a}=16\\), so \\(x=5\\cdot\\dfrac{16-1}{16+1}=\\dfrac{75}{17}\\) ✓.",
-              "work": ""
+              "explain": "The constant c is positive, so take the positive root.",
+              "work": "\\(c^{2}=25,\\qquad c=5\\)"
+            },
+            {
+              "explain": "Put c equals five back into the first exponential equation.",
+              "work": "\\(e^{10a}=\\dfrac82=4\\)"
+            },
+            {
+              "explain": "Take logarithms of both sides and divide by ten.",
+              "work": "\\(a=\\dfrac{\\ln4}{10}=\\dfrac{\\ln2}{5}\\approx0.139\\)"
             },
             {
               "explain": "Why not the others: B forgets \\(\\ln4=2\\ln2\\); C forgets to divide by 10; D has the wrong factor.",

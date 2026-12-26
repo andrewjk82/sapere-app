@@ -1421,24 +1421,24 @@
           "hint": "A statement is TRUE for ALL real numbers only if it can never fail. Test each option with a counterexample using NEGATIVE numbers (squares, absolute values and reciprocals can behave differently for negatives).",
           "steps": [
             {
-              "explain": "(A) The function \\(f(x)=x^{3}\\) is strictly increasing for ALL real \\(x\\), so it preserves order in both directions: \\(x^{3}>y^{3}\\iff x>y\\). Test: \\(x=-1,y=-2\\): \\((-1)^{3}=-1>-8=(-2)^{3}\\) and indeed \\(-1>-2\\) ✓.",
-              "work": "\\(x^{3}>y^{3}\\ \\Rightarrow\\ x>y\\quad\\text{(always true)}\\)"
+              "explain": "Cubing never changes the order of real numbers, because the cube function always increases.",
+              "work": "\\(x^{3}>y^{3}\\ \\Rightarrow\\ x>y\\)"
             },
             {
-              "explain": "(B) Counterexample: \\(x=-3\\), \\(y=1\\). Then \\(x^{2}=9>1=y^{2}\\) but \\(x=-3<1=y\\).",
-              "work": "\\(x^{2}>y^{2}\\ \\not\\Rightarrow\\ x>y\\)"
+              "explain": "Squaring loses the sign, so test the squares statement with a negative number.",
+              "work": "\\(x=-3,\\ y=1:\\ 9>1\\ \\text{but}\\ -3<1\\)"
             },
             {
-              "explain": "(C) Counterexample: \\(x=1\\), \\(y=-1\\). Then \\(x>y\\) but \\(\\dfrac{1}{x}=1\\) is NOT less than \\(\\dfrac{1}{y}=-1\\).",
-              "work": "\\(x>y\\ \\not\\Rightarrow\\ \\dfrac{1}{x}<\\dfrac{1}{y}\\)"
+              "explain": "The reciprocal statement fails when the two numbers have different signs.",
+              "work": "\\(x=1,\\ y=-1:\\ x>y\\ \\text{but}\\ \\dfrac1x>\\dfrac1y\\)"
             },
             {
-              "explain": "(D) Counterexample: \\(x=-3\\), \\(y=1\\). Then \\(|x|=3>1=|y|\\) but \\(x<y\\).",
-              "work": "\\(|x|>|y|\\ \\not\\Rightarrow\\ x>y\\)"
+              "explain": "The absolute value also loses the sign, so a negative number breaks it.",
+              "work": "\\(x=-2,\\ y=1:\\ |x|>|y|\\ \\text{but}\\ x<y\\)"
             },
             {
-              "explain": "Only (A) has no counterexample, so (A) is the TRUE statement.",
-              "work": ""
+              "explain": "Each of the other statements has a counterexample, so only the cube statement is always true.",
+              "work": "\\(x^{3}>y^{3}\\ \\Rightarrow\\ x>y\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -1475,20 +1475,28 @@
           "hint": "For \\(P\\Rightarrow Q\\): contrapositive \\(\\neg Q\\Rightarrow\\neg P\\) (always has the SAME truth value as the original); converse \\(Q\\Rightarrow P\\) (may differ). Use the known fact: differentiable \\(\\Rightarrow\\) continuous.",
           "steps": [
             {
-              "explain": "\\(P\\): “\\(f\\) is not continuous at \\(c\\)”; \\(Q\\): “\\(f\\) is not differentiable at \\(c\\)”. The original statement \\(P\\Rightarrow Q\\) is TRUE (if a function is not continuous it cannot be differentiable).",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "Give names to the two parts so the related statements are easy to form.",
+              "work": "\\(P:\\ \\text{not continuous},\\quad Q:\\ \\text{not differentiable}\\)"
             },
             {
-              "explain": "Contrapositive \\(\\neg Q\\Rightarrow\\neg P\\): “if \\(f\\) is differentiable at \\(c\\) then \\(f\\) is continuous at \\(c\\)”. This is TRUE (a standard theorem), as it must be since it is equivalent to the original.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\ \\text{is TRUE}\\)"
+              "explain": "The contrapositive swaps the two parts and negates each one of them.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Converse \\(Q\\Rightarrow P\\): “if \\(f\\) is not differentiable at \\(c\\) then \\(f\\) is not continuous at \\(c\\)”. This is FALSE: \\(f(x)=|x|\\) is continuous at \\(0\\) but not differentiable at \\(0\\).",
-              "work": "\\(Q\\Rightarrow P\\ \\text{is FALSE (e.g. }f(x)=|x|,\\ c=0)\\)"
+              "explain": "In words it says differentiable implies continuous, which is a known theorem.",
+              "work": "\\(\\text{differentiable}\\ \\Rightarrow\\ \\text{continuous}\\)"
             },
             {
-              "explain": "So the contrapositive is true and the converse is false.",
-              "work": ""
+              "explain": "The converse swaps the two parts but does not negate them.",
+              "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "The absolute value function is continuous at zero but has a sharp corner there.",
+              "work": "\\(f(x)=|x|:\\ \\text{continuous at }0\\text{ but not differentiable}\\)"
+            },
+            {
+              "explain": "So the contrapositive is true while the converse has a counterexample.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\ \\text{true},\\quad Q\\Rightarrow P\\ \\text{false}\\)"
             },
             {
               "explain": "Why not the others: A and B call the contrapositive false (it is always equivalent to the original, which is true); D says the converse is true, but \\(|x|\\) is a counterexample.",
@@ -6780,20 +6788,24 @@
           "hint": "Use \\({}^{N}C_{k}=\\dfrac{N!}{k!\\,(N-k)!}\\) with \\(N=2n\\). Write both sides in factorials and use \\(n!=n\\cdot(n-1)!\\) and \\((n+1)!=(n+1)\\cdot n!\\).",
           "steps": [
             {
-              "explain": "Left side: \\(^{2n}C_{n}=\\dfrac{(2n)!}{n!\\,n!}\\).",
-              "work": "\\(\\dfrac{n}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,n!}\\)"
+              "explain": "Start from the left side and write the binomial coefficient using factorials.",
+              "work": "\\(\\dfrac{n}{n+1}{}^{2n}C_{n}=\\dfrac{n}{n+1}\\times\\dfrac{(2n)!}{n!\\,n!}\\)"
             },
             {
-              "explain": "Use \\(n!=n\\,(n-1)!\\) in ONE of the \\(n!\\) to cancel the factor \\(n\\) in the numerator.",
-              "work": "\\(=\\dfrac{(2n)!}{(n+1)\\,(n-1)!\\,n!}\\)"
+              "explain": "Since n factorial is n times the one before, the factor n cancels.",
+              "work": "\\(=\\dfrac{(2n)!}{(n+1)(n-1)!\\,n!}\\)"
             },
             {
-              "explain": "Use \\((n+1)!=(n+1)\\,n!\\) to combine \\((n+1)\\cdot n!\\) into \\((n+1)!\\).",
+              "explain": "Multiplying n factorial by n plus one gives the next factorial.",
               "work": "\\(=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}\\)"
             },
             {
-              "explain": "Right side: \\(^{2n}C_{n-1}=\\dfrac{(2n)!}{(n-1)!\\,(2n-(n-1))!}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}\\). Same as the left side.",
+              "explain": "Now write the right side from the definition with n minus one chosen.",
               "work": "\\({}^{2n}C_{n-1}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}\\)"
+            },
+            {
+              "explain": "Both sides reduce to the same factorial expression, so they are equal.",
+              "work": "\\(\\dfrac{n}{n+1}{}^{2n}C_{n}={}^{2n}C_{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6826,20 +6838,24 @@
           "hint": "Write \\(\\dfrac{1}{n+1}=1-\\dfrac{n}{n+1}\\). Then \\(\\dfrac{1}{n+1}\\,{}^{2n}C_{n}={}^{2n}C_{n}-\\dfrac{n}{n+1}\\,{}^{2n}C_{n}\\) and use part (i) on the second term.",
           "steps": [
             {
-              "explain": "Split \\(\\dfrac{1}{n+1}=1-\\dfrac{n}{n+1}\\) (check: \\(\\dfrac{n+1-n}{n+1}=\\dfrac{1}{n+1}\\)).",
-              "work": "\\(\\dfrac{1}{n+1}\\,{}^{2n}C_{n}=\\left(1-\\dfrac{n}{n+1}\\right){}^{2n}C_{n}={}^{2n}C_{n}-\\dfrac{n}{n+1}\\,{}^{2n}C_{n}\\)"
+              "explain": "Rewrite the fraction so that it contains the fraction from the previous part.",
+              "work": "\\(\\dfrac{1}{n+1}=1-\\dfrac{n}{n+1}\\)"
             },
             {
-              "explain": "Substitute part (i) into the second term.",
+              "explain": "Multiply this identity through by the central binomial coefficient.",
+              "work": "\\(\\dfrac{1}{n+1}{}^{2n}C_{n}={}^{2n}C_{n}-\\dfrac{n}{n+1}{}^{2n}C_{n}\\)"
+            },
+            {
+              "explain": "Replace the second term using the result we have just shown.",
               "work": "\\(={}^{2n}C_{n}-{}^{2n}C_{n-1}\\)"
             },
             {
-              "explain": "Binomial coefficients are integers, and a difference of integers is an integer.",
-              "work": "\\(\\dfrac{1}{n+1}\\,{}^{2n}C_{n}\\in\\mathbb Z\\)"
+              "explain": "Binomial coefficients count selections, so each of them is a whole number.",
+              "work": "\\({}^{2n}C_{n},\\ {}^{2n}C_{n-1}\\in\\mathbb Z\\)"
             },
             {
-              "explain": "Test: \\(n=3\\): \\(\\dfrac{1}{4}\\,{}^{6}C_{3}=\\dfrac{20}{4}=5\\) and \\({}^{6}C_{3}-{}^{6}C_{2}=20-15=5\\) ✓ (the Catalan numbers).",
-              "work": ""
+              "explain": "A difference of two whole numbers is again a whole number.",
+              "work": "\\(\\dfrac{1}{n+1}{}^{2n}C_{n}\\in\\mathbb Z\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has a plus sign; C drops the factor \\(\\dfrac{n}{n+1}\\) (it is not 1); D is false (e.g. \\(n=2\\): \\(n+1=3\\) does not divide \\(2n=4\\)).",
@@ -9744,20 +9760,28 @@
           "hint": "Proof by contradiction: assume the OPPOSITE (that \\(\\log_{5}7\\) is rational, \\(=\\dfrac{a}{b}\\)), convert the logarithm to an index equation \\(5^{a}=7^{b}\\) and find a statement that cannot be true (divisibility by 5).",
           "steps": [
             {
-              "explain": "ASSUME the opposite: \\(\\log_{5}7=\\dfrac{a}{b}\\) for positive integers \\(a,b\\) (positive since \\(\\log_{5}7>0\\)).",
-              "work": "\\(\\log_{5}7=\\dfrac{a}{b}\\)"
+              "explain": "For a proof by contradiction, suppose the logarithm can be written as a fraction.",
+              "work": "\\(\\log_{5}7=\\dfrac ab,\\qquad a,b\\in\\mathbb Z^{+}\\)"
             },
             {
-              "explain": "Convert to index form: \\(\\log_{5}7=\\dfrac{a}{b}\\iff5^{\\frac ab}=7\\). Raise both sides to the power \\(b\\).",
+              "explain": "The definition of a logarithm turns this into a statement about powers.",
+              "work": "\\(5^{\\frac ab}=7\\)"
+            },
+            {
+              "explain": "Raise both sides to the power b so that only whole number indices remain.",
               "work": "\\(5^{a}=7^{b}\\)"
             },
             {
-              "explain": "The left side \\(5^{a}\\) (with \\(a\\ge1\\)) is DIVISIBLE by 5. The right side \\(7^{b}\\) is a power of the prime 7: its only prime factor is 7, so it is NOT divisible by 5.",
-              "work": "\\(5\\mid5^{a}\\quad\\text{but}\\quad5\\nmid7^{b}\\)"
+              "explain": "The left side has five as a factor because a is at least one.",
+              "work": "\\(5\\mid5^{a}\\)"
             },
             {
-              "explain": "A number cannot be both divisible and not divisible by 5, so we have a CONTRADICTION. Hence the assumption is false and \\(\\log_{5}7\\) is irrational.",
-              "work": ""
+              "explain": "Seven is prime, so a power of seven can never have five as a factor.",
+              "work": "\\(5\\nmid7^{b}\\)"
+            },
+            {
+              "explain": "One number cannot both have and lack a factor, so our assumption is false.",
+              "work": "\\(\\log_{5}7\\notin\\mathbb Q\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15487,16 +15511,24 @@
           "hint": "Start from a TRUE fact: the square of a real number is never negative. Use \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\) (it needs \\(x,y\\ge0\\)), expand, and rearrange.",
           "steps": [
             {
-              "explain": "\\(x,y>0\\) so \\(\\sqrt x,\\sqrt y\\) are real: \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\).",
-              "work": "\\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\)"
+              "explain": "Both numbers are positive so their roots exist, and a square is never negative.",
+              "work": "\\((\\sqrt x-\\sqrt y)^{2}\\ge0\\)"
             },
             {
-              "explain": "Expand: \\(\\left(\\sqrt x\\right)^{2}-2\\sqrt x\\sqrt y+\\left(\\sqrt y\\right)^{2}=x-2\\sqrt{xy}+y\\).",
-              "work": "\\(x-2\\sqrt{xy}+y\\ge0\\ \\Rightarrow\\ x+y\\ge2\\sqrt{xy}\\)"
+              "explain": "Expand the bracket using the rule for the square of a difference.",
+              "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
             },
             {
-              "explain": "Divide by 2.",
-              "work": "\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)"
+              "explain": "Add twice the root to both sides to isolate the sum.",
+              "work": "\\(x+y\\ge2\\sqrt{xy}\\)"
+            },
+            {
+              "explain": "Halving both sides gives the arithmetic mean on the left.",
+              "work": "\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Equality happens only when the square is zero, that is when the numbers match.",
+              "work": "\\(x=y:\\ \\dfrac{x+x}{2}=x=\\sqrt{x^{2}}\\)"
             }
           ],
           "keyPoints": [
@@ -15529,16 +15561,28 @@
           "hint": "Each factor \\((b+c)\\), \\((c+a)\\), \\((a+b)\\) is a sum of two positive numbers, so apply \\(x+y\\ge2\\sqrt{xy}\\) to each. Because everything is POSITIVE, you may MULTIPLY the three inequalities. Then simplify the product of square roots.",
           "steps": [
             {
-              "explain": "From part (i): \\(x+y\\ge2\\sqrt{xy}\\) for positive \\(x,y\\). Apply to each factor.",
-              "work": "\\(\\begin{aligned}&b+c&\\ge2\\sqrt{bc}\\\\ &c+a&\\ge2\\sqrt{ca}\\\\ &a+b&\\ge2\\sqrt{ab}\\end{aligned}\\)"
+              "explain": "Use the proven inequality on the first bracket, with b and c.",
+              "work": "\\(b+c\\ge2\\sqrt{bc}\\)"
             },
             {
-              "explain": "All six quantities are positive, so we can multiply the three inequalities (multiplying inequalities between positive numbers keeps the direction).",
+              "explain": "Use the same inequality on the second bracket, with c and a.",
+              "work": "\\(c+a\\ge2\\sqrt{ca}\\)"
+            },
+            {
+              "explain": "Use it once more on the third bracket, with a and b.",
+              "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
+            },
+            {
+              "explain": "Every side is positive, so the three inequalities can be multiplied together.",
               "work": "\\((b+c)(c+a)(a+b)\\ge8\\sqrt{bc}\\sqrt{ca}\\sqrt{ab}\\)"
             },
             {
-              "explain": "Simplify the product of square roots: \\(\\sqrt{bc\\cdot ca\\cdot ab}=\\sqrt{a^{2}b^{2}c^{2}}=abc\\) (positive).",
-              "work": "\\((b+c)(c+a)(a+b)\\ge8abc\\)"
+              "explain": "Under one root each letter appears twice, so the root simplifies completely.",
+              "work": "\\(\\sqrt{bc\\times ca\\times ab}=\\sqrt{a^{2}b^{2}c^{2}}=abc\\)"
+            },
+            {
+              "explain": "Substituting this simplified root gives exactly the inequality we wanted.",
+              "work": "\\((b+c)(c+a)(a+b)\\ge8abc\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\sqrt{xy}\\) without the 2 (its conclusion \\(abc\\ge8abc\\) is false); C ADDS instead of multiplying, which does not give the product; D subtracts inequalities (not allowed).",
@@ -15579,16 +15623,28 @@
           "hint": "Two steps: (1) \\(\\dfrac{p}{1+p}\\ge\\dfrac{p}{1+p+q}\\) (a BIGGER denominator makes the fraction smaller), similarly for \\(q\\); add. (2) The function \\(f(t)=\\dfrac{t}{1+t}\\) is INCREASING, and \\(p+q\\ge r\\).",
           "steps": [
             {
-              "explain": "Compare denominators: \\(1+p<1+p+q\\), so \\(\\dfrac{p}{1+p}>\\dfrac{p}{1+p+q}\\). Similarly \\(\\dfrac{q}{1+q}>\\dfrac{q}{1+p+q}\\) (since \\(p,q>0\\)).",
-              "work": "\\(\\dfrac{p}{1+p}+\\dfrac{q}{1+q}\\ \\ge\\ \\dfrac{p}{1+p+q}+\\dfrac{q}{1+p+q}=\\dfrac{p+q}{1+p+q}\\)"
+              "explain": "A bigger denominator makes a positive fraction smaller, so add q below.",
+              "work": "\\(\\dfrac{p}{1+p}\\ge\\dfrac{p}{1+p+q}\\)"
             },
             {
-              "explain": "Let \\(f(t)=\\dfrac{t}{1+t}=1-\\dfrac{1}{1+t}\\): as \\(t\\) increases, \\(\\dfrac{1}{1+t}\\) decreases, so \\(f(t)\\) INCREASES. Because \\(p+q\\ge r\\), \\(f(p+q)\\ge f(r)\\).",
+              "explain": "For the same reason, add p to the denominator of the second fraction.",
+              "work": "\\(\\dfrac{q}{1+q}\\ge\\dfrac{q}{1+p+q}\\)"
+            },
+            {
+              "explain": "The right sides now share a denominator, so adding them is easy.",
+              "work": "\\(\\dfrac{p}{1+p}+\\dfrac{q}{1+q}\\ge\\dfrac{p+q}{1+p+q}\\)"
+            },
+            {
+              "explain": "Consider this function, which increases because the subtracted fraction shrinks as t grows.",
+              "work": "\\(f(t)=\\dfrac{t}{1+t}=1-\\dfrac{1}{1+t}\\)"
+            },
+            {
+              "explain": "We are told p plus q is at least r, so the increasing function keeps that order.",
               "work": "\\(\\dfrac{p+q}{1+p+q}\\ge\\dfrac{r}{1+r}\\)"
             },
             {
-              "explain": "Combine the two inequalities (transitivity).",
-              "work": "\\(\\dfrac{p}{1+p}+\\dfrac{q}{1+q}\\ge\\dfrac{p+q}{1+p+q}\\ge\\dfrac{r}{1+r}\\ \\Rightarrow\\ \\dfrac{p}{1+p}+\\dfrac{q}{1+q}-\\dfrac{r}{1+r}\\ge0\\)"
+              "explain": "Chain the two inequalities and move the r fraction to the left side.",
+              "work": "\\(\\dfrac{p}{1+p}+\\dfrac{q}{1+q}-\\dfrac{r}{1+r}\\ge0\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B reverses the first inequality; C changes \\(r\\)'s denominator without justification; D checks one example only (not a proof).",
@@ -22676,28 +22732,32 @@
           "hint": "Proof by induction: (1) BASE case at the first value, \\(n=2\\); (2) ASSUME true for \\(n=k\\); (3) show true for \\(n=k+1\\) by multiplying the assumed result by the NEW factor \\(1-\\dfrac1{(k+1)^{2}}\\); (4) CONCLUDE.",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=2\\) (the statement is for \\(n\\ge2\\)): \\(\\text{LHS}=1-\\dfrac{1}{4}=\\dfrac{3}{4}\\); \\(\\text{RHS}=\\dfrac{2+1}{2(2)}=\\dfrac{3}{4}\\) ✓.",
-              "work": "\\(\\dfrac{3}{4}=\\dfrac{3}{4}\\)"
+              "explain": "Induction starts at n equals two, so check that both sides agree there.",
+              "work": "\\(\\text{LHS}=1-\\dfrac14=\\dfrac34,\\quad\\text{RHS}=\\dfrac{2+1}{2\\times2}=\\dfrac34\\)"
             },
             {
-              "explain": "ASSUMPTION: for some integer \\(k\\ge2\\), \\(\\left(1-\\dfrac1{2^{2}}\\right)\\cdots\\left(1-\\dfrac1{k^{2}}\\right)=\\dfrac{k+1}{2k}\\). To prove: the product up to \\((k+1)\\) equals \\(\\dfrac{k+2}{2(k+1)}\\).",
-              "work": "\\(\\left(1-\\dfrac1{2^{2}}\\right)\\cdots\\left(1-\\dfrac1{(k+1)^{2}}\\right)=\\dfrac{k+2}{2(k+1)}\\)"
+              "explain": "Assume the product formula holds for some value k of at least two.",
+              "work": "\\(\\left(1-\\dfrac{1}{2^{2}}\\right)\\dots\\left(1-\\dfrac{1}{k^{2}}\\right)=\\dfrac{k+1}{2k}\\)"
             },
             {
-              "explain": "STEP: the left side is the assumed product TIMES the new factor. Substitute the assumption.",
-              "work": "\\(\\text{LHS}=\\dfrac{k+1}{2k}\\left(1-\\dfrac{1}{(k+1)^{2}}\\right)\\)"
+              "explain": "The next case has one more factor, so multiply the assumed value by it.",
+              "work": "\\(\\text{LHS}_{k+1}=\\dfrac{k+1}{2k}\\left(1-\\dfrac{1}{(k+1)^{2}}\\right)\\)"
             },
             {
-              "explain": "Combine the bracket: \\(1-\\dfrac{1}{(k+1)^{2}}=\\dfrac{(k+1)^{2}-1}{(k+1)^{2}}=\\dfrac{k^{2}+2k}{(k+1)^{2}}=\\dfrac{k(k+2)}{(k+1)^{2}}\\).",
-              "work": "\\(\\text{LHS}=\\dfrac{k+1}{2k}\\cdot\\dfrac{k(k+2)}{(k+1)^{2}}\\)"
+              "explain": "Write the bracket as a single fraction so that it can be cancelled.",
+              "work": "\\(=\\dfrac{k+1}{2k}\\times\\dfrac{(k+1)^{2}-1}{(k+1)^{2}}\\)"
             },
             {
-              "explain": "Cancel \\(k\\) and one factor \\((k+1)\\).",
-              "work": "\\(\\text{LHS}=\\dfrac{k+2}{2(k+1)}=\\text{RHS}\\)"
+              "explain": "Expand the top of the second fraction and factorise what remains.",
+              "work": "\\(=\\dfrac{k+1}{2k}\\times\\dfrac{k(k+2)}{(k+1)^{2}}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=2\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); by induction it is true for all integers \\(n\\ge2\\).",
-              "work": ""
+              "explain": "Cancel one k and one factor of k plus one from top and bottom.",
+              "work": "\\(=\\dfrac{k+2}{2(k+1)}\\)"
+            },
+            {
+              "explain": "This is the formula with k plus one in place of n, completing induction.",
+              "work": "\\(\\dfrac{k+2}{2(k+1)}=\\dfrac{(k+1)+1}{2(k+1)}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has \\((k+1)^{2}-1=k^{2}+1\\) (it is \\(k^{2}+2k\\)); C uses the wrong base case (the statement starts at \\(n=2\\)); D ADDS the new factor instead of MULTIPLYING.",
