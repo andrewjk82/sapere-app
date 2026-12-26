@@ -4403,15 +4403,15 @@
             },
             {
               "explain": "Cube the upper limit carefully.",
-              "work": "\\(\\left(\\dfrac{2}{\\sqrt{3}}\\right)^{3}=\\dfrac{8}{3\\sqrt{3}}\\)"
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{2}{\\sqrt{3}}\\right)^{3}=\\dfrac{2^{3}}{(\\sqrt{3})^{3}}\\\\ =\\dfrac{8}{3\\sqrt{3}}\\end{aligned}\\)"
             },
             {
               "explain": "Subtract the value at the lower limit.",
-              "work": "\\(\\dfrac{1}{3}\\left(\\dfrac{8}{3\\sqrt{3}}-1\\right)=\\dfrac{8-3\\sqrt{3}}{9\\sqrt{3}}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{1}{3}\\left(\\dfrac{8}{3\\sqrt{3}}-1\\right)\\\\ =\\dfrac{1}{3}\\cdot\\dfrac{8-3\\sqrt{3}}{3\\sqrt{3}}\\\\ =\\dfrac{8-3\\sqrt{3}}{9\\sqrt{3}}\\end{aligned}\\)"
             },
             {
               "explain": "Remove the surd from the bottom by multiplying top and bottom by root three.",
-              "work": "\\(\\dfrac{(8-3\\sqrt{3})\\sqrt{3}}{9\\sqrt{3}\\times\\sqrt{3}}=\\dfrac{8\\sqrt{3}-9}{27}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{(8-3\\sqrt{3})\\sqrt{3}}{9\\sqrt{3}\\times\\sqrt{3}}\\\\ =\\dfrac{8\\sqrt{3}-3\\times 3}{9\\times 3}\\\\ =\\dfrac{8\\sqrt{3}-9}{27}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: A (\\(\\dfrac{8\\sqrt3-1}{3}\\)) forgets the \\(\\dfrac{1}{3}\\) from the antiderivative and the \\(\\left(\\sqrt3\\right)^{3}\\) in the denominator. B (\\(\\dfrac{8\\sqrt3}{27}\\)) forgets to subtract the lower limit value \\(\\dfrac{1}{3}=\\dfrac{9}{27}\\). D subtracts \\(\\dfrac{3}{27}\\) instead of \\(\\dfrac{9}{27}\\).",
@@ -19798,7 +19798,7 @@
             },
             {
               "explain": "Subtract the lower value from the upper value.",
-              "work": "\\(\\dfrac{2}{e}-\\dfrac{1}{4}-\\dfrac{\\ln 4}{4}\\approx 0.139\\)",
+              "work": "\\(\\begin{aligned}\\left(-\\dfrac{\\ln 4}{4}-\\dfrac{1}{4}\\right)-\\left(-\\dfrac{2}{e}\\right)\\\\ =\\dfrac{2}{e}-\\dfrac{1}{4}-\\dfrac{\\ln 4}{4}\\\\ \\approx 0.7358-0.25-0.3466=0.139\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"180.0\" x2=\"348.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,180.0 338.9,175.9 338.9,184.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"40.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 35.9,21.1 44.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"197.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"56.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polygon points=\"126.2,180.0 126.2,85.3 133.9,87.5 141.6,89.6 149.3,91.7 157.0,93.8 164.6,95.7 172.3,97.7 180.0,99.5 187.7,101.4 195.4,103.1 203.1,104.8 210.8,106.5 218.5,108.1 226.2,109.7 233.9,111.2 241.5,112.6 249.2,114.1 256.9,115.4 264.6,116.8 272.3,118.1 280.0,119.3 280.0,180.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"0\"/><polyline points=\"40.0,58.7 45.5,60.3 51.0,61.9 56.6,63.6 62.1,65.4 67.6,67.1 73.1,68.9 78.6,70.6 84.2,72.4 89.7,74.1 95.2,75.9 100.7,77.6 106.2,79.3 111.8,81.0 117.3,82.6 122.8,84.3 128.3,85.9 133.8,87.5 139.4,89.0 144.9,90.5 150.4,92.0 155.9,93.5 161.4,94.9 167.0,96.3 172.5,97.7 178.0,99.1 183.5,100.4 189.0,101.7 194.6,102.9 200.1,104.2 205.6,105.4 211.1,106.6 216.6,107.7 222.2,108.9 227.7,110.0 233.2,111.0 238.7,112.1 244.2,113.1 249.8,114.2 255.3,115.2 260.8,116.1 266.3,117.1 271.8,118.0 277.4,118.9 282.9,119.8 288.4,120.7 293.9,121.5 299.4,122.4 305.0,123.2 310.5,124.0 316.0,124.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"126.2\" y=\"198.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">e</text><text x=\"280.0\" y=\"198.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"100.0\" y=\"63.4\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ln x / x²</text></svg>"
               }
@@ -23227,7 +23227,7 @@
             },
             {
               "explain": "Divide both sides by the number in front of the fifth power.",
-              "work": "\\(\\sin^{5}\\theta=\\dfrac{1}{16}(\\sin 5\\theta-5\\sin 3\\theta+10\\sin\\theta)\\)"
+              "work": "\\(\\begin{aligned}32i\\sin^{5}\\theta=2i\\sin 5\\theta-10i\\sin 3\\theta+20i\\sin\\theta\\\\ \\sin^{5}\\theta=\\dfrac{2i\\sin 5\\theta-10i\\sin 3\\theta+20i\\sin\\theta}{32i}\\\\ =\\dfrac{1}{16}(\\sin 5\\theta-5\\sin 3\\theta+10\\sin\\theta)\\end{aligned}\\)"
             },
             {
               "explain": "Recall how to integrate a sine of a multiple angle.",
@@ -28543,7 +28543,7 @@
             },
             {
               "explain": "The boundary term is zero at both ends.",
-              "work": "\\(I_{n}=\\dfrac{n}{2}\\int_{0}^{1}\\sqrt{x}\\,(1-\\sqrt{x})^{n-1}dx\\)"
+              "work": "\\(\\begin{aligned}x=1:\\ 1\\times(1-1)^{n}=0\\\\ x=0:\\ 0\\times(1-0)^{n}=0\\\\ \\dfrac{x}{\\sqrt{x}}=\\sqrt{x}\\\\ I_{n}=\\dfrac{n}{2}\\int_{0}^{1}\\sqrt{x}\\,(1-\\sqrt{x})^{n-1}dx\\end{aligned}\\)"
             },
             {
               "explain": "Replace the integrand using part (i).",
@@ -28551,7 +28551,7 @@
             },
             {
               "explain": "Bring the two equal integrals to the same side.",
-              "work": "\\(\\dfrac{n+2}{2}I_{n}=\\dfrac{n}{2}I_{n-1}\\)"
+              "work": "\\(\\begin{aligned}I_{n}+\\dfrac{n}{2}I_{n}=\\dfrac{n}{2}I_{n-1}\\\\ \\dfrac{n+2}{2}I_{n}=\\dfrac{n}{2}I_{n-1}\\end{aligned}\\)"
             },
             {
               "explain": "Divide by the fraction in front to finish.",
@@ -28601,11 +28601,11 @@
             },
             {
               "explain": "Most factors on the top cancel with factors on the bottom.",
-              "work": "\\(I_{2022}=\\dfrac{3\\times 2}{2024\\times 2023}\\,I_{1}\\)"
+              "work": "\\(\\begin{aligned}\\text{top: }2022\\times 2021\\times\\cdots\\times 3\\times 2\\\\ \\text{bottom: }2024\\times 2023\\times 2022\\times\\cdots\\times 4\\\\ I_{2022}=\\dfrac{3\\times 2}{2024\\times 2023}\\,I_{1}\\end{aligned}\\)"
             },
             {
               "explain": "Substitute the first integral and simplify.",
-              "work": "\\(I_{2022}=\\dfrac{2}{2024\\times 2023}\\)"
+              "work": "\\(\\begin{aligned}I_{2022}=\\dfrac{3\\times 2}{2024\\times 2023}\\times\\dfrac{1}{3}\\\\ =\\dfrac{2}{2024\\times 2023}\\end{aligned}\\)"
             },
             {
               "explain": "Multiply out the denominator and reduce.",

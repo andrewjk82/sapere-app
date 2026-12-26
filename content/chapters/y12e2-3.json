@@ -2197,7 +2197,7 @@
             },
             {
               "explain": "Solve the other factor with the quadratic formula.",
-              "work": "\\(z=\\dfrac{2\\pm\\sqrt{4+16}}{2}=1\\pm\\sqrt{5}\\)",
+              "work": "\\(\\begin{aligned}z=\\dfrac{-(-2)\\pm\\sqrt{(-2)^{2}-4(1)(-4)}}{2(1)}\\\\ =\\dfrac{2\\pm\\sqrt{4+16}}{2}=\\dfrac{2\\pm\\sqrt{20}}{2}\\\\ =\\dfrac{2\\pm 2\\sqrt{5}}{2}=1\\pm\\sqrt{5}\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"140.0\" x2=\"328.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,140.0 318.9,135.9 318.9,144.1\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"270.0\" x2=\"170.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"170.0,12.0 165.9,21.1 174.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"157.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"186.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"130.0\" cy=\"70.7\" r=\"6\" fill=\"#dc2626\"/><text x=\"130.0\" y=\"58.7\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 + i√3</text><circle cx=\"130.0\" cy=\"209.3\" r=\"6\" fill=\"#dc2626\"/><text x=\"130.0\" y=\"231.3\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 − i√3</text><circle cx=\"299.4\" cy=\"140.0\" r=\"6\" fill=\"#047857\"/><text x=\"299.4\" y=\"128.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 + √5</text><circle cx=\"120.6\" cy=\"140.0\" r=\"6\" fill=\"#047857\"/><text x=\"120.6\" y=\"128.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − √5</text></svg>"
               }
@@ -10757,7 +10757,7 @@
             },
             {
               "explain": "Simplify the powers of the imaginary unit.",
-              "work": "\\(c^{4}+4ic^{3}s-6c^{2}s^{2}-4ics^{3}+s^{4}\\)"
+              "work": "\\(\\begin{aligned}(is)^{2}=-s^{2},\\quad(is)^{3}=-is^{3},\\quad(is)^{4}=s^{4}\\\\ c^{4}+4ic^{3}s-6c^{2}s^{2}-4ics^{3}+s^{4}\\end{aligned}\\)"
             },
             {
               "explain": "Equate the real parts of the two expressions.",
@@ -10769,11 +10769,11 @@
             },
             {
               "explain": "Expand both brackets.",
-              "work": "\\(c^{4}-6c^{2}+6c^{4}+1-2c^{2}+c^{4}\\)"
+              "work": "\\(\\begin{aligned}-6c^{2}(1-c^{2})=-6c^{2}+6c^{4}\\\\ (1-c^{2})^{2}=1-2c^{2}+c^{4}\\\\ c^{4}-6c^{2}+6c^{4}+1-2c^{2}+c^{4}\\end{aligned}\\)"
             },
             {
               "explain": "Collect the like terms to reach the identity.",
-              "work": "\\(\\cos 4\\theta=8\\cos^{4}\\theta-8\\cos^{2}\\theta+1\\quad\\blacksquare\\)"
+              "work": "\\(\\begin{aligned}c^{4}\\text{ terms: }1+6+1=8\\\\ c^{2}\\text{ terms: }-6-2=-8\\\\ \\cos 4\\theta=8\\cos^{4}\\theta-8\\cos^{2}\\theta+1\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [

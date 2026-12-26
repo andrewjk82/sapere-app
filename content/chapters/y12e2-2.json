@@ -23582,7 +23582,7 @@
             },
             {
               "explain": "Use the product to sum identity on the last term of the top.",
-              "work": "\\(\\begin{aligned}2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\\\ 2\\sin\\theta\\sin(2k+1)\\theta=\\cos 2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}A=\\theta,\\ B=(2k+1)\\theta:\\\\ A-B=-2k\\theta,\\qquad A+B=(2k+2)\\theta\\\\ 2\\sin\\theta\\sin(2k+1)\\theta=\\cos(-2k\\theta)-\\cos(2k+2)\\theta\\\\ =\\cos 2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
             },
             {
               "explain": "Substitute it, and two of the terms cancel.",

@@ -8258,11 +8258,11 @@
             },
             {
               "explain": "Solve the first equation for the first parameter.",
-              "work": "\\(\\lambda_{1}=-2\\lambda_{2}\\)"
+              "work": "\\(\\begin{aligned}2\\lambda_{1}=1-4\\lambda_{2}-1=-4\\lambda_{2}\\\\ \\lambda_{1}=-2\\lambda_{2}\\end{aligned}\\)"
             },
             {
               "explain": "Substitute into the second equation and solve.",
-              "work": "\\(\\begin{aligned}2\\lambda_{2}=1+3\\lambda_{2}\\\\ \\lambda_{2}=-1,\\qquad\\lambda_{1}=2\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}-(-2\\lambda_{2})=1+3\\lambda_{2}\\\\ 2\\lambda_{2}=1+3\\lambda_{2}\\\\ 2\\lambda_{2}-3\\lambda_{2}=1,\\qquad\\lambda_{2}=-1\\\\ \\lambda_{1}=-2(-1)=2\\end{aligned}\\)"
             },
             {
               "explain": "Test these values in the third equation.",
@@ -22338,11 +22338,11 @@
           "steps": [
             {
               "explain": "Work out the dot product of the two vectors.",
-              "work": "\\(\\begin{aligned}p\\cdot q=6(-2)+(-2)(-4)+3\\mu\\\\ =3\\mu-4\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}p\\cdot q=6(-2)+(-2)(-4)+3\\mu\\\\ =-12+8+3\\mu\\\\ =3\\mu-4\\end{aligned}\\)"
             },
             {
               "explain": "Work out the length of each vector.",
-              "work": "\\(\\begin{aligned}|p|=\\sqrt{36+4+9}=7\\\\ |q|=\\sqrt{4+16+\\mu^{2}}=\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}|p|=\\sqrt{6^{2}+(-2)^{2}+3^{2}}=\\sqrt{36+4+9}=\\sqrt{49}=7\\\\ |q|=\\sqrt{(-2)^{2}+(-4)^{2}+\\mu^{2}}=\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "Substitute into the angle formula using the given cosine.",
@@ -22350,19 +22350,19 @@
             },
             {
               "explain": "Cross multiply and simplify both sides.",
-              "work": "\\(\\begin{aligned}21(3\\mu-4)=28\\sqrt{20+\\mu^{2}}\\\\ 9\\mu-12=4\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}21(3\\mu-4)=4\\times 7\\sqrt{20+\\mu^{2}}\\\\ \\text{divide by }7:\\ 3(3\\mu-4)=4\\sqrt{20+\\mu^{2}}\\\\ 9\\mu-12=4\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "Square both sides to remove the root.",
-              "work": "\\(\\begin{aligned}81\\mu^{2}-216\\mu+144=320+16\\mu^{2}\\\\ 65\\mu^{2}-216\\mu-176=0\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}(9\\mu-12)^{2}=16(20+\\mu^{2})\\\\ 81\\mu^{2}-216\\mu+144=320+16\\mu^{2}\\\\ 81\\mu^{2}-16\\mu^{2}-216\\mu+144-320=0\\\\ 65\\mu^{2}-216\\mu-176=0\\end{aligned}\\)"
             },
             {
               "explain": "Use the quadratic formula; the discriminant is a perfect square.",
-              "work": "\\(\\begin{aligned}\\Delta=216^{2}+4(65)(176)=46656+45760=92416\\\\ \\mu=\\dfrac{216\\pm\\sqrt{92416}}{130}=\\dfrac{216\\pm 304}{130}\\\\ \\mu=4\\ \\ \\text{or}\\ \\ \\mu=-\\dfrac{44}{65}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\Delta=(-216)^{2}-4(65)(-176)\\\\ =46656+45760=92416=304^{2}\\\\ \\mu=\\dfrac{216\\pm 304}{130}\\\\ \\mu=\\dfrac{520}{130}=4\\ \\ \\text{or}\\ \\ \\mu=\\dfrac{-88}{130}=-\\dfrac{44}{65}\\end{aligned}\\)"
             },
             {
               "explain": "Squaring can add false roots, so check that the left side is positive.",
-              "work": "\\(\\begin{aligned}\\mu=4:\\ 9(4)-12=24=4\\sqrt{36}\\ \\checkmark\\\\ \\mu=-\\dfrac{44}{65}:\\ 9\\mu-12<0\\ \\times\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\mu=4:\\ 9(4)-12=24,\\quad 4\\sqrt{20+16}=4\\times 6=24\\ \\checkmark\\\\ \\mu=-\\dfrac{44}{65}:\\ 9\\left(-\\dfrac{44}{65}\\right)-12=-\\dfrac{1176}{65}<0\\ \\times\\end{aligned}\\)"
             },
             {
               "explain": "Only one value satisfies the original equation.",
