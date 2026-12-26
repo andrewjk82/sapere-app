@@ -2059,36 +2059,36 @@
           "hint": "After verifying, use the CONJUGATE ROOT theorem (real coefficients) to get a second root, form the quadratic factor with the two roots, then divide it into the quartic and solve the remaining quadratic.",
           "steps": [
             {
-              "explain": "Verify by substitution. Compute the powers of \\(z=-1+i\\sqrt3\\).",
-              "work": "\\(\\begin{aligned}z^{2}&=1-2i\\sqrt3+3i^{2}=1-2i\\sqrt3-3=-2-2i\\sqrt3\\\\ z^{4}&=\\left(-2-2i\\sqrt3\\right)^{2}=4+8i\\sqrt3-12=-8+8i\\sqrt3\\end{aligned}\\)"
+              "explain": "Find the square of the given number.",
+              "work": "\\(z^2=-2-2\\sqrt3\\,i\\)"
             },
             {
-              "explain": "Substitute into \\(z^{4}-4z^{2}-16z-16\\).",
-              "work": "\\(\\begin{aligned}&=\\left(-8+8i\\sqrt3\\right)-4\\left(-2-2i\\sqrt3\\right)-16\\left(-1+i\\sqrt3\\right)-16\\\\ &=-8+8i\\sqrt3+8+8i\\sqrt3+16-16i\\sqrt3-16\\\\ &=0\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Square again to get the fourth power.",
+              "work": "\\(z^4=-8+8\\sqrt3\\,i\\)"
             },
             {
-              "explain": "The coefficients are all real, so complex roots occur in conjugate pairs: \\(\\bar z=-1-i\\sqrt3\\) is also a root.",
-              "work": ""
+              "explain": "Substitute all the powers into the equation.",
+              "work": "\\((-8+8\\sqrt3i)-4(-2-2\\sqrt3i)-16(-1+\\sqrt3i)-16\\)"
             },
             {
-              "explain": "Form the quadratic factor from the conjugate pair: sum \\(=-2\\), product \\(=(-1)^{2}+(\\sqrt3)^{2}=4\\).",
-              "work": "\\(z^{2}+2z+4\\)"
+              "explain": "Collect real and imaginary parts, which cancel.",
+              "work": "\\(0+0i=0\\)"
             },
             {
-              "explain": "Divide \\(z^{4}+0z^{3}-4z^{2}-16z-16\\) by \\(z^{2}+2z+4\\).",
-              "work": "\\(\\begin{aligned}z^{4}-4z^{2}-16z-16&=\\left(z^{2}+2z+4\\right)\\left(z^{2}-2z-4\\right)\\end{aligned}\\)"
+              "explain": "Real coefficients mean the conjugate is also a root.",
+              "work": "\\(z=-1-\\sqrt3\\,i\\)"
             },
             {
-              "explain": "Check the division by expanding: \\(z^{4}-2z^{3}-4z^{2}+2z^{3}-4z^{2}-8z+4z^{2}-8z-16=z^{4}-4z^{2}-16z-16\\) ✓.",
-              "work": ""
+              "explain": "These two roots give a quadratic factor.",
+              "work": "\\(z^2+2z+4\\)"
             },
             {
-              "explain": "Solve \\(z^{2}-2z-4=0\\) with the quadratic formula.",
-              "work": "\\(\\begin{aligned}z&=\\dfrac{2\\pm\\sqrt{4+16}}{2}=\\dfrac{2\\pm2\\sqrt5}{2}=1\\pm\\sqrt5\\end{aligned}\\)"
+              "explain": "Divide the polynomial by this factor.",
+              "work": "\\((z^2+2z+4)(z^2-2z-4)\\)"
             },
             {
-              "explain": "The four roots (plotted): two complex conjugates and two real numbers.",
-              "work": "\\(z=-1\\pm i\\sqrt3,\\quad 1\\pm\\sqrt5\\)",
+              "explain": "Solve the second quadratic for the last two roots.",
+              "work": "\\(z=1\\pm\\sqrt5\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"125.0\" x2=\"317.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,125.0 315.6,127.7 315.6,122.3\" fill=\"#1e293b\"/><line x1=\"130.7\" y1=\"230.0\" x2=\"130.7\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.7,12.0 133.5,18.4 128.0,18.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"140.7\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"174.4\" y1=\"122.0\" x2=\"174.4\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"174.4\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"218.0\" y1=\"122.0\" x2=\"218.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"261.6\" y1=\"122.0\" x2=\"261.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"261.6\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"87.1\" cy=\"49.2\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"87.1\" cy=\"200.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"271.9\" cy=\"125.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"76.8\" cy=\"125.0\" r=\"5\" fill=\"#047857\"/><text x=\"78.1\" y=\"53.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i√3</text><text x=\"78.1\" y=\"204.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i√3</text><text x=\"271.9\" y=\"113.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + √5</text><text x=\"70.8\" y=\"113.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − √5</text><line x1=\"87.1\" y1=\"49.2\" x2=\"87.1\" y2=\"200.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/></svg>"
               }
@@ -2118,28 +2118,28 @@
           "hint": "Because the coefficients are real, a purely imaginary root \\(\\alpha i\\) forces its CONJUGATE \\(-\\alpha i\\) to be a root too. The third root \\(\\beta\\) is real. Use the sum, pair-sum and product of roots for a cubic.",
           "steps": [
             {
-              "explain": "Real coefficients \\(\\Rightarrow\\) complex roots come in conjugate pairs. If \\(\\alpha i\\) (\\(\\alpha\\) real, \\(\\alpha\\neq0\\)) is a root then so is \\(-\\alpha i\\). Let the third root be \\(\\beta\\) (it must be real: a cubic has three roots and the non-real ones come in pairs).",
-              "work": ""
+              "explain": "Real coefficients mean complex roots come in conjugate pairs.",
+              "work": "\\(\\alpha i,\\ -\\alpha i,\\ \\beta,\\quad\\alpha\\ne0\\)"
             },
             {
-              "explain": "Sum of roots \\(=-b\\).",
-              "work": "\\(\\begin{aligned}\\alpha i-\\alpha i+\\beta&=-b\\\\ \\beta&=-b\\end{aligned}\\)"
+              "explain": "Use the sum of the roots.",
+              "work": "\\(\\beta=-b\\)"
             },
             {
-              "explain": "Sum of products of roots two at a time \\(=c\\).",
-              "work": "\\(\\begin{aligned}(\\alpha i)(-\\alpha i)+\\beta(\\alpha i)+\\beta(-\\alpha i)&=c\\\\ -\\alpha^{2}i^{2}+0&=c\\\\ \\alpha^{2}&=c\\end{aligned}\\)"
+              "explain": "Use the sum of products in pairs.",
+              "work": "\\(\\alpha^2+0=c\\)"
             },
             {
-              "explain": "Product of the roots \\(=-d\\).",
-              "work": "\\(\\begin{aligned}(\\alpha i)(-\\alpha i)\\beta&=-d\\\\ \\alpha^{2}\\beta&=-d\\end{aligned}\\)"
+              "explain": "Since \\(\\alpha\\) is real and non-zero, this is positive.",
+              "work": "\\(c=\\alpha^2>0\\)"
             },
             {
-              "explain": "Substitute \\(\\alpha^{2}=c\\) and \\(\\beta=-b\\) into the product equation.",
-              "work": "\\(\\begin{aligned}c(-b)&=-d\\\\ d&=bc\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Use the product of the roots.",
+              "work": "\\(\\alpha^2\\beta=-d\\)"
             },
             {
-              "explain": "Finally \\(c=\\alpha^{2}\\) where \\(\\alpha\\) is a non-zero real number, so \\(c>0\\). ✓",
-              "work": ""
+              "explain": "Substitute the earlier results for this question.",
+              "work": "\\(c(-b)=-d\\Rightarrow d=bc\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10518,28 +10518,28 @@
           "hint": "Expand \\((\\cos\\theta+i\\sin\\theta)^{4}\\) in two ways: by de Moivre (gives \\(\\cos4\\theta+i\\sin4\\theta\\)) and by the binomial theorem. EQUATE REAL PARTS, then replace \\(\\sin^{2}\\theta\\) by \\(1-\\cos^{2}\\theta\\).",
           "steps": [
             {
-              "explain": "By de Moivre's theorem.",
-              "work": "\\(\\begin{aligned}(\\cos\\theta+i\\sin\\theta)^{4}&=\\cos4\\theta+i\\sin4\\theta\\end{aligned}\\)"
+              "explain": "Use de Moivre's theorem for the fourth power.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)^4=\\cos4\\theta+i\\sin4\\theta\\)"
             },
             {
-              "explain": "Binomial expansion with coefficients \\(1,4,6,4,1\\) and \\(i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1\\).",
-              "work": "\\(\\begin{aligned}(\\cos\\theta+i\\sin\\theta)^{4}&=\\cos^{4}\\theta+4i\\cos^{3}\\theta\\sin\\theta+6i^{2}\\cos^{2}\\theta\\sin^{2}\\theta+4i^{3}\\cos\\theta\\sin^{3}\\theta+i^{4}\\sin^{4}\\theta\\\\ &=\\cos^{4}\\theta+4i\\cos^{3}\\theta\\sin\\theta-6\\cos^{2}\\theta\\sin^{2}\\theta-4i\\cos\\theta\\sin^{3}\\theta+\\sin^{4}\\theta\\end{aligned}\\)"
+              "explain": "Expand the left side with the binomial theorem.",
+              "work": "\\(c^4+4ic^3s-6c^2s^2-4ics^3+s^4\\)"
             },
             {
-              "explain": "Equate the REAL parts (terms without \\(i\\)).",
-              "work": "\\(\\begin{aligned}\\cos4\\theta&=\\cos^{4}\\theta-6\\cos^{2}\\theta\\sin^{2}\\theta+\\sin^{4}\\theta\\end{aligned}\\)"
+              "explain": "Equate the real parts, writing \\(c\\) and \\(s\\) for cosine and sine.",
+              "work": "\\(\\cos4\\theta=c^4-6c^2s^2+s^4\\)"
             },
             {
-              "explain": "Replace \\(\\sin^{2}\\theta=1-\\cos^{2}\\theta\\) so everything is in terms of \\(\\cos\\theta\\).",
-              "work": "\\(\\begin{aligned}\\cos4\\theta&=\\cos^{4}\\theta-6\\cos^{2}\\theta\\left(1-\\cos^{2}\\theta\\right)+\\left(1-\\cos^{2}\\theta\\right)^{2}\\end{aligned}\\)"
+              "explain": "Replace the sine squared using the Pythagorean identity.",
+              "work": "\\(s^2=1-c^2\\)"
             },
             {
-              "explain": "Expand the brackets: \\(-6\\cos^{2}\\theta+6\\cos^{4}\\theta\\) and \\(1-2\\cos^{2}\\theta+\\cos^{4}\\theta\\).",
-              "work": "\\(\\begin{aligned}&=\\cos^{4}\\theta-6\\cos^{2}\\theta+6\\cos^{4}\\theta+1-2\\cos^{2}\\theta+\\cos^{4}\\theta\\end{aligned}\\)"
+              "explain": "Expand and simplify each term for this question.",
+              "work": "\\(c^4-6c^2(1-c^2)+(1-c^2)^2\\)"
             },
             {
-              "explain": "Collect like terms: \\(\\cos^{4}\\theta:\\ 1+6+1=8\\); \\(\\cos^{2}\\theta:\\ -6-2=-8\\); constant \\(1\\).",
-              "work": "\\(\\begin{aligned}\\cos4\\theta&=8\\cos^{4}\\theta-8\\cos^{2}\\theta+1\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Collect the like terms to finish.",
+              "work": "\\(\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10566,16 +10566,24 @@
           "hint": "Write \\(z^{n}=e^{in\\theta}\\) and \\(\\dfrac{1}{z^{n}}=e^{-in\\theta}\\), then use \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) (cos is EVEN, sin is ODD).",
           "steps": [
             {
-              "explain": "Use de Moivre: \\(z^{n}=\\left(e^{i\\theta}\\right)^{n}=e^{in\\theta}\\) and \\(\\dfrac{1}{z^{n}}=e^{-in\\theta}\\).",
-              "work": ""
+              "explain": "Write powers using de Moivre's theorem.",
+              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "Expand with \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\).",
-              "work": "\\(\\begin{aligned}z^{n}&=\\cos n\\theta+i\\sin n\\theta\\\\ \\dfrac{1}{z^{n}}&=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\end{aligned}\\)"
+              "explain": "A negative power uses the negative angle.",
+              "work": "\\(\\dfrac1{z^n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
             },
             {
-              "explain": "Subtract: the \\(\\cos n\\theta\\) terms cancel and the \\(i\\sin n\\theta\\) terms double.",
-              "work": "\\(\\begin{aligned}z^{n}-\\dfrac{1}{z^{n}}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Cosine is even and sine is odd.",
+              "work": "\\(\\dfrac1{z^n}=\\cos n\\theta-i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "Subtract the second line from the first.",
+              "work": "\\(z^n-\\dfrac1{z^n}=2i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "This proves the result for every whole number.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10602,16 +10610,24 @@
           "hint": "Expand with the binomial theorem (coefficients \\(1,5,10,10,5,1\\), alternating signs because of the MINUS), then GROUP terms with matching powers \\(z^{k}\\) and \\(z^{-k}\\).",
           "steps": [
             {
-              "explain": "Binomial theorem with \\(a=z\\) and \\(b=-\\dfrac1z\\); coefficients \\(1,5,10,10,5,1\\).",
-              "work": "\\(\\begin{aligned}\\left(z-\\dfrac1z\\right)^{5}&=z^{5}+5z^{4}\\left(-\\dfrac1z\\right)+10z^{3}\\left(-\\dfrac1z\\right)^{2}+10z^{2}\\left(-\\dfrac1z\\right)^{3}+5z\\left(-\\dfrac1z\\right)^{4}+\\left(-\\dfrac1z\\right)^{5}\\end{aligned}\\)"
+              "explain": "Expand using the binomial theorem with a minus sign.",
+              "work": "\\(\\sum\\binom5kz^{5-k}\\left(-\\dfrac1z\\right)^k\\)"
             },
             {
-              "explain": "Simplify each term (powers of \\(-1\\) alternate): \\(z^{4}\\cdot\\dfrac{1}{z}=z^{3}\\), \\(z^{3}\\cdot\\dfrac{1}{z^{2}}=z\\), \\(z^{2}\\cdot\\dfrac{1}{z^{3}}=\\dfrac1z\\), \\(z\\cdot\\dfrac{1}{z^{4}}=\\dfrac{1}{z^{3}}\\).",
-              "work": "\\(\\begin{aligned}&=z^{5}-5z^{3}+10z-\\dfrac{10}{z}+\\dfrac{5}{z^{3}}-\\dfrac{1}{z^{5}}\\end{aligned}\\)"
+              "explain": "Write out all six terms for this question.",
+              "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac5{z^3}-\\dfrac1{z^5}\\)"
             },
             {
-              "explain": "Group the matching pairs \\(z^{5}\\) with \\(-\\dfrac{1}{z^{5}}\\), \\(-5z^{3}\\) with \\(+\\dfrac{5}{z^{3}}\\), \\(10z\\) with \\(-\\dfrac{10}{z}\\).",
-              "work": "\\(\\begin{aligned}&=\\left(z^{5}-\\dfrac{1}{z^{5}}\\right)-5\\left(z^{3}-\\dfrac{1}{z^{3}}\\right)+10\\left(z-\\dfrac1z\\right)\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Pair the fifth powers for this question.",
+              "work": "\\(z^5-\\dfrac1{z^5}\\)"
+            },
+            {
+              "explain": "Pair the third powers with their coefficient.",
+              "work": "\\(-5\\left(z^3-\\dfrac1{z^3}\\right)\\)"
+            },
+            {
+              "explain": "Pair the first powers with their coefficient.",
+              "work": "\\(10\\left(z-\\dfrac1z\\right)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [

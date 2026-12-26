@@ -7116,20 +7116,24 @@
           "hint": "To disprove ‘ANY multiple’ you need ONE multiple that fails. Take the smallest perfect number \\(6\\) and test its multiples \\(12,18,\\dots\\)",
           "steps": [
             {
-              "explain": "Check \\(6\\) is a perfect number: \\(1+2+3=6\\) ✓.",
-              "work": ""
+              "explain": "A counterexample only needs one multiple that fails.",
+              "work": "\\(p=6\\)"
             },
             {
-              "explain": "Take the multiple \\(12=2\\times6\\). Its positive factors excluding \\(12\\) itself are \\(1,2,3,4,6\\).",
-              "work": "\\(\\begin{aligned}1+2+3+4+6&=16\\end{aligned}\\)"
+              "explain": "Check that six is a perfect number.",
+              "work": "\\(1+2+3=6\\)"
             },
             {
-              "explain": "Compare: \\(16\\neq12\\) (in fact \\(16>12\\)), so \\(12\\) is NOT a perfect number.",
-              "work": ""
+              "explain": "Choose a multiple of six for this question.",
+              "work": "\\(12=2\\times6\\)"
             },
             {
-              "explain": "So \\(12\\) is a multiple of the perfect number \\(6\\) but is not perfect. One counterexample is enough to disprove the conjecture. ✓",
-              "work": ""
+              "explain": "Add the factors of twelve, not including itself.",
+              "work": "\\(1+2+3+4+6=16\\)"
+            },
+            {
+              "explain": "The sum is not twelve, so the conjecture is false.",
+              "work": "\\(16\\ne12\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10134,27 +10138,27 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Here \\(P\\) is \\(x^{2}=16\\) and \\(Q\\) is \\(x=\\pm4\\).",
           "steps": [
             {
-              "explain": "Identify \\(P\\) and \\(Q\\) in \\(P\\Rightarrow Q\\).",
-              "work": "\\(\\begin{aligned}P&:\\ x^{2}=16\\\\ Q&:\\ x=\\pm4\\end{aligned}\\)"
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ x^2=16,\\quad Q:\\ x=\\pm4\\)"
             },
             {
-              "explain": "Negate each statement.",
-              "work": "\\(\\begin{aligned}\\neg P&:\\ x^{2}\\neq16\\\\ \\neg Q&:\\ x\\neq\\pm4\\end{aligned}\\)"
+              "explain": "The contrapositive of an implication swaps and negates both parts.",
+              "work": "\\(P\\Rightarrow Q\\ \\text{ becomes }\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): the negation of the conclusion comes FIRST.",
-              "work": "\\(x\\neq\\pm4\\ \\Rightarrow\\ x^{2}\\neq16\\)"
+              "explain": "Negate the second part of the statement.",
+              "work": "\\(\\neg Q:\\ x\\ne\\pm4\\)"
             },
             {
-              "explain": "A statement and its contrapositive are logically equivalent: both are true (if \\(x\\) is not \\(4\\) or \\(-4\\), then \\(x^{2}\\) cannot be \\(16\\)).",
-              "work": ""
+              "explain": "Negate the first part of the statement.",
+              "work": "\\(\\neg P:\\ x^2\\ne16\\)"
+            },
+            {
+              "explain": "Put them in the new order to get the answer.",
+              "work": "\\(x\\ne\\pm4\\Rightarrow x^2\\ne16\\)"
             },
             {
               "explain": "Why not the others: A is the CONVERSE (\\(Q\\Rightarrow P\\)). B negates the parts but does not swap them (the INVERSE, \\(\\neg P\\Rightarrow\\neg Q\\)). D is a two-way statement \\(\\Leftrightarrow\\), which is a different claim from an implication.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -16475,20 +16479,24 @@
           "hint": "Start from a square that is never negative: \\(\\left(a^{2}-b^{2}\\right)^{2}\\ge0\\). Do the same for each pair of letters, then ADD the three inequalities.",
           "steps": [
             {
-              "explain": "Squares are never negative, so for the pair \\(a,b\\):",
-              "work": "\\(\\begin{aligned}\\left(\\mathit{a}^{2}-b^{2}\\right)^{2}&\\ge0\\\\ \\mathit{a}^{4}-2\\mathit{a}^{2}b^{2}+b^{4}&\\ge0\\\\ \\mathit{a}^{4}+b^{4}&\\ge2\\mathit{a}^{2}b^{2}\\end{aligned}\\)"
+              "explain": "A square is never negative for this question.",
+              "work": "\\((a^2-b^2)^2\\ge0\\)"
             },
             {
-              "explain": "The same argument for the other two pairs.",
-              "work": "\\(\\begin{aligned}b^{4}+c^{4}&\\ge2b^{2}c^{2}\\\\ \\mathit{a}^{4}+c^{4}&\\ge2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+              "explain": "Expand and rearrange this inequality for this question.",
+              "work": "\\(a^4+b^4\\ge2a^2b^2\\)"
             },
             {
-              "explain": "Add the three inequalities: each fourth power appears twice on the left.",
-              "work": "\\(\\begin{aligned}2\\mathit{a}^{4}+2b^{4}+2c^{4}&\\ge2\\mathit{a}^{2}b^{2}+2b^{2}c^{2}+2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+              "explain": "Do the same for the other two pairs.",
+              "work": "\\(b^4+c^4\\ge2b^2c^2,\\quad a^4+c^4\\ge2a^2c^2\\)"
             },
             {
-              "explain": "Divide by \\(2\\).",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Add all three inequalities for this question.",
+              "work": "\\(2(a^4+b^4+c^4)\\ge2(a^2b^2+a^2c^2+b^2c^2)\\)"
+            },
+            {
+              "explain": "Divide by two to finish for this question.",
+              "work": "\\(a^4+b^4+c^4\\ge a^2b^2+a^2c^2+b^2c^2\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16515,20 +16523,24 @@
           "hint": "Use \\(x^{2}+y^{2}\\ge2xy\\) again, but now with \\(x,y\\) equal to products such as \\(ab\\) and \\(ac\\), so that \\(xy=a^{2}bc\\).",
           "steps": [
             {
-              "explain": "Take \\(x=ab\\) and \\(y=ac\\) in \\(x^{2}+y^{2}\\ge2xy\\). Note \\(xy=ab\\cdot ac=a^{2}bc\\).",
-              "work": "\\(\\begin{aligned}(ab)^{2}+(ac)^{2}&\\ge2\\,(ab)(ac)\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}&\\ge2\\mathit{a}^{2}bc\\end{aligned}\\)"
+              "explain": "Use the square inequality with products as the terms.",
+              "work": "\\((ab)^2+(ac)^2\\ge2a^2bc\\)"
             },
             {
-              "explain": "Take \\(x=ab\\) and \\(y=bc\\) (\\(xy=ab^{2}c\\)), then \\(x=ac\\) and \\(y=bc\\) (\\(xy=abc^{2}\\)).",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+b^{2}c^{2}&\\ge2ab^{2}c\\\\ \\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge2abc^{2}\\end{aligned}\\)"
+              "explain": "Write the second pair in the same way.",
+              "work": "\\(a^2b^2+b^2c^2\\ge2ab^2c\\)"
             },
             {
-              "explain": "Add the three inequalities: each of \\(a^{2}b^{2},a^{2}c^{2},b^{2}c^{2}\\) appears twice on the left.",
-              "work": "\\(\\begin{aligned}2\\left(\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\right)&\\ge2\\left(\\mathit{a}^{2}bc+ab^{2}c+abc^{2}\\right)\\end{aligned}\\)"
+              "explain": "Write the third pair in the same way.",
+              "work": "\\(a^2c^2+b^2c^2\\ge2abc^2\\)"
             },
             {
-              "explain": "Divide by \\(2\\). (Note \\(b^{2}ac=ab^{2}c\\) and \\(c^{2}ab=abc^{2}\\).)",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Add the three inequalities for this question.",
+              "work": "\\(2(a^2b^2+a^2c^2+b^2c^2)\\ge2(a^2bc+b^2ac+c^2ab)\\)"
+            },
+            {
+              "explain": "Divide by two to finish for this question.",
+              "work": "\\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16555,20 +16567,24 @@
           "hint": "Chain the two earlier inequalities together (transitivity). Then FACTORISE the final expression to find \\(a+b+c\\) inside it.",
           "steps": [
             {
-              "explain": "Combine part (i) and part (ii): the middle expression is common to both.",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\text{(i)}\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\text{(ii)}\\\\ \\Rightarrow\\ \\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\end{aligned}\\)"
+              "explain": "Start from the result of part (i).",
+              "work": "\\(a^4+b^4+c^4\\ge a^2b^2+a^2c^2+b^2c^2\\)"
             },
             {
-              "explain": "Factor \\(abc\\) out of the right side.",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}bc+b^{2}ac+c^{2}ab&=abc\\,(\\mathit{a}+b+c)\\end{aligned}\\)"
+              "explain": "Chain it with the result of part (ii).",
+              "work": "\\(a^4+b^4+c^4\\ge a^2bc+b^2ac+c^2ab\\)"
             },
             {
-              "explain": "Use \\(a+b+c=d\\).",
-              "work": "\\(\\begin{aligned}abc\\,(\\mathit{a}+b+c)&=abc\\cdot d=abcd\\end{aligned}\\)"
+              "explain": "Take out the common factor on the right.",
+              "work": "\\(abc(a+b+c)\\)"
             },
             {
-              "explain": "Therefore \\(a^{4}+b^{4}+c^{4}\\ge abcd\\). ✓",
-              "work": ""
+              "explain": "Use the given condition for the bracket.",
+              "work": "\\(a+b+c=d\\)"
+            },
+            {
+              "explain": "This gives the required inequality for this question.",
+              "work": "\\(a^4+b^4+c^4\\ge abcd\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23164,36 +23180,28 @@
           "hint": "Three parts: BASIS (\\(n=1\\)), ASSUMPTION (\\(n=k\\)), INDUCTION STEP (show \\(n=k+1\\) using the assumption). In the step you will need the product-to-sum formula \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\).",
           "steps": [
             {
-              "explain": "BASIS: \\(n=1\\). The sum has one term, \\(\\sin\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac{1-\\cos2\\theta}{2\\sin\\theta}=\\dfrac{1-\\left(1-2\\sin^{2}\\theta\\right)}{2\\sin\\theta}=\\dfrac{2\\sin^{2}\\theta}{2\\sin\\theta}=\\sin\\theta=\\text{LHS}\\end{aligned}\\)"
+              "explain": "Check the first value using the double angle formula.",
+              "work": "\\(\\dfrac{1-\\cos2\\theta}{2\\sin\\theta}=\\sin\\theta\\)"
             },
             {
-              "explain": "So the statement is true for \\(n=1\\).",
-              "work": ""
+              "explain": "Assume the statement is true for a general value \\(k\\).",
+              "work": "\\(\\sin\\theta+\\dots+\\sin(2k-1)\\theta=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}\\)"
             },
             {
-              "explain": "ASSUMPTION: suppose it is true for \\(n=k\\) (\\(k\\ge1\\)).",
-              "work": "\\(\\begin{aligned}\\sin\\theta+\\sin3\\theta+\\dots+\\sin(2k-1)\\theta&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Add the next term to both sides.",
+              "work": "\\(\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta\\)"
             },
             {
-              "explain": "INDUCTION STEP: we must prove it is true for \\(n=k+1\\); the new last term is \\(\\sin(2(k+1)-1)\\theta=\\sin(2k+1)\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{Aim: }\\ \\text{LHS}_{k+1}&=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Put everything over one denominator for this question.",
+              "work": "\\(\\dfrac{1-\\cos2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\)"
             },
             {
-              "explain": "Use the assumption for the first \\(k\\) terms and put everything over the common denominator \\(2\\sin\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta\\\\ &=\\dfrac{1-\\cos2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Use the product to sum formula.",
+              "work": "\\(2\\sin\\theta\\sin(2k+1)\\theta=\\cos2k\\theta-\\cos(2k+2)\\theta\\)"
             },
             {
-              "explain": "Product-to-sum: \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\) with \\(A=\\theta\\) and \\(B=(2k+1)\\theta\\). Here \\(A-B=-2k\\theta\\) and \\(A+B=(2k+2)\\theta\\), and \\(\\cos(-2k\\theta)=\\cos2k\\theta\\) (cosine is even).",
-              "work": "\\(\\begin{aligned}2\\sin\\theta\\sin(2k+1)\\theta&=\\cos2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
-            },
-            {
-              "explain": "Substitute: the \\(\\cos2k\\theta\\) terms cancel.",
-              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta+\\cos2k\\theta-\\cos(2k+2)\\theta}{2\\sin\\theta}\\\\ &=\\dfrac{1-\\cos(2k+2)\\theta}{2\\sin\\theta}=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}=\\text{RHS}_{k+1}\\end{aligned}\\)"
-            },
-            {
-              "explain": "CONCLUSION: the statement is true for \\(n=1\\), and if it is true for \\(n=k\\) then it is true for \\(n=k+1\\). By the principle of mathematical induction it is true for all \\(n\\in\\mathbb{Z}^{+}\\). ✓",
-              "work": ""
+              "explain": "The middle terms cancel, giving the statement for the next value.",
+              "work": "\\(\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
