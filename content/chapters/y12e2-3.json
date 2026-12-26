@@ -1405,7 +1405,7 @@
             },
             {
               "explain": "Work out the product of the conjugate pair.",
-              "work": "\\((2+i)(2-i)=5\\)"
+              "work": "\\(\\begin{aligned}(2+i)(2-i)=2^{2}-i^{2}\\\\ =4+1=5\\end{aligned}\\)"
             },
             {
               "explain": "Solve for the third root.",
@@ -10071,11 +10071,11 @@
             },
             {
               "explain": "Equate the two sides and divide by the number in front.",
-              "work": "\\(\\sin^{5}\\theta=\\dfrac{1}{16}\\sin 5\\theta-\\dfrac{5}{16}\\sin 3\\theta+\\dfrac{5}{8}\\sin\\theta\\)"
+              "work": "\\(\\begin{aligned}32i\\sin^{5}\\theta=2i\\sin 5\\theta-10i\\sin 3\\theta+20i\\sin\\theta\\\\ \\sin^{5}\\theta=\\dfrac{2}{32}\\sin 5\\theta-\\dfrac{10}{32}\\sin 3\\theta+\\dfrac{20}{32}\\sin\\theta\\\\ =\\dfrac{1}{16}\\sin 5\\theta-\\dfrac{5}{16}\\sin 3\\theta+\\dfrac{5}{8}\\sin\\theta\\end{aligned}\\)"
             },
             {
               "explain": "Check with a right angle, where both sides should equal one.",
-              "work": "\\(\\dfrac{1+5+10}{16}=1\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}\\theta=\\dfrac{\\pi}{2}:\\ \\sin\\dfrac{5\\pi}{2}=1,\\ \\sin\\dfrac{3\\pi}{2}=-1,\\ \\sin\\dfrac{\\pi}{2}=1\\\\ \\dfrac{1}{16}+\\dfrac{5}{16}+\\dfrac{10}{16}=\\dfrac{16}{16}=1\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of \\(b\\) (\\(-5z^{3}\\)); C divides by 64 instead of 32; D forgets to divide.",
@@ -16688,7 +16688,7 @@
             },
             {
               "explain": "Try whole number pairs with this product in the first equation.",
-              "work": "\\(a=4,\\ b=-1:\\ 16-1=15\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}a=-\\dfrac{4}{b}:\\quad\\dfrac{16}{b^{2}}-b^{2}=15\\\\ b^{4}+15b^{2}-16=0\\\\ (b^{2}+16)(b^{2}-1)=0,\\qquad b=\\pm 1\\\\ b=-1:\\ a=4,\\qquad b=1:\\ a=-4\\end{aligned}\\)"
             },
             {
               "explain": "The negative of this pair also works, giving two roots.",

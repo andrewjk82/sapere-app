@@ -1538,7 +1538,7 @@
           "steps": [
             {
               "explain": "Use the half angle substitution and change the limits.",
-              "work": "\\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}},\\quad t:0\\to 1\\)"
+              "work": "\\(\\begin{aligned}t=\\tan\\dfrac{\\theta}{2},\\qquad d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\\\ \\theta=0:\\ t=\\tan 0=0\\\\ \\theta=\\dfrac{\\pi}{2}:\\ t=\\tan\\dfrac{\\pi}{4}=1\\end{aligned}\\)"
             },
             {
               "explain": "Replace the sine and cosine in the denominator.",
@@ -1546,11 +1546,11 @@
             },
             {
               "explain": "Put it over a common denominator and simplify.",
-              "work": "\\(=\\dfrac{2+2t}{1+t^{2}}\\)"
+              "work": "\\(\\begin{aligned}=\\dfrac{(1+t^{2})+2t+(1-t^{2})}{1+t^{2}}\\\\ =\\dfrac{2+2t}{1+t^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "Divide the differential by this; the common factor cancels.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{1+t}\\)"
+              "work": "\\(\\begin{aligned}\\int_{0}^{1}\\dfrac{1+t^{2}}{2(1+t)}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ =\\int_{0}^{1}\\dfrac{dt}{1+t}\\end{aligned}\\)"
             },
             {
               "explain": "Integrate to get a logarithm.",

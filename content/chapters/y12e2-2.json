@@ -6845,7 +6845,7 @@
             },
             {
               "explain": "Divide them; the factorial that appears in both cancels.",
-              "work": "\\(\\dfrac{x!\\cdot 99!}{(x-1)!\\cdot 100!}=\\dfrac{x}{100}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{{}^{x}C_{100}}{{}^{x-1}C_{99}}=\\dfrac{x!}{100!\\,(x-100)!}\\times\\dfrac{99!\\,(x-100)!}{(x-1)!}\\\\ =\\dfrac{x!}{(x-1)!}\\times\\dfrac{99!}{100!}\\\\ =x\\times\\dfrac{1}{100}=\\dfrac{x}{100}\\end{aligned}\\)"
             },
             {
               "explain": "Multiply by the hundred in front to simplify the left side.",
@@ -6853,7 +6853,7 @@
             },
             {
               "explain": "Put this into the equation and clear the fraction.",
-              "work": "\\(x=\\dfrac{1}{x^{99}},\\qquad x^{100}=1\\)"
+              "work": "\\(\\begin{aligned}x=\\dfrac{1}{x^{99}}\\\\ x\\times x^{99}=1\\\\ x^{100}=1\\end{aligned}\\)"
             },
             {
               "explain": "The only real numbers that satisfy this are one and minus one.",
@@ -6959,11 +6959,11 @@
             },
             {
               "explain": "Subtract, taking care to change every sign.",
-              "work": "\\(6x^{2}+12xy+6y^{2}-2x^{2}+4xy-2y^{2}\\)"
+              "work": "\\(\\begin{aligned}6(x+y)^{2}-2(x-y)^{2}\\\\ =(6x^{2}+12xy+6y^{2})-(2x^{2}-4xy+2y^{2})\\\\ =6x^{2}+12xy+6y^{2}-2x^{2}+4xy-2y^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Collect the like terms in each of the three groups.",
-              "work": "\\(4x^{2}+16xy+4y^{2}\\)"
+              "work": "\\(\\begin{aligned}x^{2}:\\ 6-2=4,\\qquad xy:\\ 12+4=16,\\qquad y^{2}:\\ 6-2=4\\\\ 4x^{2}+16xy+4y^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Take out the common factor of four.",
@@ -22613,7 +22613,7 @@
           "steps": [
             {
               "explain": "Check the smallest value, which is five.",
-              "work": "\\(10!=3628800<3686400\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}(2\\times 5)!=10!=3628800\\\\ (5!)^{2}\\,4^{4}=14400\\times 256=3686400\\\\ 3628800<3686400\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Assume the inequality is true for some integer of at least five.",
@@ -22629,7 +22629,7 @@
             },
             {
               "explain": "Compare the two front factors with four times a square.",
-              "work": "\\(2(k+1)(2k+1)<4(k+1)^{2}\\)"
+              "work": "\\(\\begin{aligned}(2k+2)(2k+1)=2(k+1)(2k+1)\\\\ 4(k+1)^{2}=2(k+1)(2k+2)\\\\ 2k+1<2k+2\\ \\Rightarrow\\ 2(k+1)(2k+1)<4(k+1)^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Put this bound into the inequality.",
@@ -22637,7 +22637,7 @@
             },
             {
               "explain": "This is the statement for the next integer, so induction completes the proof.",
-              "work": "\\((2(k+1))!<((k+1)!)^{2}4^{k}\\quad\\blacksquare\\)"
+              "work": "\\(\\begin{aligned}(k+1)^{2}(k!)^{2}=((k+1)!)^{2},\\qquad 4\\times 4^{k-1}=4^{k}\\\\ (2(k+1))!<((k+1)!)^{2}4^{k}\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
