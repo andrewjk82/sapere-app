@@ -2845,20 +2845,24 @@
           "hint": "Use \\(a=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\) and test each option at \\(x=6\\): it must give BOTH \\(v=8\\) and \\(a=18\\).",
           "steps": [
             {
-              "explain": "Use the acceleration formula in terms of position: \\(a=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). Each option must satisfy \\(v=8\\) and \\(a=18\\) when \\(x=6\\).",
-              "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\)"
+              "explain": "Acceleration comes from half v squared.",
+              "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)"
             },
             {
-              "explain": "Test A: \\(v^{2}=\\dfrac{x^{3}}{3}-8\\). At \\(x=6\\): \\(v^{2}=\\dfrac{216}{3}-8=64\\), so \\(v=8\\) \\(\\checkmark\\). Then \\(\\dfrac{1}{2}v^{2}=\\dfrac{x^{3}}{6}-4\\).",
-              "work": "\\(v^{2}=\\dfrac{6^{3}}{3}-8=72-8=64\\ \\Rightarrow\\ v=8\\ \\checkmark\\)"
+              "explain": "Test the first option at x six.",
+              "work": "\\(v^{2}=\\dfrac{216}{3}-8=64\\)"
             },
             {
-              "explain": "Differentiate: \\(a=\\dfrac{d}{dx}\\left(\\dfrac{x^{3}}{6}-4\\right)=\\dfrac{x^{2}}{2}\\). At \\(x=6\\):",
-              "work": "\\(a=\\dfrac{6^{2}}{2}=18\\ \\checkmark\\)"
+              "explain": "The speed is eight as required.",
+              "work": "\\(v=8\\)"
             },
             {
-              "explain": "Check the others quickly. B: \\(v^{2}=36+28=64\\) gives \\(v=8\\) but \\(a=\\dfrac{d}{dx}\\left(\\dfrac{x^{2}+28}{2}\\right)=x=6\\neq18\\). C: \\(v=8\\) but \\(a=v\\dfrac{dv}{dx}=8\\neq18\\). D: \\(v^{2}=108\\neq64\\).",
-              "work": ""
+              "explain": "Differentiate half of v squared.",
+              "work": "\\(a=\\dfrac{x^{2}}{2}\\)"
+            },
+            {
+              "explain": "At x equals six this is eighteen.",
+              "work": "\\(a=18\\ \\checkmark\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -7338,24 +7342,24 @@
           "hint": "Centre = average of low and high, amplitude = half the difference, period = twice the time from low to high tide. It STARTS at the minimum, so use \\(-\\cos\\).",
           "steps": [
             {
-              "explain": "The centre of the motion is halfway between the low and high depths.",
-              "work": "\\(\\text{centre}=\\dfrac{5+13}{2}=9\\ \\text{m}\\)"
+              "explain": "Find the centre of the motion.",
+              "work": "\\(\\dfrac{5+13}{2}=9\\)"
             },
             {
-              "explain": "The amplitude is half the difference.",
-              "work": "\\(\\text{amplitude}=\\dfrac{13-5}{2}=4\\ \\text{m}\\)"
+              "explain": "The amplitude is half the difference between high and low depths.",
+              "work": "\\(\\dfrac{13-5}{2}=4\\)"
             },
             {
-              "explain": "Low tide at 7:00 a.m. to high tide at 1:30 p.m. is 6.5 hours, which is HALF a period. So the period is 13 hours and \\(n=\\dfrac{2\\pi}{13}\\).",
-              "work": "\\(T=2\\times6.5=13\\ \\text{h},\\quad n=\\dfrac{2\\pi}{13}\\)"
+              "explain": "Half a period is the time between tides.",
+              "work": "\\(T=13\\ \\text{h},\\quad n=\\dfrac{2\\pi}{13}\\)"
             },
             {
-              "explain": "At \\(t=0\\) the depth is at its MINIMUM, so the cosine is reflected: use \\(-\\cos\\).",
-              "work": "\\(x=-4\\cos\\left(\\dfrac{2\\pi t}{13}\\right)+9\\)"
+              "explain": "Start at low tide, so use negative cosine.",
+              "work": "\\(x=-4\\cos\\dfrac{2\\pi t}{13}+9\\)"
             },
             {
-              "explain": "Check: \\(t=0\\) gives \\(-4+9=5\\) \\(\\checkmark\\); \\(t=6.5\\) gives \\(-4\\cos\\pi+9=13\\) \\(\\checkmark\\).",
-              "work": ""
+              "explain": "Check that the rule gives the low tide depth at time zero.",
+              "work": "\\(x(0)=5\\ \\checkmark\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -7392,28 +7396,28 @@
           "hint": "Solve \\(-4\\cos\\dfrac{2\\pi t}{13}+9=8\\) for the two boundary times, then decide which side is deeper than 8 m.",
           "steps": [
             {
-              "explain": "Find when the depth is exactly 8 m.",
-              "work": "\\(-4\\cos\\dfrac{2\\pi t}{13}+9=8\\ \\Rightarrow\\ \\cos\\dfrac{2\\pi t}{13}=\\dfrac{1}{4}\\)"
+              "explain": "Set the depth equal to eight.",
+              "work": "\\(-4\\cos\\dfrac{2\\pi t}{13}+9=8\\)"
             },
             {
-              "explain": "Solve for the first angle in the first quadrant (calculator in radians).",
-              "work": "\\(\\dfrac{2\\pi t}{13}=\\cos^{-1}\\left(\\dfrac{1}{4}\\right)\\approx1.3181\\)"
+              "explain": "Rearrange the equation so that the cosine term stands alone.",
+              "work": "\\(\\cos\\dfrac{2\\pi t}{13}=\\dfrac14\\)"
             },
             {
-              "explain": "So \\(t\\approx\\dfrac{1.3181\\times13}{2\\pi}\\approx2.727\\) hours, which is 2 h 44 min after 7:00 a.m., that is about 9:44 a.m.",
-              "work": "\\(t\\approx2.727\\ \\text{h}\\ \\to\\ 9{:}44\\ \\text{a.m.}\\)"
+              "explain": "Take the inverse cosine to find the first time the depth is eight.",
+              "work": "\\(\\dfrac{2\\pi t}{13}\\approx1.3181,\\quad t\\approx2.727\\)"
             },
             {
-              "explain": "By symmetry of cosine, the other solution in one period has \\(\\dfrac{2\\pi t}{13}=2\\pi-1.3181\\approx4.9651\\).",
-              "work": "\\(t\\approx\\dfrac{4.9651\\times13}{2\\pi}\\approx10.273\\ \\text{h}\\ \\to\\ 5{:}16\\ \\text{p.m.}\\)"
+              "explain": "Use the symmetry for the second.",
+              "work": "\\(\\dfrac{2\\pi t}{13}\\approx4.965,\\quad t\\approx10.273\\)"
             },
             {
-              "explain": "Depth is GREATER than 8 m near high tide (1:30 p.m. is \\(t=6.5\\), between these two times). Test \\(t=6.5\\): depth 13 m \\(>8\\).",
+              "explain": "The water is deeper than eight metres between these two times.",
               "work": "\\(2.727<t<10.273\\)"
             },
             {
-              "explain": "So the boat can reach the wharf from 9:44 a.m. to 5:16 p.m.",
-              "work": ""
+              "explain": "Add each of these times in hours to seven in the morning.",
+              "work": "\\(9{:}44\\ \\text{am to}\\ 5{:}16\\ \\text{pm}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -12725,24 +12729,24 @@
           "hint": "Amplitude: the particle stops when \\(v=0\\). Period: differentiate to get \\(\\ddot{x}=-n^{2}(x-c)\\), then \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Amplitude: the particle is at the extremes of its motion when \\(v=0\\). Solve \\(27-18x-9x^{2}=0\\).",
-              "work": "\\(27-18x-9x^{2}=0\\ \\Rightarrow\\ x^{2}+2x-3=0\\)"
+              "explain": "Set the speed to zero for the ends.",
+              "work": "\\(27-18x-9x^{2}=0\\)"
             },
             {
-              "explain": "Factorise: \\((x+3)(x-1)=0\\), so the extremes are \\(x=-3\\) and \\(x=1\\). The centre is halfway: \\(x=-1\\). The amplitude is half the distance between the extremes.",
-              "work": "\\(\\text{amplitude}=\\dfrac{1-(-3)}{2}=2\\ \\text{m}\\)"
+              "explain": "Divide and factorise.",
+              "work": "\\(x^{2}+2x-3=0,\\quad x=1,-3\\)"
             },
             {
-              "explain": "Period: use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\).",
-              "work": "\\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{27-18x-9x^{2}}{2}\\right)=-9-9x=-9(x+1)\\)"
+              "explain": "The amplitude is half the distance.",
+              "work": "\\(\\dfrac{1-(-3)}{2}=2\\)"
             },
             {
-              "explain": "This is \\(\\ddot{x}=-n^{2}(x+1)\\) with \\(n^{2}=9\\), so \\(n=3\\). (It also confirms the centre \\(x=-1\\).) The period is \\(\\dfrac{2\\pi}{n}\\).",
-              "work": "\\(T=\\dfrac{2\\pi}{3}\\ \\text{seconds}\\)"
+              "explain": "Find the acceleration.",
+              "work": "\\(\\ddot x=-9(x+1)\\)"
             },
             {
-              "explain": "Period \\(\\dfrac{2\\pi}{3}\\) s and amplitude 2 m.",
-              "work": ""
+              "explain": "Read off n and the period.",
+              "work": "\\(n=3,\\quad T=\\dfrac{2\\pi}{3}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -23703,24 +23707,28 @@
           "hint": "Going UP, both gravity and air resistance act DOWN. Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\) because the question asks for \\(x\\) in terms of \\(v\\).",
           "steps": [
             {
-              "explain": "Going up, gravity AND air resistance both act downwards (negative direction). The acceleration is",
-              "work": "\\(\\ddot{x}=-g-kv^{2}\\)"
+              "explain": "Gravity and resistance both act downward.",
+              "work": "\\(\\ddot x=-g-kv^{2}\\)"
             },
             {
-              "explain": "We want \\(x\\) in terms of \\(v\\), so write the acceleration as \\(v\\dfrac{dv}{dx}\\).",
+              "explain": "Write acceleration using distance.",
               "work": "\\(v\\dfrac{dv}{dx}=-g-kv^{2}\\)"
             },
             {
-              "explain": "Invert to get \\(\\dfrac{dx}{dv}\\).",
+              "explain": "Invert to integrate.",
               "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{v}{g+kv^{2}}\\)"
             },
             {
-              "explain": "Integrate: the numerator is nearly the derivative of the denominator (\\(\\dfrac{d}{dv}\\left(g+kv^{2}\\right)=2kv\\)).",
-              "work": "\\(x=-\\dfrac{1}{2k}\\int\\dfrac{2kv}{g+kv^{2}}dv=-\\dfrac{1}{2k}\\ln\\left(g+kv^{2}\\right)+C\\)"
+              "explain": "Integrate with a logarithm.",
+              "work": "\\(x=-\\dfrac{1}{2k}\\ln(g+kv^{2})+C\\)"
             },
             {
-              "explain": "Use \\(x=0\\) when \\(v=U\\): \\(C=\\dfrac{1}{2k}\\ln\\left(g+kU^{2}\\right)\\).",
-              "work": "\\(x=\\dfrac{1}{2k}\\ln\\left(g+kU^{2}\\right)-\\dfrac{1}{2k}\\ln\\left(g+kv^{2}\\right)=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g+kv^{2}}\\right)\\)"
+              "explain": "Use speed U at height zero.",
+              "work": "\\(C=\\dfrac{1}{2k}\\ln(g+kU^{2})\\)"
+            },
+            {
+              "explain": "Combine the logarithms.",
+              "work": "\\(x=\\dfrac{1}{2k}\\ln\\dfrac{g+kU^{2}}{g+kv^{2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -23751,20 +23759,24 @@
           "hint": "At the top of the flight the particle is momentarily at rest. Put \\(v=0\\) into \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g+kv^{2}}\\right)\\).",
           "steps": [
             {
-              "explain": "At the maximum height the projectile stops for an instant, so \\(v=0\\).",
+              "explain": "The speed is zero at maximum height.",
               "work": "\\(v=0\\)"
             },
             {
-              "explain": "Substitute \\(v=0\\) into \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g+kv^{2}}\\right)\\).",
-              "work": "\\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g}\\right)\\)"
+              "explain": "Substitute into the formula.",
+              "work": "\\(x=\\dfrac{1}{2k}\\ln\\dfrac{g+kU^{2}}{g}\\)"
             },
             {
-              "explain": "Split the fraction: \\(\\dfrac{g+kU^{2}}{g}=1+\\dfrac{kU^{2}}{g}\\).",
+              "explain": "Split the fraction inside.",
+              "work": "\\(\\dfrac{g+kU^{2}}{g}=1+\\dfrac{kU^{2}}{g}\\)"
+            },
+            {
+              "explain": "Write the maximum height.",
               "work": "\\(x_{\\max}=\\dfrac{1}{2k}\\ln\\left(1+\\dfrac{kU^{2}}{g}\\right)\\)"
             },
             {
-              "explain": "Option 3 uses the terminal velocity, which is for falling, not rising; option 2 has the fraction upside down (it would give a negative height).",
-              "work": ""
+              "explain": "This is the required result.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23797,20 +23809,24 @@
           "hint": "Terminal velocity is reached when the acceleration is zero: gravity down equals air resistance up.",
           "steps": [
             {
-              "explain": "Falling (down positive): gravity \\(g\\) acts down (positive) and air resistance \\(kv^{2}\\) acts up (negative).",
-              "work": "\\(\\ddot{x}=g-kv^{2}\\)"
+              "explain": "On the way down resistance acts upward.",
+              "work": "\\(\\ddot x=g-kv^{2}\\)"
             },
             {
-              "explain": "Terminal velocity is when the net acceleration is zero.",
-              "work": "\\(g-kv^{2}=0\\)"
+              "explain": "Terminal velocity is reached when the acceleration of the projectile becomes zero.",
+              "work": "\\(g-kv^{2}=0,\\quad T=\\sqrt{\\dfrac gk}\\)"
             },
             {
-              "explain": "Solve: \\(v^{2}=\\dfrac{g}{k}\\), so (taking the positive speed)",
-              "work": "\\(T=\\sqrt{\\dfrac{g}{k}}\\)"
+              "explain": "Replace acceleration by its form in distance, then separate the variables.",
+              "work": "\\(\\dfrac{v\\,dv}{g-kv^{2}}=dx\\)"
             },
             {
-              "explain": "For the displacement: \\(v\\dfrac{dv}{dx}=g-kv^{2}\\) gives \\(\\dfrac{dx}{dv}=\\dfrac{v}{g-kv^{2}}\\). Then \\(x=-\\dfrac{1}{2k}\\ln\\left(g-kv^{2}\\right)+C\\), and \\(x=0\\) when \\(v=0\\) gives \\(C=\\dfrac{1}{2k}\\ln g\\).",
-              "work": "\\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g}{g-kv^{2}}\\right)\\)"
+              "explain": "Integrate from rest at the top.",
+              "work": "\\(x=-\\dfrac{1}{2k}\\ln(g-kv^{2})+\\dfrac{1}{2k}\\ln g\\)"
+            },
+            {
+              "explain": "Use the logarithm law to combine the two terms into one.",
+              "work": "\\(x=\\dfrac{1}{2k}\\ln\\dfrac{g}{g-kv^{2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -23847,28 +23863,28 @@
           "hint": "The height fallen on the way down equals the height risen on the way up. Equate the two expressions for the maximum height, then rearrange and use \\(T^{2}=\\dfrac{g}{k}\\).",
           "steps": [
             {
-              "explain": "The projectile falls back through the SAME height it rose, so the two height expressions are equal: the fall formula with \\(v=W\\) equals the rise formula.",
-              "work": "\\(\\dfrac{1}{2k}\\ln\\left(\\dfrac{g}{g-kW^{2}}\\right)=\\dfrac{1}{2k}\\ln\\left(1+\\dfrac{kU^{2}}{g}\\right)\\)"
+              "explain": "The fall distance equals the rise height.",
+              "work": "\\(\\dfrac{1}{2k}\\ln\\dfrac{g}{g-kW^{2}}=\\dfrac{1}{2k}\\ln\\left(1+\\dfrac{kU^{2}}{g}\\right)\\)"
             },
             {
-              "explain": "Cancel \\(\\dfrac{1}{2k}\\) and remove the logs.",
-              "work": "\\(\\dfrac{g}{g-kW^{2}}=1+\\dfrac{kU^{2}}{g}=\\dfrac{g+kU^{2}}{g}\\)"
+              "explain": "Equate what is inside the logarithms.",
+              "work": "\\(\\dfrac{g}{g-kW^{2}}=\\dfrac{g+kU^{2}}{g}\\)"
             },
             {
-              "explain": "Cross-multiply.",
-              "work": "\\(g^{2}=\\left(g+kU^{2}\\right)\\left(g-kW^{2}\\right)=g^{2}-gkW^{2}+gkU^{2}-k^{2}U^{2}W^{2}\\)"
+              "explain": "Cross multiply.",
+              "work": "\\(g^{2}=(g+kU^{2})(g-kW^{2})\\)"
             },
             {
-              "explain": "Cancel \\(g^{2}\\) and rearrange: \\(gkW^{2}+k^{2}U^{2}W^{2}=gkU^{2}\\).",
+              "explain": "Expand and cancel.",
               "work": "\\(gkW^{2}+k^{2}U^{2}W^{2}=gkU^{2}\\)"
             },
             {
-              "explain": "Divide every term by \\(gkU^{2}W^{2}\\).",
-              "work": "\\(\\dfrac{1}{U^{2}}+\\dfrac{k}{g}=\\dfrac{1}{W^{2}}\\)"
+              "explain": "Divide by gk times the squares.",
+              "work": "\\(\\dfrac{1}{U^{2}}+\\dfrac kg=\\dfrac{1}{W^{2}}\\)"
             },
             {
-              "explain": "Since \\(T^{2}=\\dfrac{g}{k}\\), \\(\\dfrac{1}{T^{2}}=\\dfrac{k}{g}\\). Substitute.",
-              "work": "\\(\\dfrac{1}{U^{2}}+\\dfrac{1}{T^{2}}=\\dfrac{1}{W^{2}}\\)"
+              "explain": "Use T squared equals g over k.",
+              "work": "\\(\\dfrac{1}{U^{2}}+\\dfrac{1}{T^{2}}=\\dfrac{1}{W^{2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -31936,24 +31952,24 @@
           "hint": "Apply \\(F=ma\\) separately in the horizontal and vertical directions. Air resistance opposes the motion: its components are \\(-\\dfrac{5}{6}\\dot{x}\\) and \\(-\\dfrac{5}{6}\\dot{y}\\). Gravity acts down.",
           "steps": [
             {
-              "explain": "Horizontal direction: the only force is the air resistance component, which opposes the motion, so it acts in the NEGATIVE \\(x\\) direction.",
-              "work": "\\(m\\ddot{x}=-\\dfrac{5}{6}\\dot{x},\\qquad m=5\\)"
+              "explain": "Horizontally only resistance acts.",
+              "work": "\\(5\\ddot x=-\\dfrac56\\dot x\\)"
             },
             {
-              "explain": "Divide by \\(m=5\\).",
-              "work": "\\(\\ddot{x}=-\\dfrac{1}{6}\\dot{x}\\)"
+              "explain": "Divide by the mass.",
+              "work": "\\(\\ddot x=-\\dfrac16\\dot x\\)"
             },
             {
-              "explain": "Vertical direction: gravity (50 N) acts DOWN and the air resistance component \\(-\\dfrac{5}{6}\\dot{y}\\) opposes the motion.",
-              "work": "\\(5\\ddot{y}=-50-\\dfrac{5}{6}\\dot{y}\\)"
+              "explain": "Vertically gravity and resistance act down.",
+              "work": "\\(5\\ddot y=-50-\\dfrac56\\dot y\\)"
             },
             {
-              "explain": "Divide by 5.",
-              "work": "\\(\\ddot{y}=-10-\\dfrac{1}{6}\\dot{y}\\)"
+              "explain": "Divide by the mass again.",
+              "work": "\\(\\ddot y=-10-\\dfrac16\\dot y\\)"
             },
             {
-              "explain": "Option 1 has the wrong signs, option 2 forgets to divide by \\(m\\), and option 3 has gravity acting upwards.",
-              "work": ""
+              "explain": "Both results are shown.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -31980,20 +31996,24 @@
           "hint": "Resolve the velocity: the horizontal component is next to the \\(30^\\circ\\) angle (use cos), the vertical component is opposite it (use sin).",
           "steps": [
             {
-              "explain": "Draw a right-angled triangle with hypotenuse 600 m/s and the angle \\(30^\\circ\\) between it and the horizontal.",
-              "work": "\\(v=600,\\ \\theta=30^\\circ\\)"
+              "explain": "The speed and angle are given.",
+              "work": "\\(v=600,\\ \\theta=30^{\\circ}\\)"
             },
             {
-              "explain": "Horizontal component is ADJACENT to the angle: use cosine.",
-              "work": "\\(\\dot{x}(0)=600\\cos30^\\circ=600\\times\\dfrac{\\sqrt{3}}{2}=300\\sqrt{3}\\)"
+              "explain": "Resolve horizontally.",
+              "work": "\\(\\dot x(0)=600\\cos30^{\\circ}\\)"
             },
             {
-              "explain": "Vertical component is OPPOSITE the angle: use sine.",
-              "work": "\\(\\dot{y}(0)=600\\sin30^\\circ=600\\times\\dfrac{1}{2}=300\\)"
+              "explain": "Evaluate the horizontal part.",
+              "work": "\\(=300\\sqrt3\\)"
             },
             {
-              "explain": "Option 2 uses the wrong trig function for the angle; option 1 swaps the components; option 3 uses tangent.",
-              "work": ""
+              "explain": "Resolve vertically.",
+              "work": "\\(\\dot y(0)=600\\sin30^{\\circ}\\)"
+            },
+            {
+              "explain": "Evaluate the vertical part.",
+              "work": "\\(=300\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -32020,28 +32040,28 @@
           "hint": "Write \\(\\ddot{x}=\\dfrac{d\\dot{x}}{dt}\\), separate the variables and integrate to get \\(\\dot{x}\\); integrate again to get \\(x\\) and use \\(x(0)=0\\).",
           "steps": [
             {
-              "explain": "Write the acceleration as a derivative of velocity with \\(v=\\dot{x}\\).",
-              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{1}{6}v\\ \\Rightarrow\\ \\dfrac{dt}{dv}=-\\dfrac{6}{v}\\)"
+              "explain": "Separate the horizontal velocity equation.",
+              "work": "\\(\\dfrac{dt}{dv}=-\\dfrac{6}{v}\\)"
             },
             {
-              "explain": "Integrate with respect to \\(v\\).",
+              "explain": "Integrate with a logarithm.",
               "work": "\\(t=-6\\ln v+C\\)"
             },
             {
-              "explain": "Use \\(v=300\\sqrt{3}\\) when \\(t=0\\): \\(0=-6\\ln\\left(300\\sqrt{3}\\right)+C\\), so \\(C=6\\ln\\left(300\\sqrt{3}\\right)\\).",
-              "work": "\\(t=-6\\ln\\left(\\dfrac{v}{300\\sqrt{3}}\\right)\\)"
+              "explain": "Use the initial velocity.",
+              "work": "\\(t=-6\\ln\\dfrac{v}{300\\sqrt3}\\)"
             },
             {
-              "explain": "Make \\(v\\) the subject: \\(-\\dfrac{t}{6}=\\ln\\dfrac{v}{300\\sqrt{3}}\\).",
-              "work": "\\(\\dot{x}=v=300\\sqrt{3}\\,e^{-\\frac{t}{6}}\\)"
+              "explain": "Make the velocity the subject.",
+              "work": "\\(\\dot x=300\\sqrt3e^{-\\dfrac t6}\\)"
             },
             {
-              "explain": "Integrate again with respect to \\(t\\).",
-              "work": "\\(x=\\int300\\sqrt{3}\\,e^{-\\frac{t}{6}}dt=-1800\\sqrt{3}\\,e^{-\\frac{t}{6}}+C\\)"
+              "explain": "Integrate again.",
+              "work": "\\(x=-1800\\sqrt3e^{-\\dfrac t6}+C\\)"
             },
             {
-              "explain": "Use \\(x=0\\) when \\(t=0\\): \\(0=-1800\\sqrt{3}+C\\), so \\(C=1800\\sqrt{3}\\).",
-              "work": "\\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)"
+              "explain": "Use x zero at time zero.",
+              "work": "\\(x=1800\\sqrt3(1-e^{-\\dfrac t6})\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -32074,16 +32094,24 @@
           "hint": "Let \\(t\\to\\infty\\) in the expression for \\(x\\) and see what \\(e^{-\\frac{t}{6}}\\) tends to.",
           "steps": [
             {
-              "explain": "The horizontal displacement is \\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\). The range it can never quite reach is the limit as \\(t\\to\\infty\\).",
-              "work": "\\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)"
+              "explain": "Use the horizontal position formula.",
+              "work": "\\(x=1800\\sqrt3(1-e^{-\\dfrac t6})\\)"
             },
             {
-              "explain": "As \\(t\\to\\infty\\), \\(e^{-\\frac{t}{6}}\\to0\\).",
-              "work": "\\(e^{-\\frac{t}{6}}\\to0\\)"
+              "explain": "Let time grow very large.",
+              "work": "\\(t\\to\\infty\\)"
             },
             {
-              "explain": "So \\(x\\to1800\\sqrt{3}\\times(1-0)\\).",
-              "work": "\\(x\\to1800\\sqrt{3}\\approx3118\\ \\text{m}\\)"
+              "explain": "The exponential term vanishes.",
+              "work": "\\(e^{-\\dfrac t6}\\to0\\)"
+            },
+            {
+              "explain": "So the position tends to this.",
+              "work": "\\(x\\to1800\\sqrt3\\)"
+            },
+            {
+              "explain": "Evaluate the value.",
+              "work": "\\(\\approx3118\\ \\text{m}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -32114,28 +32142,28 @@
           "hint": "Use \\(\\ddot{y}=\\dfrac{dv}{dt}=-\\dfrac{60+v}{6}\\), separate the variables, integrate for \\(v\\), then integrate again for \\(y\\).",
           "steps": [
             {
-              "explain": "Combine the terms: \\(\\ddot{y}=-10-\\dfrac{v}{6}=-\\dfrac{60+v}{6}\\) where \\(v=\\dot{y}\\).",
-              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{60+v}{6}\\ \\Rightarrow\\ \\dfrac{dt}{dv}=-\\dfrac{6}{60+v}\\)"
+              "explain": "Separate the vertical velocity equation.",
+              "work": "\\(\\dfrac{dt}{dv}=-\\dfrac{6}{60+v}\\)"
             },
             {
-              "explain": "Integrate with respect to \\(v\\).",
+              "explain": "Integrate with a logarithm.",
               "work": "\\(t=-6\\ln(60+v)+C\\)"
             },
             {
-              "explain": "Use \\(v=300\\) at \\(t=0\\): \\(0=-6\\ln360+C\\), so \\(C=6\\ln360\\).",
-              "work": "\\(t=-6\\ln\\left(\\dfrac{60+v}{360}\\right)\\)"
+              "explain": "Use the initial velocity three hundred.",
+              "work": "\\(t=-6\\ln\\dfrac{60+v}{360}\\)"
             },
             {
-              "explain": "Make \\(v\\) the subject: \\(e^{-\\frac{t}{6}}=\\dfrac{60+v}{360}\\), so \\(v=360e^{-\\frac{t}{6}}-60\\).",
-              "work": "\\(\\dot{y}=360e^{-\\frac{t}{6}}-60\\)"
+              "explain": "Make the velocity the subject.",
+              "work": "\\(\\dot y=360e^{-\\dfrac t6}-60\\)"
             },
             {
               "explain": "Integrate again.",
-              "work": "\\(y=\\int\\left(360e^{-\\frac{t}{6}}-60\\right)dt=-2160e^{-\\frac{t}{6}}-60t+C\\)"
+              "work": "\\(y=-2160e^{-\\dfrac t6}-60t+C\\)"
             },
             {
-              "explain": "Use \\(y=0\\) when \\(t=0\\): \\(0=-2160+C\\), so \\(C=2160\\).",
-              "work": "\\(y=-2160e^{-\\frac{t}{6}}-60t+2160\\)"
+              "explain": "Use y zero at time zero.",
+              "work": "\\(y=-2160e^{-\\dfrac t6}-60t+2160\\)"
             }
           ],
           "keyPoints": [
@@ -32168,24 +32196,28 @@
           "hint": "The maximum height occurs when \\(\\dot{y}=0\\). Find that time \\(t\\), then substitute into \\(y\\).",
           "steps": [
             {
-              "explain": "The projectile is at its highest point when the vertical velocity is zero.",
-              "work": "\\(360e^{-\\frac{t}{6}}-60=0\\)"
+              "explain": "Maximum height has zero vertical velocity.",
+              "work": "\\(360e^{-\\dfrac t6}-60=0\\)"
             },
             {
-              "explain": "Solve for the exponential: \\(e^{-\\frac{t}{6}}=\\dfrac{60}{360}=\\dfrac{1}{6}\\).",
-              "work": "\\(e^{-\\frac{t}{6}}=\\dfrac{1}{6}\\)"
+              "explain": "Solve for the exponential.",
+              "work": "\\(e^{-\\dfrac t6}=\\dfrac16\\)"
             },
             {
-              "explain": "Take logs to find the time: \\(-\\dfrac{t}{6}=\\ln\\dfrac{1}{6}=-\\ln6\\), so \\(t=6\\ln6\\approx10.75\\) s.",
-              "work": "\\(t=6\\ln6\\approx10.75\\ \\text{s}\\)"
+              "explain": "Take logarithms.",
+              "work": "\\(t=6\\ln6\\approx10.75\\)"
             },
             {
-              "explain": "Substitute into \\(y\\), using \\(e^{-\\frac{t}{6}}=\\dfrac{1}{6}\\).",
-              "work": "\\(y=-2160\\times\\dfrac{1}{6}-60(6\\ln6)+2160=-360-360\\ln6+2160\\)"
+              "explain": "Substitute into the height formula.",
+              "work": "\\(y=-360-360\\ln6+2160\\)"
             },
             {
-              "explain": "Simplify and evaluate (\\(\\ln6\\approx1.7918\\)).",
-              "work": "\\(y=1800-360\\ln6\\approx1154.97\\approx1155\\ \\text{m}\\)"
+              "explain": "Simplify the value.",
+              "work": "\\(y=1800-360\\ln6\\)"
+            },
+            {
+              "explain": "Evaluate.",
+              "work": "\\(y\\approx1155\\ \\text{m}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",

@@ -6641,28 +6641,28 @@
           "hint": "Expand \\((x+iy)^{2}\\), equate real and imaginary parts, then solve the simultaneous equations (\\(x,y\\) real).",
           "steps": [
             {
-              "explain": "Expand \\((x+iy)^{2}=x^{2}-y^{2}+2xyi\\) and equate with \\(3-4i\\).",
+              "explain": "Let the square root be x plus iy and square.",
               "work": "\\(x^{2}-y^{2}+2xyi=3-4i\\)"
             },
             {
-              "explain": "Equate real parts and imaginary parts.",
-              "work": "\\(x^{2}-y^{2}=3\\ \\ (1),\\qquad 2xy=-4\\ \\ (2)\\)"
+              "explain": "Compare the real and imaginary parts.",
+              "work": "\\(x^{2}-y^{2}=3,\\quad2xy=-4\\)"
             },
             {
-              "explain": "From (2), \\(y=-\\dfrac{2}{x}\\). Substitute into (1) and clear the fraction.",
-              "work": "\\(x^{2}-\\dfrac{4}{x^{2}}=3\\ \\Rightarrow\\ x^{4}-3x^{2}-4=0\\)"
+              "explain": "Make y the subject of the second.",
+              "work": "\\(y=-\\dfrac{2}{x}\\)"
             },
             {
-              "explain": "Factorise: \\(\\left(x^{2}-4\\right)\\left(x^{2}+1\\right)=0\\). Since \\(x\\) is real, \\(x^{2}+1\\ne0\\), so \\(x^{2}=4\\).",
-              "work": "\\(x=\\pm2\\)"
+              "explain": "Substitute into the first equation.",
+              "work": "\\(x^{4}-3x^{2}-4=0\\)"
             },
             {
-              "explain": "Find \\(y\\): \\(y=-\\dfrac{2}{x}\\) gives \\(x=2,\\ y=-1\\) or \\(x=-2,\\ y=1\\).",
+              "explain": "Factorise and take real values.",
+              "work": "\\((x^{2}-4)(x^{2}+1)=0,\\quad x=\\pm2\\)"
+            },
+            {
+              "explain": "Find the matching y values.",
               "work": "\\(\\sqrt{3-4i}=\\pm(2-i)\\)"
-            },
-            {
-              "explain": "Check: \\((2-i)^{2}=4-4i+i^{2}=3-4i\\) \\(\\checkmark\\).",
-              "work": ""
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -6699,28 +6699,28 @@
           "hint": "Use the quadratic formula. The discriminant simplifies to \\(3-4i\\), whose square root you found in part (i).",
           "steps": [
             {
-              "explain": "Identify \\(a=1\\), \\(b=4-i\\), \\(c=3-i\\) and work out the discriminant \\(\\Delta=b^{2}-4ac\\).",
-              "work": "\\(\\Delta=(4-i)^{2}-4(1)(3-i)\\)"
+              "explain": "Find the discriminant of the quadratic.",
+              "work": "\\(\\Delta=(4-i)^{2}-4(3-i)\\)"
             },
             {
-              "explain": "Expand: \\((4-i)^{2}=16-8i+i^{2}=15-8i\\), and \\(4(3-i)=12-4i\\).",
+              "explain": "Expand and simplify it.",
               "work": "\\(\\Delta=15-8i-12+4i=3-4i\\)"
             },
             {
-              "explain": "So \\(\\sqrt{\\Delta}=\\sqrt{3-4i}=\\pm(2-i)\\) from part (i).",
+              "explain": "Use the square root from part one.",
               "work": "\\(\\sqrt{\\Delta}=\\pm(2-i)\\)"
             },
             {
-              "explain": "Use the quadratic formula \\(z=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}\\).",
+              "explain": "Apply the quadratic formula.",
               "work": "\\(z=\\dfrac{-(4-i)\\pm(2-i)}{2}\\)"
             },
             {
-              "explain": "Take each sign. With \\(+\\): \\(\\dfrac{-4+i+2-i}{2}=-1\\). With \\(-\\): \\(\\dfrac{-4+i-2+i}{2}=-3+i\\).",
-              "work": "\\(z=-1\\quad\\text{or}\\quad z=-3+i\\)"
+              "explain": "Work out the plus sign.",
+              "work": "\\(z=\\dfrac{-2}{2}=-1\\)"
             },
             {
-              "explain": "Check: sum of roots \\(=-4+i=-(4-i)\\) and product \\(=(-1)(-3+i)=3-i\\) \\(\\checkmark\\). (The roots are not conjugates, because the coefficients are not real.)",
-              "work": ""
+              "explain": "Work out the minus sign.",
+              "work": "\\(z=\\dfrac{-6+2i}{2}=-3+i\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -11136,20 +11136,24 @@
           "hint": "Euler's formula: \\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\). \\(\\dfrac{5\\pi}{6}=150^\\circ\\) is in the second quadrant.",
           "steps": [
             {
-              "explain": "Use Euler's formula \\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\) with \\(\\theta=\\dfrac{5\\pi}{6}\\).",
-              "work": "\\(2e^{\\frac{5\\pi i}{6}}=2\\left(\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right)\\)"
+              "explain": "Write the exponential in trigonometric form.",
+              "work": "\\(2\\left(\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right)\\)"
             },
             {
-              "explain": "\\(\\dfrac{5\\pi}{6}=150^\\circ\\) lies in the second quadrant, so cosine is NEGATIVE and sine is POSITIVE. The reference angle is \\(30^\\circ\\).",
-              "work": "\\(\\cos\\dfrac{5\\pi}{6}=-\\dfrac{\\sqrt{3}}{2},\\quad \\sin\\dfrac{5\\pi}{6}=\\dfrac{1}{2}\\)"
+              "explain": "The angle is in the second quadrant.",
+              "work": "\\(\\pi-\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Substitute and multiply by 2.",
-              "work": "\\(=2\\left(-\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{2}i\\right)=-\\sqrt{3}+i\\)"
+              "explain": "Find both exact values.",
+              "work": "\\(\\cos\\dfrac{5\\pi}{6}=-\\dfrac{\\sqrt3}{2},\\quad\\sin\\dfrac{5\\pi}{6}=\\dfrac12\\)"
             },
             {
-              "explain": "Check the quadrant: real part negative, imaginary part positive is the second quadrant, matching \\(150^\\circ\\). Option A (fourth quadrant), B (first) and C (third) are in the wrong quadrant.",
-              "work": ""
+              "explain": "Substitute these values.",
+              "work": "\\(2\\left(-\\dfrac{\\sqrt3}{2}+\\dfrac12i\\right)\\)"
+            },
+            {
+              "explain": "Multiply by two.",
+              "work": "\\(-\\sqrt3+i\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -11186,24 +11190,24 @@
           "hint": "Find \\(|z|=\\sqrt{x^{2}+y^{2}}\\), then the argument from \\(\\tan\\theta=\\dfrac{y}{x}\\) with the correct quadrant.",
           "steps": [
             {
-              "explain": "Find the modulus: \\(z=1-\\sqrt{3}\\,i\\) has real part 1 and imaginary part \\(-\\sqrt{3}\\).",
-              "work": "\\(|z|=\\sqrt{1^{2}+\\left(\\sqrt{3}\\right)^{2}}=\\sqrt{4}=2\\)"
+              "explain": "Find the modulus of z.",
+              "work": "\\(|z|=\\sqrt{1+3}=2\\)"
             },
             {
-              "explain": "Find the reference angle from \\(\\tan\\alpha=\\left|\\dfrac{\\text{Im}}{\\text{Re}}\\right|\\).",
-              "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt{3}}{1}\\ \\Rightarrow\\ \\alpha=\\dfrac{\\pi}{3}\\)"
+              "explain": "Find the reference angle.",
+              "work": "\\(\\tan\\alpha=\\sqrt3,\\quad\\alpha=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "The point \\((1,-\\sqrt{3})\\) is in the FOURTH quadrant (real part positive, imaginary part negative), so the argument is negative: \\(\\arg z=-\\dfrac{\\pi}{3}\\).",
+              "explain": "The point lies in the fourth quadrant.",
               "work": "\\(\\arg z=-\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Write in modulus-argument form \\(r\\operatorname{cis}\\theta\\).",
-              "work": "\\(z=2\\operatorname{cis}\\left(-\\dfrac{\\pi}{3}\\right)\\)"
+              "explain": "Write in modulus argument form.",
+              "work": "\\(z=r\\,\\mathrm{cis}\\,\\theta\\)"
             },
             {
-              "explain": "Check: \\(2\\left(\\cos\\dfrac{\\pi}{3}-i\\sin\\dfrac{\\pi}{3}\\right)=2\\left(\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i\\right)=1-\\sqrt{3}\\,i\\).",
-              "work": ""
+              "explain": "Substitute both values.",
+              "work": "\\(2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{3}\\right)\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -22556,23 +22560,27 @@
           "hint": "In a rhombus (a parallelogram) the vector to the opposite corner is the sum of the two adjacent side vectors: \\(\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{OC}\\).",
           "steps": [
             {
-              "explain": "A rhombus is a parallelogram, so \\(\\overrightarrow{AB}=\\overrightarrow{OC}\\). The diagonal from \\(O\\) to \\(B\\) is therefore the sum of the two sides from \\(O\\).",
+              "explain": "In a rhombus the diagonal is the sum of sides.",
               "work": "\\(\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{OC}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"30.0\" y1=\"270.0\" x2=\"400.0\" y2=\"270.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"310.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"270.0\" x2=\"392.2\" y2=\"265.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"270.0\" x2=\"392.2\" y2=\"274.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"55.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"64.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><text x=\"46.0\" y=\"286.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><polygon points=\"60,270 210,195 285,45 135,120\" fill=\"#bbf7d0\" fill-opacity=\"0.45\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-dasharray=\"7 5\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"285.0\" y2=\"45.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"210.0\" y2=\"195.0\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"135.0\" y2=\"120.0\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"195\" r=\"4\" fill=\"#3b4ea8\"/><circle cx=\"135\" cy=\"120\" r=\"4\" fill=\"#3b4ea8\"/><text x=\"224.0\" y=\"189.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"125.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"285\" cy=\"45\" r=\"4.5\" fill=\"#d97706\"/><text x=\"299.0\" y=\"37.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><path d=\"M106,270 A46,46 0 0 0 101.1,249.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M115.5,242.3 A62,62 0 0 0 103.8,226.2\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.6\"/><text x=\"164.0\" y=\"262.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">∠AOx</text><text x=\"178.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">∠AOB</text></svg>"
               }
             },
             {
-              "explain": "Check that it IS a rhombus: \\(|OA|=\\sqrt{2^{2}+1^{2}}=\\sqrt{5}\\) and \\(|OC|=\\sqrt{1^{2}+2^{2}}=\\sqrt{5}\\), so adjacent sides are equal.",
-              "work": "\\(|OA|=|OC|=\\sqrt{5}\\)"
+              "explain": "Check the two sides have equal length.",
+              "work": "\\(|OA|=|OC|=\\sqrt5\\)"
             },
             {
-              "explain": "Add the complex numbers.",
-              "work": "\\(\\overrightarrow{OB}=(2+i)+(1+2i)=3+3i\\)"
+              "explain": "So the parallelogram is a rhombus.",
+              "work": "\\(\\text{equal adjacent sides}\\)"
             },
             {
-              "explain": "So \\(B\\) is the point \\(3+3i\\) (shown in orange in the diagram).",
-              "work": ""
+              "explain": "Add the two numbers.",
+              "work": "\\((2+i)+(1+2i)\\)"
+            },
+            {
+              "explain": "State the point B.",
+              "work": "\\(B=3+3i\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -22609,24 +22617,24 @@
           "hint": "Divide complex numbers by multiplying top and bottom by the conjugate of the denominator \\(2-i\\).",
           "steps": [
             {
-              "explain": "Write the quotient and multiply the top and bottom by the conjugate of the denominator, \\(2-i\\).",
-              "work": "\\(\\dfrac{\\overrightarrow{OB}}{\\overrightarrow{OA}}=\\dfrac{3+3i}{2+i}\\times\\dfrac{2-i}{2-i}\\)"
+              "explain": "Multiply top and bottom by the conjugate.",
+              "work": "\\(\\dfrac{(3+3i)(2-i)}{(2+i)(2-i)}\\)"
             },
             {
-              "explain": "Expand the numerator: \\((3+3i)(2-i)=6-3i+6i-3i^{2}=6+3i+3=9+3i\\).",
-              "work": "\\((3+3i)(2-i)=6-3i+6i-3i^{2}=9+3i\\)"
+              "explain": "Expand the numerator.",
+              "work": "\\(6-3i+6i-3i^{2}=9+3i\\)"
             },
             {
-              "explain": "Expand the denominator: \\((2+i)(2-i)=4-i^{2}=5\\).",
-              "work": "\\((2+i)(2-i)=4+1=5\\)"
+              "explain": "Expand the denominator.",
+              "work": "\\(4+1=5\\)"
             },
             {
-              "explain": "Divide each part by 5.",
-              "work": "\\(\\dfrac{9+3i}{5}=\\dfrac{9}{5}+\\dfrac{3}{5}i\\)"
+              "explain": "Divide to get the quotient.",
+              "work": "\\(\\dfrac95+\\dfrac35i\\)"
             },
             {
-              "explain": "The argument of \\(\\dfrac{\\overrightarrow{OB}}{\\overrightarrow{OA}}\\) is the angle from \\(OA\\) to \\(OB\\), that is \\(\\angle AOB\\). \\(\\tan\\) of the argument is imaginary part over real part.",
-              "work": "\\(\\tan\\angle AOB=\\dfrac{\\text{Im}}{\\text{Re}}=\\dfrac{3}{9}=\\dfrac{1}{3}\\)"
+              "explain": "The argument of the quotient is the angle AOB.",
+              "work": "\\(\\tan\\angle AOB=\\dfrac{3}{9}=\\dfrac13\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -22663,27 +22671,31 @@
           "hint": "Add the two angles at \\(O\\): \\(\\angle AOx\\) and \\(\\angle AOB\\) together make \\(\\angle BOx\\). Find each angle's tangent.",
           "steps": [
             {
-              "explain": "Find \\(\\angle AOx\\), the angle from the real axis to \\(OA\\). \\(A=2+i\\) so \\(\\tan\\angle AOx=\\dfrac{1}{2}\\).",
-              "work": "\\(\\tan\\angle AOx=\\dfrac{1}{2}\\ \\Rightarrow\\ \\angle AOx=\\tan^{-1}\\left(\\dfrac{1}{2}\\right)\\)",
+              "explain": "Find the angle that OA makes with the axis.",
+              "work": "\\(\\angle AOx=\\tan^{-1}\\dfrac12\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"30.0\" y1=\"270.0\" x2=\"400.0\" y2=\"270.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"310.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"270.0\" x2=\"392.2\" y2=\"265.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"270.0\" x2=\"392.2\" y2=\"274.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"55.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"20.0\" x2=\"64.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"388.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"46.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><text x=\"46.0\" y=\"286.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><polygon points=\"60,270 210,195 285,45 135,120\" fill=\"#bbf7d0\" fill-opacity=\"0.45\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-dasharray=\"7 5\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"285.0\" y2=\"45.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"210.0\" y2=\"195.0\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"270.0\" x2=\"135.0\" y2=\"120.0\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"195\" r=\"4\" fill=\"#3b4ea8\"/><circle cx=\"135\" cy=\"120\" r=\"4\" fill=\"#3b4ea8\"/><text x=\"224.0\" y=\"189.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"125.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"285\" cy=\"45\" r=\"4.5\" fill=\"#d97706\"/><text x=\"299.0\" y=\"37.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><path d=\"M106,270 A46,46 0 0 0 101.1,249.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M115.5,242.3 A62,62 0 0 0 103.8,226.2\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.6\"/><text x=\"164.0\" y=\"262.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">∠AOx</text><text x=\"178.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">∠AOB</text></svg>"
               }
             },
             {
-              "explain": "From part (ii), \\(\\tan\\angle AOB=\\dfrac{1}{3}\\), so \\(\\angle AOB=\\tan^{-1}\\left(\\dfrac{1}{3}\\right)\\).",
-              "work": "\\(\\angle AOB=\\tan^{-1}\\left(\\dfrac{1}{3}\\right)\\)"
+              "explain": "Use the previous result for the angle.",
+              "work": "\\(\\angle AOB=\\tan^{-1}\\dfrac13\\)"
             },
             {
-              "explain": "The angle from the real axis to \\(OB\\) is the sum of the two angles: \\(\\angle AOx+\\angle AOB=\\angle BOx\\).",
+              "explain": "The two angles make the angle to OB.",
               "work": "\\(\\angle AOx+\\angle AOB=\\angle BOx\\)"
             },
             {
-              "explain": "\\(B=3+3i\\) lies on the line \\(y=x\\), so \\(\\tan\\angle BOx=\\dfrac{3}{3}=1\\) and \\(\\angle BOx=\\dfrac{\\pi}{4}\\).",
-              "work": "\\(\\tan\\angle BOx=1\\ \\Rightarrow\\ \\angle BOx=\\dfrac{\\pi}{4}\\)"
+              "explain": "Find the direction of OB.",
+              "work": "\\(\\tan\\angle BOx=\\dfrac33=1\\)"
             },
             {
-              "explain": "Substitute the angles.",
-              "work": "\\(\\tan^{-1}\\left(\\dfrac{1}{2}\\right)+\\tan^{-1}\\left(\\dfrac{1}{3}\\right)=\\dfrac{\\pi}{4}\\)"
+              "explain": "So that angle is a quarter pi.",
+              "work": "\\(\\angle BOx=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Combine the results.",
+              "work": "\\(\\tan^{-1}\\dfrac12+\\tan^{-1}\\dfrac13=\\dfrac{\\pi}{4}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -27567,22 +27579,30 @@
           "hint": "\\(z-1+2i=z-(1-2i)\\): the ray starts at the point \\(1-2i\\). A negative argument means the ray points below the horizontal.",
           "steps": [
             {
-              "explain": "Rewrite the expression so it has the form \\(\\operatorname{Arg}(z-z_{0})\\): \\(z-1+2i=z-(1-2i)\\). So the ray starts at the point \\(z_{0}=1-2i\\), which is 1 to the right and 2 down from the origin.",
-              "work": "\\(\\operatorname{Arg}(z-(1-2i))=-\\dfrac{\\pi}{3}\\)",
+              "explain": "Rewrite the expression as a difference.",
+              "work": "\\(\\mathrm{Arg}(z-(1-2i))=-\\dfrac{\\pi}{3}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><line x1=\"30.0\" y1=\"90.0\" x2=\"410.0\" y2=\"90.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"310.0\" x2=\"150.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"410.0\" y1=\"90.0\" x2=\"402.2\" y2=\"85.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"410.0\" y1=\"90.0\" x2=\"402.2\" y2=\"94.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"145.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"20.0\" x2=\"154.5\" y2=\"27.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re</text><text x=\"168.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im</text><line x1=\"200.0\" y1=\"190.0\" x2=\"330.0\" y2=\"190.0\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><line x1=\"200.0\" y1=\"190.0\" x2=\"262.5\" y2=\"298.3\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"262.5\" y1=\"298.3\" x2=\"262.5\" y2=\"286.3\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"262.5\" y1=\"298.3\" x2=\"252.1\" y2=\"292.3\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M262,190 A62,62 0 0 1 231.0,243.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.8\"/><text x=\"296.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−60°</text><line x1=\"200.0\" y1=\"90.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"190.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"200\" cy=\"190\" r=\"5.5\" fill=\"#fff\" stroke=\"#047857\" stroke-width=\"2.8\"/><text x=\"178.0\" y=\"212.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1 − 2i</text><text x=\"200.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"128.0\" y=\"194.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2i</text></svg>"
               }
             },
             {
-              "explain": "\\(\\operatorname{Arg}(z-z_{0})=\\theta\\) is a ray from \\(z_{0}\\) at angle \\(\\theta\\) measured from the positive real direction. \\(-\\dfrac{\\pi}{3}=-60^\\circ\\) means turn \\(60^\\circ\\) CLOCKWISE from the horizontal, so the ray points down and to the right.",
-              "work": "\\(-\\dfrac{\\pi}{3}=-60^\\circ\\ \\Rightarrow\\ \\text{down-right}\\)"
+              "explain": "The ray starts at this fixed point.",
+              "work": "\\(1-2i\\)"
             },
             {
-              "explain": "Eliminate the others: B and D point up-right (positive argument \\(+\\dfrac{\\pi}{3}\\)). C and D start at \\(-1+2i\\), which would be \\(\\operatorname{Arg}(z+1-2i)\\). Only diagram A starts at \\(1-2i\\) and points down-right.",
-              "work": "\\(A:\\ 1-2i,\\ \\text{down-right}\\)",
+              "explain": "The angle is sixty degrees below horizontal.",
+              "work": "\\(-\\dfrac{\\pi}{3}=-60^{\\circ}\\)"
+            },
+            {
+              "explain": "So the ray goes down and to the right.",
+              "work": "\\(\\text{down and right}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 570\" width=\"100%\" height=\"auto\" style=\"max-width:640px;display:block;margin:0 auto\"><rect x=\"10\" y=\"10\" width=\"300\" height=\"265\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#047857\" stroke-width=\"3.5\"/><line x1=\"22.0\" y1=\"110.0\" x2=\"298.0\" y2=\"110.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"263.0\" x2=\"115.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"110.0\" x2=\"291.1\" y2=\"106.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"110.0\" x2=\"291.1\" y2=\"114.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"24.0\" x2=\"111.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"24.0\" x2=\"119.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"126.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"103.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><line x1=\"149.0\" y1=\"178.0\" x2=\"193.0\" y2=\"254.2\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"254.2\" x2=\"193.0\" y2=\"244.2\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"193.0\" y1=\"254.2\" x2=\"184.3\" y2=\"249.2\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"149.0\" cy=\"178.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#047857\" stroke-width=\"2.4\"/><text x=\"149.0\" y=\"101.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"95.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2i</text><text x=\"26.0\" y=\"34.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"17\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><rect x=\"330\" y=\"10\" width=\"300\" height=\"265\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"342.0\" y1=\"110.0\" x2=\"618.0\" y2=\"110.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"263.0\" x2=\"435.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"618.0\" y1=\"110.0\" x2=\"611.1\" y2=\"106.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"618.0\" y1=\"110.0\" x2=\"611.1\" y2=\"114.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"24.0\" x2=\"431.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"435.0\" y1=\"24.0\" x2=\"439.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"610.0\" y=\"126.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"423.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><line x1=\"469.0\" y1=\"178.0\" x2=\"513.0\" y2=\"101.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"513.0\" y1=\"101.8\" x2=\"504.3\" y2=\"106.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"513.0\" y1=\"101.8\" x2=\"513.0\" y2=\"111.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"469.0\" cy=\"178.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#3b4ea8\" stroke-width=\"2.4\"/><text x=\"469.0\" y=\"101.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"415.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2i</text><text x=\"346.0\" y=\"34.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"17\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"10\" y=\"295\" width=\"300\" height=\"265\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"22.0\" y1=\"470.0\" x2=\"298.0\" y2=\"470.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"548.0\" x2=\"195.0\" y2=\"309.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"470.0\" x2=\"291.1\" y2=\"466.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"298.0\" y1=\"470.0\" x2=\"291.1\" y2=\"474.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"309.0\" x2=\"191.0\" y2=\"315.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"309.0\" x2=\"199.0\" y2=\"315.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"486.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"183.0\" y=\"319.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><line x1=\"161.0\" y1=\"402.0\" x2=\"205.0\" y2=\"478.2\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"478.2\" x2=\"205.0\" y2=\"468.2\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"478.2\" x2=\"196.3\" y2=\"473.2\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"161.0\" cy=\"402.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#3b4ea8\" stroke-width=\"2.4\"/><text x=\"161.0\" y=\"486.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"211.0\" y=\"406.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2i</text><text x=\"26.0\" y=\"319.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"17\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"330\" y=\"295\" width=\"300\" height=\"265\" rx=\"10\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"342.0\" y1=\"470.0\" x2=\"618.0\" y2=\"470.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"515.0\" y1=\"548.0\" x2=\"515.0\" y2=\"309.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"618.0\" y1=\"470.0\" x2=\"611.1\" y2=\"466.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"618.0\" y1=\"470.0\" x2=\"611.1\" y2=\"474.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"515.0\" y1=\"309.0\" x2=\"511.0\" y2=\"315.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"515.0\" y1=\"309.0\" x2=\"519.0\" y2=\"315.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"610.0\" y=\"486.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"503.0\" y=\"319.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><line x1=\"481.0\" y1=\"402.0\" x2=\"525.0\" y2=\"325.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"525.0\" y1=\"325.8\" x2=\"516.3\" y2=\"330.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"525.0\" y1=\"325.8\" x2=\"525.0\" y2=\"335.8\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"481.0\" cy=\"402.0\" r=\"4.5\" fill=\"#fff\" stroke=\"#3b4ea8\" stroke-width=\"2.4\"/><text x=\"481.0\" y=\"486.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"531.0\" y=\"406.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2i</text><text x=\"346.0\" y=\"319.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"17\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg>"
               }
+            },
+            {
+              "explain": "Match this to the diagram.",
+              "work": "\\(\\text{A}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",

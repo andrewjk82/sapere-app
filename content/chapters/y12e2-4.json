@@ -976,24 +976,24 @@
           "hint": "A line through \\((x_{0},y_{0},z_{0})\\) with direction \\((a,b,c)\\) has Cartesian form \\(\\dfrac{x-x_{0}}{a}=\\dfrac{y-y_{0}}{b}=\\dfrac{z-z_{0}}{c}\\).",
           "steps": [
             {
-              "explain": "Read off the point and direction. The point is \\((1,2,-1)\\) and the direction vector is \\((2,3,4)\\).",
-              "work": "\\((x_{0},y_{0},z_{0})=(1,2,-1),\\quad (a,b,c)=(2,3,4)\\)"
+              "explain": "Read the point from the line.",
+              "work": "\\((1,2,-1)\\)"
             },
             {
-              "explain": "Write the parametric equations from the vector equation.",
-              "work": "\\(x=1+2\\lambda,\\quad y=2+3\\lambda,\\quad z=-1+4\\lambda\\)"
+              "explain": "Read the direction from the line.",
+              "work": "\\((2,3,4)\\)"
             },
             {
-              "explain": "Make \\(\\lambda\\) the subject of each equation.",
-              "work": "\\(\\lambda=\\dfrac{x-1}{2},\\quad \\lambda=\\dfrac{y-2}{3},\\quad \\lambda=\\dfrac{z+1}{4}\\)"
+              "explain": "Write each of the three coordinates in terms of the same parameter.",
+              "work": "\\(x=1+2\\lambda,\\ y=2+3\\lambda,\\ z=-1+4\\lambda\\)"
             },
             {
-              "explain": "Set them equal. Note \\(z-(-1)=z+1\\) (a double negative), so the \\(z\\) part is \\(\\dfrac{z+1}{4}\\).",
+              "explain": "Solve each coordinate equation for the parameter and set them equal.",
+              "work": "\\(\\lambda=\\dfrac{x-1}{2}=\\dfrac{y-2}{3}=\\dfrac{z+1}{4}\\)"
+            },
+            {
+              "explain": "Drop the parameter to leave the Cartesian equation of the line.",
               "work": "\\(\\dfrac{x-1}{2}=\\dfrac{y-2}{3}=\\dfrac{z+1}{4}\\)"
-            },
-            {
-              "explain": "Option A has the wrong signs on \\(x\\) and \\(y\\); options C and D divide by the wrong numbers.",
-              "work": ""
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -7751,28 +7751,28 @@
           "hint": "Skew lines are NOT parallel and do NOT intersect. Equate the two lines, solve two equations, and test the answer in the third.",
           "steps": [
             {
-              "explain": "Check the direction vectors: \\((1,3,-4)\\) and \\((6,-8,5)\\). Neither is a multiple of the other, so the lines are NOT parallel.",
-              "work": "\\(\\begin{pmatrix}6\\\\-8\\\\ 5\\end{pmatrix}\\ne k\\begin{pmatrix}1\\\\ 3\\\\-4\\end{pmatrix}\\)"
+              "explain": "The direction vectors are not multiples.",
+              "work": "\\((6,-8,5)\\ne k(1,3,-4)\\)"
             },
             {
-              "explain": "Look for an intersection: equate the lines (use \\(\\lambda_{1}\\) and \\(\\lambda_{2}\\) for the two parameters), giving three equations.",
-              "work": "\\(12+\\lambda_{1}=-8+6\\lambda_{2},\\ \\ -6+3\\lambda_{1}=12-8\\lambda_{2},\\ \\ 6-4\\lambda_{1}=2+5\\lambda_{2}\\)"
+              "explain": "If the lines meet, their x and y coordinates must agree for some parameters.",
+              "work": "\\(12+\\lambda=-8+6\\mu,\\ -6+3\\lambda=12-8\\mu\\)"
             },
             {
-              "explain": "Tidy: (1) \\(\\lambda_{1}-6\\lambda_{2}=-20\\); (2) \\(3\\lambda_{1}+8\\lambda_{2}=18\\); (3) \\(4\\lambda_{1}+5\\lambda_{2}=4\\).",
-              "work": "\\((1)\\ \\lambda_{1}-6\\lambda_{2}=-20\\quad(2)\\ 3\\lambda_{1}+8\\lambda_{2}=18\\quad(3)\\ 4\\lambda_{1}+5\\lambda_{2}=4\\)"
+              "explain": "The z coordinates must also agree, which gives a third equation.",
+              "work": "\\(6-4\\lambda=2+5\\mu\\)"
             },
             {
-              "explain": "Solve (1) and (2): from (1) \\(\\lambda_{1}=6\\lambda_{2}-20\\), so \\(3(6\\lambda_{2}-20)+8\\lambda_{2}=18\\), giving \\(26\\lambda_{2}=78\\).",
-              "work": "\\(\\lambda_{2}=3,\\quad \\lambda_{1}=6(3)-20=-2\\)"
+              "explain": "Solve the first two equations together to find both parameters.",
+              "work": "\\(\\mu=3,\\quad\\lambda=-2\\)"
             },
             {
-              "explain": "Test in equation (3): \\(4(-2)+5(3)=-8+15=7\\), but the right side is 4. The values do not satisfy (3), so there is NO common point.",
+              "explain": "Test these parameter values in the third equation to see whether it holds.",
               "work": "\\(4(-2)+5(3)=7\\ne4\\)"
             },
             {
-              "explain": "The lines are not parallel and do not intersect: they are skew.",
-              "work": ""
+              "explain": "They are not parallel and do not meet, so the lines are skew.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15227,20 +15227,24 @@
           "hint": "Substitute \\(x=12\\), \\(y=-6\\), \\(z=6\\) into the left side of the sphere equation.",
           "steps": [
             {
-              "explain": "Substitute the coordinates.",
+              "explain": "Substitute the point into the left side.",
               "work": "\\((12-10)^{2}+(-6+12)^{2}+(6-14)^{2}\\)"
             },
             {
-              "explain": "Simplify each bracket: \\(12-10=2\\), \\(-6+12=6\\), \\(6-14=-8\\).",
-              "work": "\\(=2^{2}+6^{2}+(-8)^{2}\\)"
+              "explain": "Simplify each bracket.",
+              "work": "\\(2^{2}+6^{2}+(-8)^{2}\\)"
             },
             {
-              "explain": "Square and add.",
-              "work": "\\(=4+36+64=104\\)"
+              "explain": "Square the numbers.",
+              "work": "\\(4+36+64\\)"
             },
             {
-              "explain": "The left side equals the right side (104), so the point lies on the sphere.",
-              "work": ""
+              "explain": "Add the squares.",
+              "work": "\\(=104\\)"
+            },
+            {
+              "explain": "This equals the right side.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15267,24 +15271,24 @@
           "hint": "A line that passes through the CENTRE of a sphere gives a diameter. The centre is the midpoint of the two end points.",
           "steps": [
             {
-              "explain": "Read the centre from the equation: \\((x-10)^{2}+(y+12)^{2}+(z-14)^{2}=104\\) has centre \\((10,-12,14)\\).",
-              "work": "\\(\\text{centre }C=(10,-12,14)\\)"
+              "explain": "Read the centre of the sphere.",
+              "work": "\\(C=(10,-12,14)\\)"
             },
             {
-              "explain": "The line passes through the centre if some \\(\\lambda\\) gives the centre. Solve each coordinate.",
-              "work": "\\(12+\\lambda=10\\Rightarrow\\lambda=-2;\\ \\ -6+3\\lambda=-12\\Rightarrow\\lambda=-2;\\ \\ 6-4\\lambda=14\\Rightarrow\\lambda=-2\\)"
+              "explain": "Find the parameter that reaches the centre.",
+              "work": "\\(12+\\lambda=10,\\quad\\lambda=-2\\)"
             },
             {
-              "explain": "All three give \\(\\lambda=-2\\), so the line passes through the centre: it contains a diameter. One end is \\((12,-6,6)\\) (from part (i)).",
-              "work": "\\(\\lambda=-2\\ \\text{in all three}\\)"
+              "explain": "Check that the same parameter also gives the other two coordinates of the centre.",
+              "work": "\\(-6-6=-12,\\quad6+8=14\\)"
             },
             {
-              "explain": "The centre is the MIDPOINT of the diameter, so the other end is \\(2C-A\\), where \\(A=(12,-6,6)\\).",
-              "work": "\\(2\\begin{pmatrix}10\\\\-12\\\\ 14\\end{pmatrix}-\\begin{pmatrix}12\\\\-6\\\\ 6\\end{pmatrix}=\\begin{pmatrix}8\\\\-18\\\\ 22\\end{pmatrix}\\)"
+              "explain": "The centre is on the line, so it is a diameter.",
+              "work": "\\(\\text{diameter}\\)"
             },
             {
-              "explain": "Check (the point is also the line at \\(\\lambda=-4\\)): \\(12-4=8\\), \\(-6-12=-18\\), \\(6+16=22\\) \\(\\checkmark\\).",
-              "work": ""
+              "explain": "Reflect the point through the centre.",
+              "work": "\\(2C-(12,-6,6)=(8,-18,22)\\)"
             }
           ],
           "keyPoints": [
@@ -15317,28 +15321,28 @@
           "hint": "Write \\(x,y,z\\) in terms of \\(\\lambda\\), substitute into the sphere equation and solve the quadratic in \\(\\lambda\\).",
           "steps": [
             {
-              "explain": "Write the point on the line: \\(x=-8+6\\lambda\\), \\(y=12-8\\lambda\\), \\(z=2+5\\lambda\\).",
-              "work": "\\((x,y,z)=(-8+6\\lambda,\\ 12-8\\lambda,\\ 2+5\\lambda)\\)"
+              "explain": "Write a general point of the line.",
+              "work": "\\((-8+6\\lambda,\\ 12-8\\lambda,\\ 2+5\\lambda)\\)"
             },
             {
               "explain": "Substitute into the sphere equation.",
               "work": "\\((6\\lambda-18)^{2}+(24-8\\lambda)^{2}+(5\\lambda-12)^{2}=104\\)"
             },
             {
-              "explain": "Note \\((6\\lambda-18)^{2}+(24-8\\lambda)^{2}=36(\\lambda-3)^{2}+64(\\lambda-3)^{2}=100(\\lambda-3)^{2}\\). Expand all.",
-              "work": "\\(100\\left(\\lambda^{2}-6\\lambda+9\\right)+25\\lambda^{2}-120\\lambda+144=104\\)"
+              "explain": "Expand and collect terms.",
+              "work": "\\(125\\lambda^{2}-720\\lambda+1044=104\\)"
             },
             {
-              "explain": "Collect terms to get a quadratic in \\(\\lambda\\).",
-              "work": "\\(125\\lambda^{2}-720\\lambda+1044=104\\ \\Rightarrow\\ 25\\lambda^{2}-144\\lambda+188=0\\)"
+              "explain": "Simplify by dividing by five.",
+              "work": "\\(25\\lambda^{2}-144\\lambda+188=0\\)"
             },
             {
-              "explain": "Quadratic formula: discriminant \\(144^{2}-4(25)(188)=20736-18800=1936=44^{2}\\).",
-              "work": "\\(\\lambda=\\dfrac{144\\pm44}{50}=\\dfrac{94}{25}\\ \\text{or}\\ 2\\)"
+              "explain": "Apply the quadratic formula.",
+              "work": "\\(\\lambda=\\dfrac{144\\pm44}{50}\\)"
             },
             {
-              "explain": "The points are \\(\\lambda=2\\): \\((4,-4,12)\\), and \\(\\lambda=\\dfrac{94}{25}\\): \\(\\left(\\dfrac{364}{25},-\\dfrac{452}{25},\\dfrac{104}{5}\\right)\\).",
-              "work": ""
+              "explain": "State both values.",
+              "work": "\\(\\lambda=2\\ \\text{or}\\ \\dfrac{94}{25}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -15369,24 +15373,24 @@
           "hint": "'Directly above the centre' means the same \\(x\\) and \\(y\\) as the centre \\((10,-12)\\) but a larger \\(z\\).",
           "steps": [
             {
-              "explain": "The centre is \\((10,-12,14)\\). A point directly above it has \\(x=10\\) and \\(y=-12\\).",
+              "explain": "Directly above means same x and y.",
               "work": "\\(x=10,\\quad y=-12\\)"
             },
             {
-              "explain": "Find \\(\\lambda\\) from \\(x\\): \\(-8+6\\lambda=10\\).",
-              "work": "\\(6\\lambda=18\\ \\Rightarrow\\ \\lambda=3\\)"
+              "explain": "Solve for the parameter using x.",
+              "work": "\\(-8+6\\lambda=10,\\quad\\lambda=3\\)"
             },
             {
-              "explain": "Check \\(y\\): \\(12-8(3)=12-24=-12\\) \\(\\checkmark\\). The same \\(\\lambda=3\\) works, so the line IS directly above the centre.",
+              "explain": "Check the y coordinate agrees.",
               "work": "\\(12-8(3)=-12\\ \\checkmark\\)"
             },
             {
-              "explain": "Find \\(z\\) at \\(\\lambda=3\\).",
+              "explain": "Find the height at this value.",
               "work": "\\(z=2+5(3)=17\\)"
             },
             {
-              "explain": "\\(17>14\\), so the point is above the centre. The point is \\((10,-12,17)\\).",
-              "work": ""
+              "explain": "The height exceeds the centre's height.",
+              "work": "\\(17>14,\\ (10,-12,17)\\)"
             }
           ],
           "keyPoints": [
@@ -20723,16 +20727,24 @@
           "hint": "The dot product multiplies matching components and adds: \\(p_{1}q_{1}+p_{2}q_{2}+p_{3}q_{3}\\).",
           "steps": [
             {
-              "explain": "Write the components: \\(\\underset{\\sim}{p}=(1,2,-1)\\) and \\(\\underset{\\sim}{q}=(2,-1,1)\\).",
-              "work": "\\(\\underset{\\sim}{p}=\\begin{pmatrix}1\\\\ 2\\\\-1\\end{pmatrix},\\quad \\underset{\\sim}{q}=\\begin{pmatrix}2\\\\-1\\\\ 1\\end{pmatrix}\\)"
+              "explain": "Write the components of each vector.",
+              "work": "\\(\\underset{\\sim}{p}=(1,2,-1),\\quad\\underset{\\sim}{q}=(2,-1,1)\\)"
             },
             {
               "explain": "Multiply matching components.",
-              "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=(1)(2)+(2)(-1)+(-1)(1)\\)"
+              "work": "\\((1)(2)+(2)(-1)+(-1)(1)\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(=2-2-1=-1\\)"
+              "explain": "Work out each product.",
+              "work": "\\(2-2-1\\)"
+            },
+            {
+              "explain": "Add them.",
+              "work": "\\(=-1\\)"
+            },
+            {
+              "explain": "State the scalar product.",
+              "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=-1\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -20769,20 +20781,24 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{p}||\\underset{\\sim}{q}|}\\) with \\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=-1\\) from part (i).",
           "steps": [
             {
-              "explain": "Use the angle formula between two vectors.",
+              "explain": "Use the angle formula for vectors.",
               "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{p}||\\underset{\\sim}{q}|}\\)"
             },
             {
-              "explain": "Find the lengths: \\(|\\underset{\\sim}{p}|=\\sqrt{1+4+1}=\\sqrt{6}\\) and \\(|\\underset{\\sim}{q}|=\\sqrt{4+1+1}=\\sqrt{6}\\).",
-              "work": "\\(|\\underset{\\sim}{p}|=\\sqrt{6},\\quad |\\underset{\\sim}{q}|=\\sqrt{6}\\)"
+              "explain": "Find each magnitude.",
+              "work": "\\(|\\underset{\\sim}{p}|=|\\underset{\\sim}{q}|=\\sqrt6\\)"
             },
             {
-              "explain": "Substitute \\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=-1\\).",
-              "work": "\\(\\cos\\theta=\\dfrac{-1}{\\sqrt{6}\\times\\sqrt{6}}=-\\dfrac{1}{6}\\)"
+              "explain": "Substitute the values.",
+              "work": "\\(\\cos\\theta=-\\dfrac16\\)"
             },
             {
-              "explain": "Take the inverse cosine (a negative cosine gives an OBTUSE angle). \\(\\theta\\approx99.59^\\circ\\), and \\(0.59\\times60\\approx36'\\).",
-              "work": "\\(\\theta=\\cos^{-1}\\left(-\\dfrac{1}{6}\\right)\\approx99^\\circ36'\\)"
+              "explain": "Take the inverse cosine.",
+              "work": "\\(\\theta=\\cos^{-1}\\left(-\\dfrac16\\right)\\)"
+            },
+            {
+              "explain": "Convert to degrees and minutes.",
+              "work": "\\(\\theta\\approx99^{\\circ}36'\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -20819,16 +20835,24 @@
           "hint": "The projection of \\(\\underset{\\sim}{q}\\) on \\(\\underset{\\sim}{p}\\) is a multiple of \\(\\underset{\\sim}{p}\\): \\(\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{p}|^{2}}\\underset{\\sim}{p}\\).",
           "steps": [
             {
-              "explain": "Use the projection formula (the result points along \\(\\underset{\\sim}{p}\\)).",
-              "work": "\\(\\operatorname{Proj}_{\\underset{\\sim}{p}}\\underset{\\sim}{q}=\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{p}|^{2}}\\,\\underset{\\sim}{p}\\)"
+              "explain": "Use the vector projection formula.",
+              "work": "\\(\\mathrm{Proj}_{\\underset{\\sim}{p}}\\underset{\\sim}{q}=\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}}{|\\underset{\\sim}{p}|^{2}}\\underset{\\sim}{p}\\)"
             },
             {
-              "explain": "Substitute \\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=-1\\) and \\(|\\underset{\\sim}{p}|^{2}=6\\).",
-              "work": "\\(=\\dfrac{-1}{6}\\left(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)"
+              "explain": "Use the scalar product from before.",
+              "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=-1\\)"
             },
             {
-              "explain": "The negative sign shows the projection points OPPOSITE to \\(\\underset{\\sim}{p}\\), as expected since the angle is obtuse.",
-              "work": "\\(-\\dfrac{1}{6}\\left(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)"
+              "explain": "Find the squared length of p.",
+              "work": "\\(|\\underset{\\sim}{p}|^{2}=6\\)"
+            },
+            {
+              "explain": "Substitute the values.",
+              "work": "\\(-\\dfrac16\\underset{\\sim}{p}\\)"
+            },
+            {
+              "explain": "Write with components.",
+              "work": "\\(-\\dfrac16(\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k})\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
