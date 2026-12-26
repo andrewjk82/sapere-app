@@ -9918,7 +9918,7 @@
               "work": "\\(u=\\cos x\\)"
             },
             {
-              "explain": "Differentiate cosine. It gives negative sine so the working can continue.",
+              "explain": "The derivative of cosine is the negative of sine.",
               "work": "\\(u'=-\\sin x\\)"
             },
             {
@@ -9926,7 +9926,7 @@
               "work": "\\(\\dfrac{u'}{u}=\\dfrac{-\\sin x}{\\cos x}\\)"
             },
             {
-              "explain": "Sine divided by cosine is tangent so the working can continue.",
+              "explain": "Sine divided by cosine can be written as tangent.",
               "work": "\\(-\\tan x\\)"
             },
             {
@@ -14346,11 +14346,11 @@
               "work": "\\(\\dfrac{d}{dx}a^{u}=a^{u}\\ln a\\times u'\\)"
             },
             {
-              "explain": "Identify the base and the exponent so the working can continue.",
+              "explain": "Identify the base and the index before differentiating.",
               "work": "\\(a=10,\\quad u=x+4\\)"
             },
             {
-              "explain": "Differentiate the exponent for this question so the working can continue.",
+              "explain": "Differentiate the index so the chain rule can be applied.",
               "work": "\\(u'=1\\)"
             },
             {

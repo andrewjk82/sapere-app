@@ -1664,7 +1664,7 @@
               "work": "\\(\\overrightarrow{AC}=(4-1,\\ -1-2,\\ 5-2)=(3,-3,3)\\)"
             },
             {
-              "explain": "Take two thirds of it so the working can continue.",
+              "explain": "Take two thirds of this vector to reach point \\(B\\).",
               "work": "\\(\\overrightarrow{AB}=(2,-2,2)\\)"
             },
             {
@@ -1672,7 +1672,7 @@
               "work": "\\(\\overrightarrow{OB}=(1,2,2)+(2,-2,2)\\)"
             },
             {
-              "explain": "So the point is this so the working can continue.",
+              "explain": "Read off the coordinates of the point from the vector.",
               "work": "\\(B=(3,0,4)\\)"
             },
             {
@@ -1718,11 +1718,11 @@
               "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
             },
             {
-              "explain": "Find a point: try \\(x=1\\) so the working can continue.",
+              "explain": "Choose \\(x=1\\) to find a point on the line.",
               "work": "\\(3(1)-4y=11\\ \\Rightarrow\\ y=-2\\)"
             },
             {
-              "explain": "Rearrange to read the gradient so the working can continue.",
+              "explain": "Rearrange the equation so the gradient can be read.",
               "work": "\\(y=\\dfrac34x-\\dfrac{11}{4}\\)"
             },
             {
@@ -1730,7 +1730,7 @@
               "work": "\\(\\underset{\\sim}{d}=\\begin{pmatrix}4\\\\ 3\\end{pmatrix}\\)"
             },
             {
-              "explain": "Combine the point and direction so the working can continue.",
+              "explain": "Put the point and the direction into the vector form.",
               "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\-2\\end{pmatrix}+\\lambda\\begin{pmatrix}4\\\\ 3\\end{pmatrix}\\)"
             },
             {
@@ -7723,7 +7723,7 @@
               "work": "\\((1+\\lambda,\\ \\lambda,\\ -1)=(1+2\\mu,\\ 3+\\mu,\\ 6-\\mu)\\)"
             },
             {
-              "explain": "Write the three equations so the working can continue.",
+              "explain": "Write one equation for each of the three components.",
               "work": "\\(1+\\lambda=1+2\\mu,\\quad\\lambda=3+\\mu,\\quad-1=6-\\mu\\)"
             },
             {
@@ -7731,7 +7731,7 @@
               "work": "\\(\\mu=7\\)"
             },
             {
-              "explain": "Put this into the second equation so the working can continue.",
+              "explain": "Put this value into the second equation and solve.",
               "work": "\\(\\lambda=3+7=10\\)"
             },
             {
@@ -14797,7 +14797,7 @@
               "work": "\\(|\\underset{\\sim}{v}-\\underset{\\sim}{c}|=r\\)"
             },
             {
-              "explain": "The centre is the point \\(P\\) so the working can continue.",
+              "explain": "The centre of the sphere is the given point \\(P\\).",
               "work": "\\(\\underset{\\sim}{c}=\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\)"
             },
             {
@@ -14805,7 +14805,7 @@
               "work": "\\(r=\\sqrt{14}\\)"
             },
             {
-              "explain": "Substitute both into the equation so the working can continue.",
+              "explain": "Put the centre and the radius into the equation.",
               "work": "\\(\\left|\\underset{\\sim}{v}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)"
             },
             {
@@ -14851,7 +14851,7 @@
               "work": "\\(\\underset{\\sim}{n}=\\overrightarrow{PQ}\\)"
             },
             {
-              "explain": "Subtract the centre from \\(Q\\) so the working can continue.",
+              "explain": "Subtract the centre from \\(Q\\) to get the normal.",
               "work": "\\(\\overrightarrow{PQ}=(2-1,\\ 1-3,\\ 4-1)=(1,-2,3)\\)"
             },
             {
@@ -14863,11 +14863,11 @@
               "work": "\\(1(x-2)-2(y-1)+3(z-4)=0\\)"
             },
             {
-              "explain": "Expand and collect the constants so the working can continue.",
+              "explain": "Expand the brackets and collect the constant terms together.",
               "work": "\\(x-2y+3z-12=0\\)"
             },
             {
-              "explain": "Check that \\(Q\\) satisfies it so the working can continue.",
+              "explain": "Check that the point \\(Q\\) satisfies the plane equation.",
               "work": "\\(2-2+12=12\\)"
             },
             {
@@ -18092,7 +18092,7 @@
               "work": "\\(x=-|2\\cos t|\\le0\\)"
             },
             {
-              "explain": "An absolute value is never negative so the working can continue.",
+              "explain": "The absolute value of a number is never negative.",
               "work": "\\(y=|2\\sin t|\\ge0\\)"
             },
             {
@@ -20735,7 +20735,7 @@
               "work": "\\((\\underset{\\sim}{a}-\\underset{\\sim}{b})\\cdot\\underset{\\sim}{b}=0\\)"
             },
             {
-              "explain": "Subtract component by component so the working can continue.",
+              "explain": "Subtract the two vectors one component at a time.",
               "work": "\\(\\underset{\\sim}{a}-\\underset{\\sim}{b}=(-2+m,\\ -1-1,\\ 3-2)=(m-2,\\ -2,\\ 1)\\)"
             },
             {
@@ -20743,11 +20743,11 @@
               "work": "\\((m-2)(-m)+(-2)(1)+(1)(2)=0\\)"
             },
             {
-              "explain": "Expand and simplify so the working can continue.",
+              "explain": "Expand the brackets and simplify the whole equation.",
               "work": "\\(-m^2+2m-2+2=0\\)"
             },
             {
-              "explain": "Factorise and solve so the working can continue.",
+              "explain": "Factorise the left side and solve for the unknown.",
               "work": "\\(-m(m-2)=0\\ \\Rightarrow\\ m=0\\ \\text{or}\\ 2\\)"
             },
             {
@@ -20793,23 +20793,23 @@
               "work": "\\(\\cos\\angle ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|\\overrightarrow{BA}|\\,|\\overrightarrow{BC}|}\\)"
             },
             {
-              "explain": "Find \\(\\overrightarrow{BA}\\) as \\(a-b\\) so the working can continue.",
+              "explain": "Find \\(\\overrightarrow{BA}\\) by taking \\(b\\) away from \\(a\\).",
               "work": "\\(\\overrightarrow{BA}=(2-3,\\ 1+1,\\ 0-1)=(-1,\\,2,\\,-1)\\)"
             },
             {
-              "explain": "Find \\(\\overrightarrow{BC}\\) as \\(c-b\\) so the working can continue.",
+              "explain": "Find \\(\\overrightarrow{BC}\\) by taking \\(b\\) away from \\(c\\).",
               "work": "\\(\\overrightarrow{BC}=(0-3,\\ -3+1,\\ 1-1)=(-3,\\,-2,\\,0)\\)"
             },
             {
-              "explain": "Take the dot product so the working can continue.",
+              "explain": "Multiply matching components and add to get the dot product.",
               "work": "\\((-1)(-3)+(2)(-2)+(-1)(0)=-1\\)"
             },
             {
-              "explain": "Find the two lengths so the working can continue.",
+              "explain": "Find the length of each of the two vectors.",
               "work": "\\(|\\overrightarrow{BA}|=\\sqrt{1+4+1}=\\sqrt6,\\quad|\\overrightarrow{BC}|=\\sqrt{9+4}=\\sqrt{13}\\)"
             },
             {
-              "explain": "Substitute into the formula so the working can continue.",
+              "explain": "Put the dot product and lengths into the cosine formula.",
               "work": "\\(\\cos\\angle ABC=-\\dfrac{1}{\\sqrt6\\sqrt{13}}\\)"
             },
             {
@@ -32531,7 +32531,7 @@
               }
             },
             {
-              "explain": "Substitute the \\(x\\)-coordinate so the working can continue.",
+              "explain": "Put in the \\(x\\)-coordinate and solve for the other one.",
               "work": "\\(\\dfrac14+y_E^2=1\\ \\Rightarrow\\ y_E^2=\\dfrac34\\)"
             },
             {
@@ -32539,7 +32539,7 @@
               "work": "\\(y_E=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "So the coordinates are as required so the working can continue.",
+              "explain": "Write all three coordinates to give the required point.",
               "work": "\\(E=\\left(\\dfrac12,\\dfrac{\\sqrt3}{2},0\\right)\\ \\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"200.0\" y1=\"200.0\" x2=\"200.0\" y2=\"20.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"20.0\" x2=\"196.0\" y2=\"26.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"20.0\" x2=\"204.0\" y2=\"26.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"30.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">z</text><line x1=\"200.0\" y1=\"200.0\" x2=\"55.0\" y2=\"287.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"287.0\" x2=\"63.0\" y2=\"287.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"287.0\" x2=\"59.0\" y2=\"280.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"304.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><line x1=\"200.0\" y1=\"200.0\" x2=\"390.0\" y2=\"225.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"225.0\" x2=\"383.7\" y2=\"220.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"225.0\" x2=\"382.6\" y2=\"228.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"234.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><line x1=\"200.0\" y1=\"200.0\" x2=\"100.0\" y2=\"260.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"260.0\" x2=\"288.6\" y2=\"247.3\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"200.0\" x2=\"288.6\" y2=\"247.3\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"196.2\" y1=\"56.1\" x2=\"100.0\" y2=\"260.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"196.2\" y1=\"56.1\" x2=\"200.0\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"196.2\" y1=\"56.1\" x2=\"288.6\" y2=\"247.3\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"200.0\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"212.0\" y=\"194.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"100.0\" cy=\"260.0\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"90.0\" y=\"274.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"288.6\" cy=\"247.3\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"300.6\" y=\"261.3\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"196.2\" cy=\"56.1\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"206.2\" y=\"52.1\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><polygon points=\"200,200 100,260 288.6,247.3\" fill=\"#2563eb\" fill-opacity=\"0.28\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>"
@@ -32593,7 +32593,7 @@
               }
             },
             {
-              "explain": "The squares of \\(x\\) cancel so the working can continue.",
+              "explain": "The squared terms in \\(x\\) cancel from both sides.",
               "work": "\\(0=-2x+1\\ \\Rightarrow\\ x=\\dfrac12\\)"
             },
             {
@@ -32604,11 +32604,11 @@
               }
             },
             {
-              "explain": "Expand and substitute \\(x\\) so the working can continue.",
+              "explain": "Expand the brackets and put in the value of \\(x\\).",
               "work": "\\(0=-x-\\sqrt3\\,y+1\\ \\Rightarrow\\ y=\\dfrac{1}{2\\sqrt3}=\\dfrac{\\sqrt3}{6}\\)"
             },
             {
-              "explain": "Use \\(OF=1\\) to find the height so the working can continue.",
+              "explain": "Use the length \\(OF=1\\) to find the height of \\(F\\).",
               "work": "\\(z^2=1-\\dfrac14-\\dfrac1{12}=\\dfrac23\\)"
             },
             {

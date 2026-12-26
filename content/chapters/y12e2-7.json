@@ -7449,7 +7449,7 @@
               "work": "\\(n^2=4\\)"
             },
             {
-              "explain": "Take the positive root so the working can continue.",
+              "explain": "Take the positive square root to find the value.",
               "work": "\\(n=2\\)"
             },
             {
@@ -7457,7 +7457,7 @@
               "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
             },
             {
-              "explain": "Substitute the value of \\(n\\) so the working can continue.",
+              "explain": "Put the value of \\(n\\) into the period formula.",
               "work": "\\(T=\\dfrac{2\\pi}{2}=\\pi\\ \\text{seconds}\\)"
             },
             {
@@ -7511,7 +7511,7 @@
               "work": "\\(t=\\dfrac T2\\)"
             },
             {
-              "explain": "Substitute the period so the working can continue.",
+              "explain": "Put in the period to find the required time.",
               "work": "\\(t=\\pi\\ \\text{seconds}\\)"
             },
             {
@@ -13288,19 +13288,19 @@
               "work": "\\(\\ddot x=-n^2x\\)"
             },
             {
-              "explain": "Differentiate once, using the chain rule so the working can continue.",
+              "explain": "Differentiate the displacement once using the chain rule.",
               "work": "\\(\\dot x=12\\cos\\left(2t+\\dfrac{\\pi}{4}\\right)+2\\cos2t\\)"
             },
             {
-              "explain": "Differentiate again so the working can continue.",
+              "explain": "Differentiate the velocity again to find the acceleration.",
               "work": "\\(\\ddot x=-24\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)-4\\sin2t\\)"
             },
             {
-              "explain": "Take out a factor of \\(-4\\) so the working can continue.",
+              "explain": "Take out a common factor of \\(-4\\) from both terms.",
               "work": "\\(\\ddot x=-4\\left[6\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)+\\sin2t\\right]\\)"
             },
             {
-              "explain": "The bracket is the displacement itself so the working can continue.",
+              "explain": "The expression in the bracket is just the displacement.",
               "work": "\\(\\ddot x=-4x\\)"
             },
             {
@@ -13342,11 +13342,11 @@
               "work": "\\(6\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)=6\\left(\\sin2t\\cos\\dfrac{\\pi}{4}+\\cos2t\\sin\\dfrac{\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Use the exact values so the working can continue.",
+              "explain": "Put in the exact values of sine and cosine.",
               "work": "\\(=3\\sqrt2\\sin2t+3\\sqrt2\\cos2t\\)"
             },
             {
-              "explain": "Add the other term so the working can continue.",
+              "explain": "Add the second term and collect the like terms.",
               "work": "\\(x=(3\\sqrt2+1)\\sin2t+3\\sqrt2\\cos2t\\)"
             },
             {
@@ -13354,11 +13354,11 @@
               "work": "\\(R=\\sqrt{a^2+b^2}\\)"
             },
             {
-              "explain": "Substitute and expand so the working can continue.",
+              "explain": "Put both coefficients into the formula and expand.",
               "work": "\\(R^2=(3\\sqrt2+1)^2+(3\\sqrt2)^2=19+6\\sqrt2+18\\)"
             },
             {
-              "explain": "Simplify and take the root so the working can continue.",
+              "explain": "Simplify inside the root and then estimate the value.",
               "work": "\\(R=\\sqrt{37+6\\sqrt2}\\approx6.73\\)"
             },
             {
@@ -13394,15 +13394,15 @@
               "work": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\)"
             },
             {
-              "explain": "Halve the given expression so the working can continue.",
+              "explain": "Halve the given expression for the square of velocity.",
               "work": "\\(\\dfrac12v^2=\\dfrac12(2-x-x^2)\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\) so the working can continue.",
+              "explain": "Differentiate with respect to \\(x\\) to get the acceleration.",
               "work": "\\(\\ddot x=\\dfrac12(-1-2x)\\)"
             },
             {
-              "explain": "Simplify and factor out \\(-1\\) so the working can continue.",
+              "explain": "Simplify and take out a factor of \\(-1\\).",
               "work": "\\(\\ddot x=-\\left(x+\\dfrac12\\right)\\)"
             },
             {
@@ -13448,11 +13448,11 @@
               "work": "\\(v^2=0\\)"
             },
             {
-              "explain": "Set the expression to zero so the working can continue.",
+              "explain": "Set the square of the velocity equal to zero.",
               "work": "\\(2-x-x^2=0\\)"
             },
             {
-              "explain": "Multiply by \\(-1\\) and factorise so the working can continue.",
+              "explain": "Multiply by \\(-1\\) and then factorise the quadratic.",
               "work": "\\(x^2+x-2=(x+2)(x-1)=0\\)"
             },
             {

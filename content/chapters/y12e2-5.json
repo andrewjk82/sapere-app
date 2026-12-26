@@ -1591,7 +1591,7 @@
               "work": "\\(1+\\cos x-\\sin x=\\dfrac{(1+t^2)+(1-t^2)-2t}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the top so the working can continue.",
+              "explain": "Simplify the numerator of the fraction before using it.",
               "work": "\\(=\\dfrac{2-2t}{1+t^2}\\)"
             },
             {
@@ -1603,7 +1603,7 @@
               "work": "\\(-\\ln|1-t|+C\\)"
             },
             {
-              "explain": "Return to \\(x\\) so the working can continue.",
+              "explain": "Change back from the new variable to \\(x\\).",
               "work": "\\(-\\ln\\left|1-\\tan\\dfrac x2\\right|+C\\)"
             },
             {

@@ -17406,7 +17406,7 @@
                   "work": "\\(f''(x)=6x+6\\)"
                 },
                 {
-                  "explain": "Set it to zero and solve so the working can continue.",
+                  "explain": "Set the second derivative equal to zero and solve.",
                   "work": "\\(6x+6=0\\ \\Rightarrow\\ x=-1\\)"
                 },
                 {
@@ -17414,11 +17414,11 @@
                   "work": "\\(f''(-2)=-6<0,\\quad f''(0)=6>0\\)"
                 },
                 {
-                  "explain": "Find the height at this point so the working can continue.",
+                  "explain": "Put this value back into the function to find the height.",
                   "work": "\\(f(-1)=-1+3+9=11\\)"
                 },
                 {
-                  "explain": "State the point for this question so the working can continue.",
+                  "explain": "Write both coordinates together to give the point.",
                   "work": "\\((-1,\\,11)\\)"
                 },
                 {
@@ -44176,7 +44176,7 @@
                   }
                 },
                 {
-                  "explain": "Substitute both distances for this question so the working can continue.",
+                  "explain": "Put the two distances into Pythagoras for the separation.",
                   "work": "\\(r^2=(80t)^2+(100-60t)^2\\)"
                 },
                 {
@@ -44184,11 +44184,11 @@
                   "work": "\\(r^2=6400t^2+10000-12000t+3600t^2\\)"
                 },
                 {
-                  "explain": "Collect like terms for this question so the working can continue.",
+                  "explain": "Expand the squares and then collect the like terms.",
                   "work": "\\(r^2=10000t^2-12000t+10000\\)"
                 },
                 {
-                  "explain": "Take out the common factor 2000 so the working can continue.",
+                  "explain": "Take out 2000 as a common factor to finish the proof.",
                   "work": "\\(r^2=2000(5t^2-6t+5)\\ \\blacksquare\\)"
                 }
               ],
@@ -44237,7 +44237,7 @@
                   "work": "\\(\\dfrac{d(r^2)}{dt}=2000(10t-6)\\)"
                 },
                 {
-                  "explain": "Expand to reach the required form so the working can continue.",
+                  "explain": "Expand and simplify to reach the form asked for.",
                   "work": "\\(20000t-12000\\ \\blacksquare\\)"
                 }
               ],
@@ -44282,14 +44282,14 @@
                   "work": "\\(\\dfrac{d^2(r^2)}{dt^2}=20000>0\\)"
                 },
                 {
-                  "explain": "Find where each car is then so the working can continue.",
+                  "explain": "Find where each of the two cars is at that time.",
                   "work": "\\(RA=80(0.6)=48,\\quad RB=100-60(0.6)=64\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 232\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"190.0\" x2=\"70.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"210.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"70.0,177.0 83.0,177.0 83.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">×</text><text x=\"105.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"82.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"58.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"150.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"70.0\" cy=\"70.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"190.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"57.0\" y1=\"95.0\" x2=\"57.0\" y2=\"153.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"57.0,160.0 53.8,152.0 60.2,152.0\" fill=\"#1e293b\"/><g transform=\"translate(40 128) rotate(-90)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 km/h</text></g><line x1=\"100.0\" y1=\"206.0\" x2=\"173.6\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"180.0,206.0 172.0,209.2 172.0,202.8\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80 km/h</text><line x1=\"70\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#16a34a\" stroke-width=\"3.5\" stroke-opacity=\"0.85\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"190\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-opacity=\"0.85\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Use Pythagoras with these two distances so the working can continue.",
+                  "explain": "Apply Pythagoras to these two distances from the point.",
                   "work": "\\(r^2=48^2+64^2=6400\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 232\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"190.0\" x2=\"70.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"210.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polyline points=\"70.0,177.0 83.0,177.0 83.0,190.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">×</text><text x=\"105.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100 km</text><text x=\"82.0\" y=\"68.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"218.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"58.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"150.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><circle cx=\"70.0\" cy=\"70.0\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"210.0\" cy=\"190.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"57.0\" y1=\"95.0\" x2=\"57.0\" y2=\"153.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"57.0,160.0 53.8,152.0 60.2,152.0\" fill=\"#1e293b\"/><g transform=\"translate(40 128) rotate(-90)\"><text x=\"0.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 km/h</text></g><line x1=\"100.0\" y1=\"206.0\" x2=\"173.6\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"180.0,206.0 172.0,209.2 172.0,202.8\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80 km/h</text><line x1=\"70\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#16a34a\" stroke-width=\"3.5\" stroke-opacity=\"0.85\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"190\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-opacity=\"0.85\"/><line x1=\"70\" y1=\"70\" x2=\"210\" y2=\"190\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-opacity=\"0.85\"/></svg>"

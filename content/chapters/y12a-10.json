@@ -6575,7 +6575,7 @@
               "work": "\\(k=\\dfrac{1}{0.2}=5\\)"
             },
             {
-              "explain": "Check by integrating with this value so the working can continue.",
+              "explain": "Check the value by putting it back into the integral.",
               "work": "\\(\\int_0^5 0.2\\,dx=\\left[0.2x\\right]_0^5=1\\)"
             },
             {
@@ -14970,15 +14970,15 @@
                   "work": "\\(F(x)=\\int_1^x f(t)\\,dt\\)"
                 },
                 {
-                  "explain": "Substitute the density for this question so the working can continue.",
+                  "explain": "Set up the cumulative function by integrating the given density.",
                   "work": "\\(F(x)=\\int_1^x\\left(\\dfrac{t}{2}+\\dfrac{1}{4}\\right)dt\\)"
                 },
                 {
-                  "explain": "Integrate each term for this question so the working can continue.",
+                  "explain": "Integrate the density one term at a time.",
                   "work": "\\(F(x)=\\left[\\dfrac{t^2}{4}+\\dfrac{t}{4}\\right]_1^x\\)"
                 },
                 {
-                  "explain": "Substitute the limits for this question so the working can continue.",
+                  "explain": "Put in the upper and lower limits of the integral.",
                   "work": "\\(F(x)=\\left(\\dfrac{x^2}{4}+\\dfrac{x}{4}\\right)-\\left(\\dfrac{1}{4}+\\dfrac{1}{4}\\right)\\)"
                 },
                 {
@@ -15029,7 +15029,7 @@
                   "work": "\\(P(1.6\\le X\\le2)=F(2)-F(1.6)\\)"
                 },
                 {
-                  "explain": "Use the function from part (a) so the working can continue.",
+                  "explain": "Use the cumulative function that was found in part (a).",
                   "work": "\\(F(x)=\\dfrac{x^2+x-2}{4}\\)"
                 },
                 {
@@ -15041,7 +15041,7 @@
                   "work": "\\(F(1.6)=\\dfrac{2.56+1.6-2}{4}=\\dfrac{2.16}{4}=0.54\\)"
                 },
                 {
-                  "explain": "Subtract for this question so the working can continue.",
+                  "explain": "Take the probability away from 1 to find the remainder.",
                   "work": "\\(1-0.54=0.46\\)"
                 },
                 {
@@ -21151,7 +21151,7 @@
                   "work": "\\(P(Z\\le-1)=50\\%-34\\%\\)"
                 },
                 {
-                  "explain": "State the answer for this question so the working can continue.",
+                  "explain": "Write the result as a percentage to answer the question.",
                   "work": "\\(16\\%\\)"
                 },
                 {
@@ -21348,7 +21348,7 @@
                   }
                 },
                 {
-                  "explain": "State the probability for this question so the working can continue.",
+                  "explain": "Read the required probability from the table of values.",
                   "work": "\\(0.7257\\)"
                 },
                 {

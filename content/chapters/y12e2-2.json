@@ -1923,11 +1923,11 @@
               "work": "\\(P\\Rightarrow Q\\ \\text{ becomes }\\ Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Name the first part so the working can continue.",
+              "explain": "Give a name to the first part of the statement.",
               "work": "\\(P:\\ n\\ \\text{is composite}\\)"
             },
             {
-              "explain": "Name the second part so the working can continue.",
+              "explain": "Give a name to the second part of the statement.",
               "work": "\\(Q:\\ n\\ \\text{has a factor}\\ne1,\\ \\text{at most}\\ \\sqrt n\\)"
             },
             {
@@ -1935,7 +1935,7 @@
               "work": "\\(\\text{If }Q,\\ \\text{then }P\\)"
             },
             {
-              "explain": "In words this gives the converse so the working can continue.",
+              "explain": "Write the swapped statement in words to give the converse.",
               "work": "If there is a factor of n, not 1 and at most the square root of n, then n is composite."
             },
             {
@@ -6862,7 +6862,7 @@
               "work": "\\(q\\ge p>\\sqrt n\\)"
             },
             {
-              "explain": "Multiply the two inequalities so the working can continue.",
+              "explain": "Multiply the two inequalities together to compare the product.",
               "work": "\\(pq>\\sqrt n\\times\\sqrt n=n\\)"
             },
             {
@@ -9714,15 +9714,15 @@
               "work": "\\(P\\Rightarrow Q\\ \\text{ becomes }\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate the second part so the working can continue.",
+              "explain": "Negate the second part of the original statement.",
               "work": "\\(\\neg Q:\\ \\text{no factor}\\ne1\\ \\text{at most}\\ \\sqrt n\\)"
             },
             {
-              "explain": "Negate the first part so the working can continue.",
+              "explain": "Negate the first part of the original statement.",
               "work": "\\(\\neg P:\\ n\\ \\text{is not composite}\\)"
             },
             {
-              "explain": "Join them in the new order so the working can continue.",
+              "explain": "Join the two negations in the reverse order.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
@@ -15471,11 +15471,11 @@
               "work": "\\(\\dfrac xy+\\dfrac yx-2\\)"
             },
             {
-              "explain": "Put everything over the common denominator so the working can continue.",
+              "explain": "Put both fractions over the same common denominator.",
               "work": "\\(=\\dfrac{x^2+y^2-2xy}{xy}\\)"
             },
             {
-              "explain": "The top is a perfect square so the working can continue.",
+              "explain": "The numerator can now be written as a perfect square.",
               "work": "\\(=\\dfrac{(x-y)^2}{xy}\\)"
             },
             {
@@ -15483,7 +15483,7 @@
               "work": "\\(\\dfrac{(x-y)^2}{xy}\\ge0\\)"
             },
             {
-              "explain": "Add 2 back to both sides so the working can continue.",
+              "explain": "Add 2 to both sides to finish the proof.",
               "work": "\\(\\dfrac xy+\\dfrac yx\\ge2\\ \\blacksquare\\)"
             },
             {
@@ -15529,7 +15529,7 @@
               "work": "\\(=1+\\dfrac xy+\\dfrac yx+1\\)"
             },
             {
-              "explain": "Collect the constants so the working can continue.",
+              "explain": "Group the constant terms apart from the two ratios.",
               "work": "\\(=2+\\left(\\dfrac xy+\\dfrac yx\\right)\\)"
             },
             {
@@ -15537,7 +15537,7 @@
               "work": "\\(\\dfrac xy+\\dfrac yx\\ge2\\)"
             },
             {
-              "explain": "Add the two parts so the working can continue.",
+              "explain": "Add the constant to the smallest value of the pair.",
               "work": "\\(\\ge2+2=4\\ \\blacksquare\\)"
             },
             {
@@ -15583,7 +15583,7 @@
               "work": "\\(=3+\\dfrac xy+\\dfrac xz+\\dfrac yx+\\dfrac yz+\\dfrac zx+\\dfrac zy\\)"
             },
             {
-              "explain": "Pair each ratio with its reciprocal so the working can continue.",
+              "explain": "Group each ratio together with its own reciprocal.",
               "work": "\\(=3+\\left(\\dfrac xy+\\dfrac yx\\right)+\\left(\\dfrac xz+\\dfrac zx\\right)+\\left(\\dfrac yz+\\dfrac zy\\right)\\)"
             },
             {
@@ -15591,7 +15591,7 @@
               "work": "\\(\\ge3+2+2+2\\)"
             },
             {
-              "explain": "Add them so the working can continue.",
+              "explain": "Add the smallest possible values to finish the proof.",
               "work": "\\(=9\\ \\blacksquare\\)"
             },
             {
@@ -22204,15 +22204,15 @@
               "work": "\\(8^k=7M-2\\times7^k+1\\)"
             },
             {
-              "explain": "Write the expression for \\(n=k+1\\) so the working can continue.",
+              "explain": "Write down the same expression with \\(n\\) replaced by \\(k+1\\).",
               "work": "\\(8^{k+1}+2\\times7^{k+1}-1=8\\times8^k+14\\times7^k-1\\)"
             },
             {
-              "explain": "Substitute the assumption so the working can continue.",
+              "explain": "Use the assumption to replace the power of 8.",
               "work": "\\(8(7M-2\\times7^k+1)+14\\times7^k-1\\)"
             },
             {
-              "explain": "Expand and collect like terms so the working can continue.",
+              "explain": "Expand the brackets and then collect the like terms.",
               "work": "\\(56M-2\\times7^k+7\\)"
             },
             {
@@ -22266,11 +22266,11 @@
               "work": "\\(a_{k+1}=\\dfrac{a_k}{k+1}\\)"
             },
             {
-              "explain": "Substitute the assumption so the working can continue.",
+              "explain": "Use the assumption to replace the term for \\(n=k\\).",
               "work": "\\(a_{k+1}=\\dfrac{2}{k!\\,(k+1)}\\)"
             },
             {
-              "explain": "Use the factorial property so the working can continue.",
+              "explain": "Use the factorial property to combine the denominator.",
               "work": "\\(k!\\,(k+1)=(k+1)!\\)"
             },
             {
@@ -22324,11 +22324,11 @@
               "work": "\\(\\int_0^xe^t\\,dt\\ge\\int_0^x\\dfrac{t^k}{k!}\\,dt\\)"
             },
             {
-              "explain": "Evaluate both integrals so the working can continue.",
+              "explain": "Work out the integral on each side of the inequality.",
               "work": "\\(e^x-1\\ge\\dfrac{x^{k+1}}{(k+1)!}\\)"
             },
             {
-              "explain": "Add 1 to both sides so the working can continue.",
+              "explain": "Add 1 to both sides of the inequality.",
               "work": "\\(e^x\\ge1+\\dfrac{x^{k+1}}{(k+1)!}\\)"
             },
             {
@@ -27531,7 +27531,7 @@
               "work": "\\(f'(x)>0\\)"
             },
             {
-              "explain": "Find where it starts so the working can continue.",
+              "explain": "Find the value of the function where it starts.",
               "work": "\\(f(0)=e^0-0=1>0\\)"
             },
             {
@@ -27539,7 +27539,7 @@
               "work": "\\(f(x)>0\\ (x\\ge0)\\)"
             },
             {
-              "explain": "Rearrange to the required inequality so the working can continue.",
+              "explain": "Rearrange to get the inequality asked for in the question.",
               "work": "\\(e^x>x\\ \\blacksquare\\)"
             },
             {

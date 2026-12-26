@@ -13475,15 +13475,15 @@
                   "work": "\\(v=2-\\dfrac{4}{t+1}\\)"
                 },
                 {
-                  "explain": "Substitute one second for this question so the working can continue.",
+                  "explain": "Put a time of one second into the velocity.",
                   "work": "\\(v(1)=2-\\dfrac{4}{1+1}\\)"
                 },
                 {
-                  "explain": "Simplify the denominator for this question so the working can continue.",
+                  "explain": "Add the numbers in the denominator of the fraction.",
                   "work": "\\(v(1)=2-\\dfrac{4}{2}\\)"
                 },
                 {
-                  "explain": "Divide, then subtract for this question so the working can continue.",
+                  "explain": "Divide first and then subtract to find the velocity.",
                   "work": "\\(v(1)=2-2=0\\)"
                 },
                 {
@@ -13517,7 +13517,7 @@
               "hint": "Integrate and use the start value.",
               "steps": [
                 {
-                  "explain": "Displacement is the integral of velocity so the working can continue.",
+                  "explain": "Integrate the velocity with respect to time to get displacement.",
                   "work": "\\(x=\\int\\left(2-\\dfrac{4}{t+1}\\right)dt\\)"
                 },
                 {
@@ -13529,11 +13529,11 @@
                   "work": "\\(1=2(0)-4\\ln1+c\\ \\Rightarrow\\ c=1\\)"
                 },
                 {
-                  "explain": "So the displacement function is complete so the working can continue.",
+                  "explain": "Put the constant back to write the full displacement function.",
                   "work": "\\(x=2t-4\\ln(t+1)+1\\)"
                 },
                 {
-                  "explain": "Substitute the time of rest, \\(t=1\\) so the working can continue.",
+                  "explain": "Put in the time at which the particle is at rest.",
                   "work": "\\(x=3-4\\ln2\\)"
                 },
                 {
@@ -13576,7 +13576,7 @@
               "hint": "Differentiate v.",
               "steps": [
                 {
-                  "explain": "Acceleration is the derivative of velocity so the working can continue.",
+                  "explain": "Acceleration is found by differentiating the velocity with time.",
                   "work": "\\(a=\\dfrac{dv}{dt}\\)"
                 },
                 {
@@ -13584,7 +13584,7 @@
                   "work": "\\(v=2-4(t+1)^{-1}\\)"
                 },
                 {
-                  "explain": "The constant 2 differentiates to zero so the working can continue.",
+                  "explain": "The constant term has a derivative of zero.",
                   "work": "\\(\\dfrac{d}{dt}(2)=0\\)"
                 },
                 {
@@ -20235,15 +20235,15 @@
                   "work": "\\(T=22+60e^{-0.1t}\\)"
                 },
                 {
-                  "explain": "Substitute \\(t=1\\) for this question so the working can continue.",
+                  "explain": "Put a time of one minute into the temperature model.",
                   "work": "\\(T=22+60e^{-0.1}\\)"
                 },
                 {
-                  "explain": "Evaluate the exponential for this question so the working can continue.",
+                  "explain": "Evaluate the exponential term using a calculator.",
                   "work": "\\(e^{-0.1}\\approx0.9048\\)"
                 },
                 {
-                  "explain": "Multiply and add for this question so the working can continue.",
+                  "explain": "Multiply first and then add to find the temperature.",
                   "work": "\\(T\\approx22+60\\times0.9048=76.29\\)"
                 },
                 {
@@ -20370,11 +20370,11 @@
                   "work": "\\(1-\\dfrac{t}{90}=0\\)"
                 },
                 {
-                  "explain": "Rearrange for \\(t\\) for this question so the working can continue.",
+                  "explain": "Solve the equation to make the time the subject.",
                   "work": "\\(\\dfrac{t}{90}=1\\ \\Rightarrow\\ t=90\\)"
                 },
                 {
-                  "explain": "State the time with its unit so the working can continue.",
+                  "explain": "Write the answer together with its unit of time.",
                   "work": "\\(90\\ \\text{minutes}\\)"
                 },
                 {
@@ -20413,7 +20413,7 @@
               "hint": "Substitute 20.",
               "steps": [
                 {
-                  "explain": "Substitute 20 minutes into the model so the working can continue.",
+                  "explain": "Put a time of 20 minutes into the volume model.",
                   "work": "\\(V=8100\\left(1-\\dfrac{20}{90}\\right)^2\\)"
                 },
                 {
@@ -20421,7 +20421,7 @@
                   "work": "\\(1-\\dfrac{2}{9}=\\dfrac{7}{9}\\)"
                 },
                 {
-                  "explain": "Square the fraction for this question so the working can continue.",
+                  "explain": "Square the fraction by squaring its top and bottom.",
                   "work": "\\(\\left(\\dfrac{7}{9}\\right)^2=\\dfrac{49}{81}\\)"
                 },
                 {
@@ -20429,7 +20429,7 @@
                   "work": "\\(V=8100\\times\\dfrac{49}{81}=100\\times49\\)"
                 },
                 {
-                  "explain": "State the volume for this question so the working can continue.",
+                  "explain": "Multiply out to get the volume remaining in litres.",
                   "work": "\\(V=4900\\ \\text{L}\\)"
                 },
                 {
@@ -20472,15 +20472,15 @@
                   "work": "\\(\\dfrac{dV}{dt}=8100\\times2\\left(1-\\dfrac{t}{90}\\right)\\times\\left(-\\dfrac{1}{90}\\right)\\)"
                 },
                 {
-                  "explain": "Simplify the constants for this question so the working can continue.",
+                  "explain": "Simplify the constants left after using the chain rule.",
                   "work": "\\(\\dfrac{dV}{dt}=-180\\left(1-\\dfrac{t}{90}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute \\(t=30\\) for this question so the working can continue.",
+                  "explain": "Put a time of 30 minutes into the rate.",
                   "work": "\\(-180\\left(1-\\dfrac{1}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Evaluate for this question so the working can continue.",
+                  "explain": "Multiply to find the value of the rate.",
                   "work": "\\(-180\\times\\dfrac{2}{3}=-120\\)"
                 },
                 {
@@ -20527,7 +20527,7 @@
                   "work": "\\(R(t)=180\\left(1-\\dfrac{t}{90}\\right)\\)"
                 },
                 {
-                  "explain": "Expand to see how it behaves so the working can continue.",
+                  "explain": "Expand the bracket to see how the rate behaves.",
                   "work": "\\(R(t)=180-2t\\)"
                 },
                 {

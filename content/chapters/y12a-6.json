@@ -8493,7 +8493,7 @@
                   "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
                 },
                 {
-                  "explain": "Identify that number for this question so the working can continue.",
+                  "explain": "Compare with the general form to read off this value.",
                   "work": "\\(n=\\dfrac{\\pi}{6}\\)"
                 },
                 {
@@ -8548,7 +8548,7 @@
                   "work": "\\(\\sin\\left(\\dfrac{\\pi t}{6}\\right)=-1\\)"
                 },
                 {
-                  "explain": "Substitute this into the height formula so the working can continue.",
+                  "explain": "Put the value of the sine into the height formula.",
                   "work": "\\(h=1+0.4(-1)=0.6\\ \\text{m}\\)"
                 },
                 {
@@ -8556,7 +8556,7 @@
                   "work": "\\(\\dfrac{\\pi t}{6}=\\dfrac{3\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Solve for \\(t\\) for this question so the working can continue.",
+                  "explain": "Solve this equation to find the required time.",
                   "work": "\\(t=\\dfrac{3\\pi}{2}\\times\\dfrac{6}{\\pi}=9\\)"
                 },
                 {
@@ -8603,7 +8603,7 @@
                   "work": "\\(1+0.4\\sin\\left(\\dfrac{\\pi t}{6}\\right)\\ge1.2\\)"
                 },
                 {
-                  "explain": "Subtract 1 and divide by 0.4 so the working can continue.",
+                  "explain": "Rearrange the inequality so that the sine is by itself.",
                   "work": "\\(\\sin\\left(\\dfrac{\\pi t}{6}\\right)\\ge\\dfrac{1}{2}\\)"
                 },
                 {
@@ -20167,7 +20167,7 @@
               "work": "\\(u=8x,\\quad u'=8\\)"
             },
             {
-              "explain": "Substitute and add the two parts so the working can continue.",
+              "explain": "Add the derivatives of the two parts together.",
               "work": "\\(0+8\\sec^28x=8\\sec^28x\\)"
             },
             {
@@ -32849,7 +32849,7 @@
               "work": "\\(1+\\tan^2x=\\sec^2x\\)"
             },
             {
-              "explain": "Replace the integrand for this question so the working can continue.",
+              "explain": "Use the trigonometric identity to replace the integrand first.",
               "work": "\\(\\int\\left(1+\\tan^2x\\right)dx=\\int\\sec^2x\\,dx\\)"
             },
             {
@@ -32857,7 +32857,7 @@
               "work": "\\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\)"
             },
             {
-              "explain": "Integration reverses differentiation. Add the constant so the working can continue.",
+              "explain": "Integration reverses differentiation, so remember to add the constant.",
               "work": "\\(\\int\\sec^2x\\,dx=\\tan x+C\\)"
             },
             {
