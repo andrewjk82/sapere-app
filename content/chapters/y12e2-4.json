@@ -14764,13 +14764,13 @@
         {
           "id": "manly2020-e2-q16bi",
           "type": "mc",
-          "stem": "The point \\(\\underset{\\sim}{v}\\) is a point on the surface of a sphere with centre \\(P(1,3,1)\\) and radius 14 units. Write down the vector equation of the sphere.",
+          "stem": "The point \\(\\underset{\\sim}{v}\\) is a point on the surface of a sphere with centre \\(P(1,3,1)\\) and radius \\(\\sqrt{14}\\) units. Write down the vector equation of the sphere.",
           "difficulty": "medium",
           "options": [
-            "\\(\\left|\\underset{\\sim}{v}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)",
-            "\\(\\left|\\underset{\\sim}{v}+\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)",
+            "\\(\\left|\\underset{\\sim}{v}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)",
+            "\\(\\left|\\underset{\\sim}{v}+\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)",
             "\\(\\underset{\\sim}{v}\\cdot\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}=14\\)",
-            "\\(|\\underset{\\sim}{v}|-\\left|\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)"
+            "\\(|\\underset{\\sim}{v}|-\\left|\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)"
           ],
           "answer": 0,
           "hint": "A sphere with centre \\(\\underset{\\sim}{c}\\) and radius \\(r\\) is the set of points \\(\\underset{\\sim}{v}\\) whose DISTANCE from \\(\\underset{\\sim}{c}\\) is \\(r\\): \\(|\\underset{\\sim}{v}-\\underset{\\sim}{c}|=r\\).",
@@ -14785,11 +14785,11 @@
             },
             {
               "explain": "The radius is the value given in the question.",
-              "work": "\\(r=14\\)"
+              "work": "\\(r=\\sqrt{14}\\)"
             },
             {
               "explain": "Substitute both into the equation so the working can continue.",
-              "work": "\\(\\left|\\underset{\\sim}{v}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)"
+              "work": "\\(\\left|\\underset{\\sim}{v}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=\\sqrt{14}\\)"
             },
             {
               "explain": "The vector inside goes from the centre to the surface point, so the sign is minus.",
