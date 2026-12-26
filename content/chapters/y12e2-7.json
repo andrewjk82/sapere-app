@@ -3887,27 +3887,27 @@
           "hint": "Use \\(a=v\\dfrac{dv}{dx}\\), then choose the sign of \\(v\\) from the initial condition.",
           "steps": [
             {
-              "explain": "Write the acceleration in terms of \\(x\\).",
-              "work": "\\(v\\dfrac{dv}{dx}=v^2-3\\)"
+              "explain": "Write acceleration as velocity times derivative.",
+              "work": "\\(v\\dfrac{dv}{dx}=v^{2}-3\\)"
             },
             {
-              "explain": "Separate.",
-              "work": "\\(\\int\\dfrac{v}{v^2-3}dv=\\int dx\\)"
+              "explain": "Separate variables and integrate both sides.",
+              "work": "\\(\\int\\dfrac{v}{v^{2}-3}dv=\\int dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{2}\\ln|v^2-3|=x+C\\)"
+              "explain": "Integrate to obtain a logarithm form.",
+              "work": "\\(\\dfrac12\\ln|v^{2}-3|=x+C\\)"
             },
             {
-              "explain": "Use \\(v=-2\\) at \\(x=1\\).",
-              "work": "\\(\\dfrac{1}{2}\\ln1=1+C\\ \\Rightarrow\\ C=-1\\)"
+              "explain": "Use v negative two at x one.",
+              "work": "\\(\\dfrac12\\ln1=1+C,\\ C=-1\\)"
             },
             {
-              "explain": "Solve for \\(v^2\\) (\\(v^2-3=1>0\\) at the start).",
-              "work": "\\(v^2=e^{2x-2}+3\\)"
+              "explain": "Make v squared the subject here.",
+              "work": "\\(v^{2}=e^{2x-2}+3\\)"
             },
             {
-              "explain": "\\(v\\) starts negative and \\(v^2\\ge3\\) can never reach \\(0\\), so \\(v\\) stays negative.",
+              "explain": "Choose the negative root to match velocity.",
               "work": "\\(v=-\\sqrt{e^{2x-2}+3}\\)"
             },
             {
@@ -16382,19 +16382,27 @@
           "hint": "Compare with \\(\\ddot x=-n^2x\\). Endpoint to endpoint is what fraction of a period?",
           "steps": [
             {
-              "explain": "This is simple harmonic motion.",
-              "work": "\\(\\ddot x=-n^2x\\ \\Rightarrow\\ n^2=3,\\ n=\\sqrt3\\)"
-            },
-            {
-              "explain": "The period is:",
-              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{\\sqrt3}\\)"
-            },
-            {
-              "explain": "From one endpoint to the other is half a period.",
-              "work": "\\(t=\\dfrac{T}{2}=\\dfrac{\\pi}{\\sqrt3}=\\dfrac{\\pi\\sqrt3}{3}\\)",
+              "explain": "Compare with simple harmonic motion equation.",
+              "work": "\\(\\ddot x=-n^{2}x,\\ n^{2}=3\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 100\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"60.0\" x2=\"363.6\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"370.0,60.0 362.0,63.2 362.0,56.8\" fill=\"#94a3b8\"/><line x1=\"90.0\" y1=\"54.0\" x2=\"90.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"54.0\" x2=\"310.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"60.0\" r=\"4\" fill=\"#7c3aed\"/><text x=\"90.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−A</text><text x=\"310.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"200.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre x = 0</text><text x=\"376.0\" y=\"65.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"92.0\" y1=\"36.0\" x2=\"300.8\" y2=\"36.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"308.0,36.0 299.0,39.6 299.0,32.4\" fill=\"#dc2626\"/><text x=\"200.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">half a period</text></svg>"
               }
+            },
+            {
+              "explain": "Find the value of angular frequency here.",
+              "work": "\\(n=\\sqrt3\\)"
+            },
+            {
+              "explain": "Calculate the period of the motion.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Travelling between ends takes half a period.",
+              "work": "\\(t=\\dfrac T2\\)"
+            },
+            {
+              "explain": "Rationalise the answer to match options.",
+              "work": "\\(\\dfrac{\\pi\\sqrt3}{3}\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -16438,23 +16446,27 @@
               "hint": "Expand \\(A\\sin(3t-\\theta)\\) and match coefficients.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(A\\sin3t\\cos\\theta-A\\cos3t\\sin\\theta\\)"
-                },
-                {
-                  "explain": "Match.",
-                  "work": "\\(A\\cos\\theta=\\sqrt3,\\quad A\\sin\\theta=1\\)"
-                },
-                {
-                  "explain": "Solve.",
-                  "work": "\\(A=2,\\quad\\tan\\theta=\\dfrac{1}{\\sqrt3},\\ \\theta=\\dfrac{\\pi}{6}\\)"
-                },
-                {
-                  "explain": "So:",
-                  "work": "\\(x=2\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)\\)",
+                  "explain": "Expand the required form with compound formula.",
+                  "work": "\\(A\\sin3t\\cos\\theta-A\\cos3t\\sin\\theta\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"393.6\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"400.0,100.0 392.0,103.2 392.0,96.8\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"190.0\" x2=\"50.0\" y2=\"18.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 53.2,20.0 46.8,20.0\" fill=\"#94a3b8\"/><text x=\"406.0\" y=\"104.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><polyline points=\"50.0,134.0 53.0,130.8 56.1,127.5 59.1,124.1 62.2,120.7 65.2,117.1 68.3,113.6 71.3,110.0 74.4,106.4 77.4,102.7 80.5,99.1 83.5,95.4 86.5,91.8 89.6,88.2 92.6,84.6 95.7,81.0 98.7,77.6 101.8,74.1 104.8,70.8 107.9,67.5 110.9,64.4 114.0,61.3 117.0,58.4 120.1,55.5 123.1,52.8 126.1,50.3 129.2,47.9 132.2,45.6 135.3,43.5 138.3,41.5 141.4,39.7 144.4,38.1 147.5,36.7 150.5,35.5 153.6,34.4 156.6,33.5 159.6,32.9 162.7,32.4 165.7,32.1 168.8,32.0 171.8,32.1 174.9,32.4 177.9,32.9 181.0,33.6 184.0,34.5 187.1,35.5 190.1,36.8 193.2,38.2 196.2,39.9 199.2,41.7 202.3,43.6 205.3,45.7 208.4,48.0 211.4,50.4 214.5,53.0 217.5,55.7 220.6,58.6 223.6,61.5 226.7,64.6 229.7,67.8 232.8,71.0 235.8,74.4 238.8,77.8 241.9,81.3 244.9,84.8 248.0,88.4 251.0,92.0 254.1,95.7 257.1,99.3 260.2,103.0 263.2,106.6 266.3,110.2 269.3,113.8 272.3,117.4 275.4,120.9 278.4,124.3 281.5,127.7 284.5,131.0 287.6,134.2 290.6,137.3 293.7,140.3 296.7,143.2 299.8,146.0 302.8,148.6 305.9,151.1 308.9,153.4 311.9,155.6 315.0,157.6 318.0,159.5 321.1,161.2 324.1,162.7 327.2,164.0 330.2,165.1 333.3,166.1 336.3,166.9 339.4,167.4 342.4,167.8 345.4,168.0 348.5,168.0 351.5,167.8 354.6,167.3 357.6,166.7 360.7,165.9 363.7,165.0 366.8,163.8 369.8,162.4 372.9,160.9 375.9,159.2 378.9,157.3 382.0,155.2 385.0,153.0 388.1,150.7 391.1,148.1 394.2,145.5 397.2,142.7 400.3,139.8 403.3,136.8 406.4,133.7 409.4,130.4 412.5,127.1 415.5,123.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"32.0\" x2=\"54.0\" y2=\"32.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"37.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"46.0\" y1=\"134.0\" x2=\"54.0\" y2=\"134.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"46.0\" y1=\"168.0\" x2=\"54.0\" y2=\"168.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text></svg>"
                   }
+                },
+                {
+                  "explain": "Compare coefficients with the given expression.",
+                  "work": "\\(A\\cos\\theta=\\sqrt3,\\ A\\sin\\theta=1\\)"
+                },
+                {
+                  "explain": "Square and add to find A.",
+                  "work": "\\(A^{2}=3+1,\\ A=2\\)"
+                },
+                {
+                  "explain": "Divide to find the tangent of theta.",
+                  "work": "\\(\\tan\\theta=\\dfrac{1}{\\sqrt3},\\ \\theta=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Write x in the required form.",
+                  "work": "\\(x=2\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -16492,8 +16504,24 @@
               "hint": "Period \\(=\\dfrac{2\\pi}{n}\\).",
               "steps": [
                 {
-                  "explain": "Here \\(n=3\\).",
-                  "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\)"
+                  "explain": "Read the coefficient of t from form.",
+                  "work": "\\(n=3\\)"
+                },
+                {
+                  "explain": "Recall the formula for period of motion.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+                },
+                {
+                  "explain": "Substitute the value of n here.",
+                  "work": "\\(T=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "State the unit of this answer.",
+                  "work": "\\(\\dfrac{2\\pi}{3}\\ \\text{s}\\)"
+                },
+                {
+                  "explain": "The motion repeats after this time.",
+                  "work": "\\(\\text{period}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -16531,15 +16559,27 @@
               "hint": "Speed is greatest at the centre of motion.",
               "steps": [
                 {
-                  "explain": "Maximum speed occurs at \\(x=0\\).",
-                  "work": "\\(2\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)=0\\)"
-                },
-                {
-                  "explain": "First positive time.",
-                  "work": "\\(3t-\\dfrac{\\pi}{6}=0\\ \\Rightarrow\\ t=\\dfrac{\\pi}{18}\\)",
+                  "explain": "Maximum speed happens at the centre of motion.",
+                  "work": "\\(x=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"393.6\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"400.0,100.0 392.0,103.2 392.0,96.8\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"190.0\" x2=\"50.0\" y2=\"18.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 53.2,20.0 46.8,20.0\" fill=\"#94a3b8\"/><text x=\"406.0\" y=\"104.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><polyline points=\"50.0,134.0 53.0,130.8 56.1,127.5 59.1,124.1 62.2,120.7 65.2,117.1 68.3,113.6 71.3,110.0 74.4,106.4 77.4,102.7 80.5,99.1 83.5,95.4 86.5,91.8 89.6,88.2 92.6,84.6 95.7,81.0 98.7,77.6 101.8,74.1 104.8,70.8 107.9,67.5 110.9,64.4 114.0,61.3 117.0,58.4 120.1,55.5 123.1,52.8 126.1,50.3 129.2,47.9 132.2,45.6 135.3,43.5 138.3,41.5 141.4,39.7 144.4,38.1 147.5,36.7 150.5,35.5 153.6,34.4 156.6,33.5 159.6,32.9 162.7,32.4 165.7,32.1 168.8,32.0 171.8,32.1 174.9,32.4 177.9,32.9 181.0,33.6 184.0,34.5 187.1,35.5 190.1,36.8 193.2,38.2 196.2,39.9 199.2,41.7 202.3,43.6 205.3,45.7 208.4,48.0 211.4,50.4 214.5,53.0 217.5,55.7 220.6,58.6 223.6,61.5 226.7,64.6 229.7,67.8 232.8,71.0 235.8,74.4 238.8,77.8 241.9,81.3 244.9,84.8 248.0,88.4 251.0,92.0 254.1,95.7 257.1,99.3 260.2,103.0 263.2,106.6 266.3,110.2 269.3,113.8 272.3,117.4 275.4,120.9 278.4,124.3 281.5,127.7 284.5,131.0 287.6,134.2 290.6,137.3 293.7,140.3 296.7,143.2 299.8,146.0 302.8,148.6 305.9,151.1 308.9,153.4 311.9,155.6 315.0,157.6 318.0,159.5 321.1,161.2 324.1,162.7 327.2,164.0 330.2,165.1 333.3,166.1 336.3,166.9 339.4,167.4 342.4,167.8 345.4,168.0 348.5,168.0 351.5,167.8 354.6,167.3 357.6,166.7 360.7,165.9 363.7,165.0 366.8,163.8 369.8,162.4 372.9,160.9 375.9,159.2 378.9,157.3 382.0,155.2 385.0,153.0 388.1,150.7 391.1,148.1 394.2,145.5 397.2,142.7 400.3,139.8 403.3,136.8 406.4,133.7 409.4,130.4 412.5,127.1 415.5,123.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"32.0\" x2=\"54.0\" y2=\"32.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"37.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"46.0\" y1=\"134.0\" x2=\"54.0\" y2=\"134.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"46.0\" y1=\"168.0\" x2=\"54.0\" y2=\"168.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><circle cx=\"79.7\" cy=\"100.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"79.7\" y1=\"100.0\" x2=\"79.7\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"81.7\" y=\"148.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"74.4\" y1=\"152.1\" x2=\"89.0\" y2=\"152.1\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"81.7\" y=\"165.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text></svg>"
                   }
+                },
+                {
+                  "explain": "Set the displacement expression equal to zero.",
+                  "work": "\\(2\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)=0\\)"
+                },
+                {
+                  "explain": "The first solution after time zero is this.",
+                  "work": "\\(3t-\\dfrac{\\pi}{6}=0\\)"
+                },
+                {
+                  "explain": "Solve this equation for the time.",
+                  "work": "\\(t=\\dfrac{\\pi}{18}\\)"
+                },
+                {
+                  "explain": "State the answer with the unit of time.",
+                  "work": "\\(\\dfrac{\\pi}{18}\\ \\text{s}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -16577,23 +16617,27 @@
               "hint": "Find \\(x(0)\\), then the next time \\(x\\) takes that value. Use \\(\\ddot x=-n^2x\\).",
               "steps": [
                 {
-                  "explain": "Original position.",
-                  "work": "\\(x(0)=2\\sin\\left(-\\dfrac{\\pi}{6}\\right)=-1\\)"
-                },
-                {
-                  "explain": "Solve \\(x=-1\\).",
-                  "work": "\\(\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)=-\\dfrac{1}{2}\\ \\Rightarrow\\ 3t-\\dfrac{\\pi}{6}=-\\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6},\\dots\\)"
-                },
-                {
-                  "explain": "The next positive time.",
-                  "work": "\\(t=\\dfrac{4\\pi}{9}\\)",
+                  "explain": "Find the initial position at time zero.",
+                  "work": "\\(x(0)=2\\sin\\left(-\\dfrac{\\pi}{6}\\right)=-1\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"100.0\" x2=\"393.6\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"400.0,100.0 392.0,103.2 392.0,96.8\" fill=\"#94a3b8\"/><line x1=\"50.0\" y1=\"190.0\" x2=\"50.0\" y2=\"18.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 53.2,20.0 46.8,20.0\" fill=\"#94a3b8\"/><text x=\"406.0\" y=\"104.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><polyline points=\"50.0,134.0 53.0,130.8 56.1,127.5 59.1,124.1 62.2,120.7 65.2,117.1 68.3,113.6 71.3,110.0 74.4,106.4 77.4,102.7 80.5,99.1 83.5,95.4 86.5,91.8 89.6,88.2 92.6,84.6 95.7,81.0 98.7,77.6 101.8,74.1 104.8,70.8 107.9,67.5 110.9,64.4 114.0,61.3 117.0,58.4 120.1,55.5 123.1,52.8 126.1,50.3 129.2,47.9 132.2,45.6 135.3,43.5 138.3,41.5 141.4,39.7 144.4,38.1 147.5,36.7 150.5,35.5 153.6,34.4 156.6,33.5 159.6,32.9 162.7,32.4 165.7,32.1 168.8,32.0 171.8,32.1 174.9,32.4 177.9,32.9 181.0,33.6 184.0,34.5 187.1,35.5 190.1,36.8 193.2,38.2 196.2,39.9 199.2,41.7 202.3,43.6 205.3,45.7 208.4,48.0 211.4,50.4 214.5,53.0 217.5,55.7 220.6,58.6 223.6,61.5 226.7,64.6 229.7,67.8 232.8,71.0 235.8,74.4 238.8,77.8 241.9,81.3 244.9,84.8 248.0,88.4 251.0,92.0 254.1,95.7 257.1,99.3 260.2,103.0 263.2,106.6 266.3,110.2 269.3,113.8 272.3,117.4 275.4,120.9 278.4,124.3 281.5,127.7 284.5,131.0 287.6,134.2 290.6,137.3 293.7,140.3 296.7,143.2 299.8,146.0 302.8,148.6 305.9,151.1 308.9,153.4 311.9,155.6 315.0,157.6 318.0,159.5 321.1,161.2 324.1,162.7 327.2,164.0 330.2,165.1 333.3,166.1 336.3,166.9 339.4,167.4 342.4,167.8 345.4,168.0 348.5,168.0 351.5,167.8 354.6,167.3 357.6,166.7 360.7,165.9 363.7,165.0 366.8,163.8 369.8,162.4 372.9,160.9 375.9,159.2 378.9,157.3 382.0,155.2 385.0,153.0 388.1,150.7 391.1,148.1 394.2,145.5 397.2,142.7 400.3,139.8 403.3,136.8 406.4,133.7 409.4,130.4 412.5,127.1 415.5,123.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"32.0\" x2=\"54.0\" y2=\"32.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"37.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"46.0\" y1=\"134.0\" x2=\"54.0\" y2=\"134.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"46.0\" y1=\"168.0\" x2=\"54.0\" y2=\"168.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"173.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><circle cx=\"79.7\" cy=\"100.0\" r=\"5\" fill=\"#dc2626\"/><line x1=\"79.7\" y1=\"100.0\" x2=\"79.7\" y2=\"140.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"81.7\" y=\"148.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"74.4\" y1=\"152.1\" x2=\"89.0\" y2=\"152.1\" stroke=\"#dc2626\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"81.7\" y=\"165.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">18</text><line x1=\"50.0\" y1=\"134.0\" x2=\"287.4\" y2=\"134.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"50.0\" cy=\"134.0\" r=\"5\" fill=\"#16a34a\"/><circle cx=\"287.4\" cy=\"134.0\" r=\"5\" fill=\"#16a34a\"/><text x=\"313.4\" y=\"148.8\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4π</text><line x1=\"306.1\" y1=\"152.1\" x2=\"320.6\" y2=\"152.1\" stroke=\"#16a34a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"313.4\" y=\"165.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text></svg>"
                   }
                 },
                 {
-                  "explain": "Acceleration.",
-                  "work": "\\(\\ddot x=-9x=-9(-1)=9\\)"
+                  "explain": "Set the displacement equal to this value.",
+                  "work": "\\(\\sin\\left(3t-\\dfrac{\\pi}{6}\\right)=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "Find the next solution after the start.",
+                  "work": "\\(3t-\\dfrac{\\pi}{6}=\\dfrac{7\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Solve this equation for the time.",
+                  "work": "\\(t=\\dfrac{4\\pi}{9}\\)"
+                },
+                {
+                  "explain": "Use acceleration equals negative nine x.",
+                  "work": "\\(\\ddot x=-9(-1)=9\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -16642,19 +16686,27 @@
           "hint": "Compare \\(v^2\\) with \\(n^2\\left(a^2-(x-c)^2\\right)\\).",
           "steps": [
             {
-              "explain": "Square.",
-              "work": "\\(v^2=81(3-x^2)\\)"
-            },
-            {
-              "explain": "Compare with \\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\).",
-              "work": "\\(n=9,\\ a^2=3,\\ c=0\\)"
-            },
-            {
-              "explain": "The speed is greatest at the centre.",
-              "work": "\\(x=0\\)",
+              "explain": "Square the given velocity expression first.",
+              "work": "\\(v^{2}=81(3-x^{2})\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"200.0\" x2=\"353.6\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"360.0,200.0 352.0,203.2 352.0,196.8\" fill=\"#94a3b8\"/><line x1=\"190.0\" y1=\"215.0\" x2=\"190.0\" y2=\"21.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"190.0,15.0 193.2,23.0 186.8,23.0\" fill=\"#94a3b8\"/><text x=\"366.0\" y=\"205.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"210.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><polyline points=\"51.4,200.0 54.9,192.6 58.4,185.3 61.8,178.2 65.3,171.4 68.8,164.7 72.2,158.2 75.7,151.9 79.1,145.8 82.6,139.8 86.1,134.1 89.5,128.5 93.0,123.2 96.5,118.0 99.9,113.0 103.4,108.2 106.9,103.6 110.3,99.2 113.8,94.9 117.3,90.9 120.7,87.0 124.2,83.3 127.6,79.8 131.1,76.6 134.6,73.4 138.0,70.5 141.5,67.8 145.0,65.3 148.4,62.9 151.9,60.7 155.4,58.8 158.8,57.0 162.3,55.4 165.8,54.0 169.2,52.7 172.7,51.7 176.1,50.8 179.6,50.2 183.1,49.7 186.5,49.4 190.0,49.3 193.5,49.4 196.9,49.7 200.4,50.2 203.9,50.8 207.3,51.7 210.8,52.7 214.2,54.0 217.7,55.4 221.2,57.0 224.6,58.8 228.1,60.7 231.6,62.9 235.0,65.3 238.5,67.8 242.0,70.5 245.4,73.4 248.9,76.6 252.4,79.8 255.8,83.3 259.3,87.0 262.7,90.9 266.2,94.9 269.7,99.2 273.1,103.6 276.6,108.2 280.1,113.0 283.5,118.0 287.0,123.2 290.5,128.5 293.9,134.1 297.4,139.8 300.9,145.8 304.3,151.9 307.8,158.2 311.2,164.7 314.7,171.4 318.2,178.2 321.6,185.3 325.1,192.6 328.6,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190.0\" cy=\"49.3\" r=\"5\" fill=\"#dc2626\"/><text x=\"214.0\" y=\"45.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">243</text><text x=\"51.4\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√3</text><text x=\"328.6\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"202.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text></svg>"
               }
+            },
+            {
+              "explain": "Compare with the standard form for motion.",
+              "work": "\\(v^{2}=n^{2}(a^{2}-(x-c)^{2})\\)"
+            },
+            {
+              "explain": "Read the values of n and a squared.",
+              "work": "\\(n=9,\\ a^{2}=3\\)"
+            },
+            {
+              "explain": "The shift c is zero in this form.",
+              "work": "\\(c=0\\)"
+            },
+            {
+              "explain": "So the centre of motion is origin.",
+              "work": "\\(x=0\\)"
             },
             {
               "explain": "Why not the other options?",
