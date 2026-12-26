@@ -18992,20 +18992,24 @@
           "hint": "Choose \\(u=x\\) (it simplifies when differentiated) and \\(v'=\\sec^{2}x\\) (we know \\(\\int\\sec^{2}x\\,dx=\\tan x\\)). Then \\(\\int u\\,v'\\,dx=uv-\\int v\\,u'\\,dx\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=x\\Rightarrow u'=1\\); \\(v'=\\sec^{2}x\\Rightarrow v=\\tan x\\).",
-              "work": "\\(u=x,\\ u'=1,\\ v'=\\sec^{2}x,\\ v=\\tan x\\)"
+              "explain": "Integration by parts uses the formula below.",
+              "work": "\\(\\int uv'\\,dx=uv-\\int vu'\\,dx\\)"
             },
             {
-              "explain": "Apply \\(uv-\\int vu'\\,dx\\).",
-              "work": "\\(\\int x\\sec^{2}x\\,dx=x\\tan x-\\int\\tan x\\,dx\\)"
+              "explain": "Choose \\(u=x\\) because it becomes simpler when differentiated.",
+              "work": "\\(\\begin{aligned}u=x,\\quad u'=1\\\\ v'=\\sec^{2}x,\\quad v=\\tan x\\end{aligned}\\)"
             },
             {
-              "explain": "Use \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\) (since \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) and the top is minus the derivative of the bottom).",
-              "work": "\\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\)"
+              "explain": "Substitute these four pieces into the formula.",
+              "work": "\\(x\\tan x-\\int\\tan x\\,dx\\)"
             },
             {
-              "explain": "Substitute: subtracting a negative gives a plus.",
-              "work": "\\(=x\\tan x-(-\\ln|\\cos x|)+C=x\\tan x+\\ln|\\cos x|+C\\)"
+              "explain": "Write \\(\\tan x\\) as a fraction; the top is minus the derivative of the bottom.",
+              "work": "\\(\\int\\dfrac{\\sin x}{\\cos x}\\,dx=-\\ln|\\cos x|\\)"
+            },
+            {
+              "explain": "Put this back. Subtracting a negative gives a plus sign.",
+              "work": "\\(x\\tan x+\\ln|\\cos x|+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on the log; C integrates \\(x\\) and \\(\\sec^{2}x\\) separately (not allowed for a product); D uses \\(\\ln|\\sin x|\\), which is \\(\\int\\cot x\\,dx\\), not \\(\\int\\tan x\\,dx\\).",
@@ -22644,28 +22648,43 @@
           "hint": "Evaluate each integral exactly. Useful: \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\) and \\(\\tan^{2}x=\\sec^{2}x-1\\), so \\(\\int\\tan^{2}x\\,dx=\\tan x-x\\).",
           "steps": [
             {
-              "explain": "(A): \\(\\int_{0}^{\\frac\\pi4}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_{0}^{\\frac\\pi4}=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1=\\dfrac{1}{2}\\ln2\\).",
-              "work": "\\(\\text{(A)}=\\dfrac{1}{2}\\ln2\\approx0.347\\)"
+              "explain": "Work out option A. The integral of \\(\\tan x\\) is \\(-\\ln(\\cos x)\\).",
+              "work": "\\(\\left[-\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac{1}{2}\\ln 2\\approx 0.347\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,190.0 57.9,186.3 65.7,182.7 73.6,179.0 81.4,175.3 89.3,171.6 97.1,167.8 105.0,164.1 112.8,160.2 120.7,156.4 128.5,152.5 136.4,148.5 144.2,144.5 152.1,140.4 160.0,136.3 167.8,132.0 175.7,127.7 183.5,123.2 191.4,118.7 199.2,114.0 207.1,109.2 214.9,104.2 222.8,99.1 230.6,93.8 238.5,88.3 246.3,82.6 254.2,76.6 262.1,70.4 269.9,63.9 277.8,57.1 285.6,50.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,190.0 57.9,189.9 65.7,189.6 73.6,189.1 81.4,188.5 89.3,187.6 97.1,186.5 105.0,185.2 112.8,183.7 120.7,181.9 128.5,179.9 136.4,177.7 144.2,175.2 152.1,172.4 160.0,169.4 167.8,166.0 175.7,162.2 183.5,158.1 191.4,153.7 199.2,148.7 207.1,143.3 214.9,137.4 222.8,131.0 230.6,123.9 238.5,116.1 246.3,107.6 254.2,98.2 262.1,87.9 269.9,76.5 277.8,63.9 285.6,50.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><text x=\"300.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan x</text><text x=\"300.0\" y=\"110.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan² x</text></svg>"
+              }
             },
             {
-              "explain": "(B): use \\(\\tan^{2}x=\\sec^{2}x-1\\), so \\(\\int\\tan^{2}x\\,dx=\\tan x-x\\). Limits: \\(\\left(\\tan\\dfrac\\pi4-\\dfrac\\pi4\\right)-(0-0)=1-\\dfrac\\pi4\\).",
-              "work": "\\(\\text{(B)}=1-\\dfrac\\pi4\\approx0.215\\)"
+              "explain": "For option B, rewrite \\(\\tan^{2}x\\) with the identity \\(\\tan^{2}x=\\sec^{2}x-1\\).",
+              "work": "\\(\\left[\\tan x-x\\right]_{0}^{\\frac{\\pi}{4}}=1-\\dfrac{\\pi}{4}\\approx 0.215\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,190.0 57.9,186.3 65.7,182.7 73.6,179.0 81.4,175.3 89.3,171.6 97.1,167.8 105.0,164.1 112.8,160.2 120.7,156.4 128.5,152.5 136.4,148.5 144.2,144.5 152.1,140.4 160.0,136.3 167.8,132.0 175.7,127.7 183.5,123.2 191.4,118.7 199.2,114.0 207.1,109.2 214.9,104.2 222.8,99.1 230.6,93.8 238.5,88.3 246.3,82.6 254.2,76.6 262.1,70.4 269.9,63.9 277.8,57.1 285.6,50.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,190.0 57.9,189.9 65.7,189.6 73.6,189.1 81.4,188.5 89.3,187.6 97.1,186.5 105.0,185.2 112.8,183.7 120.7,181.9 128.5,179.9 136.4,177.7 144.2,175.2 152.1,172.4 160.0,169.4 167.8,166.0 175.7,162.2 183.5,158.1 191.4,153.7 199.2,148.7 207.1,143.3 214.9,137.4 222.8,131.0 230.6,123.9 238.5,116.1 246.3,107.6 254.2,98.2 262.1,87.9 269.9,76.5 277.8,63.9 285.6,50.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><text x=\"300.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan x</text><text x=\"300.0\" y=\"110.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan² x</text></svg>"
+              }
             },
             {
-              "explain": "(C): \\(\\int_{0}^{\\frac\\pi4}1\\,dx=\\dfrac\\pi4\\), minus (A).",
-              "work": "\\(\\text{(C)}=\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\approx0.439\\)"
+              "explain": "Option C is the integral of \\(1\\) minus the value found for option A.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln 2\\approx 0.439\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,50.0 57.9,53.7 65.7,57.3 73.6,61.0 81.4,64.7 89.3,68.4 97.1,72.2 105.0,75.9 112.8,79.8 120.7,83.6 128.5,87.5 136.4,91.5 144.2,95.5 152.1,99.6 160.0,103.7 167.8,108.0 175.7,112.3 183.5,116.8 191.4,121.3 199.2,126.0 207.1,130.8 214.9,135.8 222.8,140.9 230.6,146.2 238.5,151.7 246.3,157.4 254.2,163.4 262.1,169.6 269.9,176.1 277.8,182.9 285.6,190.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 57.9,50.1 65.7,50.4 73.6,50.9 81.4,51.5 89.3,52.4 97.1,53.5 105.0,54.8 112.8,56.3 120.7,58.1 128.5,60.1 136.4,62.3 144.2,64.8 152.1,67.6 160.0,70.6 167.8,74.0 175.7,77.8 183.5,81.9 191.4,86.3 199.2,91.3 207.1,96.7 214.9,102.6 222.8,109.0 230.6,116.1 238.5,123.9 246.3,132.4 254.2,141.8 262.1,152.1 269.9,163.5 277.8,176.1 285.6,190.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"250.0\" y=\"42.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan² x</text><text x=\"150.0\" y=\"160.0\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan x</text></svg>"
+              }
             },
             {
-              "explain": "(D): \\(\\dfrac\\pi4\\) minus (B).",
-              "work": "\\(\\text{(D)}=\\dfrac\\pi4-\\left(1-\\dfrac\\pi4\\right)=\\dfrac\\pi2-1\\approx0.571\\)"
+              "explain": "Option D is the integral of \\(1\\) minus the value found for option B.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\left(1-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{2}-1\\approx 0.571\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,50.0 57.9,53.7 65.7,57.3 73.6,61.0 81.4,64.7 89.3,68.4 97.1,72.2 105.0,75.9 112.8,79.8 120.7,83.6 128.5,87.5 136.4,91.5 144.2,95.5 152.1,99.6 160.0,103.7 167.8,108.0 175.7,112.3 183.5,116.8 191.4,121.3 199.2,126.0 207.1,130.8 214.9,135.8 222.8,140.9 230.6,146.2 238.5,151.7 246.3,157.4 254.2,163.4 262.1,169.6 269.9,176.1 277.8,182.9 285.6,190.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 57.9,50.1 65.7,50.4 73.6,50.9 81.4,51.5 89.3,52.4 97.1,53.5 105.0,54.8 112.8,56.3 120.7,58.1 128.5,60.1 136.4,62.3 144.2,64.8 152.1,67.6 160.0,70.6 167.8,74.0 175.7,77.8 183.5,81.9 191.4,86.3 199.2,91.3 207.1,96.7 214.9,102.6 222.8,109.0 230.6,116.1 238.5,123.9 246.3,132.4 254.2,141.8 262.1,152.1 269.9,163.5 277.8,176.1 285.6,190.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"250.0\" y=\"42.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan² x</text><text x=\"150.0\" y=\"160.0\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan x</text></svg>"
+              }
             },
             {
-              "explain": "Compare the four values: \\(0.215<0.347<0.439<0.571\\), so (D) is the largest.",
-              "work": ""
+              "explain": "Compare the four numbers. The largest one belongs to option D.",
+              "work": "\\(0.215<0.347<0.439<0.571\\)"
             },
             {
-              "explain": "Quick check without calculating: on \\(\\left[0,\\dfrac\\pi4\\right]\\), \\(0\\le\\tan x\\le1\\), so \\(\\tan^{2}x\\le\\tan x\\) and therefore \\(1-\\tan^{2}x\\ge1-\\tan x\\): the integrand of (D) is at least that of (C), so (D) \\(\\ge\\) (C) ✓.",
-              "work": ""
+              "explain": "Graph check: on this interval \\(\\tan x\\le 1\\), so the curve \\(1-\\tan^{2}x\\) lies above \\(1-\\tan x\\).",
+              "work": "\\(\\tan^{2}x\\le\\tan x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,50.0 57.9,53.7 65.7,57.3 73.6,61.0 81.4,64.7 89.3,68.4 97.1,72.2 105.0,75.9 112.8,79.8 120.7,83.6 128.5,87.5 136.4,91.5 144.2,95.5 152.1,99.6 160.0,103.7 167.8,108.0 175.7,112.3 183.5,116.8 191.4,121.3 199.2,126.0 207.1,130.8 214.9,135.8 222.8,140.9 230.6,146.2 238.5,151.7 246.3,157.4 254.2,163.4 262.1,169.6 269.9,176.1 277.8,182.9 285.6,190.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 57.9,50.1 65.7,50.4 73.6,50.9 81.4,51.5 89.3,52.4 97.1,53.5 105.0,54.8 112.8,56.3 120.7,58.1 128.5,60.1 136.4,62.3 144.2,64.8 152.1,67.6 160.0,70.6 167.8,74.0 175.7,77.8 183.5,81.9 191.4,86.3 199.2,91.3 207.1,96.7 214.9,102.6 222.8,109.0 230.6,116.1 238.5,123.9 246.3,132.4 254.2,141.8 262.1,152.1 269.9,163.5 277.8,176.1 285.6,190.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"250.0\" y=\"42.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan² x</text><text x=\"150.0\" y=\"160.0\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1 − tan x</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -22702,19 +22721,27 @@
           "hint": "The numerator is a SUM OF CUBES: \\(a^{3}+b^{3}=(a+b)\\left(a^{2}-ab+b^{2}\\right)\\). The factor \\(\\cos x+\\sin x\\) cancels with the denominator, and \\(\\cos^{2}x+\\sin^{2}x=1\\) simplifies the rest.",
           "steps": [
             {
-              "explain": "Factorise the sum of cubes with \\(a=\\cos x\\), \\(b=\\sin x\\).",
-              "work": "\\(\\cos^{3}x+\\sin^{3}x=(\\cos x+\\sin x)\\left(\\cos^{2}x-\\cos x\\sin x+\\sin^{2}x\\right)\\)"
+              "explain": "The top is a sum of two cubes. Use the factorising formula with \\(a=\\cos x\\) and \\(b=\\sin x\\).",
+              "work": "\\(a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2})\\)"
             },
             {
-              "explain": "Cancel the common factor \\(\\cos x+\\sin x\\) and use \\(\\cos^{2}x+\\sin^{2}x=1\\).",
-              "work": "\\(\\dfrac{\\cos^{3}x+\\sin^{3}x}{\\cos x+\\sin x}=1-\\sin x\\cos x\\)"
+              "explain": "Apply it to the numerator of the fraction.",
+              "work": "\\((\\cos x+\\sin x)(\\cos^{2}x-\\cos x\\sin x+\\sin^{2}x)\\)"
             },
             {
-              "explain": "Integrate \\(1\\) to get \\(x\\). For \\(\\int\\sin x\\cos x\\,dx\\), let \\(u=\\sin x\\) (\\(du=\\cos x\\,dx\\)): \\(\\int u\\,du=\\dfrac{u^{2}}{2}\\).",
+              "explain": "Cancel the common factor with the bottom of the fraction.",
+              "work": "\\(=\\cos^{2}x-\\cos x\\sin x+\\sin^{2}x\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity \\(\\cos^{2}x+\\sin^{2}x=1\\).",
+              "work": "\\(=1-\\sin x\\cos x\\)"
+            },
+            {
+              "explain": "For the product term, \\(\\cos x\\) is the derivative of \\(\\sin x\\), so use the reverse chain rule.",
               "work": "\\(\\int\\sin x\\cos x\\,dx=\\dfrac{1}{2}\\sin^{2}x\\)"
             },
             {
-              "explain": "Put it together.",
+              "explain": "Put the two integrals together and add the constant.",
               "work": "\\(\\int(1-\\sin x\\cos x)\\,dx=x-\\dfrac{1}{2}\\sin^{2}x+c\\)"
             },
             {
@@ -22756,24 +22783,28 @@
           "hint": "An ODD power of \\(\\cos x\\): split off one \\(\\cos x\\), turn the remaining \\(\\cos^{2}x\\) into \\(1-\\sin^{2}x\\), then let \\(u=\\sin x\\) (\\(du=\\cos x\\,dx\\)).",
           "steps": [
             {
-              "explain": "Split \\(\\cos^{3}x=\\cos^{2}x\\cdot\\cos x\\) and use \\(\\cos^{2}x=1-\\sin^{2}x\\).",
-              "work": "\\(\\int\\cos^{3}x\\,dx=\\int\\left(1-\\sin^{2}x\\right)\\cos x\\,dx\\)"
+              "explain": "There is an odd power of cosine, so keep one factor of \\(\\cos x\\) aside.",
+              "work": "\\(\\cos^{3}x=\\cos^{2}x\\cdot\\cos x\\)"
             },
             {
-              "explain": "Substitute \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\).",
-              "work": "\\(=\\int\\left(1-u^{2}\\right)du\\)"
+              "explain": "Change the remaining even power using \\(\\cos^{2}x=1-\\sin^{2}x\\).",
+              "work": "\\(\\int(1-\\sin^{2}x)\\cos x\\,dx\\)"
             },
             {
-              "explain": "Integrate term by term.",
+              "explain": "Substitute \\(u=\\sin x\\), so the spare factor becomes \\(du\\).",
+              "work": "\\(\\begin{aligned}du=\\cos x\\,dx\\\\ \\int(1-u^{2})\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate each term with the power rule.",
               "work": "\\(=u-\\dfrac{u^{3}}{3}+C\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\sin x\\).",
+              "explain": "Replace \\(u\\) by \\(\\sin x\\) to return to the original variable.",
               "work": "\\(=\\sin x-\\dfrac{\\sin^{3}x}{3}+C\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\left(\\sin x-\\dfrac{\\sin^{3}x}{3}\\right)=\\cos x-\\sin^{2}x\\cos x=\\cos x\\left(1-\\sin^{2}x\\right)=\\cos^{3}x\\) ✓.",
-              "work": ""
+              "explain": "Check by differentiating the answer, which must give the integrand back.",
+              "work": "\\(\\cos x-\\sin^{2}x\\cos x=\\cos^{3}x\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign (\\(1-u^{2}\\), not \\(1+u^{2}\\)); C applies the power rule to \\(\\cos x\\) as if it were a variable; D mixes \\(\\sin x\\) and \\(\\cos^{3}x\\).",
@@ -26878,16 +26909,31 @@
           "hint": "Take \\(u=\\left(1+x^{2}\\right)^{-n}\\) and \\(v'=1\\) (so \\(v=x\\)): differentiating \\(u\\) with the CHAIN RULE brings the factor \\(x\\) that creates \\(x^{2}\\) in the new integral. Careful with the minus signs: \\(-\\int v\\,u'\\) with \\(u'\\) negative gives a PLUS.",
           "steps": [
             {
-              "explain": "Parts: \\(u=\\left(1+x^{2}\\right)^{-n}\\), \\(v'=1\\). Differentiate \\(u\\) by the chain rule: \\(u'=-n\\left(1+x^{2}\\right)^{-n-1}\\cdot2x\\). Integrate \\(v'\\): \\(v=x\\).",
-              "work": "\\(u'=\\dfrac{-2nx}{\\left(1+x^{2}\\right)^{n+1}},\\qquad v=x\\)"
+              "explain": "Use integration by parts, treating the integrand as the product of itself and \\(1\\).",
+              "work": "\\(u=(1+x^{2})^{-n},\\qquad v'=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polyline points=\"50.0,50.0 59.3,50.2 68.7,50.6 78.0,51.4 87.3,52.4 96.7,53.8 106.0,55.4 115.3,57.2 124.7,59.3 134.0,61.6 143.3,64.0 152.7,66.6 162.0,69.3 171.3,72.1 180.7,75.0 190.0,78.0 199.3,81.0 208.7,84.0 218.0,87.1 227.3,90.1 236.7,93.1 246.0,96.0 255.3,99.0 264.7,101.8 274.0,104.6 283.3,107.4 292.7,110.1 302.0,112.7 311.3,115.2 320.7,117.6 330.0,120.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.3 68.7,51.2 78.0,52.8 87.3,54.8 96.7,57.5 106.0,60.6 115.3,64.1 124.7,68.0 134.0,72.2 143.3,76.6 152.7,81.2 162.0,86.0 171.3,90.8 180.7,95.6 190.0,100.4 199.3,105.1 208.7,109.8 218.0,114.3 227.3,118.7 236.7,122.9 246.0,126.9 255.3,130.8 264.7,134.5 274.0,137.9 283.3,141.2 292.7,144.3 302.0,147.3 311.3,150.0 320.7,152.6 330.0,155.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.5 68.7,51.9 78.0,54.1 87.3,57.2 96.7,61.0 106.0,65.5 115.3,70.6 124.7,76.1 134.0,81.9 143.3,87.9 152.7,94.1 162.0,100.3 171.3,106.5 180.7,112.5 190.0,118.3 199.3,123.9 208.7,129.3 218.0,134.3 227.3,139.1 236.7,143.5 246.0,147.7 255.3,151.5 264.7,155.0 274.0,158.3 283.3,161.2 292.7,163.9 302.0,166.4 311.3,168.6 320.7,170.7 330.0,172.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"354.0\" y=\"120.0\" fill=\"#2563eb\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text><text x=\"354.0\" y=\"155.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text><text x=\"354.0\" y=\"174.6\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 3</text></svg>"
+              }
             },
             {
-              "explain": "Apply \\(\\int uv'\\,dx=\\left[uv\\right]-\\int vu'\\,dx\\).",
-              "work": "\\(I_{n}=\\left[\\dfrac{x}{\\left(1+x^{2}\\right)^{n}}\\right]_{0}^{1}-\\int_{0}^{1}x\\cdot\\dfrac{-2nx}{\\left(1+x^{2}\\right)^{n+1}}dx\\)"
+              "explain": "Differentiate the first factor with the chain rule and integrate the second.",
+              "work": "\\(u'=\\dfrac{-2nx}{(1+x^{2})^{n+1}},\\qquad v=x\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=1\\): \\(\\dfrac{1}{2^{n}}\\); at \\(x=0\\): 0. The integral: \\(x\\cdot(-2nx)=-2nx^{2}\\), and minus a negative gives plus.",
-              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}dx\\)"
+              "explain": "Apply the formula for integration by parts.",
+              "work": "\\(I_{n}=\\left[uv\\right]_{0}^{1}-\\int_{0}^{1}vu'\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the first part at the two limits.",
+              "work": "\\(\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}=\\dfrac{1}{2^{n}}-0\\)"
+            },
+            {
+              "explain": "Simplify the integral. Subtracting a negative quantity gives a positive one.",
+              "work": "\\(-\\int_{0}^{1}\\dfrac{-2nx^{2}}{(1+x^{2})^{n+1}}\\,dx\\)"
+            },
+            {
+              "explain": "Put the two parts together to get the stated result.",
+              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\,dx\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has a minus sign (it forgot that \\(-\\int vu'\\) with \\(u'<0\\) is positive); C chooses \\(u=1\\), which does not create the \\(x^{2}\\) term; D forgets the chain-rule factor \\(2x\\).",
@@ -26928,20 +26974,24 @@
           "hint": "Put the left side over the common denominator \\(\\left(1+x^{2}\\right)^{n+1}\\). Then compare the NUMERATORS: \\(A\\left(1+x^{2}\\right)+B=x^{2}\\) for all \\(x\\).",
           "steps": [
             {
-              "explain": "Common denominator: multiply the first fraction by \\(\\dfrac{1+x^{2}}{1+x^{2}}\\).",
-              "work": "\\(\\dfrac{A\\left(1+x^{2}\\right)+B}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}\\)"
+              "explain": "Give both fractions the same denominator, which is the higher power.",
+              "work": "\\(\\dfrac{A(1+x^{2})+B}{(1+x^{2})^{n+1}}=\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\)"
             },
             {
-              "explain": "Equate numerators: \\(A+Ax^{2}+B=x^{2}\\) for all \\(x\\).",
-              "work": "\\(Ax^{2}+(A+B)=x^{2}+0\\)"
+              "explain": "The denominators now match, so the numerators must be equal.",
+              "work": "\\(Ax^{2}+(A+B)=x^{2}\\)"
             },
             {
-              "explain": "Compare coefficients of \\(x^{2}\\) and the constant terms.",
-              "work": "\\(\\begin{aligned}&A&=1\\\\ &A+B&=0\\ \\Rightarrow\\ B=-1\\end{aligned}\\)"
+              "explain": "Compare the coefficients of the squared term.",
+              "work": "\\(A=1\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}-\\dfrac{1}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{\\left(1+x^{2}\\right)-1}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}\\) ✓.",
-              "work": "\\(A=1,\\ B=-1\\)"
+              "explain": "Compare the constant terms, since the right side has none.",
+              "work": "\\(A+B=0,\\qquad B=-1\\)"
+            },
+            {
+              "explain": "Check by substituting the two values back.",
+              "work": "\\(\\dfrac{(1+x^{2})-1}{(1+x^{2})^{n+1}}=\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B has the signs swapped (that gives \\(-x^{2}\\)); C gives \\(2+x^{2}\\) in the numerator; D gives \\(2+2x^{2}-1=1+2x^{2}\\).",
@@ -26976,20 +27026,27 @@
           "hint": "Use \\(A=1,B=-1\\) from (ii) to rewrite \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\) as a DIFFERENCE of two terms whose integrals are \\(I_{n}\\) and \\(I_{n+1}\\). Substitute that into the formula in (i) and solve for \\(I_{n+1}\\).",
           "steps": [
             {
-              "explain": "From (ii) with \\(A=1\\), \\(B=-1\\): \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\). Integrate from 0 to 1: the two integrals are \\(I_{n}\\) and \\(I_{n+1}\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\)"
+              "explain": "Use the values from part (ii) to split the fraction.",
+              "work": "\\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\)"
             },
             {
-              "explain": "Substitute into (i): \\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\).",
-              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\)"
+              "explain": "Integrate both sides from \\(0\\) to \\(1\\); each piece is one of the integrals in the question.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\,dx=I_{n}-I_{n+1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polyline points=\"50.0,50.0 59.3,50.2 68.7,50.6 78.0,51.4 87.3,52.4 96.7,53.8 106.0,55.4 115.3,57.2 124.7,59.3 134.0,61.6 143.3,64.0 152.7,66.6 162.0,69.3 171.3,72.1 180.7,75.0 190.0,78.0 199.3,81.0 208.7,84.0 218.0,87.1 227.3,90.1 236.7,93.1 246.0,96.0 255.3,99.0 264.7,101.8 274.0,104.6 283.3,107.4 292.7,110.1 302.0,112.7 311.3,115.2 320.7,117.6 330.0,120.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.3 68.7,51.2 78.0,52.8 87.3,54.8 96.7,57.5 106.0,60.6 115.3,64.1 124.7,68.0 134.0,72.2 143.3,76.6 152.7,81.2 162.0,86.0 171.3,90.8 180.7,95.6 190.0,100.4 199.3,105.1 208.7,109.8 218.0,114.3 227.3,118.7 236.7,122.9 246.0,126.9 255.3,130.8 264.7,134.5 274.0,137.9 283.3,141.2 292.7,144.3 302.0,147.3 311.3,150.0 320.7,152.6 330.0,155.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.5 68.7,51.9 78.0,54.1 87.3,57.2 96.7,61.0 106.0,65.5 115.3,70.6 124.7,76.1 134.0,81.9 143.3,87.9 152.7,94.1 162.0,100.3 171.3,106.5 180.7,112.5 190.0,118.3 199.3,123.9 208.7,129.3 218.0,134.3 227.3,139.1 236.7,143.5 246.0,147.7 255.3,151.5 264.7,155.0 274.0,158.3 283.3,161.2 292.7,163.9 302.0,166.4 311.3,168.6 320.7,170.7 330.0,172.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"354.0\" y=\"120.0\" fill=\"#2563eb\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text><text x=\"354.0\" y=\"155.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text><text x=\"354.0\" y=\"174.6\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 3</text></svg>"
+              }
             },
             {
-              "explain": "Expand and collect the \\(I_{n+1}\\) term on one side: \\(I_{n}=\\dfrac1{2^{n}}+2nI_{n}-2nI_{n+1}\\).",
-              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^{n}}+2nI_{n}-I_{n}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\)"
+              "explain": "Substitute this into the result of part (i).",
+              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\,(I_{n}-I_{n+1})\\)"
             },
             {
-              "explain": "Divide by \\(2n\\): \\(\\dfrac{1}{2n\\cdot2^{n}}=\\dfrac{1}{n\\,2^{n+1}}\\).",
-              "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\)"
+              "explain": "Expand the bracket and move the term with \\(I_{n+1}\\) to the left.",
+              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\)"
+            },
+            {
+              "explain": "Divide every term by \\(2n\\).",
+              "work": "\\(I_{n+1}=\\dfrac{1}{n\\,2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27022,24 +27079,34 @@
           "hint": "The required integral is \\(I_{3}\\). Use the recurrence twice: \\(n=1\\) gives \\(I_{2}\\) from \\(I_{1}=\\dfrac\\pi4\\); then \\(n=2\\) gives \\(I_{3}\\) from \\(I_{2}\\).",
           "steps": [
             {
-              "explain": "\\(I_{1}=\\displaystyle\\int_{0}^{1}\\dfrac{dx}{1+x^{2}}=\\left[\\tan^{-1}x\\right]_{0}^{1}=\\dfrac\\pi4\\).",
-              "work": "\\(I_{1}=\\dfrac\\pi4\\)"
+              "explain": "The first integral is a standard inverse tangent.",
+              "work": "\\(I_{1}=\\left[\\tan^{-1}x\\right]_{0}^{1}=\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polyline points=\"50.0,50.0 59.3,50.2 68.7,50.6 78.0,51.4 87.3,52.4 96.7,53.8 106.0,55.4 115.3,57.2 124.7,59.3 134.0,61.6 143.3,64.0 152.7,66.6 162.0,69.3 171.3,72.1 180.7,75.0 190.0,78.0 199.3,81.0 208.7,84.0 218.0,87.1 227.3,90.1 236.7,93.1 246.0,96.0 255.3,99.0 264.7,101.8 274.0,104.6 283.3,107.4 292.7,110.1 302.0,112.7 311.3,115.2 320.7,117.6 330.0,120.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.3 68.7,51.2 78.0,52.8 87.3,54.8 96.7,57.5 106.0,60.6 115.3,64.1 124.7,68.0 134.0,72.2 143.3,76.6 152.7,81.2 162.0,86.0 171.3,90.8 180.7,95.6 190.0,100.4 199.3,105.1 208.7,109.8 218.0,114.3 227.3,118.7 236.7,122.9 246.0,126.9 255.3,130.8 264.7,134.5 274.0,137.9 283.3,141.2 292.7,144.3 302.0,147.3 311.3,150.0 320.7,152.6 330.0,155.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.5 68.7,51.9 78.0,54.1 87.3,57.2 96.7,61.0 106.0,65.5 115.3,70.6 124.7,76.1 134.0,81.9 143.3,87.9 152.7,94.1 162.0,100.3 171.3,106.5 180.7,112.5 190.0,118.3 199.3,123.9 208.7,129.3 218.0,134.3 227.3,139.1 236.7,143.5 246.0,147.7 255.3,151.5 264.7,155.0 274.0,158.3 283.3,161.2 292.7,163.9 302.0,166.4 311.3,168.6 320.7,170.7 330.0,172.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"354.0\" y=\"120.0\" fill=\"#2563eb\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text><text x=\"354.0\" y=\"155.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text><text x=\"354.0\" y=\"174.6\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 3</text></svg>"
+              }
             },
             {
-              "explain": "Recurrence with \\(n=1\\): \\(I_{2}=\\dfrac{1}{1\\cdot2^{2}}+\\dfrac{2(1)-1}{2(1)}I_{1}=\\dfrac{1}{4}+\\dfrac12I_{1}\\).",
-              "work": "\\(I_{2}=\\dfrac{1}{4}+\\dfrac{1}{2}\\cdot\\dfrac\\pi4=\\dfrac{1}{4}+\\dfrac\\pi8\\)"
+              "explain": "Use the recurrence with \\(n=1\\) to get the next integral.",
+              "work": "\\(I_{2}=\\dfrac{1}{4}+\\dfrac{1}{2}I_{1}\\)"
             },
             {
-              "explain": "Recurrence with \\(n=2\\): \\(I_{3}=\\dfrac{1}{2\\cdot2^{3}}+\\dfrac{2(2)-1}{2(2)}I_{2}=\\dfrac1{16}+\\dfrac34I_{2}\\).",
-              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{4}\\left(\\dfrac{1}{4}+\\dfrac\\pi8\\right)\\)"
+              "explain": "Substitute the value of the first integral.",
+              "work": "\\(I_{2}=\\dfrac{1}{4}+\\dfrac{\\pi}{8}\\)"
             },
             {
-              "explain": "Expand: \\(\\dfrac{3}{4}\\cdot\\dfrac{1}{4}=\\dfrac{3}{16}\\) and \\(\\dfrac{3}{4}\\cdot\\dfrac\\pi8=\\dfrac{3\\pi}{32}\\). Then \\(\\dfrac1{16}+\\dfrac{3}{16}=\\dfrac{4}{16}=\\dfrac{1}{4}\\).",
-              "work": "\\(I_{3}=\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\)"
+              "explain": "Use the recurrence again with \\(n=2\\).",
+              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{4}I_{2}\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\approx0.5445\\) and \\(\\displaystyle\\int_{0}^{1}\\left(1+x^{2}\\right)^{-3}dx\\approx0.5445\\) ✓.",
-              "work": ""
+              "explain": "Substitute and expand the bracket.",
+              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{16}+\\dfrac{3\\pi}{32}\\)"
+            },
+            {
+              "explain": "Add the two constant fractions, and check that the decimal value matches the red area.",
+              "work": "\\(I_{3}=\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\approx 0.5445\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polyline points=\"50.0,50.0 59.3,50.2 68.7,50.6 78.0,51.4 87.3,52.4 96.7,53.8 106.0,55.4 115.3,57.2 124.7,59.3 134.0,61.6 143.3,64.0 152.7,66.6 162.0,69.3 171.3,72.1 180.7,75.0 190.0,78.0 199.3,81.0 208.7,84.0 218.0,87.1 227.3,90.1 236.7,93.1 246.0,96.0 255.3,99.0 264.7,101.8 274.0,104.6 283.3,107.4 292.7,110.1 302.0,112.7 311.3,115.2 320.7,117.6 330.0,120.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.3 68.7,51.2 78.0,52.8 87.3,54.8 96.7,57.5 106.0,60.6 115.3,64.1 124.7,68.0 134.0,72.2 143.3,76.6 152.7,81.2 162.0,86.0 171.3,90.8 180.7,95.6 190.0,100.4 199.3,105.1 208.7,109.8 218.0,114.3 227.3,118.7 236.7,122.9 246.0,126.9 255.3,130.8 264.7,134.5 274.0,137.9 283.3,141.2 292.7,144.3 302.0,147.3 311.3,150.0 320.7,152.6 330.0,155.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,50.0 59.3,50.5 68.7,51.9 78.0,54.1 87.3,57.2 96.7,61.0 106.0,65.5 115.3,70.6 124.7,76.1 134.0,81.9 143.3,87.9 152.7,94.1 162.0,100.3 171.3,106.5 180.7,112.5 190.0,118.3 199.3,123.9 208.7,129.3 218.0,134.3 227.3,139.1 236.7,143.5 246.0,147.7 255.3,151.5 264.7,155.0 274.0,158.3 283.3,161.2 292.7,163.9 302.0,166.4 311.3,168.6 320.7,170.7 330.0,172.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"354.0\" y=\"120.0\" fill=\"#2563eb\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text><text x=\"354.0\" y=\"155.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text><text x=\"354.0\" y=\"174.6\" fill=\"#dc2626\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 3</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) in \\(\\dfrac12I_{1}\\); C forgets to add \\(\\dfrac{3}{4}\\cdot\\dfrac{1}{4}\\); D omits the constant terms.",
@@ -34260,19 +34327,23 @@
           "hint": "Let \\(F(t)\\) be an antiderivative of \\(\\dfrac{1}{1+t^{2}}\\). Then the integral equals \\(F(2x)-F(x)\\). Differentiate with the CHAIN RULE: \\(\\dfrac{d}{dx}F(2x)=2F'(2x)\\).",
           "steps": [
             {
-              "explain": "Let \\(F'(t)=\\dfrac{1}{1+t^{2}}\\) (e.g. \\(F(t)=\\tan^{-1}t\\)). The definite integral is \\(F(\\text{top})-F(\\text{bottom})\\).",
-              "work": "\\(\\int_{x}^{2x}\\dfrac{dt}{1+t^{2}}=F(2x)-F(x)=\\tan^{-1}(2x)-\\tan^{-1}x\\)"
+              "explain": "Let \\(F\\) be an antiderivative of the function inside the integral.",
+              "work": "\\(F(t)=\\tan^{-1}t,\\qquad F'(t)=\\dfrac{1}{1+t^{2}}\\)"
             },
             {
-              "explain": "Differentiate \\(\\tan^{-1}(2x)\\) using the chain rule: \\(\\dfrac{d}{dx}\\tan^{-1}(u)=\\dfrac{u'}{1+u^{2}}\\) with \\(u=2x\\), \\(u'=2\\).",
-              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}(2x)=\\dfrac{2}{1+4x^{2}}\\)"
+              "explain": "A definite integral is the value at the top limit minus the value at the bottom limit.",
+              "work": "\\(\\int_{x}^{2x}\\dfrac{dt}{1+t^{2}}=\\tan^{-1}2x-\\tan^{-1}x\\)"
             },
             {
-              "explain": "Differentiate \\(-\\tan^{-1}x\\).",
-              "work": "\\(\\dfrac{d}{dx}\\left(-\\tan^{-1}x\\right)=-\\dfrac{1}{1+x^{2}}\\)"
+              "explain": "Differentiate the first term with the chain rule, since the inside is \\(2x\\).",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}2x=\\dfrac{2}{1+4x^{2}}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Differentiate the second term, which has no inner function.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^{2}}\\)"
+            },
+            {
+              "explain": "Subtract the second result from the first one.",
               "work": "\\(\\dfrac{2}{1+4x^{2}}-\\dfrac{1}{1+x^{2}}\\)"
             },
             {
@@ -34308,20 +34379,31 @@
           "hint": "Use the substitution \\(u=a+b-x\\). It maps the interval \\([a,b]\\) onto itself in REVERSE (a becomes b, b becomes a). Then add the new integral to the original.",
           "steps": [
             {
-              "explain": "Let \\(u=a+b-x\\). Then \\(du=-dx\\) and the limits become: \\(x=a\\Rightarrow u=b\\); \\(x=b\\Rightarrow u=a\\).",
-              "work": "\\(I=\\int_{a}^{b}f(x)\\,dx=\\int_{u=b}^{u=a}f(a+b-u)\\,(-du)\\)"
+              "explain": "The point \\(a+b-x\\) is the mirror image of \\(x\\) in the middle of the interval, so try that substitution.",
+              "work": "\\(u=a+b-x,\\qquad du=-dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"150.0\" x2=\"328.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,150.0 318.9,145.9 318.9,154.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"40.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 35.9,21.1 44.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"167.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"56.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><line x1=\"80.0\" y1=\"144.0\" x2=\"80.0\" y2=\"156.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"144.0\" x2=\"300.0\" y2=\"156.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"172.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">a</text><text x=\"300.0\" y=\"172.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">b</text><line x1=\"190.0\" y1=\"30.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"130.0\" cy=\"150.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"250.0\" cy=\"150.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"130.0\" y=\"135.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"250.0\" y=\"135.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">a + b − x</text><line x1=\"132.0\" y1=\"100.0\" x2=\"248.0\" y2=\"100.0\" stroke=\"#047857\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"248.0,100.0 238.9,95.9 238.9,104.1\" fill=\"#047857\"/><line x1=\"248.0\" y1=\"100.0\" x2=\"132.0\" y2=\"100.0\" stroke=\"#047857\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"132.0,100.0 141.1,104.1 141.1,95.9\" fill=\"#047857\"/><text x=\"190.0\" y=\"90.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">mirror images</text></svg>"
+              }
             },
             {
-              "explain": "The minus sign lets us swap the limits back (\\(-\\int_{b}^{a}=\\int_{a}^{b}\\)). The name of the variable does not matter, so rename \\(u\\) as \\(x\\).",
+              "explain": "Change the limits to match the new variable.",
+              "work": "\\(x=a\\to u=b,\\qquad x=b\\to u=a\\)"
+            },
+            {
+              "explain": "Rewrite the integral in terms of \\(u\\), using \\(x=a+b-u\\).",
+              "work": "\\(I=\\int_{b}^{a}f(a+b-u)\\,(-du)\\)"
+            },
+            {
+              "explain": "The minus sign swaps the limits back into the usual order.",
+              "work": "\\(I=\\int_{a}^{b}f(a+b-u)\\,du\\)"
+            },
+            {
+              "explain": "The name of the variable in a definite integral does not matter.",
               "work": "\\(I=\\int_{a}^{b}f(a+b-x)\\,dx\\)"
             },
             {
-              "explain": "Add this to \\(I=\\int_{a}^{b}f(x)\\,dx\\).",
-              "work": "\\(2I=\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\)"
-            },
-            {
-              "explain": "Divide by 2.",
-              "work": "\\(\\int_{a}^{b}f(x)\\,dx=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\)"
+              "explain": "Add this to the original integral and divide by two.",
+              "work": "\\(\\begin{aligned}2I=\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\\\ I=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -34354,20 +34436,28 @@
           "hint": "Use the result of part (i) with \\(a=3\\), \\(b=7\\), so \\(a+b=10\\): compare \\(f(x)\\) and \\(f(10-x)\\). First FACTORISE \\(24+10x-x^{2}=(x+2)(12-x)\\) so the log splits into a sum.",
           "steps": [
             {
-              "explain": "Factorise: \\((x+2)(12-x)=12x-x^{2}+24-2x=24+10x-x^{2}\\) ✓. So \\(\\ln\\left(24+10x-x^{2}\\right)=\\ln(x+2)+\\ln(12-x)\\).",
+              "explain": "Factorise the expression inside the second logarithm.",
+              "work": "\\(24+10x-x^{2}=(x+2)(12-x)\\)"
+            },
+            {
+              "explain": "The logarithm of a product is a sum of logarithms.",
               "work": "\\(f(x)=\\dfrac{\\ln(x+2)}{\\ln(x+2)+\\ln(12-x)}\\)"
             },
             {
-              "explain": "Reflect: \\(a+b-x=10-x\\). Then \\(10-x+2=12-x\\) and \\(12-(10-x)=x+2\\): the two factors swap places, so the denominator is the same.",
-              "work": "\\(f(10-x)=\\dfrac{\\ln(12-x)}{\\ln(12-x)+\\ln(x+2)}\\)"
+              "explain": "Here \\(a+b=10\\). Replacing \\(x\\) by \\(10-x\\) swaps the two factors.",
+              "work": "\\(10-x+2=12-x,\\qquad 12-(10-x)=x+2\\)"
             },
             {
-              "explain": "Add: the numerators add up to the common denominator.",
-              "work": "\\(f(x)+f(10-x)=\\dfrac{\\ln(x+2)+\\ln(12-x)}{\\ln(x+2)+\\ln(12-x)}=1\\)"
+              "explain": "So the reflected function has the other logarithm on top and the same bottom.",
+              "work": "\\(f(10-x)=\\dfrac{\\ln(12-x)}{\\ln(x+2)+\\ln(12-x)}\\)"
             },
             {
-              "explain": "Apply part (i): \\(I=\\dfrac{1}{2}\\int_{3}^{7}1\\,dx\\).",
-              "work": "\\(I=\\dfrac{1}{2}\\left[x\\right]_{3}^{7}=\\dfrac{1}{2}(7-3)=2\\)"
+              "explain": "Adding the two fractions makes the top equal to the bottom.",
+              "work": "\\(f(x)+f(10-x)=1\\)"
+            },
+            {
+              "explain": "Use the result of part (i) with this sum.",
+              "work": "\\(I=\\dfrac{1}{2}\\int_{3}^{7}1\\,dx=\\dfrac{1}{2}(7-3)=2\\)"
             },
             {
               "explain": "Why not the others: 4 forgets the \\(\\dfrac{1}{2}\\); 1 and 5 do not follow from \\(\\dfrac{1}{2}\\times\\)(width 4).",
