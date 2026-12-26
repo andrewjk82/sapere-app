@@ -2544,24 +2544,28 @@
           "hint": "The denominator becomes a perfect square.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Use the half angle substitution.",
+              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Denominator times \\(1+t^2\\).",
-              "work": "\\(5+5t^2+6t+4-4t^2=(t+3)^2\\)"
+              "explain": "Change the limits of integration.",
+              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Integral.",
-              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{(t+3)^2}\\)"
+              "explain": "Simplify the denominator to a perfect square.",
+              "work": "\\(5+5t^{2}+6t+4-4t^{2}=(t+3)^{2}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[-\\dfrac{2}{t+3}\\right]_0^1\\)"
+              "explain": "The integral becomes a simple form.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{(t+3)^{2}}\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(-\\dfrac{1}{2}+\\dfrac{2}{3}=\\dfrac{1}{6}\\)"
+              "explain": "Integrate the power.",
+              "work": "\\(\\left[-\\dfrac{2}{t+3}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Evaluate at both limits.",
+              "work": "\\(-\\dfrac12+\\dfrac23=\\dfrac16\\)"
             },
             {
               "explain": "Why are the other options wrong?",

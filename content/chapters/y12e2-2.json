@@ -3413,12 +3413,24 @@
           "hint": "The converse swaps the two parts.",
           "steps": [
             {
-              "explain": "Name the parts.",
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ \\text{first quadrant},\\quad Q:\\ \\text{positive coordinates}\\)"
+            },
+            {
+              "explain": "The statement is an implication.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The converse is",
+              "explain": "The converse swaps the two parts.",
               "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "Write the converse in words.",
+              "work": "\\(\\text{positive coordinates}\\Rightarrow\\text{first quadrant}\\)"
+            },
+            {
+              "explain": "This matches one option.",
+              "work": "\\(\\text{converse}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3456,12 +3468,24 @@
           "hint": "The negation of \\(P\\Rightarrow Q\\) is \\(P\\) and not \\(Q\\).",
           "steps": [
             {
-              "explain": "Rule.",
-              "work": "\\(\\neg(P\\Rightarrow Q)=P\\wedge\\neg Q\\)"
+              "explain": "Name the parts of the statement.",
+              "work": "\\(P:\\ \\text{not working},\\quad Q:\\ \\text{cannot finish}\\)"
             },
             {
-              "explain": "\\(P\\) is “not working”, not \\(Q\\) is “can finish”.",
-              "work": "\\(P\\wedge\\neg Q\\)"
+              "explain": "The statement is an implication.",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "Its negation keeps P and denies Q.",
+              "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "Denying cannot finish means can finish.",
+              "work": "\\(\\neg Q:\\ \\text{can finish}\\)"
+            },
+            {
+              "explain": "Join the two statements with and.",
+              "work": "\\(\\text{not working and can finish}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3499,20 +3523,24 @@
           "hint": "Watch the order of the quantifiers.",
           "steps": [
             {
-              "explain": "A is true: squares are non-negative.",
-              "work": "\\(x^2\\ge0\\)"
+              "explain": "A square of a real number is never negative.",
+              "work": "\\(x^{2}\\ge0\\)"
             },
             {
-              "explain": "B is true: choose \\(m\\) after \\(n\\).",
+              "explain": "One times any number gives the number.",
+              "work": "\\(1\\times x=x\\)"
+            },
+            {
+              "explain": "The claim needs one m for every n.",
               "work": "\\(m=n+5\\)"
             },
             {
-              "explain": "C is true: take \\(a=1\\).",
-              "work": "\\(1\\cdot x=x\\)"
+              "explain": "Two different n give two different m values.",
+              "work": "\\(n=0\\to m=5,\\quad n=1\\to m=6\\)"
             },
             {
-              "explain": "D needs one \\(m\\) for every \\(n\\).",
-              "work": "\\(\\text{impossible}\\)"
+              "explain": "So no single m works, and it is false.",
+              "work": "\\(\\text{the existence statement is false}\\)"
             }
           ],
           "keyPoints": [
@@ -11632,12 +11660,24 @@
               "hint": "Negate both parts and swap.",
               "steps": [
                 {
-                  "explain": "Rule.",
+                  "explain": "Name the two parts of the proposition.",
+                  "work": "\\(P:\\ y^{3}+yx^{2}\\le x^{3}+xy^{2},\\quad Q:\\ y\\le x\\)"
+                },
+                {
+                  "explain": "The contrapositive negates and swaps them.",
                   "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
                 },
                 {
-                  "explain": "Negate.",
-                  "work": "\\(y>x\\Rightarrow y^3+yx^2>x^3+xy^2\\)"
+                  "explain": "Negate the conclusion.",
+                  "work": "\\(\\neg Q:\\ y>x\\)"
+                },
+                {
+                  "explain": "Negate the condition.",
+                  "work": "\\(\\neg P:\\ y^{3}+yx^{2}>x^{3}+xy^{2}\\)"
+                },
+                {
+                  "explain": "Join them in the new order.",
+                  "work": "\\(y>x\\Rightarrow y^{3}+yx^{2}>x^{3}+xy^{2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11675,24 +11715,28 @@
               "hint": "Factorise the difference.",
               "steps": [
                 {
-                  "explain": "Assume \\(y>x\\).",
+                  "explain": "Assume that y is greater than x.",
                   "work": "\\(y-x>0\\)"
                 },
                 {
-                  "explain": "Difference.",
-                  "work": "\\((y^3-x^3)-xy(y-x)\\)"
+                  "explain": "Form the difference of the two sides.",
+                  "work": "\\((y^{3}-x^{3})-xy(y-x)\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\((y-x)(x^2+xy+y^2-xy)=(y-x)(x^2+y^2)\\)"
+                  "explain": "Factorise using the difference of cubes.",
+                  "work": "\\((y-x)(y^{2}+xy+x^{2}-xy)\\)"
                 },
                 {
-                  "explain": "\\(x,y\\) are not both zero since \\(y>x\\).",
-                  "work": "\\(x^2+y^2>0\\)"
+                  "explain": "Simplify the second bracket.",
+                  "work": "\\((y-x)(x^{2}+y^{2})\\)"
                 },
                 {
-                  "explain": "So the contrapositive is true, hence the proposition.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Both factors are positive, so the difference is positive.",
+                  "work": "\\(x^{2}+y^{2}>0\\)"
+                },
+                {
+                  "explain": "The contrapositive holds, so the statement is true.",
+                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18684,20 +18728,24 @@
           "hint": "Compare \\(m\\cdot n\\) with the lengths.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}=a+b+c=9\\)"
+              "explain": "Take the scalar product of the two vectors.",
+              "work": "\\(m\\cdot n=a+b+c=9\\)"
             },
             {
-              "explain": "Since \\(|\\cos\\theta|\\le1\\),",
-              "work": "\\((\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n})^2\\le|\\underset{\\sim}{m}|^2|\\underset{\\sim}{n}|^2\\)"
+              "explain": "The Cauchy Schwarz inequality bounds its square.",
+              "work": "\\((m\\cdot n)^{2}\\le|m|^{2}|n|^{2}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(81\\le3(a^2+b^2+c^2)\\)"
+              "explain": "Find the squared length of each vector.",
+              "work": "\\(|m|^{2}=a^{2}+b^{2}+c^{2},\\quad|n|^{2}=3\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(a^2+b^2+c^2\\ge27\\ \\blacksquare\\)"
+              "explain": "Substitute these into the inequality.",
+              "work": "\\(81\\le3(a^{2}+b^{2}+c^{2})\\)"
+            },
+            {
+              "explain": "Divide both sides by three.",
+              "work": "\\(a^{2}+b^{2}+c^{2}\\ge27\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -18726,24 +18774,28 @@
           "hint": "Add 1 to each fraction.",
           "steps": [
             {
-              "explain": "Add 1 to each term.",
+              "explain": "Add one to each fraction on the left.",
               "work": "\\(\\text{LHS}+3=(a+b+c)\\left(\\dfrac{1}{b+c}+\\dfrac{1}{a+c}+\\dfrac{1}{a+b}\\right)\\)"
             },
             {
-              "explain": "Let \\(X=b+c\\), \\(Y=a+c\\), \\(Z=a+b\\).",
+              "explain": "Let X, Y and Z be the three denominators.",
+              "work": "\\(X=b+c,\\ Y=a+c,\\ Z=a+b\\)"
+            },
+            {
+              "explain": "Their sum is twice the original sum.",
               "work": "\\(a+b+c=\\dfrac{X+Y+Z}{2}\\)"
             },
             {
-              "explain": "By AM-GM twice,",
-              "work": "\\((X+Y+Z)\\left(\\dfrac{1}{X}+\\dfrac{1}{Y}+\\dfrac{1}{Z}\\right)\\ge9\\)"
+              "explain": "The product of a sum and reciprocals is at least nine.",
+              "work": "\\((X+Y+Z)\\left(\\dfrac1X+\\dfrac1Y+\\dfrac1Z\\right)\\ge9\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\text{LHS}+3\\ge\\dfrac{9}{2}\\)"
+              "explain": "Halve this for our expression.",
+              "work": "\\(\\text{LHS}+3\\ge\\dfrac92\\)"
             },
             {
-              "explain": "Subtract 3.",
-              "work": "\\(\\text{LHS}\\ge\\dfrac{3}{2}\\ \\blacksquare\\)"
+              "explain": "Subtract three from both sides.",
+              "work": "\\(\\text{LHS}\\ge\\dfrac32\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -29874,16 +29926,24 @@
               "hint": "Sum the series.",
               "steps": [
                 {
-                  "explain": "Ratio \\(-h\\). Even number of terms.",
+                  "explain": "Use the geometric sum with ratio negative h.",
                   "work": "\\(S_{2n-1}=\\dfrac{1-h^{2n}}{1+h}\\)"
                 },
                 {
-                  "explain": "Odd number of terms.",
+                  "explain": "The longer sum has one extra term.",
                   "work": "\\(S_{2n}=\\dfrac{1+h^{2n+1}}{1+h}\\)"
                 },
                 {
-                  "explain": "Since \\(h>0\\),",
-                  "work": "\\(S_{2n-1}<\\dfrac{1}{1+h}<S_{2n}\\ \\blacksquare\\)"
+                  "explain": "Since h is positive, the first is smaller.",
+                  "work": "\\(\\dfrac{1-h^{2n}}{1+h}<\\dfrac{1}{1+h}\\)"
+                },
+                {
+                  "explain": "The second is larger than the middle.",
+                  "work": "\\(\\dfrac{1+h^{2n+1}}{1+h}>\\dfrac{1}{1+h}\\)"
+                },
+                {
+                  "explain": "Combine these two inequalities.",
+                  "work": "\\(S_{2n-1}<\\dfrac{1}{1+h}<S_{2n}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -29912,16 +29972,24 @@
               "hint": "Integrate term by term.",
               "steps": [
                 {
-                  "explain": "Lower side.",
-                  "work": "\\(\\int_0^xS_{2n-1}dh=x-\\dfrac{x^2}{2}+\\cdots-\\dfrac{x^{2n}}{2n}\\)"
+                  "explain": "Integrate the lower sum from zero to x.",
+                  "work": "\\(\\int_{0}^{x}S_{2n-1}dh=x-\\dfrac{x^{2}}{2}+\\dots-\\dfrac{x^{2n}}{2n}\\)"
                 },
                 {
-                  "explain": "Middle.",
-                  "work": "\\(\\int_0^x\\dfrac{dh}{1+h}=\\ln(1+x)\\)"
+                  "explain": "Integrate the middle fraction as a logarithm.",
+                  "work": "\\(\\int_{0}^{x}\\dfrac{dh}{1+h}=\\ln(1+x)\\)"
                 },
                 {
-                  "explain": "Upper side.",
-                  "work": "\\(x-\\dfrac{x^2}{2}+\\cdots+\\dfrac{x^{2n+1}}{2n+1}\\)"
+                  "explain": "Integrate the upper sum in the same way.",
+                  "work": "\\(x-\\dfrac{x^{2}}{2}+\\dots+\\dfrac{x^{2n+1}}{2n+1}\\)"
+                },
+                {
+                  "explain": "Integration keeps the order of the inequality.",
+                  "work": "\\(\\text{since }0<h<x\\)"
+                },
+                {
+                  "explain": "Write the final polynomial inequality.",
+                  "work": "\\(x-\\dfrac{x^{2}}{2}+\\dots-\\dfrac{x^{2n}}{2n}<\\ln(1+x)<x-\\dfrac{x^{2}}{2}+\\dots+\\dfrac{x^{2n+1}}{2n+1}\\)"
                 }
               ],
               "keyPoints": [
@@ -29950,16 +30018,24 @@
               "hint": "Take \\(x=\\dfrac14\\).",
               "steps": [
                 {
-                  "explain": "Lower bound with \\(x=0.25\\).",
-                  "work": "\\(0.25-0.03125+0.005208-0.000977+0.000195-0.000041=0.223136\\)"
+                  "explain": "Take x equal to a quarter so one plus x is five quarters.",
+                  "work": "\\(x=0.25\\)"
                 },
                 {
-                  "explain": "Upper bound adds \\(\\dfrac{x^7}{7}\\).",
+                  "explain": "Add the six terms of the lower bound.",
+                  "work": "\\(0.25-0.03125+0.005208-0.000977+0.000195-0.000041\\)"
+                },
+                {
+                  "explain": "Evaluate the lower bound.",
+                  "work": "\\(=0.223136\\)"
+                },
+                {
+                  "explain": "Add the seventh term for the upper bound.",
                   "work": "\\(0.223136+0.000009=0.223145\\)"
                 },
                 {
-                  "explain": "Both agree to 4 significant figures.",
-                  "work": "\\(\\ln\\dfrac{5}{4}\\approx0.2231\\)"
+                  "explain": "Both bounds agree to four figures.",
+                  "work": "\\(\\ln\\dfrac54\\approx0.2231\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -30014,16 +30090,28 @@
               "hint": "Differentiate.",
               "steps": [
                 {
-                  "explain": "Derivative.",
-                  "work": "\\(y'=k\\left[x^{k-1}-(c-x)^{k-1}\\right]\\)"
+                  "explain": "Differentiate using the chain rule.",
+                  "work": "\\(y'=k[x^{k-1}-(c-x)^{k-1}]\\)"
                 },
                 {
-                  "explain": "Set to zero.",
+                  "explain": "Set the derivative equal to zero.",
                   "work": "\\(x^{k-1}=(c-x)^{k-1}\\)"
                 },
                 {
-                  "explain": "Since \\(k\\ne1\\) and both bases are positive,",
-                  "work": "\\(x=c-x\\Rightarrow x=\\dfrac{c}{2}\\ \\blacksquare\\)"
+                  "explain": "Since k is not one, the powers match only when bases agree.",
+                  "work": "\\(x=c-x\\)"
+                },
+                {
+                  "explain": "Solve this equation for x.",
+                  "work": "\\(x=\\dfrac c2\\)"
+                },
+                {
+                  "explain": "It lies between zero and c.",
+                  "work": "\\(0<\\dfrac c2<c\\)"
+                },
+                {
+                  "explain": "So there is exactly one stationary point.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30052,12 +30140,24 @@
               "hint": "Second derivative.",
               "steps": [
                 {
-                  "explain": "Differentiate again.",
-                  "work": "\\(y''=k(k-1)\\left[x^{k-2}+(c-x)^{k-2}\\right]\\)"
+                  "explain": "Differentiate again using the chain rule.",
+                  "work": "\\(y''=k(k-1)[x^{k-2}+(c-x)^{k-2}]\\)"
                 },
                 {
-                  "explain": "The bracket is positive, so the sign is that of \\(k-1\\).",
-                  "work": "\\(k<1:\\ \\text{max},\\quad k>1:\\ \\text{min}\\ \\blacksquare\\)"
+                  "explain": "The bracket is positive between zero and c.",
+                  "work": "\\(x^{k-2}+(c-x)^{k-2}>0\\)"
+                },
+                {
+                  "explain": "The sign depends on k minus one.",
+                  "work": "\\(\\operatorname{sign}y''=\\operatorname{sign}(k-1)\\)"
+                },
+                {
+                  "explain": "For k less than one the curve is concave down.",
+                  "work": "\\(k<1:\\ y''<0,\\ \\text{maximum}\\)"
+                },
+                {
+                  "explain": "For k greater than one it is concave up.",
+                  "work": "\\(k>1:\\ y''>0,\\ \\text{minimum}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30086,24 +30186,28 @@
               "hint": "Choose \\(c=a+b\\).",
               "steps": [
                 {
-                  "explain": "Let \\(c=a+b\\), \\(x=a\\).",
-                  "work": "\\(y(a)=a^k+b^k\\)"
+                  "explain": "Take c as the sum of a and b.",
+                  "work": "\\(c=a+b\\)"
                 },
                 {
-                  "explain": "At the stationary point.",
-                  "work": "\\(y\\left(\\dfrac{c}{2}\\right)=2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                  "explain": "Find y at x equals a.",
+                  "work": "\\(y(a)=a^{k}+b^{k}\\)"
                 },
                 {
-                  "explain": "\\(a\\ne b\\) so \\(a\\ne\\dfrac c2\\). For \\(0<k<1\\) it is the only maximum.",
-                  "work": "\\(a^k+b^k<2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                  "explain": "Find y at the stationary point.",
+                  "work": "\\(y\\left(\\dfrac c2\\right)=2\\left(\\dfrac{a+b}{2}\\right)^{k}\\)"
                 },
                 {
-                  "explain": "For \\(k>1\\) it is the only minimum.",
-                  "work": "\\(a^k+b^k>2\\left(\\dfrac{a+b}{2}\\right)^k\\)"
+                  "explain": "When k is less than one this is the maximum.",
+                  "work": "\\(a^{k}+b^{k}<2\\left(\\dfrac{a+b}{2}\\right)^{k}\\)"
                 },
                 {
-                  "explain": "Divide by 2.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "When k exceeds one this is the minimum.",
+                  "work": "\\(a^{k}+b^{k}>2\\left(\\dfrac{a+b}{2}\\right)^{k}\\)"
+                },
+                {
+                  "explain": "Divide both results by two.",
+                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

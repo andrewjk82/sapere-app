@@ -3713,12 +3713,24 @@
               "hint": "Substitute into \\(P\\).",
               "steps": [
                 {
-                  "explain": "Since \\(i^4=1\\),",
-                  "work": "\\(P(iw)=w^8-\\dfrac{5}{2}w^4+1=0\\)"
+                  "explain": "Replace z by i times w in the polynomial.",
+                  "work": "\\((iw)^{8}-\\dfrac52(iw)^{4}+1\\)"
                 },
                 {
-                  "explain": "For the reciprocal,",
-                  "work": "\\(P\\left(\\dfrac{1}{w}\\right)=\\dfrac{1-\\dfrac{5}{2}w^4+w^8}{w^8}=0\\ \\blacksquare\\)"
+                  "explain": "Powers of i give one for exponents four and eight.",
+                  "work": "\\(=w^{8}-\\dfrac52w^{4}+1=0\\)"
+                },
+                {
+                  "explain": "Replace z by the reciprocal of w.",
+                  "work": "\\(P\\left(\\dfrac{1}{w}\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1\\)"
+                },
+                {
+                  "explain": "Put over a common denominator.",
+                  "work": "\\(=\\dfrac{w^{8}-\\dfrac52w^{4}+1}{w^{8}}\\)"
+                },
+                {
+                  "explain": "The numerator is zero since w is a root.",
+                  "work": "\\(=0\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3747,16 +3759,24 @@
               "hint": "Let \\(u=z^4\\).",
               "steps": [
                 {
-                  "explain": "Quadratic.",
-                  "work": "\\(u^2-\\dfrac{5}{2}u+1=0\\)"
+                  "explain": "Let u equal z to the fourth.",
+                  "work": "\\(u^{2}-\\dfrac52u+1=0\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(u=2\\ \\text{or}\\ \\dfrac{1}{2}\\)"
+                  "explain": "Solve this quadratic in u.",
+                  "work": "\\(u=2\\ \\text{or}\\ \\dfrac12\\)"
                 },
                 {
-                  "explain": "Fourth roots, using \\(iw\\).",
-                  "work": "\\(\\pm2^{\\frac{1}{4}},\\pm2^{\\frac{1}{4}}i,\\pm2^{-\\frac{1}{4}},\\pm2^{-\\frac{1}{4}}i\\)"
+                  "explain": "Take the fourth roots of two.",
+                  "work": "\\(z=\\pm2^{\\dfrac14},\\ \\pm2^{\\dfrac14}i\\)"
+                },
+                {
+                  "explain": "Take the fourth roots of one half.",
+                  "work": "\\(z=\\pm2^{-\\dfrac14},\\ \\pm2^{-\\dfrac14}i\\)"
+                },
+                {
+                  "explain": "This gives all eight roots.",
+                  "work": "\\(8\\ \\text{roots}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19751,16 +19771,24 @@
               "hint": "\\(\\omega\\) is a root of \\(z^3-1=0\\).",
               "steps": [
                 {
-                  "explain": "Root of unity.",
-                  "work": "\\(\\omega^3=1\\)"
+                  "explain": "Omega is a cube root of one.",
+                  "work": "\\(\\omega^{3}=1\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\((\\omega-1)(\\omega^2+\\omega+1)=0\\)"
+                  "explain": "Factorise the difference of cubes.",
+                  "work": "\\((\\omega-1)(\\omega^{2}+\\omega+1)=0\\)"
                 },
                 {
-                  "explain": "\\(\\omega\\ne1\\).",
-                  "work": "\\(1+\\omega+\\omega^2=0\\)"
+                  "explain": "Omega is not equal to one.",
+                  "work": "\\(\\omega-1\\ne0\\)"
+                },
+                {
+                  "explain": "So the second factor must vanish.",
+                  "work": "\\(1+\\omega+\\omega^{2}=0\\)"
+                },
+                {
+                  "explain": "State both values.",
+                  "work": "\\(\\omega^{3}=1,\\quad1+\\omega+\\omega^{2}=0\\)"
                 }
               ],
               "keyPoints": [
@@ -19794,16 +19822,24 @@
               "hint": "Reduce the powers using \\(\\omega^3=1\\).",
               "steps": [
                 {
-                  "explain": "Reduce.",
-                  "work": "\\(\\omega^4=\\omega,\\ \\omega^5=\\omega^2,\\ \\omega^7=\\omega,\\ \\omega^8=\\omega^2\\)"
+                  "explain": "Reduce powers using omega cubed.",
+                  "work": "\\(\\omega^{4}=\\omega,\\ \\omega^{5}=\\omega^{2},\\ \\omega^{7}=\\omega,\\ \\omega^{8}=\\omega^{2}\\)"
                 },
                 {
-                  "explain": "One pair.",
-                  "work": "\\((1-\\omega)(1-\\omega^2)=1-\\omega-\\omega^2+1=3\\)"
+                  "explain": "The product becomes three equal pairs.",
+                  "work": "\\([(1-\\omega)(1-\\omega^{2})]^{3}\\)"
                 },
                 {
-                  "explain": "Three pairs.",
-                  "work": "\\(3^3=27\\)"
+                  "explain": "Expand one pair.",
+                  "work": "\\(1-\\omega-\\omega^{2}+\\omega^{3}\\)"
+                },
+                {
+                  "explain": "Use that omega and its square sum to negative one.",
+                  "work": "\\(=2+1=3\\)"
+                },
+                {
+                  "explain": "Cube this value.",
+                  "work": "\\(3^{3}=27\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

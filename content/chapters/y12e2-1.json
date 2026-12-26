@@ -3496,12 +3496,24 @@
               "hint": "Modulus first.",
               "steps": [
                 {
-                  "explain": "Modulus.",
+                  "explain": "The modulus uses the real and imaginary parts.",
+                  "work": "\\(|w|=\\sqrt{a^{2}+b^{2}}\\)"
+                },
+                {
+                  "explain": "Substitute a equals negative two and b equals three.",
+                  "work": "\\(|w|=\\sqrt{(-2)^{2}+3^{2}}\\)"
+                },
+                {
+                  "explain": "Add the two squares under the root.",
                   "work": "\\(|w|=\\sqrt{4+9}=\\sqrt{13}\\)"
                 },
                 {
-                  "explain": "Reciprocal.",
-                  "work": "\\(\\dfrac{1}{\\sqrt{13}}\\)"
+                  "explain": "The question asks for the reciprocal of this modulus.",
+                  "work": "\\(\\dfrac{1}{|w|}\\)"
+                },
+                {
+                  "explain": "Substitute the modulus into the fraction.",
+                  "work": "\\(\\dfrac{1}{|w|}=\\dfrac{1}{\\sqrt{13}}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -3539,15 +3551,23 @@
               "hint": "Change the sign of the imaginary part of \\(z\\).",
               "steps": [
                 {
-                  "explain": "Conjugate.",
-                  "work": "\\(\\bar z=1-i\\)"
+                  "explain": "The conjugate changes the sign of the imaginary part.",
+                  "work": "\\(\\overline z=1-i\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\((-2+3i)(1-i)=-2+2i+3i+3\\)"
+                  "explain": "Write the product to be expanded.",
+                  "work": "\\((-2+3i)(1-i)\\)"
                 },
                 {
-                  "explain": "Collect.",
+                  "explain": "Multiply each term in the first bracket by each in the second.",
+                  "work": "\\(-2+2i+3i-3i^{2}\\)"
+                },
+                {
+                  "explain": "Replace i squared with negative one.",
+                  "work": "\\(-2+5i+3\\)"
+                },
+                {
+                  "explain": "Collect the real terms to finish.",
                   "work": "\\(1+5i\\)"
                 },
                 {
@@ -15624,11 +15644,23 @@
           "hint": "Simplify the multiplier first.",
           "steps": [
             {
-              "explain": "Multiply by the conjugate.",
-              "work": "\\(\\dfrac{(1+i)^2}{2}=\\dfrac{2i}{2}=i\\)"
+              "explain": "Multiply numerator and denominator by the conjugate.",
+              "work": "\\(\\dfrac{1+i}{1-i}\\times\\dfrac{1+i}{1+i}\\)"
             },
             {
-              "explain": "Multiplying by \\(i\\) turns through",
+              "explain": "Expand both parts of the fraction.",
+              "work": "\\(\\dfrac{(1+i)^{2}}{1+1}=\\dfrac{2i}{2}\\)"
+            },
+            {
+              "explain": "Simplify the fraction.",
+              "work": "\\(=i\\)"
+            },
+            {
+              "explain": "Multiplying by i adds a right angle to the argument.",
+              "work": "\\(\\arg i=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "So the rotation is anticlockwise by a quarter turn.",
               "work": "\\(\\dfrac{\\pi}{2}\\ \\text{anticlockwise}\\)"
             },
             {
@@ -15673,12 +15705,24 @@
               "hint": "Fourth quadrant.",
               "steps": [
                 {
-                  "explain": "Modulus.",
-                  "work": "\\(\\sqrt{2+2}=2\\)"
+                  "explain": "Find the modulus from the two parts.",
+                  "work": "\\(|z|=\\sqrt{2+2}=2\\)"
                 },
                 {
-                  "explain": "Argument.",
-                  "work": "\\(-\\dfrac{\\pi}{4}\\)"
+                  "explain": "Find the reference angle using tangent.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{\\sqrt2}{\\sqrt2}=1,\\quad\\alpha=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "The point is in the fourth quadrant.",
+                  "work": "\\(\\arg z=-\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Write the modulus argument form.",
+                  "work": "\\(z=r(\\cos\\theta+i\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Substitute both values.",
+                  "work": "\\(2\\left(\\cos\\left(-\\dfrac{\\pi}{4}\\right)+i\\sin\\left(-\\dfrac{\\pi}{4}\\right)\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15716,19 +15760,23 @@
               "hint": "De Moivre, then reduce the angle.",
               "steps": [
                 {
-                  "explain": "De Moivre.",
-                  "work": "\\(z^{21}=2^{21}\\,\\mathrm{cis}\\left(-\\dfrac{21\\pi}{4}\\right)\\)"
+                  "explain": "Apply De Moivre's theorem to the power.",
+                  "work": "\\(z^{21}=2^{21}\\mathrm{cis}\\left(-\\dfrac{21\\pi}{4}\\right)\\)"
                 },
                 {
-                  "explain": "Add \\(6\\pi\\).",
+                  "explain": "Add three full turns to the argument.",
                   "work": "\\(-\\dfrac{21\\pi}{4}+6\\pi=\\dfrac{3\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the cosine and sine of this angle.",
+                  "work": "\\(\\cos\\dfrac{3\\pi}{4}=-\\dfrac{\\sqrt2}{2},\\quad\\sin\\dfrac{3\\pi}{4}=\\dfrac{\\sqrt2}{2}\\)"
+                },
+                {
+                  "explain": "Substitute these values into the power.",
                   "work": "\\(2^{21}\\left(-\\dfrac{\\sqrt2}{2}+\\dfrac{\\sqrt2}{2}i\\right)\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the powers of two.",
                   "work": "\\(-2^{20}\\sqrt2+2^{20}\\sqrt2\\,i\\)"
                 },
                 {
@@ -31782,19 +31830,27 @@
           "hint": "The angle between the two vectors to \\(z\\) is a straight angle.",
           "steps": [
             {
-              "explain": "Write as a difference.",
+              "explain": "The argument of a quotient is a difference.",
               "work": "\\(\\arg z-\\arg(z-(1-i))=\\pi\\)"
             },
             {
-              "explain": "From \\(z\\), the points \\(0\\) and \\(1-i\\) lie in opposite directions.",
-              "work": "\\(z\\ \\text{is between them}\\)"
-            },
-            {
-              "explain": "So the locus is the open segment from \\(0\\) to \\(1-i\\).",
-              "work": "\\(\\text{A}\\)",
+              "explain": "The two vectors from the points are opposite.",
+              "work": "\\(\\text{directions differ by }\\pi\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"16.0\" y1=\"70.0\" x2=\"225.6\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"232.0,70.0 224.0,73.2 224.0,66.8\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"214.0\" x2=\"70.0\" y2=\"22.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,16.0 73.2,24.0 66.8,24.0\" fill=\"#1e293b\"/><text x=\"246.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"70.0\" y=\"8.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"70.0\" y1=\"70.0\" x2=\"160.0\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"70\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"160\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"184.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − i</text><circle cx=\"115.0\" cy=\"115.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"129.0\" y=\"111.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text></svg>"
               }
+            },
+            {
+              "explain": "So z lies on the segment joining the two points.",
+              "work": "\\(\\text{between }0\\ \\text{and}\\ 1-i\\)"
+            },
+            {
+              "explain": "The endpoints are excluded since arguments are undefined there.",
+              "work": "\\(z\\ne0,\\ z\\ne1-i\\)"
+            },
+            {
+              "explain": "That segment matches diagram A.",
+              "work": "\\(\\text{Answer: A}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31838,11 +31894,27 @@
               "hint": "Distance from a fixed point.",
               "steps": [
                 {
-                  "explain": "Centre and radius.",
-                  "work": "\\(\\text{centre }(0,2),\\ r=1\\)",
+                  "explain": "The equation gives distance from a fixed point.",
+                  "work": "\\(|z-2i|=1\\)"
+                },
+                {
+                  "explain": "The fixed point is two units up the imaginary axis.",
+                  "work": "\\(\\text{centre}(0,2)\\)"
+                },
+                {
+                  "explain": "The distance is the radius of the circle.",
+                  "work": "\\(r=1\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"210.0\" x2=\"285.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"292.0,210.0 284.0,213.2 284.0,206.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"240.0\" x2=\"160.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,12.0 163.2,20.0 156.8,20.0\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"4.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"150.0\" y=\"225.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"160\" cy=\"90\" r=\"60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"160.0\" cy=\"90.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"176.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><line x1=\"156.0\" y1=\"150.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"156.0\" y1=\"30.0\" x2=\"164.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
                   }
+                },
+                {
+                  "explain": "Write it in cartesian form.",
+                  "work": "\\(x^{2}+(y-2)^{2}=1\\)"
+                },
+                {
+                  "explain": "So the locus is this circle.",
+                  "work": "\\(\\text{circle, centre }2i,\\ \\text{radius }1\\)"
                 }
               ],
               "keyPoints": [
@@ -31871,19 +31943,31 @@
               "hint": "Draw the tangents from \\(O\\).",
               "steps": [
                 {
-                  "explain": "Tangents from \\(O\\) meet the radius at a right angle.",
-                  "work": "\\(\\sin\\alpha=\\dfrac{1}{2}\\)",
+                  "explain": "The extreme arguments come from tangents through the origin.",
+                  "work": "\\(\\text{tangent from }O\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"210.0\" x2=\"285.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"292.0,210.0 284.0,213.2 284.0,206.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"240.0\" x2=\"160.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,12.0 163.2,20.0 156.8,20.0\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"4.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"150.0\" y=\"225.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"160\" cy=\"90\" r=\"60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"160.0\" cy=\"90.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"176.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2i</text><line x1=\"156.0\" y1=\"150.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"156.0\" y1=\"30.0\" x2=\"164.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"25.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"160.0\" y1=\"210.0\" x2=\"70.0\" y2=\"54.1\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"108.0\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"160.0\" y1=\"90.0\" x2=\"108.0\" y2=\"120.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"210.0\" x2=\"250.0\" y2=\"54.1\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"212.0\" cy=\"120.0\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"160.0\" y1=\"90.0\" x2=\"212.0\" y2=\"120.0\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"256.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π∕3</text><text x=\"61.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π∕3</text></svg>"
                   }
                 },
                 {
-                  "explain": "Angle from the imaginary axis.",
+                  "explain": "In the right triangle the radius is opposite the angle.",
+                  "work": "\\(\\sin\\alpha=\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Solve for this angle.",
                   "work": "\\(\\alpha=\\dfrac{\\pi}{6}\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "The centre lies at argument one half pi.",
+                  "work": "\\(\\arg 2i=\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Add and subtract the angle from it.",
                   "work": "\\(\\dfrac{\\pi}{2}\\pm\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "State the largest and smallest values.",
+                  "work": "\\(\\dfrac{2\\pi}{3},\\quad\\dfrac{\\pi}{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
