@@ -1091,31 +1091,30 @@
           "hint": "Write \\(F=ma\\) for EACH mass in the direction it moves (the heavier 6 kg goes down, the 4 kg goes up). The tension \\(T\\) is the same on both sides (light string, smooth pulley). Add the two equations so \\(T\\) cancels.",
           "steps": [
             {
-              "explain": "Take the heavier mass going DOWN and the lighter one going UP, both with acceleration \\(a\\) (inextensible string). The forces are drawn: tension \\(T\\) (green) up on each mass, weights \\(6g\\) and \\(4g\\) (red) down.",
-              "work": "",
+              "explain": "Write the equation of motion of the six kilogram mass.",
+              "work": "\\(6g-T=6a\\quad(1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"85\" y=\"6\" width=\"90\" height=\"8\" fill=\"#cbd5e1\"/><rect x=\"122\" y=\"14\" width=\"16\" height=\"16\" fill=\"#94a3b8\"/><circle cx=\"130\" cy=\"62\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"96.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"62.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"74\" y=\"190\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><rect x=\"142\" y=\"150\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><text x=\"96.0\" y=\"212.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">6 kg</text><text x=\"164.0\" y=\"172.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">4 kg</text><line x1=\"96.0\" y1=\"190.0\" x2=\"96.0\" y2=\"155.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,150.0 99.5,158.3 92.5,158.3\" fill=\"#047857\"/><text x=\"88.0\" y=\"172.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"96.0\" y1=\"224.0\" x2=\"96.0\" y2=\"256.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,262.0 92.5,253.7 99.5,253.7\" fill=\"#dc2626\"/><text x=\"106.0\" y=\"252.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text><line x1=\"164.0\" y1=\"150.0\" x2=\"164.0\" y2=\"117.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,112.0 167.5,120.3 160.5,120.3\" fill=\"#047857\"/><text x=\"172.0\" y=\"130.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"164.0\" y1=\"184.0\" x2=\"164.0\" y2=\"216.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,222.0 160.5,213.7 167.5,213.7\" fill=\"#dc2626\"/><text x=\"174.0\" y=\"212.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4g</text><line x1=\"54.0\" y1=\"200.0\" x2=\"54.0\" y2=\"230.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"54.0,236.0 50.5,227.7 57.5,227.7\" fill=\"#d97706\"/><text x=\"46.0\" y=\"222.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"206.0\" y1=\"176.0\" x2=\"206.0\" y2=\"147.4\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"206.0,142.0 209.5,150.3 202.5,150.3\" fill=\"#d97706\"/><text x=\"214.0\" y=\"162.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text></svg>"
               }
             },
             {
-              "explain": "6 kg mass (moving down, so down is positive): weight minus tension.",
-              "work": "\\(6g-T=6a\\qquad(1)\\)"
+              "explain": "Write the equation of motion of the four kilogram mass.",
+              "work": "\\(T-4g=4a\\quad(2)\\)"
             },
             {
-              "explain": "4 kg mass (moving up, so up is positive): tension minus weight.",
-              "work": "\\(T-4g=4a\\qquad(2)\\)"
+              "explain": "Add the equations so that the tension cancels.",
+              "work": "\\(6g-4g=6a+4a\\)"
             },
             {
-              "explain": "Add (1) and (2): \\(T\\) cancels.",
-              "work": "\\(\\begin{aligned}6g-4g&=6\\mathit{a}+4\\mathit{a}\\\\ 2g&=10\\mathit{a}\\end{aligned}\\)"
+              "explain": "Simplify both sides.",
+              "work": "\\(2g=10a\\)"
             },
             {
-              "explain": "Solve for \\(a\\).",
-              "work": "\\(a=\\dfrac{2g}{10}=\\dfrac{g}{5}\\)"
-            },
-            {
-              "explain": "Check with (2): \\(T=4g+4\\cdot\\dfrac g5=\\dfrac{24g}{5}\\), and (1): \\(6g-\\dfrac{24g}{5}=\\dfrac{6g}{5}=6\\cdot\\dfrac g5\\) ✓. Option D (\\(a=g\\)) would be free fall; B and C use the wrong total mass.",
-              "work": ""
+              "explain": "Solve for the acceleration.",
+              "work": "\\(a=\\dfrac g5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"85\" y=\"6\" width=\"90\" height=\"8\" fill=\"#cbd5e1\"/><rect x=\"122\" y=\"14\" width=\"16\" height=\"16\" fill=\"#94a3b8\"/><circle cx=\"130\" cy=\"62\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"96.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"62.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"74\" y=\"190\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><rect x=\"142\" y=\"150\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><text x=\"96.0\" y=\"212.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">6 kg</text><text x=\"164.0\" y=\"172.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">4 kg</text><line x1=\"96.0\" y1=\"190.0\" x2=\"96.0\" y2=\"155.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,150.0 99.5,158.3 92.5,158.3\" fill=\"#047857\"/><text x=\"88.0\" y=\"172.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"96.0\" y1=\"224.0\" x2=\"96.0\" y2=\"256.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,262.0 92.5,253.7 99.5,253.7\" fill=\"#dc2626\"/><text x=\"106.0\" y=\"252.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text><line x1=\"164.0\" y1=\"150.0\" x2=\"164.0\" y2=\"117.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,112.0 167.5,120.3 160.5,120.3\" fill=\"#047857\"/><text x=\"172.0\" y=\"130.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"164.0\" y1=\"184.0\" x2=\"164.0\" y2=\"216.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,222.0 160.5,213.7 167.5,213.7\" fill=\"#dc2626\"/><text x=\"174.0\" y=\"212.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4g</text><line x1=\"54.0\" y1=\"200.0\" x2=\"54.0\" y2=\"230.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"54.0,236.0 50.5,227.7 57.5,227.7\" fill=\"#d97706\"/><text x=\"46.0\" y=\"222.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"206.0\" y1=\"176.0\" x2=\"206.0\" y2=\"147.4\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"206.0,142.0 209.5,150.3 202.5,150.3\" fill=\"#d97706\"/><text x=\"214.0\" y=\"162.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -7825,20 +7824,24 @@
           "hint": "Period \\(T=\\dfrac{2\\pi}{n}\\) gives \\(n\\). Starting from REST means the particle is at an extreme (amplitude) at \\(t=0\\), so use cosine.",
           "steps": [
             {
-              "explain": "Find the angular frequency from the period \\(T=2\\) s.",
-              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{n}\\\\ 2&=\\dfrac{2\\pi}{n}\\Rightarrow n=\\pi\\end{aligned}\\)"
+              "explain": "The period fixes the angular frequency.",
+              "work": "\\(2=\\dfrac{2\\pi}{n},\\qquad n=\\pi\\)"
             },
             {
-              "explain": "‘Starts from rest 2 m to the right of the origin’: at \\(t=0\\), \\(x=2\\) and \\(v=0\\). The particle is at its greatest displacement, so the amplitude is \\(a=2\\) and the centre is the origin.",
-              "work": "\\(x(0)=2,\\quad \\dot x(0)=0\\)"
+              "explain": "The particle starts at two metres from the centre.",
+              "work": "\\(x(0)=2\\)"
             },
             {
-              "explain": "At an extreme point at \\(t=0\\) the motion is \\(x=a\\cos nt\\) (cosine starts at its maximum, with zero gradient).",
+              "explain": "It starts from rest, so the velocity is zero at the start.",
+              "work": "\\(\\dot x(0)=0\\)"
+            },
+            {
+              "explain": "A cosine model starts at its largest value with zero velocity.",
               "work": "\\(x=2\\cos\\pi t\\)"
             },
             {
-              "explain": "Check the options: B has \\(n=2\\) (period \\(\\pi\\) s, wrong). C and D have centre \\(x=2\\) (not the origin) and \\(\\dot x(0)\\neq0\\) (sine starts moving): e.g. C: \\(\\dot x=2\\pi\\cos\\pi t\\), \\(\\dot x(0)=2\\pi\\neq0\\).",
-              "work": ""
+              "explain": "Check both conditions in this model.",
+              "work": "\\(x(0)=2,\\quad\\dot x(0)=0\\ \\checkmark\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -20171,16 +20174,24 @@
           "hint": "Newton’s second law: net force \\(=m\\times\\) acceleration, with acceleration \\(=\\dfrac{dv}{dt}\\). Identify the forces along the direction of motion and their SIGNS: resistance always opposes motion.",
           "steps": [
             {
-              "explain": "Choose the direction of motion as positive. Forces along this line: the thrust \\(F\\) (forward, \\(+\\)) and the resistance \\(kv^{2}\\) (backward, \\(-\\); \\(k>0\\) is the constant of proportionality).",
+              "explain": "The engine force pushes forward and the water resists backwards.",
+              "work": "\\(\\text{forces: }F\\ \\text{forward},\\ \\ kv^{2}\\ \\text{backward}\\)"
+            },
+            {
+              "explain": "The net force is the difference of the two.",
               "work": "\\(\\text{net force}=F-kv^{2}\\)"
             },
             {
-              "explain": "Newton’s second law: net force \\(=m\\,a\\) and the acceleration is \\(a=\\dfrac{dv}{dt}\\).",
+              "explain": "Newton's second law equates this with mass times acceleration.",
               "work": "\\(m\\dfrac{dv}{dt}=F-kv^{2}\\)"
             },
             {
-              "explain": "Divide by \\(m\\).",
-              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\)"
+              "explain": "Divide both sides by the mass of the submarine.",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac1m(F-kv^{2})\\)"
+            },
+            {
+              "explain": "The constant k is positive because resistance opposes the motion.",
+              "work": "\\(k>0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -20207,24 +20218,28 @@
           "hint": "The question asks for DISTANCE as the speed changes, so use acceleration in terms of \\(x\\): \\(a=v\\dfrac{dv}{dx}\\). Separate variables, integrate \\(\\displaystyle\\int\\dfrac{v}{F-kv^{2}}dv\\) (numerator \\(\\propto\\) derivative of the denominator \\(\\Rightarrow\\) logarithm), then substitute the limits.",
           "steps": [
             {
-              "explain": "Distance, so write the acceleration as a function of \\(x\\): \\(\\dfrac{dv}{dt}=v\\dfrac{dv}{dx}\\). Then use part (i).",
-              "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\ \\Rightarrow\\ \\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\)"
+              "explain": "Distance is needed, so write acceleration as v times dv over dx.",
+              "work": "\\(v\\dfrac{dv}{dx}=\\dfrac1m(F-kv^{2})\\)"
             },
             {
-              "explain": "The distance is the integral over the speed range \\(v_1\\to v_2\\).",
-              "work": "\\(x=\\displaystyle\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}\\,dv\\)"
+              "explain": "Turn the equation over so that x can be integrated.",
+              "work": "\\(\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\)"
             },
             {
-              "explain": "The derivative of the denominator \\(F-kv^{2}\\) is \\(-2kv\\), so write \\(mv=-\\dfrac{m}{2k}\\cdot(-2kv)\\) and integrate: \\(\\displaystyle\\int\\dfrac{f'}{f}=\\ln|f|\\).",
-              "work": "\\(x=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}\\)"
+              "explain": "The distance covered is found by integrating between the two given speeds.",
+              "work": "\\(x=\\int_{v_{1}}^{v_{2}}\\dfrac{mv}{F-kv^{2}}dv\\)"
             },
             {
-              "explain": "Substitute the limits (upper \\(-\\) lower) and use \\(\\ln A-\\ln B=\\ln\\dfrac AB\\). The minus sign flips the fraction.",
-              "work": "\\(\\begin{aligned}x&=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv_2^{2}\\right)-\\ln\\left(F-kv_1^{2}\\right)\\right]\\\\ &=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\end{aligned}\\)"
+              "explain": "The top is a multiple of the derivative of the bottom.",
+              "work": "\\(x=-\\dfrac{m}{2k}\\left[\\ln(F-kv^{2})\\right]_{v_{1}}^{v_{2}}\\)"
             },
             {
-              "explain": "Sense check: the submarine speeds up (\\(v_2>v_1\\)) so \\(F-kv_2^{2}<F-kv_1^{2}\\) and the fraction is \\(>1\\); its log is positive: a positive distance ✓. B finds TIME (uses \\(\\dfrac{dt}{dv}\\)); C loses the minus sign (negative distance); D forgets the factor \\(v\\) from \\(v\\dfrac{dv}{dx}\\).",
-              "work": ""
+              "explain": "Put the final speed first and subtract the value at the starting speed.",
+              "work": "\\(x=-\\dfrac{m}{2k}\\left[\\ln(F-kv_{2}^{2})-\\ln(F-kv_{1}^{2})\\right]\\)"
+            },
+            {
+              "explain": "The difference of two logarithms is the logarithm of their quotient.",
+              "work": "\\(x=\\dfrac{m}{2k}\\ln\\dfrac{F-kv_{1}^{2}}{F-kv_{2}^{2}}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -31376,28 +31391,28 @@
           "hint": "The resistance \\(mkv\\) acts opposite to the velocity, so its HORIZONTAL component is \\(-mk\\dot x\\). Horizontal equation: \\(m\\ddot x=-mk\\dot x\\). Solve for \\(\\dot x\\), then integrate to get \\(x\\), using \\(\\dot x(0)=V\\cos\\alpha\\) and \\(x(0)=0\\).",
           "steps": [
             {
-              "explain": "Resolve the resistance. It has magnitude \\(mkv\\) and acts OPPOSITE to the velocity vector, so its components are \\(-mk\\dot x\\) (horizontal) and \\(-mk\\dot y\\) (vertical). There is no horizontal gravity.",
-              "work": "\\(m\\ddot x=-mk\\dot x\\ \\Rightarrow\\ \\ddot x=-k\\dot x\\)"
+              "explain": "Only resistance acts horizontally, so the acceleration depends on speed.",
+              "work": "\\(m\\ddot x=-mk\\dot x,\\qquad\\ddot x=-k\\dot x\\)"
             },
             {
-              "explain": "Initial conditions: \\(x(0)=0\\) and \\(\\dot x(0)=V\\cos\\alpha\\) (horizontal component of the initial velocity).",
-              "work": "\\(x(0)=0,\\qquad\\dot x(0)=V\\cos\\alpha\\)"
+              "explain": "State the initial position and horizontal speed.",
+              "work": "\\(x(0)=0,\\quad\\dot x(0)=V\\cos\\alpha\\)"
             },
             {
-              "explain": "Solve \\(\\dfrac{d\\dot x}{dt}=-k\\dot x\\): separate and integrate.",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{d\\dot x}{\\dot x}&=-k\\int dt\\\\ \\ln\\dot x&=-kt+C\\\\ \\dot x&=Ae^{-kt}\\end{aligned}\\)"
+              "explain": "Separate the variables and integrate.",
+              "work": "\\(\\ln\\dot x=-kt+C\\)"
             },
             {
-              "explain": "Use \\(\\dot x(0)=V\\cos\\alpha\\): \\(A=V\\cos\\alpha\\).",
+              "explain": "Write the speed as an exponential.",
+              "work": "\\(\\dot x=Ae^{-kt}\\)"
+            },
+            {
+              "explain": "Use the initial speed to find the constant.",
               "work": "\\(\\dot x=V\\cos\\alpha\\,e^{-kt}\\)"
             },
             {
-              "explain": "Integrate to get the displacement: \\(x=-\\dfrac{V\\cos\\alpha}{k}e^{-kt}+D\\). Use \\(x(0)=0\\): \\(0=-\\dfrac{V\\cos\\alpha}{k}+D\\Rightarrow D=\\dfrac{V\\cos\\alpha}{k}\\).",
-              "work": "\\(\\begin{aligned}x&=\\dfrac{V\\cos\\alpha}{k}-\\dfrac{V\\cos\\alpha}{k}e^{-kt}\\\\ &=\\dfrac{V\\cos\\alpha}{k}\\left(1-e^{-kt}\\right)\\end{aligned}\\)"
-            },
-            {
-              "explain": "Check: \\(x(0)=0\\) ✓; as \\(t\\to\\infty\\), \\(x\\to\\dfrac{V\\cos\\alpha}{k}\\) (the body stops moving horizontally, as expected with drag). B has \\(x(0)\\ne0\\); C has the wrong units (missing \\(\\dfrac1k\\)); D is not a solution of the equation.",
-              "work": ""
+              "explain": "Integrate again from zero to get the distance.",
+              "work": "\\(x=\\dfrac{V\\cos\\alpha}{k}(1-e^{-kt})\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -32898,20 +32913,28 @@
           "hint": "Acceleration as a function of \\(x\\): use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\), integrate with respect to \\(x\\), find the constant from \\(x=0,v=1\\), then choose the correct SIGN of the square root using the initial velocity.",
           "steps": [
             {
-              "explain": "The acceleration depends on \\(x\\), so write \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+              "explain": "Write acceleration as the derivative of half v squared.",
               "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=x-1\\)"
             },
             {
-              "explain": "Integrate with respect to \\(x\\) (include the constant).",
+              "explain": "Integrate both sides with respect to x.",
               "work": "\\(\\dfrac12v^{2}=\\dfrac{x^{2}}{2}-x+c\\)"
             },
             {
-              "explain": "Initially \\(x=0\\) and \\(v=1\\): \\(\\dfrac12=0-0+c\\), so \\(c=\\dfrac12\\).",
-              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=\\dfrac{x^{2}}{2}-x+\\dfrac12\\\\ v^{2}&=x^{2}-2x+1=(1-x)^{2}\\end{aligned}\\)"
+              "explain": "The particle starts at the origin with velocity one.",
+              "work": "\\(c=\\dfrac12\\)"
             },
             {
-              "explain": "Take the square root: \\(v=\\pm(1-x)\\). Decide the sign using the initial condition: at \\(x=0\\) we need \\(v=+1\\). \\(+(1-x)=1\\) ✓ while \\(-(1-x)=-1\\) ✗.",
-              "work": "\\(\\dot x=1-x\\)"
+              "explain": "Multiply by two and recognise a perfect square.",
+              "work": "\\(v^{2}=x^{2}-2x+1=(1-x)^{2}\\)"
+            },
+            {
+              "explain": "The initial velocity is positive, so choose this sign.",
+              "work": "\\(v=1-x\\)"
+            },
+            {
+              "explain": "So the velocity of the particle is as required.",
+              "work": "\\(\\dot x=1-x\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -32944,24 +32967,28 @@
           "hint": "\\(\\dfrac{dx}{dt}=1-x\\) is separable: \\(\\displaystyle\\int\\dfrac{dx}{1-x}=\\int dt\\). Use \\(x=0\\) at \\(t=0\\) to find the constant. Then make \\(x\\) the subject.",
           "steps": [
             {
-              "explain": "Separate the variables.",
-              "work": "\\(\\dfrac{dx}{dt}=1-x\\ \\Rightarrow\\ \\displaystyle\\int\\dfrac{dx}{1-x}=\\int dt\\)"
+              "explain": "Write velocity as the rate of change of position.",
+              "work": "\\(\\dfrac{dx}{dt}=1-x\\)"
             },
             {
-              "explain": "Integrate. Note \\(\\displaystyle\\int\\dfrac{dx}{1-x}=-\\ln|1-x|\\) (the derivative of \\(1-x\\) is \\(-1\\)).",
+              "explain": "Separate the variables so each side has one.",
+              "work": "\\(\\int\\dfrac{dx}{1-x}=\\int dt\\)"
+            },
+            {
+              "explain": "Integrate, noting the minus sign from the inner derivative.",
               "work": "\\(-\\ln|1-x|=t+c\\)"
             },
             {
-              "explain": "At \\(t=0\\), \\(x=0\\): \\(-\\ln1=0=c\\).",
+              "explain": "The particle starts at the origin, which gives zero constant.",
               "work": "\\(-\\ln|1-x|=t\\)"
             },
             {
-              "explain": "Make \\(x\\) the subject: \\(\\ln|1-x|=-t\\), so \\(|1-x|=e^{-t}\\). Since \\(x=0\\) initially, \\(1-x=1>0\\), and it stays positive (\\(e^{-t}>0\\)), so \\(1-x=e^{-t}\\).",
-              "work": "\\(\\begin{aligned}1-x&=e^{-t}\\\\ x&=1-e^{-t}\\end{aligned}\\)"
+              "explain": "Exponentiate both sides.",
+              "work": "\\(1-x=e^{-t}\\)"
             },
             {
-              "explain": "Check: \\(x(0)=1-1=0\\) ✓; \\(\\dot x=e^{-t}=1-x\\) ✓; \\(\\dot x(0)=1\\) ✓. B has \\(x(0)=0\\) but \\(\\dot x=-e^{-t}\\) (wrong direction); C has \\(x(0)=2\\); D grows without bound and has the wrong sign.",
-              "work": ""
+              "explain": "Rearrange to make x the subject.",
+              "work": "\\(x=1-e^{-t}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -32998,20 +33025,24 @@
           "hint": "The limiting position is the value \\(x\\) approaches as \\(t\\to\\infty\\). Find \\(\\lim_{t\\to\\infty}e^{-t}\\).",
           "steps": [
             {
-              "explain": "Let \\(t\\to\\infty\\) in \\(x=1-e^{-t}\\).",
-              "work": "\\(\\displaystyle\\lim_{t\\to\\infty}x=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)\\)"
+              "explain": "The limiting position is the value as time grows large.",
+              "work": "\\(\\lim_{t\\to\\infty}x=\\lim_{t\\to\\infty}(1-e^{-t})\\)"
             },
             {
-              "explain": "\\(e^{-t}=\\dfrac{1}{e^{t}}\\to0\\) as \\(t\\to\\infty\\).",
-              "work": "\\(=1-0=1\\)"
+              "explain": "The exponential term dies away to zero.",
+              "work": "\\(e^{-t}\\to0\\)"
             },
             {
-              "explain": "Cross-check with the velocity: \\(\\dot x=1-x\\) and as \\(x\\to1\\), \\(\\dot x\\to0\\): the particle slows and stops at \\(x=1\\) (the equilibrium of \\(\\ddot x=x-1\\) with zero velocity). It never passes \\(x=1\\) (\\(1-x=e^{-t}>0\\)).",
-              "work": ""
+              "explain": "So the position approaches one.",
+              "work": "\\(\\lim_{t\\to\\infty}x=1-0=1\\)"
             },
             {
-              "explain": "So the particle approaches \\(x=1\\) from below and never reaches it: limiting position \\(x=1\\). The others are not approached by \\(1-e^{-t}\\).",
-              "work": ""
+              "explain": "The particle gets arbitrarily close but never reaches it.",
+              "work": "\\(x<1\\)"
+            },
+            {
+              "explain": "State the limiting position.",
+              "work": "\\(x=1\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",

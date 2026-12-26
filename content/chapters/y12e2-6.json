@@ -3637,24 +3637,24 @@
           "hint": "Do all three parts of a substitution: (1) \\(dx\\) in terms of \\(du\\), (2) the integrand, (3) NEW limits. Then split \\(\\dfrac{1}{u(u-1)}\\) into partial fractions.",
           "steps": [
             {
-              "explain": "Differentiate \\(u=1+e^{x}\\) and express \\(dx\\) using \\(e^{x}=u-1\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{du}{dx}&=e^{x}=u-1\\\\ dx&=\\dfrac{du}{u-1}\\end{aligned}\\)"
+              "explain": "Differentiate the substitution and express it in terms of u.",
+              "work": "\\(\\dfrac{du}{dx}=e^{x}=u-1,\\qquad dx=\\dfrac{du}{u-1}\\)"
             },
             {
-              "explain": "Change the limits: \\(x=0\\Rightarrow u=1+e^{0}=2\\); \\(x=\\ln2\\Rightarrow u=1+e^{\\ln2}=1+2=3\\).",
-              "work": "\\(x:0\\to\\ln2\\ \\Longrightarrow\\ u:2\\to3\\)"
+              "explain": "Change the limits to values of u.",
+              "work": "\\(x=0\\to u=2,\\quad x=\\ln2\\to u=3\\)"
             },
             {
-              "explain": "Substitute into the integrand (\\(1+e^{x}=u\\)).",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\ln2}\\dfrac{1}{1+e^{x}}\\,dx&=\\int_{2}^{3}\\dfrac{1}{u}\\cdot\\dfrac{1}{u-1}\\,du\\\\ &=\\int_{2}^{3}\\dfrac{1}{u(u-1)}\\,du\\end{aligned}\\)"
+              "explain": "Substitute everything into the integral.",
+              "work": "\\(\\int_{2}^{3}\\dfrac1u\\times\\dfrac{du}{u-1}\\)"
             },
             {
-              "explain": "Partial fractions: \\(\\dfrac{1}{u(u-1)}=\\dfrac{A}{u}+\\dfrac{B}{u-1}\\Rightarrow1=A(u-1)+Bu\\). Put \\(u=0\\): \\(1=-A\\Rightarrow A=-1\\). Put \\(u=1\\): \\(1=B\\).",
-              "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac{1}{u}\\)"
+              "explain": "Split the product into partial fractions.",
+              "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac1u\\)"
             },
             {
-              "explain": "Therefore the integral is \\(\\displaystyle\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\). Option A keeps the OLD limits \\(0\\) to \\(\\ln2\\) (wrong), B has the signs swapped, C has the wrong lower limit \\(1\\).",
-              "work": ""
+              "explain": "Write the integral in the final form.",
+              "work": "\\(\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac1u\\right)du\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -3685,16 +3685,24 @@
           "hint": "Write \\(\\sec\\theta=(\\cos\\theta)^{-1}\\) and use the chain rule: \\(\\dfrac{d}{d\\theta}u^{-1}=-u^{-2}\\dfrac{du}{d\\theta}\\) with \\(u=\\cos\\theta\\), \\(\\dfrac{du}{d\\theta}=-\\sin\\theta\\).",
           "steps": [
             {
-              "explain": "Rewrite \\(\\sec\\theta\\) as a power of cosine.",
+              "explain": "Write secant as a negative power of cosine.",
               "work": "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\)"
             },
             {
-              "explain": "Chain rule with \\(u=\\cos\\theta\\): \\(\\dfrac{d}{d\\theta}u^{-1}=-u^{-2}\\cdot\\dfrac{du}{d\\theta}\\) and \\(\\dfrac{du}{d\\theta}=-\\sin\\theta\\).",
-              "work": "\\(\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot(-\\sin\\theta)=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}\\)"
+              "explain": "Differentiate with the chain rule.",
+              "work": "\\(\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}(-\\sin\\theta)\\)"
             },
             {
-              "explain": "Split \\(\\cos^{2}\\theta=\\cos\\theta\\cdot\\cos\\theta\\) to recognise \\(\\sec\\theta\\) and \\(\\tan\\theta\\).",
-              "work": "\\(\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)"
+              "explain": "The two negative signs cancel each other.",
+              "work": "\\(=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}\\)"
+            },
+            {
+              "explain": "Split into two fractions with cosine on each.",
+              "work": "\\(=\\dfrac{1}{\\cos\\theta}\\times\\dfrac{\\sin\\theta}{\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Rename each fraction to finish.",
+              "work": "\\(=\\sec\\theta\\tan\\theta\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -3727,20 +3735,24 @@
           "hint": "With \\(x=\\sec\\theta-1\\): \\(x+1=\\sec\\theta\\), \\(x^{2}+2x=(x+1)^{2}-1=\\sec^{2}\\theta-1=\\tan^{2}\\theta\\), and \\(dx=\\sec\\theta\\tan\\theta\\,d\\theta\\) (part (i)). Don't forget to change the limits.",
           "steps": [
             {
-              "explain": "Express every part in \\(\\theta\\). \\(x+1=\\sec\\theta\\). Complete the square: \\(x^{2}+2x=(x+1)^{2}-1=\\sec^{2}\\theta-1=\\tan^{2}\\theta\\), so \\(\\sqrt{x^{2}+2x}=\\tan\\theta\\) (\\(\\theta\\) acute, \\(\\tan\\theta>0\\)). From part (i): \\(dx=\\sec\\theta\\tan\\theta\\,d\\theta\\).",
-              "work": "\\(\\begin{aligned}x+1&=\\sec\\theta\\\\ \\sqrt{x^{2}+2x}&=\\tan\\theta\\\\ dx&=\\sec\\theta\\tan\\theta\\,d\\theta\\end{aligned}\\)"
+              "explain": "Use the substitution to express each part in theta.",
+              "work": "\\(x+1=\\sec\\theta,\\quad\\sqrt{x^{2}+2x}=\\tan\\theta,\\quad dx=\\sec\\theta\\tan\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "New limits: \\(x=\\sqrt2-1\\Rightarrow\\sec\\theta=\\sqrt2\\Rightarrow\\cos\\theta=\\dfrac{1}{\\sqrt2}\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\). \\(x=1\\Rightarrow\\sec\\theta=2\\Rightarrow\\cos\\theta=\\dfrac12\\Rightarrow\\theta=\\dfrac{\\pi}{3}\\).",
-              "work": "\\(x:\\ \\sqrt2-1\\to1\\ \\Longrightarrow\\ \\theta:\\ \\dfrac{\\pi}{4}\\to\\dfrac{\\pi}{3}\\)"
+              "explain": "Change the limits to angles.",
+              "work": "\\(x=\\sqrt2-1\\to\\theta=\\dfrac{\\pi}{4},\\quad x=1\\to\\theta=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Substitute: \\(\\sec\\theta\\tan\\theta\\) cancels completely.",
-              "work": "\\(\\begin{aligned}\\int\\dfrac{2}{(x+1)\\sqrt{x^{2}+2x}}dx&=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{2}{\\sec\\theta\\cdot\\tan\\theta}\\cdot\\sec\\theta\\tan\\theta\\,d\\theta\\\\ &=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}2\\,d\\theta\\end{aligned}\\)"
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{2\\sec\\theta\\tan\\theta}{\\sec\\theta\\tan\\theta}d\\theta\\)"
+            },
+            {
+              "explain": "Everything cancels apart from the constant two.",
+              "work": "\\(=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}2\\,d\\theta\\)"
             },
             {
               "explain": "Integrate and substitute the limits.",
-              "work": "\\(\\begin{aligned}\\left[2\\theta\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}&=2\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=2\\cdot\\dfrac{\\pi}{12}\\\\ &=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+              "work": "\\(2\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{6}\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor \\(2\\); C and D use a wrong limit (e.g. \\(\\theta=0\\) or \\(\\dfrac{\\pi}{2}\\)).",
@@ -10862,24 +10874,24 @@
           "hint": "Multiply both sides by \\((x-2)^{2}(x-1)\\), then substitute convenient values: \\(x=2\\) kills \\(A\\) and \\(C\\); \\(x=1\\) kills \\(A\\) and \\(B\\). Use the \\(x^{2}\\) coefficient for \\(A\\).",
           "steps": [
             {
-              "explain": "Multiply through by \\((x-2)^{2}(x-1)\\) to clear the denominators.",
+              "explain": "Multiply through by the whole denominator.",
               "work": "\\(x=A(x-2)(x-1)+B(x-1)+C(x-2)^{2}\\)"
             },
             {
-              "explain": "Put \\(x=2\\): the terms with \\(A\\) and \\(C\\) vanish.",
-              "work": "\\(\\begin{aligned}2&=B(1)\\\\ B&=2\\end{aligned}\\)"
+              "explain": "Put x equal to two to isolate the second constant.",
+              "work": "\\(2=B(1),\\quad B=2\\)"
             },
             {
-              "explain": "Put \\(x=1\\): the terms with \\(A\\) and \\(B\\) vanish.",
-              "work": "\\(\\begin{aligned}1&=C(-1)^{2}\\\\ C&=1\\end{aligned}\\)"
+              "explain": "Put x equal to one to isolate the third constant.",
+              "work": "\\(1=C(-1)^{2},\\quad C=1\\)"
             },
             {
-              "explain": "Compare coefficients of \\(x^{2}\\): the left side has none, the right has \\(A+C\\).",
-              "work": "\\(\\begin{aligned}0&=\\mathit{A}+C\\\\ \\mathit{A}&=-1\\end{aligned}\\)"
+              "explain": "Compare the coefficients of x squared on both sides.",
+              "work": "\\(0=A+C,\\quad A=-1\\)"
             },
             {
-              "explain": "Check with \\(x=0\\): LHS \\(=0\\). RHS \\(=A(-2)(-1)+B(-1)+C(4)=2A-B+4C=-2-2+4=0\\) ✓.",
-              "work": "\\(A=-1,\\quad B=2,\\quad C=1\\)"
+              "explain": "These are the three constants that satisfy the identity for every x.",
+              "work": "\\(A=-1,\\ B=2,\\ C=1\\)"
             },
             {
               "explain": "Why not the others: the signs of \\(A\\) and \\(C\\) must satisfy \\(A+C=0\\) with \\(C=1\\); options with \\(C=-1\\) fail \\(x=1\\), and B must be \\(+2\\) (from \\(x=2\\)).",
@@ -10920,24 +10932,28 @@
           "hint": "Use part (i) to split the integrand. Integrate each piece: \\(\\displaystyle\\int\\dfrac{k}{(x-2)^{2}}dx=-\\dfrac{k}{x-2}\\) (the power rule), and combine the logs. Then substitute the limits \\(4\\) and \\(3\\) (upper minus lower).",
           "steps": [
             {
-              "explain": "Use part (i): \\(A=-1,\\ B=2,\\ C=1\\).",
-              "work": "\\(\\dfrac{x}{(x-2)^{2}(x-1)}=\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\)"
+              "explain": "Write the integrand with the constants from the previous part.",
+              "work": "\\(\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\)"
             },
             {
-              "explain": "Integrate each term. \\(\\displaystyle\\int\\dfrac{-1}{x-2}dx=-\\ln|x-2|\\); \\(\\displaystyle\\int2(x-2)^{-2}dx=-\\dfrac{2}{x-2}\\) (power rule, \\(\\int u^{-2}du=-u^{-1}\\)); \\(\\displaystyle\\int\\dfrac{1}{x-1}dx=\\ln|x-1|\\).",
-              "work": "\\(\\left[-\\ln|x-2|-\\dfrac{2}{x-2}+\\ln|x-1|\\right]_{3}^{4}=\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}\\)"
+              "explain": "Integrate each term separately.",
+              "work": "\\(\\left[-\\ln|x-2|-\\dfrac{2}{x-2}+\\ln|x-1|\\right]_{3}^{4}\\)"
             },
             {
-              "explain": "Upper limit \\(x=4\\): \\(\\ln\\dfrac{3}{2}-\\dfrac{2}{2}=\\ln\\dfrac32-1\\).",
+              "explain": "Combine the two logarithms into one.",
+              "work": "\\(\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}\\)"
+            },
+            {
+              "explain": "Evaluate at the upper limit of four.",
               "work": "\\(\\ln\\dfrac32-1\\)"
             },
             {
-              "explain": "Lower limit \\(x=3\\): \\(\\ln\\dfrac{2}{1}-\\dfrac{2}{1}=\\ln2-2\\).",
+              "explain": "Evaluate at the lower limit of three.",
               "work": "\\(\\ln2-2\\)"
             },
             {
-              "explain": "Subtract (upper \\(-\\) lower) and use \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
-              "work": "\\(\\begin{aligned}&\\left(\\ln\\dfrac32-1\\right)-\\left(\\ln2-2\\right)\\\\ =&\\ln\\dfrac{3}{2}-\\ln2+1=\\ln\\left(\\dfrac{3}{2}\\cdot\\dfrac12\\right)+1\\\\ =&\\ln\\dfrac34+1\\end{aligned}\\)"
+              "explain": "Subtract the lower value from the upper value.",
+              "work": "\\(\\ln\\dfrac32-\\ln2+1=\\ln\\dfrac34+1\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B and D integrate \\(\\dfrac{2}{(x-2)^{2}}\\) to \\(+\\dfrac{2}{x-2}\\) (sign error: the antiderivative of \\((x-2)^{-2}\\) is \\(-(x-2)^{-1}\\)); C has the log ratio upside-down.",
@@ -16068,20 +16084,24 @@
           "hint": "The quadratic has no real roots (\\(\\Delta<0\\)), so COMPLETE THE SQUARE and use \\(\\displaystyle\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Check the discriminant: \\(\\Delta=2^{2}-4(1)(3)=-8<0\\), so it does not factorise. Complete the square.",
-              "work": "\\(\\begin{aligned}x^{2}+2x+3&=(x+1)^{2}-1+3\\\\ &=(x+1)^{2}+2\\end{aligned}\\)"
+              "explain": "Complete the square in the denominator.",
+              "work": "\\(x^{2}+2x+3=(x+1)^{2}+2\\)"
             },
             {
-              "explain": "Rewrite the integral in the form \\(\\dfrac{1}{u^{2}+a^{2}}\\) with \\(u=x+1\\) and \\(a^{2}=2\\), \\(a=\\sqrt2\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{dx}{(x+1)^{2}+(\\sqrt2)^{2}}\\)"
+              "explain": "This matches the standard inverse tangent pattern.",
+              "work": "\\(\\int\\dfrac{dx}{(x+1)^{2}+(\\sqrt2)^{2}}\\)"
             },
             {
-              "explain": "Use the standard integral \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}+c\\) (\\(du=dx\\) since \\(u=x+1\\)).",
-              "work": "\\(=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt2}\\right)+c\\)"
+              "explain": "Identify the variable and constant in the pattern.",
+              "work": "\\(u=x+1,\\quad a=\\sqrt2\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\right]=\\dfrac{1}{\\sqrt2}\\cdot\\dfrac{\\dfrac{1}{\\sqrt2}}{1+\\dfrac{(x+1)^{2}}{2}}=\\dfrac{1}{2+(x+1)^{2}}\\) ✓.",
-              "work": ""
+              "explain": "Apply the standard integral.",
+              "work": "\\(=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}+c\\)"
+            },
+            {
+              "explain": "Differentiating returns the original fraction, which checks it.",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\right)=\\dfrac{1}{(x+1)^{2}+2}\\)"
             },
             {
               "explain": "Why not the others: B and C have the wrong coefficient (the factor must be \\(\\dfrac{1}{a}=\\dfrac{1}{\\sqrt2}\\)); D is the integral of \\(\\dfrac{2x+2}{x^{2}+2x+3}\\), which needs the numerator to be the derivative of the denominator.",
@@ -27884,20 +27904,24 @@
           "hint": "Factor out \\(\\tan^{n-2}x\\) from both terms. Then use \\(\\tan^{2}x+1=\\sec^{2}x\\) and note \\(\\sec^{2}x\\) is the derivative of \\(\\tan x\\): \\(\\displaystyle\\int\\tan^{k}x\\sec^{2}x\\,dx=\\dfrac{\\tan^{k+1}x}{k+1}\\).",
           "steps": [
             {
-              "explain": "Add the two integrals and factor out \\(\\tan^{n-2}x\\).",
-              "work": "\\(\\begin{aligned}I_n+I_{n-2}&=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\left(\\tan^{n}x+\\tan^{n-2}x\\right)dx\\\\ &=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\left(\\tan^{2}x+1\\right)dx\\end{aligned}\\)"
+              "explain": "Add the two integrals into one, since the limits agree.",
+              "work": "\\(I_{n}+I_{n-2}=\\int_{0}^{\\frac{\\pi}{4}}(\\tan^{n}x+\\tan^{n-2}x)\\,dx\\)"
             },
             {
-              "explain": "Pythagorean identity: \\(\\tan^{2}x+1=\\sec^{2}x\\).",
-              "work": "\\(=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,\\sec^{2}x\\,dx\\)"
+              "explain": "Take out the common power of tangent.",
+              "work": "\\(=\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^{2}x+1)\\,dx\\)"
             },
             {
-              "explain": "Reverse chain rule: with \\(u=\\tan x\\), \\(du=\\sec^{2}x\\,dx\\) the integral is \\(\\displaystyle\\int u^{n-2}du=\\dfrac{u^{n-1}}{n-1}\\).",
-              "work": "\\(=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}\\)"
+              "explain": "Use the Pythagorean identity to turn the bracket into secant squared.",
+              "work": "\\(=\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^{2}x\\,dx\\)"
             },
             {
-              "explain": "Substitute the limits: \\(\\tan\\dfrac{\\pi}{4}=1\\) and \\(\\tan0=0\\) (and \\(n-1\\ge2>0\\), so \\(0^{n-1}=0\\)).",
-              "work": "\\(=\\dfrac{1^{n-1}-0^{n-1}}{n-1}=\\dfrac{1}{n-1}\\)"
+              "explain": "Secant squared is the derivative of tangent, so integrate the power.",
+              "work": "\\(=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_{0}^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "At the upper limit tangent is one and at zero it is zero.",
+              "work": "\\(=\\dfrac{1}{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27930,28 +27954,28 @@
           "hint": "Rearrange \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\) and apply it repeatedly: \\(I_7\\to I_5\\to I_3\\to I_1\\). Evaluate \\(I_1=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx\\) directly.",
           "steps": [
             {
-              "explain": "Rearrange the recurrence: \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\).",
-              "work": "\\(I_7=\\dfrac16-I_5,\\quad I_5=\\dfrac14-I_3,\\quad I_3=\\dfrac12-I_1\\)"
+              "explain": "Apply the reduction repeatedly, starting at seven.",
+              "work": "\\(I_{7}=\\dfrac16-I_{5},\\quad I_{5}=\\dfrac14-I_{3},\\quad I_{3}=\\dfrac12-I_{1}\\)"
             },
             {
-              "explain": "Base case: \\(I_1=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx=\\left[-\\ln|\\cos x|\\right]_0^{\\frac{\\pi}{4}}=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1=\\ln\\sqrt2=\\dfrac12\\ln2\\).",
-              "work": "\\(I_1=\\dfrac12\\ln2\\)"
+              "explain": "Evaluate the first integral as a logarithm.",
+              "work": "\\(I_{1}=\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Work upwards. \\(I_3=\\dfrac12-\\dfrac12\\ln2\\).",
-              "work": "\\(I_3=\\dfrac12-\\dfrac12\\ln2\\)"
+              "explain": "Substitute into the third integral.",
+              "work": "\\(I_{3}=\\dfrac12-\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "\\(I_5=\\dfrac14-I_3=\\dfrac14-\\dfrac12+\\dfrac12\\ln2\\).",
-              "work": "\\(I_5=-\\dfrac14+\\dfrac12\\ln2\\)"
+              "explain": "Substitute into the fifth integral.",
+              "work": "\\(I_{5}=-\\dfrac14+\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "\\(I_7=\\dfrac16-I_5=\\dfrac16+\\dfrac14-\\dfrac12\\ln2\\) and \\(\\dfrac16+\\dfrac14=\\dfrac{2}{12}+\\dfrac{3}{12}=\\dfrac{5}{12}\\).",
-              "work": "\\(I_7=\\dfrac{5}{12}-\\dfrac12\\ln2\\approx0.0701\\)"
+              "explain": "Substitute into the seventh integral.",
+              "work": "\\(I_{7}=\\dfrac16+\\dfrac14-\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Sense check: \\(0<\\tan^{7}x\\le1\\) and it is tiny until \\(x\\) is near \\(\\dfrac{\\pi}{4}\\), so \\(I_7\\) is a small positive number \\(\\approx0.07\\) ✓. B has the wrong sign on \\(\\ln2\\) (it would exceed the possible value); C and D skip steps of the recurrence.",
-              "work": ""
+              "explain": "Add the fractions to finish.",
+              "work": "\\(I_{7}=\\dfrac{5}{12}-\\dfrac12\\ln2\\approx0.0701\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",

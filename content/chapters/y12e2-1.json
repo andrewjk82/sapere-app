@@ -12632,31 +12632,38 @@
           "hint": "Write \\(\\overline z\\) first, add 1, then FACTOR the denominator so that \\(a\\) cancels. Then convert the result to mod-arg form by finding which quadrant it is in.",
           "steps": [
             {
-              "explain": "Conjugate of \\(z=-(2a+1)+2ai\\): change the sign of the imaginary part.",
-              "work": "\\(\\overline z=-(2a+1)-2ai\\)"
-            },
-            {
-              "explain": "Add 1 and factor out \\(-2a\\).",
-              "work": "\\(\\begin{aligned}1+\\overline z&=1-2\\mathit{a}-1-2ai=-2\\mathit{a}-2ai\\\\ &=-2\\mathit{a}(1+i)\\end{aligned}\\)"
-            },
-            {
-              "explain": "Divide: the non-zero constant \\(a\\) cancels (this is why \\(a\\neq0\\) is given).",
-              "work": "\\(\\begin{aligned}\\dfrac{4\\mathit{a}}{1+\\overline z}&=\\dfrac{4\\mathit{a}}{-2\\mathit{a}(1+i)}=\\dfrac{-2}{1+i}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Realise the denominator: multiply top and bottom by \\(1-i\\), using \\((1+i)(1-i)=2\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{-2}{1+i}\\times\\dfrac{1-i}{1-i}&=\\dfrac{-2(1-i)}{2}\\\\ &=-1+i\\end{aligned}\\)"
-            },
-            {
-              "explain": "Convert \\(-1+i\\) to mod-arg form: it lies in the SECOND quadrant (green arrow). \\(|{-1+i}|=\\sqrt{1+1}=\\sqrt2\\) and the angle from the positive real axis (orange arc) is \\(\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\).",
-              "work": "\\(\\begin{aligned}\\left|-1+i\\right|&=\\sqrt2\\\\ \\arg(-1+i)&=\\dfrac{3\\pi}{4}\\end{aligned}\\)",
+              "explain": "The conjugate of z changes the sign of the imaginary part only.",
+              "work": "\\(\\bar z=-(2a+1)-2ai\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"236.0\" x2=\"34.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"72.7\" y1=\"236.0\" x2=\"72.7\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"111.3\" y1=\"236.0\" x2=\"111.3\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"236.0\" x2=\"150.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"188.7\" y1=\"236.0\" x2=\"188.7\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"227.3\" y1=\"236.0\" x2=\"227.3\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"236.0\" x2=\"266.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"211.5\" x2=\"266.0\" y2=\"211.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"170.8\" x2=\"266.0\" y2=\"170.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"130.0\" x2=\"266.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"89.2\" x2=\"266.0\" y2=\"89.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"48.5\" x2=\"266.0\" y2=\"48.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"130.0\" x2=\"269.8\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,130.0 267.6,132.7 267.6,127.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"236.0\" x2=\"150.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.7,22.4 147.3,22.4\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"145.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"150.0\" y1=\"130.0\" x2=\"115.0\" y2=\"93.1\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"111.3,89.2 119.6,92.8 114.5,97.7\" fill=\"#047857\"/><circle cx=\"111.3\" cy=\"89.2\" r=\"3.6\" fill=\"#047857\"/><text x=\"101.3\" y=\"81.2\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i</text><path d=\"M176.0,130.0 A26,26 0 0 0 131.6,111.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"158.0\" y=\"88.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135°</text><line x1=\"150.0\" y1=\"130.0\" x2=\"219.6\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>"
               }
             },
             {
-              "explain": "So the result is \\(\\sqrt2\\,\\text{cis}\\dfrac{3\\pi}{4}\\). Option A has the right modulus but the angle of \\(1+i\\) (first quadrant); C has the angle in the THIRD quadrant; D has modulus 1.",
-              "work": ""
+              "explain": "Add one to the conjugate so that the constant terms combine.",
+              "work": "\\(1+\\bar z=1-2a-1-2ai=-2a-2ai\\)"
+            },
+            {
+              "explain": "Take out the common factor, which makes the denominator simple.",
+              "work": "\\(1+\\bar z=-2a(1+i)\\)"
+            },
+            {
+              "explain": "The non zero factor of a cancels between the top and the bottom.",
+              "work": "\\(\\dfrac{4a}{1+\\bar z}=\\dfrac{4a}{-2a(1+i)}=\\dfrac{-2}{1+i}\\)"
+            },
+            {
+              "explain": "Multiply by the conjugate to remove i from the denominator.",
+              "work": "\\(\\dfrac{-2}{1+i}\\times\\dfrac{1-i}{1-i}=\\dfrac{-2(1-i)}{2}=-1+i\\)"
+            },
+            {
+              "explain": "Find the modulus and the second quadrant argument of this number.",
+              "work": "\\(|-1+i|=\\sqrt2,\\quad\\arg(-1+i)=\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "So the number has this modulus argument form.",
+              "work": "\\(\\sqrt2\\left(\\cos\\dfrac{3\\pi}{4}+i\\sin\\dfrac{3\\pi}{4}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 260\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"236.0\" x2=\"34.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"72.7\" y1=\"236.0\" x2=\"72.7\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"111.3\" y1=\"236.0\" x2=\"111.3\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"236.0\" x2=\"150.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"188.7\" y1=\"236.0\" x2=\"188.7\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"227.3\" y1=\"236.0\" x2=\"227.3\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.0\" y1=\"236.0\" x2=\"266.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"211.5\" x2=\"266.0\" y2=\"211.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"170.8\" x2=\"266.0\" y2=\"170.8\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"130.0\" x2=\"266.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"89.2\" x2=\"266.0\" y2=\"89.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"48.5\" x2=\"266.0\" y2=\"48.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"130.0\" x2=\"269.8\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,130.0 267.6,132.7 267.6,127.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"236.0\" x2=\"150.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.7,22.4 147.3,22.4\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"145.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"150.0\" y1=\"130.0\" x2=\"115.0\" y2=\"93.1\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"111.3,89.2 119.6,92.8 114.5,97.7\" fill=\"#047857\"/><circle cx=\"111.3\" cy=\"89.2\" r=\"3.6\" fill=\"#047857\"/><text x=\"101.3\" y=\"81.2\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i</text><path d=\"M176.0,130.0 A26,26 0 0 0 131.6,111.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"158.0\" y=\"88.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135°</text><line x1=\"150.0\" y1=\"130.0\" x2=\"219.6\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -22288,31 +22295,34 @@
           "hint": "Multiplying adds arguments; adding or subtracting uses the parallelogram/triangle rule. Test each statement against the picture: where would \\(z+w\\), \\(z-w\\), \\(zw\\) and \\(uw\\) have to lie?",
           "steps": [
             {
-              "explain": "Read the picture: \\(w\\) is in quadrant 1 (\\(0<\\arg w<\\dfrac{\\pi}{2}\\)), \\(z\\) is in quadrant 2 (\\(\\dfrac{\\pi}{2}<\\arg z<\\pi\\)), \\(u\\) is on the negative real axis (\\(\\arg u=\\pi\\)).",
-              "work": ""
-            },
-            {
-              "explain": "Test \\(u=z+w\\) (options A and C). \\(z\\) is up-left and \\(w\\) is up-right: BOTH have positive imaginary part, so \\(z+w\\) has positive imaginary part and cannot lie on the real axis. So \\(u=z+w\\) is impossible: A and C are out.",
-              "work": "\\(\\operatorname{Im}(z+w)=\\operatorname{Im}z+\\operatorname{Im}w>0\\)"
-            },
-            {
-              "explain": "Test \\(u=z-w\\) (green arrow from \\(w\\) to \\(z\\)). \\(z\\) and \\(w\\) have about the SAME imaginary part, so \\(z-w\\) is nearly horizontal and points left: it can be a negative real number. It is possible.",
-              "work": "\\(u=z-w\\ \\Rightarrow\\ \\operatorname{Im}z=\\operatorname{Im}w\\ \\text{possible}\\)",
+              "explain": "Read the quadrants of the three numbers from the diagram.",
+              "work": "\\(w\\ \\text{first},\\ z\\ \\text{second},\\ u\\ \\text{negative real}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"150.0\" x2=\"325.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330.0,150.0 323.6,152.7 323.6,147.3\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"24.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 192.7,26.4 187.3,26.4\" fill=\"#1e293b\"/><text x=\"325.0\" y=\"168.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"205.0\" y=\"26.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"190.0\" y1=\"150.0\" x2=\"125.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"251.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"80.0\" x2=\"130.4\" y2=\"80.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"125.0,80.0 133.3,76.5 133.3,83.5\" fill=\"#047857\"/><text x=\"188.0\" y=\"72.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z − w</text><line x1=\"65.0\" y1=\"150.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"125.0\" cy=\"80.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"251.0\" cy=\"80.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"65.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"76.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"260.0\" y=\"76.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"65.0\" y=\"169.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><text x=\"190.0\" y=\"168.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
               }
             },
             {
-              "explain": "Test \\(z=uw\\) (option D): \\(\\arg(uw)=\\arg u+\\arg w=\\pi+\\arg w>\\pi\\) (third quadrant), but \\(z\\) is in the SECOND quadrant. Impossible.",
+              "explain": "Adding two numbers above the real axis keeps a positive imaginary part.",
+              "work": "\\(\\operatorname{Im}(z+w)=\\operatorname{Im}z+\\operatorname{Im}w>0\\)"
+            },
+            {
+              "explain": "A difference can be real and negative when the heights of z and w are equal.",
+              "work": "\\(u=z-w\\ \\Rightarrow\\ \\operatorname{Im}z=\\operatorname{Im}w\\)"
+            },
+            {
+              "explain": "The product of u with w turns w by half a turn, which cannot give z.",
               "work": "\\(\\arg(uw)=\\pi+\\arg w\\ne\\arg z\\)"
             },
             {
-              "explain": "Test \\(u=zw\\) (option B): \\(\\arg(zw)=\\arg z+\\arg w\\). It is possible that this sum equals \\(\\pi\\) (e.g. \\(\\arg z=\\dfrac{3\\pi}{4}\\), \\(\\arg w=\\dfrac{\\pi}{4}\\)), putting \\(zw\\) on the negative real axis.",
-              "work": "\\(\\arg z+\\arg w=\\pi\\ \\text{(possible)}\\)"
+              "explain": "A product can lie on the negative axis when the arguments add to pi.",
+              "work": "\\(\\arg z+\\arg w=\\pi\\)"
             },
             {
-              "explain": "Only B has BOTH statements possible, so B ‘could be true’.",
-              "work": ""
+              "explain": "So the option combining the product and difference conditions can be true.",
+              "work": "\\(u=zw\\ \\text{and}\\ u=z-w\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"150.0\" x2=\"325.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330.0,150.0 323.6,152.7 323.6,147.3\" fill=\"#1e293b\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"24.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"190.0,20.0 192.7,26.4 187.3,26.4\" fill=\"#1e293b\"/><text x=\"325.0\" y=\"168.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"205.0\" y=\"26.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"190.0\" y1=\"150.0\" x2=\"125.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"251.0\" y2=\"80.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"80.0\" x2=\"130.4\" y2=\"80.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"125.0,80.0 133.3,76.5 133.3,83.5\" fill=\"#047857\"/><text x=\"188.0\" y=\"72.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z − w</text><line x1=\"65.0\" y1=\"150.0\" x2=\"190.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"125.0\" cy=\"80.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"251.0\" cy=\"80.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"65.0\" cy=\"150.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"190.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"116.0\" y=\"76.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"260.0\" y=\"76.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"65.0\" y=\"169.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><text x=\"190.0\" y=\"168.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -28229,23 +28239,27 @@
           "hint": "\\(|z-1|=1\\) is a CIRCLE (centre \\(1\\), radius \\(1\\)). The farthest point of a circle from an outside point lies on the line through that point and the centre: greatest distance \\(=\\) (distance to centre) \\(+\\) radius.",
           "steps": [
             {
-              "explain": "Interpret the locus: \\(|z-1|=1\\) means ‘the distance from \\(z\\) to \\(1\\) is \\(1\\)’: a circle with centre \\(C=1\\) (the point \\((1,0)\\)) and radius \\(1\\).",
-              "work": "\\(|z-1|=1:\\ \\text{centre }(1,0),\\ \\text{radius }1\\)"
-            },
-            {
-              "explain": "The point \\(i\\) is \\((0,1)\\). Distance from \\(i\\) to the centre (green): \\(\\sqrt{(1-0)^2+(0-1)^2}=\\sqrt2\\). Since \\(\\sqrt2>1\\), the point \\(i\\) is OUTSIDE the circle.",
-              "work": "\\(d(i,C)=\\sqrt{1^{2}+1^{2}}=\\sqrt2\\)",
+              "explain": "The condition describes a circle with centre one and radius one.",
+              "work": "\\(|z-1|=1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"163.8\" x2=\"299.8\" y2=\"163.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,163.8 297.6,166.5 297.6,161.1\" fill=\"#1e293b\"/><line x1=\"131.6\" y1=\"266.0\" x2=\"131.6\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"131.6,16.0 134.3,22.4 128.9,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"178.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"141.6\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"183.0\" cy=\"163.8\" r=\"51.4\" fill=\"#c4cae5\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"183.0\" cy=\"163.8\" r=\"3.6\" fill=\"#2563eb\"/><circle cx=\"131.6\" cy=\"110.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"123.6\" y=\"102.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><line x1=\"131.6\" y1=\"110.0\" x2=\"183.0\" y2=\"163.8\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"183.0\" y1=\"163.8\" x2=\"219.3\" y2=\"201.8\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"219.3\" cy=\"201.8\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"157.3\" y=\"104.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"211.2\" y=\"178.9\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"227.3\" y=\"219.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">farthest point</text></svg>"
               }
             },
             {
-              "explain": "The farthest point on the circle is where the ray from \\(i\\) through the centre leaves the circle (red dot). Going from \\(i\\) to the centre (\\(\\sqrt2\\)) and then one more radius (orange, \\(1\\)):",
-              "work": "\\(d_{\\max}=d(i,C)+r=\\sqrt2+1\\)"
+              "explain": "The furthest point from i lies on the line through i and the centre.",
+              "work": "\\(d(i,C)=\\sqrt{1^{2}+1^{2}}\\)"
             },
             {
-              "explain": "Check by triangle inequality: for any \\(z\\) on the circle, \\(|z-i|\\le|z-1|+|1-i|=1+\\sqrt2\\), with equality when \\(z\\) is on the line through \\(i\\) and \\(1\\) beyond the centre. Option A (1) is the radius; B and C are not reachable distances.",
-              "work": ""
+              "explain": "Work out the distance from the point i to the centre.",
+              "work": "\\(d(i,C)=\\sqrt2\\)"
+            },
+            {
+              "explain": "Add the radius to reach the far side of the circle.",
+              "work": "\\(d_{\\max}=d(i,C)+r\\)"
+            },
+            {
+              "explain": "Put in the centre distance root two and the radius one.",
+              "work": "\\(d_{\\max}=\\sqrt2+1\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -28289,31 +28303,34 @@
           "hint": "Put \\(z=x+iy\\) and expand \\((2-3i)(x+iy)\\): the real part gives a linear inequality (a STRIP between two parallel lines). \\(xy\\ge0\\) means \\(z\\) lies in the 1st or 3rd quadrant (axes included). Intersect the two conditions.",
           "steps": [
             {
-              "explain": "Let \\(z=x+iy\\) and multiply out.",
-              "work": "\\(\\begin{aligned}(2-3i)(x+iy)&=2x+2iy-3ix-3i^{2}y\\\\ &=(2x+3y)+i(2y-3x)\\end{aligned}\\)"
-            },
-            {
-              "explain": "So \\(\\operatorname{Re}\\left[(2-3i)z\\right]=2x+3y\\), and the first condition is a strip between two parallel lines. The \\(\\le\\) at 6 gives a SOLID line; the \\(<\\) at 12 gives a DASHED line.",
-              "work": "\\(6\\le2x+3y<12\\)"
-            },
-            {
-              "explain": "Intercepts. \\(2x+3y=6\\): \\(x\\)-int \\(3\\), \\(y\\)-int \\(2\\). \\(2x+3y=12\\): \\(x\\)-int \\(6\\), \\(y\\)-int \\(4\\).",
-              "work": "\\(\\begin{aligned}2x+3y=6:&\\ (3,0),\\ (0,2)\\\\ 2x+3y=12:&\\ (6,0),\\ (0,4)\\end{aligned}\\)"
-            },
-            {
-              "explain": "Second condition: \\(\\operatorname{Re}(z)\\operatorname{Im}(z)=xy\\ge0\\) means \\(x,y\\) have the same sign (or one is zero): the 1st and 3rd quadrants INCLUDING the axes.",
-              "work": "\\(xy\\ge0\\)"
-            },
-            {
-              "explain": "Combine. In the 3rd quadrant \\(x\\le0\\) and \\(y\\le0\\) so \\(2x+3y\\le0\\), which can never be \\(\\ge6\\): the strip has NO points there. The region is just the trapezoid in the 1st quadrant (green), bounded by the solid line \\(2x+3y=6\\), the dashed line \\(2x+3y=12\\) and the solid axes.",
-              "work": "\\(\\text{Trapezoid with vertices }(3,0),(6,0),(0,4),(0,2)\\)",
+              "explain": "Write z as x plus iy and multiply out the product.",
+              "work": "\\((2-3i)(x+iy)=2x+2iy-3ix-3i^{2}y\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"159.4\" x2=\"309.8\" y2=\"159.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,159.4 307.6,162.1 307.6,156.6\" fill=\"#1e293b\"/><line x1=\"122.9\" y1=\"246.0\" x2=\"122.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.9,16.0 125.6,22.4 120.2,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"174.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"201.4\" y1=\"156.4\" x2=\"201.4\" y2=\"162.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"201.4\" y=\"175.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"279.8\" y1=\"156.4\" x2=\"279.8\" y2=\"162.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"279.8\" y=\"175.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"119.9\" y1=\"105.2\" x2=\"125.9\" y2=\"105.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.9\" y=\"109.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"119.9\" y1=\"51.1\" x2=\"125.9\" y2=\"51.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.9\" y=\"55.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polygon points=\"201.4,159.4 279.8,159.4 122.9,51.1 122.9,105.2\" fill=\"#bbf7d0\" fill-opacity=\"0.85\"/><line x1=\"201.4\" y1=\"159.4\" x2=\"122.9\" y2=\"105.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"279.8\" y1=\"159.4\" x2=\"122.9\" y2=\"51.1\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"7 5\" stroke-linecap=\"round\"/><line x1=\"122.9\" y1=\"159.4\" x2=\"279.8\" y2=\"159.4\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"122.9\" y1=\"159.4\" x2=\"122.9\" y2=\"51.1\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"116.4\" y=\"109.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x+3y=6</text><text x=\"116.4\" y=\"55.1\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x+3y=12</text><text x=\"133.4\" y=\"221.6\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">no points in the 3rd quadrant</text></svg>"
               }
             },
             {
-              "explain": "Match: A is exactly this. B wrongly adds a 3rd-quadrant copy; C shades the 2nd/4th quadrants (where \\(xy\\le0\\)); D has the solid and dashed lines swapped.",
-              "work": ""
+              "explain": "Collect the real and imaginary parts using i squared equals negative one.",
+              "work": "\\(=(2x+3y)+i(2y-3x)\\)"
+            },
+            {
+              "explain": "The first condition uses only the real part, giving a band between two lines.",
+              "work": "\\(6\\le2x+3y<12\\)"
+            },
+            {
+              "explain": "Find where each boundary line meets the axes.",
+              "work": "\\(2x+3y=6:\\ (3,0),(0,2);\\quad2x+3y=12:\\ (6,0),(0,4)\\)"
+            },
+            {
+              "explain": "The second condition means x and y have the same sign or one is zero.",
+              "work": "\\(xy\\ge0\\)"
+            },
+            {
+              "explain": "In the first quadrant this gives a trapezium with these four corners.",
+              "work": "\\((3,0),\\ (6,0),\\ (0,4),\\ (0,2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"159.4\" x2=\"309.8\" y2=\"159.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,159.4 307.6,162.1 307.6,156.6\" fill=\"#1e293b\"/><line x1=\"122.9\" y1=\"246.0\" x2=\"122.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.9,16.0 125.6,22.4 120.2,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"174.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"132.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"201.4\" y1=\"156.4\" x2=\"201.4\" y2=\"162.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"201.4\" y=\"175.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"279.8\" y1=\"156.4\" x2=\"279.8\" y2=\"162.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"279.8\" y=\"175.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"119.9\" y1=\"105.2\" x2=\"125.9\" y2=\"105.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.9\" y=\"109.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"119.9\" y1=\"51.1\" x2=\"125.9\" y2=\"51.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.9\" y=\"55.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><polygon points=\"201.4,159.4 279.8,159.4 122.9,51.1 122.9,105.2\" fill=\"#bbf7d0\" fill-opacity=\"0.85\"/><line x1=\"201.4\" y1=\"159.4\" x2=\"122.9\" y2=\"105.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"279.8\" y1=\"159.4\" x2=\"122.9\" y2=\"51.1\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"7 5\" stroke-linecap=\"round\"/><line x1=\"122.9\" y1=\"159.4\" x2=\"279.8\" y2=\"159.4\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"122.9\" y1=\"159.4\" x2=\"122.9\" y2=\"51.1\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"116.4\" y=\"109.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x+3y=6</text><text x=\"116.4\" y=\"55.1\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2x+3y=12</text><text x=\"133.4\" y=\"221.6\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">no points in the 3rd quadrant</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",

@@ -2051,20 +2051,24 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Remember that the negation of ‘\\(A\\) or \\(B\\)’ is ‘not \\(A\\) AND not \\(B\\)’.",
           "steps": [
             {
-              "explain": "Identify \\(P\\) and \\(Q\\) in ‘if \\(P\\) then \\(Q\\)’.",
-              "work": "\\(\\begin{aligned}P&:\\ m+n\\ge9\\\\ Q&:\\ m\\ge5\\ \\text{or}\\ n\\ge5\\end{aligned}\\)"
+              "explain": "Identify the hypothesis and conclusion of the statement.",
+              "work": "\\(P:\\ m+n\\ge9,\\qquad Q:\\ m\\ge5\\ \\text{or}\\ n\\ge5\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). First find \\(\\neg Q\\). De Morgan: the negation of ‘\\(A\\) or \\(B\\)’ is ‘not \\(A\\) and not \\(B\\)’.",
-              "work": "\\(\\begin{aligned}\\neg Q&:\\ \\text{not}(m\\ge5)\\ \\text{and not}(n\\ge5)\\\\ &:\\ m<5\\ \\text{and}\\ n<5\\end{aligned}\\)"
+              "explain": "The contrapositive negates the conclusion and the hypothesis and swaps them.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Now \\(\\neg P\\): the negation of \\(m+n\\ge9\\) is \\(m+n<9\\) (strict inequality: ‘not at least 9’ means ‘less than 9’).",
+              "explain": "Negating an or statement gives an and statement with both parts negated.",
+              "work": "\\(\\neg Q:\\ m<5\\ \\text{and}\\ n<5\\)"
+            },
+            {
+              "explain": "The negation of at least nine is strictly less than nine.",
               "work": "\\(\\neg P:\\ m+n<9\\)"
             },
             {
-              "explain": "Assemble \\(\\neg Q\\Rightarrow\\neg P\\).",
-              "work": "\\(\\text{If } m<5 \\text{ and } n<5,\\ \\text{then } m+n<9\\)"
+              "explain": "Join the two in the new order to form the contrapositive.",
+              "work": "\\(m<5,\\ n<5\\ \\Rightarrow\\ m+n<9\\)"
             },
             {
               "explain": "Why not the others: A keeps ‘or’ (the negation of ‘or’ must become ‘and’); B is the converse-style statement with nothing negated; D uses \\(\\le\\) instead of \\(<\\) (wrong negation).",
@@ -7184,20 +7188,24 @@
           "hint": "Factorise \\(n^{3}-n=(n-1)n(n+1)\\): three CONSECUTIVE integers. Show divisibility by \\(2\\) (using \\(n\\) even) and by \\(3\\) (one of three consecutive integers is a multiple of 3), and combine since \\(2\\) and \\(3\\) are coprime.",
           "steps": [
             {
-              "explain": "Factorise: \\(n^{3}-n=n(n^{2}-1)=n(n-1)(n+1)\\). So it is the product of THREE CONSECUTIVE integers \\((n-1),\\,n,\\,(n+1)\\).",
+              "explain": "Factorise the expression into three consecutive integers.",
               "work": "\\(n^{3}-n=(n-1)\\,n\\,(n+1)\\)"
             },
             {
-              "explain": "Divisible by 2: \\(n\\) is even, so \\(n=2k\\) and the product has the factor \\(2k\\).",
-              "work": "\\(n^{3}-n=2k(2k-1)(2k+1)\\)"
+              "explain": "Because n is even, write it as twice an integer.",
+              "work": "\\(n=2k:\\ n^{3}-n=2k(2k-1)(2k+1)\\)"
             },
             {
-              "explain": "Divisible by 3: among any three consecutive integers exactly one is a multiple of \\(3\\) (the remainders on division by 3 of \\(n-1,n,n+1\\) are \\(0,1,2\\) in some order). So \\(3\\) divides the product.",
-              "work": ""
+              "explain": "The factor of two shows the product is even.",
+              "work": "\\(2\\mid(n^{3}-n)\\)"
             },
             {
-              "explain": "\\(2\\) and \\(3\\) are coprime and both divide \\(n^{3}-n\\), so \\(2\\times3=6\\) divides it.",
-              "work": "\\(2\\mid(n^{3}-n)\\ \\text{and}\\ 3\\mid(n^{3}-n)\\Rightarrow6\\mid(n^{3}-n)\\)"
+              "explain": "Among any three consecutive integers one is a multiple of three.",
+              "work": "\\(3\\mid(n^{3}-n)\\)"
+            },
+            {
+              "explain": "Two and three share no factor, so their product divides the expression.",
+              "work": "\\(6\\mid(n^{3}-n)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10110,24 +10118,28 @@
           "hint": "Assume the OPPOSITE: \\(x=\\dfrac{p}{q}\\) in LOWEST terms with \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\). Show BOTH \\(p\\) and \\(q\\) are even (using ‘\\(n^{2}\\) even \\(\\Rightarrow n\\) even’): that contradicts ‘lowest terms’.",
           "steps": [
             {
-              "explain": "Assume the negation: there is a rational \\(x\\) with \\(x^{2}=2\\). Write \\(x=\\dfrac pq\\), integers \\(p,q\\), \\(q\\ne0\\), with NO common factor (lowest terms).",
-              "work": "\\(\\left(\\dfrac pq\\right)^{2}=2\\)"
+              "explain": "Suppose the opposite: a rational number whose square is two.",
+              "work": "\\(x=\\dfrac pq,\\qquad x^{2}=2\\)"
             },
             {
-              "explain": "Clear the fraction: \\(p^{2}=2q^{2}\\). So \\(p^{2}\\) is even.",
+              "explain": "Choose the fraction in lowest terms, with no common factor.",
+              "work": "\\(\\gcd(p,q)=1\\)"
+            },
+            {
+              "explain": "Square and multiply by q squared to remove the fraction.",
               "work": "\\(p^{2}=2q^{2}\\)"
             },
             {
-              "explain": "If \\(p\\) were odd, \\(p=2j+1\\) gives \\(p^{2}=4j^{2}+4j+1\\), which is odd. So \\(p^{2}\\) even \\(\\Rightarrow p\\) even. Write \\(p=2m\\).",
+              "explain": "So p squared is even, and therefore p itself is even.",
               "work": "\\(p=2m\\)"
             },
             {
-              "explain": "Substitute: \\((2m)^{2}=2q^{2}\\Rightarrow4m^{2}=2q^{2}\\Rightarrow q^{2}=2m^{2}\\). So \\(q^{2}\\) is even, hence \\(q\\) is even (same argument).",
-              "work": "\\(q^{2}=2m^{2}\\Rightarrow q\\ \\text{even}\\)"
+              "explain": "Substitute and divide by two, which shows q is even as well.",
+              "work": "\\(4m^{2}=2q^{2},\\quad q^{2}=2m^{2}\\)"
             },
             {
-              "explain": "Now \\(p\\) and \\(q\\) are BOTH even, so they have the common factor \\(2\\): this contradicts ‘lowest terms’. So the assumption was false.",
-              "work": "\\(\\therefore\\ x^{2}\\ne2\\ \\text{for every rational }x\\)"
+              "explain": "Both being even contradicts lowest terms, so the square is never two.",
+              "work": "\\(x^{2}\\ne2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16229,19 +16241,27 @@
           "hint": "Start from something that is ALWAYS true — a perfect square is \\(\\ge0\\) — and rearrange. Here the right square to use is \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\) (needs \\(x,y\\ge0\\) so the square roots exist).",
           "steps": [
             {
-              "explain": "Because \\(x\\ge0\\) and \\(y\\ge0\\), the numbers \\(\\sqrt x\\) and \\(\\sqrt y\\) are real. A square of a real number is non-negative.",
-              "work": "\\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\)"
+              "explain": "Both numbers are non negative, so their square roots are real.",
+              "work": "\\((\\sqrt x-\\sqrt y)^{2}\\ge0\\)"
             },
             {
-              "explain": "Expand using \\(\\sqrt x\\cdot\\sqrt y=\\sqrt{xy}\\).",
+              "explain": "Expand the square using the rule for a difference.",
               "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
             },
             {
-              "explain": "Rearrange and divide by \\(2\\).",
-              "work": "\\(\\begin{aligned}x+y&\\ge2\\sqrt{xy}\\\\ \\dfrac{x+y}{2}&\\ge\\sqrt{xy}\\end{aligned}\\)"
+              "explain": "Add twice the root to both sides to isolate the sum.",
+              "work": "\\(x+y\\ge2\\sqrt{xy}\\)"
             },
             {
-              "explain": "Equality holds exactly when \\(\\sqrt x=\\sqrt y\\), i.e. \\(x=y\\). Why not the others: B proves a different inequality (\\(x^{2}+y^{2}\\ge2xy\\)) and the ‘square root’ step does not follow; C uses a plus sign so the conclusion is the weaker (trivial) \\(\\ge-\\sqrt{xy}\\); D is only one example, not a proof.",
+              "explain": "Halve both sides to obtain the arithmetic mean.",
+              "work": "\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Equality only occurs when the two numbers are the same.",
+              "work": "\\(x=y:\\ \\dfrac{x+x}{2}=x\\)"
+            },
+            {
+              "explain": "Why not the others: B proves a different inequality (\\(x^{2}+y^{2}\\ge2xy\\)) and the ‘square root’ step does not follow; C uses a plus sign so the conclusion is the weaker (trivial) \\(\\ge-\\sqrt{xy}\\); D is only one example, not a proof.",
               "work": ""
             }
           ],
@@ -16269,16 +16289,24 @@
           "hint": "Look for squares of DIFFERENCES that, when added, produce all the terms. Use \\(p=a^{2},\\ q=b^{2},\\ r=c^{2}\\): show \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) by summing \\((p-q)^{2},(p-r)^{2},(q-r)^{2}\\).",
           "steps": [
             {
-              "explain": "Each square of a real number is \\(\\ge0\\), so their sum is too.",
-              "work": "\\(\\left(a^{2}-b^{2}\\right)^{2}+\\left(a^{2}-c^{2}\\right)^{2}+\\left(b^{2}-c^{2}\\right)^{2}\\ge0\\)"
+              "explain": "A sum of squares is never negative, so start from three squares.",
+              "work": "\\((a^{2}-b^{2})^{2}+(a^{2}-c^{2})^{2}+(b^{2}-c^{2})^{2}\\ge0\\)"
             },
             {
-              "explain": "Expand each square: \\((a^{2}-b^{2})^{2}=a^{4}-2a^{2}b^{2}+b^{4}\\), and similarly for the others. Add; each fourth power appears twice and each cross term \\(-2(\\dots)\\) once.",
+              "explain": "Expand each square and add the like terms together.",
               "work": "\\(2a^{4}+2b^{4}+2c^{4}-2a^{2}b^{2}-2a^{2}c^{2}-2b^{2}c^{2}\\ge0\\)"
             },
             {
-              "explain": "Divide by \\(2\\) and move the cross terms to the right.",
+              "explain": "Divide every term by two, which keeps the direction.",
+              "work": "\\(a^{4}+b^{4}+c^{4}-a^{2}b^{2}-a^{2}c^{2}-b^{2}c^{2}\\ge0\\)"
+            },
+            {
+              "explain": "Move the mixed terms to the right side of the inequality.",
               "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
+            },
+            {
+              "explain": "The result holds for all real numbers since squares are never negative.",
+              "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16305,20 +16333,24 @@
           "hint": "The inequality has the shape \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) (squares on the left, products on the right). Find \\(p,q,r\\) so that \\(p^{2},q^{2},r^{2}\\) are the three terms on the LEFT.",
           "steps": [
             {
-              "explain": "Part (ii) (written with \\(p=a^{2}\\) etc.) is the same as: for any real \\(p,q,r\\): \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) (sum of squares of differences \\(\\ge0\\)).",
+              "explain": "The previous result holds for any three real numbers, so rename them.",
               "work": "\\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\)"
             },
             {
-              "explain": "The LEFT side needed is \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}=(ab)^{2}+(ac)^{2}+(bc)^{2}\\). So choose \\(p=ab,\\ q=ac,\\ r=bc\\).",
+              "explain": "Choose the three products as the new numbers.",
               "work": "\\(p=ab,\\quad q=ac,\\quad r=bc\\)"
             },
             {
-              "explain": "Compute the products on the RIGHT: \\(pq=ab\\cdot ac=a^{2}bc\\); \\(pr=ab\\cdot bc=ab^{2}c\\); \\(qr=ac\\cdot bc=abc^{2}\\).",
-              "work": "\\(\\begin{aligned}pq&=\\mathit{a}^{2}bc\\\\ pr&=b^{2}ac\\\\ qr&=c^{2}ab\\end{aligned}\\)"
+              "explain": "Square each product to build the left side.",
+              "work": "\\(p^{2}+q^{2}+r^{2}=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
             },
             {
-              "explain": "Substitute into \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\).",
-              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+              "explain": "Multiply the pairs to build the right side.",
+              "work": "\\(pq=a^{2}bc,\\quad pr=b^{2}ac,\\quad qr=c^{2}ab\\)"
+            },
+            {
+              "explain": "Substituting these values gives the required inequality.",
+              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16351,20 +16383,24 @@
           "hint": "Chain the two earlier results: \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+\\dots\\ \\ge\\ a^{2}bc+\\dots\\). Then FACTOR the last expression: \\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)\\).",
           "steps": [
             {
-              "explain": "Part (ii): \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\).",
-              "work": ""
+              "explain": "Use part two to compare the fourth powers with the squared products.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
             },
             {
-              "explain": "Part (iii): \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\). Chain them (transitivity).",
-              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+              "explain": "Part three extends the chain to the next expression.",
+              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
             },
             {
-              "explain": "Factor the common \\(abc\\) from the last expression: \\(a^{2}bc=abc\\cdot a,\\ b^{2}ac=abc\\cdot b,\\ c^{2}ab=abc\\cdot c\\).",
+              "explain": "Each term on the right contains the product abc.",
               "work": "\\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)\\)"
             },
             {
-              "explain": "Use \\(a+b+c=d\\).",
-              "work": "\\(\\begin{aligned}abc(\\mathit{a}+b+c)&=abc\\cdot d=abcd\\\\ \\therefore\\ \\mathit{a}^{4}+b^{4}+c^{4}&\\ge abcd\\end{aligned}\\)"
+              "explain": "We are told the three numbers add to d, so substitute it.",
+              "work": "\\(abc(a+b+c)=abcd\\)"
+            },
+            {
+              "explain": "Following the chain from start to end gives the result.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge abcd\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B mis-factorises (the sum is \\(abc(a+b+c)\\), not \\(abc\\cdot abc\\)); C only gives the middle inequality; D is false (\\((a+b+c)^{4}\\ne a^{4}+b^{4}+c^{4}\\)).",
@@ -16405,20 +16441,24 @@
           "hint": "Bring everything to one side: \\(x^{2}-2x-1>0\\). Find the roots with the quadratic formula, then use the graph of the upward parabola: it is POSITIVE outside the roots.",
           "steps": [
             {
-              "explain": "Rearrange so one side is \\(0\\).",
+              "explain": "Move all terms to one side to form a quadratic inequality.",
               "work": "\\(x^{2}-2x-1>0\\)"
             },
             {
-              "explain": "Roots of \\(x^{2}-2x-1=0\\) by the quadratic formula (\\(a=1,\\ b=-2,\\ c=-1\\)).",
-              "work": "\\(\\begin{aligned}x&=\\dfrac{2\\pm\\sqrt{(-2)^{2}-4(1)(-1)}}{2}=\\dfrac{2\\pm\\sqrt8}{2}\\\\ &=\\dfrac{2\\pm2\\sqrt2}{2}=1\\pm\\sqrt2\\end{aligned}\\)"
+              "explain": "Find the roots of the matching equation with the quadratic formula.",
+              "work": "\\(x=\\dfrac{2\\pm\\sqrt{4+4}}{2}\\)"
             },
             {
-              "explain": "The parabola \\(y=x^{2}-2x-1\\) opens UPWARD (coefficient of \\(x^{2}\\) is positive), so it is above the \\(x\\)-axis (\\(>0\\)) OUTSIDE the two roots \\(1-\\sqrt2\\approx-0.41\\) and \\(1+\\sqrt2\\approx2.41\\).",
-              "work": "\\(x<1-\\sqrt2\\quad\\text{or}\\quad x>1+\\sqrt2\\)"
+              "explain": "Simplify the surd and the fraction.",
+              "work": "\\(x=\\dfrac{2\\pm2\\sqrt2}{2}=1\\pm\\sqrt2\\)"
             },
             {
-              "explain": "Check: \\(x=0\\) (between the roots): \\(0>1\\) false ✓ (not a solution). \\(x=3\\): \\(9>7\\) true ✓. B is the solution of \\(x^{2}<2x+1\\); C is for \\(x^{2}>1\\); D forgets the left branch (\\(x=-1\\): \\(1>-1\\) is true).",
-              "work": ""
+              "explain": "The parabola opens upwards, so it is positive outside the two roots.",
+              "work": "\\(x<1-\\sqrt2\\ \\ \\text{or}\\ \\ x>1+\\sqrt2\\)"
+            },
+            {
+              "explain": "Check a value between the roots, which fails.",
+              "work": "\\(x=0:\\ 0>1\\ \\text{false}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -23149,24 +23189,28 @@
           "hint": "Induction needs a BASE CASE (here \\(n=5\\)), an ASSUMPTION for \\(n=k\\) (\\(k\\ge5\\)), and a STEP showing \\(n=k+1\\). In the step: \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\), then compare \\(2k^{2}\\) with \\((k+1)^{2}\\) using part (i).",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=5\\): compare both sides.",
-              "work": "\\(2^{5}=32>25=5^{2}\\ \\checkmark\\)"
+              "explain": "Check the first value of n, where the inequality is true.",
+              "work": "\\(2^{5}=32>25=5^{2}\\)"
             },
             {
-              "explain": "ASSUMPTION: for some integer \\(k\\ge5\\), \\(2^{k}>k^{2}\\).",
-              "work": "\\(2^{k}>k^{2}\\quad(k\\ge5)\\)"
+              "explain": "Assume the inequality holds for some k of at least five.",
+              "work": "\\(2^{k}>k^{2}\\)"
             },
             {
-              "explain": "STEP: prove \\(2^{k+1}>(k+1)^{2}\\). Start with \\(2^{k+1}=2\\cdot2^{k}\\) and use the assumption.",
-              "work": "\\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\)"
+              "explain": "Double both sides to move to the next power.",
+              "work": "\\(2^{k+1}=2\\times2^{k}>2k^{2}\\)"
             },
             {
-              "explain": "Compare \\(2k^{2}\\) with \\((k+1)^{2}=k^{2}+2k+1\\). By part (i), \\(x^{2}>2x+1\\) for \\(x>1+\\sqrt2\\approx2.41\\), and \\(k\\ge5\\) is certainly in this range, so \\(k^{2}>2k+1\\).",
-              "work": "\\(\\begin{aligned}2k^{2}&=k^{2}+k^{2}>k^{2}+(2k+1)\\\\ &=(k+1)^{2}\\end{aligned}\\)"
+              "explain": "Split twice k squared so we can use the first part.",
+              "work": "\\(2k^{2}=k^{2}+k^{2}\\)"
             },
             {
-              "explain": "Hence \\(2^{k+1}>2k^{2}>(k+1)^{2}\\). If true for \\(n=k\\), it is true for \\(n=k+1\\). With the base case, true for all integers \\(n\\ge5\\) by induction.",
-              "work": "\\(2^{k+1}>(k+1)^{2}\\)"
+              "explain": "From the previous part k squared exceeds twice k plus one.",
+              "work": "\\(k^{2}>2k+1\\ \\Rightarrow\\ 2k^{2}>k^{2}+2k+1\\)"
+            },
+            {
+              "explain": "The right side is the next square, completing the induction.",
+              "work": "\\(2^{k+1}>(k+1)^{2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -28558,24 +28602,24 @@
           "hint": "Over a symmetric interval \\([-a,a]\\): an ODD function integrates to \\(0\\); an EVEN function gives twice the integral over \\([0,a]\\), whose sign comes from the sign of the integrand.",
           "steps": [
             {
-              "explain": "Test (A): \\(f(x)=\\dfrac{x}{2+\\cos x}\\). \\(f(-x)=\\dfrac{-x}{2+\\cos x}=-f(x)\\): ODD. Symmetric interval, so the integral is \\(0\\), not \\(>0\\).",
-              "work": "\\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{x}{2+\\cos x}dx=0\\)"
+              "explain": "An odd function over a symmetric interval integrates to zero.",
+              "work": "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{x}{2+\\cos x}dx=0\\)"
             },
             {
-              "explain": "Test (D): \\(\\tan^{-1}\\left((-x)^{3}\\right)=\\tan^{-1}(-x^{3})=-\\tan^{-1}(x^{3})\\): ODD, integral \\(=0\\).",
-              "work": "\\(\\displaystyle\\int_{-2}^{2}\\tan^{-1}(x^{3})dx=0\\)"
+              "explain": "The inverse tangent of a cube is also odd, so it integrates to zero.",
+              "work": "\\(\\int_{-2}^{2}\\tan^{-1}(x^{3})\\,dx=0\\)"
             },
             {
-              "explain": "Test (C): \\(e^{-x^{2}}\\le1\\) for all \\(x\\) (since \\(-x^{2}\\le0\\)), so \\(e^{-x^{2}}-1\\le0\\), with strict inequality except at \\(x=0\\). The integral is NEGATIVE.",
-              "work": "\\(e^{-x^{2}}-1\\le0\\ \\Rightarrow\\ \\displaystyle\\int_{-1}^{1}(e^{-x^{2}}-1)dx<0\\)"
+              "explain": "The exponential here is at most one, so this integral is negative.",
+              "work": "\\(e^{-x^{2}}-1\\le0\\ \\Rightarrow\\ \\int_{-1}^{1}(e^{-x^{2}}-1)dx<0\\)"
             },
             {
-              "explain": "Test (B): \\(g(x)=x^{3}\\sin x\\). \\(g(-x)=(-x)^{3}\\sin(-x)=(-x^{3})(-\\sin x)=x^{3}\\sin x=g(x)\\): EVEN, so \\(\\displaystyle\\int_{-\\pi}^{\\pi}g=2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx\\).",
-              "work": "\\(\\displaystyle\\int_{-\\pi}^{\\pi}x^{3}\\sin x\\,dx=2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx\\)"
+              "explain": "The product of x cubed and sine is even, so it doubles over half the range.",
+              "work": "\\(\\int_{-\\pi}^{\\pi}x^{3}\\sin x\\,dx=2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx\\)"
             },
             {
-              "explain": "On \\((0,\\pi)\\): \\(x^{3}>0\\) and \\(\\sin x>0\\), so \\(x^{3}\\sin x>0\\). The integral of a positive function is positive: B \\(>0\\).",
-              "work": "\\(2\\displaystyle\\int_{0}^{\\pi}x^{3}\\sin x\\,dx>0\\)"
+              "explain": "On that half both factors are not negative, so the integral is positive.",
+              "work": "\\(2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx>0\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -28606,24 +28650,24 @@
           "hint": "Define \\(f(x)=e^{-x}-(1-x)\\). Show \\(f(0)=0\\) and that \\(f\\) is increasing for \\(x\\ge0\\) (look at the sign of \\(f'(x)\\)).",
           "steps": [
             {
-              "explain": "Define the difference function \\(f(x)=e^{-x}-(1-x)=e^{-x}-1+x\\). We must show \\(f(x)\\ge0\\) for \\(x\\ge0\\).",
+              "explain": "Collect everything on one side and call it a function.",
               "work": "\\(f(x)=e^{-x}-1+x\\)"
             },
             {
-              "explain": "Value at the start: \\(f(0)=e^{0}-1+0=0\\).",
-              "work": "\\(f(0)=0\\)"
+              "explain": "Check the value at the start of the interval.",
+              "work": "\\(f(0)=1-1+0=0\\)"
             },
             {
-              "explain": "Differentiate: \\(\\dfrac{d}{dx}e^{-x}=-e^{-x}\\).",
-              "work": "\\(f'(x)=-e^{-x}+1=1-e^{-x}\\)"
+              "explain": "Differentiate to see whether the function increases.",
+              "work": "\\(f'(x)=-e^{-x}+1\\)"
             },
             {
-              "explain": "For \\(x\\ge0\\): \\(-x\\le0\\), so \\(e^{-x}\\le e^{0}=1\\) and \\(f'(x)=1-e^{-x}\\ge0\\). So \\(f\\) is non-decreasing on \\([0,\\infty)\\).",
-              "work": "\\(f'(x)\\ge0\\ \\text{for}\\ x\\ge0\\)"
+              "explain": "For non negative x the exponential is at most one.",
+              "work": "\\(f'(x)=1-e^{-x}\\ge0\\)"
             },
             {
-              "explain": "A non-decreasing function starting at \\(f(0)=0\\) stays \\(\\ge0\\): \\(f(x)\\ge0\\Rightarrow e^{-x}-1+x\\ge0\\Rightarrow1-x\\le e^{-x}\\).",
-              "work": "\\(1-x\\le e^{-x}\\)"
+              "explain": "An increasing function that starts at zero stays non negative.",
+              "work": "\\(f(x)\\ge0\\ \\Rightarrow\\ 1-x\\le e^{-x}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -28650,24 +28694,28 @@
           "hint": "\\(T\\) is a sum of non-negative values (each \\(X_i\\) is 0 or 1), so \\(T=0\\) only if EVERY \\(X_i=0\\). Independence turns the probability of ‘all zero’ into a PRODUCT. Then use part (i) with \\(x=p_i\\) and \\(E(T)=\\sum p_i\\).",
           "steps": [
             {
-              "explain": "Each \\(X_i\\in\\{0,1\\}\\) so \\(T=0\\) only if all \\(X_i=0\\). For a Bernoulli variable with parameter \\(p_i\\): \\(P(X_i=0)=1-p_i\\).",
-              "work": "\\(P(X_i=0)=1-p_i\\)"
+              "explain": "Each variable equals zero with probability one minus its parameter.",
+              "work": "\\(P(X_{i}=0)=1-p_{i}\\)"
             },
             {
-              "explain": "Independence: the probability that ALL events occur is the PRODUCT.",
-              "work": "\\(P(T=0)=\\displaystyle\\prod_{i=1}^{n}(1-p_i)\\)"
+              "explain": "The total is zero only when all variables are zero, and they are independent.",
+              "work": "\\(P(T=0)=\\prod_{i=1}^{n}(1-p_{i})\\)"
             },
             {
-              "explain": "By part (i) with \\(x=p_i\\ge0\\): \\(1-p_i\\le e^{-p_i}\\). Both sides are non-negative (\\(1-p_i=P(X_i=0)\\ge0\\)), so we may multiply these \\(n\\) inequalities together.",
-              "work": "\\(\\displaystyle\\prod(1-p_i)\\le\\prod e^{-p_i}\\)"
+              "explain": "Use the previous part with x replaced by each parameter.",
+              "work": "\\(1-p_{i}\\le e^{-p_{i}}\\)"
             },
             {
-              "explain": "Combine the exponentials: \\(e^{-p_1}e^{-p_2}\\cdots e^{-p_n}=e^{-(p_1+p_2+\\dots+p_n)}\\).",
-              "work": "\\(\\displaystyle\\prod e^{-p_i}=e^{-\\sum p_i}\\)"
+              "explain": "All factors are non negative, so the inequalities can be multiplied.",
+              "work": "\\(\\prod(1-p_{i})\\le\\prod e^{-p_{i}}\\)"
             },
             {
-              "explain": "Expected value of a sum (linearity): \\(E(T)=\\sum E(X_i)=\\sum p_i=\\mu\\). Therefore \\(P(T=0)\\le e^{-\\mu}\\).",
-              "work": "\\(E(T)=p_1+\\dots+p_n=\\mu\\ \\Rightarrow\\ P(T=0)\\le e^{-\\mu}\\)"
+              "explain": "A product of powers of e adds the indices.",
+              "work": "\\(\\prod e^{-p_{i}}=e^{-\\sum p_{i}}\\)"
+            },
+            {
+              "explain": "The sum of the parameters is the mean of the total.",
+              "work": "\\(P(T=0)\\le e^{-\\mu}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

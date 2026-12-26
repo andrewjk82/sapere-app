@@ -1901,20 +1901,24 @@
           "hint": "A line through two points: \\(\\underset{\\sim}{r}=\\overrightarrow{OP}+\\lambda\\overrightarrow{PQ}\\) where the direction is \\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}\\) (end minus start).",
           "steps": [
             {
-              "explain": "Direction vector of the line: end minus start.",
-              "work": "\\(\\begin{aligned}\\overrightarrow{PQ}&=\\overrightarrow{OQ}-\\overrightarrow{OP}\\\\ &=\\begin{pmatrix}-1\\\\ 12\\\\-2\\end{pmatrix}-\\begin{pmatrix}-2\\\\ 14\\\\-5\\end{pmatrix}=\\begin{pmatrix}1\\\\-2\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "Subtract the position of P from that of Q to get the direction.",
+              "work": "\\(\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}\\)"
             },
             {
-              "explain": "Use the point \\(P\\) as the position vector and \\(\\overrightarrow{PQ}\\) as the direction.",
-              "work": "\\(\\begin{aligned}\\underset{\\sim}{r_1}&=\\overrightarrow{OP}+\\lambda\\overrightarrow{PQ}\\\\ &=\\begin{pmatrix}-2\\\\ 14\\\\-5\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\-2\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{PQ}=(-1+2,\\ 12-14,\\ -2+5)=(1,-2,3)\\)"
             },
             {
-              "explain": "Write component by component.",
-              "work": "\\(\\underset{\\sim}{r_1}=(-2+\\lambda)\\underset{\\sim}{i}+(14-2\\lambda)\\underset{\\sim}{j}+(-5+3\\lambda)\\underset{\\sim}{k}\\)"
+              "explain": "A line is the position of P plus a multiple of the direction.",
+              "work": "\\(r_{1}=\\overrightarrow{OP}+\\lambda\\overrightarrow{PQ}\\)"
             },
             {
-              "explain": "Check: \\(\\lambda=1\\) gives \\((-1,12,-2)=\\overrightarrow{OQ}\\) ✓ (the line also passes through \\(Q\\)).",
-              "work": ""
+              "explain": "Add the components of P and lambda times the direction.",
+              "work": "\\(r_{1}=(-2+\\lambda,\\ 14-2\\lambda,\\ -5+3\\lambda)\\)"
+            },
+            {
+              "explain": "This is the required equation of the line through both points.",
+              "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8095,31 +8099,34 @@
           "hint": "Test each statement with the direction vectors: parallel \\(\\Leftrightarrow\\) one is a multiple of the other; perpendicular \\(\\Leftrightarrow\\) dot product \\(=0\\); length \\(=\\) (parameter range) \\(\\times\\) (size of the direction vector). Intercepts need the segment to actually reach the axis.",
           "steps": [
             {
-              "explain": "Direction vectors: \\(\\underset{\\sim}{d_r}=(-3,2)\\), \\(\\underset{\\sim}{d_l}=(4,6)\\), \\(\\underset{\\sim}{d_v}=(9,-6)\\).",
-              "work": ""
-            },
-            {
-              "explain": "PARALLEL? \\((9,-6)=-3(-3,2)\\), so \\(\\underset{\\sim}{v}\\parallel\\underset{\\sim}{r}\\). A is TRUE.",
-              "work": "\\(\\underset{\\sim}{d_v}=-3\\underset{\\sim}{d_r}\\)"
-            },
-            {
-              "explain": "PERPENDICULAR? \\(\\underset{\\sim}{d_r}\\cdot\\underset{\\sim}{d_l}=(-3)(4)+(2)(6)=-12+12=0\\). So \\(\\underset{\\sim}{r}\\perp\\underset{\\sim}{l}\\). B is TRUE.",
-              "work": "\\((-3)(4)+(2)(6)=0\\)"
-            },
-            {
-              "explain": "SAME LENGTH? Length \\(=\\) range \\(\\times|\\text{direction}|\\). \\(r\\): \\((2-(-2))\\sqrt{9+4}=4\\sqrt{13}\\). \\(l\\): \\((2-0)\\sqrt{16+36}=2\\sqrt{52}=4\\sqrt{13}\\). Equal, so D is TRUE. (\\(v\\): \\(2\\sqrt{81+36}=6\\sqrt{13}\\).)",
-              "work": "\\(\\begin{aligned}|r|&=4\\sqrt{13}\\\\ |l|&=2\\sqrt{52}=4\\sqrt{13}\\\\ |v|&=2\\sqrt{117}=6\\sqrt{13}\\end{aligned}\\)"
-            },
-            {
-              "explain": "SAME INTERCEPT? Look at where each SEGMENT meets the \\(y\\)-axis (diagram). \\(r\\) crosses at \\(\\lambda=-1\\): \\((0,0)\\) (intercept \\(0\\)). \\(l\\) crosses at \\(\\mu=\\dfrac12\\): \\((0,2)\\) (intercept \\(2\\)). \\(v\\) has \\(x=9\\gamma\\ge9\\), it never reaches the \\(y\\)-axis (no intercept). All different.",
-              "work": "\\(\\begin{aligned}r:&\\ y\\text{-int }0\\\\ l:&\\ y\\text{-int }2\\\\ v:&\\ \\text{none}\\end{aligned}\\)",
+              "explain": "Write down the three direction vectors from the equations.",
+              "work": "\\(d_{r}=(-3,2),\\quad d_{l}=(4,6),\\quad d_{v}=(9,-6)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"111.5\" x2=\"349.8\" y2=\"111.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,111.5 347.6,114.2 347.6,108.7\" fill=\"#1e293b\"/><line x1=\"119.8\" y1=\"246.0\" x2=\"119.8\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"119.8,16.0 122.5,22.4 117.1,22.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"126.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"129.8\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"143.2\" y1=\"124.9\" x2=\"49.6\" y2=\"71.1\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"118.2\" x2=\"166.6\" y2=\"37.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"151.8\" x2=\"330.4\" y2=\"232.5\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"47.6\" y=\"63.1\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"176.6\" y=\"41.5\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text><text x=\"320.4\" y=\"224.5\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><circle cx=\"119.8\" cy=\"98.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"119.8\" cy=\"111.5\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"16.0\" cy=\"250.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"26.0\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">l meets the y-axis at 2</text><circle cx=\"176.0\" cy=\"250.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">r meets it at 0</text><text x=\"10.0\" y=\"266.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"600\" text-anchor=\"start\">v never reaches the y-axis</text></svg>"
               }
             },
             {
-              "explain": "So no two segments share an intercept: statement C is NOT true, and it is the answer.",
-              "work": ""
+              "explain": "Two segments are parallel when one direction is a multiple of the other.",
+              "work": "\\(d_{v}=-3d_{r}\\)"
+            },
+            {
+              "explain": "A zero dot product shows the other pair of directions is perpendicular.",
+              "work": "\\((-3)(4)+(2)(6)=0\\)"
+            },
+            {
+              "explain": "Multiply each direction length by the range of its parameter.",
+              "work": "\\(|r|=4\\sqrt{13},\\quad|l|=2\\sqrt{52}=4\\sqrt{13},\\quad|v|=2\\sqrt{117}=6\\sqrt{13}\\)"
+            },
+            {
+              "explain": "Find where each segment meets the vertical axis.",
+              "work": "\\(r:\\ y=0,\\quad l:\\ y=2,\\quad v:\\ \\text{none}\\)"
+            },
+            {
+              "explain": "No two segments share the same intercept, so that statement is not true.",
+              "work": "\\(\\text{option about intercepts}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"111.5\" x2=\"349.8\" y2=\"111.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,111.5 347.6,114.2 347.6,108.7\" fill=\"#1e293b\"/><line x1=\"119.8\" y1=\"246.0\" x2=\"119.8\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"119.8,16.0 122.5,22.4 117.1,22.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"126.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"129.8\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"143.2\" y1=\"124.9\" x2=\"49.6\" y2=\"71.1\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"118.2\" x2=\"166.6\" y2=\"37.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"151.8\" x2=\"330.4\" y2=\"232.5\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"47.6\" y=\"63.1\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"176.6\" y=\"41.5\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text><text x=\"320.4\" y=\"224.5\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><circle cx=\"119.8\" cy=\"98.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"119.8\" cy=\"111.5\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"16.0\" cy=\"250.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"26.0\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">l meets the y-axis at 2</text><circle cx=\"176.0\" cy=\"250.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">r meets it at 0</text><text x=\"10.0\" y=\"266.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"600\" text-anchor=\"start\">v never reaches the y-axis</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -8160,28 +8167,32 @@
           "hint": "At the intersection the \\(x\\)-, \\(y\\)- and \\(z\\)-components are equal: three equations in the three unknowns \\(\\lambda,\\mu,a\\). Notice \\(a\\mu\\) appears in each: replace it, solve for \\(\\mu\\), then \\(a\\), then \\(\\lambda\\).",
           "steps": [
             {
-              "explain": "Equate the components of \\(r_1\\) and \\(r_2\\).",
-              "work": "\\(\\begin{aligned}-2+\\lambda&=2+\\mathit{a}\\mu\\quad(1)\\\\ 14-2\\lambda&=27+(\\mathit{a}+1)\\mu\\quad(2)\\\\ -5+3\\lambda&=1+(\\mathit{a}+2)\\mu\\quad(3)\\end{aligned}\\)"
+              "explain": "Equate the three components of the two lines.",
+              "work": "\\(\\begin{aligned}-2+\\lambda=2+a\\mu\\quad(1)\\\\ 14-2\\lambda=27+(a+1)\\mu\\quad(2)\\\\ -5+3\\lambda=1+(a+2)\\mu\\quad(3)\\end{aligned}\\)"
             },
             {
-              "explain": "From (1): \\(\\lambda=4+a\\mu\\). Substitute into (2) and (3), expanding \\((a+1)\\mu=a\\mu+\\mu\\) and \\((a+2)\\mu=a\\mu+2\\mu\\).",
-              "work": "\\(\\begin{aligned}(2):\\ 14-8-2\\mathit{a}\\mu&=27+\\mathit{a}\\mu+\\mu\\ \\Rightarrow\\ 3\\mathit{a}\\mu+\\mu=-21\\\\ (3):\\ -5+12+3\\mathit{a}\\mu&=1+\\mathit{a}\\mu+2\\mu\\ \\Rightarrow\\ 2\\mathit{a}\\mu=2\\mu-6\\ \\Rightarrow\\ \\mathit{a}\\mu=\\mu-3\\end{aligned}\\)"
+              "explain": "From the first equation express lambda, then substitute into the second.",
+              "work": "\\(\\lambda=4+a\\mu,\\qquad14-8-2a\\mu=27+a\\mu+\\mu\\)"
             },
             {
-              "explain": "Substitute \\(a\\mu=\\mu-3\\) into \\(3a\\mu+\\mu=-21\\).",
-              "work": "\\(\\begin{aligned}3(\\mu-3)+\\mu&=-21\\\\ 4\\mu-9&=-21\\\\ \\mu&=-3\\end{aligned}\\)"
+              "explain": "Simplify to a relation between a times mu and mu.",
+              "work": "\\(3a\\mu+\\mu=-21\\)"
             },
             {
-              "explain": "Then \\(a\\mu=\\mu-3=-6\\Rightarrow a=\\dfrac{-6}{-3}=2\\), and \\(\\lambda=4+a\\mu=4-6=-2\\).",
-              "work": "\\(\\begin{aligned}\\mathit{a}&=2\\\\ \\lambda&=-2\\end{aligned}\\)"
+              "explain": "Do the same substitution in the third equation.",
+              "work": "\\(-5+12+3a\\mu=1+a\\mu+2\\mu\\ \\Rightarrow\\ a\\mu=\\mu-3\\)"
             },
             {
-              "explain": "Coordinates of \\(R\\): put \\(\\lambda=-2\\) in \\(l_1\\).",
-              "work": "\\(R=(-2-2,\\ 14+4,\\ -5-6)=(-4,\\ 18,\\ -11)\\)"
+              "explain": "Substitute this into the earlier relation and solve.",
+              "work": "\\(3(\\mu-3)+\\mu=-21,\\quad\\mu=-3\\)"
             },
             {
-              "explain": "Check with \\(l_2\\) (\\(a=2,\\ \\mu=-3\\)): \\((2-6,\\ 27-9,\\ 1-12)=(-4,18,-11)\\) ✓.",
-              "work": ""
+              "explain": "Find the other unknowns.",
+              "work": "\\(a=2,\\quad\\lambda=-2\\)"
+            },
+            {
+              "explain": "Put lambda into the first line to get the point R.",
+              "work": "\\(R=(-4,\\ 18,\\ -11)\\)"
             },
             {
               "explain": "Why not the others: B and C do not lie on \\(l_1\\) for any \\(\\lambda\\) (e.g. \\(2\\) in the \\(x\\)-component needs \\(\\lambda=4\\), giving \\(y=6\\ne27\\)); D has the wrong sign in \\(z\\).",
@@ -21553,24 +21564,28 @@
           "hint": "A vector perpendicular to both is \\(\\underset{\\sim}{u}\\times\\underset{\\sim}{v}\\) (cross product), or solve \\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{u}=0\\) and \\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{v}=0\\). Always CHECK the answer with two dot products.",
           "steps": [
             {
-              "explain": "Write the components: \\(\\underset{\\sim}{u}=(-5,2,3)\\) and \\(\\underset{\\sim}{v}=(2,-1,-2)\\). Let \\(\\underset{\\sim}{w}=(a,b,c)\\) with \\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{u}=0\\) and \\(\\underset{\\sim}{w}\\cdot\\underset{\\sim}{v}=0\\).",
-              "work": "\\(\\begin{aligned}-5\\mathit{a}+2b+3c&=0\\quad(1)\\\\ 2\\mathit{a}-b-2c&=0\\quad(2)\\end{aligned}\\)"
+              "explain": "Let the vector be a, b, c and require zero dot product with both.",
+              "work": "\\(\\begin{aligned}-5a+2b+3c=0\\quad(1)\\\\ 2a-b-2c=0\\quad(2)\\end{aligned}\\)"
             },
             {
-              "explain": "Eliminate \\(b\\): \\((1)+2\\times(2)\\).",
-              "work": "\\(\\begin{aligned}-5\\mathit{a}+2b+3c+4\\mathit{a}-2b-4c&=0\\\\ -\\mathit{a}-c&=0\\Rightarrow c=-\\mathit{a}\\end{aligned}\\)"
+              "explain": "Add the first equation to twice the second to remove b.",
+              "work": "\\(-a-c=0,\\qquad c=-a\\)"
             },
             {
-              "explain": "Choose \\(a=-1\\), so \\(c=1\\). Substitute into (2): \\(2(-1)-b-2(1)=0\\Rightarrow b=-4\\).",
-              "work": "\\(\\underset{\\sim}{w}=(-1,-4,1)\\)"
+              "explain": "Substitute back into the second equation to find b.",
+              "work": "\\(2a-b+2a=0,\\qquad b=4a\\)"
             },
             {
-              "explain": "Same result by the cross product: \\(\\underset{\\sim}{u}\\times\\underset{\\sim}{v}=\\begin{pmatrix}(2)(-2)-(3)(-1)\\\\ (3)(2)-(-5)(-2)\\\\ (-5)(-1)-(2)(2)\\end{pmatrix}=\\begin{pmatrix}-1\\\\-4\\\\ 1\\end{pmatrix}\\).",
-              "work": "\\(\\underset{\\sim}{u}\\times\\underset{\\sim}{v}=(-1,-4,1)\\)"
+              "explain": "Choose a equal to negative one to give a simple vector.",
+              "work": "\\(w=(-1,-4,1)\\)"
             },
             {
-              "explain": "CHECK with dot products.",
-              "work": "\\(\\begin{aligned}\\underset{\\sim}{w}\\cdot\\underset{\\sim}{u}&=(-1)(-5)+(-4)(2)+(1)(3)=5-8+3=0\\ \\checkmark\\\\ \\underset{\\sim}{w}\\cdot\\underset{\\sim}{v}&=(-1)(2)+(-4)(-1)+(1)(-2)=-2+4-2=0\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Check with the cross product, which gives the same vector.",
+              "work": "\\(u\\times v=(-1,-4,1)\\)"
+            },
+            {
+              "explain": "Confirm the dot product with u is zero.",
+              "work": "\\(w\\cdot u=5-8+3=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B, C, D fail at least one dot product (e.g. C: \\(\\underset{\\sim}{u}\\cdot(1,4,1)=-5+8+3=6\\ne0\\)).",
@@ -21611,20 +21626,24 @@
           "hint": "Work with COMPONENTS: add \\(\\underset{\\sim}{q}+\\underset{\\sim}{r}\\) component by component, then use the definition \\(\\underset{\\sim}{p}\\bullet\\underset{\\sim}{u}=p_1u_1+p_2u_2+p_3u_3\\). Expand the brackets and regroup.",
           "steps": [
             {
-              "explain": "Add the vectors \\(\\underset{\\sim}{q}\\) and \\(\\underset{\\sim}{r}\\) component by component.",
-              "work": "\\(\\underset{\\sim}{q}+\\underset{\\sim}{r}=(e+x,\\ f+y,\\ g+z)\\)"
+              "explain": "Add the two vectors component by component.",
+              "work": "\\(q+r=(e+x,\\ f+y,\\ g+z)\\)"
             },
             {
-              "explain": "Definition of the scalar (dot) product: multiply matching components and add.",
-              "work": "\\(\\underset{\\sim}{p}\\bullet(\\underset{\\sim}{q}+\\underset{\\sim}{r})=a(e+x)+b(f+y)+c(g+z)\\)"
+              "explain": "The scalar product multiplies matching components and adds.",
+              "work": "\\(p\\cdot(q+r)=a(e+x)+b(f+y)+c(g+z)\\)"
             },
             {
-              "explain": "Expand each bracket (distributive law for real numbers).",
+              "explain": "Multiply each of a, b and c through its own bracket.",
               "work": "\\(=ae+ax+bf+by+cg+cz\\)"
             },
             {
-              "explain": "Regroup into the \\(\\underset{\\sim}{q}\\) terms and the \\(\\underset{\\sim}{r}\\) terms.",
-              "work": "\\(\\begin{aligned}&=(ae+bf+cg)+(ax+by+cz)\\\\ &=\\underset{\\sim}{p}\\bullet\\underset{\\sim}{q}+\\underset{\\sim}{p}\\bullet\\underset{\\sim}{r}\\end{aligned}\\)"
+              "explain": "Group the terms with e, f, g and those with x, y, z.",
+              "work": "\\(=(ae+bf+cg)+(ax+by+cz)\\)"
+            },
+            {
+              "explain": "Each group is a scalar product, which completes the proof.",
+              "work": "\\(=p\\cdot q+p\\cdot r\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B assumes \\(|\\underset{\\sim}{q}+\\underset{\\sim}{r}|\\cos\\theta\\) splits (it does not: the angles differ — this is circular); C is a single example, not a proof; D multiplies wrongly (\\(a(e+x)\\) is not \\(ae+x\\)).",
@@ -29203,27 +29222,34 @@
           "hint": "Travel from \\(F\\) to \\(E\\) along a path of known vectors: \\(F\\to C\\to B\\to E\\). In a rhombus (a parallelogram) opposite sides are equal and parallel, so \\(\\overrightarrow{DC}=\\overrightarrow{AB}\\). Ratio \\(AB:BE=4:3\\) means \\(\\overrightarrow{BE}=\\dfrac34\\overrightarrow{AB}\\).",
           "steps": [
             {
-              "explain": "Choose the path \\(F\\to C\\to B\\to E\\) (all three legs are known multiples of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\)).",
+              "explain": "Travel from F to E using known sides of the rhombus.",
               "work": "\\(\\overrightarrow{FE}=\\overrightarrow{FC}+\\overrightarrow{CB}+\\overrightarrow{BE}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"90.0\" y1=\"30.0\" x2=\"210.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"140.0\" x2=\"90.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"30.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"140.0\" x2=\"144.6\" y2=\"140.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,140.0 141.7,143.5 141.7,136.5\" fill=\"#047857\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"207.4\" y2=\"34.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"210.0,30.0 209.1,39.0 203.0,35.6\" fill=\"#dc2626\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"294.6\" y2=\"30.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,30.0 291.7,33.5 291.7,26.5\" fill=\"#d97706\"/><text x=\"118.0\" y=\"126.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">FC = ½a</text><text x=\"190.0\" y=\"92.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CB = −b</text><text x=\"262.0\" y=\"22.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BE = ¾a</text><text x=\"84.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"216.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"308.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"22.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"90.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"90.0\" cy=\"140.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
               }
             },
             {
-              "explain": "\\(\\overrightarrow{FC}\\) (green): \\(DC\\parallel AB\\) and \\(DC=AB\\) (opposite sides of a rhombus), so \\(\\overrightarrow{DC}=\\underset{\\sim}{a}\\). \\(F\\) is the midpoint of \\(DC\\), so \\(FC\\) is half of it.",
-              "work": "\\(\\overrightarrow{FC}=\\dfrac12\\underset{\\sim}{a}\\)"
+              "explain": "F is the midpoint of CD, and CD equals negative a.",
+              "work": "\\(\\overrightarrow{FC}=\\dfrac12a\\)"
             },
             {
-              "explain": "\\(\\overrightarrow{CB}\\) (red) points the OPPOSITE way to \\(\\overrightarrow{BC}=\\underset{\\sim}{b}\\).",
-              "work": "\\(\\overrightarrow{CB}=-\\underset{\\sim}{b}\\)"
+              "explain": "The side from C to B is the reverse of b.",
+              "work": "\\(\\overrightarrow{CB}=-b\\)"
             },
             {
-              "explain": "\\(\\overrightarrow{BE}\\) (orange): \\(BE\\) continues \\(AB\\) and \\(AB:BE=4:3\\), so \\(BE=\\dfrac34AB\\).",
-              "work": "\\(\\overrightarrow{BE}=\\dfrac34\\underset{\\sim}{a}\\)"
+              "explain": "The ratio four to three means BE is three quarters of a.",
+              "work": "\\(\\overrightarrow{BE}=\\dfrac34a\\)"
             },
             {
-              "explain": "Add the three legs and collect the \\(\\underset{\\sim}{a}\\) terms: \\(\\dfrac12+\\dfrac34=\\dfrac24+\\dfrac34=\\dfrac54\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{FE}&=\\dfrac12\\underset{\\sim}{\\mathit{a}}-\\underset{\\sim}{b}+\\dfrac34\\underset{\\sim}{\\mathit{a}}\\\\ &=\\dfrac54\\underset{\\sim}{\\mathit{a}}-\\underset{\\sim}{b}\\end{aligned}\\)"
+              "explain": "Add the three pieces of the path to get the vector FE.",
+              "work": "\\(\\overrightarrow{FE}=\\dfrac12a-b+\\dfrac34a\\)"
+            },
+            {
+              "explain": "A half plus three quarters of vector a gives five quarters.",
+              "work": "\\(\\overrightarrow{FE}=\\dfrac54a-b\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"90.0\" y1=\"30.0\" x2=\"210.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"140.0\" x2=\"90.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"30.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"140.0\" x2=\"144.6\" y2=\"140.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,140.0 141.7,143.5 141.7,136.5\" fill=\"#047857\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"207.4\" y2=\"34.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"210.0,30.0 209.1,39.0 203.0,35.6\" fill=\"#dc2626\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"294.6\" y2=\"30.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"300.0,30.0 291.7,33.5 291.7,26.5\" fill=\"#d97706\"/><text x=\"118.0\" y=\"126.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">FC = ½a</text><text x=\"190.0\" y=\"92.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CB = −b</text><text x=\"262.0\" y=\"22.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BE = ¾a</text><text x=\"84.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"216.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"308.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"22.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"158.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"90.0\" y=\"156.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><circle cx=\"90.0\" cy=\"140.0\" r=\"3\" fill=\"#1e293b\"/></svg>"
+              }
             },
             {
               "explain": "Why not the others: B has \\(+\\underset{\\sim}{b}\\) (forgot \\(\\overrightarrow{CB}\\) is the reverse of \\(\\underset{\\sim}{b}\\)); C and D use \\(\\dfrac{11}{6}\\), which comes from a wrong ratio such as \\(BE=\\dfrac43AB\\).",
@@ -29271,26 +29297,37 @@
           "hint": "Two segments bisect each other if they have the SAME midpoint. Write position vectors of \\(M,N,P,Q\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\), then compute the midpoint of \\(MP\\) and of \\(QN\\) and compare. First find \\(\\overrightarrow{OB}=\\overrightarrow{OC}+\\overrightarrow{CB}\\).",
           "steps": [
             {
-              "explain": "Position vectors of the vertices: \\(O=\\underset{\\sim}{0}\\), \\(A=\\underset{\\sim}{a}\\), \\(C=\\underset{\\sim}{c}\\), and \\(B=\\overrightarrow{OC}+\\overrightarrow{CB}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\).",
-              "work": "\\(\\overrightarrow{OB}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\)",
+              "explain": "Write the vector OB using the parallel side.",
+              "work": "\\(\\overrightarrow{OB}=c+ka\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"30.0\" x2=\"220.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"226.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"226.0\" y1=\"150.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"178.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"90.0\" x2=\"223.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"90.0\" r=\"5\" fill=\"#d97706\"/><text x=\"169.0\" y=\"108.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">midpoint of both</text><circle cx=\"60.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"220.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"226.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"223.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"235.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"178.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"167.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"95.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
               }
             },
             {
-              "explain": "Position vectors of the midpoints (average the end points).",
-              "work": "\\(\\begin{aligned}M&=\\dfrac12\\underset{\\sim}{\\mathit{a}}\\qquad P=\\dfrac12\\left(\\underset{\\sim}{c}+\\underset{\\sim}{c}+k\\underset{\\sim}{\\mathit{a}}\\right)=\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{\\mathit{a}}\\\\ Q&=\\dfrac12\\underset{\\sim}{c}\\qquad N=\\dfrac12\\left(\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}+k\\underset{\\sim}{\\mathit{a}}\\right)=\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}+\\dfrac12\\underset{\\sim}{c}\\end{aligned}\\)"
+              "explain": "Find the midpoints M and P as position vectors.",
+              "work": "\\(M=\\dfrac12a,\\qquad P=c+\\dfrac k2a\\)"
             },
             {
-              "explain": "Midpoint of \\(MP\\) (green).",
-              "work": "\\(\\dfrac12\\left(\\dfrac12\\underset{\\sim}{a}+\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{a}\\right)=\\dfrac{1+k}{4}\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}\\)"
+              "explain": "Find the midpoints Q and N.",
+              "work": "\\(Q=\\dfrac12c,\\qquad N=\\dfrac12(a+c+ka)\\)"
             },
             {
-              "explain": "Midpoint of \\(QN\\) (red).",
-              "work": "\\(\\dfrac12\\left(\\dfrac12\\underset{\\sim}{c}+\\dfrac{1+k}{2}\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}\\right)=\\dfrac{1+k}{4}\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}\\)"
+              "explain": "Find the midpoint of MP.",
+              "work": "\\(\\dfrac12\\left(\\dfrac12a+c+\\dfrac k2a\\right)=\\dfrac{1+k}{4}a+\\dfrac12c\\)"
             },
             {
-              "explain": "Both segments have the SAME midpoint (orange dot), so each is bisected by the other. (This shows \\(MNPQ\\) is a parallelogram.) Why not the others: B uses \\(\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{c}\\) (it should be \\(\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\)); C is not true in general and is not what ‘bisect’ means; D miscalculates the midpoint of \\(MP\\) (forgetting to divide by \\(2\\)).",
+              "explain": "Find the midpoint of QN.",
+              "work": "\\(\\dfrac12\\left(\\dfrac12c+\\dfrac{1+k}{2}a+\\dfrac12c\\right)=\\dfrac{1+k}{4}a+\\dfrac12c\\)"
+            },
+            {
+              "explain": "The two midpoints are identical, so the segments bisect each other.",
+              "work": "\\(\\text{MP, QN bisect}\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"30.0\" x2=\"220.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"226.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"226.0\" y1=\"150.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"178.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"90.0\" x2=\"223.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"90.0\" r=\"5\" fill=\"#d97706\"/><text x=\"169.0\" y=\"108.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">midpoint of both</text><circle cx=\"60.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"220.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"226.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"223.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"235.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"178.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"167.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"95.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{c}\\) (it should be \\(\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\)); C is not true in general and is not what ‘bisect’ means; D miscalculates the midpoint of \\(MP\\) (forgetting to divide by \\(2\\)).",
               "work": ""
             },
             {
@@ -29331,30 +29368,38 @@
           "hint": "Perpendicular \\(\\Rightarrow\\) dot product \\(=0\\). Compute \\(\\overrightarrow{MP}\\) and \\(\\overrightarrow{QN}\\) (from part (i)), get the relation for \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}\\), then expand \\(|\\overrightarrow{AB}|^{2}=\\overrightarrow{AB}\\cdot\\overrightarrow{AB}\\) and substitute.",
           "steps": [
             {
-              "explain": "Vectors along the two segments: \\(\\overrightarrow{MP}=P-M\\) and \\(\\overrightarrow{QN}=N-Q\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{MP}&=\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{\\mathit{a}}-\\dfrac12\\underset{\\sim}{\\mathit{a}}=\\underset{\\sim}{c}+\\dfrac{k-1}{2}\\underset{\\sim}{\\mathit{a}}\\\\ \\overrightarrow{QN}&=\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}+\\dfrac12\\underset{\\sim}{c}-\\dfrac12\\underset{\\sim}{c}=\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}\\end{aligned}\\)",
+              "explain": "Write the vectors of the two segments.",
+              "work": "\\(\\overrightarrow{MP}=c+\\dfrac{k-1}{2}a,\\qquad\\overrightarrow{QN}=\\dfrac{1+k}{2}a\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"30.0\" x2=\"220.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"226.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"226.0\" y1=\"150.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"178.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"90.0\" x2=\"223.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"90.0\" r=\"5\" fill=\"#d97706\"/><text x=\"169.0\" y=\"108.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">midpoint of both</text><circle cx=\"60.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"220.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"226.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"223.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"235.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"178.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"167.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"95.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
               }
             },
             {
-              "explain": "\\(MP\\perp QN\\Rightarrow\\overrightarrow{MP}\\cdot\\overrightarrow{QN}=0\\). Factor out \\(\\dfrac{1+k}{2}\\) (which is \\(\\ne0\\) since \\(k>0\\)).",
-              "work": "\\(\\begin{aligned}\\dfrac{1+k}{2}\\left[\\underset{\\sim}{c}\\cdot\\underset{\\sim}{\\mathit{a}}+\\dfrac{k-1}{2}|\\underset{\\sim}{\\mathit{a}}|^{2}\\right]&=0\\\\ \\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{c}&=\\dfrac{1-k}{2}|\\underset{\\sim}{\\mathit{a}}|^{2}\\end{aligned}\\)"
+              "explain": "Perpendicular segments have zero dot product.",
+              "work": "\\(\\dfrac{1+k}{2}\\left(c\\cdot a+\\dfrac{k-1}{2}|a|^{2}\\right)=0\\)"
             },
             {
-              "explain": "Now the side \\(AB\\) (red): \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}-\\underset{\\sim}{a}=\\underset{\\sim}{c}+(k-1)\\underset{\\sim}{a}\\).",
-              "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{c}+(k-1)\\underset{\\sim}{a}\\)",
+              "explain": "The factor one plus k is not zero, so the bracket vanishes.",
+              "work": "\\(a\\cdot c=\\dfrac{1-k}{2}|a|^{2}\\)"
+            },
+            {
+              "explain": "Write the side AB in terms of a and c.",
+              "work": "\\(\\overrightarrow{AB}=c+(k-1)a\\)"
+            },
+            {
+              "explain": "Square its length by expanding the dot product.",
+              "work": "\\(|AB|^{2}=|c|^{2}+2(k-1)a\\cdot c+(k-1)^{2}|a|^{2}\\)"
+            },
+            {
+              "explain": "Substitute the value of the dot product.",
+              "work": "\\(=|c|^{2}-(1-k)^{2}|a|^{2}+(1-k)^{2}|a|^{2}\\)"
+            },
+            {
+              "explain": "The last two terms cancel, giving the required equality.",
+              "work": "\\(|\\overrightarrow{AB}|^{2}=|\\overrightarrow{OC}|^{2}\\quad\\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"30.0\" x2=\"220.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"226.0\" y1=\"150.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"178.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"90.0\" x2=\"223.0\" y2=\"90.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"226.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"100.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OC = c</text><text x=\"236.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AB = c + (k−1)a</text><circle cx=\"60.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"50.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"220.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"228.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"130.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"120.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"226.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.0\" cy=\"30.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"140.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"223.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"235.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"178.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"167.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"95.0\" cy=\"90.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"94.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
               }
-            },
-            {
-              "explain": "Expand \\(|\\overrightarrow{AB}|^{2}=\\overrightarrow{AB}\\cdot\\overrightarrow{AB}\\).",
-              "work": "\\(|\\overrightarrow{AB}|^{2}=|\\underset{\\sim}{c}|^{2}+2(k-1)\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}+(k-1)^{2}|\\underset{\\sim}{a}|^{2}\\)"
-            },
-            {
-              "explain": "Substitute \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=\\dfrac{1-k}{2}|\\underset{\\sim}{a}|^{2}\\): \\(2(k-1)\\cdot\\dfrac{1-k}{2}=-(1-k)^{2}\\), which cancels the last term.",
-              "work": "\\(\\begin{aligned}|\\overrightarrow{AB}|^{2}&=|\\underset{\\sim}{c}|^{2}-(1-k)^{2}|\\underset{\\sim}{\\mathit{a}}|^{2}+(1-k)^{2}|\\underset{\\sim}{\\mathit{a}}|^{2}\\\\ &=|\\underset{\\sim}{c}|^{2}=|\\overrightarrow{OC}|^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B wrongly deduces \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=0\\); C has the wrong \\(\\overrightarrow{AB}\\) (should be \\(\\underset{\\sim}{c}+(k-1)\\underset{\\sim}{a}\\)); D confuses ‘perpendicular’ with ‘equal length’.",
@@ -33956,20 +34001,24 @@
           "hint": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\): ‘end minus start’, component by component.",
           "steps": [
             {
-              "explain": "Use \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\) (go \\(A\\to O\\to B\\)).",
+              "explain": "Subtract the position of A from that of B.",
               "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
             },
             {
-              "explain": "Subtract component by component.",
-              "work": "\\(\\begin{aligned}\\overrightarrow{AB}&=\\begin{pmatrix}3\\\\ 0\\\\ 2\\end{pmatrix}-\\begin{pmatrix}1\\\\ 2\\\\-1\\end{pmatrix}=\\begin{pmatrix}3-1\\\\ 0-2\\\\ 2-(-1)\\end{pmatrix}=\\begin{pmatrix}2\\\\-2\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{AB}=(3,0,2)-(1,2,-1)=(2,-2,3)\\)"
             },
             {
-              "explain": "Same for \\(\\overrightarrow{AC}=\\overrightarrow{OC}-\\overrightarrow{OA}\\). Careful with signs: \\(1-(-1)=2\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{AC}&=\\begin{pmatrix}-1\\\\ 4\\\\ 1\\end{pmatrix}-\\begin{pmatrix}1\\\\ 2\\\\-1\\end{pmatrix}=\\begin{pmatrix}-2\\\\ 2\\\\ 2\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "Subtract the position of A from that of C.",
+              "work": "\\(\\overrightarrow{AC}=\\overrightarrow{OC}-\\overrightarrow{OA}\\)"
             },
             {
-              "explain": "B is the reverse vectors (start minus end); C adds instead of subtracting; D has the wrong \\(z\\)-component of \\(\\overrightarrow{AC}\\) (\\(1-(-1)=2\\), not \\(0\\)).",
-              "work": ""
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{AC}=(-1,4,1)-(1,2,-1)=(-2,2,2)\\)"
+            },
+            {
+              "explain": "Check by adding back the position of A.",
+              "work": "\\((1,2,-1)+(2,-2,3)=(3,0,2)\\ \\checkmark\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -34006,28 +34055,28 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\) with \\(\\overrightarrow{AB}=(2,-2,3)\\), \\(\\overrightarrow{AC}=(-2,2,2)\\). A NEGATIVE dot product gives an obtuse angle: the question asks for the acute one, which is \\(180^{\\circ}-\\theta\\).",
           "steps": [
             {
-              "explain": "From part (i): \\(\\overrightarrow{AB}=(2,-2,3)\\) and \\(\\overrightarrow{AC}=(-2,2,2)\\).",
-              "work": ""
+              "explain": "Use the two vectors found in the previous part.",
+              "work": "\\(\\overrightarrow{AB}=(2,-2,3),\\quad\\overrightarrow{AC}=(-2,2,2)\\)"
             },
             {
-              "explain": "Dot product.",
-              "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=(2)(-2)+(-2)(2)+(3)(2)=-4-4+6=-2\\)"
+              "explain": "Multiply matching components and add.",
+              "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-4-4+6=-2\\)"
             },
             {
-              "explain": "Magnitudes.",
-              "work": "\\(\\begin{aligned}|\\overrightarrow{AB}|&=\\sqrt{4+4+9}=\\sqrt{17}\\\\ |\\overrightarrow{AC}|&=\\sqrt{4+4+4}=\\sqrt{12}\\end{aligned}\\)"
+              "explain": "Find the lengths of both vectors.",
+              "work": "\\(|AB|=\\sqrt{17},\\qquad|AC|=\\sqrt{12}\\)"
             },
             {
-              "explain": "Angle between the vectors.",
-              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{-2}{\\sqrt{17}\\sqrt{12}}=\\dfrac{-2}{\\sqrt{204}}\\approx-0.1400\\\\ \\theta&\\approx98.05^{\\circ}\\ \\text{(obtuse)}\\end{aligned}\\)"
+              "explain": "Substitute into the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{-2}{\\sqrt{204}}\\approx-0.1400\\)"
             },
             {
-              "explain": "The acute angle between the two LINES/vectors is the supplement (the dot product is negative, so \\(\\theta\\) is obtuse).",
-              "work": "\\(180^{\\circ}-98.05^{\\circ}\\approx81.95^{\\circ}\\approx82^{\\circ}\\)"
+              "explain": "The cosine is negative, giving an obtuse angle.",
+              "work": "\\(\\theta\\approx98.05^{\\circ}\\)"
             },
             {
-              "explain": "B (\\(98^{\\circ}\\)) is the obtuse angle (the question asks for the ACUTE one). C and D come from slips with the magnitudes.",
-              "work": ""
+              "explain": "The acute angle is the supplement, rounded to the nearest degree.",
+              "work": "\\(180^{\\circ}-98.05^{\\circ}\\approx82^{\\circ}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",

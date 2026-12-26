@@ -1617,19 +1617,31 @@
           "hint": "To show a number is a root, SUBSTITUTE it into \\(P(z)\\) and reduce to \\(P(w)=0\\). For \\(iw\\): powers of \\(i\\) are \\(i^{4}=1\\), \\(i^{8}=1\\). For \\(\\dfrac1w\\): factor out \\(w^{-8}\\).",
           "steps": [
             {
-              "explain": "Substitute \\(z=iw\\). Use \\(i^{4}=(i^{2})^{2}=(-1)^{2}=1\\) and \\(i^{8}=1\\).",
-              "work": "\\(\\begin{aligned}P(iw)&=(iw)^{8}-\\dfrac52(iw)^{4}+1\\\\ &=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1\\\\ &=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\end{aligned}\\)"
+              "explain": "Replace z with i times w in the polynomial.",
+              "work": "\\(P(iw)=(iw)^{8}-\\dfrac52(iw)^{4}+1\\)"
             },
             {
-              "explain": "For \\(\\dfrac1w\\) we need \\(w\\ne0\\): \\(P(0)=1\\ne0\\), so \\(0\\) is not a root and \\(w\\ne0\\).",
-              "work": ""
+              "explain": "Powers of i that are multiples of four equal one.",
+              "work": "\\(=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1\\)"
             },
             {
-              "explain": "Substitute \\(z=\\dfrac1w\\) and factor out \\(\\dfrac{1}{w^{8}}\\) (so that \\(\\dfrac{1}{w^{4}}=\\dfrac{w^{4}}{w^{8}}\\) and \\(1=\\dfrac{w^{8}}{w^{8}}\\)).",
-              "work": "\\(\\begin{aligned}P\\left(\\dfrac1w\\right)&=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1\\\\ &=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)=\\dfrac{P(w)}{w^{8}}=0\\end{aligned}\\)"
+              "explain": "The expression is the original polynomial at w, which is zero.",
+              "work": "\\(=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\)"
             },
             {
-              "explain": "Both substitutions give \\(0\\), so \\(iw\\) and \\(\\dfrac1w\\) are roots. Why not the others: B uses \\(i^{4}=-1\\) (it is \\(+1\\)); C divides by zero wrongly ; D claims \\(P(iw)=iP(w)\\) (false).",
+              "explain": "The value w is not zero, so its reciprocal exists.",
+              "work": "\\(P(0)=1\\ne0\\)"
+            },
+            {
+              "explain": "Substitute the reciprocal and put it over a common denominator.",
+              "work": "\\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)\\)"
+            },
+            {
+              "explain": "The bracket is again the polynomial at w, so the value is zero.",
+              "work": "\\(P\\left(\\dfrac1w\\right)=\\dfrac{P(w)}{w^{8}}=0\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(i^{4}=-1\\) (it is \\(+1\\)); C divides by zero wrongly ; D claims \\(P(iw)=iP(w)\\) (false).",
               "work": ""
             }
           ],
@@ -1663,20 +1675,24 @@
           "hint": "\\(P(z)\\) only has \\(z^{8}\\) and \\(z^{4}\\): let \\(u=z^{4}\\) to get a QUADRATIC in \\(u\\). Solve for \\(u\\), then take a fourth root.",
           "steps": [
             {
-              "explain": "Let \\(u=z^{4}\\) (so \\(z^{8}=u^{2}\\)).",
+              "explain": "Put u equal to z to the fourth to get a quadratic.",
               "work": "\\(u^{2}-\\dfrac52u+1=0\\)"
             },
             {
-              "explain": "Clear the fraction (multiply by \\(2\\)) and factorise.",
-              "work": "\\(\\begin{aligned}2u^{2}-5u+2&=0\\\\ (2u-1)(u-2)&=0\\end{aligned}\\)"
+              "explain": "Multiply by two and factorise the quadratic.",
+              "work": "\\(2u^{2}-5u+2=0,\\quad(2u-1)(u-2)=0\\)"
             },
             {
-              "explain": "So \\(u=\\dfrac12\\) or \\(u=2\\), i.e. \\(z^{4}=\\dfrac12\\) or \\(z^{4}=2\\).",
-              "work": "\\(z^{4}=2\\quad\\text{or}\\quad z^{4}=\\dfrac12\\)"
+              "explain": "Each factor gives a value for z to the fourth.",
+              "work": "\\(z^{4}=2\\ \\ \\text{or}\\ \\ z^{4}=\\dfrac12\\)"
             },
             {
-              "explain": "Take a real fourth root of \\(z^{4}=2\\): \\(z=2^{\\frac14}=\\sqrt[4]{2}\\). (Check: \\((\\sqrt[4]{2})^{4}=2\\), \\(z^{8}=4\\): \\(4-\\dfrac52\\cdot2+1=0\\) ✓.)",
+              "explain": "Take the positive fourth root of the first value.",
               "work": "\\(z=\\sqrt[4]{2}\\)"
+            },
+            {
+              "explain": "Check this value in the original equation.",
+              "work": "\\((\\sqrt[4]{2})^{8}-\\dfrac52\\times2+1=4-5+1=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: \\(\\sqrt2\\) gives \\(z^{4}=4\\); \\(2\\) gives \\(z^{4}=16\\); \\(\\dfrac12\\) gives \\(z^{4}=\\dfrac1{16}\\): none is \\(2\\) or \\(\\dfrac12\\). (\\(\\sqrt[4]{\\dfrac12}=2^{-\\frac14}\\) would also be a root, but it is not listed.)",
@@ -1717,20 +1733,24 @@
           "hint": "From part (ii), \\(r=2^{\\frac14}\\) is a root. Part (i) then gives \\(ir\\) and \\(\\dfrac1r\\). Keep applying the two rules (multiply by \\(i\\); take the reciprocal) and negate. A degree-8 polynomial has EXACTLY 8 roots.",
           "steps": [
             {
-              "explain": "Start with the root \\(r=2^{\\frac14}\\) from part (ii).",
+              "explain": "Name the positive real fourth root found earlier.",
               "work": "\\(r=2^{\\frac14}\\)"
             },
             {
-              "explain": "Part (i): \\(iw\\) is a root whenever \\(w\\) is. Multiply by \\(i\\) repeatedly: \\(r,\\ ir,\\ i^{2}r=-r,\\ i^{3}r=-ir\\).",
+              "explain": "By part one, multiplying a root by i gives another root.",
               "work": "\\(\\pm2^{\\frac14},\\quad\\pm2^{\\frac14}i\\)"
             },
             {
-              "explain": "Part (i): \\(\\dfrac1w\\) is a root whenever \\(w\\) is. Take reciprocals: \\(\\dfrac1r=2^{-\\frac14}\\) and then multiply by \\(i\\) again to get \\(\\pm2^{-\\frac14},\\ \\pm2^{-\\frac14}i\\).",
+              "explain": "Part one also says reciprocals of roots are roots.",
               "work": "\\(\\pm2^{-\\frac14},\\quad\\pm2^{-\\frac14}i\\)"
             },
             {
-              "explain": "Count: \\(4+4=8\\) distinct roots, and \\(P\\) has degree \\(8\\), so this is ALL of them. (Equivalently, the 4th roots of \\(2\\) and of \\(\\dfrac12\\): \\(z^{4}=2\\Rightarrow z=2^{\\frac14}i^{k}\\), \\(z^{4}=\\dfrac12\\Rightarrow z=2^{-\\frac14}i^{k}\\), \\(k=0,1,2,3\\).)",
-              "work": ""
+              "explain": "A polynomial of degree eight has eight roots, matching this count.",
+              "work": "\\(8\\ \\text{roots}\\)"
+            },
+            {
+              "explain": "These eight values are therefore every root of the polynomial.",
+              "work": "\\(\\pm2^{\\frac14},\\pm2^{\\frac14}i,\\pm2^{-\\frac14},\\pm2^{-\\frac14}i\\)"
             },
             {
               "explain": "Why not the others: B has only 4 of the 8 roots; C uses \\(\\sqrt2\\) (fourth power \\(4\\), not \\(2\\)); D lists only the ‘positive’ ones (misses \\(-z\\)).",
@@ -6889,24 +6909,28 @@
           "hint": "\\(\\arg(w^{3})=3\\arg w\\). Since \\(b>0\\), \\(b-i\\) is in the 4th quadrant, so \\(\\arg(b-i)=-\\tan^{-1}\\left(\\dfrac1b\\right)\\). Then solve \\(3\\arg(b-i)=-\\dfrac{\\pi}{2}\\).",
           "steps": [
             {
-              "explain": "Argument of a power: \\(\\arg(w^{n})=n\\arg w\\) (de Moivre).",
+              "explain": "Raising to the third power multiplies the argument by three.",
               "work": "\\(\\arg z=3\\arg(b-i)\\)"
             },
             {
-              "explain": "\\(b-i\\) has positive real part and negative imaginary part (\\(b>0\\)): it is in the 4th quadrant, so \\(\\arg(b-i)=-\\theta\\) where \\(\\tan\\theta=\\dfrac{1}{b}\\) and \\(0<\\theta<\\dfrac{\\pi}{2}\\).",
+              "explain": "The number lies in the fourth quadrant since b is positive.",
               "work": "\\(\\arg(b-i)=-\\tan^{-1}\\left(\\dfrac1b\\right)=-\\theta\\)"
             },
             {
-              "explain": "Set \\(\\arg z=-\\dfrac{\\pi}{2}\\). (Since \\(0<3\\theta<\\dfrac{3\\pi}{2}\\), the only possibility is \\(3\\theta=\\dfrac{\\pi}{2}\\).)",
-              "work": "\\(\\begin{aligned}-3\\theta&=-\\dfrac{\\pi}{2}\\\\ \\theta&=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+              "explain": "Set three times this equal to the given argument.",
+              "work": "\\(-3\\theta=-\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "Use \\(\\tan\\theta=\\dfrac1b\\) with \\(\\theta=\\dfrac{\\pi}{6}\\), \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{b}&=\\dfrac{1}{\\sqrt3}\\\\ b&=\\sqrt3\\end{aligned}\\)"
+              "explain": "Divide by negative three to find the angle.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Check: \\(\\sqrt3-i=2\\,\\text{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\), so \\((\\sqrt3-i)^{3}=8\\,\\text{cis}\\left(-\\dfrac{\\pi}{2}\\right)=-8i\\) ✓ (negative imaginary axis).",
-              "work": ""
+              "explain": "Turn the angle back into a ratio.",
+              "work": "\\(\\dfrac1b=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Take reciprocals to find the constant.",
+              "work": "\\(b=\\sqrt3\\)"
             },
             {
               "explain": "Why not the others: B (\\(b=\\dfrac{1}{\\sqrt3}\\)) gives \\(\\theta=\\dfrac{\\pi}{3}\\), so \\(\\arg z=-\\pi\\); D (\\(b=1\\)) gives \\(\\theta=\\dfrac{\\pi}{4}\\), so \\(\\arg z=-\\dfrac{3\\pi}{4}\\); C (\\(b=3\\)) gives \\(\\arg z\\approx-55^{\\circ}\\).",
@@ -10267,20 +10291,24 @@
           "hint": "The inner sum \\(z+z^{2}+\\dots+z^{k}\\) is a geometric series with first term \\(z\\), ratio \\(z\\) and \\(k\\) terms: \\(S_k=\\dfrac{z(1-z^{k})}{1-z}\\). Then sum over \\(k\\): the \\(1\\) adds \\(n\\) times, and \\(\\sum z^{k}\\) is a SECOND geometric series.",
           "steps": [
             {
-              "explain": "Inner sum: first term \\(a=z\\), ratio \\(r=z\\), \\(k\\) terms. Use \\(S_k=\\dfrac{a(1-r^{k})}{1-r}\\) (valid since \\(z\\ne1\\)).",
-              "work": "\\(z+z^{2}+\\dots+z^{k}=\\dfrac{z\\left(1-z^{k}\\right)}{1-z}\\)"
+              "explain": "Each inner sum is geometric with first term z and ratio z.",
+              "work": "\\(z+z^{2}+\\dots+z^{k}=\\dfrac{z(1-z^{k})}{1-z}\\)"
             },
             {
-              "explain": "Sum over \\(k=1,\\dots,n\\) and take out the constant factor \\(\\dfrac{z}{1-z}\\).",
-              "work": "\\(\\displaystyle\\sum_{k=1}^{n}\\dfrac{z(1-z^{k})}{1-z}=\\dfrac{z}{1-z}\\sum_{k=1}^{n}\\left(1-z^{k}\\right)=\\dfrac{z}{1-z}\\left[n-\\sum_{k=1}^{n}z^{k}\\right]\\)"
+              "explain": "Sum this over k and take the constant factor outside.",
+              "work": "\\(\\sum_{k=1}^{n}\\dfrac{z(1-z^{k})}{1-z}=\\dfrac{z}{1-z}\\sum_{k=1}^{n}(1-z^{k})\\)"
             },
             {
-              "explain": "\\(\\displaystyle\\sum_{k=1}^{n}z^{k}=z+z^{2}+\\dots+z^{n}=\\dfrac{z(1-z^{n})}{1-z}\\) (geometric again).",
-              "work": "\\(\\dfrac{z}{1-z}\\left[n-\\dfrac{z(1-z^{n})}{1-z}\\right]\\)"
+              "explain": "The sum of ones gives n and the powers form another geometric series.",
+              "work": "\\(=\\dfrac{z}{1-z}\\left[n-\\dfrac{z(1-z^{n})}{1-z}\\right]\\)"
             },
             {
-              "explain": "Expand the bracket: multiply \\(\\dfrac{z}{1-z}\\) into both terms.",
-              "work": "\\(\\begin{aligned}&=\\dfrac{nz}{1-z}-\\dfrac{z\\cdot z(1-z^{n})}{(1-z)(1-z)}\\\\ &=\\dfrac{nz}{1-z}-\\dfrac{z^{2}}{(1-z)^{2}}\\left(1-z^{n}\\right)\\end{aligned}\\)"
+              "explain": "Multiply the outside factor into both terms.",
+              "work": "\\(=\\dfrac{nz}{1-z}-\\dfrac{z\\times z(1-z^{n})}{(1-z)(1-z)}\\)"
+            },
+            {
+              "explain": "Simplify the second fraction to reach the required form.",
+              "work": "\\(=\\dfrac{nz}{1-z}-\\dfrac{z^{2}}{(1-z)^{2}}(1-z^{n})\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B drops the factor \\(z\\) of the inner sums; C forgets to divide the second geometric sum by \\(1-z\\); D leaves \\(k\\) in the answer (the sum over \\(k\\) has not been done).",
@@ -10321,31 +10349,35 @@
           "hint": "With \\(z=\\text{cis}\\,\\theta\\), de Moivre gives \\(\\operatorname{Im}(z^{k})=\\sin k\\theta\\), so the imaginary part of the LHS is the required sum. For the RHS: use the given \\(\\dfrac{z}{1-z}\\) for the first term, and SQUARE it (\\(i^{2}=-1\\)) for \\(\\dfrac{z^{2}}{(1-z)^{2}}\\). Use \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\) to get a common denominator.",
           "steps": [
             {
-              "explain": "LEFT side: de Moivre \\(z^{j}=\\cos j\\theta+i\\sin j\\theta\\), so the imaginary part of \\(z+z^{2}+\\dots+z^{k}\\) is \\(\\sin\\theta+\\sin2\\theta+\\dots+\\sin k\\theta\\). Summing over \\(k\\) gives the required double sum.",
-              "work": "\\(\\operatorname{Im}(\\text{LHS})=\\displaystyle\\sum_{k=1}^{n}\\left(\\sin\\theta+\\sin2\\theta+\\dots+\\sin k\\theta\\right)\\)"
+              "explain": "By De Moivre's theorem each power has sine of a multiple angle as its imaginary part.",
+              "work": "\\(\\operatorname{Im}(\\text{LHS})=\\sum_{k=1}^{n}(\\sin\\theta+\\dots+\\sin k\\theta)\\)"
             },
             {
-              "explain": "RIGHT side, first term: from the given formula \\(\\dfrac{z}{1-z}=\\dfrac{i}{2\\sin\\dfrac{\\theta}{2}}\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)=\\dfrac{-\\sin\\dfrac{\\theta}{2}+i\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}\\), so \\(\\operatorname{Im}\\dfrac{z}{1-z}=\\dfrac{\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}\\). Multiply top and bottom by \\(2\\sin\\dfrac{\\theta}{2}\\) and use \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\).",
-              "work": "\\(\\operatorname{Im}\\dfrac{nz}{1-z}=\\dfrac{n\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}=\\dfrac{n\\cdot2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}}{4\\sin^{2}\\dfrac{\\theta}{2}}=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+              "explain": "Take the imaginary part of the first term using the given form.",
+              "work": "\\(\\operatorname{Im}\\dfrac{nz}{1-z}=\\dfrac{n\\cos\\frac{\\theta}{2}}{2\\sin\\frac{\\theta}{2}}\\)"
             },
             {
-              "explain": "RIGHT side, second term: square the given expression. \\(\\left(\\dfrac{i}{2\\sin\\dfrac{\\theta}{2}}\\right)^{2}=\\dfrac{i^{2}}{4\\sin^{2}\\dfrac{\\theta}{2}}=-\\dfrac{1}{4\\sin^{2}\\dfrac{\\theta}{2}}\\), and \\(\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)^{2}=\\cos\\theta+i\\sin\\theta\\) (de Moivre).",
-              "work": "\\(\\dfrac{z^{2}}{(1-z)^{2}}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+              "explain": "Write it over the same denominator with the double angle identity.",
+              "work": "\\(=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
             },
             {
-              "explain": "Multiply by \\((1-z^{n})=(1-\\cos n\\theta)-i\\sin n\\theta\\) and find the imaginary part of \\((\\cos\\theta+i\\sin\\theta)\\left[(1-\\cos n\\theta)-i\\sin n\\theta\\right]\\): \\(\\sin\\theta(1-\\cos n\\theta)-\\cos\\theta\\sin n\\theta=\\sin\\theta-\\sin(n+1)\\theta\\) (using \\(\\sin(n+1)\\theta=\\sin\\theta\\cos n\\theta+\\cos\\theta\\sin n\\theta\\)).",
-              "work": "\\(\\operatorname{Im}\\left[(\\cos\\theta+i\\sin\\theta)(1-z^{n})\\right]=\\sin\\theta-\\sin(n+1)\\theta\\)"
+              "explain": "Square the given expression to find the second coefficient.",
+              "work": "\\(\\dfrac{z^{2}}{(1-z)^{2}}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
             },
             {
-              "explain": "The second term of the RHS is MINUS this expression, and the \\(-\\dfrac{1}{4\\sin^{2}\\dfrac{\\theta}{2}}\\) factor adds a second minus: two minuses give a plus.",
-              "work": "\\(\\operatorname{Im}\\left[-\\dfrac{z^{2}(1-z^{n})}{(1-z)^{2}}\\right]=+\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+              "explain": "Take the imaginary part of z times one minus z to the n.",
+              "work": "\\(\\operatorname{Im}\\left[z(1-z^{n})\\right]=\\sin\\theta-\\sin(n+1)\\theta\\)"
             },
             {
-              "explain": "Add the two imaginary parts (same denominator).",
-              "work": "\\(\\begin{aligned}\\operatorname{Im}(\\text{RHS})&=\\dfrac{n\\sin\\theta+\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\\\ &=\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\end{aligned}\\)"
+              "explain": "The two minus signs make the second term positive.",
+              "work": "\\(\\operatorname{Im}(\\text{2nd})=\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
             },
             {
-              "explain": "Equating the imaginary parts of both sides gives the result. Why not the others: B has the wrong imaginary part for the first term and no common denominator; C drops terms of the left side; D uses \\(i^{2}=+1\\) (it is \\(-1\\)).",
+              "explain": "Add the two imaginary parts to reach the result.",
+              "work": "\\(\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong imaginary part for the first term and no common denominator; C drops terms of the left side; D uses \\(i^{2}=+1\\) (it is \\(-1\\)).",
               "work": ""
             },
             {
@@ -17194,19 +17226,23 @@
           "hint": "A complex cube root of unity satisfies \\(w^{3}=1\\) and \\(1+w+w^{2}=0\\). Count the terms and group them in threes (or use the geometric series formula).",
           "steps": [
             {
-              "explain": "Facts about \\(w\\): \\(w^{3}=1\\) and, since \\(w\\ne1\\), \\(1+w+w^{2}=0\\) (from \\(w^{3}-1=(w-1)(w^{2}+w+1)=0\\)).",
-              "work": "\\(\\begin{aligned}w^{3}&=1\\\\ 1+w+w^{2}&=0\\end{aligned}\\)"
+              "explain": "A complex cube root of unity has cube one and the roots sum to zero.",
+              "work": "\\(w^{3}=1,\\qquad1+w+w^{2}=0\\)"
             },
             {
-              "explain": "Count the terms \\(w^{0},w^{1},\\dots,w^{1001}\\): there are \\(1002\\) terms. \\(1002=3\\times334\\), so they split into \\(334\\) groups of three.",
-              "work": "\\(1002\\div3=334\\)"
+              "explain": "Count the terms from the zeroth power to the last one.",
+              "work": "\\(1002\\ \\text{terms},\\quad1002\\div3=334\\)"
             },
             {
-              "explain": "Each group has the form \\(w^{3k}(1+w+w^{2})\\); and each equals \\(0\\).",
-              "work": "\\(\\begin{aligned}S&=(1+w+w^{2})+w^{3}(1+w+w^{2})+\\dots+w^{999}(1+w+w^{2})\\\\ &=334\\times0=0\\end{aligned}\\)"
+              "explain": "Group the terms in blocks of three, each with a factor of w cubed.",
+              "work": "\\(S=(1+w+w^{2})+w^{3}(1+w+w^{2})+\\dots+w^{999}(1+w+w^{2})\\)"
             },
             {
-              "explain": "Check with the geometric series: \\(S=\\dfrac{w^{1002}-1}{w-1}=\\dfrac{(w^{3})^{334}-1}{w-1}=\\dfrac{1-1}{w-1}=0\\).",
+              "explain": "Every block is zero since the bracket is zero.",
+              "work": "\\(S=334\\times0\\)"
+            },
+            {
+              "explain": "A sum of zero blocks means the whole series equals zero.",
               "work": "\\(S=0\\)"
             },
             {
