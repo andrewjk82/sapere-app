@@ -822,20 +822,28 @@
           "hint": "If \\(P(a)=0\\) AND \\(P'(a)=0\\) then \\(a\\) is a REPEATED root (multiplicity at least 2). Differentiate carefully, then substitute \\(z=-1+2i\\), working out \\(z^{2}\\) and \\(z^{3}\\) first with \\(i^{2}=-1\\).",
           "steps": [
             {
-              "explain": "Differentiate.",
-              "work": "\\(P'(z)=4z^{3}+12z^{2}+28z+20\\)"
+              "explain": "Differentiate the polynomial term by term.",
+              "work": "\\(P'(z)=4z^3+12z^2+28z+20\\)"
             },
             {
-              "explain": "Powers of \\(z=-1+2i\\): \\(z^{2}=1-4i+4i^{2}=-3-4i\\); \\(z^{3}=z\\cdot z^{2}=(-1+2i)(-3-4i)=3+4i-6i-8i^{2}=11-2i\\).",
-              "work": "\\(z^{2}=-3-4i,\\qquad z^{3}=11-2i\\)"
+              "explain": "Find the square of the given number.",
+              "work": "\\((-1+2i)^2=-3-4i\\)"
             },
             {
-              "explain": "Substitute: \\(4(11-2i)+12(-3-4i)+28(-1+2i)+20\\).",
-              "work": "\\(=44-8i-36-48i-28+56i+20=0+0i=0\\)"
+              "explain": "Multiply once more to get the cube.",
+              "work": "\\((-1+2i)^3=11-2i\\)"
             },
             {
-              "explain": "Significance: \\(P(a)=0\\) and \\(P'(a)=0\\) means \\(a=-1+2i\\) is a repeated (DOUBLE) root of \\(P(z)\\).",
-              "work": "\\(P(-1+2i)=P'(-1+2i)=0\\ \\Rightarrow\\ \\text{double root}\\)"
+              "explain": "Substitute these into the derivative for this question.",
+              "work": "\\(44-8i-36-48i-28+56i+20\\)"
+            },
+            {
+              "explain": "Collect the real parts and the imaginary parts.",
+              "work": "\\(0+0i=0\\)"
+            },
+            {
+              "explain": "Both the polynomial and its derivative vanish, so this is a repeated root.",
+              "work": "\\(P=P'=0\\Rightarrow\\text{double root}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -868,19 +876,27 @@
           "hint": "The CONJUGATE ROOT THEOREM: if a polynomial has REAL coefficients and \\(a+ib\\) is a root, then \\(a-ib\\) is also a root. (Reason: \\(P(\\bar z)=\\overline{P(z)}\\) when the coefficients are real.)",
           "steps": [
             {
-              "explain": "If \\(P(z)=0\\) and the coefficients are real, take the conjugate of both sides.",
-              "work": "\\(\\overline{P(z)}=P(\\bar z)=\\bar0=0\\)"
+              "explain": "The coefficients of this polynomial are all real numbers.",
+              "work": "\\(P(z)\\ \\text{has real coefficients}\\)"
             },
             {
-              "explain": "So the conjugate \\(\\overline{-1+2i}=-1-2i\\) is also a root.",
+              "explain": "Taking conjugates commutes with sums and products.",
+              "work": "\\(\\overline{P(z)}=P(\\bar z)\\)"
+            },
+            {
+              "explain": "Apply this to the known root.",
+              "work": "\\(P(\\overline{-1+2i})=\\overline{P(-1+2i)}\\)"
+            },
+            {
+              "explain": "The right side is the conjugate of zero.",
+              "work": "\\(\\bar0=0\\)"
+            },
+            {
+              "explain": "So the conjugate is also a root.",
               "work": "\\(P(-1-2i)=0\\)"
             },
             {
               "explain": "Why not the others: B (the negative) is not the conjugate; C is about repeated roots; D is not a reason.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15937,27 +15953,31 @@
           "hint": "Cube roots of unity satisfy \\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\). Use the second fact to simplify the bracket first, then reduce the huge power of \\(\\omega\\) using \\(\\omega^{3}=1\\) (divide the power by 3 and keep the REMAINDER).",
           "steps": [
             {
-              "explain": "From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\). Substitute into the bracket.",
-              "work": "\\(1+\\omega-\\omega^{2}=-\\omega^{2}-\\omega^{2}=-2\\omega^{2}\\)"
+              "explain": "A complex cube root of unity satisfies this relation between its powers.",
+              "work": "\\(1+\\omega+\\omega^2=0\\)"
             },
             {
-              "explain": "Raise to the power 2020: \\((-2)^{2020}=2^{2020}\\) (even power) and \\(\\left(\\omega^{2}\\right)^{2020}=\\omega^{4040}\\).",
-              "work": "\\(\\left(-2\\omega^{2}\\right)^{2020}=2^{2020}\\,\\omega^{4040}\\)"
+              "explain": "Replace the first two terms of the bracket using that relation.",
+              "work": "\\(1+\\omega=-\\omega^2\\)"
             },
             {
-              "explain": "Reduce \\(\\omega^{4040}\\): \\(\\omega^{3}=1\\), so divide the power by 3: \\(4040=3\\times1346+2\\). Then \\(\\omega^{4040}=(\\omega^{3})^{1346}\\,\\omega^{2}=\\omega^{2}\\).",
-              "work": "\\(\\omega^{4040}=\\omega^{2}\\)"
+              "explain": "Add the last term to simplify the whole bracket.",
+              "work": "\\(1+\\omega-\\omega^2=-2\\omega^2\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(2^{2020}\\omega^{2}\\)"
+              "explain": "Raise to the power, dealing with the number and the root separately.",
+              "work": "\\((-2\\omega^2)^{2020}=2^{2020}\\omega^{4040}\\)"
+            },
+            {
+              "explain": "Reduce the power of the root using its cube being one.",
+              "work": "\\(4040=3\\times1346+2\\ \\Rightarrow\\ \\omega^{4040}=\\omega^2\\)"
+            },
+            {
+              "explain": "Write the final answer for this question.",
+              "work": "The value is \\(2^{2020}\\omega^2\\)."
             },
             {
               "explain": "Why not the others: A, B have \\(\\omega\\) (a remainder of 1); A, C have the wrong sign (an even power of \\(-2\\) is positive).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -15991,24 +16011,24 @@
           "hint": "Let \\((a+ib)^{2}=-24-10i\\) with \\(a,b\\) REAL. Expand and EQUATE real and imaginary parts: \\(a^{2}-b^{2}=-24\\) and \\(2ab=-10\\). Also use the MODULUS: \\(a^{2}+b^{2}=|-24-10i|=\\sqrt{576+100}=26\\).",
           "steps": [
             {
-              "explain": "Expand \\((a+ib)^{2}=a^{2}-b^{2}+2abi\\) and equate parts.",
-              "work": "\\(a^{2}-b^{2}=-24,\\qquad2ab=-10\\)"
+              "explain": "Let the square root be a complex number with unknown parts.",
+              "work": "\\((a+ib)^2=-24-10i\\)"
             },
             {
-              "explain": "Modulus trick: \\(a^{2}+b^{2}=\\sqrt{(-24)^{2}+(-10)^{2}}=26\\). Add and subtract the two equations.",
-              "work": "\\(2a^{2}=2\\Rightarrow a^{2}=1,\\qquad2b^{2}=50\\Rightarrow b^{2}=25\\)"
+              "explain": "Compare the real parts and the imaginary parts.",
+              "work": "\\(a^2-b^2=-24,\\quad2ab=-10\\)"
             },
             {
-              "explain": "\\(a=\\pm1\\), \\(b=\\pm5\\) with \\(ab=-5\\) (opposite signs): \\((a,b)=(1,-5)\\) or \\((-1,5)\\).",
+              "explain": "The moduli of both sides give another equation.",
+              "work": "\\(a^2+b^2=26\\)"
+            },
+            {
+              "explain": "Add the equations to find the first part.",
+              "work": "\\(a^2=1,\\quad b^2=25\\)"
+            },
+            {
+              "explain": "The product is negative, so the two parts have opposite signs.",
               "work": "\\(\\pm(1-5i)\\)"
-            },
-            {
-              "explain": "Check: \\((1-5i)^{2}=1-10i+25i^{2}=-24-10i\\) ✓. Why not the others: B has the wrong sign (\\(ab=+5\\)); C, D don’t square to \\(-24-10i\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

@@ -3179,27 +3179,31 @@
           "hint": "With \\(u=e^{x}+1\\): \\(du=e^{x}dx\\) and \\(e^{x}=u-1\\). Split \\(e^{2x}dx=e^{x}\\cdot e^{x}dx=(u-1)\\,du\\). Then divide: \\(\\dfrac{u-1}{u^{2}}=\\dfrac{1}{u}-\\dfrac1{u^{2}}\\).",
           "steps": [
             {
-              "explain": "\\(u=e^{x}+1\\Rightarrow du=e^{x}dx\\) and \\(e^{x}=u-1\\). So \\(e^{2x}dx=(u-1)\\,du\\).",
-              "work": "\\(\\int\\dfrac{e^{2x}}{(e^{x}+1)^{2}}dx=\\int\\dfrac{u-1}{u^{2}}du\\)"
+              "explain": "Use the substitution and find how the differential changes.",
+              "work": "\\(u=e^x+1,\\quad du=e^x\\,dx\\)"
             },
             {
-              "explain": "Split the fraction.",
-              "work": "\\(=\\int\\left(\\dfrac{1}{u}-u^{-2}\\right)du\\)"
+              "explain": "Rewrite the numerator using the new variable.",
+              "work": "\\(e^{2x}\\,dx=e^x\\cdot e^x\\,dx=(u-1)\\,du\\)"
             },
             {
-              "explain": "Integrate: \\(\\ln u-\\dfrac{u^{-1}}{-1}=\\ln u+\\dfrac{1}{u}\\).",
-              "work": "\\(=\\ln u+\\dfrac{1}{u}+C\\)"
+              "explain": "Substitute everything into the integral for this question.",
+              "work": "\\(\\int\\dfrac{u-1}{u^2}\\,du\\)"
             },
             {
-              "explain": "Substitute back \\(u=e^{x}+1\\) (positive, so no absolute value needed).",
-              "work": "\\(\\ln\\left(e^{x}+1\\right)+\\dfrac{1}{e^{x}+1}+C\\)"
+              "explain": "Split the fraction into two simpler terms.",
+              "work": "\\(\\int\\left(\\dfrac1u-u^{-2}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term for this question.",
+              "work": "\\(\\ln|u|+\\dfrac1u+C\\)"
+            },
+            {
+              "explain": "Return to the original variable for this question.",
+              "work": "\\(\\ln(e^x+1)+\\dfrac{1}{e^x+1}+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on \\(\\dfrac{1}{u}\\) (\\(\\int-u^{-2}du=+u^{-1}\\)); C forgets the \\(\\dfrac{1}{u}\\) term; D is not related.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10246,24 +10250,24 @@
           "hint": "Multiply both sides by \\(\\left(x^{2}+4\\right)(2-x)\\): \\(16=(ax+b)(2-x)+c\\left(x^{2}+4\\right)\\). Find \\(c\\) with a clever \\(x\\) (\\(x=2\\) kills the first term); then compare COEFFICIENTS for \\(a\\) and \\(b\\).",
           "steps": [
             {
-              "explain": "Clear the fractions.",
-              "work": "\\(16=(ax+b)(2-x)+c\\left(x^{2}+4\\right)\\)"
+              "explain": "Multiply both sides by the common denominator.",
+              "work": "\\(16=(ax+b)(2-x)+c(x^2+4)\\)"
             },
             {
-              "explain": "Let \\(x=2\\): the first term vanishes.",
-              "work": "\\(16=c(4+4)=8c\\ \\Rightarrow\\ c=2\\)"
+              "explain": "Substitute \\(x=2\\) so the first term disappears.",
+              "work": "\\(16=8c\\Rightarrow c=2\\)"
             },
             {
-              "explain": "Compare constant terms (\\(x=0\\)): \\(16=2b+4c=2b+8\\Rightarrow b=4\\). Compare \\(x^{2}\\) terms: \\(0=-a+c\\Rightarrow a=2\\).",
-              "work": "\\(b=4,\\qquad a=2\\)"
+              "explain": "Compare the coefficients of the squared term.",
+              "work": "\\(0=-a+c\\Rightarrow a=2\\)"
             },
             {
-              "explain": "Check the \\(x\\) terms: \\(0=2a-b=4-4\\) ✓. Why not the others: B, D have a wrong sign or swapped values (\\(x^{2}\\) terms: \\(-a+c=0\\) needs \\(a=c\\)).",
-              "work": "\\(a=2,\\ b=4,\\ c=2\\)"
+              "explain": "Compare the constant terms on both sides.",
+              "work": "\\(16=2b+4c\\Rightarrow b=4\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Check the coefficient of the linear term.",
+              "work": "\\(2a-b=0\\)"
             }
           ],
           "keyPoints": [
@@ -15132,24 +15136,24 @@
           "hint": "The denominator has NO real roots, so COMPLETE THE SQUARE to reach the form \\((x+p)^{2}+a^{2}\\) and use \\(\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(x^{2}+6x+13=(x+3)^{2}+9-9+13\\) (half of 6 is 3).",
-              "work": "\\(x^{2}+6x+13=(x+3)^{2}+4\\)"
+              "explain": "The quadratic has no real factors, so complete the square.",
+              "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
             },
             {
-              "explain": "So \\(a^{2}=4\\), \\(a=2\\) and the variable is \\(u=x+3\\) (with \\(du=dx\\)).",
-              "work": "\\(\\int\\dfrac{dx}{(x+3)^{2}+2^{2}}\\)"
+              "explain": "Write the constant as a perfect square.",
+              "work": "\\((x+3)^2+2^2\\)"
             },
             {
-              "explain": "Standard integral with \\(\\dfrac{1}{a}=\\dfrac{1}{2}\\).",
-              "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
+              "explain": "This matches the standard inverse tangent integral.",
+              "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{1}{2}\\cdot\\dfrac{\\dfrac{1}{2}}{1+\\dfrac{(x+3)^{2}}{4}}=\\dfrac{1}{4+(x+3)^{2}}\\) ✓. Why not the others: B forgets the \\(\\dfrac{1}{a}\\); C uses \\(a=3\\) (a slip with 13−9 vs 13); D is a \\(\\ln\\) integral (the numerator is not the derivative of the denominator).",
-              "work": ""
+              "explain": "Identify the parts of the formula in this question.",
+              "work": "\\(u=x+3,\\ a=2\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Substitute these into the formula for this question.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
             }
           ],
           "keyPoints": [
@@ -15182,27 +15186,31 @@
           "hint": "Use part (i): \\(\\dfrac{16}{\\left(x^{2}+4\\right)(2-x)}=\\dfrac{2x+4}{x^{2}+4}+\\dfrac{2}{2-x}\\). Split \\(\\dfrac{2x+4}{x^{2}+4}=\\dfrac{2x}{x^{2}+4}+\\dfrac{4}{x^{2}+4}\\): the first is \\(\\dfrac{f'}{f}\\) (a log); the second is a \\(\\tan^{-1}\\). For \\(\\int\\dfrac{2}{2-x}dx\\) remember the CHAIN rule sign: \\(-2\\ln|2-x|\\).",
           "steps": [
             {
-              "explain": "Substitute \\(a=2,b=4,c=2\\) and split the first fraction.",
-              "work": "\\(\\int\\dfrac{2x}{x^{2}+4}dx+\\int\\dfrac{4}{x^{2}+4}dx+\\int\\dfrac{2}{2-x}dx\\)"
+              "explain": "Use the partial fractions from the previous part.",
+              "work": "\\(\\int\\left(\\dfrac{2x+4}{x^2+4}+\\dfrac{2}{2-x}\\right)dx\\)"
             },
             {
-              "explain": "First: \\(\\dfrac{f'}{f}\\) with \\(f=x^{2}+4\\): \\(\\ln\\left(x^{2}+4\\right)\\). Second: \\(4\\times\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}=2\\tan^{-1}\\dfrac{x}{2}\\).",
-              "work": "\\(\\ln\\left(x^{2}+4\\right)+2\\tan^{-1}\\dfrac{x}{2}\\)"
+              "explain": "Split the first fraction into two separate integrals.",
+              "work": "\\(\\int\\dfrac{2x}{x^2+4}dx+\\int\\dfrac{4}{x^2+4}dx\\)"
             },
             {
-              "explain": "Third: the derivative of \\(2-x\\) is \\(-1\\), so \\(\\displaystyle\\int\\dfrac{2}{2-x}dx=-2\\ln|2-x|\\).",
-              "work": "\\(=-2\\ln|2-x|\\)"
+              "explain": "The first part is a logarithm, since the top is the derivative.",
+              "work": "\\(\\ln(x^2+4)\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\ln\\left(x^{2}+4\\right)+2\\tan^{-1}\\dfrac{x}{2}-2\\ln|2-x|+C\\)"
+              "explain": "The second part gives an inverse tangent.",
+              "work": "\\(2\\tan^{-1}\\dfrac x2\\)"
+            },
+            {
+              "explain": "The last part gives a logarithm with a negative sign.",
+              "work": "\\(-2\\ln|2-x|\\)"
+            },
+            {
+              "explain": "Combine all three terms with the constant.",
+              "work": "\\(\\ln(x^2+4)+2\\tan^{-1}\\dfrac x2-2\\ln|2-x|+C\\)"
             },
             {
               "explain": "Why not the others: B, D have \\(+2\\ln|2-x|\\) (the chain-rule sign is missed); B forgets the 2 in \\(2\\tan^{-1}\\); C has \\(\\dfrac{1}{2}\\ln\\) (should be \\(\\dfrac{f'}{f}\\) with \\(f'=2x\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15236,23 +15244,27 @@
           "hint": "\\(I_{1}=\\displaystyle\\int_{0}^{\\frac{1}{2}}\\dfrac{dx}{1+4x^{2}}\\). Write \\(1+4x^{2}=1+(2x)^{2}\\): a \\(\\tan^{-1}\\) integral with \\(u=2x\\) (\\(du=2\\,dx\\)): the \\(\\dfrac{1}{2}\\) from \\(\\dfrac{du}{2}\\) must appear.",
           "steps": [
             {
-              "explain": "\\(\\displaystyle\\int\\dfrac{dx}{1+(2x)^{2}}=\\dfrac{1}{2}\\tan^{-1}(2x)\\) (check: derivative \\(=\\dfrac{1}{2}\\cdot\\dfrac{2}{1+4x^{2}}\\) ✓).",
-              "work": "\\(I_{1}=\\left[\\dfrac{1}{2}\\tan^{-1}(2x)\\right]_{0}^{\\frac{1}{2}}\\)"
+              "explain": "This integral matches the inverse tangent form.",
+              "work": "\\(1+4x^2=1+(2x)^2\\)"
             },
             {
-              "explain": "Substitute: \\(\\tan^{-1}(1)=\\dfrac\\pi4\\) and \\(\\tan^{-1}0=0\\).",
-              "work": "\\(=\\dfrac{1}{2}\\left(\\dfrac\\pi4-0\\right)\\)"
+              "explain": "Write the antiderivative, allowing for the factor of two.",
+              "work": "\\(\\dfrac12\\tan^{-1}(2x)\\)"
             },
             {
-              "explain": "Calculate.",
-              "work": "\\(I_{1}=\\dfrac\\pi8\\)"
+              "explain": "Substitute the upper limit for this question.",
+              "work": "\\(\\dfrac12\\tan^{-1}1=\\dfrac\\pi8\\)"
+            },
+            {
+              "explain": "Substitute the lower limit for this question.",
+              "work": "\\(\\dfrac12\\tan^{-1}0=0\\)"
+            },
+            {
+              "explain": "Subtract the two values for this question.",
+              "work": "\\(I_1=\\dfrac\\pi8\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\); C, D come from the wrong limits/coefficient.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26410,27 +26422,35 @@
           "hint": "Parts with \\(u=(1+4x^{2})^{-n}\\) (so \\(du=-n\\cdot8x(1+4x^{2})^{-n-1}dx\\)) and \\(dv=dx\\) (\\(v=x\\)). The new integral contains \\(x^{2}\\): rewrite \\(4x^{2}=(1+4x^{2})-1\\) (the HINT) to get \\(I_{n}\\) and \\(I_{n+1}\\) again, then SOLVE for \\(I_{n}\\).",
           "steps": [
             {
-              "explain": "By parts: \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\) with \\(u=(1+4x^{2})^{-n}\\), \\(v=x\\).",
-              "work": "\\(I_{n}=\\left[\\dfrac{x}{(1+4x^{2})^{n}}\\right]_{0}^{\\frac{1}{2}}+8n\\int_{0}^{\\frac{1}{2}}\\dfrac{x^{2}}{(1+4x^{2})^{n+1}}dx\\)"
+              "explain": "Use integration by parts on the integral.",
+              "work": "\\(u=(1+4x^2)^{-n},\\ dv=dx\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=\\dfrac{1}{2}\\): \\(1+4\\cdot\\dfrac{1}{4}=2\\), so \\(\\dfrac{\\dfrac{1}{2}}{2^{n}}=2^{-(n+1)}\\); at 0 it is 0. Integral: \\(8x^{2}=2\\cdot4x^{2}\\) and \\(4x^{2}=(1+4x^{2})-1\\).",
-              "work": "\\(8n\\int\\dfrac{x^{2}}{(\\cdot)^{n+1}}=2n\\int\\dfrac{(1+4x^{2})-1}{(1+4x^{2})^{n+1}}dx=2n\\left(I_{n}-I_{n+1}\\right)\\)"
+              "explain": "Differentiate the first part for this question.",
+              "work": "\\(du=-8nx(1+4x^2)^{-n-1}dx\\)"
             },
             {
-              "explain": "So \\(I_{n}=2^{-(n+1)}+2nI_{n}-2nI_{n+1}\\). Collect \\(I_{n}\\): \\((1-2n)I_{n}=2^{-(n+1)}-2nI_{n+1}\\).",
-              "work": "\\((1-2n)I_{n}=\\dfrac{1}{2^{n+1}}-2nI_{n+1}\\)"
+              "explain": "Apply the parts formula with the limits.",
+              "work": "\\(I_n=\\left[\\dfrac{x}{(1+4x^2)^n}\\right]_0^{\\frac12}+8n\\int_0^{\\frac12}\\dfrac{x^2}{(1+4x^2)^{n+1}}dx\\)"
             },
             {
-              "explain": "Divide by \\((1-2n)\\) (note \\(\\dfrac{-2n}{1-2n}=\\dfrac{2n}{2n-1}\\)).",
-              "work": "\\(I_{n}=\\dfrac{2nI_{n+1}}{2n-1}+\\dfrac{1}{2^{n+1}(1-2n)}\\ \\ \\blacksquare\\)"
+              "explain": "Evaluate the first term at the limits.",
+              "work": "\\(\\dfrac{1}{2^{n+1}}\\)"
+            },
+            {
+              "explain": "Rewrite the numerator to create the two integrals.",
+              "work": "\\(8nx^2=2n\\big((1+4x^2)-1\\big)\\)"
+            },
+            {
+              "explain": "Express the integral using consecutive terms.",
+              "work": "\\(I_n=\\dfrac{1}{2^{n+1}}+2n(I_n-I_{n+1})\\)"
+            },
+            {
+              "explain": "Rearrange to make \\(I_n\\) the subject.",
+              "work": "\\(I_n=\\dfrac{2nI_{n+1}}{2n-1}+\\dfrac{1}{2^{n+1}(1-2n)}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B makes the new integral harder; C and D are not valid techniques.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26464,24 +26484,28 @@
           "hint": "Use the reduction formula to climb UP: \\(n=1\\) gives \\(I_{1}\\) in terms of \\(I_{2}\\) (so find \\(I_{2}\\)); then \\(n=2\\) gives \\(I_{2}\\) in terms of \\(I_{3}\\) (so find \\(I_{3}\\)). Rearrange each time to isolate the NEXT integral.",
           "steps": [
             {
-              "explain": "\\(n=1\\): \\(I_{1}=2I_{2}+\\dfrac{1}{4(-1)}=2I_{2}-\\dfrac{1}{4}\\). Solve for \\(I_{2}\\) with \\(I_{1}=\\dfrac\\pi8\\).",
-              "work": "\\(I_{2}=\\dfrac{1}{2}\\left(I_{1}+\\dfrac{1}{4}\\right)=\\dfrac\\pi{16}+\\dfrac{1}{8}\\)"
+              "explain": "Put \\(n=1\\) into the recurrence for this question.",
+              "work": "\\(I_1=2I_2-\\dfrac14\\)"
             },
             {
-              "explain": "\\(n=2\\): \\(I_{2}=\\dfrac{4I_{3}}{3}+\\dfrac{1}{8(-3)}=\\dfrac43I_{3}-\\dfrac1{24}\\). Solve for \\(I_{3}\\).",
-              "work": "\\(I_{3}=\\dfrac{3}{4}\\left(I_{2}+\\dfrac{1}{24}\\right)\\)"
+              "explain": "Solve for the second integral for this question.",
+              "work": "\\(I_2=\\dfrac12\\left(\\dfrac\\pi8+\\dfrac14\\right)=\\dfrac{\\pi}{16}+\\dfrac18\\)"
             },
             {
-              "explain": "Substitute \\(I_{2}\\): \\(\\dfrac\\pi{16}+\\dfrac{1}{8}+\\dfrac1{24}=\\dfrac\\pi{16}+\\dfrac{3+1}{24}=\\dfrac\\pi{16}+\\dfrac{1}{6}\\).",
-              "work": "\\(I_{3}=\\dfrac{3}{4}\\left(\\dfrac\\pi{16}+\\dfrac{1}{6}\\right)=\\dfrac{3\\pi}{64}+\\dfrac{1}{8}\\)"
+              "explain": "Put \\(n=2\\) into the recurrence for this question.",
+              "work": "\\(I_2=\\dfrac{4I_3}{3}-\\dfrac{1}{24}\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{3\\pi}{64}+\\dfrac{1}{8}=0.1473+0.125=0.272\\): the integrand falls from 1 to \\(\\dfrac{1}{8}\\) over \\(\\left[0,\\dfrac{1}{2}\\right]\\), average about 0.55: area \\(\\approx0.27\\) ✓. Why not the others: B has the wrong sign for \\(\\dfrac1{24}\\); C stops at \\(I_{2}\\); D doubles.",
-              "work": ""
+              "explain": "Solve for the third integral for this question.",
+              "work": "\\(I_3=\\dfrac34\\left(I_2+\\dfrac1{24}\\right)\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Substitute the second integral for this question.",
+              "work": "\\(I_3=\\dfrac34\\left(\\dfrac\\pi{16}+\\dfrac16\\right)\\)"
+            },
+            {
+              "explain": "Expand the bracket for this question.",
+              "work": "\\(I_3=\\dfrac{3\\pi}{64}+\\dfrac18\\)"
             }
           ],
           "keyPoints": [
@@ -33994,23 +34018,27 @@
           "hint": "The substitution \\(u=\\) (upper limit \\(+\\) lower limit) \\(-x\\) REVERSES the interval: \\(\\displaystyle\\int_{0}^{b}f(x)\\,dx=\\int_{0}^{b}f(b-x)\\,dx\\). Here \\(b=2a\\). Check the limits and the sign of \\(du\\).",
           "steps": [
             {
-              "explain": "Let \\(u=2a-x\\). Then \\(du=-dx\\). Limits: \\(x=0\\Rightarrow u=2a\\); \\(x=2a\\Rightarrow u=0\\).",
-              "work": "\\(\\int_{0}^{2a}f(2a-x)\\,dx=-\\int_{2a}^{0}f(u)\\,du\\)"
+              "explain": "Make a substitution that reverses the direction of the interval.",
+              "work": "\\(u=2a-x,\\quad du=-dx\\)"
             },
             {
-              "explain": "Swap the limits (this removes the minus sign).",
-              "work": "\\(=\\int_{0}^{2a}f(u)\\,du\\)"
+              "explain": "Change the limits to match the new variable.",
+              "work": "\\(x=0\\Rightarrow u=2a,\\quad x=2a\\Rightarrow u=0\\)"
             },
             {
-              "explain": "\\(u\\) is a dummy variable: this equals \\(\\displaystyle\\int_{0}^{2a}f(x)\\,dx\\). ✓",
-              "work": "\\(\\int_{0}^{2a}f(2a-x)\\,dx=\\int_{0}^{2a}f(x)\\,dx\\)"
+              "explain": "Rewrite the integral in the new variable.",
+              "work": "\\(\\int_{2a}^0f(u)\\,(-du)\\)"
+            },
+            {
+              "explain": "The minus sign swaps the limits back.",
+              "work": "\\(\\int_0^{2a}f(u)\\,du\\)"
+            },
+            {
+              "explain": "The name of the variable does not change the value.",
+              "work": "\\(\\int_0^{2a}f(2a-x)\\,dx=\\int_0^{2a}f(x)\\,dx\\)"
             },
             {
               "explain": "Why not the others: B uses \\(a-x\\) (wrong reflection point); C and D double the integral.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
