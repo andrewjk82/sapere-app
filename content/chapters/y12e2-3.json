@@ -3555,20 +3555,24 @@
           "hint": "Real coefficients mean the conjugate is also a zero.",
           "steps": [
             {
-              "explain": "Conjugate root.",
-              "work": "\\(2-3i\\ \\text{is also a zero}\\)"
+              "explain": "Real coefficients mean conjugate is also zero.",
+              "work": "\\(2-3i\\)"
             },
             {
-              "explain": "Sum of zeros is \\(2\\).",
-              "work": "\\((2+3i)+(2-3i)+\\alpha=2\\ \\Rightarrow\\ \\alpha=-2\\)"
+              "explain": "The sum of all three zeros equals two.",
+              "work": "\\((2+3i)+(2-3i)+\\alpha=2\\)"
             },
             {
-              "explain": "So:",
+              "explain": "Solve for the third zero of polynomial.",
+              "work": "\\(\\alpha=-2\\)"
+            },
+            {
+              "explain": "Check this value satisfies the polynomial.",
+              "work": "\\(-8-8-10+26=0\\)"
+            },
+            {
+              "explain": "List all the solutions of equation.",
               "work": "\\(z=2\\pm3i,\\ -2\\)"
-            },
-            {
-              "explain": "Check.",
-              "work": "\\(P(-2)=-8-8-10+26=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -7940,16 +7944,24 @@
           "hint": "Cube the modulus and triple the argument.",
           "steps": [
             {
-              "explain": "de Moivre.",
-              "work": "\\(\\left(\\sqrt2\\right)^3e^{\\frac{3\\pi}{4}i}=2\\sqrt2e^{\\frac{3\\pi}{4}i}\\)"
+              "explain": "Raise the modulus to the third power.",
+              "work": "\\((\\sqrt2)^{3}=2\\sqrt2\\)"
             },
             {
-              "explain": "Convert.",
+              "explain": "Multiply the argument by number three.",
+              "work": "\\(2\\sqrt2\\,e^{\\dfrac{3\\pi}{4}i}\\)"
+            },
+            {
+              "explain": "Write it using cosine and sine here.",
               "work": "\\(2\\sqrt2\\left(\\cos\\dfrac{3\\pi}{4}+i\\sin\\dfrac{3\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(2\\sqrt2\\left(-\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}\\right)=-2+2i\\)"
+              "explain": "Substitute the exact trigonometric values.",
+              "work": "\\(2\\sqrt2\\left(-\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}\\right)\\)"
+            },
+            {
+              "explain": "Multiply out to get Cartesian form.",
+              "work": "\\(-2+2i\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -7993,16 +8005,24 @@
               "hint": "Find the modulus and argument.",
               "steps": [
                 {
-                  "explain": "Modulus.",
+                  "explain": "Find the modulus of the complex number.",
                   "work": "\\(r=\\sqrt{1+3}=2\\)"
                 },
                 {
-                  "explain": "Argument.",
-                  "work": "\\(\\tan\\theta=\\sqrt3\\ \\Rightarrow\\ \\theta=\\dfrac{\\pi}{3}\\)"
+                  "explain": "Find the tangent of the argument here.",
+                  "work": "\\(\\tan\\theta=\\sqrt3\\)"
                 },
                 {
-                  "explain": "So:",
-                  "work": "\\(z=2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
+                  "explain": "The point lies in first quadrant.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Write the number in modulus argument form.",
+                  "work": "\\(2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Check by expanding to original number.",
+                  "work": "\\(1+\\sqrt3 i\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -8040,12 +8060,24 @@
               "hint": "de Moivre.",
               "steps": [
                 {
-                  "explain": "Raise.",
-                  "work": "\\(z^6=2^6(\\cos2\\pi+i\\sin2\\pi)\\)"
+                  "explain": "Raise modulus to the sixth power first.",
+                  "work": "\\(2^{6}=64\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(=64\\)"
+                  "explain": "Multiply the argument by number six.",
+                  "work": "\\(6\\times\\dfrac{\\pi}{3}=2\\pi\\)"
+                },
+                {
+                  "explain": "Apply De Moivre theorem to the power.",
+                  "work": "\\(64(\\cos2\\pi+i\\sin2\\pi)\\)"
+                },
+                {
+                  "explain": "Evaluate cosine and sine at full turn.",
+                  "work": "\\(\\cos2\\pi=1,\\ \\sin2\\pi=0\\)"
+                },
+                {
+                  "explain": "State the value of the power.",
+                  "work": "\\(64\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -8083,12 +8115,24 @@
               "hint": "Purely real means the sine of the argument is zero.",
               "steps": [
                 {
-                  "explain": "Argument of \\(z^n\\).",
-                  "work": "\\(\\arg z^n=\\dfrac{n\\pi}{3}\\)"
+                  "explain": "Find the argument of the nth power.",
+                  "work": "\\(\\arg z^{n}=\\dfrac{n\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Purely real when the argument is a multiple of \\(\\pi\\).",
-                  "work": "\\(\\dfrac{n\\pi}{3}=k\\pi\\ \\Rightarrow\\ n=3k\\)"
+                  "explain": "A real number has argument multiple of pi.",
+                  "work": "\\(\\dfrac{n\\pi}{3}=k\\pi\\)"
+                },
+                {
+                  "explain": "Multiply both sides by three over pi.",
+                  "work": "\\(n=3k\\)"
+                },
+                {
+                  "explain": "Here k is any integer value.",
+                  "work": "\\(k\\in\\mathbf{Z}\\)"
+                },
+                {
+                  "explain": "State all values of n required.",
+                  "work": "\\(n=3k\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -19931,22 +19975,30 @@
           "hint": "Find one side length: the distance between neighbouring roots.",
           "steps": [
             {
-              "explain": "The roots lie on the unit circle, spaced \\(\\dfrac{2\\pi}{n}\\) apart.",
-              "work": "\\(z_0=1,\\ z_1=e^{\\frac{2\\pi}{n}i}\\)",
+              "explain": "The solutions are equally spaced on unit circle.",
+              "work": "\\(z_{k}=e^{\\dfrac{2k\\pi}{n}i}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"120.0\" r=\"90.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polygon points=\"240.0,120.0 195.0,42.1 105.0,42.1 60.0,120.0 105.0,197.9 195.0,197.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"240.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"60.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"176.0,120.0 176.0,119.1 175.9,118.2 175.9,117.3 175.7,116.4 175.6,115.5 175.4,114.6 175.2,113.7 175.0,112.8 174.7,112.0 174.4,111.1 174.1,110.3 173.8,109.4 173.4,108.6 173.0,107.8 172.5,107.0 172.0,106.2 171.6,105.5 171.0,104.7 170.5,104.0 169.9,103.3 169.3,102.6 168.7,101.9 168.1,101.3 167.4,100.7 166.7,100.1 166.0,99.5 165.3,99.0 164.5,98.4 163.8,98.0 163.0,97.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"92.8\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"194.7\" y1=\"96.1\" x2=\"209.3\" y2=\"96.1\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"254.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"195.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
               }
             },
             {
-              "explain": "Half the central angle gives half a side.",
-              "work": "\\(\\text{side}=2\\sin\\left(\\dfrac{\\pi}{n}\\right)\\)",
+              "explain": "Neighbouring roots make this angle at centre.",
+              "work": "\\(\\dfrac{2\\pi}{n}\\)"
+            },
+            {
+              "explain": "The chord length uses half this angle.",
+              "work": "\\(2\\sin\\dfrac{\\pi}{n}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"150.0\" cy=\"120.0\" r=\"90.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polygon points=\"240.0,120.0 195.0,42.1 105.0,42.1 60.0,120.0 105.0,197.9 195.0,197.9\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"240.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"42.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"60.0\" cy=\"120.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"105.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.0\" cy=\"197.9\" r=\"4\" fill=\"#2563eb\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"120.0\" x2=\"195.0\" y2=\"42.1\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"176.0,120.0 176.0,119.1 175.9,118.2 175.9,117.3 175.7,116.4 175.6,115.5 175.4,114.6 175.2,113.7 175.0,112.8 174.7,112.0 174.4,111.1 174.1,110.3 173.8,109.4 173.4,108.6 173.0,107.8 172.5,107.0 172.0,106.2 171.6,105.5 171.0,104.7 170.5,104.0 169.9,103.3 169.3,102.6 168.7,101.9 168.1,101.3 167.4,100.7 166.7,100.1 166.0,99.5 165.3,99.0 164.5,98.4 163.8,98.0 163.0,97.5\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"92.8\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"194.7\" y1=\"96.1\" x2=\"209.3\" y2=\"96.1\" stroke=\"#7c3aed\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"109.4\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><text x=\"254.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"195.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"150.0\" y1=\"120.0\" x2=\"217.5\" y2=\"81.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"/></svg>"
               }
             },
             {
-              "explain": "Multiply by \\(n\\) sides.",
-              "work": "\\(P=2n\\sin\\left(\\dfrac{\\pi}{n}\\right)\\)"
+              "explain": "There are n sides in the polygon.",
+              "work": "\\(n\\ \\text{sides}\\)"
+            },
+            {
+              "explain": "Multiply to get the whole perimeter.",
+              "work": "\\(P=2n\\sin\\dfrac{\\pi}{n}\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -19990,16 +20042,24 @@
               "hint": "Write \\(z=e^{i\\theta}\\) and factor out \\(e^{\\frac{\\theta}{2}i}\\).",
               "steps": [
                 {
-                  "explain": "Factor out half the angle.",
-                  "work": "\\(\\dfrac{1+e^{i\\theta}}{1-e^{i\\theta}}=\\dfrac{e^{-\\frac{\\theta}{2}i}+e^{\\frac{\\theta}{2}i}}{e^{-\\frac{\\theta}{2}i}-e^{\\frac{\\theta}{2}i}}\\)"
+                  "explain": "Write z in exponential form on circle.",
+                  "work": "\\(z=e^{i\\theta}\\)"
                 },
                 {
-                  "explain": "Use Euler's formula.",
-                  "work": "\\(=\\dfrac{2\\cos\\dfrac{\\theta}{2}}{-2i\\sin\\dfrac{\\theta}{2}}\\)"
+                  "explain": "Divide top and bottom by half angle.",
+                  "work": "\\(\\dfrac{e^{-\\dfrac{\\theta}{2}i}+e^{\\dfrac{\\theta}{2}i}}{e^{-\\dfrac{\\theta}{2}i}-e^{\\dfrac{\\theta}{2}i}}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=i\\cot\\dfrac{\\theta}{2}\\ \\blacksquare\\)"
+                  "explain": "The numerator equals twice cosine half angle.",
+                  "work": "\\(2\\cos\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "The denominator equals this imaginary quantity.",
+                  "work": "\\(-2i\\sin\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Divide and use one over i negative i.",
+                  "work": "\\(i\\cot\\dfrac{\\theta}{2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20028,19 +20088,27 @@
               "hint": "Let \\(\\dfrac{w-1}{w+1}\\) be an eighth root of unity, then make \\(w\\) the subject.",
               "steps": [
                 {
-                  "explain": "Roots of unity.",
-                  "work": "\\(\\dfrac{w-1}{w+1}=e^{i\\theta},\\quad\\theta=\\dfrac{k\\pi}{4}\\)"
+                  "explain": "Let the fraction be a unit complex number.",
+                  "work": "\\(\\dfrac{w-1}{w+1}=e^{i\\theta}\\)"
                 },
                 {
-                  "explain": "Make \\(w\\) the subject.",
+                  "explain": "Eighth power equals one gives these angles.",
+                  "work": "\\(\\theta=\\dfrac{k\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Make w the subject of equation.",
                   "work": "\\(w=\\dfrac{1+e^{i\\theta}}{1-e^{i\\theta}}\\)"
                 },
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(w=i\\cot\\dfrac{\\theta}{2}=i\\cot\\dfrac{k\\pi}{8}\\)"
+                  "explain": "Use the identity from the previous part.",
+                  "work": "\\(w=i\\cot\\dfrac{\\theta}{2}\\)"
                 },
                 {
-                  "explain": "\\(k=0\\) gives \\(w-1=w+1\\), which has no solution. \\(k=4\\) gives \\(w=0\\).",
+                  "explain": "Substitute the angle into this expression.",
+                  "work": "\\(w=i\\cot\\dfrac{k\\pi}{8}\\)"
+                },
+                {
+                  "explain": "Exclude k zero since w is undefined.",
                   "work": "\\(k=1,\\ldots,7\\)"
                 },
                 {
@@ -20096,12 +20164,24 @@
               "hint": "Multiply out; the middle terms cancel.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(z^9+z^6+z^3-z^6-z^3-1\\)"
+                  "explain": "Expand the product term by term here.",
+                  "work": "\\(z^{9}+z^{6}+z^{3}-z^{6}-z^{3}-1\\)"
                 },
                 {
-                  "explain": "Cancel.",
-                  "work": "\\(=z^9-1\\)"
+                  "explain": "Cancel the sixth power terms here.",
+                  "work": "\\(z^{9}+z^{3}-z^{3}-1\\)"
+                },
+                {
+                  "explain": "Cancel the third power terms too.",
+                  "work": "\\(z^{9}-1\\)"
+                },
+                {
+                  "explain": "State the simplified form of product.",
+                  "work": "\\((z^{3}-1)(z^{6}+z^{3}+1)=z^{9}-1\\)"
+                },
+                {
+                  "explain": "This is a difference of two cubes.",
+                  "work": "\\((z^{3})^{3}-1\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -20139,16 +20219,28 @@
               "hint": "Which ninth roots of unity are left after removing the cube roots?",
               "steps": [
                 {
-                  "explain": "By (i), the zeros of \\(z^6+z^3+1\\) are ninth roots of unity that are not cube roots.",
-                  "work": "\\(e^{\\pm\\frac{2\\pi}{9}i},\\ e^{\\pm\\frac{4\\pi}{9}i},\\ e^{\\pm\\frac{8\\pi}{9}i}\\)"
+                  "explain": "Roots of the sextic are ninth roots only.",
+                  "work": "\\(z^{9}=1,\\ z^{3}\\ne1\\)"
                 },
                 {
-                  "explain": "A conjugate pair multiplies to a real quadratic.",
-                  "work": "\\((z-\\omega)(z-\\bar\\omega)=z^2-2z\\cos\\alpha+1\\)"
+                  "explain": "List the six roots in conjugate pairs.",
+                  "work": "\\(e^{\\pm\\dfrac{2\\pi}{9}i},\\ e^{\\pm\\dfrac{4\\pi}{9}i},\\ e^{\\pm\\dfrac{8\\pi}{9}i}\\)"
                 },
                 {
-                  "explain": "Multiply the three quadratics (both sides monic, degree 6).",
-                  "work": "\\(z^6+z^3+1=\\left(z^2-2z\\cos\\left(\\dfrac{2\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{4\\pi}{9}\\right)+1\\right)\\left(z^2-2z\\cos\\left(\\dfrac{8\\pi}{9}\\right)+1\\right)\\ \\blacksquare\\)"
+                  "explain": "Multiply one conjugate pair of factors.",
+                  "work": "\\((z-\\omega)(z-\\bar\\omega)=z^{2}-2z\\cos\\alpha+1\\)"
+                },
+                {
+                  "explain": "Apply this to all three angle pairs.",
+                  "work": "\\(\\alpha=\\dfrac{2\\pi}{9},\\ \\dfrac{4\\pi}{9},\\ \\dfrac{8\\pi}{9}\\)"
+                },
+                {
+                  "explain": "Write the polynomial as three quadratic factors.",
+                  "work": "\\(\\prod\\left(z^{2}-2z\\cos\\alpha+1\\right)\\)"
+                },
+                {
+                  "explain": "This proves the required factorisation stated.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20177,16 +20269,28 @@
               "hint": "Divide both sides by \\(z^3\\), one \\(z\\) into each bracket.",
               "steps": [
                 {
-                  "explain": "Divide by \\(z^3\\).",
-                  "work": "\\(z^3+1+z^{-3}=\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{2\\pi}{9}\\right)\\right)\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{4\\pi}{9}\\right)\\right)\\left(z+\\dfrac{1}{z}-2\\cos\\left(\\dfrac{8\\pi}{9}\\right)\\right)\\)"
+                  "explain": "Divide both sides of part two by z cubed.",
+                  "work": "\\(z^{3}+1+z^{-3}\\)"
                 },
                 {
-                  "explain": "Use \\(z^n+z^{-n}=2\\cos n\\theta\\).",
-                  "work": "\\(2\\cos3\\theta+1=\\prod\\left(2\\cos\\theta-2\\cos\\alpha\\right)\\)"
+                  "explain": "Each quadratic factor is divided by z.",
+                  "work": "\\(z+\\dfrac{1}{z}-2\\cos\\alpha\\)"
                 },
                 {
-                  "explain": "Take out the factor 2 from each.",
-                  "work": "\\(=8\\left(\\cos\\theta-\\cos\\left(\\dfrac{2\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{4\\pi}{9}\\right)\\right)\\left(\\cos\\theta-\\cos\\left(\\dfrac{8\\pi}{9}\\right)\\right)\\ \\blacksquare\\)"
+                  "explain": "Use De Moivre for sum of powers.",
+                  "work": "\\(z^{3}+z^{-3}=2\\cos3\\theta\\)"
+                },
+                {
+                  "explain": "Use it also for the single power.",
+                  "work": "\\(z+\\dfrac{1}{z}=2\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Substitute these into both sides here.",
+                  "work": "\\(2\\cos3\\theta+1=\\prod(2\\cos\\theta-2\\cos\\alpha)\\)"
+                },
+                {
+                  "explain": "Take out the factor eight from product.",
+                  "work": "\\(8\\prod(\\cos\\theta-\\cos\\alpha)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

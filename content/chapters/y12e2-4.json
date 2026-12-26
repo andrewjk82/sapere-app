@@ -3238,15 +3238,23 @@
               "hint": "Find \\(\\lambda\\) from one component and check the other.",
               "steps": [
                 {
-                  "explain": "\\(x\\)-component.",
-                  "work": "\\(4-2\\lambda=0\\ \\Rightarrow\\ \\lambda=2\\)"
+                  "explain": "Set the first component equal to zero.",
+                  "work": "\\(4-2\\lambda=0\\)"
                 },
                 {
-                  "explain": "\\(y\\)-component.",
-                  "work": "\\(-3+5(2)=7\\ \\checkmark\\)"
+                  "explain": "Solve this equation for the parameter.",
+                  "work": "\\(\\lambda=2\\)"
                 },
                 {
-                  "explain": "Same \\(\\lambda\\) for both, so the point is on the line.",
+                  "explain": "Substitute into the second component here.",
+                  "work": "\\(-3+5(2)=7\\)"
+                },
+                {
+                  "explain": "Both components match the given point.",
+                  "work": "\\((0,7)\\)"
+                },
+                {
+                  "explain": "So the point lies on the line.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -3276,15 +3284,23 @@
               "hint": "Dot the direction vectors.",
               "steps": [
                 {
-                  "explain": "Direction of \\(AB\\).",
-                  "work": "\\(\\overrightarrow{AB}=\\begin{bmatrix}5\\\\ 2\\end{bmatrix}\\)"
+                  "explain": "Find the vector from A to B.",
+                  "work": "\\(\\overrightarrow{AB}=(5,2)\\)"
                 },
                 {
-                  "explain": "Dot with the line's direction.",
-                  "work": "\\((5)(-2)+(2)(5)=0\\)"
+                  "explain": "Read the direction vector of the line.",
+                  "work": "\\(\\underset{\\sim}{d}=(-2,5)\\)"
                 },
                 {
-                  "explain": "Zero dot product, so perpendicular.",
+                  "explain": "Take the scalar product of both.",
+                  "work": "\\((5)(-2)+(2)(5)\\)"
+                },
+                {
+                  "explain": "Add the two products together here.",
+                  "work": "\\(-10+10=0\\)"
+                },
+                {
+                  "explain": "Zero product means lines are perpendicular.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -3331,11 +3347,23 @@
               "hint": "Parallel lines share a direction vector.",
               "steps": [
                 {
-                  "explain": "Use the point \\((-2,1,4)\\) and direction \\((2,5,-1)\\).",
+                  "explain": "A parallel line uses the same direction.",
+                  "work": "\\(\\underset{\\sim}{d}=(2,5,-1)\\)"
+                },
+                {
+                  "explain": "Write the parametric equations through point.",
                   "work": "\\(x=-2+2t,\\ y=1+5t,\\ z=4-t\\)"
                 },
                 {
-                  "explain": "Eliminate \\(t\\).",
+                  "explain": "Make t subject of each equation.",
+                  "work": "\\(t=\\dfrac{x+2}{2}=\\dfrac{y-1}{5}\\)"
+                },
+                {
+                  "explain": "Include the third component expression too.",
+                  "work": "\\(t=\\dfrac{z-4}{-1}\\)"
+                },
+                {
+                  "explain": "Set all three equal for Cartesian form.",
                   "work": "\\(\\dfrac{x+2}{2}=\\dfrac{y-1}{5}=\\dfrac{z-4}{-1}\\)"
                 },
                 {
@@ -3374,12 +3402,24 @@
               "hint": "On the \\(xz\\)-plane, \\(y=0\\).",
               "steps": [
                 {
-                  "explain": "Set \\(y=0\\).",
-                  "work": "\\(1+5t=0\\ \\Rightarrow\\ t=-\\dfrac{1}{5}\\)"
+                  "explain": "The xz plane has y equal zero.",
+                  "work": "\\(1+5t=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(x=-2-\\dfrac{2}{5}=-\\dfrac{12}{5},\\quad z=4+\\dfrac{1}{5}=\\dfrac{21}{5}\\)"
+                  "explain": "Solve this for the parameter value.",
+                  "work": "\\(t=-\\dfrac15\\)"
+                },
+                {
+                  "explain": "Substitute to find the x coordinate.",
+                  "work": "\\(x=-2-\\dfrac25=-\\dfrac{12}{5}\\)"
+                },
+                {
+                  "explain": "Substitute to find the z coordinate.",
+                  "work": "\\(z=4+\\dfrac15=\\dfrac{21}{5}\\)"
+                },
+                {
+                  "explain": "State the point of intersection here.",
+                  "work": "\\(\\left(-\\dfrac{12}{5},0,\\dfrac{21}{5}\\right)\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -9377,19 +9417,27 @@
           "hint": "Write the first point as a point on the line through the other two.",
           "steps": [
             {
-              "explain": "Direction of the line.",
-              "work": "\\((3,5,3)-(1,-1,3)=(2,6,0)\\)"
-            },
-            {
-              "explain": "\\(x\\)-component.",
-              "work": "\\(1+2t=-2\\ \\Rightarrow\\ t=-\\dfrac{3}{2}\\)"
-            },
-            {
-              "explain": "\\(y\\)-component.",
-              "work": "\\(k=-1+6t=-10\\)",
+              "explain": "Find direction from the second to third point.",
+              "work": "\\((3,5,3)-(1,-1,3)=(2,6,0)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"50.0\" y1=\"135.0\" x2=\"343.6\" y2=\"135.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"350.0,135.0 342.0,138.2 342.0,131.8\" fill=\"#94a3b8\"/><line x1=\"200.0\" y1=\"245.0\" x2=\"200.0\" y2=\"16.4\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,10.0 203.2,18.0 196.8,18.0\" fill=\"#94a3b8\"/><text x=\"346.0\" y=\"152.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"192.0\" y=\"18.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"119.0\" y1=\"328.6\" x2=\"320.0\" y2=\"7.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"230.0\" cy=\"151.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"264.0\" y=\"159.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, −1)</text><circle cx=\"290.0\" cy=\"55.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"61.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, 5)</text><circle cx=\"140.0\" cy=\"295.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"100.0\" y=\"295.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, −10)</text><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = 3 for all three</text></svg>"
               }
+            },
+            {
+              "explain": "Write points along line from second point.",
+              "work": "\\((1+2t,\\,-1+6t,\\,3)\\)"
+            },
+            {
+              "explain": "Set the first coordinate to negative two.",
+              "work": "\\(1+2t=-2,\\ t=-\\dfrac32\\)"
+            },
+            {
+              "explain": "Substitute into the second coordinate here.",
+              "work": "\\(k=-1+6\\left(-\\dfrac32\\right)\\)"
+            },
+            {
+              "explain": "Evaluate to find the value of k.",
+              "work": "\\(k=-10\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -17135,23 +17183,31 @@
           "hint": "Complete the square to get centres and radii, then compare the distance with the radii.",
           "steps": [
             {
-              "explain": "Complete the square for \\(S_1\\).",
-              "work": "\\((x-1)^2+(y+2)^2+(z-2)^2=9\\)"
-            },
-            {
-              "explain": "For \\(S_2\\).",
-              "work": "\\((x+5)^2+y^2+(z+1)^2=16\\)"
-            },
-            {
-              "explain": "Distance between centres.",
-              "work": "\\(\\sqrt{6^2+2^2+3^2}=7\\)",
+              "explain": "Complete the square for the first sphere.",
+              "work": "\\((x-1)^{2}+(y+2)^{2}+(z-2)^{2}=9\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"120.0\" cy=\"110.0\" r=\"78.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"302.0\" cy=\"110.0\" r=\"104.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"2.4\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"302.0\" y2=\"110.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"120.0\" y1=\"110.0\" x2=\"198.0\" y2=\"110.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"198.0\" y1=\"110.0\" x2=\"302.0\" y2=\"110.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"198.0\" cy=\"110.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"120.0\" cy=\"110.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"302.0\" cy=\"110.0\" r=\"4\" fill=\"#d97706\"/><text x=\"120.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, −2, 2)</text><text x=\"302.0\" y=\"98.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−5, 0, −1)</text><text x=\"159.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"250.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
               }
             },
             {
-              "explain": "\\(7=3+4\\), so the spheres touch externally at one point.",
-              "work": "\\(\\left(-\\dfrac{11}{7},-\\dfrac{8}{7},\\dfrac{5}{7}\\right)\\ \\blacksquare\\)"
+              "explain": "Complete the square for the second sphere.",
+              "work": "\\((x+5)^{2}+y^{2}+(z+1)^{2}=16\\)"
+            },
+            {
+              "explain": "Read the centres and radii here.",
+              "work": "\\(r_{1}=3,\\ r_{2}=4\\)"
+            },
+            {
+              "explain": "Find the distance between the centres.",
+              "work": "\\(\\sqrt{6^{2}+2^{2}+3^{2}}=7\\)"
+            },
+            {
+              "explain": "The distance equals the sum of radii.",
+              "work": "\\(3+4=7\\)"
+            },
+            {
+              "explain": "So the spheres touch at one point.",
+              "work": "\\(\\left(-\\dfrac{11}{7},-\\dfrac87,\\dfrac57\\right)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -36667,12 +36723,24 @@
           "hint": "Projecting onto the \\(xy\\)-plane removes the \\(z\\) component.",
           "steps": [
             {
-              "explain": "Vector.",
-              "work": "\\(\\overrightarrow{AB}=\\begin{bmatrix}-1\\\\ 2\\\\ 1\\end{bmatrix}\\)"
+              "explain": "Find the vector from A to B.",
+              "work": "\\(\\overrightarrow{AB}=(-1,2,1)\\)"
             },
             {
-              "explain": "Set \\(z=0\\).",
-              "work": "\\(\\text{projection}=\\begin{bmatrix}-1\\\\ 2\\\\ 0\\end{bmatrix}\\)"
+              "explain": "Projection onto xy plane drops z component.",
+              "work": "\\(z\\to0\\)"
+            },
+            {
+              "explain": "Keep the x and y components unchanged.",
+              "work": "\\(x=-1,\\ y=2\\)"
+            },
+            {
+              "explain": "Write the projected vector in column form.",
+              "work": "\\((-1,2,0)\\)"
+            },
+            {
+              "explain": "This lies flat in the xy plane.",
+              "work": "\\((-1,2,0)\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -36719,20 +36787,24 @@
               "hint": "Rewrite \\(f\\) with a single copy of the quadratic.",
               "steps": [
                 {
-                  "explain": "Rewrite.",
-                  "work": "\\(f(x)=-1+\\dfrac{2}{x^2-x+1}\\)"
+                  "explain": "Rewrite the function by splitting the numerator.",
+                  "work": "\\(f(x)=-1+\\dfrac{2}{x^{2}-x+1}\\)"
                 },
                 {
-                  "explain": "Range of the quadratic for \\(0<x<1\\).",
-                  "work": "\\(\\dfrac{3}{4}\\le x^2-x+1<1\\)"
+                  "explain": "Complete the square in the denominator.",
+                  "work": "\\(\\left(x-\\dfrac12\\right)^{2}+\\dfrac34\\)"
                 },
                 {
-                  "explain": "Take reciprocals.",
-                  "work": "\\(1<\\dfrac{1}{x^2-x+1}\\le\\dfrac{4}{3}\\)"
+                  "explain": "Find its range for x in interval.",
+                  "work": "\\(\\dfrac34\\le x^{2}-x+1<1\\)"
                 },
                 {
-                  "explain": "So:",
-                  "work": "\\(1<f(x)\\le\\dfrac{5}{3}\\ \\blacksquare\\)"
+                  "explain": "Take reciprocals, which reverses the inequality.",
+                  "work": "\\(1<\\dfrac{1}{x^{2}-x+1}\\le\\dfrac43\\)"
+                },
+                {
+                  "explain": "Double and subtract one from each.",
+                  "work": "\\(1<f(x)\\le\\dfrac53\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -36761,15 +36833,31 @@
               "hint": "Every face is an equilateral triangle.",
               "steps": [
                 {
-                  "explain": "Edges have length 1 and the angle between any two edges at \\(O\\) is \\(60^\\circ\\).",
-                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=1\\times1\\times\\cos60^\\circ=\\dfrac{1}{2}\\)"
-                },
-                {
-                  "explain": "Same for the other pairs.",
-                  "work": "\\(\\blacksquare\\)",
+                  "explain": "All edges of the pyramid have length one.",
+                  "work": "\\(|a|=|b|=|c|=1\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"160 335 480 350\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"297.0,648.0 334.0,445.0 537.0,499.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"388.0\" y2=\"366.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"537.0\" y1=\"499.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"334.0\" y2=\"445.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"334.0\" y1=\"445.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><text x=\"602.0\" y=\"672.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"187.0\" y=\"670.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"372.0\" y=\"358.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"555.0\" y=\"498.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"296.0\" y=\"675.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"322.0\" y=\"436.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
                   }
+                },
+                {
+                  "explain": "Every face is an equilateral triangle here.",
+                  "work": "\\(\\angle AOB=60^{\\circ}\\)"
+                },
+                {
+                  "explain": "Use the scalar product angle formula.",
+                  "work": "\\(a\\cdot b=|a||b|\\cos60^{\\circ}\\)"
+                },
+                {
+                  "explain": "Evaluate the product using these values.",
+                  "work": "\\(1\\times1\\times\\dfrac12=\\dfrac12\\)"
+                },
+                {
+                  "explain": "The same holds for the other pairs.",
+                  "work": "\\(b\\cdot c=c\\cdot a=\\dfrac12\\)"
+                },
+                {
+                  "explain": "This proves all three scalar products.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -36798,19 +36886,27 @@
               "hint": "Write \\(ON\\) using \\(B\\) and \\(C\\), then square.",
               "steps": [
                 {
-                  "explain": "Position of \\(N\\).",
-                  "work": "\\(\\overrightarrow{ON}=(1-x)\\underset{\\sim}{b}+x\\underset{\\sim}{c}\\)",
+                  "explain": "N divides BC in the given ratio.",
+                  "work": "\\(\\overrightarrow{ON}=(1-x)b+xc\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"160 335 480 350\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"297.0,648.0 334.0,445.0 537.0,499.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"388.0\" y2=\"366.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"537.0\" y1=\"499.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"334.0\" y2=\"445.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"334.0\" y1=\"445.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><text x=\"602.0\" y=\"672.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"187.0\" y=\"670.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"372.0\" y=\"358.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"555.0\" y=\"498.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"296.0\" y=\"675.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"322.0\" y=\"436.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text></svg>"
                   }
                 },
                 {
-                  "explain": "Square.",
-                  "work": "\\(|ON|^2=(1-x)^2+x^2+2x(1-x)\\cdot\\dfrac{1}{2}\\)"
+                  "explain": "Square the length using the scalar product.",
+                  "work": "\\(|ON|^{2}=(1-x)^{2}+x^{2}+2x(1-x)\\,b\\cdot c\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=x^2-x+1\\ \\Rightarrow\\ |ON|=\\sqrt{x^2-x+1}\\ \\blacksquare\\)"
+                  "explain": "Substitute the value of b dot c.",
+                  "work": "\\((1-x)^{2}+x^{2}+x(1-x)\\)"
+                },
+                {
+                  "explain": "Expand and collect the powers of x.",
+                  "work": "\\(x^{2}-x+1\\)"
+                },
+                {
+                  "explain": "Take the positive square root here.",
+                  "work": "\\(|ON|=\\sqrt{x^{2}-x+1}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -36839,31 +36935,31 @@
               "hint": "Find \\(OM\\cdot ON\\); then \\(\\cos\\angle MON\\) is half of \\(f(x)\\).",
               "steps": [
                 {
-                  "explain": "Position of \\(M\\).",
-                  "work": "\\(\\overrightarrow{OM}=(1-x)\\underset{\\sim}{a}+x\\underset{\\sim}{b}\\)",
+                  "explain": "M divides AB in the same ratio.",
+                  "work": "\\(\\overrightarrow{OM}=(1-x)a+xb\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"160 335 480 350\" width=\"100%\" height=\"auto\" style=\"max-width:480px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"297.0,648.0 334.0,445.0 537.0,499.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"388.0\" y2=\"366.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"366.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"537.0\" y1=\"499.0\" x2=\"596.0\" y2=\"648.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"334.0\" y2=\"445.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"334.0\" y1=\"445.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"297.0\" y1=\"648.0\" x2=\"537.0\" y2=\"499.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><text x=\"602.0\" y=\"672.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"187.0\" y=\"670.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"372.0\" y=\"358.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"555.0\" y=\"498.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"296.0\" y=\"675.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"322.0\" y=\"436.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"21\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><polyline points=\"494.3,509.6 494.4,510.1 494.5,510.5 494.7,511.0 494.8,511.4 494.9,511.9 495.1,512.3 495.2,512.7 495.3,513.2 495.5,513.6 495.7,514.0 495.8,514.5 496.0,514.9 496.1,515.3 496.3,515.8 496.5,516.2 496.7,516.6 496.9,517.0 497.1,517.5 497.3,517.9 497.5,518.3 497.7,518.7 497.9,519.1 498.1,519.5 498.3,519.9 498.5,520.3 498.7,520.7 499.0,521.1 499.2,521.5 499.4,521.9 499.7,522.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Dot product.",
-                  "work": "\\(\\overrightarrow{OM}\\cdot\\overrightarrow{ON}=\\dfrac{1+x-x^2}{2}\\)"
+                  "explain": "Expand the scalar product of OM and ON.",
+                  "work": "\\(\\overrightarrow{OM}\\cdot\\overrightarrow{ON}=\\dfrac{1+x-x^{2}}{2}\\)"
                 },
                 {
-                  "explain": "Lengths are equal by symmetry.",
-                  "work": "\\(|OM|=|ON|=\\sqrt{x^2-x+1}\\)"
+                  "explain": "Both lengths are equal by symmetry here.",
+                  "work": "\\(|OM|=|ON|=\\sqrt{x^{2}-x+1}\\)"
                 },
                 {
-                  "explain": "Cosine.",
+                  "explain": "Form the cosine of the angle.",
                   "work": "\\(\\cos\\angle MON=\\dfrac{f(x)}{2}\\)"
                 },
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(\\dfrac{1}{2}<\\cos\\angle MON\\le\\dfrac{5}{6}\\)"
+                  "explain": "Use the range of f found before.",
+                  "work": "\\(\\dfrac12<\\cos\\angle MON\\le\\dfrac56\\)"
                 },
                 {
-                  "explain": "Cosine decreases, so reverse the order.",
-                  "work": "\\(\\cos^{-1}\\dfrac{5}{6}\\le\\angle MON<60^\\circ\\)"
+                  "explain": "Take inverse cosine, reversing the inequality.",
+                  "work": "\\(\\cos^{-1}\\dfrac56\\le\\angle MON<60^{\\circ}\\)"
                 },
                 {
                   "explain": "Why not the other options?",

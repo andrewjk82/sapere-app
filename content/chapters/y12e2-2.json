@@ -3267,16 +3267,24 @@
           "hint": "An implication is equivalent to its contrapositive.",
           "steps": [
             {
-              "explain": "Write it as \\(P\\Rightarrow Q\\).",
-              "work": "\\(P:\\ \\text{not permitted},\\quad Q:\\ \\text{no access}\\)"
+              "explain": "Name the two parts of the given statement.",
+              "work": "\\(P:\\ \\text{not permitted},\\ Q:\\ \\text{no access}\\)"
             },
             {
-              "explain": "The contrapositive swaps and negates.",
+              "explain": "The equivalent statement is the contrapositive form.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "In words:",
-              "work": "If you have access, then you are permitted."
+              "explain": "Negate the statement about having no access.",
+              "work": "\\(\\neg Q:\\ \\text{have access}\\)"
+            },
+            {
+              "explain": "Negate the statement about not being permitted.",
+              "work": "\\(\\neg P:\\ \\text{permitted}\\)"
+            },
+            {
+              "explain": "Join them in the correct order here.",
+              "work": "\\(\\text{access}\\Rightarrow\\text{permitted}\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -3320,11 +3328,23 @@
               "hint": "Find one counterexample.",
               "steps": [
                 {
-                  "explain": "Try \\(x=2\\).",
-                  "work": "\\(2^2-2=2>0\\)"
+                  "explain": "A counterexample needs the condition to hold.",
+                  "work": "\\(x^{2}-x>0\\)"
                 },
                 {
-                  "explain": "But \\(2<0\\) is false, so the statement is false.",
+                  "explain": "Choose x equal two to test this.",
+                  "work": "\\(2^{2}-2=2\\)"
+                },
+                {
+                  "explain": "Two is greater than zero so true.",
+                  "work": "\\(2>0\\)"
+                },
+                {
+                  "explain": "But two is not less than zero.",
+                  "work": "\\(2\\not<0\\)"
+                },
+                {
+                  "explain": "So the statement is false for this x.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -3354,8 +3374,24 @@
               "hint": "Swap the two sides.",
               "steps": [
                 {
-                  "explain": "Converse of \\(A\\Rightarrow B\\) is \\(B\\Rightarrow A\\).",
-                  "work": "\\(x<0\\Rightarrow x^2-x>0\\)"
+                  "explain": "The converse swaps the two parts of implication.",
+                  "work": "\\(Q\\Rightarrow P\\)"
+                },
+                {
+                  "explain": "The first part is x squared minus x positive.",
+                  "work": "\\(P:\\ x^{2}-x>0\\)"
+                },
+                {
+                  "explain": "The second part is x less than zero.",
+                  "work": "\\(Q:\\ x<0\\)"
+                },
+                {
+                  "explain": "Swap them to write the converse statement.",
+                  "work": "\\(x<0\\Rightarrow x^{2}-x>0\\)"
+                },
+                {
+                  "explain": "This converse is true or false separately.",
+                  "work": "\\(\\text{converse}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -3393,15 +3429,23 @@
               "hint": "Look at the sign of each term when \\(x<0\\).",
               "steps": [
                 {
-                  "explain": "If \\(x<0\\).",
-                  "work": "\\(x^2>0,\\qquad -x>0\\)"
+                  "explain": "Assume x is negative as converse requires.",
+                  "work": "\\(x<0\\)"
                 },
                 {
-                  "explain": "Add.",
-                  "work": "\\(x^2-x>0\\)"
+                  "explain": "The square of a negative number is positive.",
+                  "work": "\\(x^{2}>0\\)"
                 },
                 {
-                  "explain": "So the converse is true.",
+                  "explain": "The negative of x is also positive.",
+                  "work": "\\(-x>0\\)"
+                },
+                {
+                  "explain": "Add these two positive quantities together.",
+                  "work": "\\(x^{2}-x>0\\)"
+                },
+                {
+                  "explain": "So the converse statement is indeed true.",
                   "work": "\\(\\blacksquare\\)"
                 },
                 {
@@ -6527,16 +6571,24 @@
           "hint": "Negation swaps \\(\\forall\\) and \\(\\exists\\) and negates the statement.",
           "steps": [
             {
-              "explain": "Swap the quantifiers.",
-              "work": "\\(\\forall\\to\\exists,\\quad\\exists\\to\\forall\\)"
+              "explain": "Negation swaps the two quantifiers over here.",
+              "work": "\\(\\forall\\to\\exists,\\ \\exists\\to\\forall\\)"
             },
             {
-              "explain": "Negate the final statement.",
+              "explain": "Negate the final equation into an inequality.",
               "work": "\\(xy=1\\to xy\\ne1\\)"
             },
             {
-              "explain": "So:",
-              "work": "\\(\\exists x\\in\\mathbf{R}^+:\\forall y\\in\\mathbf{R}^+,\\ xy\\ne1\\)"
+              "explain": "The first quantifier now becomes there exists.",
+              "work": "\\(\\exists x\\in\\mathbf{R}^{+}\\)"
+            },
+            {
+              "explain": "The second quantifier now becomes for all.",
+              "work": "\\(\\forall y\\in\\mathbf{R}^{+}\\)"
+            },
+            {
+              "explain": "Put the pieces together as one statement.",
+              "work": "\\(\\exists x\\,\\forall y,\\ xy\\ne1\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -11584,19 +11636,27 @@
           "hint": "Assume they are equal and look for a contradiction.",
           "steps": [
             {
-              "explain": "Assume equal.",
-              "work": "\\(\\dfrac{1}{p-2q}=\\dfrac{2q-p}{2pq}\\)"
+              "explain": "Suppose for contradiction the two are equal.",
+              "work": "\\(\\dfrac{1}{p-2q}=\\dfrac{1}{p}-\\dfrac{1}{2q}\\)"
             },
             {
-              "explain": "Cross-multiply.",
-              "work": "\\(2pq=-(p-2q)^2\\)"
+              "explain": "Combine the right side over one denominator.",
+              "work": "\\(\\dfrac{2q-p}{2pq}\\)"
             },
             {
-              "explain": "So:",
-              "work": "\\((p-2q)^2=-2pq<0\\)"
+              "explain": "Cross multiply the two fractions here.",
+              "work": "\\(2pq=-(p-2q)^{2}\\)"
             },
             {
-              "explain": "A square cannot be negative: contradiction, so they are never equal.",
+              "explain": "Rearrange to isolate the square term.",
+              "work": "\\((p-2q)^{2}=-2pq\\)"
+            },
+            {
+              "explain": "The square is positive but right side negative.",
+              "work": "\\((p-2q)^{2}>0>-2pq\\)"
+            },
+            {
+              "explain": "This contradiction proves they are unequal.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -18789,20 +18849,28 @@
           "hint": "Factorise the difference of the two sides.",
           "steps": [
             {
-              "explain": "Consider the difference.",
-              "work": "\\(a^3+b^3-ab(a+b)\\)"
+              "explain": "Subtract the right side from left side.",
+              "work": "\\(a^{3}+b^{3}-ab(a+b)\\)"
             },
             {
-              "explain": "Factorise \\(a^3+b^3\\).",
-              "work": "\\(=(a+b)(a^2-ab+b^2)-ab(a+b)\\)"
+              "explain": "Factorise the sum of two cubes here.",
+              "work": "\\((a+b)(a^{2}-ab+b^{2})-ab(a+b)\\)"
             },
             {
-              "explain": "Take out \\(a+b\\).",
-              "work": "\\(=(a+b)(a-b)^2\\)"
+              "explain": "Take out the common factor of a plus b.",
+              "work": "\\((a+b)(a^{2}-2ab+b^{2})\\)"
             },
             {
-              "explain": "\\(a+b>0\\) and \\((a-b)^2>0\\) as \\(a\\ne b\\).",
-              "work": "\\(\\therefore a^3+b^3>ab(a+b)\\ \\blacksquare\\)"
+              "explain": "Write the second bracket as a square.",
+              "work": "\\((a+b)(a-b)^{2}\\)"
+            },
+            {
+              "explain": "Both factors are positive since a differs b.",
+              "work": "\\(>0\\)"
+            },
+            {
+              "explain": "Hence the inequality holds as required.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26131,24 +26199,28 @@
           "hint": "Use \\(|ab|=|a||b|\\) in the induction step.",
           "steps": [
             {
-              "explain": "Base case.",
-              "work": "\\(|z_2|=\\sqrt{1+1}=\\sqrt2\\ \\checkmark\\)"
+              "explain": "Check the statement for n equal two.",
+              "work": "\\(|z_{2}|=\\sqrt{1+1}=\\sqrt2\\)"
             },
             {
-              "explain": "Assume.",
-              "work": "\\(|z_k|=\\sqrt k\\)"
+              "explain": "Assume it is true for integer k.",
+              "work": "\\(|z_{k}|=\\sqrt k\\)"
             },
             {
-              "explain": "Step.",
-              "work": "\\(|z_{k+1}|=|z_k|\\left|1+\\dfrac{i}{\\sqrt k}\\right|\\)"
+              "explain": "Use the recurrence to write the next modulus.",
+              "work": "\\(|z_{k+1}|=|z_{k}|\\left|1+\\dfrac{i}{\\sqrt k}\\right|\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(=\\sqrt k\\sqrt{1+\\dfrac{1}{k}}=\\sqrt{k+1}\\)"
+              "explain": "Find the modulus of the bracket here.",
+              "work": "\\(\\sqrt{1+\\dfrac{1}{k}}\\)"
             },
             {
-              "explain": "Conclude.",
-              "work": "\\(\\text{True for all }n\\ge2\\ \\blacksquare\\)"
+              "explain": "Multiply the two moduli together now.",
+              "work": "\\(\\sqrt k\\sqrt{1+\\dfrac{1}{k}}=\\sqrt{k+1}\\)"
+            },
+            {
+              "explain": "So it holds for all n at least two.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [

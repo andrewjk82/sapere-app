@@ -1741,23 +1741,31 @@
               "hint": "Compare the driving force on the 60 kg mass with all the forces holding the 50 kg box.",
               "steps": [
                 {
-                  "explain": "Normal forces.",
-                  "work": "\\(N_{60}=600\\cos30^\\circ=300\\sqrt3,\\quad N_{50}=250\\sqrt3\\)"
-                },
-                {
-                  "explain": "Driving force: weight component of 60 kg down the slope.",
-                  "work": "\\(600\\sin30^\\circ=300\\ \\text{N}\\)",
+                  "explain": "Find the normal forces on each slope.",
+                  "work": "\\(N_{60}=300\\sqrt3,\\ N_{50}=250\\sqrt3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 215\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"200.0\" x2=\"240.0\" y2=\"80.0\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"80.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"392.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"164.0\" cy=\"125.6\" r=\"7\" fill=\"#d97706\"/><circle cx=\"350.0\" cy=\"146.0\" r=\"7\" fill=\"#2563eb\"/><line x1=\"164.0\" y1=\"125.6\" x2=\"101.6\" y2=\"163.1\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"95.4,166.8 101.3,159.0 105.0,165.2\" fill=\"#16a34a\"/><line x1=\"164.0\" y1=\"125.6\" x2=\"207.6\" y2=\"99.5\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"213.7,95.8 207.9,103.5 204.2,97.3\" fill=\"#dc2626\"/><line x1=\"350.0\" y1=\"150.0\" x2=\"416.7\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"422.9,193.7 413.3,192.2 417.0,186.0\" fill=\"#dc2626\"/><text x=\"100.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300 N</text><text x=\"210.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">259.8 N</text><text x=\"420.0\" y=\"118.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">466.5 N</text><text x=\"150.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 kg</text><text x=\"300.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50 kg</text></svg>"
                   }
                 },
                 {
-                  "explain": "Resisting: friction on 60 kg, weight component and friction on 50 kg.",
-                  "work": "\\(150\\sqrt3+250+125\\sqrt3\\approx726\\ \\text{N}\\)"
+                  "explain": "Find the force driving the counterweight down.",
+                  "work": "\\(600\\sin30^{\\circ}=300\\)"
                 },
                 {
-                  "explain": "\\(300<726\\), so it cannot start moving.",
-                  "work": "\\(\\text{It will not work.}\\)"
+                  "explain": "Add the resisting weight and friction forces.",
+                  "work": "\\(250+150\\sqrt3+125\\sqrt3\\)"
+                },
+                {
+                  "explain": "Evaluate this total resisting force here.",
+                  "work": "\\(\\approx726\\ \\text{N}\\)"
+                },
+                {
+                  "explain": "Resisting force exceeds the driving force.",
+                  "work": "\\(726>300\\)"
+                },
+                {
+                  "explain": "So the system will not work.",
+                  "work": "\\(\\text{will not work}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -1795,16 +1803,24 @@
               "hint": "Set driving force equal to the resisting forces and solve for the box mass \\(m\\).",
               "steps": [
                 {
-                  "explain": "Net force available from the counterweight.",
-                  "work": "\\(300-150\\sqrt3\\approx40.19\\ \\text{N}\\)"
+                  "explain": "Find the driving force available for box.",
+                  "work": "\\(300-150\\sqrt3\\approx40.19\\)"
                 },
                 {
-                  "explain": "Resistance from a box of mass \\(m\\).",
-                  "work": "\\(10m\\sin30^\\circ+\\dfrac{1}{2}(10m\\cos30^\\circ)=5m+\\dfrac{5\\sqrt3}{2}m\\)"
+                  "explain": "Write the resisting force for mass m.",
+                  "work": "\\(10m\\sin30^{\\circ}+\\dfrac12(10m\\cos30^{\\circ})\\)"
                 },
                 {
-                  "explain": "Set equal.",
-                  "work": "\\(m=\\dfrac{40.19}{9.330}\\approx4.31\\ \\text{kg}\\)"
+                  "explain": "Simplify this resisting force expression.",
+                  "work": "\\(5m+\\dfrac{5\\sqrt3}{2}m\\)"
+                },
+                {
+                  "explain": "Set them equal for maximum mass.",
+                  "work": "\\(9.330m=40.19\\)"
+                },
+                {
+                  "explain": "Solve for the largest mass of box.",
+                  "work": "\\(m\\approx4.31\\ \\text{kg}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -3946,16 +3962,24 @@
           "hint": "Use \\(a=v\\dfrac{dv}{dx}\\).",
           "steps": [
             {
-              "explain": "Write \\(a\\) in terms of \\(x\\).",
+              "explain": "Write acceleration as velocity times derivative.",
               "work": "\\(v\\dfrac{dv}{dx}=3v\\)"
             },
             {
-              "explain": "\\(v\\ne0\\), so cancel.",
-              "work": "\\(\\dfrac{dv}{dx}=3\\ \\Rightarrow\\ v=3x+C\\)"
+              "explain": "Divide both sides by the velocity.",
+              "work": "\\(\\dfrac{dv}{dx}=3\\)"
             },
             {
-              "explain": "Use \\(v=4\\) at \\(x=2\\).",
-              "work": "\\(4=6+C\\ \\Rightarrow\\ C=-2\\)"
+              "explain": "Integrate with respect to x here.",
+              "work": "\\(v=3x+C\\)"
+            },
+            {
+              "explain": "Use velocity four at position two.",
+              "work": "\\(4=6+C,\\ C=-2\\)"
+            },
+            {
+              "explain": "Write the equation for velocity.",
+              "work": "\\(v=3x-2\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -16810,16 +16834,24 @@
               "hint": "Differentiate twice and use \\(F=m\\ddot x\\).",
               "steps": [
                 {
-                  "explain": "Differentiate.",
-                  "work": "\\(\\dot x=-A\\sqrt{\\dfrac{k}{m}}\\sin\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)\\)"
+                  "explain": "Differentiate the displacement once with time.",
+                  "work": "\\(\\dot x=-A\\sqrt{\\dfrac km}\\sin\\left(\\sqrt{\\dfrac km}t\\right)\\)"
                 },
                 {
-                  "explain": "Again.",
-                  "work": "\\(\\ddot x=-A\\dfrac{k}{m}\\cos\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)=-\\dfrac{k}{m} x\\)"
+                  "explain": "Differentiate once more for acceleration.",
+                  "work": "\\(\\ddot x=-\\dfrac{Ak}{m}\\cos\\left(\\sqrt{\\dfrac km}t\\right)\\)"
                 },
                 {
-                  "explain": "Newton's law.",
-                  "work": "\\(F=m\\ddot x=-kx\\ \\blacksquare\\)"
+                  "explain": "Recognise the displacement inside this expression.",
+                  "work": "\\(\\ddot x=-\\dfrac{k}{m} x\\)"
+                },
+                {
+                  "explain": "Multiply by mass to find force.",
+                  "work": "\\(F=m\\ddot x\\)"
+                },
+                {
+                  "explain": "This equals the given force law.",
+                  "work": "\\(F=-kx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -16848,16 +16880,24 @@
               "hint": "Substitute \\(v\\) and \\(x\\).",
               "steps": [
                 {
-                  "explain": "Velocity.",
-                  "work": "\\(v^2=A^2\\dfrac{k}{m}\\sin^2\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)\\)"
+                  "explain": "Square the velocity from the derivative.",
+                  "work": "\\(v^{2}=A^{2}\\dfrac{k}{m}\\sin^{2}\\left(\\sqrt{\\dfrac km}t\\right)\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(M=\\dfrac{1}{2}kA^2\\sin^2+\\dfrac{1}{2}kA^2\\cos^2\\)"
+                  "explain": "Write the kinetic energy term here.",
+                  "work": "\\(\\dfrac12mv^{2}=\\dfrac12kA^{2}\\sin^{2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(M=\\dfrac{1}{2}kA^2\\ \\propto A^2\\ \\blacksquare\\)"
+                  "explain": "Write the potential energy term here.",
+                  "work": "\\(\\dfrac12kx^{2}=\\dfrac12kA^{2}\\cos^{2}\\)"
+                },
+                {
+                  "explain": "Add the two energy terms together.",
+                  "work": "\\(M=\\dfrac12kA^{2}(\\sin^{2}+\\cos^{2})\\)"
+                },
+                {
+                  "explain": "Use the identity to simplify fully.",
+                  "work": "\\(M=\\dfrac12kA^{2}\\propto A^{2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -16886,20 +16926,24 @@
               "hint": "The velocity is largest in size when the sine is \\(\\pm1\\).",
               "steps": [
                 {
-                  "explain": "Velocity.",
-                  "work": "\\(v=-A\\sqrt{\\dfrac{k}{m}}\\sin\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)\\)"
+                  "explain": "Write the velocity from differentiating displacement.",
+                  "work": "\\(v=-A\\sqrt{\\dfrac km}\\sin\\left(\\sqrt{\\dfrac km}t\\right)\\)"
                 },
                 {
-                  "explain": "The sine is between \\(-1\\) and \\(1\\).",
-                  "work": "\\(-A\\sqrt{\\dfrac{k}{m}}\\le v\\le A\\sqrt{\\dfrac{k}{m}}\\)"
+                  "explain": "The sine lies between negative one and one.",
+                  "work": "\\(-1\\le\\sin\\le1\\)"
                 },
                 {
-                  "explain": "The first time the roller coaster passes the centre, the sine is \\(1\\).",
-                  "work": "\\(v=-A\\sqrt{\\dfrac{k}{m}}\\)"
+                  "explain": "So velocity lies in this range here.",
+                  "work": "\\(-A\\sqrt{\\dfrac km}\\le v\\le A\\sqrt{\\dfrac km}\\)"
                 },
                 {
-                  "explain": "Note: the stated value is the velocity of greatest size in the negative direction. As a signed number the maximum is \\(+A\\sqrt{\\dfrac{k}{m}}\\).",
-                  "work": "\\(|v|_{\\max}=A\\sqrt{\\dfrac{k}{m}}\\ \\blacksquare\\)"
+                  "explain": "The stated value occurs when sine one.",
+                  "work": "\\(v=-A\\sqrt{\\dfrac km}\\)"
+                },
+                {
+                  "explain": "Its size is the greatest speed.",
+                  "work": "\\(|v|_{\\max}=A\\sqrt{\\dfrac km}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26240,24 +26284,28 @@
           "hint": "Solve \\(\\dfrac{dv}{dt}=-g-kv\\), then use \\(v=0\\) at \\(t=T\\) to remove \\(S\\).",
           "steps": [
             {
-              "explain": "Equation of motion (up positive).",
-              "work": "\\(\\dfrac{dv}{dt}=-g-kv\\)"
+              "explain": "Write the equation of motion going up.",
+              "work": "\\(\\dfrac{dv}{dt}=-(g+kv)\\)"
             },
             {
-              "explain": "Separate.",
-              "work": "\\(\\int\\dfrac{dv}{g+kv}=-\\int dt\\)"
-            },
-            {
-              "explain": "Integrate.",
+              "explain": "Separate variables and integrate both sides.",
               "work": "\\(\\dfrac{1}{k}\\ln(g+kv)=-t+C\\)"
             },
             {
-              "explain": "Use \\(v=0\\) when \\(t=T\\).",
+              "explain": "Use zero velocity at time T.",
               "work": "\\(C=\\dfrac{1}{k}\\ln g+T\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(\\ln\\dfrac{g+kv}{g}=k(T-t)\\ \\Rightarrow\\ v=\\dfrac{g}{k}\\left(e^{k(T-t)}-1\\right)\\)"
+              "explain": "Substitute the constant back into equation.",
+              "work": "\\(\\ln\\dfrac{g+kv}{g}=k(T-t)\\)"
+            },
+            {
+              "explain": "Take exponentials of both sides here.",
+              "work": "\\(\\dfrac{g+kv}{g}=e^{k(T-t)}\\)"
+            },
+            {
+              "explain": "Solve for the velocity of mass.",
+              "work": "\\(v=\\dfrac{g}{k}\\left(e^{k(T-t)}-1\\right)\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -33423,23 +33471,31 @@
           "hint": "Each fraction is the cosine of an angle. Which one must equal \\(-1\\)?",
           "steps": [
             {
-              "explain": "Air resistance acts opposite to the velocity, so the cosine of that angle is the smallest possible.",
+              "explain": "Air resistance acts opposite to velocity here.",
               "work": "\\(\\cos\\angle(R,v)=-1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 260\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"60.0\" x2=\"60.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"240.0\" x2=\"330.0\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"240.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"50.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"60.0\" y1=\"240.0\" x2=\"175.1\" y2=\"115.3\" stroke=\"#7c3aed\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"180.0,110.0 176.5,119.1 171.3,114.2\" fill=\"#7c3aed\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"238.5\" y2=\"168.5\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"243.6,173.6 234.7,169.8 239.8,164.7\" fill=\"#2563eb\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"128.5\" y2=\"58.5\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"123.4,53.4 132.3,57.3 127.3,62.3\" fill=\"#dc2626\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"180.0\" y2=\"192.8\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"180.0,200.0 176.4,191.0 183.6,191.0\" fill=\"#16a34a\"/><circle cx=\"180.0\" cy=\"110.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"165.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"255.6\" y=\"181.6\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><text x=\"115.4\" y=\"47.4\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"168.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"194.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
               }
             },
             {
-              "explain": "Only option B puts \\(R\\cdot v\\) first. A, C and D need another cosine to be less than \\(-1\\), which is impossible.",
-              "work": "\\(\\therefore\\ \\text{B}\\)"
+              "explain": "So this cosine is the smallest possible.",
+              "work": "\\(-1\\)"
             },
             {
-              "explain": "Check with the position measured from \\(O\\) at the foot of the cliff: gravity is downward and \\(r\\) points up and right, so their cosine is negative.",
-              "work": "\\(\\cos\\angle(G,r)<0\\)"
+              "explain": "Gravity points down, position is down right.",
+              "work": "\\(\\cos\\angle(G,r)>\\cos\\angle(R,v)\\)"
             },
             {
-              "explain": "Velocity points down and right, so gravity makes an acute angle with it.",
-              "work": "\\(\\cos\\angle(G,v)>0\\ \\ \\text{(largest)}\\)"
+              "explain": "Compare the angle between R and r.",
+              "work": "\\(\\cos\\angle(R,r)\\)"
+            },
+            {
+              "explain": "Gravity and velocity make an acute angle.",
+              "work": "\\(\\cos\\angle(G,v)>0\\)"
+            },
+            {
+              "explain": "This ordering matches the chosen option.",
+              "work": "\\(\\text{option B}\\)"
             }
           ],
           "keyPoints": [
@@ -35362,15 +35418,27 @@
           "hint": "Test the first crossing of the positive \\(x\\)-axis and the end point.",
           "steps": [
             {
-              "explain": "The first crossing of the positive \\(x\\)-axis is \\(\\left(\\dfrac{\\pi}{4},0\\right)\\), reached after starting upward.",
-              "work": "\\(t=\\dfrac{\\pi}{2}:\\ x=\\dfrac{\\pi}{4},\\ y=0\\)",
+              "explain": "Test the option at time half pi.",
+              "work": "\\(x=\\dfrac{\\pi}{4},\\ y=0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 420\" width=\"100%\" height=\"auto\" style=\"max-width:470px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"15.0\" y1=\"210.0\" x2=\"438.6\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"445.0,210.0 437.0,213.2 437.0,206.8\" fill=\"#475569\"/><line x1=\"445.0\" y1=\"210.0\" x2=\"21.4\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"15.0,210.0 23.0,206.8 23.0,213.2\" fill=\"#475569\"/><line x1=\"230.0\" y1=\"405.0\" x2=\"230.0\" y2=\"16.4\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"230.0,10.0 233.2,18.0 226.8,18.0\" fill=\"#475569\"/><line x1=\"230.0\" y1=\"10.0\" x2=\"230.0\" y2=\"398.6\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"230.0,405.0 226.8,397.0 233.2,397.0\" fill=\"#475569\"/><text x=\"455.0\" y=\"214.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"230.0\" y=\"4.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"230.0,210.0 230.0,209.6 230.1,209.1 230.1,208.7 230.2,208.3 230.3,207.8 230.5,207.4 230.7,207.0 230.9,206.6 231.1,206.2 231.4,205.8 231.6,205.4 231.9,205.1 232.3,204.8 232.6,204.4 233.0,204.1 233.4,203.8 233.8,203.6 234.2,203.3 234.7,203.1 235.2,202.9 235.7,202.7 236.2,202.5 236.7,202.4 237.2,202.3 237.8,202.2 238.3,202.2 238.9,202.1 239.5,202.2 240.1,202.2 240.7,202.2 241.3,202.3 241.9,202.5 242.5,202.6 243.1,202.8 243.7,203.0 244.3,203.3 244.9,203.5 245.5,203.8 246.1,204.2 246.7,204.6 247.3,205.0 247.9,205.4 248.5,205.9 249.0,206.4 249.5,206.9 250.1,207.5 250.6,208.1 251.1,208.7 251.5,209.3 252.0,210.0 252.4,210.7 252.8,211.4 253.2,212.2 253.6,213.0 253.9,213.8 254.2,214.6 254.5,215.5 254.7,216.3 254.9,217.2 255.1,218.2 255.2,219.1 255.4,220.0 255.4,221.0 255.5,222.0 255.5,223.0 255.4,224.0 255.4,225.0 255.3,226.0 255.1,227.1 254.9,228.1 254.7,229.1 254.4,230.2 254.1,231.2 253.7,232.3 253.3,233.3 252.9,234.4 252.4,235.4 251.9,236.4 251.3,237.5 250.7,238.5 250.0,239.5 249.3,240.5 248.6,241.4 247.8,242.4 247.0,243.3 246.1,244.2 245.2,245.1 244.2,246.0 243.3,246.8 242.2,247.6 241.2,248.4 240.1,249.2 238.9,249.9 237.7,250.6 236.5,251.3 235.3,251.9 234.0,252.5 232.7,253.0 231.4,253.5 230.0,254.0 228.6,254.4 227.2,254.8 225.7,255.1 224.3,255.4 222.8,255.6 221.3,255.8 219.7,255.9 218.2,256.0 216.6,256.0 215.0,256.0 213.5,255.9 211.9,255.8 210.3,255.6 208.7,255.4 207.0,255.1 205.4,254.7 203.8,254.3 202.2,253.8 200.6,253.3 199.0,252.7 197.4,252.1 195.8,251.3 194.2,250.6 192.7,249.8 191.1,248.9 189.6,247.9 188.1,246.9 186.6,245.9 185.2,244.8 183.7,243.6 182.3,242.4 181.0,241.1 179.6,239.8 178.4,238.4 177.1,237.0 175.9,235.5 174.7,233.9 173.6,232.3 172.5,230.7 171.4,229.0 170.4,227.3 169.5,225.5 168.6,223.7 167.8,221.9 167.0,220.0 166.3,218.0 165.6,216.1 165.0,214.1 164.5,212.1 164.0,210.0 163.6,207.9 163.3,205.8 163.0,203.7 162.8,201.5 162.7,199.3 162.6,197.1 162.6,194.9 162.7,192.7 162.8,190.5 163.1,188.3 163.4,186.0 163.8,183.8 164.2,181.5 164.7,179.3 165.3,177.1 166.0,174.8 166.8,172.6 167.6,170.4 168.5,168.2 169.5,166.1 170.6,163.9 171.7,161.8 172.9,159.7 174.2,157.6 175.6,155.6 177.0,153.6 178.5,151.6 180.1,149.7 181.7,147.8 183.5,146.0 185.3,144.2 187.1,142.4 189.0,140.7 191.0,139.1 193.1,137.5 195.2,136.0 197.3,134.5 199.6,133.1 201.8,131.8 204.2,130.5 206.6,129.3 209.0,128.2 211.5,127.2 214.0,126.2 216.6,125.3 219.2,124.5 221.8,123.7 224.5,123.1 227.3,122.5 230.0,122.0 232.8,121.6 235.6,121.3 238.4,121.1 241.2,121.0 244.1,120.9 247.0,121.0 249.9,121.1 252.8,121.4 255.6,121.7 258.5,122.2 261.4,122.7 264.3,123.3 267.2,124.0 270.1,124.8 272.9,125.7 275.8,126.7 278.6,127.8 281.4,129.0 284.1,130.3 286.9,131.7 289.6,133.2 292.2,134.8 294.9,136.4 297.4,138.2 300.0,140.0 302.5,142.0 304.9,144.0 307.3,146.1 309.6,148.3 311.8,150.5 314.0,152.9 316.2,155.3 318.2,157.8 320.2,160.4 322.1,163.1 323.9,165.8 325.7,168.6 327.3,171.5 328.9,174.4 330.4,177.4 331.8,180.4 333.1,183.5 334.3,186.7 335.4,189.9 336.4,193.1 337.3,196.4 338.2,199.8 338.9,203.2 339.5,206.6 340.0,210.0 340.3,213.5 340.6,217.0 340.8,220.5 340.8,224.0 340.8,227.5 340.6,231.1 340.3,234.7 339.9,238.2 339.4,241.8 338.8,245.3 338.0,248.9 337.1,252.4 336.2,255.9 335.1,259.4 333.8,262.9 332.5,266.4 331.1,269.8 329.5,273.2 327.9,276.5 326.1,279.8 324.2,283.1 322.2,286.3 320.1,289.4 317.8,292.5 315.5,295.5 313.1,298.5 310.6,301.4 307.9,304.2 305.2,307.0 302.4,309.6 299.5,312.2 296.5,314.7 293.4,317.1 290.2,319.5 286.9,321.7 283.6,323.8 280.1,325.8 276.6,327.8 273.1,329.6 269.4,331.3 265.7,332.9 261.9,334.4 258.1,335.8 254.2,337.0 250.3,338.2 246.3,339.2 242.3,340.0 238.2,340.8 234.1,341.4 230.0,341.9 225.8,342.3 221.7,342.6 217.5,342.7 213.2,342.7 209.0,342.5 204.8,342.2 200.5,341.8 196.3,341.2 192.1,340.5 187.9,339.7 183.7,338.7 179.5,337.6 175.3,336.3 171.2,335.0 167.1,333.4 163.0,331.8 159.0,330.0 155.1,328.1 151.1,326.0 147.3,323.9 143.5,321.6 139.7,319.1 136.1,316.6 132.5,313.9 128.9,311.1 125.5,308.2 122.1,305.1 118.8,302.0 115.7,298.7 112.6,295.3 109.6,291.8 106.7,288.2 103.9,284.6 101.3,280.8 98.7,276.9 96.3,272.9 94.0,268.9 91.8,264.7 89.7,260.5 87.8,256.2 86.0,251.8 84.3,247.4 82.8,242.9 81.4,238.4 80.1,233.7 79.0,229.1 78.1,224.4 77.2,219.6 76.6,214.8 76.1,210.0 75.7,205.2 75.5,200.3 75.4,195.4 75.5,190.5 75.8,185.6 76.2,180.7 76.8,175.7 77.5,170.8 78.4,165.9 79.4,161.1 80.6,156.2 82.0,151.4 83.5,146.6 85.1,141.8 87.0,137.1 88.9,132.4 91.1,127.8 93.3,123.3 95.8,118.8 98.3,114.3 101.1,110.0 103.9,105.7 106.9,101.5 110.1,97.4 113.4,93.4 116.8,89.4 120.3,85.6 124.0,81.9 127.8,78.3 131.8,74.8 135.8,71.4 140.0,68.1 144.3,65.0 148.6,62.0 153.1,59.1 157.7,56.4 162.4,53.8 167.2,51.3 172.0,49.0 177.0,46.9 182.0,44.9 187.1,43.0 192.3,41.3 197.5,39.8 202.8,38.4 208.2,37.2 213.6,36.2 219.0,35.3 224.5,34.6 230.0,34.1\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"230.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"252.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"230.0\" cy=\"254.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"164.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"230.0\" cy=\"122.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"340.0\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"230.0\" cy=\"341.9\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"76.1\" cy=\"210.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"230.0\" cy=\"34.1\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"221.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"268.0\" y=\"226.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"264.4\" y1=\"230.1\" x2=\"271.6\" y2=\"230.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"243.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"203.4\" y=\"276.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"210.0\" y=\"268.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"206.4\" y1=\"272.1\" x2=\"213.6\" y2=\"272.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"285.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"135.7\" y=\"234.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"146.0\" y=\"226.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"138.7\" y1=\"230.1\" x2=\"153.3\" y2=\"230.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"243.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"244.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"360.0\" y=\"226.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"352.7\" y1=\"230.1\" x2=\"367.2\" y2=\"230.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"243.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"199.7\" y=\"365.9\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"210.0\" y=\"358.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"202.7\" y1=\"362.0\" x2=\"217.3\" y2=\"362.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"375.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"45.8\" y=\"234.0\" text-anchor=\"end\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><text x=\"56.1\" y=\"226.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7π</text><line x1=\"48.8\" y1=\"230.1\" x2=\"63.3\" y2=\"230.1\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"56.1\" y=\"243.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"250.0\" y=\"38.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><circle cx=\"252.0\" cy=\"210.0\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"230.0\" cy=\"34.1\" r=\"7\" fill=\"#16a34a\"/></svg>"
               }
             },
             {
-              "explain": "The end point is \\((0,2\\pi)\\).",
-              "work": "\\(t=4\\pi:\\ x=0,\\ y=2\\pi\\)"
+              "explain": "Check this point lies on the spiral.",
+              "work": "\\(\\left(\\dfrac{\\pi}{4},0\\right)\\)"
+            },
+            {
+              "explain": "Test the endpoint at time four pi.",
+              "work": "\\(x=0,\\ y=2\\pi\\)"
+            },
+            {
+              "explain": "This matches the final point of spiral.",
+              "work": "\\((0,2\\pi)\\)"
+            },
+            {
+              "explain": "So the clockwise option with sine x.",
+              "work": "\\(x=\\dfrac{t}{2}\\sin t,\\ y=\\dfrac{t}{2}\\cos t\\)"
             },
             {
               "explain": "Why not the other options?",
