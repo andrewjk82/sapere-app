@@ -1583,7 +1583,7 @@
           "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Put the denominator over \\(1+t^{2}\\); it simplifies to \\(\\dfrac{2-2t}{1+t^{2}}\\). Beware the chain-rule MINUS in \\(\\int\\dfrac{dt}{1-t}\\).",
           "steps": [
             {
-              "explain": "With \\(t=\\tan\\frac x2\\) each trig function can be written in terms of \\(t\\).",
+              "explain": "With \\(t=\\tan\\dfrac x2\\) each trig function can be written in terms of \\(t\\).",
               "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\ \\sin x=\\dfrac{2t}{1+t^2},\\ dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
