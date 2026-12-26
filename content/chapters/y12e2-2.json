@@ -5721,16 +5721,28 @@
           "hint": "For \\(P\\Rightarrow Q\\) the contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two halves AND negate both. The negation of \\(\\textit{odd}\\) is \\(\\textit{even}\\) and of \\(\\textit{even}\\) is \\(\\textit{odd}\\).",
           "steps": [
             {
-              "explain": "Name the two halves: \\(P:\\ n^{2}+4n+1\\) is even, and \\(Q:\\ n\\) is odd. The statement is \\(P\\Rightarrow Q\\).",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "A statement 'If P, then Q' has two halves. Name them first. The question says: if \\(n^{2} + 4n + 1\\) is even (this is P), then n is odd (this is Q).",
+              "work": "\\(\\begin{aligned}P:\\ n^2+4n+1\\text{ is even}\\\\ Q:\\ n\\text{ is odd}\\\\ \\text{Statement: }P\\Rightarrow Q\\end{aligned}\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). Negate each half: \\(\\neg Q\\) = \\(n\\) is NOT odd = \\(n\\) is even; \\(\\neg P\\) = \\(n^{2}+4n+1\\) is NOT even = \\(n^{2}+4n+1\\) is odd.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P:\\ \\ n\\text{ even}\\Rightarrow n^{2}+4n+1\\text{ odd}\\)"
+              "explain": "The contrapositive is the rule 'not Q \\(\\Rightarrow\\) not P'. You do two things: swap the two halves, and put NOT in front of each one.",
+              "work": "\\(P\\Rightarrow Q\\quad\\text{becomes}\\quad\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Sanity check with \\(n=2\\) (even): \\(2^{2}+4(2)+1=13\\), which is odd ✓. A contrapositive is always logically equivalent to the original.",
-              "work": "\\(n=2\\Rightarrow4+8+1=13\\ \\text{(odd)}\\)"
+              "explain": "Negate Q. Q says n is odd. A whole number that is not odd is even.",
+              "work": "\\(\\begin{aligned}\\neg Q:\\ n\\text{ is not odd}\\\\ \\quad\\ \\ n\\text{ is even}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Negate P. P says \\(n^{2} + 4n + 1\\) is even. A whole number that is not even is odd.",
+              "work": "\\(\\begin{aligned}\\neg P:\\ n^2+4n+1\\text{ is not even}\\\\ \\quad\\ \\ n^2+4n+1\\text{ is odd}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put the two negated halves together in the swapped order.",
+              "work": "\\(\\text{If }n\\text{ is even, then }n^2+4n+1\\text{ is odd.}\\)"
+            },
+            {
+              "explain": "Check with a number. Take \\(n = 2\\), which is even, and work out \\(n^{2} + 4n + 1\\). It is odd, as the contrapositive says.",
+              "work": "\\(\\begin{aligned}2^2+4(2)+1\\\\ =4+8+1\\\\ =13\\quad\\text{(odd)}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B negates both halves but does NOT swap them (the INVERSE). C swaps without negating (the CONVERSE). D keeps \\(P\\) and negates only \\(Q\\) (not a related statement at all).",
@@ -5761,28 +5773,36 @@
           "type": "review",
           "stem": "Consider the following statement: \\(\\forall a\\in\\mathbb{R}^{+},\\ \\forall b\\in\\mathbb{R}^{+},\\ \\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\log_{a}b\\). Either prove the statement is true, or give a counter example.",
           "difficulty": "hard",
-          "answer": "Using the change-of-base rule with base \\(a\\) (valid for \\(a>0,\\ a\\ne1\\)): \\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\log_{a}\\frac{1}{b}}{\\log_{a}\\frac{1}{a}}=\\dfrac{\\log_{a}b^{-1}}{\\log_{a}a^{-1}}=\\dfrac{-\\log_{a}b}{-\\log_{a}a}=\\dfrac{-\\log_{a}b}{-1}=\\log_{a}b\\). So the statement is TRUE for every \\(a>0,\\ a\\ne1\\) and \\(b>0\\). The only exception is \\(a=1\\): then \\(\\dfrac{1}{a}=1\\) is not a valid base (and \\(\\log_{1}b\\) is undefined too), so neither side is defined — \\(a=1\\) is outside the domain rather than a counter-example. (The printed solution treats \\(a=1\\) as the exception that stops the statement being true for ALL \\(a\\in\\mathbb{R}^{+}\\).)",
+          "answer": "Using the change-of-base rule with base \\(a\\) (valid for \\(a>0,\\ a\\ne1\\)): \\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\log_{a}\\dfrac{1}{b}}{\\log_{a}\\dfrac{1}{a}}=\\dfrac{\\log_{a}b^{-1}}{\\log_{a}a^{-1}}=\\dfrac{-\\log_{a}b}{-\\log_{a}a}=\\dfrac{-\\log_{a}b}{-1}=\\log_{a}b\\). So the statement is TRUE for every \\(a>0,\\ a\\ne1\\) and \\(b>0\\). The only exception is \\(a=1\\): then \\(\\dfrac{1}{a}=1\\) is not a valid base (and \\(\\log_{1}b\\) is undefined too), so neither side is defined — \\(a=1\\) is outside the domain rather than a counter-example. (The printed solution treats \\(a=1\\) as the exception that stops the statement being true for ALL \\(a\\in\\mathbb{R}^{+}\\).)",
           "hint": "Change the base of the LEFT side to \\(a\\): \\(\\log_{c}d=\\dfrac{\\log_{a}d}{\\log_{a}c}\\). Then use \\(\\log_{a}b^{-1}=-\\log_{a}b\\). Finally ask: for which \\(a\\) are these logarithms actually defined?",
           "steps": [
             {
-              "explain": "Change of base: \\(\\log_{c}d=\\dfrac{\\log_{a}d}{\\log_{a}c}\\). Here \\(c=\\dfrac{1}{a}\\) and \\(d=\\dfrac{1}{b}\\).",
-              "work": "\\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\log_{a}\\left(\\frac{1}{b}\\right)}{\\log_{a}\\left(\\frac{1}{a}\\right)}\\)"
+              "explain": "Decide what to use: the logs have different bases (\\(\\dfrac{1}{a}\\) and a), so change the left side to base a with the change-of-base formula.",
+              "work": "\\(\\log_c d=\\dfrac{\\log_a d}{\\log_a c}\\)"
             },
             {
-              "explain": "Write the reciprocals as negative powers and bring the power down: \\(\\log_{a}x^{-1}=-\\log_{a}x\\).",
-              "work": "\\(\\begin{aligned}\\log_{\\mathit{a}}\\dfrac{1}{b}&=\\log_{\\mathit{a}}b^{-1}=-\\log_{\\mathit{a}}b\\\\ \\log_{\\mathit{a}}\\dfrac{1}{\\mathit{a}}&=\\log_{\\mathit{a}}\\mathit{a}^{-1}=-\\log_{\\mathit{a}}\\mathit{a}=-1\\end{aligned}\\)"
+              "explain": "Here the base is \\(c =\\) \\(\\dfrac{1}{a}\\) and the number is \\(d =\\) \\(\\dfrac{1}{b}\\).",
+              "work": "\\(\\log_{\\frac1a}\\dfrac1b=\\dfrac{\\log_a\\dfrac1b}{\\log_a\\dfrac1a}\\)"
             },
             {
-              "explain": "Divide: the two minus signs cancel.",
-              "work": "\\(\\dfrac{-\\log_{a}b}{-1}=\\log_{a}b\\)"
+              "explain": "Write each reciprocal as a power of \\(-1\\).",
+              "work": "\\(\\dfrac1b=b^{-1},\\qquad\\dfrac1a=a^{-1}\\)"
             },
             {
-              "explain": "So LHS \\(=\\) RHS for every \\(a>0\\) with \\(a\\ne1\\) and every \\(b>0\\). The statement is TRUE.",
-              "work": "\\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\log_{a}b\\ \\ (a>0,\\ a\\ne1)\\)"
+              "explain": "Bring the powers down to the front (power law of logs), and use \\(\\log_{a}a = 1\\).",
+              "work": "\\(\\begin{aligned}\\log_a b^{-1}=-\\log_a b\\\\ \\log_a a^{-1}=-\\log_a a=-1\\end{aligned}\\)"
             },
             {
-              "explain": "Domain check: a logarithm needs base \\(>0\\) and base \\(\\ne1\\). For \\(a=1\\) the base \\(\\dfrac{1}{a}=1\\), and \\(\\log_{1}\\) is undefined, so \\(a=1\\) gives no counter-example (neither side exists) — it is simply excluded.",
-              "work": ""
+              "explain": "Divide. The two minus signs cancel, so the left side equals the right side.",
+              "work": "\\(\\dfrac{-\\log_a b}{-1}=\\log_a b\\)"
+            },
+            {
+              "explain": "State the conclusion and the domain: the logs need a positive base that is not \\(1\\), and b positive.",
+              "work": "\\(\\begin{aligned}\\text{TRUE for all }a>0,\\ a\\ne1,\\ b>0\\\\ (a=1\\text{: neither side is defined})\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(a = 2\\), \\(b = 8\\). The base is \\(\\dfrac{1}{2}\\) and the number is \\(\\dfrac{1}{8}\\).",
+              "work": "\\(\\begin{aligned}\\log_{\\frac12}\\dfrac18=3\\quad\\left(\\left(\\dfrac12\\right)^3=\\dfrac18\\right)\\\\ \\log_2 8=3\\ \\checkmark\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -7008,24 +7028,36 @@
           "hint": "A three-digit number is NOT \\(xyz\\) multiplied: it is \\(100x+10y+z\\) (place values). Replace \\(y\\) using the given condition \\(y=x+z\\), then try to factor out \\(11\\).",
           "steps": [
             {
-              "explain": "Place value: the digit \\(x\\) is in the hundreds column, \\(y\\) in the tens and \\(z\\) in the units. Check with \\(314\\): \\(100(3)+10(1)+4=314\\) ✓.",
-              "work": "\\(n=100x+10y+z\\)"
+              "explain": "Understand place value. In a three-digit number, x counts hundreds, y counts tens and z counts units. For example \\(314 = 3\\times 100 + 1\\times 10 + 4\\).",
+              "work": "\\(\\begin{aligned}n=100x+10y+z\\\\ 314=100(3)+10(1)+4\\end{aligned}\\)"
             },
             {
-              "explain": "Use the given condition \\(x+z=y\\): replace \\(y\\) everywhere by \\(x+z\\).",
+              "explain": "Write down the condition we are given.",
+              "work": "\\(y=x+z\\)"
+            },
+            {
+              "explain": "Replace y by \\(x + z\\) in the expression for n.",
               "work": "\\(n=100x+10(x+z)+z\\)"
             },
             {
-              "explain": "Expand and collect like terms (the \\(x\\)'s together, the \\(z\\)'s together).",
-              "work": "\\(\\begin{aligned}n&=100x+10x+10z+z\\\\ &=110x+11z\\end{aligned}\\)"
+              "explain": "Expand the bracket: multiply both x and z by \\(10\\).",
+              "work": "\\(n=100x+10x+10z+z\\)"
             },
             {
-              "explain": "Factor out the common factor \\(11\\) (\\(110=11\\times10\\)).",
-              "work": "\\(n=11\\left(10x+z\\right)\\)"
+              "explain": "Collect like terms: the x terms together and the z terms together.",
+              "work": "\\(n=110x+11z\\)"
             },
             {
-              "explain": "\\(x\\) and \\(z\\) are integers (digits), so \\(10x+z\\) is an integer. Hence \\(n\\) is \\(11\\) times an integer: divisible by \\(11\\). Example: \\(253\\) has \\(2+3=5\\) and \\(253=11\\times23\\) ✓. \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Both \\(110\\) and \\(11\\) are multiples of \\(11\\), so take \\(11\\) out as a common factor.",
+              "work": "\\(\\begin{aligned}n=11\\times10x+11\\times z\\\\ n=11(10x+z)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Finish the proof. x and z are digits (whole numbers), so \\(10x + z\\) is a whole number. So n is \\(11\\) times a whole number.",
+              "work": "\\(n=11\\times(\\text{integer})\\quad\\therefore\\ n\\text{ is divisible by }11\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Check with an example: \\(253\\) has \\(2 + 3 = 5\\) as its middle digit.",
+              "work": "\\(253=11\\times23\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -15989,20 +16021,24 @@
           "hint": "Start from something that is ALWAYS true: a real number squared is \\(\\ge0\\). Which square expands to \\(a^{2}-2ab+b^{2}\\)?",
           "steps": [
             {
-              "explain": "A square of a real number is never negative. The square that produces the cross-term \\(-2ab\\) is \\((a-b)^{2}\\).",
-              "work": "\\((a-b)^{2}\\ge0\\quad\\forall a,b\\in\\mathbb{R}\\)"
+              "explain": "Start from a fact we know: the square of any real number is never negative. We pick \\((a - b)^{2}\\) because expanding it gives the term \\(-2ab\\).",
+              "work": "\\((a-b)^2\\ge0\\)"
             },
             {
-              "explain": "Expand the square.",
-              "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+              "explain": "Expand the square term by term.",
+              "work": "\\(\\begin{aligned}(a-b)(a-b)\\ge0\\\\ a^2-ab-ab+b^2\\ge0\\\\ a^2-2ab+b^2\\ge0\\end{aligned}\\)"
             },
             {
-              "explain": "Add \\(2ab\\) to both sides (adding the same quantity keeps the inequality).",
-              "work": "\\(a^{2}+b^{2}\\ge2ab\\ \\blacksquare\\)"
+              "explain": "Add \\(2ab\\) to both sides. Adding the same amount to both sides keeps the inequality the same way round.",
+              "work": "\\(\\begin{aligned}a^2-2ab+b^2+2ab\\ge0+2ab\\\\ a^2+b^2\\ge2ab\\ \\blacksquare\\end{aligned}\\)"
             },
             {
-              "explain": "Equality holds exactly when \\((a-b)^{2}=0\\), i.e. \\(a=b\\).",
-              "work": ""
+              "explain": "When are they equal? Only when the square is zero.",
+              "work": "\\((a-b)^2=0\\iff a=b\\)"
+            },
+            {
+              "explain": "Check with numbers \\(a = 3\\), \\(b = 1\\).",
+              "work": "\\(\\begin{aligned}3^2+1^2=10,\\qquad 2(3)(1)=6\\\\ 10\\ge6\\ \\checkmark\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -16029,20 +16065,28 @@
           "hint": "Because \\(x\\) and \\(y\\) are POSITIVE you may multiply by \\(xy\\) without flipping the inequality. Then use part (i).",
           "steps": [
             {
-              "explain": "Because \\(x>0\\) and \\(y>0\\), we have \\(xy>0\\), so multiplying an inequality by \\(xy\\) does not reverse it.",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\iff x^{2}+y^{2}\\ge2xy\\)"
+              "explain": "x and y are positive, so xy is positive. That matters: multiplying an inequality by a positive number does not turn it round.",
+              "work": "\\(x>0,\\ y>0\\ \\Rightarrow\\ xy>0\\)"
             },
             {
-              "explain": "Check the multiplication: \\(\\dfrac{x}{y}\\cdot xy=x^{2}\\), \\(\\dfrac{y}{x}\\cdot xy=y^{2}\\), \\(2\\cdot xy=2xy\\).",
-              "work": "\\(\\begin{aligned}xy\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)&=x^{2}+y^{2}\\\\ xy\\cdot2&=2xy\\end{aligned}\\)"
+              "explain": "Start from the result of part (i), with \\(a = x\\) and \\(b = y\\).",
+              "work": "\\(x^2+y^2\\ge2xy\\)"
             },
             {
-              "explain": "The right-hand inequality is Part (i) with \\(a=x\\), \\(b=y\\): \\(x^{2}+y^{2}\\ge2xy\\) (it comes from \\((x-y)^{2}\\ge0\\)). It is true, so the equivalent inequality is true.",
-              "work": "\\(x^{2}+y^{2}\\ge2xy\\ \\Longrightarrow\\ \\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\ \\blacksquare\\)"
+              "explain": "Divide both sides by xy (positive, so the sign stays).",
+              "work": "\\(\\dfrac{x^2+y^2}{xy}\\ge\\dfrac{2xy}{xy}\\)"
             },
             {
-              "explain": "Why positivity matters: if \\(xy<0\\) the inequality would flip; e.g. \\(x=1,y=-1\\) gives \\(\\dfrac{x}{y}+\\dfrac{y}{x}=-2<2\\).",
-              "work": ""
+              "explain": "Split the left fraction into two fractions.",
+              "work": "\\(\\dfrac{x^2}{xy}+\\dfrac{y^2}{xy}\\ge2\\)"
+            },
+            {
+              "explain": "Cancel x in the first fraction and y in the second.",
+              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why 'positive' is needed: with \\(x = 1\\) and \\(y = -1\\) the result is false.",
+              "work": "\\(\\dfrac{1}{-1}+\\dfrac{-1}{1}=-2<2\\)"
             }
           ],
           "keyPoints": [
@@ -22520,28 +22564,40 @@
           "hint": "Write \\(\\dfrac{1}{x}=x^{-1}\\) so the power rule applies. In the inductive step differentiate the assumed formula once more and keep track of the factors: \\((-1)^{k}\\cdot(-1)=(-1)^{k+1}\\) and \\(k!\\,(k+1)=(k+1)!\\).",
           "steps": [
             {
-              "explain": "Let \\(P(n)\\) be the statement \\(f^{(n)}(x)=\\dfrac{(-1)^{n}n!}{x^{n+1}}\\). Write \\(f(x)=x^{-1}\\).",
-              "work": "\\(P(n):\\ f^{(n)}(x)=\\dfrac{(-1)^{n}n!}{x^{n+1}}\\)"
+              "explain": "Name the statement we want to prove, and write f(x) as a power so that it is easy to differentiate.",
+              "work": "\\(\\begin{aligned}P(n):\\ f^{(n)}(x)=\\dfrac{(-1)^n\\,n!}{x^{n+1}}\\\\ f(x)=\\dfrac1x=x^{-1}\\end{aligned}\\)"
             },
             {
-              "explain": "BASE CASE \\(n=1\\): differentiate once and compare with the formula.",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{d}{dx}\\left(x^{-1}\\right)=-x^{-2}=-\\dfrac{1}{x^{2}}\\\\ \\text{RHS}&=\\dfrac{(-1)^{1}\\,1!}{x^{1+1}}=-\\dfrac{1}{x^{2}}\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Base case \\(n = 1\\), left side: differentiate once using the power rule (bring the power down, then subtract \\(1\\) from it).",
+              "work": "\\(\\begin{aligned}f'(x)=(-1)\\,x^{-1-1}\\\\ =-x^{-2}\\\\ =-\\dfrac{1}{x^2}\\end{aligned}\\)"
             },
             {
-              "explain": "INDUCTIVE HYPOTHESIS: assume \\(P(k)\\) is true for some integer \\(k\\ge1\\).",
-              "work": "\\(f^{(k)}(x)=\\dfrac{(-1)^{k}k!}{x^{k+1}}=(-1)^{k}k!\\,x^{-(k+1)}\\)"
+              "explain": "Base case, right side: put \\(n = 1\\) into the formula. It matches the left side, so P(1) is true.",
+              "work": "\\(\\begin{aligned}\\dfrac{(-1)^1\\,1!}{x^{1+1}}=\\dfrac{-1\\times1}{x^2}\\\\ =-\\dfrac{1}{x^2}\\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "TO PROVE \\(P(k+1)\\): \\(f^{(k+1)}(x)=\\dfrac{(-1)^{k+1}(k+1)!}{x^{k+2}}\\). Differentiate the hypothesis once (the constants \\((-1)^{k}k!\\) stay; the power rule brings down \\(-(k+1)\\) and lowers the power by \\(1\\)).",
-              "work": "\\(\\begin{aligned}f^{(k+1)}(x)&=\\dfrac{d}{dx}\\left[(-1)^{k}k!\\,x^{-(k+1)}\\right]\\\\ &=(-1)^{k}k!\\cdot\\left(-(k+1)\\right)x^{-(k+1)-1}\\end{aligned}\\)"
+              "explain": "Assume the statement is true for \\(n = k\\), where k is a positive integer.",
+              "work": "\\(\\begin{aligned}f^{(k)}(x)=\\dfrac{(-1)^k\\,k!}{x^{k+1}}\\\\ =(-1)^k\\,k!\\,x^{-(k+1)}\\end{aligned}\\)"
             },
             {
-              "explain": "Tidy up: \\((-1)^{k}\\cdot(-1)=(-1)^{k+1}\\) and \\(k!\\,(k+1)=(k+1)!\\), and \\(-(k+1)-1=-(k+2)\\).",
-              "work": "\\(\\begin{aligned}f^{(k+1)}(x)&=(-1)^{k+1}(k+1)!\\,x^{-(k+2)}\\\\ &=\\dfrac{(-1)^{k+1}(k+1)!}{x^{(k+1)+1}}\\end{aligned}\\)"
+              "explain": "Write what we must show for \\(n = k + 1\\).",
+              "work": "\\(f^{(k+1)}(x)=\\dfrac{(-1)^{k+1}(k+1)!}{x^{k+2}}\\)"
             },
             {
-              "explain": "This is exactly \\(P(k+1)\\). Since \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), by mathematical induction \\(P(n)\\) is true for all \\(n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "The (k+1)th derivative is the derivative of the kth derivative. \\((-1)^{k}\\) k! is just a constant, so it stays in front.",
+              "work": "\\(\\begin{aligned}f^{(k+1)}(x)=\\dfrac{d}{dx}\\Big[(-1)^k k!\\,x^{-(k+1)}\\Big]\\\\ =(-1)^k k!\\times\\big(-(k+1)\\big)\\,x^{-(k+1)-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Tidy the three parts: the signs, the factorials and the power.",
+              "work": "\\(\\begin{aligned}(-1)^k\\times(-1)=(-1)^{k+1}\\\\ k!\\times(k+1)=(k+1)!\\\\ -(k+1)-1=-(k+2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put them together. This is exactly the formula for \\(n = k + 1\\).",
+              "work": "\\(\\begin{aligned}f^{(k+1)}(x)=(-1)^{k+1}(k+1)!\\,x^{-(k+2)}\\\\ =\\dfrac{(-1)^{k+1}(k+1)!}{x^{k+2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: P(1) is true, and P(k) true makes P(k+1) true. So by mathematical induction P(n) is true for every positive integer n.",
+              "work": "\\(\\therefore\\ P(n)\\text{ is true for all }n\\in\\mathbb{Z}^+\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22568,32 +22624,36 @@
           "hint": "Induction on \\(n\\). In the inductive step call the first \\(k\\) terms \\(X\\) and \\(Y\\) and expand \\((X+x_{k+1})\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\) — you get \\(XY+1\\) plus cross terms. Pair each \\(\\dfrac{x_{i}}{x_{k+1}}\\) with \\(\\dfrac{x_{k+1}}{x_{i}}\\) and use part (ii): every pair is at least \\(2\\).",
           "steps": [
             {
-              "explain": "Let \\(P(n)\\) be the statement. BASE CASE \\(n=1\\): the only term gives \\(x_{1}\\cdot\\dfrac{1}{x_{1}}=1\\).",
-              "work": "\\(\\text{LHS}=x_{1}\\cdot\\dfrac{1}{x_{1}}=1\\ \\ge\\ 1^{2}=\\text{RHS}\\ \\checkmark\\)"
+              "explain": "Name the statement P(n). Test \\(n = 1\\): there is only one term in each bracket.",
+              "work": "\\(\\begin{aligned}x_1\\times\\dfrac{1}{x_1}=1\\\\ 1\\ge1^2\\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "INDUCTIVE HYPOTHESIS: assume \\(P(k)\\). Give the sums names to shorten the algebra: \\(X=x_{1}+\\cdots+x_{k}\\), \\(Y=\\dfrac{1}{x_{1}}+\\cdots+\\dfrac{1}{x_{k}}\\).",
-              "work": "\\(XY\\ge k^{2}\\)"
+              "explain": "Assume P(k) is true. To keep the algebra short, call the first bracket X and the second bracket Y.",
+              "work": "\\(\\begin{aligned}X=x_1+x_2+\\cdots+x_k\\\\ Y=\\dfrac{1}{x_1}+\\dfrac{1}{x_2}+\\cdots+\\dfrac{1}{x_k}\\\\ \\text{Assume }XY\\ge k^2\\end{aligned}\\)"
             },
             {
-              "explain": "TO PROVE \\(P(k+1)\\): \\(\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\ge(k+1)^{2}\\). Expand (FOIL: first, outer, inner, last).",
-              "work": "\\(\\begin{aligned}\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)&=XY+\\dfrac{X}{x_{k+1}}+Yx_{k+1}+\\dfrac{x_{k+1}}{x_{k+1}}\\\\ &=XY+1+\\left(\\dfrac{X}{x_{k+1}}+Yx_{k+1}\\right)\\end{aligned}\\)"
+              "explain": "For \\(n = k + 1\\) each bracket gets one more term. We must show the product is at least \\((k+1)^{2}\\).",
+              "work": "\\(\\text{Show: }\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\ge(k+1)^2\\)"
             },
             {
-              "explain": "Distribute inside the bracket: \\(\\dfrac{X}{x_{k+1}}=\\dfrac{x_{1}}{x_{k+1}}+\\dots+\\dfrac{x_{k}}{x_{k+1}}\\) and \\(Yx_{k+1}=\\dfrac{x_{k+1}}{x_{1}}+\\dots+\\dfrac{x_{k+1}}{x_{k}}\\). Regroup them as \\(k\\) PAIRS of the form \\(\\dfrac{x_{i}}{x_{k+1}}+\\dfrac{x_{k+1}}{x_{i}}\\).",
-              "work": "\\(\\dfrac{X}{x_{k+1}}+Yx_{k+1}=\\sum_{i=1}^{k}\\left(\\dfrac{x_{i}}{x_{k+1}}+\\dfrac{x_{k+1}}{x_{i}}\\right)\\)"
+              "explain": "Expand the two brackets: first, outer, inner, last.",
+              "work": "\\(\\begin{aligned}=XY+X\\cdot\\dfrac{1}{x_{k+1}}+x_{k+1}Y+x_{k+1}\\cdot\\dfrac{1}{x_{k+1}}\\\\ =XY+1+\\left(\\dfrac{X}{x_{k+1}}+x_{k+1}Y\\right)\\end{aligned}\\)"
             },
             {
-              "explain": "By part (ii), each pair is \\(\\ge2\\) (all \\(x_{i}>0\\)). There are \\(k\\) pairs, so the sum is \\(\\ge2k\\).",
-              "work": "\\(\\dfrac{X}{x_{k+1}}+Yx_{k+1}\\ge\\underbrace{2+2+\\cdots+2}_{k\\ \\text{times}}=2k\\)"
+              "explain": "Write out X and Y again inside the bracket and pair the terms that belong to the same \\(x_{i}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{X}{x_{k+1}}+x_{k+1}Y\\\\ =\\left(\\dfrac{x_1}{x_{k+1}}+\\dfrac{x_{k+1}}{x_1}\\right)+\\cdots+\\left(\\dfrac{x_k}{x_{k+1}}+\\dfrac{x_{k+1}}{x_k}\\right)\\end{aligned}\\)"
             },
             {
-              "explain": "Combine with the hypothesis \\(XY\\ge k^{2}\\): total \\(\\ge k^{2}+1+2k=(k+1)^{2}\\). This is \\(P(k+1)\\).",
-              "work": "\\(\\begin{aligned}\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)&\\ge k^{2}+1+2k\\\\ &=(k+1)^{2}\\end{aligned}\\)"
+              "explain": "Each pair has the form \\(\\dfrac{x}{y} + \\dfrac{y}{x}\\), so by part (ii) each pair is at least \\(2\\). There are k pairs.",
+              "work": "\\(\\begin{aligned}\\ge\\underbrace{2+2+\\cdots+2}_{k\\text{ pairs}}\\\\ =2k\\end{aligned}\\)"
             },
             {
-              "explain": "\\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so by mathematical induction \\(P(n)\\) is true for all \\(n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Now use the assumption \\(XY \\ge  k^{2}\\) together with the \\(2k\\).",
+              "work": "\\(\\begin{aligned}\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\ge k^2+1+2k\\\\ =(k+1)^2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: P(1) is true and P(k) leads to P(k+1), so by induction the result is true for every positive integer n.",
+              "work": "\\(\\therefore\\ P(n)\\text{ is true for all }n\\in\\mathbb{Z}^+\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27664,27 +27724,53 @@
           "hint": "Each strip is a TRAPEZIUM with parallel sides \\(\\ln k\\) and \\(\\ln(k+1)\\) and width \\(1\\). The sum of the trapezium areas is the left-hand side. Why is it smaller than the integral? Look at the concavity of \\(y=\\ln x\\).",
           "steps": [
             {
-              "explain": "Look at the strip between \\(x=k\\) and \\(x=k+1\\) (width \\(1\\)). Joining the two curve points makes a TRAPEZIUM (green). Area of a trapezium \\(=\\dfrac{1}{2}(a+b)h\\) with parallel sides \\(a=\\ln k\\), \\(b=\\ln(k+1)\\) and height (width of strip) \\(h=1\\).",
-              "work": "\\(A_{k}=\\dfrac{1}{2}\\left(\\ln k+\\ln(k+1)\\right)\\times1\\)",
+              "explain": "Take one strip, from \\(x = k\\) to \\(x = k + 1\\) (width \\(1\\)). Join the two points on the curve with a straight line. The shape is a trapezium (green).",
+              "work": "\\(\\text{parallel sides: }\\ln k\\ \\text{and}\\ \\ln(k+1),\\ \\text{width }1\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"176.0\" x2=\"407.8\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"412.0,176.0 405.6,178.7 405.6,173.3\" fill=\"#1e293b\"/><line x1=\"32.0\" y1=\"196.0\" x2=\"32.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,14.0 34.7,20.4 29.3,20.4\" fill=\"#1e293b\"/><text x=\"412.0\" y=\"192.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"42.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"130.0,176 130.0,129.9 173.0,117.8 173.0,176\" fill=\"#bbf7d0\" fill-opacity=\"0.7\" stroke=\"#047857\" stroke-width=\"1.4\"/><polygon points=\"44.0,176 44.0,176.0 87.0,146.9 87.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"87.0,176 87.0,146.9 130.0,129.9 130.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"173.0,176 173.0,117.8 216.0,108.4 216.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"216.0,176 216.0,108.4 259.0,100.7 259.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"130.0,129.9 131.4,129.4 132.9,128.9 134.3,128.5 135.7,128.0 137.2,127.6 138.6,127.1 140.0,126.7 141.5,126.3 142.9,125.9 144.3,125.4 145.8,125.0 147.2,124.6 148.6,124.2 150.1,123.8 151.5,123.4 152.9,123.0 154.4,122.6 155.8,122.2 157.2,121.8 158.7,121.4 160.1,121.1 161.5,120.7 163.0,120.3 164.4,119.9 165.8,119.6 167.3,119.2 168.7,118.8 170.1,118.5 171.6,118.1 173.0,117.8 173.0,117.8 130.0,129.9\" fill=\"#fecaca\" fill-opacity=\"0.9\" stroke=\"none\"/><polyline points=\"44.0,176.0 46.8,173.3 49.7,170.8 52.5,168.4 55.4,166.1 58.2,164.0 61.1,161.9 63.9,160.0 66.8,158.1 69.6,156.4 72.5,154.7 75.3,153.0 78.2,151.4 81.0,149.9 83.9,148.4 86.7,147.0 89.6,145.6 92.4,144.3 95.3,143.0 98.1,141.8 101.0,140.6 103.8,139.4 106.7,138.2 109.5,137.1 112.4,136.0 115.2,135.0 118.1,133.9 120.9,132.9 123.8,131.9 126.6,131.0 129.5,130.0 132.3,129.1 135.2,128.2 138.0,127.3 140.9,126.5 143.7,125.6 146.6,124.8 149.4,124.0 152.3,123.2 155.1,122.4 157.9,121.6 160.8,120.9 163.6,120.1 166.5,119.4 169.3,118.7 172.2,118.0 175.0,117.3 177.9,116.6 180.7,115.9 183.6,115.3 186.4,114.6 189.3,114.0 192.1,113.3 195.0,112.7 197.8,112.1 200.7,111.5 203.5,110.9 206.4,110.3 209.2,109.7 212.1,109.2 214.9,108.6 217.8,108.1 220.6,107.5 223.5,107.0 226.3,106.4 229.2,105.9 232.0,105.4 234.9,104.9 237.7,104.4 240.6,103.9 243.4,103.4 246.3,102.9 249.1,102.4 252.0,101.9 254.8,101.4 257.7,101.0 260.5,100.5 263.4,100.0 266.2,99.6 269.1,99.1 271.9,98.7 274.7,98.3 277.6,97.8 280.4,97.4 283.3,97.0 286.1,96.5 289.0,96.1 291.8,95.7 294.7,95.3 297.5,94.9 300.4,94.5 303.2,94.1 306.1,93.7 308.9,93.3 311.8,92.9 314.6,92.5 317.5,92.2 320.3,91.8 323.2,91.4 326.0,91.0 328.9,90.7 331.7,90.3 334.6,90.0 337.4,89.6 340.3,89.2 343.1,88.9 346.0,88.5 348.8,88.2 351.7,87.9 354.5,87.5 357.4,87.2 360.2,86.8 363.1,86.5 365.9,86.2 368.8,85.9 371.6,85.5 374.5,85.2 377.3,84.9 380.2,84.6 383.0,84.3 385.8,84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"130.0\" y1=\"129.9\" x2=\"173.0\" y2=\"117.8\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"130.0\" cy=\"129.9\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"173.0\" cy=\"117.8\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"44.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"87.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"173.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k+1</text><text x=\"216.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"60.0\" y=\"34.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">green trapezium on [k, k+1]: area = ½(ln k + ln(k+1))</text><text x=\"60.0\" y=\"52.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">red gap: the curve is ABOVE the chord, so ∫ > trapezium</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"180.0,190.0 180.0,127.6 255.0,91.1 255.0,190.0\" fill=\"#047857\" fill-opacity=\"0.25\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"217.5\" y=\"172.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">strip k</text></svg>"
               }
             },
             {
-              "explain": "Check against the terms in the question: \\(k=1\\) gives \\(\\dfrac{\\ln1+\\ln2}{2}\\), \\(k=2\\) gives \\(\\dfrac{\\ln2+\\ln3}{2}\\), ..., \\(k=n-1\\) gives \\(\\dfrac{\\ln(n-1)+\\ln n}{2}\\). So the left side is the total trapezium area.",
-              "work": "\\(\\text{LHS}=\\sum_{k=1}^{n-1}A_{k}\\)"
+              "explain": "Use the area of a trapezium: half the sum of the parallel sides, times the width.",
+              "work": "\\(A_k=\\dfrac12\\big(\\ln k+\\ln(k+1)\\big)\\times1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"180.0,190.0 180.0,127.6 255.0,91.1 255.0,190.0\" fill=\"#047857\" fill-opacity=\"0.25\" stroke=\"#047857\" stroke-width=\"2\"/><line x1=\"180.0\" y1=\"190.0\" x2=\"180.0\" y2=\"127.6\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"190.0\" x2=\"255.0\" y2=\"91.1\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+              }
             },
             {
-              "explain": "Concavity: \\(y'=\\dfrac{1}{x}\\), \\(y''=-\\dfrac{1}{x^{2}}<0\\) for all \\(x>0\\), so the graph is concave down. A concave-down curve lies ABOVE any chord joining two of its points (the red gap in the figure).",
-              "work": "\\(y''=-\\dfrac{1}{x^{2}}<0\\ \\Rightarrow\\ \\text{curve above each chord}\\)"
+              "explain": "For \\(k = 1\\), \\(2\\), …, \\(n - 1\\) these areas are exactly the terms on the left side of the question.",
+              "work": "\\(\\text{LHS}=A_1+A_2+\\cdots+A_{n-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"105.0,190.0 105.0,190.0 180.0,127.6 180.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"180.0,190.0 180.0,127.6 255.0,91.1 255.0,190.0\" fill=\"#047857\" fill-opacity=\"0.25\" stroke=\"#047857\" stroke-width=\"2\"/><polygon points=\"255.0,190.0 255.0,91.1 330.0,65.2 330.0,190.0\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>"
+              }
             },
             {
-              "explain": "So in every strip: trapezium area \\(<\\) area under the curve: \\(A_{k}<\\displaystyle\\int_{k}^{k+1}\\ln x\\,dx\\).",
-              "work": "\\(A_{k}<\\displaystyle\\int_{k}^{k+1}\\ln x\\,dx\\)"
+              "explain": "Check the shape of the curve with the second derivative. It is negative, so the curve bends downwards (concave down).",
+              "work": "\\(y'=\\dfrac1x,\\qquad y''=-\\dfrac{1}{x^2}<0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text></svg>"
+              }
             },
             {
-              "explain": "Add the \\(n-1\\) inequalities for \\(k=1,2,\\dots,n-1\\). The integrals join end-to-end: \\(\\displaystyle\\int_{1}^{2}+\\int_{2}^{3}+\\cdots+\\int_{n-1}^{n}=\\int_{1}^{n}\\).",
-              "work": "\\(\\dfrac{\\ln1+\\ln2}{2}+\\cdots+\\dfrac{\\ln(n-1)+\\ln n}{2}<\\displaystyle\\int_{1}^{n}\\ln x\\,dx\\ \\blacksquare\\)"
+              "explain": "A concave down curve lies above every chord. So in each strip there is a small gap between the chord (red) and the curve: the trapezium is smaller than the area under the curve.",
+              "work": "\\(A_k<\\int_k^{k+1}\\ln x\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"105.0,190.0 105.0,190.0 180.0,127.6 180.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"105.0\" y1=\"190.0\" x2=\"180.0\" y2=\"127.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"127.5\" y=\"140.5\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">gap above chord</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the inequalities for all the strips. The integrals join end to end.",
+              "work": "\\(\\begin{aligned}A_1+\\cdots+A_{n-1}<\\int_1^2+\\int_2^3+\\cdots+\\int_{n-1}^{n}\\\\ =\\int_1^n\\ln x\\,dx\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"105.0,190.0 105.0,190.0 180.0,127.6 180.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"180.0,190.0 180.0,127.6 255.0,91.1 255.0,190.0\" fill=\"#047857\" fill-opacity=\"0.25\" stroke=\"#047857\" stroke-width=\"2\"/><polygon points=\"255.0,190.0 255.0,91.1 330.0,65.2 330.0,190.0\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Replace each trapezium area by its expression, so the result is proved.",
+              "work": "\\(\\dfrac{\\ln1+\\ln2}{2}+\\cdots+\\dfrac{\\ln(n-1)+\\ln n}{2}<\\int_1^n\\ln x\\,dx\\ \\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"15.0\" y1=\"190.0\" x2=\"385.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"385.0,190.0 375.9,185.9 375.9,194.1\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"30.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"30.0,15.0 25.9,24.1 34.1,24.1\" fill=\"#1e293b\"/><text x=\"383.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><polyline points=\"105.0,190.0 112.5,181.4 120.0,173.6 127.5,166.4 135.0,159.7 142.5,153.5 150.0,147.7 157.5,142.2 165.0,137.1 172.5,132.2 180.0,127.6 187.5,123.2 195.0,119.0 202.5,115.0 210.0,111.2 217.5,107.5 225.0,104.0 232.5,100.6 240.0,97.3 247.5,94.2 255.0,91.1 262.5,88.2 270.0,85.3 277.5,82.5 285.0,79.9 292.5,77.3 300.0,74.7 307.5,72.3 315.0,69.8 322.5,67.5 330.0,65.2 337.5,63.0 345.0,60.8 352.5,58.7 360.0,56.7 367.5,54.6 375.0,52.7 382.5,50.7 390.0,48.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"105.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"180.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"255.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">3</text><text x=\"330.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"367.5\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n</text><text x=\"318.0\" y=\"36.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = ln x</text><polygon points=\"105.0,190.0 105.0,190.0 180.0,127.6 180.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"180.0,190.0 180.0,127.6 255.0,91.1 255.0,190.0\" fill=\"#047857\" fill-opacity=\"0.25\" stroke=\"#047857\" stroke-width=\"2\"/><polygon points=\"255.0,190.0 255.0,91.1 330.0,65.2 330.0,190.0\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>"
+              }
             }
           ],
           "keyPoints": [
@@ -27711,28 +27797,40 @@
           "hint": "Add up the left side: every \\(\\ln k\\) with \\(2\\le k\\le n-1\\) appears TWICE with a half, so the middle terms are whole; \\(\\ln1=0\\) and \\(\\ln n\\) only appears with \\(\\dfrac{1}{2}\\). Then find \\(\\displaystyle\\int\\ln x\\,dx\\) and tidy up with log laws.",
           "steps": [
             {
-              "explain": "Left side: each interior \\(\\ln k\\) is halved twice (once in its left trapezium and once in its right), so it appears with coefficient \\(1\\); the end terms only appear once, halved.",
-              "work": "\\(\\text{LHS}=\\dfrac{1}{2}\\ln1+\\ln2+\\ln3+\\cdots+\\ln(n-1)+\\dfrac{1}{2}\\ln n\\)"
+              "explain": "Simplify the left side. Every ln k from \\(2\\) to \\(n - 1\\) appears twice with a half, so it counts once. The two end terms appear once.",
+              "work": "\\(\\text{LHS}=\\dfrac12\\ln1+\\ln2+\\ln3+\\cdots+\\ln(n-1)+\\dfrac12\\ln n\\)"
             },
             {
-              "explain": "\\(\\ln1=0\\) and \\(\\ln2+\\ln3+\\cdots+\\ln n=\\ln(2\\cdot3\\cdots n)=\\ln(n!)\\). Write the last term as \\(\\ln n-\\dfrac{1}{2}\\ln n\\) to complete the sum.",
-              "work": "\\(\\text{LHS}=\\ln(n!)-\\dfrac{1}{2}\\ln n\\)"
+              "explain": "\\(\\ln 1 = 0\\). Write the last half as one whole ln n take away half.",
+              "work": "\\(\\text{LHS}=\\ln2+\\ln3+\\cdots+\\ln n-\\dfrac12\\ln n\\)"
             },
             {
-              "explain": "Right side by parts (from the earlier work \\(\\displaystyle\\int\\ln x\\,dx=x\\ln x-x\\)).",
-              "work": "\\(\\displaystyle\\int_{1}^{n}\\ln x\\,dx=\\Big[x\\ln x-x\\Big]_{1}^{n}=(n\\ln n-n)-(0-1)=n\\ln n-n+1\\)"
+              "explain": "A sum of logs is the log of the product.",
+              "work": "\\(\\begin{aligned}\\ln2+\\ln3+\\cdots+\\ln n=\\ln(2\\times3\\times\\cdots\\times n)=\\ln n!\\\\ \\text{LHS}=\\ln n!-\\dfrac12\\ln n\\end{aligned}\\)"
             },
             {
-              "explain": "Put into the inequality and move \\(\\dfrac{1}{2}\\ln n\\) across.",
-              "work": "\\(\\begin{aligned}\\ln(n!)-\\dfrac{1}{2}\\ln n&<n\\ln n-n+1\\\\ \\ln(n!)&<\\left(n+\\dfrac{1}{2}\\right)\\ln n-n+1\\end{aligned}\\)"
+              "explain": "Now work out the integral on the right side of the inequality.",
+              "work": "\\(\\begin{aligned}\\int_1^n\\ln x\\,dx=\\Big[x\\ln x-x\\Big]_1^n\\\\ =(n\\ln n-n)-(0-1)\\\\ =n\\ln n-n+1\\end{aligned}\\)"
             },
             {
-              "explain": "Write everything as one log: \\(\\left(n+\\dfrac{1}{2}\\right)\\ln n=\\ln n^{n+\\frac{1}{2}}\\), \\(n=n\\ln e=\\ln e^{n}\\), \\(1=\\ln e\\).",
-              "work": "\\(\\begin{aligned}\\ln(n!)&<\\ln n^{n+\\frac{1}{2}}-\\ln e^{n}+\\ln e\\\\ &=\\ln\\left(\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\right)\\end{aligned}\\)"
+              "explain": "Put both simplified sides back into the inequality.",
+              "work": "\\(\\ln n!-\\dfrac12\\ln n<n\\ln n-n+1\\)"
             },
             {
-              "explain": "\\(\\ln\\) is an increasing function, so \\(\\ln A<\\ln B\\Rightarrow A<B\\).",
-              "work": "\\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\ \\blacksquare\\)"
+              "explain": "Add \\(\\dfrac{1}{2}\\) ln n to both sides.",
+              "work": "\\(\\ln n!<\\left(n+\\dfrac12\\right)\\ln n-n+1\\)"
+            },
+            {
+              "explain": "Write every term as a log, using \\(\\ln e = 1\\).",
+              "work": "\\(\\begin{aligned}\\left(n+\\dfrac12\\right)\\ln n=\\ln n^{n+\\frac{1}{2}}\\\\ n=\\ln e^n,\\qquad1=\\ln e\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the log laws to combine the three terms into one log.",
+              "work": "\\(\\ln n!<\\ln\\left(\\dfrac{e\\,n^{n+\\frac{1}{2}}{e^n}\\right)\\)"
+            },
+            {
+              "explain": "ln is an increasing function, so the numbers inside are in the same order.",
+              "work": "\\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}{e^n}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
