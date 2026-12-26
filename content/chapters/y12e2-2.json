@@ -3382,15 +3382,23 @@
           "hint": "Negating “or” gives “and”.",
           "steps": [
             {
-              "explain": "De Morgan.",
+              "explain": "Name the two conditions of the statement.",
+              "work": "\\(P:\\ n>1,\\quad Q:\\ n<-1\\)"
+            },
+            {
+              "explain": "Use De Morgan's law for the negation.",
               "work": "\\(\\neg(P\\ \\text{or}\\ Q)=\\neg P\\ \\text{and}\\ \\neg Q\\)"
             },
             {
-              "explain": "Negate each inequality.",
-              "work": "\\(\\neg(n>1):\\ n\\le1,\\qquad\\neg(n<-1):\\ n\\ge-1\\)"
+              "explain": "Negate the first inequality.",
+              "work": "\\(\\neg(n>1):\\ n\\le1\\)"
             },
             {
-              "explain": "Join with and.",
+              "explain": "Negate the second inequality.",
+              "work": "\\(\\neg(n<-1):\\ n\\ge-1\\)"
+            },
+            {
+              "explain": "Join them with and.",
               "work": "\\(n\\le1\\ \\text{and}\\ n\\ge-1\\)"
             },
             {
@@ -11594,19 +11602,27 @@
           "hint": "Test a small value of \\(x\\) first.",
           "steps": [
             {
-              "explain": "Test the printed statement.",
-              "work": "\\(x=3:\\ (3-2)^2=1,\\ \\text{odd, but}\\ x\\ \\text{is odd}\\)"
+              "explain": "Test the printed statement with x equals three.",
+              "work": "\\((3-2)^{2}=1\\ \\text{is odd}\\)"
             },
             {
-              "explain": "So the intended statement uses \\((x-1)^2\\). Contrapositive: if \\(x\\) is odd then \\((x-1)^2\\) is even.",
+              "explain": "But three is odd, so the statement fails.",
+              "work": "\\(x=3\\ \\text{is a counterexample}\\)"
+            },
+            {
+              "explain": "The intended expression is x minus one.",
+              "work": "\\((x-1)^{2}\\)"
+            },
+            {
+              "explain": "The contrapositive assumes that x is odd.",
               "work": "\\(x=2k+1\\)"
             },
             {
-              "explain": "Compute.",
-              "work": "\\((x-1)^2=(2k)^2=4k^2=2(2k^2)\\)"
+              "explain": "Substitute and simplify the expression.",
+              "work": "\\((x-1)^{2}=4k^{2}=2(2k^{2})\\)"
             },
             {
-              "explain": "It is even, so the original is true.",
+              "explain": "This is even, so the corrected result holds.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -11636,31 +11652,35 @@
           "hint": "Multiply through by \\(q^3\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(a\\dfrac{p^3}{q^3}-3\\dfrac{p}{q}+b=0\\)"
+              "explain": "Substitute x equals p over q in the equation.",
+              "work": "\\(a\\dfrac{p^{3}}{q^{3}}-3\\dfrac pq+b=0\\)"
             },
             {
-              "explain": "Multiply by \\(q^3\\).",
-              "work": "\\(ap^3-3pq^2+bq^3=0\\)"
+              "explain": "Multiply through by q cubed.",
+              "work": "\\(ap^{3}-3pq^{2}+bq^{3}=0\\)"
             },
             {
-              "explain": "\\(p\\) divides the first two terms, so it divides \\(bq^3\\). \\(p\\) and \\(q\\) share no factor.",
+              "explain": "Every other term contains p, so p divides the last.",
+              "work": "\\(p\\mid bq^{3}\\)"
+            },
+            {
+              "explain": "Since p and q share no factor, p divides b.",
               "work": "\\(p\\mid b\\)"
             },
             {
-              "explain": "Similarly \\(q\\) divides the last two terms, so",
-              "work": "\\(q\\mid ap^3\\Rightarrow q\\mid a\\)"
+              "explain": "Similarly q divides the first term.",
+              "work": "\\(q\\mid ap^{3},\\ \\text{so}\\ q\\mid a\\)"
             },
             {
-              "explain": "Here \\(a=1\\), \\(b=-1\\).",
-              "work": "\\(x=\\pm1\\)"
+              "explain": "Here a is one and b is negative one.",
+              "work": "\\(p=\\pm1,\\ q=\\pm1,\\quad x=\\pm1\\)"
             },
             {
-              "explain": "Test both.",
+              "explain": "Test both values in the equation.",
               "work": "\\(1-3-1=-3,\\quad-1+3-1=1\\)"
             },
             {
-              "explain": "Neither is zero, so there is no rational root.",
+              "explain": "Neither is zero, so no rational root.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -18689,20 +18709,24 @@
               "hint": "Consider the square of a difference.",
               "steps": [
                 {
-                  "explain": "A square is never negative.",
-                  "work": "\\((\\sqrt a-\\sqrt b)^2\\ge0\\)"
+                  "explain": "A square of a real number is never negative.",
+                  "work": "\\((\\sqrt a-\\sqrt b)^{2}\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the square.",
                   "work": "\\(a-2\\sqrt{ab}+b\\ge0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
-                  "work": "\\(a+b\\ge2\\sqrt{ab}\\ \\blacksquare\\)"
+                  "explain": "Move the middle term to the right.",
+                  "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
                 },
                 {
-                  "explain": "Note on the printed sign.",
-                  "work": "Equality holds when \\(a=b\\), so strict inequality needs \\(a\\ne b\\)."
+                  "explain": "Check when equality happens.",
+                  "work": "\\(a=b\\ \\text{gives}\\ 2a=2a\\)"
+                },
+                {
+                  "explain": "So strict inequality needs different values.",
+                  "work": "\\(a+b>2\\sqrt{ab}\\ \\text{for}\\ a\\ne b\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18731,16 +18755,24 @@
               "hint": "Use part (i) three times.",
               "steps": [
                 {
-                  "explain": "Three inequalities.",
-                  "work": "\\(a+b\\ge2\\sqrt{ab},\\ a+c\\ge2\\sqrt{ac},\\ b+c\\ge2\\sqrt{bc}\\)"
+                  "explain": "Use the previous result for a and b.",
+                  "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
                 },
                 {
-                  "explain": "All sides are non-negative, so multiply.",
-                  "work": "\\((a+b)(a+c)(b+c)\\ge8\\sqrt{a^2b^2c^2}\\)"
+                  "explain": "Apply it to a and c.",
+                  "work": "\\(a+c\\ge2\\sqrt{ac}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=8abc\\ \\blacksquare\\)"
+                  "explain": "Apply it to b and c.",
+                  "work": "\\(b+c\\ge2\\sqrt{bc}\\)"
+                },
+                {
+                  "explain": "Multiply the three, since all sides are non-negative.",
+                  "work": "\\((a+b)(a+c)(b+c)\\ge8\\sqrt{a^{2}b^{2}c^{2}}\\)"
+                },
+                {
+                  "explain": "Take the square root of the product.",
+                  "work": "\\(=8abc\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -29913,27 +29945,31 @@
           "hint": "Both sides are non-negative where defined, so you may square.",
           "steps": [
             {
-              "explain": "The root needs",
+              "explain": "The square root needs a non-negative number.",
               "work": "\\(x\\ge0\\)"
             },
             {
-              "explain": "Square both sides.",
-              "work": "\\((x-2)^2>x\\)"
+              "explain": "Both sides are non-negative, so square them.",
+              "work": "\\((x-2)^{2}>x\\)"
             },
             {
-              "explain": "Rearrange.",
-              "work": "\\(x^2-5x+4>0\\)"
+              "explain": "Expand the left side.",
+              "work": "\\(x^{2}-4x+4>x\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Move all terms to one side.",
+              "work": "\\(x^{2}-5x+4>0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic.",
               "work": "\\((x-1)(x-4)>0\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "The product is positive outside the roots.",
               "work": "\\(x<1\\ \\text{or}\\ x>4\\)"
             },
             {
-              "explain": "Combine with \\(x\\ge0\\).",
+              "explain": "Combine with the domain condition.",
               "work": "\\(0\\le x<1\\ \\text{or}\\ x>4\\)"
             },
             {

@@ -2430,28 +2430,32 @@
           "hint": "Divide top and bottom by \\(\\cos^2x\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(t=\\tan x,\\quad dt=\\sec^2x\\,dx\\)"
+              "explain": "Use the substitution t equals tan x.",
+              "work": "\\(dt=\\sec^{2}x\\,dx\\)"
             },
             {
-              "explain": "Divide top and bottom by \\(\\cos^2x\\).",
-              "work": "\\(\\dfrac{\\sec^2x}{3\\tan^2x+5}\\)"
+              "explain": "Divide top and bottom by cosine squared.",
+              "work": "\\(\\dfrac{\\sec^{2}x}{3\\tan^{2}x+5}\\)"
             },
             {
-              "explain": "Limits.",
+              "explain": "Change the limits of integration.",
               "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{4}\\to t=1\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int_0^1\\dfrac{dt}{3t^2+5}\\)"
+              "explain": "Write the integral in t.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{3t^{2}+5}\\)"
             },
             {
-              "explain": "Inverse tan.",
-              "work": "\\(\\dfrac{1}{\\sqrt{15}}\\left[\\tan^{-1}\\left(\\sqrt{\\dfrac{3}{5}}\\,t\\right)\\right]_0^1\\)"
+              "explain": "Integrate with inverse tangent.",
+              "work": "\\(\\dfrac{1}{\\sqrt{15}}\\tan^{-1}\\left(\\sqrt{\\dfrac35}\\right)\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(=\\dfrac{0.6591}{3.873}=0.1702\\)"
+              "explain": "Evaluate both numbers.",
+              "work": "\\(\\dfrac{0.6591}{3.873}\\)"
+            },
+            {
+              "explain": "Round to three figures.",
+              "work": "\\(0.170\\)"
             },
             {
               "explain": "Why are the other options wrong?",

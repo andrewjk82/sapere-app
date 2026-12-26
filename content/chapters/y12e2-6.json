@@ -6157,20 +6157,24 @@
           "hint": "Let \\(u=25-x^2\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(u=25-x^2,\\quad x\\,dx=-\\dfrac{1}{2}du\\)"
+              "explain": "Substitute u for the expression inside.",
+              "work": "\\(u=25-x^{2},\\quad x\\,dx=-\\dfrac12du\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(-\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}du\\)"
+              "explain": "Rewrite the integral in u.",
+              "work": "\\(-\\dfrac12\\int u^{-\\dfrac12}du\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(-\\dfrac{1}{2}\\cdot2u^{\\frac{1}{2}}+C\\)"
+              "explain": "Integrate with the power rule.",
+              "work": "\\(-\\dfrac12\\times2u^{\\dfrac12}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
-              "work": "\\(-\\sqrt{25-x^2}+C\\)"
+              "explain": "Simplify the coefficient.",
+              "work": "\\(-\\sqrt u+C\\)"
+            },
+            {
+              "explain": "Return to the variable x.",
+              "work": "\\(-\\sqrt{25-x^{2}}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6208,20 +6212,24 @@
           "hint": "Substitute for the exponent.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(u=1+\\sin x,\\ du=\\cos x\\,dx\\)"
+              "explain": "Substitute u equals one plus sine x.",
+              "work": "\\(u=1+\\sin x,\\quad du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(x=0\\Rightarrow u=1,\\ x=\\dfrac{\\pi}{2}\\Rightarrow u=2\\)"
+              "explain": "Change the lower limit.",
+              "work": "\\(x=0\\to u=1\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\int_1^2e^u\\,du=e^2-e\\)"
+              "explain": "Change the upper limit.",
+              "work": "\\(x=\\dfrac{\\pi}{2}\\to u=2\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\(=e(e-1)\\ \\blacksquare\\)"
+              "explain": "Integrate the exponential.",
+              "work": "\\(\\int_{1}^{2}e^{u}du=e^{2}-e\\)"
+            },
+            {
+              "explain": "Factorise out e.",
+              "work": "\\(e(e-1)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -12603,20 +12611,24 @@
               "hint": "Multiply through and compare.",
               "steps": [
                 {
-                  "explain": "Multiply by the denominator.",
-                  "work": "\\(x^2=A(4x^2-9)+B(2x+3)+C(2x-3)\\)"
+                  "explain": "Multiply by the common denominator.",
+                  "work": "\\(x^{2}=A(4x^{2}-9)+B(2x+3)+C(2x-3)\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^2\\).",
-                  "work": "\\(A=\\dfrac{1}{4}\\)"
+                  "explain": "Compare the coefficients of x squared.",
+                  "work": "\\(1=4A,\\quad A=\\dfrac14\\)"
                 },
                 {
-                  "explain": "Put \\(x=\\dfrac32\\).",
-                  "work": "\\(\\dfrac{9}{4}=6B\\Rightarrow B=\\dfrac{3}{8}\\)"
+                  "explain": "Put x equal to three halves.",
+                  "work": "\\(\\dfrac94=6B,\\quad B=\\dfrac38\\)"
                 },
                 {
-                  "explain": "Put \\(x=-\\dfrac32\\).",
-                  "work": "\\(\\dfrac{9}{4}=-6C\\Rightarrow C=-\\dfrac{3}{8}\\)"
+                  "explain": "Put x equal to negative three halves.",
+                  "work": "\\(\\dfrac94=-6C,\\quad C=-\\dfrac38\\)"
+                },
+                {
+                  "explain": "State all three constants.",
+                  "work": "\\(A=\\dfrac14,\\ B=\\dfrac38,\\ C=-\\dfrac38\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12654,12 +12666,24 @@
               "hint": "Each logarithm needs a factor of one half.",
               "steps": [
                 {
-                  "explain": "Integrate term by term.",
-                  "work": "\\(\\dfrac{x}{4}+\\dfrac{3}{8}\\cdot\\dfrac{1}{2}\\ln|2x-3|-\\dfrac{3}{8}\\cdot\\dfrac{1}{2}\\ln|2x+3|+C\\)"
+                  "explain": "Write the integrand as partial fractions.",
+                  "work": "\\(\\dfrac14+\\dfrac{3}{8(2x-3)}-\\dfrac{3}{8(2x+3)}\\)"
                 },
                 {
-                  "explain": "Combine.",
-                  "work": "\\(\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)"
+                  "explain": "Integrate the constant term.",
+                  "work": "\\(\\dfrac x4\\)"
+                },
+                {
+                  "explain": "Each logarithm needs a factor of one half.",
+                  "work": "\\(\\dfrac{3}{16}\\ln|2x-3|-\\dfrac{3}{16}\\ln|2x+3|\\)"
+                },
+                {
+                  "explain": "Combine the two logarithms.",
+                  "work": "\\(\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|\\)"
+                },
+                {
+                  "explain": "Add the constant of integration.",
+                  "work": "\\(\\dfrac x4+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -17205,12 +17229,24 @@
           "hint": "Write the denominator as a square plus a number.",
           "steps": [
             {
-              "explain": "Complete the square.",
-              "work": "\\(x^2-6x+10=(x-3)^2+1\\)"
+              "explain": "Halve the coefficient of x and square.",
+              "work": "\\(\\left(\\dfrac{-6}{2}\\right)^{2}=9\\)"
             },
             {
-              "explain": "Inverse tan form.",
-              "work": "\\(\\int\\dfrac{dx}{(x-3)^2+1}=\\tan^{-1}(x-3)+C\\)"
+              "explain": "Write the quadratic as a square.",
+              "work": "\\(x^{2}-6x+10=(x-3)^{2}+1\\)"
+            },
+            {
+              "explain": "Substitute u equals x minus three.",
+              "work": "\\(\\int\\dfrac{du}{u^{2}+1}\\)"
+            },
+            {
+              "explain": "Apply the inverse tangent integral.",
+              "work": "\\(\\tan^{-1}u+C\\)"
+            },
+            {
+              "explain": "Return to the variable x.",
+              "work": "\\(\\tan^{-1}(x-3)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21165,24 +21201,24 @@
           "hint": "Parts twice, or differentiate the options.",
           "steps": [
             {
-              "explain": "Name it.",
-              "work": "\\(I=\\int2e^x\\cos x\\,dx\\)"
+              "explain": "Integrate by parts with u equal two e to the x.",
+              "work": "\\(I=2e^{x}\\sin x-\\int2e^{x}\\sin x\\,dx\\)"
             },
             {
-              "explain": "Parts.",
-              "work": "\\(I=2e^x\\sin x-\\int2e^x\\sin x\\,dx\\)"
+              "explain": "Integrate by parts again on the new integral.",
+              "work": "\\(\\int2e^{x}\\sin x\\,dx=-2e^{x}\\cos x+\\int2e^{x}\\cos x\\,dx\\)"
             },
             {
-              "explain": "Parts again.",
-              "work": "\\(\\int2e^x\\sin x\\,dx=-2e^x\\cos x+I\\)"
+              "explain": "The last integral is I again.",
+              "work": "\\(\\int2e^{x}\\sin x\\,dx=-2e^{x}\\cos x+I\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(I=2e^x\\sin x+2e^x\\cos x-I\\)"
+              "explain": "Substitute this back into the first line.",
+              "work": "\\(I=2e^{x}\\sin x+2e^{x}\\cos x-I\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(I=e^x(\\sin x+\\cos x)+C\\)"
+              "explain": "Add I to both sides and halve.",
+              "work": "\\(I=e^{x}(\\sin x+\\cos x)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31431,24 +31467,28 @@
           "hint": "Start with \\(I_1\\) and apply the relation three times.",
           "steps": [
             {
-              "explain": "First integral.",
-              "work": "\\(I_1=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\)"
+              "explain": "The first integral is an inverse tangent.",
+              "work": "\\(I_{1}=[\\tan^{-1}x]_{0}^{1}=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "\\(n=1\\).",
-              "work": "\\(I_2=\\dfrac{1}{2}I_1+\\dfrac{1}{4}=\\dfrac{\\pi}{8}+\\dfrac{1}{4}\\)"
+              "explain": "Use the recurrence with n equals one.",
+              "work": "\\(I_{2}=\\dfrac12I_{1}+\\dfrac14=\\dfrac{\\pi}{8}+\\dfrac14\\)"
             },
             {
-              "explain": "\\(n=2\\).",
-              "work": "\\(I_3=\\dfrac{3}{4}I_2+\\dfrac{1}{16}=\\dfrac{3\\pi}{32}+\\dfrac{1}{4}\\)"
+              "explain": "Use the recurrence with n equals two.",
+              "work": "\\(I_{3}=\\dfrac34I_{2}+\\dfrac1{16}=\\dfrac{3\\pi}{32}+\\dfrac14\\)"
             },
             {
-              "explain": "\\(n=3\\).",
-              "work": "\\(I_4=\\dfrac{5}{6}I_3+\\dfrac{1}{48}\\)"
+              "explain": "Use the recurrence with n equals three.",
+              "work": "\\(I_{4}=\\dfrac56I_{3}+\\dfrac1{48}\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(I_4=\\dfrac{5\\pi}{64}+\\dfrac{11}{48}=\\dfrac{15\\pi+44}{192}\\)"
+              "explain": "Expand the multiplication.",
+              "work": "\\(\\dfrac{5\\pi}{64}+\\dfrac{5}{24}+\\dfrac1{48}\\)"
+            },
+            {
+              "explain": "Put over a common denominator.",
+              "work": "\\(I_{4}=\\dfrac{15\\pi+44}{192}\\)"
             }
           ],
           "keyPoints": [
@@ -31483,16 +31523,24 @@
               "hint": "Integrate by parts once.",
               "steps": [
                 {
-                  "explain": "Choose.",
-                  "work": "\\(u=x^n,\\ dv=e^x\\,dx\\)"
+                  "explain": "Choose u and dv for integration by parts.",
+                  "work": "\\(u=x^{n},\\quad dv=e^{x}dx\\)"
                 },
                 {
-                  "explain": "Apply.",
-                  "work": "\\(I_n=x^ne^x-\\int nx^{n-1}e^x\\,dx\\)"
+                  "explain": "Find du and v.",
+                  "work": "\\(du=nx^{n-1}dx,\\quad v=e^{x}\\)"
                 },
                 {
-                  "explain": "Recognise.",
-                  "work": "\\(I_n=x^ne^x-nI_{n-1}\\ \\blacksquare\\)"
+                  "explain": "Apply the parts formula.",
+                  "work": "\\(I_{n}=x^{n}e^{x}-\\int nx^{n-1}e^{x}dx\\)"
+                },
+                {
+                  "explain": "Take the constant n outside.",
+                  "work": "\\(I_{n}=x^{n}e^{x}-n\\int x^{n-1}e^{x}dx\\)"
+                },
+                {
+                  "explain": "Recognise the earlier integral.",
+                  "work": "\\(I_{n}=x^{n}e^{x}-nI_{n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31521,16 +31569,28 @@
               "hint": "Go down from \\(n=2\\).",
               "steps": [
                 {
-                  "explain": "Apply twice.",
-                  "work": "\\(I_2=x^2e^x-2(xe^x-e^x)\\)"
+                  "explain": "The starting integral is the exponential.",
+                  "work": "\\(I_{0}=e^{x}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=e^x(x^2-2x+2)\\)"
+                  "explain": "Apply the formula for n equals one.",
+                  "work": "\\(I_{1}=xe^{x}-e^{x}\\)"
                 },
                 {
-                  "explain": "Limits.",
-                  "work": "\\(2e^2-2\\)"
+                  "explain": "Apply the formula for n equals two.",
+                  "work": "\\(I_{2}=x^{2}e^{x}-2(xe^{x}-e^{x})\\)"
+                },
+                {
+                  "explain": "Factorise out the exponential.",
+                  "work": "\\(e^{x}(x^{2}-2x+2)\\)"
+                },
+                {
+                  "explain": "Evaluate at the upper and lower limits.",
+                  "work": "\\(e^{2}(2)-2\\)"
+                },
+                {
+                  "explain": "State the exact value.",
+                  "work": "\\(2e^{2}-2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
