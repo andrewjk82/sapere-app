@@ -3461,23 +3461,27 @@
           "hint": "\\(u^{2}=4-x^{2}\\) gives \\(2u\\,du=-2x\\,dx\\), i.e. \\(x\\,dx=-u\\,du\\). Split \\(x^{3}\\,dx=x^{2}\\cdot x\\,dx\\) and replace \\(x^{2}=4-u^{2}\\). Change the LIMITS: \\(x=0\\to u=2\\); \\(x=2\\to u=0\\).",
           "steps": [
             {
-              "explain": "Differentiate \\(u^{2}=4-x^{2}\\): \\(2u\\,du=-2x\\,dx\\Rightarrow x\\,dx=-u\\,du\\). Also \\(x^{2}=4-u^{2}\\) and \\(\\sqrt{4-x^{2}}=u\\). Limits: \\(x=0\\Rightarrow u=2\\); \\(x=2\\Rightarrow u=0\\).",
-              "work": "\\(\\int_{0}^{2}x^{3}\\sqrt{4-x^{2}}dx=\\int_{x=0}^{x=2}x^{2}\\cdot u\\cdot x\\,dx\\)"
+              "explain": "Differentiate the substitution to replace the differential.",
+              "work": "\\(2u\\,du=-2x\\,dx,\\quad x\\,dx=-u\\,du\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(=\\int_{u=2}^{u=0}\\left(4-u^{2}\\right)u\\left(-u\\,du\\right)=\\int_{2}^{0}-\\left(4u^{2}-u^{4}\\right)du\\)"
+              "explain": "Express the other parts in the new variable and change the limits.",
+              "work": "\\(x^{2}=4-u^{2},\\quad x:0\\to 2,\\ u:2\\to 0\\)"
             },
             {
-              "explain": "Swap the limits to remove the minus: \\(\\int_{2}^{0}-(\\cdots)=\\int_{0}^{2}(\\cdots)\\).",
-              "work": "\\(=\\int_{0}^{2}\\left(4u^{2}-u^{4}\\right)du\\)"
+              "explain": "Substitute everything into the integral.",
+              "work": "\\(\\int_{2}^{0}(4-u^{2})\\,u\\,(-u\\,du)\\)"
             },
             {
-              "explain": "Integrate: \\(\\dfrac{4u^{3}}{3}-\\dfrac{u^{5}}{5}\\). Limits \\(0\\) to \\(2\\): \\(\\dfrac{4\\cdot8}{3}-\\dfrac{32}{5}\\).",
-              "work": "\\(=\\dfrac{32}{3}-\\dfrac{32}{5}=\\dfrac{160-96}{15}\\)"
+              "explain": "Swapping the limits removes the minus sign.",
+              "work": "\\(\\int_{0}^{2}\\left(4u^{2}-u^{4}\\right)du\\)"
             },
             {
-              "explain": "Result.",
+              "explain": "Integrate each term and substitute the upper limit.",
+              "work": "\\(\\left[\\dfrac{4u^{3}}{3}-\\dfrac{u^{5}}{5}\\right]_{0}^{2}=\\dfrac{32}{3}-\\dfrac{32}{5}\\)"
+            },
+            {
+              "explain": "Combine the two fractions to finish.",
               "work": "\\(=\\dfrac{64}{15}\\)"
             },
             {
@@ -3519,20 +3523,28 @@
           "hint": "Write \\(\\ln x=(1+\\ln x)-1\\), so the integrand is \\(\\dfrac{1}{1+\\ln x}-\\dfrac{1}{(1+\\ln x)^{2}}\\). Notice that this equals the derivative of \\(\\dfrac{x}{1+\\ln x}\\) (quotient rule). Always CHECK your answer by differentiating.",
           "steps": [
             {
-              "explain": "Split the numerator: \\(\\ln x=(1+\\ln x)-1\\).",
-              "work": "\\(\\dfrac{\\ln x}{(1+\\ln x)^{2}}=\\dfrac{(1+\\ln x)-1}{(1+\\ln x)^{2}}=\\dfrac{1}{1+\\ln x}-\\dfrac{1}{(1+\\ln x)^{2}}\\)"
+              "explain": "Rewrite the top so that it contains the bracket in the bottom.",
+              "work": "\\(\\ln x=(1+\\ln x)-1\\)"
             },
             {
-              "explain": "Try \\(F(x)=\\dfrac{x}{1+\\ln x}\\). Quotient rule: \\(F'=\\dfrac{1\\cdot(1+\\ln x)-x\\cdot\\dfrac{1}{x}}{(1+\\ln x)^{2}}\\).",
-              "work": "\\(F'(x)=\\dfrac{(1+\\ln x)-1}{(1+\\ln x)^{2}}=\\dfrac{\\ln x}{(1+\\ln x)^{2}}\\)"
+              "explain": "Split the fraction into two simpler terms.",
+              "work": "\\(\\dfrac{1}{1+\\ln x}-\\dfrac{1}{(1+\\ln x)^{2}}\\)"
             },
             {
-              "explain": "\\(F'(x)\\) equals the integrand, so \\(F\\) is an antiderivative.",
-              "work": "\\(\\int\\dfrac{\\ln x}{(1+\\ln x)^{2}}dx=\\dfrac{x}{1+\\ln x}+C\\)"
+              "explain": "This pattern suggests testing a quotient of the variable and the bracket.",
+              "work": "\\(F(x)=\\dfrac{x}{1+\\ln x}\\)"
             },
             {
-              "explain": "(Alternative: substitute \\(x=e^{u}\\), \\(dx=e^{u}du\\): \\(\\int\\dfrac{u\\,e^{u}}{(1+u)^{2}}du\\); by parts or the same trick gives \\(\\dfrac{e^{u}}{1+u}\\).)",
-              "work": ""
+              "explain": "Differentiate the test function with the quotient rule.",
+              "work": "\\(F'(x)=\\dfrac{(1+\\ln x)-x\\cdot\\dfrac{1}{x}}{(1+\\ln x)^{2}}\\)"
+            },
+            {
+              "explain": "The top simplifies to the logarithm, which matches the integrand.",
+              "work": "\\(F'(x)=\\dfrac{\\ln x}{(1+\\ln x)^{2}}\\)"
+            },
+            {
+              "explain": "So the test function is the integral, with a constant added.",
+              "work": "\\(\\dfrac{x}{1+\\ln x}+C\\)"
             },
             {
               "explain": "Why not the others: B is the derivative’s second piece only; C has the wrong power in the denominator (differentiating gives a different result); D differentiates to a different function.",
@@ -15680,16 +15692,28 @@
           "hint": "Write the denominator as \\(\\sqrt{a^{2}-u^{2}}\\): here \\(1-4x^{2}=1^{2}-(2x)^{2}\\), so \\(u=2x\\) and \\(du=2\\,dx\\). The factor 2 from the chain rule gives a \\(\\dfrac{1}{2}\\) in front.",
           "steps": [
             {
-              "explain": "\\(1-4x^{2}=1-(2x)^{2}\\). Let \\(u=2x\\), so \\(du=2\\,dx\\) and \\(dx=\\dfrac12du\\).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{2}\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
+              "explain": "Write the term under the root as one minus a perfect square.",
+              "work": "\\(1-4x^{2}=1-(2x)^{2}\\)"
             },
             {
-              "explain": "Standard integral \\(\\int\\dfrac{du}{\\sqrt{1-u^{2}}}=\\sin^{-1}u\\).",
-              "work": "\\(=\\dfrac{1}{2}\\sin^{-1}u+C=\\dfrac{1}{2}\\sin^{-1}(2x)+C\\)"
+              "explain": "Substitute for the inside of the square and find its differential.",
+              "work": "\\(u=2x,\\qquad dx=\\dfrac{1}{2}du\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\dfrac{1}{2}\\sin^{-1}2x=\\dfrac{1}{2}\\cdot\\dfrac{2}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{\\sqrt{1-4x^{2}}}\\) ✓.",
-              "work": ""
+              "explain": "Rewrite the integral completely in the new variable.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
+            },
+            {
+              "explain": "This is the standard integral that gives an inverse sine.",
+              "work": "\\(=\\dfrac{1}{2}\\sin^{-1}u+C\\)"
+            },
+            {
+              "explain": "Return to the original variable to finish.",
+              "work": "\\(=\\dfrac{1}{2}\\sin^{-1}2x+C\\)"
+            },
+            {
+              "explain": "Check the answer by differentiating it, using the chain rule.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{2}{\\sqrt{1-4x^{2}}}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A and C divide \\(x\\) by 2 (they would come from \\(\\sqrt{4-x^{2}}\\)); D forgets the \\(\\dfrac{1}{2}\\) from the chain rule.",
@@ -15730,24 +15754,28 @@
           "hint": "Factor the cubic by grouping, then partial fractions \\(\\dfrac{A}{x+1}+\\dfrac{Bx+C}{x^{2}+1}\\). Split \\(\\dfrac{1-x}{x^{2}+1}\\) into \\(\\dfrac{1}{x^{2}+1}\\) (gives \\(\\tan^{-1}x\\)) and \\(-\\dfrac{x}{x^{2}+1}\\) (gives \\(-\\dfrac{1}{2}\\ln(x^{2}+1)\\)).",
           "steps": [
             {
-              "explain": "Group: \\(x^{3}+x^{2}+x+1=x^{2}(x+1)+1(x+1)\\).",
-              "work": "\\(x^{3}+x^{2}+x+1=(x+1)\\left(x^{2}+1\\right)\\)"
+              "explain": "Factorise the cubic in the denominator by grouping in pairs.",
+              "work": "\\((x+1)(x^{2}+1)\\)"
             },
             {
-              "explain": "Partial fractions: \\(2=A\\left(x^{2}+1\\right)+(Bx+C)(x+1)\\). \\(x=-1\\): \\(2=2A\\), \\(A=1\\). \\(x^{2}\\): \\(0=A+B\\), \\(B=-1\\). Constants: \\(2=A+C\\), \\(C=1\\).",
-              "work": "\\(\\dfrac{2}{(x+1)\\left(x^{2}+1\\right)}=\\dfrac{1}{x+1}+\\dfrac{1-x}{x^{2}+1}\\)"
+              "explain": "Set up partial fractions, with a linear top over the quadratic.",
+              "work": "\\(2=A(x^{2}+1)+(Bx+C)(x+1)\\)"
             },
             {
-              "explain": "Split the second fraction: \\(\\dfrac{1}{x^{2}+1}-\\dfrac{x}{x^{2}+1}\\).",
-              "work": "\\(\\int\\left[\\dfrac{1}{x+1}+\\dfrac{1}{x^{2}+1}-\\dfrac{x}{x^{2}+1}\\right]dx\\)"
+              "explain": "Substitute minus one, then compare the other coefficients.",
+              "work": "\\(A=1,\\quad B=-1,\\quad C=1\\)"
             },
             {
-              "explain": "Integrate: \\(\\ln|x+1|\\); \\(\\tan^{-1}x\\); \\(-\\dfrac{1}{2}\\ln\\left(x^{2}+1\\right)\\) (the numerator \\(x\\) is half of the derivative \\(2x\\)).",
-              "work": "\\(=\\ln|x+1|+\\tan^{-1}x-\\dfrac{1}{2}\\ln\\left(x^{2}+1\\right)+C\\)"
+              "explain": "Split the second fraction into two simpler ones.",
+              "work": "\\(\\dfrac{1}{x+1}+\\dfrac{1}{x^{2}+1}-\\dfrac{x}{x^{2}+1}\\)"
             },
             {
-              "explain": "Combine the logs: \\(\\ln|x+1|-\\ln\\sqrt{x^{2}+1}=\\ln\\left|\\dfrac{x+1}{\\sqrt{x^{2}+1}}\\right|\\).",
-              "work": "\\(=\\ln\\left|\\dfrac{x+1}{\\sqrt{x^{2}+1}}\\right|+\\tan^{-1}x+C\\)"
+              "explain": "Integrate each of the three terms separately.",
+              "work": "\\(\\ln|x+1|+\\tan^{-1}x-\\dfrac{1}{2}\\ln(x^{2}+1)\\)"
+            },
+            {
+              "explain": "Combine the two logarithms with the log laws.",
+              "work": "\\(\\ln\\left|\\dfrac{x+1}{\\sqrt{x^{2}+1}}\\right|+\\tan^{-1}x+C\\)"
             },
             {
               "explain": "Why not the others: B factors wrongly (the cubic is not \\((x+1)^{3}\\)); C has wrong coefficients \\(B,C\\); D forgets the \\(\\dfrac{1}{x^{2}+1}\\) part.",
@@ -15788,16 +15816,24 @@
           "hint": "Evaluate \\(F(2)-F\\left(\\dfrac{1}{2}\\right)\\). The logarithm terms are EQUAL at \\(x=2\\) and \\(x=\\dfrac{1}{2}\\), so they cancel. Then combine \\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\) with the formula \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\).",
           "steps": [
             {
-              "explain": "At \\(x=2\\): \\(\\dfrac{x+1}{\\sqrt{x^{2}+1}}=\\dfrac{3}{\\sqrt5}\\). At \\(x=\\dfrac{1}{2}\\): \\(\\dfrac{\\dfrac{3}{2}}{\\sqrt{\\dfrac{5}{4}}}=\\dfrac{\\dfrac{3}{2}}{\\dfrac{\\sqrt5}{2}}=\\dfrac{3}{\\sqrt5}\\). The SAME value, so the logs cancel in \\(F(2)-F\\left(\\dfrac{1}{2}\\right)\\).",
-              "work": "\\(\\ln\\dfrac{3}{\\sqrt5}-\\ln\\dfrac{3}{\\sqrt5}=0\\)"
+              "explain": "Evaluate the logarithm part at the upper limit.",
+              "work": "\\(x=2:\\ \\ln\\dfrac{3}{\\sqrt{5}}\\)"
             },
             {
-              "explain": "Remaining: \\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\). Let \\(A=\\tan^{-1}2\\) (\\(\\tan A=2\\)) and \\(B=\\tan^{-1}\\dfrac{1}{2}\\) (\\(\\tan B=\\dfrac{1}{2}\\)).",
-              "work": "\\(\\tan(A-B)=\\dfrac{2-\\dfrac{1}{2}}{1+2\\cdot\\dfrac{1}{2}}=\\dfrac{\\dfrac{3}{2}}{2}=\\dfrac{3}{4}\\)"
+              "explain": "Evaluate the same part at the lower limit.",
+              "work": "\\(x=\\dfrac{1}{2}:\\ \\ln\\dfrac{3}{\\sqrt{5}}\\)"
             },
             {
-              "explain": "\\(A-B\\) is between 0 and \\(\\dfrac\\pi2\\) (\\(2>\\dfrac{1}{2}\\)), so \\(A-B=\\tan^{-1}\\dfrac{3}{4}\\).",
-              "work": "\\(\\int_{\\frac12}^{2}\\dfrac{2\\,dx}{x^{3}+x^{2}+x+1}=\\tan^{-1}\\left(\\dfrac{3}{4}\\right)\\)"
+              "explain": "The two logarithms are equal, so they cancel when subtracted.",
+              "work": "\\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Name the two angles and use the tangent of a difference.",
+              "work": "\\(\\tan(A-B)=\\dfrac{2-\\dfrac{1}{2}}{1+1}=\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "The difference is an acute angle, so we can take the inverse tangent.",
+              "work": "\\(\\tan^{-1}\\dfrac{3}{4}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B ADDS the two \\(\\tan^{-1}\\) terms (it is a SUBTRACTION); C computes \\(\\tan(A-B)\\) wrongly; D claims the logs do not cancel (they are equal).",
@@ -19208,20 +19244,30 @@
           "hint": "Write \\(\\tan^{-1}x=1\\times\\tan^{-1}x\\) and integrate BY PARTS with \\(u=\\tan^{-1}x\\), \\(v'=1\\) (so \\(v=x\\)). The new integral \\(\\int\\dfrac{x}{1+x^{2}}dx\\) has numerator \\(=\\dfrac{1}{2}\\) of the derivative of the denominator.",
           "steps": [
             {
-              "explain": "Parts: \\(u=\\tan^{-1}x\\Rightarrow u'=\\dfrac{1}{1+x^{2}}\\); \\(v'=1\\Rightarrow v=x\\).",
-              "work": "\\(\\int_{0}^{1}\\tan^{-1}x\\,dx=\\left[x\\tan^{-1}x\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\)"
+              "explain": "Integrate by parts, treating the inverse tangent as the part to differentiate.",
+              "work": "\\(u=\\tan^{-1}x,\\quad v'=1,\\quad v=x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,190.0 58.7,184.0 67.3,178.0 76.0,172.1 84.7,166.1 93.3,160.3 102.0,154.5 110.7,148.7 119.3,143.1 128.0,137.5 136.7,132.1 145.3,126.7 154.0,121.5 162.7,116.4 171.3,111.4 180.0,106.5 188.7,101.8 197.3,97.2 206.0,92.7 214.7,88.4 223.3,84.2 232.0,80.1 240.7,76.1 249.3,72.3 258.0,68.5 266.7,64.9 275.3,61.5 284.0,58.1 292.7,54.8 301.3,51.7 310.0,48.6 310.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"310.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"28.0\" y=\"45.4\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"22.8\" y1=\"48.4\" x2=\"33.2\" y2=\"48.4\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"62.4\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"150.0\" y=\"60.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = arctan x</text></svg>"
+              }
             },
             {
-              "explain": "Boundary term: \\(1\\cdot\\tan^{-1}1-0=\\dfrac\\pi4\\).",
-              "work": "\\(\\left[x\\tan^{-1}x\\right]_{0}^{1}=\\dfrac\\pi4\\)"
+              "explain": "Apply the formula for integration by parts.",
+              "work": "\\(\\left[x\\tan^{-1}x\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\)"
             },
             {
-              "explain": "\\(\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\). Limits: \\(\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Evaluate the boundary term at the two limits.",
+              "work": "\\(1\\times\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\approx0.439\\)"
+              "explain": "The remaining top is half of the derivative of the bottom.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln 2\\)"
+            },
+            {
+              "explain": "Subtract to find the exact value of the area.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln 2\\approx 0.439\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,190.0 58.7,184.0 67.3,178.0 76.0,172.1 84.7,166.1 93.3,160.3 102.0,154.5 110.7,148.7 119.3,143.1 128.0,137.5 136.7,132.1 145.3,126.7 154.0,121.5 162.7,116.4 171.3,111.4 180.0,106.5 188.7,101.8 197.3,97.2 206.0,92.7 214.7,88.4 223.3,84.2 232.0,80.1 240.7,76.1 249.3,72.3 258.0,68.5 266.7,64.9 275.3,61.5 284.0,58.1 292.7,54.8 301.3,51.7 310.0,48.6 310.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"310.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"28.0\" y=\"45.4\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"22.8\" y1=\"48.4\" x2=\"33.2\" y2=\"48.4\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"62.4\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"150.0\" y=\"60.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = arctan x</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B has the wrong sign; C forgets the \\(\\dfrac{1}{2}\\); D has \\(\\tan^{-1}1=\\dfrac\\pi2\\) (it is \\(\\dfrac\\pi4\\)).",
@@ -23007,20 +23053,33 @@
           "hint": "Compare the INTEGRANDS on \\(\\left[0,\\dfrac\\pi4\\right]\\): there \\(0<\\sin x<\\cos x<1\\). Multiply inequalities carefully. Or evaluate each integral exactly (\\(\\sin^{2}x=\\dfrac{1-\\cos2x}{2}\\) etc.).",
           "steps": [
             {
-              "explain": "On \\(0<x<\\dfrac\\pi4\\): \\(0<\\sin x<\\cos x<1\\).",
+              "explain": "All the integrals use the same interval, so it is enough to compare the integrands.",
+              "work": "\\(0<x<\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"408.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"408.0,200.0 398.9,195.9 398.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"406.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.6 116.0,194.0 125.4,192.2 134.8,190.2 144.2,187.9 153.7,185.5 163.1,182.8 172.5,179.9 181.9,176.9 191.4,173.6 200.8,170.2 210.2,166.6 219.6,162.9 229.1,159.0 238.5,155.0 247.9,150.9 257.3,146.6 266.8,142.3 276.2,137.8 285.6,133.3 295.0,128.7 304.5,124.1 313.9,119.4 323.3,114.7 332.7,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,195.3 68.8,190.6 78.3,185.9 87.7,181.3 97.1,176.7 106.5,172.2 116.0,167.7 125.4,163.4 134.8,159.1 144.2,155.0 153.7,151.0 163.1,147.1 172.5,143.4 181.9,139.8 191.4,136.4 200.8,133.1 210.2,130.1 219.6,127.2 229.1,124.5 238.5,122.1 247.9,119.8 257.3,117.8 266.8,116.0 276.2,114.4 285.6,113.1 295.0,112.0 304.5,111.1 313.9,110.5 323.3,110.1 332.7,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,20.0 59.4,20.1 68.8,20.5 78.3,21.1 87.7,22.0 97.1,23.1 106.5,24.4 116.0,26.0 125.4,27.8 134.8,29.8 144.2,32.1 153.7,34.5 163.1,37.2 172.5,40.1 181.9,43.1 191.4,46.4 200.8,49.8 210.2,53.4 219.6,57.1 229.1,61.0 238.5,65.0 247.9,69.1 257.3,73.4 266.8,77.7 276.2,82.2 285.6,86.7 295.0,91.3 304.5,95.9 313.9,100.6 323.3,105.3 332.7,110.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.5 116.0,193.9 125.4,192.0 134.8,189.9 144.2,187.5 153.7,184.9 163.1,181.9 172.5,178.7 181.9,175.2 191.4,171.5 200.8,167.4 210.2,163.0 219.6,158.4 229.1,153.4 238.5,148.0 247.9,142.4 257.3,136.3 266.8,129.9 276.2,123.1 285.6,115.9 295.0,108.3 304.5,100.2 313.9,91.6 323.3,82.4 332.7,72.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"170.0\" y=\"32.6\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">cos² x</text><text x=\"372.0\" y=\"124.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin² x</text><text x=\"378.0\" y=\"68.7\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x tan x</text><text x=\"150.0\" y=\"138.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x cos x</text><text x=\"334.4\" y=\"210.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"329.2\" y1=\"213.8\" x2=\"339.6\" y2=\"213.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"334.4\" y=\"227.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "On this interval the sine is positive and smaller than the cosine.",
               "work": "\\(0<\\sin x<\\cos x<1\\)"
             },
             {
-              "explain": "Multiply \\(\\sin x<\\cos x\\) by \\(\\sin x>0\\): \\(\\sin^{2}x<\\sin x\\cos x\\). Multiply by \\(\\cos x\\): \\(\\sin x\\cos x<\\cos^{2}x\\).",
-              "work": "\\(\\sin^{2}x<\\sin x\\cos x<\\cos^{2}x\\)"
+              "explain": "Multiplying by the sine shows that the squared sine is below the product.",
+              "work": "\\(\\sin^{2}x<\\sin x\\cos x<\\cos^{2}x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"408.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"408.0,200.0 398.9,195.9 398.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"406.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.6 116.0,194.0 125.4,192.2 134.8,190.2 144.2,187.9 153.7,185.5 163.1,182.8 172.5,179.9 181.9,176.9 191.4,173.6 200.8,170.2 210.2,166.6 219.6,162.9 229.1,159.0 238.5,155.0 247.9,150.9 257.3,146.6 266.8,142.3 276.2,137.8 285.6,133.3 295.0,128.7 304.5,124.1 313.9,119.4 323.3,114.7 332.7,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,195.3 68.8,190.6 78.3,185.9 87.7,181.3 97.1,176.7 106.5,172.2 116.0,167.7 125.4,163.4 134.8,159.1 144.2,155.0 153.7,151.0 163.1,147.1 172.5,143.4 181.9,139.8 191.4,136.4 200.8,133.1 210.2,130.1 219.6,127.2 229.1,124.5 238.5,122.1 247.9,119.8 257.3,117.8 266.8,116.0 276.2,114.4 285.6,113.1 295.0,112.0 304.5,111.1 313.9,110.5 323.3,110.1 332.7,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,20.0 59.4,20.1 68.8,20.5 78.3,21.1 87.7,22.0 97.1,23.1 106.5,24.4 116.0,26.0 125.4,27.8 134.8,29.8 144.2,32.1 153.7,34.5 163.1,37.2 172.5,40.1 181.9,43.1 191.4,46.4 200.8,49.8 210.2,53.4 219.6,57.1 229.1,61.0 238.5,65.0 247.9,69.1 257.3,73.4 266.8,77.7 276.2,82.2 285.6,86.7 295.0,91.3 304.5,95.9 313.9,100.6 323.3,105.3 332.7,110.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.5 116.0,193.9 125.4,192.0 134.8,189.9 144.2,187.5 153.7,184.9 163.1,181.9 172.5,178.7 181.9,175.2 191.4,171.5 200.8,167.4 210.2,163.0 219.6,158.4 229.1,153.4 238.5,148.0 247.9,142.4 257.3,136.3 266.8,129.9 276.2,123.1 285.6,115.9 295.0,108.3 304.5,100.2 313.9,91.6 323.3,82.4 332.7,72.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"170.0\" y=\"32.6\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">cos² x</text><text x=\"372.0\" y=\"124.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin² x</text><text x=\"378.0\" y=\"68.7\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x tan x</text><text x=\"150.0\" y=\"138.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x cos x</text><text x=\"334.4\" y=\"210.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"329.2\" y1=\"213.8\" x2=\"339.6\" y2=\"213.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"334.4\" y=\"227.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text></svg>"
+              }
             },
             {
-              "explain": "\\(\\sin x\\tan x=\\dfrac{\\sin^{2}x}{\\cos x}\\). Since \\(0<\\cos x<1\\), dividing by \\(\\cos x\\) makes it BIGGER: \\(\\dfrac{\\sin^{2}x}{\\cos x}>\\sin^{2}x\\).",
-              "work": "\\(\\sin x\\tan x>\\sin^{2}x\\)"
+              "explain": "The last choice divides the squared sine by a number less than one, which makes it bigger.",
+              "work": "\\(\\sin x\\tan x=\\dfrac{\\sin^{2}x}{\\cos x}>\\sin^{2}x\\)"
             },
             {
-              "explain": "So \\(\\sin^{2}x\\) is the smallest integrand on the whole interval; its integral is the smallest. Exact values: \\(\\text{(A)}=\\dfrac\\pi8-\\dfrac{1}{4}\\approx0.143\\); (D) \\(=\\ln(\\sqrt2+1)-\\dfrac{\\sqrt2}{2}\\approx0.174\\); (C) \\(=0.25\\); (B) \\(\\approx0.643\\).",
-              "work": "\\(\\int_{0}^{\\frac\\pi4}\\sin^{2}x\\,dx\\ \\text{is the smallest}\\)"
+              "explain": "So the squared sine is the lowest curve everywhere and gives the smallest area.",
+              "work": "\\(\\int_{0}^{\\frac{\\pi}{4}}\\sin^{2}x\\,dx\\ \\text{is smallest}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"408.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"408.0,200.0 398.9,195.9 398.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"406.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.6 116.0,194.0 125.4,192.2 134.8,190.2 144.2,187.9 153.7,185.5 163.1,182.8 172.5,179.9 181.9,176.9 191.4,173.6 200.8,170.2 210.2,166.6 219.6,162.9 229.1,159.0 238.5,155.0 247.9,150.9 257.3,146.6 266.8,142.3 276.2,137.8 285.6,133.3 295.0,128.7 304.5,124.1 313.9,119.4 323.3,114.7 332.7,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,195.3 68.8,190.6 78.3,185.9 87.7,181.3 97.1,176.7 106.5,172.2 116.0,167.7 125.4,163.4 134.8,159.1 144.2,155.0 153.7,151.0 163.1,147.1 172.5,143.4 181.9,139.8 191.4,136.4 200.8,133.1 210.2,130.1 219.6,127.2 229.1,124.5 238.5,122.1 247.9,119.8 257.3,117.8 266.8,116.0 276.2,114.4 285.6,113.1 295.0,112.0 304.5,111.1 313.9,110.5 323.3,110.1 332.7,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,20.0 59.4,20.1 68.8,20.5 78.3,21.1 87.7,22.0 97.1,23.1 106.5,24.4 116.0,26.0 125.4,27.8 134.8,29.8 144.2,32.1 153.7,34.5 163.1,37.2 172.5,40.1 181.9,43.1 191.4,46.4 200.8,49.8 210.2,53.4 219.6,57.1 229.1,61.0 238.5,65.0 247.9,69.1 257.3,73.4 266.8,77.7 276.2,82.2 285.6,86.7 295.0,91.3 304.5,95.9 313.9,100.6 323.3,105.3 332.7,110.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.5 116.0,193.9 125.4,192.0 134.8,189.9 144.2,187.5 153.7,184.9 163.1,181.9 172.5,178.7 181.9,175.2 191.4,171.5 200.8,167.4 210.2,163.0 219.6,158.4 229.1,153.4 238.5,148.0 247.9,142.4 257.3,136.3 266.8,129.9 276.2,123.1 285.6,115.9 295.0,108.3 304.5,100.2 313.9,91.6 323.3,82.4 332.7,72.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"170.0\" y=\"32.6\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">cos² x</text><text x=\"372.0\" y=\"124.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin² x</text><text x=\"378.0\" y=\"68.7\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x tan x</text><text x=\"150.0\" y=\"138.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x cos x</text><text x=\"334.4\" y=\"210.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"329.2\" y1=\"213.8\" x2=\"339.6\" y2=\"213.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"334.4\" y=\"227.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: (B), (C), (D) each have a larger integrand than \\(\\sin^{2}x\\) at every point of \\(\\left(0,\\dfrac\\pi4\\right)\\).",

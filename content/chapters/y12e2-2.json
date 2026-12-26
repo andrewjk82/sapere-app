@@ -1783,24 +1783,24 @@
           "hint": "The box must hold a LOGICAL CONNECTIVE between two statements (not a quantifier). Decide whether the statement works in ONE direction (\\(\\Rightarrow\\)) or BOTH (\\(\\Leftrightarrow\\)). Notice \\(\\log_{e}y\\) is only defined for \\(y>0\\).",
           "steps": [
             {
-              "explain": "We must decide in which direction each statement implies the other.",
-              "work": "\\(y=e^x\\quad\\boxed{\\ }\\quad x=\\log_ey\\)"
+              "explain": "We must decide in which direction each of the two statements implies the other.",
+              "work": "\\(y=e^{x}\\ \\ \\square\\ \\ x=\\log_{e}y\\)"
             },
             {
-              "explain": "Left to right: take the natural log of both sides of the first statement.",
-              "work": "\\(y=e^x\\ \\Rightarrow\\ \\log_ey=x\\)"
+              "explain": "Start with the first statement and take the natural logarithm of both sides.",
+              "work": "\\(y=e^{x}\\ \\Rightarrow\\ \\log_{e}y=x\\)"
             },
             {
-              "explain": "Right to left: raise \\(e\\) to the power of both sides of the second statement.",
-              "work": "\\(x=\\log_ey\\ \\Rightarrow\\ e^x=y\\)"
+              "explain": "Start with the second statement and raise the base to the power of each side.",
+              "work": "\\(x=\\log_{e}y\\ \\Rightarrow\\ e^{x}=y\\)"
             },
             {
-              "explain": "Both directions are true, so the statements are equivalent.",
-              "work": "\\(y=e^x\\ \\Leftrightarrow\\ x=\\log_ey\\)"
+              "explain": "Both directions are true, so the two statements are equivalent to each other.",
+              "work": "\\(y=e^{x}\\ \\Leftrightarrow\\ x=\\log_{e}y\\)"
             },
             {
-              "explain": "The symbols \\(\\forall\\) and \\(\\exists\\) are quantifiers and cannot join two statements.",
-              "work": "\\(\\Leftrightarrow\\)"
+              "explain": "The other symbols are quantifiers, which cannot join two statements together.",
+              "work": "\\(\\forall,\\ \\exists\\ \\text{do not fit}\\)"
             },
             {
               "explain": "Why not the others: \\(\\forall\\) and \\(\\exists\\) are not connectives; \\(\\Leftrightarrow\\) over-claims for all real \\(y\\).",
@@ -1837,20 +1837,24 @@
           "hint": "To negate: swap each quantifier IN ORDER (\\(\\forall\\to\\exists\\), \\(\\exists\\to\\forall\\)) and negate the condition at the end. The negation of “\\(<\\)” is “\\(\\ge\\)” (NOT “\\(>\\)”).",
           "steps": [
             {
-              "explain": "Original: \\(\\forall m\\ \\exists n:\\ \\dfrac{1}{n}-\\dfrac1{n+1}<\\dfrac{1}{m}\\).",
-              "work": "\\(\\forall m\\in\\mathbb Z^{+}\\ \\exists n\\in\\mathbb Z^{+}:\\ \\dfrac{1}{n}-\\dfrac1{n+1}<\\dfrac{1}{m}\\)"
+              "explain": "Write the original statement with its two quantifiers in order.",
+              "work": "\\(\\forall m\\ \\exists n:\\ \\dfrac{1}{n}-\\dfrac{1}{n+1}<\\dfrac{1}{m}\\)"
             },
             {
-              "explain": "Negate the outer \\(\\forall\\): becomes \\(\\exists m\\). Negate the inner \\(\\exists\\): becomes \\(\\forall n\\).",
-              "work": "\\(\\exists m\\ \\forall n\\)"
+              "explain": "Negating a for all statement turns it into a there exists statement.",
+              "work": "\\(\\forall m\\ \\to\\ \\exists m\\)"
             },
             {
-              "explain": "Negate the condition: not \\((a<b)\\) means \\(a\\ge b\\) (equal is also “not less than”).",
-              "work": "\\(\\dfrac{1}{n}-\\dfrac1{n+1}\\ge\\dfrac{1}{m}\\)"
+              "explain": "Negating a there exists statement turns it into a for all statement.",
+              "work": "\\(\\exists n\\ \\to\\ \\forall n\\)"
             },
             {
-              "explain": "Result.",
-              "work": "\\(\\exists m\\in\\mathbb Z^{+},\\ \\forall n\\in\\mathbb Z^{+}:\\ \\dfrac{1}{n}-\\dfrac{1}{n+1}\\ge\\dfrac{1}{m}\\)"
+              "explain": "The opposite of less than is greater than or equal to.",
+              "work": "\\(<\\ \\to\\ \\ge\\)"
+            },
+            {
+              "explain": "Put the three changes together to write the negation.",
+              "work": "\\(\\exists m\\ \\forall n:\\ \\dfrac{1}{n}-\\dfrac{1}{n+1}\\ge\\dfrac{1}{m}\\)"
             },
             {
               "explain": "Why not the others: B negates “\\(<\\)” as “\\(>\\)” (misses equality); C keeps the quantifiers unchanged; D changes \\(\\forall n\\) to \\(\\exists n\\).",
@@ -1885,20 +1889,28 @@
           "hint": "For a “\\(\\forall m\\ \\exists n\\)” statement: take an ARBITRARY \\(m\\), then EXHIBIT a suitable \\(n\\) (it may depend on \\(m\\)). Try \\(n=m\\) and simplify \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{n(n+1)}\\).",
           "steps": [
             {
-              "explain": "Let \\(m\\) be any positive integer (arbitrary).",
-              "work": "\\(m\\in\\mathbb Z^{+}\\ \\text{arbitrary}\\)"
+              "explain": "The statement starts with for all, so take any positive integer at all.",
+              "work": "\\(m\\in\\mathbb{Z}^{+}\\)"
             },
             {
-              "explain": "CHOOSE \\(n=m\\) (a positive integer). Common denominator: \\(\\dfrac{1}{m}-\\dfrac1{m+1}=\\dfrac{(m+1)-m}{m(m+1)}\\).",
-              "work": "\\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{m(m+1)}\\)"
+              "explain": "We only need to find one suitable value, so choose it to equal the first.",
+              "work": "\\(n=m\\)"
             },
             {
-              "explain": "Compare with \\(\\dfrac{1}{m}\\): \\(m(m+1)=m\\cdot(m+1)>m\\cdot1\\) since \\(m+1>1\\). A bigger denominator gives a smaller fraction.",
+              "explain": "Put the fractions over a common denominator.",
+              "work": "\\(\\dfrac{1}{m}-\\dfrac{1}{m+1}=\\dfrac{1}{m(m+1)}\\)"
+            },
+            {
+              "explain": "The new denominator is bigger than the original number, because the second factor exceeds one.",
+              "work": "\\(m(m+1)>m\\)"
+            },
+            {
+              "explain": "A bigger denominator gives a smaller fraction, so the inequality holds.",
               "work": "\\(\\dfrac{1}{m(m+1)}<\\dfrac{1}{m}\\)"
             },
             {
-              "explain": "So for every \\(m\\) there is an \\(n\\) (namely \\(n=m\\)) that works: the statement is TRUE. (Its negation from part (i) is therefore false.)",
-              "work": ""
+              "explain": "So for every starting value there is a suitable choice, and the statement is true.",
+              "work": "\\(\\text{true}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -1931,12 +1943,24 @@
           "hint": "For \\(P\\Rightarrow Q\\) the CONVERSE is \\(Q\\Rightarrow P\\) (just swap the two parts, do NOT negate). Identify \\(P\\) and \\(Q\\) first.",
           "steps": [
             {
-              "explain": "\\(P\\): “\\(n\\) is composite”. \\(Q\\): “there exists a factor of \\(n\\) not equal to 1 and at most \\(\\sqrt n\\)”. The proposition is \\(P\\Rightarrow Q\\).",
+              "explain": "Name the first part of the statement, which follows the word if.",
+              "work": "\\(P:\\ n\\ \\text{is composite}\\)"
+            },
+            {
+              "explain": "Name the second part, which follows the word then.",
+              "work": "\\(Q:\\ \\text{a factor}\\ne 1,\\ \\text{at most}\\ \\sqrt{n}\\)"
+            },
+            {
+              "explain": "Write the original proposition with these letters.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Converse: swap the parts: \\(Q\\Rightarrow P\\).",
-              "work": "\\(Q\\Rightarrow P:\\ \\text{“If }n\\text{ has a factor}\\ne1\\text{ at most }\\sqrt n,\\text{ then }n\\text{ is composite.”}\\)"
+              "explain": "The converse swaps the two parts around.",
+              "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "Translate it back into words to choose the answer.",
+              "work": "\\(\\text{if such a factor exists, then }n\\text{ is composite}\\)"
             },
             {
               "explain": "Why not the others: B is the INVERSE (\\(\\neg P\\Rightarrow\\neg Q\\)); C is the CONTRAPOSITIVE (\\(\\neg Q\\Rightarrow\\neg P\\)); D is a different statement.",
@@ -6920,20 +6944,28 @@
           "hint": "Composite means \\(n=pq\\) with \\(1<p\\le q<n\\) (two factors, both bigger than 1). Take the SMALLER one \\(p\\). If BOTH factors were bigger than \\(\\sqrt n\\), their product would exceed \\(n\\) — impossible. So the smaller factor is \\(\\le\\sqrt n\\).",
           "steps": [
             {
-              "explain": "\\(n\\) composite \\(\\Rightarrow\\) \\(n=pq\\) with integers \\(1<p<n\\), \\(1<q<n\\). Relabel so that \\(p\\le q\\).",
-              "work": "\\(n=pq,\\qquad1<p\\le q<n\\)"
+              "explain": "A composite number can be written as a product of two smaller whole numbers.",
+              "work": "\\(n=pq,\\quad 1<p\\le q<n\\)"
             },
             {
-              "explain": "Suppose (for contradiction) \\(p>\\sqrt n\\). Then \\(q\\ge p>\\sqrt n\\) too.",
-              "work": "\\(pq>\\sqrt n\\cdot\\sqrt n=n\\)"
+              "explain": "Suppose, to get a contradiction, that the smaller factor is bigger than the root.",
+              "work": "\\(p>\\sqrt{n}\\)"
             },
             {
-              "explain": "But \\(pq=n\\): contradiction. So \\(p\\le\\sqrt n\\).",
-              "work": "\\(1<p\\le\\sqrt n\\)"
+              "explain": "Then the other factor is also bigger than the root.",
+              "work": "\\(q\\ge p>\\sqrt{n}\\)"
             },
             {
-              "explain": "So \\(p\\) is a factor of \\(n\\), different from 1, and at most \\(\\sqrt n\\).",
-              "work": ""
+              "explain": "Multiplying these gives a product bigger than the number itself.",
+              "work": "\\(pq>\\sqrt{n}\\cdot\\sqrt{n}=n\\)"
+            },
+            {
+              "explain": "This contradicts the factorisation, so the assumption was false.",
+              "work": "\\(p\\le\\sqrt{n}\\)"
+            },
+            {
+              "explain": "So there is a factor, other than one, that is no larger than the root.",
+              "work": "\\(1<p\\le\\sqrt{n}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6966,20 +6998,28 @@
           "hint": "Take the NATURAL LOG of both sides. Use \\(\\ln\\left(x^{k}\\right)=k\\ln x\\). Both sides become the product \\(\\ln a\\cdot\\ln b\\) (multiplication commutes). Then use that \\(\\ln\\) is ONE-TO-ONE to get back to the original equation.",
           "steps": [
             {
-              "explain": "Start from the left side and take \\(\\ln\\): \\(\\ln\\left(a^{\\ln b}\\right)=\\ln b\\cdot\\ln a\\) (the power rule \\(\\ln x^{k}=k\\ln x\\) with \\(k=\\ln b\\)).",
+              "explain": "Both sides are positive, so we may take the natural logarithm of each.",
+              "work": "\\(a^{\\ln b},\\qquad b^{\\ln a}\\)"
+            },
+            {
+              "explain": "Use the power law of logarithms on the left side.",
               "work": "\\(\\ln\\left(a^{\\ln b}\\right)=\\ln b\\cdot\\ln a\\)"
             },
             {
-              "explain": "Right side: \\(\\ln\\left(b^{\\ln a}\\right)=\\ln a\\cdot\\ln b\\).",
+              "explain": "Use the same law on the right side.",
               "work": "\\(\\ln\\left(b^{\\ln a}\\right)=\\ln a\\cdot\\ln b\\)"
             },
             {
-              "explain": "\\(\\ln b\\cdot\\ln a=\\ln a\\cdot\\ln b\\) (multiplication is commutative). So \\(\\ln\\left(a^{\\ln b}\\right)=\\ln\\left(b^{\\ln a}\\right)\\).",
-              "work": "\\(\\ln\\left(a^{\\ln b}\\right)=\\ln\\left(b^{\\ln a}\\right)\\)"
+              "explain": "Multiplication can be done in either order, so the two results agree.",
+              "work": "\\(\\ln b\\cdot\\ln a=\\ln a\\cdot\\ln b\\)"
             },
             {
-              "explain": "\\(\\ln\\) is one-to-one on the positive reals, and \\(a^{\\ln b}>0\\), \\(b^{\\ln a}>0\\). So the arguments must be equal: \\(a^{\\ln b}=b^{\\ln a}\\). The statement is TRUE for all positive \\(a,b\\).",
+              "explain": "The logarithm takes each value only once, so the two powers are equal.",
               "work": "\\(a^{\\ln b}=b^{\\ln a}\\)"
+            },
+            {
+              "explain": "So the statement is true for all positive numbers, and no counterexample exists.",
+              "work": "\\(\\text{true}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B and D claim FALSE but give pairs where the identity actually holds (no counter-example exists); C checks one case (not a proof).",
@@ -9754,16 +9794,24 @@
           "hint": "Look at the STRUCTURE: does the proof start by ASSUMING the opposite of what we want and finish with an impossible result? That is contradiction. A direct proof goes straight from the hypotheses to the conclusion; a contrapositive proof proves \\(\\neg Q\\Rightarrow\\neg P\\).",
           "steps": [
             {
-              "explain": "We want to show \\(\\sqrt2\\) is IRRATIONAL. The proof starts with “Let \\(\\sqrt2=\\dfrac{p}{q}\\) (rational) with NO common factors”: it ASSUMES the opposite (rational).",
-              "work": "\\(\\text{assume }\\sqrt2=\\dfrac{p}{q},\\ \\gcd(p,q)=1\\)"
+              "explain": "Look at how the proof begins: it assumes the opposite of what we want to show.",
+              "work": "\\(\\sqrt{2}=\\dfrac{p}{q},\\quad\\text{no common factor}\\)"
             },
             {
-              "explain": "Derives \\(p\\) even and then \\(q\\) even. So \\(p\\) and \\(q\\) BOTH have the factor 2.",
+              "explain": "Squaring shows that the numerator must be an even number.",
+              "work": "\\(p^{2}=2q^{2}\\ \\Rightarrow\\ p=2k\\)"
+            },
+            {
+              "explain": "Substituting back shows that the denominator is even as well.",
+              "work": "\\(q^{2}=2k^{2}\\ \\Rightarrow\\ q\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Now both numbers share the factor two, which breaks the starting assumption.",
               "work": "\\(2\\mid p\\ \\text{and}\\ 2\\mid q\\)"
             },
             {
-              "explain": "This contradicts “no common factors”. The assumption is false, so \\(\\sqrt2\\) is irrational. A proof that assumes the negation and reaches a contradiction is a PROOF BY CONTRADICTION.",
-              "work": "\\(\\text{contradiction}\\ \\Rightarrow\\ \\sqrt2\\notin\\mathbb Q\\)"
+              "explain": "Assuming the opposite and reaching an impossibility is called proof by contradiction.",
+              "work": "\\(\\text{proof by contradiction}\\)"
             },
             {
               "explain": "Why not the others: it is not direct (it assumes the opposite); not contrapositive (there is no statement \\(P\\Rightarrow Q\\) being replaced); a counter-example would disprove a “for all” claim.",
@@ -9804,16 +9852,24 @@
           "hint": "Contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): NEGATE both parts AND swap them. A statement and its contrapositive are logically equivalent.",
           "steps": [
             {
-              "explain": "\\(P\\): \\(n\\) composite; \\(Q\\): \\(\\exists\\) a factor \\(\\ne1\\) that is \\(\\le\\sqrt n\\).",
+              "explain": "Name the two parts of the original proposition.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "\\(\\neg Q\\): “there does NOT exist a factor of \\(n\\) other than 1 that is at most \\(\\sqrt n\\)”. \\(\\neg P\\): “\\(n\\) is NOT composite”.",
+              "explain": "The contrapositive negates both parts and also swaps them.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "This is the prime-testing rule: if no number from 2 up to \\(\\sqrt n\\) divides \\(n\\), then \\(n\\) is prime (or 1).",
-              "work": ""
+              "explain": "Negate the second part.",
+              "work": "\\(\\neg Q:\\ \\text{no such factor exists}\\)"
+            },
+            {
+              "explain": "Negate the first part.",
+              "work": "\\(\\neg P:\\ n\\ \\text{is not composite}\\)"
+            },
+            {
+              "explain": "Put them in order; this is the usual test for prime numbers.",
+              "work": "\\(\\text{no such factor}\\ \\Rightarrow\\ n\\ \\text{prime or }1\\)"
             },
             {
               "explain": "Why not the others: B is the INVERSE; C is the CONVERSE; D contradicts the proposition (negates only \\(Q\\)).",
@@ -15633,16 +15689,24 @@
           "hint": "Move 2 to the left side, combine over the common denominator \\(xy\\), and recognise a PERFECT SQUARE: \\(x^{2}-2xy+y^{2}=(x-y)^{2}\\ge0\\). The denominator \\(xy>0\\) (both positive).",
           "steps": [
             {
-              "explain": "Common denominator \\(xy\\).",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}-2=\\dfrac{x^{2}+y^{2}-2xy}{xy}\\)"
+              "explain": "Consider the difference between the left side and two.",
+              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}-2\\)"
             },
             {
-              "explain": "Numerator is a perfect square.",
-              "work": "\\(=\\dfrac{(x-y)^{2}}{xy}\\)"
+              "explain": "Put all three terms over a common denominator.",
+              "work": "\\(\\dfrac{x^{2}+y^{2}-2xy}{xy}\\)"
             },
             {
-              "explain": "\\((x-y)^{2}\\ge0\\) and \\(xy>0\\), so the fraction is \\(\\ge0\\). Hence \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\)"
+              "explain": "The top is a perfect square.",
+              "work": "\\(\\dfrac{(x-y)^{2}}{xy}\\)"
+            },
+            {
+              "explain": "A square is never negative and the bottom is positive.",
+              "work": "\\((x-y)^{2}\\ge 0,\\quad xy>0\\)"
+            },
+            {
+              "explain": "So the difference is not negative, which proves the inequality.",
+              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge 2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15675,16 +15739,24 @@
           "hint": "Expand the product (FOIL): four terms, two of which are \\(\\dfrac{x}{x}=1\\) and \\(\\dfrac{y}{y}=1\\). The other two form \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\), which is at least 2 by part (i).",
           "steps": [
             {
-              "explain": "Expand.",
-              "work": "\\((x+y)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}\\right)=\\dfrac{x}{x}+\\dfrac{x}{y}+\\dfrac{y}{x}+\\dfrac{y}{y}\\)"
+              "explain": "Multiply every term in the first bracket by every term in the second.",
+              "work": "\\(\\dfrac{x}{x}+\\dfrac{x}{y}+\\dfrac{y}{x}+\\dfrac{y}{y}\\)"
             },
             {
-              "explain": "\\(\\dfrac{x}{x}=\\dfrac{y}{y}=1\\), leaving \\(2+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)\\).",
-              "work": "\\(=2+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)\\)"
+              "explain": "Two of the terms are equal to one.",
+              "work": "\\(\\dfrac{x}{x}=\\dfrac{y}{y}=1\\)"
             },
             {
-              "explain": "Use part (i): \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
-              "work": "\\(\\ge2+2=4\\)"
+              "explain": "Collect the ones together.",
+              "work": "\\(2+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)\\)"
+            },
+            {
+              "explain": "Apply the result of part (i) to the bracket.",
+              "work": "\\(\\ge 2+2\\)"
+            },
+            {
+              "explain": "So the product is always at least four.",
+              "work": "\\((x+y)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}\\right)\\ge 4\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses only 1 for the sum (it is at least 2); C multiplies instead of adding the four terms; D checks only the equal case \\(x=y\\) (not a proof).",
@@ -15725,16 +15797,24 @@
           "hint": "Expand the product of the two 3-term brackets: 9 terms. Three are \\(\\dfrac{x}{x}\\), \\(\\dfrac{y}{y}\\), \\(\\dfrac{z}{z}\\) (each 1). The other six pair up as \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\), \\(\\dfrac{x}{z}+\\dfrac{z}{x}\\), \\(\\dfrac{y}{z}+\\dfrac{z}{y}\\) — each pair is \\(\\ge2\\) by part (i).",
           "steps": [
             {
-              "explain": "Multiply every term of the first bracket by every term of the second: the DIAGONAL terms are \\(1+1+1=3\\).",
-              "work": "\\((x+y+z)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)=3+\\dfrac{x}{y}+\\dfrac{x}{z}+\\dfrac{y}{x}+\\dfrac{y}{z}+\\dfrac{z}{x}+\\dfrac{z}{y}\\)"
+              "explain": "Expand the product of the two brackets; there are nine terms.",
+              "work": "\\((x+y+z)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)\\)"
             },
             {
-              "explain": "Group the six remaining terms in RECIPROCAL pairs.",
-              "work": "\\(=3+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)+\\left(\\dfrac{x}{z}+\\dfrac{z}{x}\\right)+\\left(\\dfrac{y}{z}+\\dfrac{z}{y}\\right)\\)"
+              "explain": "The three terms with matching letters are each equal to one.",
+              "work": "\\(1+1+1=3\\)"
             },
             {
-              "explain": "Apply part (i) (\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)) to each of the three pairs.",
-              "work": "\\(\\ge3+2+2+2=9\\)"
+              "explain": "Group the other six terms in pairs that are reciprocals.",
+              "work": "\\(\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)+\\left(\\dfrac{x}{z}+\\dfrac{z}{x}\\right)+\\left(\\dfrac{y}{z}+\\dfrac{z}{y}\\right)\\)"
+            },
+            {
+              "explain": "Each pair is at least two by part (i).",
+              "work": "\\(\\ge 2+2+2\\)"
+            },
+            {
+              "explain": "Add the three ones to finish the proof.",
+              "work": "\\(3+6=9\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\ge1\\) for each pair (it is \\(\\ge2\\)); C wrongly adds three copies of part (ii) (the expression is not a sum of such products); D tests only one case.",
@@ -22422,28 +22502,32 @@
           "hint": "Induction: BASE case, ASSUME for \\(n=k\\) (\\(=7M\\)), then for \\(n=k+1\\) write \\(8^{k+1}=8\\cdot8^{k}\\) and \\(7^{k+1}=7\\cdot7^{k}\\); SUBSTITUTE \\(8^{k}\\) from the assumption so that everything is a multiple of 7; CONCLUDE.",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=1\\): \\(8^{1}+2\\cdot7^{1}-1=8+14-1=21=7\\times3\\) ✓.",
-              "work": "\\(21=7\\times3\\)"
+              "explain": "Check the first case by substituting one.",
+              "work": "\\(8+14-1=21=7\\times 3\\ \\checkmark\\)"
             },
             {
-              "explain": "ASSUME for some integer \\(k\\ge1\\): \\(8^{k}+2\\cdot7^{k}-1=7M\\), \\(M\\in\\mathbb Z\\). Rearrange to isolate \\(8^{k}\\).",
-              "work": "\\(8^{k}=7M-2\\cdot7^{k}+1\\)"
+              "explain": "Assume the result is true for some positive integer and write it as a multiple of seven.",
+              "work": "\\(8^{k}+2\\cdot 7^{k}-1=7M\\)"
             },
             {
-              "explain": "STEP: \\(n=k+1\\): \\(8^{k+1}+2\\cdot7^{k+1}-1=8\\cdot8^{k}+14\\cdot7^{k}-1\\). Substitute \\(8^{k}\\).",
-              "work": "\\(=8\\left(7M-2\\cdot7^{k}+1\\right)+14\\cdot7^{k}-1\\)"
+              "explain": "Make the power of eight the subject for later use.",
+              "work": "\\(8^{k}=7M-2\\cdot 7^{k}+1\\)"
             },
             {
-              "explain": "Expand: \\(56M-16\\cdot7^{k}+8+14\\cdot7^{k}-1=56M-2\\cdot7^{k}+7\\).",
-              "work": "\\(=56M-2\\cdot7^{k}+7\\)"
+              "explain": "Write the next case so that the old powers appear.",
+              "work": "\\(8\\cdot 8^{k}+14\\cdot 7^{k}-1\\)"
             },
             {
-              "explain": "Every term is a multiple of 7: \\(56M=7(8M)\\); \\(2\\cdot7^{k}=7\\left(2\\cdot7^{k-1}\\right)\\) (\\(k\\ge1\\)); \\(7=7(1)\\).",
-              "work": "\\(=7\\left(8M-2\\cdot7^{k-1}+1\\right)\\)"
+              "explain": "Substitute the assumption and expand.",
+              "work": "\\(=56M-2\\cdot 7^{k}+7\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); so true for all integers \\(n\\ge1\\).",
-              "work": ""
+              "explain": "Every term has a factor of seven, so the next case is divisible too.",
+              "work": "\\(=7\\left(8M-2\\cdot 7^{k-1}+1\\right)\\)"
+            },
+            {
+              "explain": "By induction the result is true for every positive integer.",
+              "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B adds \\(8+14\\) (wrong: the new terms are \\(7\\cdot8^{k}\\) and \\(12\\cdot7^{k}\\), not 8 and 14); C is false (multiplying by 8 does not produce the \\(-1\\) term); D uses \\(n=0\\) (outside the statement).",
@@ -22484,20 +22568,28 @@
           "hint": "Induction with a RECURRENCE: BASE \\(a_{1}\\); ASSUME \\(a_{k}=\\dfrac{2}{k!}\\); use the recurrence for \\(a_{k+1}=\\dfrac{a_{k}}{k+1}\\) (divide by the NEW index \\(k+1\\)) and \\((k+1)\\,k!=(k+1)!\\).",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=1\\): \\(a_{1}=2\\) and \\(\\dfrac{2}{1!}=2\\) ✓.",
-              "work": "\\(a_{1}=2=\\dfrac{2}{1!}\\)"
+              "explain": "Check the first case against the formula.",
+              "work": "\\(a_{1}=2=\\dfrac{2}{1!}\\ \\checkmark\\)"
             },
             {
-              "explain": "ASSUME \\(a_{k}=\\dfrac{2}{k!}\\) for some \\(k\\ge1\\). The recurrence with \\(n=k+1\\): \\(a_{k+1}=\\dfrac{a_{k}}{k+1}\\).",
-              "work": "\\(a_{k+1}=\\dfrac{a_{k}}{k+1}=\\dfrac{2}{k!}\\cdot\\dfrac{1}{k+1}\\)"
+              "explain": "Assume the formula holds for some positive integer.",
+              "work": "\\(a_{k}=\\dfrac{2}{k!}\\)"
             },
             {
-              "explain": "Use \\((k+1)\\cdot k!=(k+1)!\\).",
-              "work": "\\(a_{k+1}=\\dfrac{2}{(k+1)\\,k!}=\\dfrac{2}{(k+1)!}\\)"
+              "explain": "Use the given rule to write the next term.",
+              "work": "\\(a_{k+1}=\\dfrac{a_{k}}{k+1}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so \\(a_{n}=\\dfrac{2}{n!}\\) for all \\(n\\ge1\\).",
-              "work": ""
+              "explain": "Substitute the assumption into this rule.",
+              "work": "\\(a_{k+1}=\\dfrac{2}{k!}\\cdot\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "The two factors combine into the next factorial.",
+              "work": "\\(a_{k+1}=\\dfrac{2}{(k+1)!}\\)"
+            },
+            {
+              "explain": "So by induction the formula holds for every positive integer.",
+              "work": "\\(a_{n}=\\dfrac{2}{n!}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B divides by \\(k\\) (the recurrence divides by the NEW index \\(k+1\\)); C multiplies instead of divides; D checks only three cases (not a proof).",
@@ -22538,24 +22630,31 @@
           "hint": "Induction with a calculus step: (1) BASE \\(n=1\\) from part (i); (2) ASSUME \\(e^{x}\\ge\\dfrac{x^{k}}{k!}\\) for all \\(x\\ge0\\); (3) INTEGRATE both sides from 0 to \\(x\\) (integrating a larger function gives a larger area), using the limit 0 to handle the constant; (4) CONCLUDE.",
           "steps": [
             {
-              "explain": "BASE \\(n=1\\): \\(\\dfrac{x^{1}}{1!}=x\\) and \\(e^{x}>x\\) for \\(x\\ge0\\) by part (i) ✓.",
-              "work": "\\(e^{x}\\ge x\\)"
+              "explain": "Check the first case using the result of part (i).",
+              "work": "\\(n=1:\\ \\ e^{x}>x=\\dfrac{x^{1}}{1!}\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"328.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,200.0 318.9,195.9 318.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,176.0 56.0,174.8 62.0,173.5 68.0,172.1 74.0,170.7 80.0,169.2 86.0,167.6 92.0,165.9 98.0,164.2 104.0,162.4 110.0,160.4 116.0,158.4 122.0,156.3 128.0,154.0 134.0,151.7 140.0,149.2 146.0,146.6 152.0,143.8 158.0,141.0 164.0,137.9 170.0,134.8 176.0,131.4 182.0,127.9 188.0,124.2 194.0,120.3 200.0,116.2 206.0,111.9 212.0,107.4 218.0,102.7 224.0,97.7 230.0,92.4 236.0,86.9 242.0,81.1 248.0,75.0 254.0,68.6 260.0,61.9 266.0,54.8 272.0,47.4 278.0,39.5 284.0,31.3 290.0,22.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 56.0,198.8 62.0,197.6 68.0,196.4 74.0,195.2 80.0,194.0 86.0,192.8 92.0,191.6 98.0,190.4 104.0,189.2 110.0,188.0 116.0,186.8 122.0,185.6 128.0,184.4 134.0,183.2 140.0,182.0 146.0,180.8 152.0,179.6 158.0,178.4 164.0,177.2 170.0,176.0 176.0,174.8 182.0,173.6 188.0,172.4 194.0,171.2 200.0,170.0 206.0,168.8 212.0,167.6 218.0,166.4 224.0,165.2 230.0,164.0 236.0,162.8 242.0,161.6 248.0,160.4 254.0,159.2 260.0,158.0 266.0,156.8 272.0,155.6 278.0,154.4 284.0,153.2 290.0,152.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"268.0\" y=\"27.2\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = eˣ</text><text x=\"300.0\" y=\"141.2\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = x</text><circle cx=\"50.0\" cy=\"176.0\" r=\"5\" fill=\"#047857\"/><text x=\"34.0\" y=\"180.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text></svg>"
+              }
             },
             {
-              "explain": "ASSUME \\(e^{x}\\ge\\dfrac{x^{k}}{k!}\\) for all \\(x\\ge0\\), for some \\(k\\ge1\\). To prove \\(e^{x}\\ge\\dfrac{x^{k+1}}{(k+1)!}\\).",
-              "work": "\\(e^{t}\\ge\\dfrac{t^{k}}{k!}\\quad(t\\ge0)\\)"
+              "explain": "Assume the inequality is true for some positive integer and all allowed values.",
+              "work": "\\(e^{t}\\ge\\dfrac{t^{k}}{k!},\\quad t\\ge 0\\)"
             },
             {
-              "explain": "Integrate both sides from \\(t=0\\) to \\(t=x\\) (if \\(f(t)\\ge g(t)\\) on \\([0,x]\\) then \\(\\int_{0}^{x}f\\ge\\int_{0}^{x}g\\)).",
-              "work": "\\(\\int_{0}^{x}e^{t}dt\\ge\\int_{0}^{x}\\dfrac{t^{k}}{k!}dt\\ \\Rightarrow\\ \\left[e^{t}\\right]_{0}^{x}\\ge\\left[\\dfrac{t^{k+1}}{(k+1)!}\\right]_{0}^{x}\\)"
+              "explain": "Integrating both sides from zero keeps the inequality the same way round.",
+              "work": "\\(\\int_{0}^{x}e^{t}\\,dt\\ge\\int_{0}^{x}\\dfrac{t^{k}}{k!}\\,dt\\)"
             },
             {
-              "explain": "Evaluate: \\(e^{x}-1\\ge\\dfrac{x^{k+1}}{(k+1)!}\\). Add 1: \\(e^{x}\\ge1+\\dfrac{x^{k+1}}{(k+1)!}\\).",
-              "work": "\\(e^{x}\\ge1+\\dfrac{x^{k+1}}{(k+1)!}>\\dfrac{x^{k+1}}{(k+1)!}\\)"
+              "explain": "Work out both integrals.",
+              "work": "\\(e^{x}-1\\ge\\dfrac{x^{k+1}}{(k+1)!}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so \\(e^{x}\\ge\\dfrac{x^{n}}{n!}\\) for all \\(n\\in\\mathbb Z^{+}\\).",
-              "work": ""
+              "explain": "Add one to both sides, then drop the one to make the right side smaller.",
+              "work": "\\(e^{x}\\ge 1+\\dfrac{x^{k+1}}{(k+1)!}>\\dfrac{x^{k+1}}{(k+1)!}\\)"
+            },
+            {
+              "explain": "So the next case holds, and by induction the result is true for all positive integers.",
+              "work": "\\(e^{x}\\ge\\dfrac{x^{n}}{n!}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B differentiates (the inequality between functions is NOT preserved by differentiation); C multiplies by \\(x\\) but the denominator is wrong; D omits the limits (the lower limit 0 handles the constant, and \\(-1\\) is part of the result).",
@@ -27822,20 +27921,40 @@
           "hint": "Differentiate: \\(f'(x)=e^{x}-1\\). Show \\(f'(x)>0\\) for \\(x>0\\) (so \\(f\\) is increasing) and find the STARTING value \\(f(0)\\). Increasing from a positive value stays positive.",
           "steps": [
             {
-              "explain": "\\(f(x)=e^{x}-x\\Rightarrow f'(x)=e^{x}-1\\).",
+              "explain": "Differentiate the difference of the two functions.",
               "work": "\\(f'(x)=e^{x}-1\\)"
             },
             {
-              "explain": "For \\(x>0\\): \\(e^{x}>e^{0}=1\\) (exponentials are increasing), so \\(f'(x)>0\\).",
-              "work": "\\(f'(x)>0\\ \\text{for }x>0\\ \\Rightarrow\\ f\\text{ is increasing}\\)"
+              "explain": "For positive values the exponential is greater than one.",
+              "work": "\\(e^{x}>e^{0}=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"328.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,200.0 318.9,195.9 318.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,176.0 56.0,174.8 62.0,173.5 68.0,172.1 74.0,170.7 80.0,169.2 86.0,167.6 92.0,165.9 98.0,164.2 104.0,162.4 110.0,160.4 116.0,158.4 122.0,156.3 128.0,154.0 134.0,151.7 140.0,149.2 146.0,146.6 152.0,143.8 158.0,141.0 164.0,137.9 170.0,134.8 176.0,131.4 182.0,127.9 188.0,124.2 194.0,120.3 200.0,116.2 206.0,111.9 212.0,107.4 218.0,102.7 224.0,97.7 230.0,92.4 236.0,86.9 242.0,81.1 248.0,75.0 254.0,68.6 260.0,61.9 266.0,54.8 272.0,47.4 278.0,39.5 284.0,31.3 290.0,22.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 56.0,198.8 62.0,197.6 68.0,196.4 74.0,195.2 80.0,194.0 86.0,192.8 92.0,191.6 98.0,190.4 104.0,189.2 110.0,188.0 116.0,186.8 122.0,185.6 128.0,184.4 134.0,183.2 140.0,182.0 146.0,180.8 152.0,179.6 158.0,178.4 164.0,177.2 170.0,176.0 176.0,174.8 182.0,173.6 188.0,172.4 194.0,171.2 200.0,170.0 206.0,168.8 212.0,167.6 218.0,166.4 224.0,165.2 230.0,164.0 236.0,162.8 242.0,161.6 248.0,160.4 254.0,159.2 260.0,158.0 266.0,156.8 272.0,155.6 278.0,154.4 284.0,153.2 290.0,152.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"268.0\" y=\"27.2\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = eˣ</text><text x=\"300.0\" y=\"141.2\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = x</text><circle cx=\"50.0\" cy=\"176.0\" r=\"5\" fill=\"#047857\"/><text x=\"34.0\" y=\"180.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text></svg>"
+              }
             },
             {
-              "explain": "Starting value: \\(f(0)=e^{0}-0=1>0\\).",
-              "work": "\\(f(0)=1>0\\)"
+              "explain": "So the gradient is positive and the difference is increasing.",
+              "work": "\\(f'(x)>0\\ \\ \\text{for}\\ x>0\\)"
             },
             {
-              "explain": "\\(f\\) starts at 1 and is increasing, so \\(f(x)\\ge1>0\\) for all \\(x\\ge0\\): \\(e^{x}-x>0\\).",
-              "work": "\\(e^{x}>x\\quad(x\\ge0)\\)"
+              "explain": "Work out the starting value of the difference.",
+              "work": "\\(f(0)=e^{0}-0=1>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"328.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,200.0 318.9,195.9 318.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,176.0 56.0,174.8 62.0,173.5 68.0,172.1 74.0,170.7 80.0,169.2 86.0,167.6 92.0,165.9 98.0,164.2 104.0,162.4 110.0,160.4 116.0,158.4 122.0,156.3 128.0,154.0 134.0,151.7 140.0,149.2 146.0,146.6 152.0,143.8 158.0,141.0 164.0,137.9 170.0,134.8 176.0,131.4 182.0,127.9 188.0,124.2 194.0,120.3 200.0,116.2 206.0,111.9 212.0,107.4 218.0,102.7 224.0,97.7 230.0,92.4 236.0,86.9 242.0,81.1 248.0,75.0 254.0,68.6 260.0,61.9 266.0,54.8 272.0,47.4 278.0,39.5 284.0,31.3 290.0,22.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 56.0,198.8 62.0,197.6 68.0,196.4 74.0,195.2 80.0,194.0 86.0,192.8 92.0,191.6 98.0,190.4 104.0,189.2 110.0,188.0 116.0,186.8 122.0,185.6 128.0,184.4 134.0,183.2 140.0,182.0 146.0,180.8 152.0,179.6 158.0,178.4 164.0,177.2 170.0,176.0 176.0,174.8 182.0,173.6 188.0,172.4 194.0,171.2 200.0,170.0 206.0,168.8 212.0,167.6 218.0,166.4 224.0,165.2 230.0,164.0 236.0,162.8 242.0,161.6 248.0,160.4 254.0,159.2 260.0,158.0 266.0,156.8 272.0,155.6 278.0,154.4 284.0,153.2 290.0,152.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"268.0\" y=\"27.2\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = eˣ</text><text x=\"300.0\" y=\"141.2\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = x</text><circle cx=\"50.0\" cy=\"176.0\" r=\"5\" fill=\"#047857\"/><text x=\"34.0\" y=\"180.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "A function that starts positive and only increases stays positive.",
+              "work": "\\(f(x)\\ge 1>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"328.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,200.0 318.9,195.9 318.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,176.0 56.0,174.8 62.0,173.5 68.0,172.1 74.0,170.7 80.0,169.2 86.0,167.6 92.0,165.9 98.0,164.2 104.0,162.4 110.0,160.4 116.0,158.4 122.0,156.3 128.0,154.0 134.0,151.7 140.0,149.2 146.0,146.6 152.0,143.8 158.0,141.0 164.0,137.9 170.0,134.8 176.0,131.4 182.0,127.9 188.0,124.2 194.0,120.3 200.0,116.2 206.0,111.9 212.0,107.4 218.0,102.7 224.0,97.7 230.0,92.4 236.0,86.9 242.0,81.1 248.0,75.0 254.0,68.6 260.0,61.9 266.0,54.8 272.0,47.4 278.0,39.5 284.0,31.3 290.0,22.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 56.0,198.8 62.0,197.6 68.0,196.4 74.0,195.2 80.0,194.0 86.0,192.8 92.0,191.6 98.0,190.4 104.0,189.2 110.0,188.0 116.0,186.8 122.0,185.6 128.0,184.4 134.0,183.2 140.0,182.0 146.0,180.8 152.0,179.6 158.0,178.4 164.0,177.2 170.0,176.0 176.0,174.8 182.0,173.6 188.0,172.4 194.0,171.2 200.0,170.0 206.0,168.8 212.0,167.6 218.0,166.4 224.0,165.2 230.0,164.0 236.0,162.8 242.0,161.6 248.0,160.4 254.0,159.2 260.0,158.0 266.0,156.8 272.0,155.6 278.0,154.4 284.0,153.2 290.0,152.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"268.0\" y=\"27.2\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = eˣ</text><text x=\"300.0\" y=\"141.2\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = x</text><circle cx=\"50.0\" cy=\"176.0\" r=\"5\" fill=\"#047857\"/><text x=\"34.0\" y=\"180.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "So the exponential is always above the straight line.",
+              "work": "\\(e^{x}>x\\quad(x\\ge 0)\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"328.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"328.0,200.0 318.9,195.9 318.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,176.0 56.0,174.8 62.0,173.5 68.0,172.1 74.0,170.7 80.0,169.2 86.0,167.6 92.0,165.9 98.0,164.2 104.0,162.4 110.0,160.4 116.0,158.4 122.0,156.3 128.0,154.0 134.0,151.7 140.0,149.2 146.0,146.6 152.0,143.8 158.0,141.0 164.0,137.9 170.0,134.8 176.0,131.4 182.0,127.9 188.0,124.2 194.0,120.3 200.0,116.2 206.0,111.9 212.0,107.4 218.0,102.7 224.0,97.7 230.0,92.4 236.0,86.9 242.0,81.1 248.0,75.0 254.0,68.6 260.0,61.9 266.0,54.8 272.0,47.4 278.0,39.5 284.0,31.3 290.0,22.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 56.0,198.8 62.0,197.6 68.0,196.4 74.0,195.2 80.0,194.0 86.0,192.8 92.0,191.6 98.0,190.4 104.0,189.2 110.0,188.0 116.0,186.8 122.0,185.6 128.0,184.4 134.0,183.2 140.0,182.0 146.0,180.8 152.0,179.6 158.0,178.4 164.0,177.2 170.0,176.0 176.0,174.8 182.0,173.6 188.0,172.4 194.0,171.2 200.0,170.0 206.0,168.8 212.0,167.6 218.0,166.4 224.0,165.2 230.0,164.0 236.0,162.8 242.0,161.6 248.0,160.4 254.0,159.2 260.0,158.0 266.0,156.8 272.0,155.6 278.0,154.4 284.0,153.2 290.0,152.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"268.0\" y=\"27.2\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = eˣ</text><text x=\"300.0\" y=\"141.2\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = x</text><circle cx=\"50.0\" cy=\"176.0\" r=\"5\" fill=\"#047857\"/><text x=\"34.0\" y=\"180.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B has the wrong derivative (\\(\\dfrac{d}{dx}x=1\\), so \\(f'=e^{x}-1\\)); C forgets the starting value (an increasing function could still be negative); D finds a minimum value 0 (but \\(f(0)=1\\), not 0).",
