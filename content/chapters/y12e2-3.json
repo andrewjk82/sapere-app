@@ -1463,19 +1463,19 @@
             },
             {
               "explain": "Add all four roots and compare with the sum from the coefficients.",
-              "work": "\\(8a=-16,\\qquad a=-2\\)"
+              "work": "\\(\\begin{aligned}\\text{sum of roots}=2a+6a=8a=-16\\\\ a=-2\\end{aligned}\\)"
             },
             {
               "explain": "Multiply all four roots and compare with the constant term.",
-              "work": "\\((a^{2}+4b^{2})(9a^{2}+b^{2})=800\\)"
+              "work": "\\(\\text{product}=(a^{2}+4b^{2})(9a^{2}+b^{2})=800\\)"
             },
             {
               "explain": "Substitute the value found and divide by four.",
-              "work": "\\((1+b^{2})(36+b^{2})=200\\)"
+              "work": "\\(\\begin{aligned}(4+4b^{2})(36+b^{2})=800\\\\ 4(1+b^{2})(36+b^{2})=800\\\\ (1+b^{2})(36+b^{2})=200\\end{aligned}\\)"
             },
             {
               "explain": "This is a quadratic in the square of the unknown.",
-              "work": "\\((b^{2}-4)(b^{2}+41)=0\\)"
+              "work": "\\(\\begin{aligned}b^{4}+37b^{2}+36-200=0\\\\ b^{4}+37b^{2}-164=0\\\\ (b^{2}-4)(b^{2}+41)=0\\end{aligned}\\)"
             },
             {
               "explain": "A square cannot be negative, so only one value is allowed.",
@@ -16876,7 +16876,7 @@
             },
             {
               "explain": "Factorise the difference of fifth powers to get the sum of the powers.",
-              "work": "\\((w-1)(1+w+w^{2}+w^{3}+w^{4})=0\\)"
+              "work": "\\(\\begin{aligned}w^{5}-1=0\\\\ (w-1)(1+w+w^{2}+w^{3}+w^{4})=0\\end{aligned}\\)"
             },
             {
               "explain": "The number is complex rather than one, so the first bracket is not zero.",
@@ -16894,7 +16894,7 @@
             },
             {
               "explain": "The question has one extra term, and that term equals one.",
-              "work": "\\(0+w^{5}=1\\)"
+              "work": "\\(\\begin{aligned}(1+w+w^{2}+w^{3}+w^{4})+w^{5}\\\\ =0+1=1\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: 0 forgets the extra term \\(w^{5}\\); \\(w\\) and \\(-w\\) are not the value of a symmetric sum.",

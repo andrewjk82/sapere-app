@@ -22737,7 +22737,7 @@
           "steps": [
             {
               "explain": "Check the first case against the formula.",
-              "work": "\\(a_{1}=2=\\dfrac{2}{1!}\\ \\checkmark\\)"
+              "work": "\\(n=1:\\ \\dfrac{2}{1!}=\\dfrac{2}{1}=2=a_{1}\\ \\checkmark\\)"
             },
             {
               "explain": "Assume the formula holds for some positive integer.",
@@ -22753,7 +22753,7 @@
             },
             {
               "explain": "The two factors combine into the next factorial.",
-              "work": "\\(a_{k+1}=\\dfrac{2}{(k+1)!}\\)"
+              "work": "\\(\\begin{aligned}(k+1)\\times k!=(k+1)!\\\\ a_{k+1}=\\dfrac{2}{(k+1)!}\\end{aligned}\\)"
             },
             {
               "explain": "So by induction the formula holds for every positive integer.",

@@ -3490,11 +3490,11 @@
             },
             {
               "explain": "Integrate each term and substitute the upper limit.",
-              "work": "\\(\\left[\\dfrac{4u^{3}}{3}-\\dfrac{u^{5}}{5}\\right]_{0}^{2}=\\dfrac{32}{3}-\\dfrac{32}{5}\\)"
+              "work": "\\(\\begin{aligned}\\left[\\dfrac{4u^{3}}{3}-\\dfrac{u^{5}}{5}\\right]_{0}^{2}\\\\ =\\left(\\dfrac{4\\times 8}{3}-\\dfrac{32}{5}\\right)-0\\\\ =\\dfrac{32}{3}-\\dfrac{32}{5}\\end{aligned}\\)"
             },
             {
               "explain": "Combine the two fractions to finish.",
-              "work": "\\(=\\dfrac{64}{15}\\)"
+              "work": "\\(=\\dfrac{160}{15}-\\dfrac{96}{15}=\\dfrac{64}{15}\\)"
             },
             {
               "explain": "Why not the others: \\(\\dfrac{32}{15}\\) halves the answer; \\(\\dfrac{128}{15}\\) doubles it; \\(\\dfrac{8}{3}\\) comes from a wrong antiderivative.",
@@ -15763,7 +15763,7 @@
             },
             {
               "explain": "Check the answer by differentiating it, using the chain rule.",
-              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{2}{\\sqrt{1-4x^{2}}}\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(\\dfrac{1}{2}\\sin^{-1}2x\\right)=\\dfrac{1}{2}\\times\\dfrac{2}{\\sqrt{1-(2x)^{2}}}\\\\ =\\dfrac{1}{\\sqrt{1-4x^{2}}}\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: A and C divide \\(x\\) by 2 (they would come from \\(\\sqrt{4-x^{2}}\\)); D forgets the \\(\\dfrac{1}{2}\\) from the chain rule.",
@@ -15867,19 +15867,19 @@
           "steps": [
             {
               "explain": "Evaluate the logarithm part at the upper limit.",
-              "work": "\\(x=2:\\ \\ln\\dfrac{3}{\\sqrt{5}}\\)"
+              "work": "\\(x=2:\\ \\ln\\left|\\dfrac{3}{\\sqrt{5}}\\right|+\\tan^{-1}2\\)"
             },
             {
               "explain": "Evaluate the same part at the lower limit.",
-              "work": "\\(x=\\dfrac{1}{2}:\\ \\ln\\dfrac{3}{\\sqrt{5}}\\)"
+              "work": "\\(\\begin{aligned}x=\\dfrac{1}{2}:\\ \\ln\\left|\\dfrac{\\dfrac{3}{2}}{\\sqrt{\\dfrac{5}{4}}}\\right|+\\tan^{-1}\\dfrac{1}{2}\\\\ =\\ln\\dfrac{3}{\\sqrt{5}}+\\tan^{-1}\\dfrac{1}{2}\\end{aligned}\\)"
             },
             {
               "explain": "The two logarithms are equal, so they cancel when subtracted.",
-              "work": "\\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\)"
+              "work": "\\(\\begin{aligned}\\left(\\ln\\dfrac{3}{\\sqrt{5}}+\\tan^{-1}2\\right)-\\left(\\ln\\dfrac{3}{\\sqrt{5}}+\\tan^{-1}\\dfrac{1}{2}\\right)\\\\ =\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\end{aligned}\\)"
             },
             {
               "explain": "Name the two angles and use the tangent of a difference.",
-              "work": "\\(\\tan(A-B)=\\dfrac{2-\\dfrac{1}{2}}{1+1}=\\dfrac{3}{4}\\)"
+              "work": "\\(\\begin{aligned}\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\\\ =\\dfrac{2-\\dfrac{1}{2}}{1+2\\times\\dfrac{1}{2}}=\\dfrac{\\dfrac{3}{2}}{2}=\\dfrac{3}{4}\\end{aligned}\\)"
             },
             {
               "explain": "The difference is an acute angle, so we can take the inverse tangent.",
@@ -19328,11 +19328,11 @@
             },
             {
               "explain": "Evaluate the boundary term at the two limits.",
-              "work": "\\(1\\times\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}\\)"
+              "work": "\\(\\left[x\\tan^{-1}x\\right]_{0}^{1}=1\\times\\tan^{-1}1-0=\\dfrac{\\pi}{4}\\)"
             },
             {
               "explain": "The remaining top is half of the derivative of the bottom.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln 2\\)"
+              "work": "\\(\\begin{aligned}\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\left[\\dfrac{1}{2}\\ln(1+x^{2})\\right]_{0}^{1}\\\\ =\\dfrac{1}{2}\\ln 2-\\dfrac{1}{2}\\ln 1=\\dfrac{1}{2}\\ln 2\\end{aligned}\\)"
             },
             {
               "explain": "Subtract to find the exact value of the area.",
@@ -23174,7 +23174,7 @@
             },
             {
               "explain": "So the squared sine is the lowest curve everywhere and gives the smallest area.",
-              "work": "\\(\\int_{0}^{\\frac{\\pi}{4}}\\sin^{2}x\\,dx\\ \\text{is smallest}\\)",
+              "work": "\\(\\begin{aligned}\\sin^{2}x<\\sin x\\cos x,\\qquad\\sin^{2}x<\\cos^{2}x,\\qquad\\sin^{2}x<\\sin x\\tan x\\\\ \\int_{0}^{\\frac{\\pi}{4}}\\sin^{2}x\\,dx\\ \\text{is smallest}\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"200.0\" x2=\"408.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"408.0,200.0 398.9,195.9 398.9,204.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"406.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.6 116.0,194.0 125.4,192.2 134.8,190.2 144.2,187.9 153.7,185.5 163.1,182.8 172.5,179.9 181.9,176.9 191.4,173.6 200.8,170.2 210.2,166.6 219.6,162.9 229.1,159.0 238.5,155.0 247.9,150.9 257.3,146.6 266.8,142.3 276.2,137.8 285.6,133.3 295.0,128.7 304.5,124.1 313.9,119.4 323.3,114.7 332.7,110.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,195.3 68.8,190.6 78.3,185.9 87.7,181.3 97.1,176.7 106.5,172.2 116.0,167.7 125.4,163.4 134.8,159.1 144.2,155.0 153.7,151.0 163.1,147.1 172.5,143.4 181.9,139.8 191.4,136.4 200.8,133.1 210.2,130.1 219.6,127.2 229.1,124.5 238.5,122.1 247.9,119.8 257.3,117.8 266.8,116.0 276.2,114.4 285.6,113.1 295.0,112.0 304.5,111.1 313.9,110.5 323.3,110.1 332.7,110.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,20.0 59.4,20.1 68.8,20.5 78.3,21.1 87.7,22.0 97.1,23.1 106.5,24.4 116.0,26.0 125.4,27.8 134.8,29.8 144.2,32.1 153.7,34.5 163.1,37.2 172.5,40.1 181.9,43.1 191.4,46.4 200.8,49.8 210.2,53.4 219.6,57.1 229.1,61.0 238.5,65.0 247.9,69.1 257.3,73.4 266.8,77.7 276.2,82.2 285.6,86.7 295.0,91.3 304.5,95.9 313.9,100.6 323.3,105.3 332.7,110.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><polyline points=\"50.0,200.0 59.4,199.9 68.8,199.5 78.3,198.9 87.7,198.0 97.1,196.9 106.5,195.5 116.0,193.9 125.4,192.0 134.8,189.9 144.2,187.5 153.7,184.9 163.1,181.9 172.5,178.7 181.9,175.2 191.4,171.5 200.8,167.4 210.2,163.0 219.6,158.4 229.1,153.4 238.5,148.0 247.9,142.4 257.3,136.3 266.8,129.9 276.2,123.1 285.6,115.9 295.0,108.3 304.5,100.2 313.9,91.6 323.3,82.4 332.7,72.7\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"170.0\" y=\"32.6\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">cos² x</text><text x=\"372.0\" y=\"124.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin² x</text><text x=\"378.0\" y=\"68.7\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x tan x</text><text x=\"150.0\" y=\"138.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">sin x cos x</text><text x=\"334.4\" y=\"210.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"329.2\" y1=\"213.8\" x2=\"339.6\" y2=\"213.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"334.4\" y=\"227.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text></svg>"
               }

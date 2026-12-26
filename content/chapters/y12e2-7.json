@@ -13822,7 +13822,7 @@
             },
             {
               "explain": "The bracket is exactly the displacement that was given.",
-              "work": "\\(\\ddot{x}=-4x\\)"
+              "work": "\\(\\begin{aligned}6\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)+\\sin 2t=x\\\\ \\ddot{x}=-4x\\end{aligned}\\)"
             },
             {
               "explain": "This has the form of simple harmonic motion about the fixed point.",
@@ -13860,7 +13860,7 @@
           "steps": [
             {
               "explain": "Expand the shifted sine with the compound angle formula.",
-              "work": "\\(6\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)=3\\sqrt{2}\\sin 2t+3\\sqrt{2}\\cos 2t\\)"
+              "work": "\\(\\begin{aligned}6\\sin\\left(2t+\\dfrac{\\pi}{4}\\right)=6\\sin 2t\\cos\\dfrac{\\pi}{4}+6\\cos 2t\\sin\\dfrac{\\pi}{4}\\\\ =3\\sqrt{2}\\sin 2t+3\\sqrt{2}\\cos 2t\\end{aligned}\\)"
             },
             {
               "explain": "Add the other term and collect like terms.",
@@ -13872,7 +13872,7 @@
             },
             {
               "explain": "Expand both squares and add them.",
-              "work": "\\(R^{2}=19+6\\sqrt{2}+18=37+6\\sqrt{2}\\)"
+              "work": "\\(\\begin{aligned}(3\\sqrt{2}+1)^{2}=18+6\\sqrt{2}+1=19+6\\sqrt{2}\\\\ (3\\sqrt{2})^{2}=18\\\\ R^{2}=37+6\\sqrt{2}\\end{aligned}\\)"
             },
             {
               "explain": "Take the positive square root.",
@@ -13926,7 +13926,7 @@
             },
             {
               "explain": "Substitute the expression and differentiate.",
-              "work": "\\(\\ddot{x}=\\dfrac{1}{2}(-1-2x)\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}v^{2}=1-\\dfrac{x}{2}-\\dfrac{x^{2}}{2}\\\\ \\ddot{x}=\\dfrac{d}{dx}\\left(1-\\dfrac{x}{2}-\\dfrac{x^{2}}{2}\\right)=-\\dfrac{1}{2}-x\\end{aligned}\\)"
             },
             {
               "explain": "Simplify and factorise the result.",

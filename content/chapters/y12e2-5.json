@@ -1604,11 +1604,11 @@
             },
             {
               "explain": "Put the denominator over one common denominator.",
-              "work": "\\(1+\\cos x-\\sin x=\\dfrac{2-2t}{1+t^{2}}\\)"
+              "work": "\\(\\begin{aligned}1+\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{2t}{1+t^{2}}\\\\ =\\dfrac{(1+t^{2})+(1-t^{2})-2t}{1+t^{2}}=\\dfrac{2-2t}{1+t^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "Divide the differential by this, so the common factor cancels.",
-              "work": "\\(\\int\\dfrac{dt}{1-t}\\)"
+              "work": "\\(\\begin{aligned}\\int\\dfrac{1+t^{2}}{2(1-t)}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ =\\int\\dfrac{dt}{1-t}\\end{aligned}\\)"
             },
             {
               "explain": "Integrate, remembering the minus sign from the derivative of the bottom.",
