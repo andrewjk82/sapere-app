@@ -14906,7 +14906,7 @@
             },
             {
               "explain": "Equality happens only when the two numbers are the same.",
-              "work": "\\(a=b\\)"
+              "work": "\\(\\text{equality: }(a-b)^{2}=0\\iff a=b\\)"
             },
             {
               "explain": "This proves the result for all real numbers.",
@@ -15014,7 +15014,7 @@
             },
             {
               "explain": "Part (ii) says the sum of squares is at least \\(S\\).",
-              "work": "\\(1-2S\\ge S\\)"
+              "work": "\\(\\begin{aligned}S=xy+yz+zx\\\\ x^{2}+y^{2}+z^{2}\\ge S\\ \\Rightarrow\\ 1-2S\\ge S\\end{aligned}\\)"
             },
             {
               "explain": "Solve this inequality for \\(S\\).",
@@ -15062,7 +15062,7 @@
             },
             {
               "explain": "So the whole expression is a difference of two fractions.",
-              "work": "\\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}\\\\ =\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\end{aligned}\\)"
             },
             {
               "explain": "For positive \\(k\\), compare the two denominators.",
@@ -21943,7 +21943,7 @@
           "steps": [
             {
               "explain": "Check the first allowed value of \\(n\\).",
-              "work": "\\(n=2:\\ \\ \\dfrac{5}{4}<\\dfrac{3}{2}\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}\\text{LHS}=1+\\dfrac{1}{4}=\\dfrac{5}{4}\\\\ \\text{RHS}=2-\\dfrac{1}{2}=\\dfrac{3}{2},\\qquad\\dfrac{5}{4}<\\dfrac{3}{2}\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Assume the inequality is true for some \\(k\\ge 2\\).",
@@ -22015,7 +22015,7 @@
             },
             {
               "explain": "Simplify the two terms, which are now alike.",
-              "work": "\\(=x^{k}+kx^{k}=(k+1)x^{k}\\)"
+              "work": "\\(\\begin{aligned}=x^{k}+kx^{k}\\\\ =(k+1)x^{k}\\end{aligned}\\)"
             },
             {
               "explain": "This is the rule with \\(k+1\\), so by induction it holds for all positive integers.",

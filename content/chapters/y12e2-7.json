@@ -12548,7 +12548,7 @@
             },
             {
               "explain": "Use the starting velocity of eight metres per second.",
-              "work": "\\(8=2c,\\qquad c=4\\)"
+              "work": "\\(\\begin{aligned}x=b\\cos 2t+c\\sin 2t\\\\ t=0,\\ \\dot{x}=8:\\ 8=-2b(0)+2c(1)\\\\ c=4\\end{aligned}\\)"
             },
             {
               "explain": "Put both constants into the general form.",
@@ -12608,7 +12608,7 @@
             },
             {
               "explain": "Square and add the two equations.",
-              "work": "\\(a^{2}=4+16=20\\)",
+              "work": "\\(\\begin{aligned}a^{2}(\\cos^{2}\\alpha+\\sin^{2}\\alpha)=2^{2}+4^{2}\\\\ a^{2}=20\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"180.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"176.0\" y=\"104.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"82.0\" y=\"90.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2√5</text><polyline points=\"74.0,160.0 74.0,159.3 74.0,158.7 73.9,158.0 73.9,157.3 73.8,156.7 73.8,156.0 73.7,155.3 73.6,154.7 73.5,154.0 73.3,153.4 73.2,152.7 73.1,152.1 72.9,151.4 72.7,150.8 72.5,150.1 72.3,149.5 72.1,148.9 71.9,148.2 71.7,147.6 71.4,147.0 71.2,146.4 70.9,145.8 70.6,145.2 70.3,144.6 70.0,144.0 69.7,143.4 69.3,142.8 69.0,142.2 68.6,141.7 68.3,141.1 67.9,140.6 67.5,140.0 67.1,139.5 66.7,139.0 66.3,138.4 65.9,137.9 65.4,137.4 65.0,136.9 64.5,136.4 64.0,136.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"88.0\" y=\"146.0\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">α</text></svg>"
               }
@@ -12622,7 +12622,7 @@
             },
             {
               "explain": "Divide the two equations to find the angle, which is in the first quadrant.",
-              "work": "\\(\\tan\\alpha=2,\\qquad\\alpha=\\tan^{-1}2\\approx 1.107\\)",
+              "work": "\\(\\begin{aligned}\\dfrac{a\\sin\\alpha}{a\\cos\\alpha}=\\dfrac{4}{2}\\\\ \\tan\\alpha=2,\\qquad\\alpha=\\tan^{-1}2\\approx 1.107\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"180.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"176.0\" y=\"104.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"82.0\" y=\"90.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2√5</text><polyline points=\"74.0,160.0 74.0,159.3 74.0,158.7 73.9,158.0 73.9,157.3 73.8,156.7 73.8,156.0 73.7,155.3 73.6,154.7 73.5,154.0 73.3,153.4 73.2,152.7 73.1,152.1 72.9,151.4 72.7,150.8 72.5,150.1 72.3,149.5 72.1,148.9 71.9,148.2 71.7,147.6 71.4,147.0 71.2,146.4 70.9,145.8 70.6,145.2 70.3,144.6 70.0,144.0 69.7,143.4 69.3,142.8 69.0,142.2 68.6,141.7 68.3,141.1 67.9,140.6 67.5,140.0 67.1,139.5 66.7,139.0 66.3,138.4 65.9,137.9 65.4,137.4 65.0,136.9 64.5,136.4 64.0,136.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"88.0\" y=\"146.0\" fill=\"#d97706\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">α</text></svg>"
               }
@@ -12678,7 +12678,7 @@
             },
             {
               "explain": "Differentiate to find the velocity.",
-              "work": "\\(\\dot{x}=-4\\sqrt{5}\\sin(2t-\\alpha)\\)"
+              "work": "\\(\\begin{aligned}\\dot{x}=-2\\times 2\\sqrt{5}\\sin(2t-\\alpha)\\\\ =-4\\sqrt{5}\\sin(2t-\\alpha)\\end{aligned}\\)"
             },
             {
               "explain": "A sine lies between minus one and one, which gives the largest speed.",
@@ -22947,7 +22947,7 @@
             },
             {
               "explain": "Terminal velocity is reached when the acceleration becomes zero.",
-              "work": "\\(g=\\dfrac{v^{2}}{360}\\)",
+              "work": "\\(\\begin{aligned}\\text{terminal velocity: }\\ddot{x}=0\\\\ g-\\dfrac{v^{2}}{360}=0,\\qquad g=\\dfrac{v^{2}}{360}\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><circle cx=\"110.0\" cy=\"100.0\" r=\"12\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"112.0\" x2=\"110.0\" y2=\"185.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110.0,185.0 114.1,175.9 105.9,175.9\" fill=\"#dc2626\"/><text x=\"135.0\" y=\"175.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">mg</text><line x1=\"110.0\" y1=\"88.0\" x2=\"110.0\" y2=\"20.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110.0,20.0 105.9,29.1 114.1,29.1\" fill=\"#047857\"/><text x=\"165.0\" y=\"35.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">resistance</text><line x1=\"40.0\" y1=\"70.0\" x2=\"40.0\" y2=\"140.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"40.0,140.0 44.1,130.9 35.9,130.9\" fill=\"#2563eb\"/><text x=\"40.0\" y=\"160.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">motion</text></svg>"
               }
@@ -22958,7 +22958,7 @@
             },
             {
               "explain": "She is falling, so the velocity is positive in the downward direction.",
-              "work": "\\(v_{T}=42\\sqrt{2}\\approx 59.4\\ \\text{m s}^{-1}\\)"
+              "work": "\\(\\begin{aligned}v_{T}=\\sqrt{3528}=\\sqrt{1764\\times 2}\\\\ =42\\sqrt{2}\\approx 59.4\\ \\text{m s}^{-1}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B adds the resistance (wrong direction); C uses \\(v\\) instead of \\(v^{2}\\); D has the signs reversed (up positive).",
@@ -23002,11 +23002,11 @@
             },
             {
               "explain": "The top is a multiple of the derivative of the bottom, so this is a logarithm.",
-              "work": "\\(x=-180\\ln(360g-v^{2})+C\\)"
+              "work": "\\(\\begin{aligned}x=\\int\\dfrac{360v}{360g-v^{2}}\\,dv\\\\ \\dfrac{d}{dv}(360g-v^{2})=-2v\\\\ x=-180\\ln(360g-v^{2})+C\\end{aligned}\\)"
             },
             {
               "explain": "Use the start, where both distance and velocity are zero.",
-              "work": "\\(C=180\\ln(360g)\\)"
+              "work": "\\(\\begin{aligned}x=0,\\ v=0:\\ 0=-180\\ln(360g)+C\\\\ C=180\\ln(360g)\\end{aligned}\\)"
             },
             {
               "explain": "Combine the two logarithms into one.",
@@ -23014,7 +23014,7 @@
             },
             {
               "explain": "Now substitute the speed of fifty metres per second.",
-              "work": "\\(x=180\\ln\\dfrac{3528}{1028}\\approx 222\\ \\text{m}\\)",
+              "work": "\\(\\begin{aligned}v=50:\\ 360g-v^{2}=3528-2500=1028\\\\ x=180\\ln\\dfrac{3528}{1028}\\approx 222\\ \\text{m}\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"170.0\" x2=\"348.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,170.0 338.9,165.9 338.9,174.1\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"190.0\" x2=\"45.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"45.0,12.0 40.9,21.1 49.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"187.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">t</text><text x=\"61.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">v</text><line x1=\"45.0\" y1=\"39.3\" x2=\"340.0\" y2=\"39.3\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"300.0\" y=\"31.3\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">59.4</text><polyline points=\"45.0,170.0 52.0,159.2 59.0,148.6 66.0,138.3 73.0,128.4 80.0,119.0 87.0,110.1 94.0,101.9 101.0,94.4 108.0,87.6 115.0,81.4 122.0,75.9 129.0,71.0 136.0,66.7 143.0,62.9 150.0,59.6 157.0,56.7 164.0,54.2 171.0,52.1 178.0,50.2 185.0,48.6 192.0,47.3 199.0,46.1 206.0,45.1 213.0,44.2 220.0,43.5 227.0,42.9 234.0,42.3 241.0,41.9 248.0,41.5 255.0,41.2 262.0,40.9 269.0,40.7 276.0,40.5 283.0,40.3 290.0,40.1 297.0,40.0 304.0,39.9 311.0,39.8 318.0,39.7 325.0,39.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"45.0\" y1=\"60.0\" x2=\"149.2\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"149.2\" y1=\"60.0\" x2=\"149.2\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"149.2\" cy=\"60.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"30.0\" y=\"64.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">50</text><text x=\"149.2\" y=\"188.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">7.44</text></svg>"
               }
@@ -23070,7 +23070,7 @@
             },
             {
               "explain": "Put in the value of \\(k\\).",
-              "work": "\\(k\\approx 59.40,\\qquad\\dfrac{360}{2k}\\approx 3.0305\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{k+50}{k-50}=\\dfrac{109.40}{9.40}\\approx 11.64\\\\ \\ln 11.64\\approx 2.4547\\\\ t\\approx 3.0305\\times 2.4547\\approx 7.44\\ \\text{s}\\end{aligned}\\)"
             },
             {
               "explain": "Evaluate the logarithm and multiply.",

@@ -1368,11 +1368,11 @@
             },
             {
               "explain": "Multiply the denominator by \\(1+t^{2}\\) to clear the small fraction.",
-              "work": "\\(5(1+t^{2})+3(1-t^{2})=8+2t^{2}\\)"
+              "work": "\\(\\begin{aligned}5+3\\cdot\\dfrac{1-t^{2}}{1+t^{2}}=\\dfrac{5(1+t^{2})+3(1-t^{2})}{1+t^{2}}\\\\ =\\dfrac{8+2t^{2}}{1+t^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "Cancel the common factor of two.",
-              "work": "\\(\\int\\dfrac{dt}{4+t^{2}}\\)"
+              "work": "\\(\\begin{aligned}\\int\\dfrac{1+t^{2}}{8+2t^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ =\\int\\dfrac{2\\,dt}{2(4+t^{2})}=\\int\\dfrac{dt}{4+t^{2}}\\end{aligned}\\)"
             },
             {
               "explain": "This is a standard inverse tangent with \\(a=2\\).",

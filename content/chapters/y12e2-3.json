@@ -827,11 +827,11 @@
             },
             {
               "explain": "Find the square of the given root.",
-              "work": "\\(z^{2}=(-1+2i)^{2}=-3-4i\\)"
+              "work": "\\(z^{2}=(-1+2i)^{2}=1-4i-4=-3-4i\\)"
             },
             {
               "explain": "Multiply once more to get the cube.",
-              "work": "\\(z^{3}=(-1+2i)(-3-4i)=11-2i\\)"
+              "work": "\\(\\begin{aligned}z^{3}=(-1+2i)(-3-4i)\\\\ =3+4i-6i+8=11-2i\\end{aligned}\\)"
             },
             {
               "explain": "Substitute these powers into the derivative.",
@@ -839,7 +839,7 @@
             },
             {
               "explain": "Expand and collect real and imaginary parts.",
-              "work": "\\(44-8i-36-48i-28+56i+20=0\\)"
+              "work": "\\(\\begin{aligned}(44-8i)+(-36-48i)+(-28+56i)+20\\\\ \\text{real: }44-36-28+20=0\\\\ \\text{imaginary: }-8-48+56=0\\end{aligned}\\)"
             },
             {
               "explain": "A root of both the polynomial and its derivative is repeated.",
@@ -877,7 +877,7 @@
           "steps": [
             {
               "explain": "All the coefficients of this polynomial are real numbers.",
-              "work": "\\(1,\\ 4,\\ 14,\\ 20,\\ 25\\)"
+              "work": "\\(\\text{coefficients: }1,\\ 4,\\ 14,\\ 20,\\ 25\\in\\mathbb{R}\\)"
             },
             {
               "explain": "Taking the conjugate of a polynomial with real coefficients only affects the variable.",
@@ -952,11 +952,11 @@
             },
             {
               "explain": "For real factors, multiply a conjugate pair of brackets.",
-              "work": "\\((z+1-2i)(z+1+2i)=(z+1)^{2}+4\\)"
+              "work": "\\(\\begin{aligned}(z+1-2i)(z+1+2i)=(z+1)^{2}-(2i)^{2}\\\\ =(z+1)^{2}+4\\end{aligned}\\)"
             },
             {
               "explain": "Expand the result into a real quadratic.",
-              "work": "\\(=z^{2}+2z+5\\)"
+              "work": "\\(=z^{2}+2z+1+4=z^{2}+2z+5\\)"
             },
             {
               "explain": "Both brackets are repeated, so the quadratic appears squared.",
@@ -964,7 +964,7 @@
             },
             {
               "explain": "Check by expanding the square and matching every coefficient.",
-              "work": "\\(z^{4}+4z^{3}+14z^{2}+20z+25\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}(z^{2}+2z+5)^{2}\\\\ =z^{4}+4z^{3}+(4+10)z^{2}+20z+25\\\\ =z^{4}+4z^{3}+14z^{2}+20z+25\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B has each factor only ONCE (degree 2, not 4); C has the wrong signs (roots \\(1\\mp2i\\)); D has the wrong product (4 instead of 5).",
@@ -16239,11 +16239,11 @@
             },
             {
               "explain": "Reduce the large power of \\(\\omega\\) by dividing the index by \\(3\\).",
-              "work": "\\(\\begin{aligned}4040=3\\times 1346+2\\\\ \\omega^{4040}=\\omega^{2}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}3\\times 1346=4038,\\qquad 4040=4038+2\\\\ \\omega^{4040}=(\\omega^{3})^{1346}\\,\\omega^{2}=\\omega^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Put the two results together to get the answer.",
-              "work": "\\(2^{2020}\\,\\omega^{2}\\)"
+              "work": "\\((-2\\omega^{2})^{2020}=2^{2020}\\,\\omega^{2}\\)"
             },
             {
               "explain": "Why not the others: A, B have \\(\\omega\\) (a remainder of 1); A, C have the wrong sign (an even power of \\(-2\\) is positive).",
@@ -16293,11 +16293,11 @@
             },
             {
               "explain": "The modulus of the square gives one more equation.",
-              "work": "\\(a^{2}+b^{2}=\\sqrt{576+100}=26\\)"
+              "work": "\\(\\begin{aligned}|a+bi|^{2}=|-24-10i|\\\\ a^{2}+b^{2}=\\sqrt{(-24)^{2}+(-10)^{2}}=\\sqrt{676}=26\\end{aligned}\\)"
             },
             {
               "explain": "Add and subtract the two equations for the squares.",
-              "work": "\\(\\begin{aligned}2a^{2}=2,\\ a^{2}=1\\\\ 2b^{2}=50,\\ b^{2}=25\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\text{add: }2a^{2}=26+(-24)=2,\\ a^{2}=1\\\\ \\text{subtract: }2b^{2}=26-(-24)=50,\\ b^{2}=25\\end{aligned}\\)"
             },
             {
               "explain": "The product is negative, so the two numbers have opposite signs.",
