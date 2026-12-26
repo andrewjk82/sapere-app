@@ -6909,19 +6909,27 @@
           "hint": "De Moivre: \\(\\arg(z^{n})=n\\arg z\\) BUT a principal argument must lie in \\((-\\pi,\\pi]\\). Multiply first, then subtract multiples of \\(2\\pi\\) until the angle is back in that range.",
           "steps": [
             {
-              "explain": "De Moivre's theorem multiplies the argument by the power.",
-              "work": "\\(\\arg(z^{7})\\equiv7\\times\\dfrac{\\pi}{5}=\\dfrac{7\\pi}{5}\\)"
-            },
-            {
-              "explain": "\\(\\dfrac{7\\pi}{5}=252^{\\circ}\\) is more than \\(\\pi\\) (\\(180^{\\circ}\\)), so it is NOT a principal argument. Subtract one full turn \\(2\\pi=\\dfrac{10\\pi}{5}\\).",
-              "work": "\\(\\dfrac{7\\pi}{5}-2\\pi=\\dfrac{7\\pi}{5}-\\dfrac{10\\pi}{5}=-\\dfrac{3\\pi}{5}\\)"
-            },
-            {
-              "explain": "Check the range: \\(-\\pi<-\\dfrac{3\\pi}{5}\\le\\pi\\) ✓ (\\(-108^{\\circ}\\)). On the unit circle, turning \\(252^{\\circ}\\) anticlockwise lands at the same point as turning \\(108^{\\circ}\\) clockwise.",
-              "work": "\\(\\arg(z^{7})=-\\dfrac{3\\pi}{5}\\)",
+              "explain": "Raising to the power multiplies the argument here.",
+              "work": "\\(\\arg z^{7}=\\dfrac{7\\pi}{5}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><circle cx=\"165.0\" cy=\"131.0\" r=\"80\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><line x1=\"59.0\" y1=\"131.0\" x2=\"271.0\" y2=\"131.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"233.0\" x2=\"165.0\" y2=\"29.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"131.0\" x2=\"264.1\" y2=\"127.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"131.0\" x2=\"264.1\" y2=\"135.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"29.0\" x2=\"161.0\" y2=\"35.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"29.0\" x2=\"169.0\" y2=\"35.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"269.0\" y=\"146.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re</text><text x=\"173.0\" y=\"33.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"131.0\" x2=\"229.7\" y2=\"84.0\" stroke=\"#3b4ea8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"229.7\" cy=\"84.0\" r=\"4.6\" fill=\"#3b4ea8\"/><text x=\"237.7\" y=\"78.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">z</text><line x1=\"165.0\" y1=\"131.0\" x2=\"140.3\" y2=\"207.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"140.3\" cy=\"207.1\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"134.3\" y=\"223.1\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">z<tspan dy=\"-6\" font-size=\"9\">7</tspan></text><polyline points=\"199.0,131.0 199.0,130.5 199.0,129.9 199.0,129.4 198.9,128.9 198.9,128.3 198.8,127.8 198.8,127.3 198.7,126.7 198.7,126.2 198.6,125.7 198.5,125.2 198.4,124.6 198.3,124.1 198.2,123.6 198.1,123.1 197.9,122.5 197.8,122.0 197.6,121.5 197.5,121.0 197.3,120.5 197.2,120.0 197.0,119.5 196.8,119.0 196.6,118.5 196.4,118.0 196.2,117.5 196.0,117.0 195.8,116.5 195.5,116.0 195.3,115.6 195.0,115.1 194.8,114.6 194.5,114.2 194.3,113.7 194.0,113.2 193.7,112.8 193.4,112.3 193.1,111.9 192.8,111.4 192.5,111.0\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"2.6\"/><polyline points=\"217.0,131.0 216.9,133.4 216.8,135.9 216.5,138.3 216.1,140.7 215.6,143.1 214.9,145.5 214.2,147.8 213.3,150.1 212.4,152.4 211.3,154.6 210.2,156.8 208.9,158.9 207.5,160.9 206.1,162.9 204.5,164.8 202.9,166.6 201.2,168.3 199.4,170.0 197.5,171.6 195.6,173.1 193.5,174.5 191.5,175.8 189.3,177.0 187.1,178.1 184.9,179.0 182.6,179.9 180.3,180.7 177.9,181.4 175.5,181.9 173.1,182.4 170.7,182.7 168.3,182.9 165.8,183.0 163.4,183.0 160.9,182.8 158.5,182.6 156.1,182.2 153.7,181.7 151.3,181.2 148.9,180.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"215.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"208.9\" y1=\"118.0\" x2=\"221.1\" y2=\"118.0\" stroke=\"#3b4ea8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"128.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"173.0\" y=\"199.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−</text><text x=\"191.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3π</text><line x1=\"181.8\" y1=\"196.0\" x2=\"200.2\" y2=\"196.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"206.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text></svg>"
               }
+            },
+            {
+              "explain": "This is outside the principal argument range.",
+              "work": "\\(\\dfrac{7\\pi}{5}>\\pi\\)"
+            },
+            {
+              "explain": "Subtract a full turn to bring it inside.",
+              "work": "\\(\\dfrac{7\\pi}{5}-2\\pi\\)"
+            },
+            {
+              "explain": "Use a common denominator for the subtraction.",
+              "work": "\\(\\dfrac{7\\pi-10\\pi}{5}\\)"
+            },
+            {
+              "explain": "State the principal argument of the power.",
+              "work": "\\(-\\dfrac{3\\pi}{5}\\)"
             },
             {
               "explain": "Why not the others: A, \\(-\\dfrac{7\\pi}{5}\\), is below \\(-\\pi\\) (not principal); C and D are not \\(\\dfrac{7\\pi}{5}\\) turned by any multiple of \\(2\\pi\\) (\\(\\dfrac{2\\pi}{5}\\) and \\(\\dfrac{3\\pi}{5}\\) differ from \\(\\dfrac{7\\pi}{5}\\) by \\(\\dfrac{5\\pi}{5}=\\pi\\) and \\(\\dfrac{4\\pi}{5}\\)).",
@@ -9506,16 +9514,24 @@
           "hint": "Euler's form: \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). For \\(e^{-in\\theta}\\) use \\(\\phi=-n\\theta\\) and the facts cosine is EVEN, sine is ODD.",
           "steps": [
             {
-              "explain": "Write \\(e^{in\\theta}\\) with \\(\\phi=n\\theta\\).",
+              "explain": "Write the first exponential in cosine sine form.",
               "work": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "Write \\(e^{-in\\theta}\\) with \\(\\phi=-n\\theta\\): \\(\\cos(-n\\theta)=\\cos n\\theta\\) (even) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\) (odd).",
+              "explain": "Write the second using even and odd properties.",
               "work": "\\(e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Add: the \\(i\\sin n\\theta\\) terms cancel and the cosines double.",
-              "work": "\\(e^{in\\theta}+e^{-in\\theta}=2\\cos n\\theta\\ \\ \\blacksquare\\)"
+              "explain": "Add the two expressions together term by term.",
+              "work": "\\(e^{in\\theta}+e^{-in\\theta}\\)"
+            },
+            {
+              "explain": "The sine terms cancel and cosines double.",
+              "work": "\\(2\\cos n\\theta\\)"
+            },
+            {
+              "explain": "This holds for every integer n chosen.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9548,20 +9564,28 @@
           "hint": "Two ways to evaluate \\((z+z^{-1})^{5}\\): (1) it equals \\((2\\cos\\theta)^{5}\\); (2) expand with the BINOMIAL theorem (coefficients \\(1,5,10,10,5,1\\)) and pair \\(z^{k}+z^{-k}=2\\cos k\\theta\\). Equate them.",
           "steps": [
             {
-              "explain": "Put \\(z=e^{i\\theta}\\). By part (i) with \\(n=1\\), \\(z+z^{-1}=2\\cos\\theta\\), so the left side is \\((2\\cos\\theta)^{5}=32\\cos^{5}\\theta\\).",
-              "work": "\\(\\left(e^{i\\theta}+e^{-i\\theta}\\right)^{5}=(2\\cos\\theta)^{5}=32\\cos^{5}\\theta\\)"
+              "explain": "The left side is a power of twice cosine.",
+              "work": "\\((e^{i\\theta}+e^{-i\\theta})^{5}=32\\cos^{5}\\theta\\)"
             },
             {
-              "explain": "Binomial expansion with coefficients \\(1,5,10,10,5,1\\) (row 5 of Pascal's triangle); \\(e^{i\\theta}\\cdot e^{-i\\theta}=1\\) so the powers combine.",
+              "explain": "Expand the bracket using the binomial theorem here.",
               "work": "\\(e^{5i\\theta}+5e^{3i\\theta}+10e^{i\\theta}+10e^{-i\\theta}+5e^{-3i\\theta}+e^{-5i\\theta}\\)"
             },
             {
-              "explain": "Pair the terms with opposite exponents and use part (i): \\(e^{ik\\theta}+e^{-ik\\theta}=2\\cos k\\theta\\).",
-              "work": "\\(=2\\cos5\\theta+5(2\\cos3\\theta)+10(2\\cos\\theta)=2\\cos5\\theta+10\\cos3\\theta+20\\cos\\theta\\)"
+              "explain": "Group the terms with matching positive and negative powers.",
+              "work": "\\((e^{5i\\theta}+e^{-5i\\theta})+5(e^{3i\\theta}+e^{-3i\\theta})+10(e^{i\\theta}+e^{-i\\theta})\\)"
             },
             {
-              "explain": "Equate and divide by 32: \\(32\\cos^{5}\\theta=2(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta)\\).",
-              "work": "\\(\\cos^{5}\\theta=\\dfrac{2}{32}(\\ldots)=\\dfrac{1}{16}(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta)\\ \\ \\blacksquare\\)"
+              "explain": "Replace each pair using the earlier identity.",
+              "work": "\\(2\\cos5\\theta+10\\cos3\\theta+20\\cos\\theta\\)"
+            },
+            {
+              "explain": "Set this equal to thirty two cosine power.",
+              "work": "\\(32\\cos^{5}\\theta\\)"
+            },
+            {
+              "explain": "Divide both sides by thirty two to finish.",
+              "work": "\\(\\cos^{5}\\theta=\\dfrac1{16}(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta)\\)"
             },
             {
               "explain": "Why not the others: B divides by 8 instead of 16; C wrongly says \\((z+z^{-1})^{5}=z+z^{-1}\\) (powers do not go inside a sum); D uses coefficient 5 instead of 10 for the last pair.",
@@ -9602,20 +9626,28 @@
           "hint": "From part (ii): \\(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta=16\\cos^{5}\\theta\\). Your equation has \\(9\\cos\\theta\\), i.e. \\(10\\cos\\theta-\\cos\\theta\\), so it becomes \\(16\\cos^{5}\\theta-\\cos\\theta=0\\). Factorise — do NOT divide by \\(\\cos\\theta\\).",
           "steps": [
             {
-              "explain": "Rewrite \\(9\\cos\\theta=10\\cos\\theta-\\cos\\theta\\) so the left side contains \\(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta=16\\cos^{5}\\theta\\).",
+              "explain": "Replace the first three terms using part two.",
               "work": "\\(16\\cos^{5}\\theta-\\cos\\theta=0\\)"
             },
             {
-              "explain": "Factorise by taking out \\(\\cos\\theta\\) (dividing would lose the solution \\(\\cos\\theta=0\\)).",
-              "work": "\\(\\cos\\theta\\left(16\\cos^{4}\\theta-1\\right)=0\\)"
+              "explain": "Factor out the common cosine from both terms.",
+              "work": "\\(\\cos\\theta(16\\cos^{4}\\theta-1)=0\\)"
             },
             {
-              "explain": "Difference of squares: \\(16\\cos^{4}\\theta-1=(4\\cos^{2}\\theta-1)(4\\cos^{2}\\theta+1)\\). The second factor is always positive, so only \\(4\\cos^{2}\\theta-1=0\\) can give solutions.",
-              "work": "\\(\\cos\\theta=0\\quad\\text{or}\\quad\\cos^{2}\\theta=\\dfrac{1}{4}\\Rightarrow\\cos\\theta=\\pm\\dfrac{1}{2}\\)"
+              "explain": "The first factor gives a right angle solution.",
+              "work": "\\(\\cos\\theta=0,\\quad\\theta=\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "Solve on \\(0\\le\\theta\\le\\pi\\): \\(\\cos\\theta=0\\Rightarrow\\theta=\\dfrac{\\pi}{2}\\); \\(\\cos\\theta=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{3}\\); \\(\\cos\\theta=-\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{2\\pi}{3}\\).",
-              "work": "\\(\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\dfrac{2\\pi}{3}\\)"
+              "explain": "The second factor gives cosine squared quarter.",
+              "work": "\\(\\cos^{2}\\theta=\\dfrac14\\)"
+            },
+            {
+              "explain": "So cosine takes these two possible values.",
+              "work": "\\(\\cos\\theta=\\pm\\dfrac12\\)"
+            },
+            {
+              "explain": "List the three angles in the given range.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{3},\\dfrac{\\pi}{2},\\dfrac{2\\pi}{3}\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\cos\\theta=\\pm\\dfrac{\\sqrt3}{2}\\); C solves \\(\\cos\\theta=\\pm1\\); D loses \\(\\dfrac{\\pi}{2}\\) by dividing by \\(\\cos\\theta\\).",
@@ -16864,23 +16896,31 @@
           "hint": "The two square roots of any complex number are NEGATIVES of each other: \\(w\\) and \\(-w\\). On the Argand diagram, negating a point reflects it through the origin \\(O\\) (rotates it by \\(180^{\\circ}\\)). Look for the pair that sits on opposite sides of \\(O\\) in a straight line through \\(O\\).",
           "steps": [
             {
-              "explain": "If \\(w^{2}=z\\) then \\((-w)^{2}=z\\) too, so the square roots are \\(w\\) and \\(-w\\): \\(w_{2}=-w_{1}\\).",
-              "work": "\\(w_{1}^{2}=z\\ \\Rightarrow\\ (-w_{1})^{2}=z\\ \\Rightarrow\\ w_{2}=-w_{1}\\)"
-            },
-            {
-              "explain": "Geometrically \\(-w\\) is the point obtained by going from \\(w\\) straight through \\(O\\) to the same distance on the other side (rotation by \\(\\pi\\) about \\(O\\)). So the two roots and \\(O\\) are COLLINEAR with \\(O\\) in the middle (the midpoint).",
-              "work": "\\(w_{1}+w_{2}=0\\ \\Rightarrow\\ O=\\text{midpoint of }w_{1}w_{2}\\)"
-            },
-            {
-              "explain": "Test each pair using the diagram: A (on the negative imaginary axis) and D (on the positive real axis) are not opposite; B (below the axis, right) and C (below the axis, left) have the SAME vertical side, so one cannot be minus the other; B (right, below) and E (right, above) are both on the right of \\(O\\).",
-              "work": "\\(A,D\\ \\times\\qquad B,C\\ \\times\\qquad B,E\\ \\times\\)"
-            },
-            {
-              "explain": "C is to the LEFT of \\(O\\) and BELOW the real axis; E is to the RIGHT of \\(O\\) and ABOVE it — they are reflections of each other through \\(O\\), so \\(E=-C\\) (the line \\(CE\\) passes through \\(O\\)).",
-              "work": "\\(C\\ \\text{and}\\ E:\\ E=-C\\ \\checkmark\\)",
+              "explain": "Both square roots of z are negatives.",
+              "work": "\\(w_{2}=-w_{1}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"125.0\" x2=\"350.0\" y2=\"125.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"258.0\" x2=\"190.0\" y2=\"16.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"125.0\" x2=\"342.2\" y2=\"120.5\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"125.0\" x2=\"342.2\" y2=\"129.5\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"16.0\" x2=\"185.5\" y2=\"23.8\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"16.0\" x2=\"194.5\" y2=\"23.8\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"348.0\" y=\"117.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Rez</text><text x=\"184.0\" y=\"14.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Imz</text><text x=\"181.0\" y=\"141.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><line x1=\"98.0\" y1=\"171.0\" x2=\"282.0\" y2=\"79.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><line x1=\"190.0\" y1=\"125.0\" x2=\"282.0\" y2=\"79.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"125.0\" x2=\"98.0\" y2=\"171.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"83.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\"></text><circle cx=\"98.0\" cy=\"171.0\" r=\"5.2\" fill=\"#dc2626\"/><text x=\"94.0\" y=\"159.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"282.0\" cy=\"79.0\" r=\"5.2\" fill=\"#dc2626\"/><text x=\"290.0\" y=\"75.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"282.0\" cy=\"125.0\" r=\"4\" fill=\"#d97706\"/><text x=\"292.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"282.0\" cy=\"161.8\" r=\"4\" fill=\"#d97706\"/><text x=\"292.0\" y=\"175.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"190.0\" cy=\"198.6\" r=\"4\" fill=\"#d97706\"/><text x=\"202.0\" y=\"202.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"34.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">E = −C</text></svg>"
               }
+            },
+            {
+              "explain": "So their sum is zero in the plane.",
+              "work": "\\(w_{1}+w_{2}=0\\)"
+            },
+            {
+              "explain": "The origin is the midpoint between the roots.",
+              "work": "\\(O=\\text{midpoint}\\)"
+            },
+            {
+              "explain": "Check each pair of points for this property.",
+              "work": "\\(A,D\\ \\times,\\ B,C\\ \\times,\\ B,E\\ \\times\\)"
+            },
+            {
+              "explain": "Only this pair is symmetric about the origin.",
+              "work": "\\(E=-C\\)"
+            },
+            {
+              "explain": "State the pair that could be roots.",
+              "work": "\\(C\\ \\text{and}\\ E\\)"
             },
             {
               "explain": "Why not the others: roots must be opposite points through \\(O\\); the other three pairs do not have that property, so only “\\(C\\) and \\(E\\)” is possible.",
@@ -16915,16 +16955,24 @@
           "hint": "\\(\\omega\\) satisfies \\(\\omega^{3}=1\\), so \\(\\omega^{3}-1=0\\). Factorise the difference of cubes \\(a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2})\\). Since \\(\\omega\\ne1\\), the factor \\(\\omega-1\\) is NOT zero, so the other factor must be.",
           "steps": [
             {
-              "explain": "Cube roots of unity satisfy \\(z^{3}=1\\), so \\(\\omega^{3}-1=0\\).",
+              "explain": "Omega is a cube root so cubes to one.",
               "work": "\\(\\omega^{3}-1=0\\)"
             },
             {
-              "explain": "Factorise (difference of cubes).",
+              "explain": "Factorise the difference of cubes into two.",
               "work": "\\((\\omega-1)(\\omega^{2}+\\omega+1)=0\\)"
             },
             {
-              "explain": "\\(\\omega\\) is NON-REAL, so \\(\\omega\\ne1\\) and therefore \\(\\omega-1\\ne0\\). A product is zero only if a factor is zero, so the second factor must be zero.",
-              "work": "\\(1+\\omega+\\omega^{2}=0\\ \\ \\blacksquare\\)"
+              "explain": "The root is non real so not one.",
+              "work": "\\(\\omega\\ne1\\)"
+            },
+            {
+              "explain": "Therefore the other factor must equal zero.",
+              "work": "\\(\\omega^{2}+\\omega+1=0\\)"
+            },
+            {
+              "explain": "This is the required identity to show.",
+              "work": "\\(1+\\omega+\\omega^{2}=0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16957,20 +17005,28 @@
           "hint": "Use \\(1+\\omega+\\omega^{2}=0\\) to simplify INSIDE the bracket first: \\(1+3\\omega+\\omega^{2}=(1+\\omega+\\omega^{2})+2\\omega\\). Then square and use \\(\\omega^{3}=1\\).",
           "steps": [
             {
-              "explain": "Split off a zero: \\(1+3\\omega+\\omega^{2}=(1+\\omega+\\omega^{2})+2\\omega=0+2\\omega\\).",
+              "explain": "Use the sum being zero to simplify first.",
+              "work": "\\(1+\\omega^{2}=-\\omega\\)"
+            },
+            {
+              "explain": "Simplify the first bracket with this fact.",
               "work": "\\(1+3\\omega+\\omega^{2}=2\\omega\\)"
             },
             {
-              "explain": "Square: \\((2\\omega)^{2}=4\\omega^{2}\\).",
-              "work": "\\(\\left(1+3\\omega+\\omega^{2}\\right)^{2}=4\\omega^{2}\\)"
+              "explain": "Square it to get the first value.",
+              "work": "\\((2\\omega)^{2}=4\\omega^{2}\\)"
             },
             {
-              "explain": "Similarly \\(1+\\omega+3\\omega^{2}=(1+\\omega+\\omega^{2})+2\\omega^{2}=2\\omega^{2}\\).",
+              "explain": "Simplify the second bracket in the same way.",
               "work": "\\(1+\\omega+3\\omega^{2}=2\\omega^{2}\\)"
             },
             {
-              "explain": "Square and use \\(\\omega^{3}=1\\) to reduce \\(\\omega^{4}=\\omega^{3}\\cdot\\omega=\\omega\\).",
-              "work": "\\(\\left(1+\\omega+3\\omega^{2}\\right)^{2}=4\\omega^{4}=4\\omega\\)"
+              "explain": "Square it and reduce using cube one.",
+              "work": "\\(4\\omega^{4}=4\\omega\\)"
+            },
+            {
+              "explain": "State both of the simplified expressions found.",
+              "work": "\\(4\\omega^{2},\\ 4\\omega\\)"
             },
             {
               "explain": "Why not the others: B swaps the two results; C and D make arithmetic slips (\\(\\left(2\\omega\\right)^{2}\\ne2\\omega^{2}\\)).",
@@ -17011,16 +17067,24 @@
           "hint": "Use part (ii): the two squares are \\(4\\omega^{2}\\) and \\(4\\omega\\). Then factor \\(4\\) and use \\(1+\\omega+\\omega^{2}=0\\).",
           "steps": [
             {
-              "explain": "From (ii) the two terms are \\(4\\omega^{2}\\) and \\(4\\omega\\).",
+              "explain": "Add the two simplified squares found before.",
               "work": "\\(4\\omega^{2}+4\\omega\\)"
             },
             {
-              "explain": "Factor out 4.",
-              "work": "\\(=4\\left(\\omega+\\omega^{2}\\right)\\)"
+              "explain": "Take out the common factor of four.",
+              "work": "\\(4(\\omega+\\omega^{2})\\)"
             },
             {
-              "explain": "From (i), \\(\\omega+\\omega^{2}=-1\\).",
-              "work": "\\(=4(-1)=-4\\)"
+              "explain": "Use the sum identity of the roots.",
+              "work": "\\(\\omega+\\omega^{2}=-1\\)"
+            },
+            {
+              "explain": "Substitute this value into the expression found.",
+              "work": "\\(4\\times(-1)\\)"
+            },
+            {
+              "explain": "State the value of the sum required.",
+              "work": "\\(-4\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign; C uses \\(\\omega+\\omega^{2}=0\\); D is the product from part (iv), not the sum.",
@@ -17061,12 +17125,24 @@
           "hint": "Use part (ii) again: multiply \\(4\\omega^{2}\\) and \\(4\\omega\\), then use \\(\\omega^{3}=1\\).",
           "steps": [
             {
-              "explain": "Multiply the two simplified results.",
-              "work": "\\(4\\omega^{2}\\times4\\omega=16\\omega^{3}\\)"
+              "explain": "Multiply the two simplified squares found before.",
+              "work": "\\(4\\omega^{2}\\times4\\omega\\)"
             },
             {
-              "explain": "\\(\\omega\\) is a cube root of unity: \\(\\omega^{3}=1\\).",
-              "work": "\\(16\\omega^{3}=16\\times1=16\\)"
+              "explain": "Multiply the numbers and add the powers.",
+              "work": "\\(16\\omega^{3}\\)"
+            },
+            {
+              "explain": "Use the fact that the cube is one.",
+              "work": "\\(\\omega^{3}=1\\)"
+            },
+            {
+              "explain": "Substitute this value into the product found.",
+              "work": "\\(16\\times1\\)"
+            },
+            {
+              "explain": "State the value of the product required.",
+              "work": "\\(16\\)"
             },
             {
               "explain": "Why not the others: B has a wrong sign; C forgets that \\(4\\times4=16\\); D forgets that \\(\\omega^{3}=1\\) (it leaves \\(\\omega\\) in the answer). Note: the sum is \\(-4\\) and the product \\(16\\), so these two squares are the roots of \\(t^{2}+4t+16=0\\).",

@@ -1221,15 +1221,27 @@
           "hint": "Make \\(x\\) the subject first: \\(x=2\\tan^{-1}t\\). Then differentiate using \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\).",
           "steps": [
             {
-              "explain": "Double both sides and take \\(\\tan^{-1}\\): \\(\\dfrac{x}{2}=\\tan^{-1}t\\).",
+              "explain": "Make x the subject from the definition of t.",
               "work": "\\(x=2\\tan^{-1}t\\)"
             },
             {
-              "explain": "Differentiate: \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\), and the constant 2 stays in front.",
-              "work": "\\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^{2}}\\ \\ \\blacksquare\\)"
+              "explain": "Differentiate both sides with respect to t here.",
+              "work": "\\(\\dfrac{dx}{dt}=2\\times\\dfrac{1}{1+t^{2}}\\)"
             },
             {
-              "explain": "(Alternatively \\(\\dfrac{dt}{dx}=\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}=\\dfrac{1}{2}(1+t^{2})\\), then flip.) Why not the others: B puts the 2 under \\(t\\); C forgets the factor 2 from \\(\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}\\); D integrates instead of using the inverse-tan derivative.",
+              "explain": "Simplify the expression to the required form.",
+              "work": "\\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Check the value at t equal zero.",
+              "work": "\\(\\dfrac{dx}{dt}=2\\)"
+            },
+            {
+              "explain": "This proves the result that was asked.",
+              "work": "\\(\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B puts the 2 under \\(t\\); C forgets the factor 2 from \\(\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}\\); D integrates instead of using the inverse-tan derivative.",
               "work": ""
             }
           ],
@@ -1263,16 +1275,24 @@
           "hint": "Use \\(1+\\tan^{2}\\theta=\\sec^{2}\\theta=\\dfrac{1}{\\cos^{2}\\theta}\\) and \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\) with \\(\\theta=\\dfrac{x}{2}\\), then the double-angle formula \\(\\sin x=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Denominator: \\(1+\\tan^{2}\\dfrac{x}{2}=\\sec^{2}\\dfrac{x}{2}=\\dfrac{1}{\\cos^{2}\\dfrac{x}{2}}\\). Dividing by it multiplies by \\(\\cos^{2}\\dfrac{x}{2}\\).",
-              "work": "\\(\\dfrac{2\\tan\\dfrac{x}{2}}{\\sec^{2}\\dfrac{x}{2}}=2\\tan\\dfrac{x}{2}\\cos^{2}\\dfrac{x}{2}\\)"
+              "explain": "Replace one plus tangent squared by secant squared.",
+              "work": "\\(\\dfrac{2\\tan\\dfrac x2}{\\sec^{2}\\dfrac x2}\\)"
             },
             {
-              "explain": "Replace \\(\\tan\\dfrac{x}{2}=\\dfrac{\\sin\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\); one \\(\\cos\\dfrac{x}{2}\\) cancels.",
-              "work": "\\(=2\\cdot\\dfrac{\\sin\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\cdot\\cos^{2}\\dfrac{x}{2}=2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\)"
+              "explain": "Write division by secant as multiplying cosine.",
+              "work": "\\(2\\tan\\dfrac{x}{2}\\cos^{2}\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Double-angle formula \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\) with \\(\\theta=\\dfrac{x}{2}\\).",
-              "work": "\\(=\\sin x\\ \\ \\blacksquare\\)"
+              "explain": "Write tangent as sine over cosine here.",
+              "work": "\\(2\\dfrac{\\sin\\dfrac x2}{\\cos\\dfrac x2}\\cos^{2}\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Cancel one factor of cosine from expression.",
+              "work": "\\(2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Use the double angle formula for sine.",
+              "work": "\\(\\sin x\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\sin^{2}\\) instead of \\(\\cos^{2}\\); C cancels wrongly; D forgets one power of \\(\\cos\\dfrac{x}{2}\\).",
@@ -1313,20 +1333,28 @@
           "hint": "Use \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\) (parts (i),(ii)). Limits: \\(x=0\\Rightarrow t=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\). Then complete the square in the denominator.",
           "steps": [
             {
-              "explain": "Substitute: \\(1+k\\sin x=\\dfrac{1+t^{2}+2kt}{1+t^{2}}\\); multiply by \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\): the \\((1+t^{2})\\) cancels.",
-              "work": "\\(\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+k\\sin x}=\\int_{0}^{1}\\dfrac{2\\,dt}{t^{2}+2kt+1}\\)"
+              "explain": "Use the half angle substitution for the integral.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}},\\ t:0\\to1\\)"
             },
             {
-              "explain": "Complete the square: \\(t^{2}+2kt+1=(t+k)^{2}+(1-k^{2})\\), where \\(1-k^{2}>0\\) because \\(0<k<1\\). Let \\(s^{2}=1-k^{2}\\).",
-              "work": "\\(=\\int_{0}^{1}\\dfrac{2\\,dt}{(t+k)^{2}+s^{2}}=\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{t+k}{s}\\right]_{0}^{1}\\)"
+              "explain": "Simplify the integrand after making this substitution.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{t^{2}+2kt+1}\\)"
             },
             {
-              "explain": "Evaluate: \\(\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{1+k}{s}-\\tan^{-1}\\dfrac{k}{s}\\right]\\). Use \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\).",
-              "work": "\\(\\tan(A-B)=\\dfrac{\\dfrac{1+k}{s}-\\dfrac{k}{s}}{1+\\dfrac{k(1+k)}{s^{2}}}=\\dfrac{\\dfrac{1}{s}}{\\dfrac{1-k^{2}+k+k^{2}}{s^{2}}}=\\dfrac{s}{1+k}\\)"
+              "explain": "Complete the square, writing s for this root.",
+              "work": "\\((t+k)^{2}+s^{2},\\quad s=\\sqrt{1-k^{2}}\\)"
             },
             {
-              "explain": "\\(\\dfrac{s}{1+k}=\\dfrac{\\sqrt{(1-k)(1+k)}}{1+k}=\\sqrt{\\dfrac{1-k}{1+k}}\\).",
-              "work": "\\(\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+k\\sin x}=\\dfrac{2}{\\sqrt{1-k^{2}}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\ \\ \\blacksquare\\)"
+              "explain": "Integrate using the inverse tangent standard form.",
+              "work": "\\(\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{t+k}{s}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Combine two inverse tangents with the difference formula.",
+              "work": "\\(\\tan(A-B)=\\dfrac{\\dfrac{1}{s}}{\\dfrac{1-k^{2}+k+k^{2}}{s^{2}}}\\)"
+            },
+            {
+              "explain": "Simplify this to the given expression required.",
+              "work": "\\(\\dfrac{2}{\\sqrt{1-k^{2}}}\\tan^{-1}\\sqrt{\\dfrac{1-k}{1+k}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor 2 in \\(dx\\); C uses upper limit \\(\\infty\\) (that is \\(x=\\pi\\)); D uses \\(\\cos x\\) instead of \\(\\sin x\\) in the \\(t\\)-formula.",

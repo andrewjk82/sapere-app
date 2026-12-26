@@ -1060,24 +1060,24 @@
           "hint": "For \\(P\\Rightarrow Q\\) the contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate each. Here \\(Q\\) is already a negative (“do not like cycling”), so negating it gives “like cycling”.",
           "steps": [
             {
-              "explain": "Name the parts: \\(P\\): “I like walking”; \\(Q\\): “I do not like cycling”.",
-              "work": "\\(P\\Rightarrow Q\\ \\ \\text{ where }P=\\text{like walking},\\ Q=\\text{do not like cycling}\\)"
+              "explain": "Name the two parts of the given implication.",
+              "work": "\\(P:\\ \\text{like walking},\\ Q:\\ \\text{not like cycling}\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\) (it always has the same truth value as the original).",
+              "explain": "The contrapositive negates both and swaps them.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate \\(Q\\): not (do not like cycling) \\(=\\) “I like cycling” (two negatives cancel).",
-              "work": "\\(\\neg Q=\\text{I like cycling}\\)"
+              "explain": "Negate the statement about not liking cycling.",
+              "work": "\\(\\neg Q:\\ \\text{I like cycling}\\)"
             },
             {
-              "explain": "Negate \\(P\\): not (like walking) \\(=\\) “I do not like walking”.",
-              "work": "\\(\\neg P=\\text{I do not like walking}\\)"
+              "explain": "Negate the statement about liking walking here.",
+              "work": "\\(\\neg P:\\ \\text{I do not like walking}\\)"
             },
             {
-              "explain": "Assemble: swap the order.",
-              "work": "\\(\\text{If I like cycling, then I do not like walking.}\\)"
+              "explain": "Put the negations together as one sentence.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
               "explain": "Why not the others: A negates \\(P\\) but leaves \\(Q\\) un-negated; B negates \\(Q\\) but leaves \\(P\\) un-negated; C is the CONVERSE \\(Q\\Rightarrow P\\) (swapped but not negated).",
@@ -1118,28 +1118,24 @@
           "hint": "Read each statement aloud: \\(\\forall x\\,\\exists y\\) means “for EVERY natural \\(x\\) there is at least one natural \\(y\\) that works”. Solve for \\(y\\) and ask whether it is always a natural number.",
           "steps": [
             {
-              "explain": "\\(\\forall\\) = “for all”, \\(\\exists\\) = “there exists”. Natural numbers are \\(1,2,3,\\dots\\).",
-              "work": "\\(\\forall x\\ \\exists y:\\ \\text{every }x\\text{ needs a natural partner }y\\)"
+              "explain": "Check whether a partner exists for each x.",
+              "work": "\\(\\forall x\\,\\exists y\\)"
             },
             {
-              "explain": "A: \\(x-y=0\\Rightarrow y=x\\). Take \\(y=x\\) — always a natural number. TRUE.",
-              "work": "\\(y=x\\ \\checkmark\\)"
+              "explain": "Test the choices y equal to x here.",
+              "work": "\\(y=x\\ \\text{natural}\\)"
             },
             {
-              "explain": "B: \\(3x-y=0\\Rightarrow y=3x\\). A natural number times 3 is natural. TRUE.",
-              "work": "\\(y=3x\\ \\checkmark\\)"
+              "explain": "Test the choice y equal three x too.",
+              "work": "\\(y=3x\\ \\text{natural}\\)"
             },
             {
-              "explain": "C: \\(x-3y=0\\Rightarrow y=\\dfrac{x}{3}\\). This is natural only when \\(3\\mid x\\). For \\(x=1\\) we would need \\(y=\\dfrac{1}{3}\\), which is NOT natural, so “for every \\(x\\)” fails. FALSE (counterexample \\(x=1\\)).",
-              "work": "\\(x=1\\ \\Rightarrow\\ y=\\dfrac{1}{3}\\notin\\mathbb{N}\\ \\ \\times\\)"
+              "explain": "Test the first option with x equal one.",
+              "work": "\\(y=\\dfrac13\\notin\\mathbb{N}\\)"
             },
             {
-              "explain": "D: \\(\\exists x\\,\\exists y\\,(x+y=8)\\) only needs ONE pair, e.g. \\(x=3,\\ y=5\\). TRUE.",
-              "work": "\\(3+5=8\\ \\checkmark\\)"
-            },
-            {
-              "explain": "So the only FALSE statement is C.",
-              "work": ""
+              "explain": "So that statement is false for some x.",
+              "work": "\\(\\text{false statement}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -1176,16 +1172,24 @@
           "hint": "For \\(P\\Rightarrow Q\\): the CONVERSE is \\(Q\\Rightarrow P\\) — just swap the two parts (no negating).",
           "steps": [
             {
-              "explain": "Identify the parts.",
-              "work": "\\(P:\\ n\\text{ is divisible by }16;\\qquad Q:\\ n\\text{ is divisible by }4\\)"
+              "explain": "Name the two parts of the given conditional here.",
+              "work": "\\(P:\\ 16\\mid n,\\quad Q:\\ 4\\mid n\\)"
             },
             {
-              "explain": "The converse swaps hypothesis and conclusion: \\(Q\\Rightarrow P\\).",
-              "work": "\\(Q\\Rightarrow P:\\ \\text{If }n\\text{ is divisible by }4\\text{ then }n\\text{ is divisible by }16\\)"
+              "explain": "The converse swaps the order of both parts.",
+              "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Note the converse is FALSE here (\\(n=4\\) is divisible by 4 but not by 16) — a converse need not have the same truth value as the original statement.",
-              "work": "\\(n=4:\\ 4\\mid4\\ \\text{but}\\ 16\\nmid4\\)"
+              "explain": "Write the swapped sentence in plain words here.",
+              "work": "\\(4\\mid n\\Rightarrow16\\mid n\\)"
+            },
+            {
+              "explain": "Check with n four that it can fail.",
+              "work": "\\(4\\mid4\\ \\text{but}\\ 16\\nmid4\\)"
+            },
+            {
+              "explain": "So the converse is not always true.",
+              "work": "\\(\\text{converse}\\)"
             },
             {
               "explain": "Why not the others: B is the INVERSE \\(\\neg P\\Rightarrow\\neg Q\\); C is the CONTRAPOSITIVE \\(\\neg Q\\Rightarrow\\neg P\\); D is the NEGATION \\(P\\wedge\\neg Q\\).",
@@ -1226,16 +1230,24 @@
           "hint": "The negation of an “if … then …” statement is the situation where it FAILS: the “if” part is TRUE but the “then” part is FALSE. So \\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\).",
           "steps": [
             {
-              "explain": "\\(P\\Rightarrow Q\\) is false only when \\(P\\) is true and \\(Q\\) is false.",
-              "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\ \\text{and}\\ \\neg Q\\)"
+              "explain": "The negation of an implication keeps the condition.",
+              "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "Keep \\(P\\) as it is and negate \\(Q\\).",
-              "work": "\\(P:\\ n\\text{ divisible by }16;\\qquad\\neg Q:\\ n\\text{ NOT divisible by }4\\)"
+              "explain": "The condition is divisibility by sixteen here.",
+              "work": "\\(P:\\ 16\\mid n\\)"
             },
             {
-              "explain": "Join with “and” (the negation is NOT an “if … then” statement).",
-              "work": "\\(n\\text{ is divisible by 16 and }n\\text{ is not divisible by 4}\\)"
+              "explain": "The conclusion is replaced by its opposite.",
+              "work": "\\(\\neg Q:\\ 4\\nmid n\\)"
+            },
+            {
+              "explain": "Join both using the word and between them.",
+              "work": "\\(16\\mid n\\wedge4\\nmid n\\)"
+            },
+            {
+              "explain": "State this as the required negation sentence.",
+              "work": "\\(P\\wedge\\neg Q\\)"
             },
             {
               "explain": "Why not the others: B negates the wrong part; C is the inverse (still an implication); D is the contrapositive (logically EQUIVALENT to the original, not its negation).",
@@ -15564,20 +15576,28 @@
           "hint": "Use the TWO-variable AM–GM \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) (for \\(x,y\\ge0\\)) THREE times: on \\((a,b)\\), on \\((c,d)\\), then on the two square roots \\(\\sqrt{ab}\\) and \\(\\sqrt{cd}\\).",
           "steps": [
             {
-              "explain": "Proof of the 2-variable result: \\((\\sqrt x-\\sqrt y)^{2}\\ge0\\Rightarrow x+y\\ge2\\sqrt{xy}\\). Apply to \\(a,b\\) and to \\(c,d\\).",
-              "work": "\\(\\dfrac{a+b}{2}\\ge\\sqrt{ab},\\qquad\\dfrac{c+d}{2}\\ge\\sqrt{cd}\\)"
+              "explain": "Apply the mean inequality to each pair separately.",
+              "work": "\\(\\dfrac{a+b}{2}\\ge\\sqrt{ab},\\ \\dfrac{c+d}{2}\\ge\\sqrt{cd}\\)"
             },
             {
-              "explain": "Add these and divide by 2 (the inequality direction is preserved when adding \\(\\ge\\)).",
-              "work": "\\(\\dfrac{a+b+c+d}{4}=\\dfrac{1}{2}\\left(\\dfrac{a+b}{2}+\\dfrac{c+d}{2}\\right)\\ge\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}\\)"
+              "explain": "Write the four term mean as a mean of means.",
+              "work": "\\(\\dfrac{a+b+c+d}{4}=\\dfrac12\\left(\\dfrac{a+b}{2}+\\dfrac{c+d}{2}\\right)\\)"
             },
             {
-              "explain": "Apply AM–GM again to the two positive numbers \\(\\sqrt{ab}\\) and \\(\\sqrt{cd}\\).",
-              "work": "\\(\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}\\ge\\sqrt{\\sqrt{ab}\\cdot\\sqrt{cd}}=\\sqrt{\\sqrt{abcd}}=\\sqrt[4]{abcd}\\)"
+              "explain": "Use the two inequalities inside the bracket here.",
+              "work": "\\(\\ge\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}\\)"
             },
             {
-              "explain": "Chain the two inequalities.",
-              "work": "\\(\\dfrac{a+b+c+d}{4}\\ge\\sqrt[4]{abcd}\\ \\ \\blacksquare\\)"
+              "explain": "Apply the mean inequality once more to these.",
+              "work": "\\(\\ge\\sqrt{\\sqrt{ab}\\sqrt{cd}}\\)"
+            },
+            {
+              "explain": "Simplify the nested square roots of the product.",
+              "work": "\\(\\sqrt[4]{abcd}\\)"
+            },
+            {
+              "explain": "So the four variable inequality is proven.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B applies AM–GM and then gets \\(\\sqrt{ab}\\sqrt{cd}\\) (the product, not its square root); C reverses the inequality; D loses the factor \\(\\dfrac{1}{2}\\) and so would give a false inequality.",
@@ -23118,28 +23138,32 @@
           "hint": "Three steps: (1) TEST \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) PROVE it for \\(n=k+1\\) by adding the NEXT term \\((k+1)\\ln\\dfrac{k+2}{k+1}\\) to the assumed sum. Use \\(a\\ln b=\\ln b^{a}\\) and \\(\\ln A+\\ln B=\\ln AB\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\): LHS \\(=1\\cdot\\ln\\dfrac{2}{1}=\\ln2\\). RHS \\(=\\ln\\dfrac{2^{1}}{1!}=\\ln2\\). Equal ✓.",
-              "work": "\\(\\text{LHS}=\\ln2=\\text{RHS}\\)"
+              "explain": "Check the statement for n equal to one first.",
+              "work": "\\(\\ln2=\\ln\\dfrac{2^{1}}{1!}\\)"
             },
             {
-              "explain": "Assume \\(P(k)\\): the sum of the first \\(k\\) terms is \\(\\ln\\dfrac{(k+1)^{k}}{k!}\\).",
+              "explain": "Assume the statement is true for value k.",
               "work": "\\(S_{k}=\\ln\\dfrac{(k+1)^{k}}{k!}\\)"
             },
             {
-              "explain": "To prove \\(P(k+1)\\) we must show \\(S_{k+1}=\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\). The extra term (the \\((k+1)\\)th) is \\((k+1)\\ln\\dfrac{k+2}{k+1}\\).",
+              "explain": "Add the next term of the series on.",
               "work": "\\(S_{k+1}=S_{k}+(k+1)\\ln\\dfrac{k+2}{k+1}\\)"
             },
             {
-              "explain": "Substitute the assumption and move the multiplier into the log: \\((k+1)\\ln\\dfrac{k+2}{k+1}=\\ln\\left(\\dfrac{k+2}{k+1}\\right)^{k+1}\\).",
-              "work": "\\(S_{k+1}=\\ln\\dfrac{(k+1)^{k}}{k!}+\\ln\\dfrac{(k+2)^{k+1}}{(k+1)^{k+1}}\\)"
+              "explain": "Move the coefficient into the logarithm power.",
+              "work": "\\(\\ln\\dfrac{(k+2)^{k+1}}{(k+1)^{k+1}}\\)"
             },
             {
-              "explain": "Add the logs by MULTIPLYING the arguments; then cancel \\((k+1)^{k}\\) with \\((k+1)^{k+1}\\) (leaving \\(\\dfrac{1}{k+1}\\)) and use \\(k!\\,(k+1)=(k+1)!\\).",
-              "work": "\\(=\\ln\\dfrac{(k+1)^{k}(k+2)^{k+1}}{k!\\,(k+1)^{k+1}}=\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\)"
+              "explain": "Combine the logarithms into one fraction here.",
+              "work": "\\(\\ln\\dfrac{(k+1)^{k}(k+2)^{k+1}}{k!\\,(k+1)^{k+1}}\\)"
             },
             {
-              "explain": "This is \\(P(k+1)\\). So \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so by mathematical induction \\(P(n)\\) holds for all \\(n\\ge1\\). ∎",
-              "work": "\\(P(1)\\ \\text{and}\\ P(k)\\Rightarrow P(k+1)\\ \\Rightarrow\\ P(n)\\ \\forall n\\ge1\\)"
+              "explain": "Cancel powers of k plus one in fraction.",
+              "work": "\\(\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\)"
+            },
+            {
+              "explain": "So the statement holds for all positive n.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [

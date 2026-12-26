@@ -7625,31 +7625,31 @@
           "hint": "SHM: depth \\(=\\) centre \\(\\pm\\) amplitude \\(\\times\\cos\\) (or \\(\\sin\\)). Find the centre \\(=\\dfrac{16+28}{2}\\), amplitude \\(=\\dfrac{28-16}{2}\\), and the period (low to high is HALF a period). Measure \\(t\\) from low tide (10 a.m.), where cosine starts at its minimum.",
           "steps": [
             {
-              "explain": "Centre of motion \\(=\\dfrac{16+28}{2}=22\\) m; amplitude \\(=\\dfrac{28-16}{2}=6\\) m.",
-              "work": "\\(\\text{centre}=22,\\qquad a=6\\)"
-            },
-            {
-              "explain": "Low tide (10 a.m.) to high tide (4 p.m.) is 6 hours = HALF a period, so the period is \\(T=12\\) h and \\(n=\\dfrac{2\\pi}{T}=\\dfrac{\\pi}{6}\\).",
-              "work": "\\(T=12,\\qquad n=\\dfrac{\\pi}{6}\\)"
-            },
-            {
-              "explain": "Let \\(t\\) = hours after 10 a.m. At \\(t=0\\) the depth is lowest, so use \\(-\\cos\\): \\(d=22-6\\cos\\dfrac{\\pi t}{6}\\). Check: \\(t=0\\Rightarrow16\\) ✓; \\(t=6\\Rightarrow28\\) ✓.",
-              "work": "\\(d(t)=22-6\\cos\\left(\\dfrac{\\pi t}{6}\\right)\\)",
+              "explain": "Find the centre and amplitude of the tide.",
+              "work": "\\(c=22,\\ a=6\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"50.0\" y1=\"215.0\" x2=\"401.0\" y2=\"215.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"50.0\" y2=\"85.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"401.0\" y1=\"215.0\" x2=\"394.1\" y2=\"211.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"401.0\" y1=\"215.0\" x2=\"394.1\" y2=\"219.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"85.0\" x2=\"46.0\" y2=\"91.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"85.0\" x2=\"54.0\" y2=\"91.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"401.0\" y=\"247.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">t (hours after 10 a.m.)</text><text x=\"58.0\" y=\"83.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">depth (m)</text><polyline points=\"50.0,176.0 52.6,175.9 55.2,175.8 57.8,175.5 60.4,175.1 63.0,174.7 65.6,174.1 68.2,173.4 70.8,172.6 73.4,171.7 76.0,170.8 78.6,169.7 81.2,168.6 83.8,167.3 86.4,166.0 89.0,164.6 91.6,163.1 94.2,161.5 96.8,159.9 99.4,158.2 102.0,156.5 104.6,154.7 107.2,152.9 109.8,151.0 112.4,149.1 115.0,147.1 117.6,145.1 120.2,143.1 122.8,141.1 125.4,139.0 128.0,137.0 130.6,135.0 133.2,132.9 135.8,130.9 138.4,128.9 141.0,126.9 143.6,124.9 146.2,123.0 148.8,121.1 151.4,119.3 154.0,117.5 156.6,115.8 159.2,114.1 161.8,112.5 164.4,110.9 167.0,109.4 169.6,108.0 172.2,106.7 174.8,105.4 177.4,104.3 180.0,103.2 182.6,102.3 185.2,101.4 187.8,100.6 190.4,99.9 193.0,99.3 195.6,98.9 198.2,98.5 200.8,98.2 203.4,98.1 206.0,98.0 208.6,98.1 211.2,98.2 213.8,98.5 216.4,98.9 219.0,99.3 221.6,99.9 224.2,100.6 226.8,101.4 229.4,102.3 232.0,103.2 234.6,104.3 237.2,105.4 239.8,106.7 242.4,108.0 245.0,109.4 247.6,110.9 250.2,112.5 252.8,114.1 255.4,115.8 258.0,117.5 260.6,119.3 263.2,121.1 265.8,123.0 268.4,124.9 271.0,126.9 273.6,128.9 276.2,130.9 278.8,132.9 281.4,135.0 284.0,137.0 286.6,139.0 289.2,141.1 291.8,143.1 294.4,145.1 297.0,147.1 299.6,149.1 302.2,151.0 304.8,152.9 307.4,154.7 310.0,156.5 312.6,158.2 315.2,159.9 317.8,161.5 320.4,163.1 323.0,164.6 325.6,166.0 328.2,167.3 330.8,168.6 333.4,169.7 336.0,170.8 338.6,171.7 341.2,172.6 343.8,173.4 346.4,174.1 349.0,174.7 351.6,175.1 354.2,175.5 356.8,175.8 359.4,175.9 362.0,176.0 364.6,175.9 367.2,175.8 369.8,175.5 372.4,175.1\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"124.0\" x2=\"375.0\" y2=\"124.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 4\"/><text x=\"44.0\" y=\"128.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">24</text><line x1=\"144.9\" y1=\"124.0\" x2=\"144.9\" y2=\"215.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"144.9\" cy=\"124.0\" r=\"5\" fill=\"#047857\"/><text x=\"148.9\" y=\"245.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">t ≈ 3.65 h</text><line x1=\"47.0\" y1=\"176.0\" x2=\"53.0\" y2=\"176.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"180.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">16</text><line x1=\"47.0\" y1=\"137.0\" x2=\"53.0\" y2=\"137.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"141.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">22</text><line x1=\"47.0\" y1=\"98.0\" x2=\"53.0\" y2=\"98.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"102.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">28</text><line x1=\"50.0\" y1=\"212.0\" x2=\"50.0\" y2=\"218.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><line x1=\"128.0\" y1=\"212.0\" x2=\"128.0\" y2=\"218.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"206.0\" y1=\"212.0\" x2=\"206.0\" y2=\"218.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"206.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"284.0\" y1=\"212.0\" x2=\"284.0\" y2=\"218.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"284.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"362.0\" y1=\"212.0\" x2=\"362.0\" y2=\"218.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"210.0\" y=\"90.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">high tide 28 m</text><text x=\"58.0\" y=\"194.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">low tide 16 m</text></svg>"
               }
             },
             {
-              "explain": "The ship needs \\(d\\ge24\\): \\(22-6\\cos\\dfrac{\\pi t}{6}\\ge24\\Rightarrow\\cos\\dfrac{\\pi t}{6}\\le-\\dfrac{1}{3}\\). The EARLIEST time is when equality first holds.",
-              "work": "\\(\\cos\\dfrac{\\pi t}{6}=-\\dfrac{1}{3}\\)"
+              "explain": "Low to high tide is half a period.",
+              "work": "\\(T=12,\\ n=\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Take \\(\\cos^{-1}\\) (calculator in radians; \\(\\cos\\) is negative so the angle is between \\(\\dfrac{\\pi}{2}\\) and \\(\\pi\\)): \\(\\dfrac{\\pi t}{6}=\\cos^{-1}\\left(-\\dfrac{1}{3}\\right)\\approx1.9106\\) rad.",
-              "work": "\\(t=\\dfrac{6}{\\pi}\\times1.9106\\approx3.65\\ \\text{hours}\\)"
+              "explain": "Start at low tide so use negative cosine.",
+              "work": "\\(d=22-6\\cos\\dfrac{\\pi t}{6}\\)"
             },
             {
-              "explain": "\\(0.65\\) h \\(=0.65\\times60\\approx39\\) min, so \\(t\\approx3\\) h \\(39\\) min after 10 a.m. \\(=1{:}39\\) p.m. (check: \\(t=3\\) gives \\(d=22\\), still too shallow, so it must be a bit later ✓).",
-              "work": "\\(10{:}00\\text{ a.m.}+3\\text{ h }39\\text{ min}=1{:}39\\text{ p.m.}\\)"
+              "explain": "Set the depth equal to twenty four.",
+              "work": "\\(\\cos\\dfrac{\\pi t}{6}=-\\dfrac13\\)"
+            },
+            {
+              "explain": "Solve for the first time after ten.",
+              "work": "\\(t\\approx3.65\\)"
+            },
+            {
+              "explain": "Convert to a clock time after ten.",
+              "work": "\\(1{:}39\\ \\text{pm}\\)"
             },
             {
               "explain": "Why not the others: B (1 p.m.) is the mid-tide time, depth exactly \\(22\\) m (too shallow); C uses the positive angle \\(\\cos^{-1}\\dfrac{1}{3}\\) (sign error); D adds the extra \\(60\\) min wrongly.",
@@ -13059,23 +13059,27 @@
           "hint": "When velocity is given as a function of POSITION use \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Square \\(v\\) first — the square root disappears.",
           "steps": [
             {
-              "explain": "Acceleration in terms of \\(x\\): \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) (because \\(a=v\\dfrac{dv}{dx}\\)).",
+              "explain": "Acceleration is the derivative of half v squared.",
               "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)"
             },
             {
-              "explain": "Square the velocity: \\(v^{2}=16x-x^{2}\\). Then \\(\\dfrac12v^{2}=8x-\\dfrac12x^{2}\\).",
+              "explain": "Halve the expression for velocity squared here.",
               "work": "\\(\\dfrac12v^{2}=8x-\\dfrac{x^{2}}{2}\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\).",
+              "explain": "Differentiate this expression with respect to x.",
               "work": "\\(a=8-x\\)"
             },
             {
-              "explain": "Substitute \\(x=5\\).",
-              "work": "\\(a=8-5=3\\)"
+              "explain": "Substitute the given position of five centimetres.",
+              "work": "\\(a=8-5\\)"
             },
             {
-              "explain": "The acceleration is \\(3\\) cm per sec\\(^{2}\\) (positive, so the velocity is increasing there). Why not the others: B has the wrong sign; C is \\(\\dfrac{dv}{dx}\\) (the rate of change of velocity with POSITION, not time) \\(=\\dfrac{16-2x}{2\\sqrt{16x-x^{2}}}=\\dfrac{3}{\\sqrt{55}}\\); D is the velocity \\(v=\\sqrt{80-25}=\\sqrt{55}\\) itself.",
+              "explain": "State the acceleration with the correct units.",
+              "work": "\\(a=3\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign; C is \\(\\dfrac{dv}{dx}\\) (the rate of change of velocity with POSITION, not time) \\(=\\dfrac{16-2x}{2\\sqrt{16x-x^{2}}}=\\dfrac{3}{\\sqrt{55}}\\); D is the velocity \\(v=\\sqrt{80-25}=\\sqrt{55}\\) itself.",
               "work": ""
             },
             {
