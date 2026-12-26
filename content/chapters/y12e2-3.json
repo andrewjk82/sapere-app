@@ -709,20 +709,28 @@
           "hint": "Use \\(\\omega+1=-\\omega^2\\) (from part (i)) and \\(\\omega^3=1\\) to reduce the powers.",
           "steps": [
             {
-              "explain": "From part (i): \\(\\omega+1=-\\omega^2\\) and \\(\\omega^2+1=-\\omega\\).",
-              "work": ""
+              "explain": "Use the sum of the cube roots.",
+              "work": "\\(\\omega+1=-\\omega^{2}\\)"
             },
             {
-              "explain": "For \\(\\omega\\): \\((\\omega+1)^{2n-1}=(-\\omega^2)^{2n-1}=-\\omega^{4n-2}\\) (odd power).",
-              "work": "\\(\\psi_n(\\omega)=\\omega^{4n+1}-\\omega^{4n-2}=\\omega^{4n-2}\\left(\\omega^3-1\\right)=0\\)"
+              "explain": "Substitute into the polynomial.",
+              "work": "\\(\\psi_{n}(\\omega)=\\omega^{4n+1}+(-\\omega^{2})^{2n-1}\\)"
             },
             {
-              "explain": "For \\(\\omega^2\\): \\((\\omega^2+1)^{2n-1}=(-\\omega)^{2n-1}=-\\omega^{2n-1}\\).",
-              "work": "\\(\\psi_n\\left(\\omega^2\\right)=\\omega^{8n+2}-\\omega^{2n-1}=\\omega^{2n-1}\\left(\\omega^{6n+3}-1\\right)\\)"
+              "explain": "The odd power keeps the minus sign.",
+              "work": "\\(\\omega^{4n+1}-\\omega^{4n-2}\\)"
             },
             {
-              "explain": "Since \\(\\omega^{6n+3}=\\left(\\omega^3\\right)^{2n+1}=1\\), this is 0. ✓",
-              "work": ""
+              "explain": "Factorise and use the cube.",
+              "work": "\\(\\omega^{4n-2}(\\omega^{3}-1)=0\\)"
+            },
+            {
+              "explain": "For the second root use this.",
+              "work": "\\(\\omega^{2}+1=-\\omega\\)"
+            },
+            {
+              "explain": "Substitute and factorise again.",
+              "work": "\\(\\omega^{2n-1}(\\omega^{6n+3}-1)=0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -751,16 +759,24 @@
           "hint": "The roots of \\(x^2+x+1=0\\) are \\(\\omega\\) and \\(\\omega^2\\). If both are zeros of \\(\\psi_n\\), then the quadratic is a factor.",
           "steps": [
             {
-              "explain": "Solve \\(x^2+x+1=0\\).",
-              "work": "\\(x=\\omega\\ \\text{or}\\ \\omega^2\\) (since \\(1+\\omega+\\omega^2=0\\) and \\(\\omega\\cdot\\omega^2=1\\))."
+              "explain": "The quadratic has the two non real cube roots.",
+              "work": "\\(x^{2}+x+1=(x-\\omega)(x-\\omega^{2})\\)"
             },
             {
-              "explain": "From part (ii) both \\(\\omega\\) and \\(\\omega^2\\) are zeros of \\(\\psi_n(x)\\).",
-              "work": ""
+              "explain": "Both make the polynomial zero.",
+              "work": "\\(\\psi_{n}(\\omega)=\\psi_{n}(\\omega^{2})=0\\)"
             },
             {
-              "explain": "So \\((x-\\omega)\\) and \\((x-\\omega^2)\\) are factors, and \\((x-\\omega)(x-\\omega^2)=x^2-(\\omega+\\omega^2)x+\\omega^3=x^2+x+1\\) is a factor of \\(\\psi_n(x)\\). ✓",
-              "work": ""
+              "explain": "So each linear term is a factor.",
+              "work": "\\((x-\\omega),\\ (x-\\omega^{2})\\)"
+            },
+            {
+              "explain": "Multiply the two factors.",
+              "work": "\\(x^{2}+x+1\\)"
+            },
+            {
+              "explain": "The polynomial has real coefficients, so it divides.",
+              "work": "\\(x^{2}+x+1\\mid\\psi_{n}(x)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8914,16 +8930,24 @@
           "hint": "Replace \\(\\theta\\) by \\(-\\theta\\) and use that cosine is even and sine is odd.",
           "steps": [
             {
-              "explain": "Substitute \\(-\\theta\\) into Euler's formula.",
+              "explain": "Replace theta with negative theta.",
               "work": "\\(e^{i(-\\theta)}=\\cos(-\\theta)+i\\sin(-\\theta)\\)"
             },
             {
-              "explain": "Even and odd properties.",
-              "work": "\\(\\cos(-\\theta)=\\cos\\theta,\\qquad\\sin(-\\theta)=-\\sin\\theta\\)"
+              "explain": "Cosine is an even function.",
+              "work": "\\(\\cos(-\\theta)=\\cos\\theta\\)"
             },
             {
-              "explain": "Result.",
-              "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Sine is an odd function.",
+              "work": "\\(\\sin(-\\theta)=-\\sin\\theta\\)"
+            },
+            {
+              "explain": "Substitute both.",
+              "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
+            },
+            {
+              "explain": "This is the required result.",
+              "work": "\\(\\text{shown}\\)"
             }
           ],
           "keyPoints": [
@@ -8951,16 +8975,24 @@
           "hint": "Add the two expressions so the imaginary parts cancel.",
           "steps": [
             {
-              "explain": "Add the two results.",
-              "work": "\\(e^{i\\theta}+e^{-i\\theta}=(\\cos\\theta+i\\sin\\theta)+(\\cos\\theta-i\\sin\\theta)\\)"
+              "explain": "Add the two formulas.",
+              "work": "\\(e^{i\\theta}+e^{-i\\theta}\\)"
+            },
+            {
+              "explain": "Substitute each expansion.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)+(\\cos\\theta-i\\sin\\theta)\\)"
             },
             {
               "explain": "The sine terms cancel.",
-              "work": "\\(=2\\cos\\theta\\)"
+              "work": "\\(i\\sin\\theta-i\\sin\\theta=0\\)"
             },
             {
-              "explain": "Divide by 2.",
-              "work": "\\(\\cos\\theta=\\dfrac{1}{2}\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\) ✓"
+              "explain": "Simplify.",
+              "work": "\\(2\\cos\\theta\\)"
+            },
+            {
+              "explain": "Divide by two.",
+              "work": "\\(\\cos\\theta=\\dfrac12(e^{i\\theta}+e^{-i\\theta})\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8989,20 +9021,24 @@
           "hint": "Cube the exponential form of \\(\\cos\\theta\\) using the binomial expansion, then pair up the terms that are conjugates.",
           "steps": [
             {
-              "explain": "Cube.",
-              "work": "\\(\\cos^3\\theta=\\dfrac{1}{8}\\left(e^{i\\theta}+e^{-i\\theta}\\right)^3\\)"
+              "explain": "Cube the cosine formula.",
+              "work": "\\(\\cos^{3}\\theta=\\dfrac18(e^{i\\theta}+e^{-i\\theta})^{3}\\)"
             },
             {
-              "explain": "Binomial expansion (\\(e^{i\\theta}e^{-i\\theta}=1\\)).",
-              "work": "\\(=\\dfrac{1}{8}\\left(e^{3i\\theta}+3e^{i\\theta}+3e^{-i\\theta}+e^{-3i\\theta}\\right)\\)"
+              "explain": "Expand with the binomial theorem.",
+              "work": "\\(\\dfrac18(e^{3i\\theta}+3e^{i\\theta}+3e^{-i\\theta}+e^{-3i\\theta})\\)"
             },
             {
-              "explain": "Group the conjugate pairs.",
-              "work": "\\(=\\dfrac{1}{8}\\left[\\left(e^{3i\\theta}+e^{-3i\\theta}\\right)+3\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\right]\\)"
+              "explain": "Group the matching pairs.",
+              "work": "\\(\\dfrac18[(e^{3i\\theta}+e^{-3i\\theta})+3(e^{i\\theta}+e^{-i\\theta})]\\)"
             },
             {
-              "explain": "Use \\(e^{ik\\theta}+e^{-ik\\theta}=2\\cos k\\theta\\).",
-              "work": "\\(=\\dfrac{1}{8}\\left[2\\cos3\\theta+6\\cos\\theta\\right]=\\dfrac{1}{4}\\cos3\\theta+\\dfrac{3}{4}\\cos\\theta\\) ✓"
+              "explain": "Use the cosine formula on each.",
+              "work": "\\(\\dfrac18[2\\cos3\\theta+6\\cos\\theta]\\)"
+            },
+            {
+              "explain": "Simplify the fractions.",
+              "work": "\\(\\dfrac14\\cos3\\theta+\\dfrac34\\cos\\theta\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16295,16 +16331,24 @@
           "hint": "Modulus \\(=\\sqrt{a^2+b^2}\\); argument from \\(\\tan^{-1}\\left|\\dfrac{b}{a}\\right|\\) adjusted for the quadrant (the number is in the SECOND quadrant).",
           "steps": [
             {
-              "explain": "Modulus.",
-              "work": "\\(|z^4|=\\sqrt{(-2\\sqrt{3})^2+2^2}=\\sqrt{12+4}=4\\)"
+              "explain": "Find the modulus.",
+              "work": "\\(\\sqrt{12+4}=4\\)"
             },
             {
-              "explain": "Reference angle.",
-              "work": "\\(\\tan^{-1}\\left(\\dfrac{2}{2\\sqrt{3}}\\right)=\\dfrac{\\pi}{6}\\)"
+              "explain": "Find the reference angle.",
+              "work": "\\(\\tan\\alpha=\\dfrac{2}{2\\sqrt3},\\ \\alpha=\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Second quadrant: \\(\\arg=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}\\).",
-              "work": "\\(z^4=4\\,\\text{cis}\\dfrac{5\\pi}{6}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "The point is in the second quadrant.",
+              "work": "\\(\\arg=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}\\)"
+            },
+            {
+              "explain": "Write in modulus argument form.",
+              "work": "\\(r\\,\\mathrm{cis}\\,\\theta\\)"
+            },
+            {
+              "explain": "Substitute both values.",
+              "work": "\\(4\\,\\mathrm{cis}\\dfrac{5\\pi}{6}\\)"
             }
           ],
           "keyPoints": [
@@ -16337,20 +16381,24 @@
           "hint": "De Moivre's theorem: take the 4th root of the modulus and divide the argument \\(\\left(\\dfrac{5\\pi}{6}+2k\\pi\\right)\\) by 4.",
           "steps": [
             {
-              "explain": "Write all arguments of \\(z^4\\).",
-              "work": "\\(z^4=4\\,\\text{cis}\\left(\\dfrac{5\\pi}{6}+2k\\pi\\right)\\)"
+              "explain": "Add full turns to the argument.",
+              "work": "\\(z^{4}=4\\,\\mathrm{cis}\\left(\\dfrac{5\\pi}{6}+2k\\pi\\right)\\)"
             },
             {
-              "explain": "Fourth root of the modulus: \\(4^{\\frac{1}{4}}=\\sqrt{2}\\). Divide the argument by 4.",
-              "work": "\\(z=\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{5\\pi}{24}+\\dfrac{k\\pi}{2}\\right)\\)"
+              "explain": "Take the fourth root of the modulus.",
+              "work": "\\(4^{\\dfrac14}=\\sqrt2\\)"
             },
             {
-              "explain": "Four distinct roots for \\(k=0,1,2,3\\) (equally spaced by \\(\\dfrac{\\pi}{2}\\)).",
-              "work": "\\(\\sqrt{2}\\,\\text{cis}\\dfrac{5\\pi}{24},\\ \\sqrt{2}\\,\\text{cis}\\dfrac{17\\pi}{24},\\ \\sqrt{2}\\,\\text{cis}\\dfrac{29\\pi}{24},\\ \\sqrt{2}\\,\\text{cis}\\dfrac{41\\pi}{24}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Divide the argument by four.",
+              "work": "\\(\\arg z=\\dfrac{5\\pi}{24}+\\dfrac{k\\pi}{2}\\)"
             },
             {
-              "explain": "Mistake: forgetting to divide the argument by 4 gives option C.",
-              "work": ""
+              "explain": "Use four values of k.",
+              "work": "\\(k=0,1,2,3\\)"
+            },
+            {
+              "explain": "State the four roots.",
+              "work": "\\(\\sqrt2\\,\\mathrm{cis}\\left(\\dfrac{5\\pi}{24}+\\dfrac{k\\pi}{2}\\right)\\)"
             }
           ],
           "keyPoints": [
@@ -16378,16 +16426,24 @@
           "hint": "Factorise \\(z^3-1\\) and decide which factor \\(\\omega\\) satisfies.",
           "steps": [
             {
-              "explain": "\\(\\omega^3=1\\), so \\(\\omega\\) is a root of \\(z^3-1=0\\).",
-              "work": ""
+              "explain": "Omega is a cube root of one.",
+              "work": "\\(\\omega^{3}-1=0\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\(z^3-1=(z-1)\\left(z^2+z+1\\right)\\)"
+              "explain": "Factorise the difference of cubes.",
+              "work": "\\((\\omega-1)(\\omega^{2}+\\omega+1)=0\\)"
             },
             {
-              "explain": "Since \\(\\omega\\neq1\\), \\(\\omega-1\\neq0\\), so the other factor must be zero.",
-              "work": "\\(\\omega^2+\\omega+1=0\\) ✓"
+              "explain": "Omega is not equal to one.",
+              "work": "\\(\\omega-1\\ne0\\)"
+            },
+            {
+              "explain": "So the other factor is zero.",
+              "work": "\\(\\omega^{2}+\\omega+1=0\\)"
+            },
+            {
+              "explain": "This is the required result.",
+              "work": "\\(1+\\omega+\\omega^{2}=0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

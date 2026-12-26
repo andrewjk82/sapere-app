@@ -2540,20 +2540,24 @@
           "hint": "Use the substitution \\(u=x^3\\) (then \\(du=3x^2dx\\)).",
           "steps": [
             {
-              "explain": "Let \\(u=x^3\\), so \\(du=3x^2\\,dx\\) and \\(x^2dx=\\dfrac{1}{3}du\\).",
-              "work": "\\(\\int x^2\\sin\\left(x^3\\right)dx=\\dfrac{1}{3}\\int\\sin u\\,du\\)"
+              "explain": "Substitute u equals x cubed.",
+              "work": "\\(u=x^{3},\\quad du=3x^{2}dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=-\\dfrac{1}{3}\\cos u+C\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\dfrac13\\int\\sin u\\,du\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
-              "work": "\\(-\\dfrac{1}{3}\\cos\\left(x^3\\right)+C\\) → <span style=\"color:#047857;font-weight:700\">D</span>"
+              "explain": "Integrate the sine.",
+              "work": "\\(-\\dfrac13\\cos u+C\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[-\\dfrac{1}{3}\\cos x^3\\right]=\\dfrac{1}{3}\\sin x^3\\times3x^2=x^2\\sin x^3\\) ✓.",
-              "work": ""
+              "explain": "Return to x.",
+              "work": "\\(-\\dfrac13\\cos(x^{3})+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(x^{2}\\sin(x^{3})\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -2586,24 +2590,28 @@
           "hint": "Use the substitution \\(x=2\\sin\\theta\\): then \\(\\sqrt{4-x^2}=2\\cos\\theta\\) and \\(dx=2\\cos\\theta\\,d\\theta\\). Change the limits.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(\\dfrac{x^2}{\\sqrt{4-x^2}}dx=\\dfrac{4\\sin^2\\theta}{2\\cos\\theta}\\times2\\cos\\theta\\,d\\theta=4\\sin^2\\theta\\,d\\theta\\)"
+              "explain": "Substitute x equals two sine theta.",
+              "work": "\\(x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Limits: \\(x=-1\\Rightarrow\\sin\\theta=-\\dfrac{1}{2}\\Rightarrow\\theta=-\\dfrac{\\pi}{6}\\); \\(x=\\sqrt{3}\\Rightarrow\\sin\\theta=\\dfrac{\\sqrt{3}}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{3}\\).",
-              "work": ""
+              "explain": "Simplify the integrand.",
+              "work": "\\(4\\sin^{2}\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use \\(4\\sin^2\\theta=2-2\\cos2\\theta\\) and integrate.",
-              "work": "\\(\\int_{-\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}(2-2\\cos2\\theta)d\\theta=\\left[2\\theta-\\sin2\\theta\\right]_{-\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\)"
+              "explain": "Change the limits of integration.",
+              "work": "\\(-\\dfrac{\\pi}{6}\\ \\text{to}\\ \\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Substitute the limits.",
-              "work": "\\(\\left(\\dfrac{2\\pi}{3}-\\dfrac{\\sqrt{3}}{2}\\right)-\\left(-\\dfrac{\\pi}{3}+\\dfrac{\\sqrt{3}}{2}\\right)=\\pi-\\sqrt{3}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Use the double angle identity.",
+              "work": "\\(\\int(2-2\\cos2\\theta)d\\theta\\)"
             },
             {
-              "explain": "Mistake: option B uses only the upper limit.",
-              "work": ""
+              "explain": "Integrate.",
+              "work": "\\([2\\theta-\\sin2\\theta]_{-\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Evaluate both limits.",
+              "work": "\\(\\pi-\\sqrt3\\)"
             }
           ],
           "keyPoints": [
@@ -10247,20 +10255,24 @@
           "hint": "Multiply both sides by \\((x-2)(x^2+2x+3)\\) and substitute \\(x=2\\) to find \\(A\\). Then compare the \\(x^2\\) terms.",
           "steps": [
             {
-              "explain": "Clear the denominators.",
-              "work": "\\(3x^2-x+12\\equiv A\\left(x^2+2x+3\\right)+(Bx-3)(x-2)\\)"
+              "explain": "Multiply through by the denominator.",
+              "work": "\\(3x^{2}-x+12=A(x^{2}+2x+3)+(Bx-3)(x-2)\\)"
             },
             {
-              "explain": "Put \\(x=2\\) (kills the second term).",
-              "work": "\\(12-2+12=A(4+4+3)\\ \\Rightarrow\\ 22=11A\\ \\Rightarrow\\ A=2\\)"
+              "explain": "Put x equal to two.",
+              "work": "\\(22=11A\\)"
             },
             {
-              "explain": "Compare the coefficients of \\(x^2\\).",
-              "work": "\\(3=A+B\\ \\Rightarrow\\ B=1\\)"
+              "explain": "Solve for A.",
+              "work": "\\(A=2\\)"
             },
             {
-              "explain": "Check the constant term: \\(3A+6=12\\) ✓.",
-              "work": "\\(A=2,\\ B=1\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Compare the x squared coefficient.",
+              "work": "\\(3=A+B\\)"
+            },
+            {
+              "explain": "Solve for B.",
+              "work": "\\(B=1\\)"
             }
           ],
           "keyPoints": [
@@ -10293,24 +10305,24 @@
           "hint": "Use \\(A=2\\), \\(B=1\\). Split \\(\\dfrac{x-3}{x^2+2x+3}\\) into a log part (\\(2x+2\\) is the derivative of the denominator) and an inverse-tangent part (complete the square).",
           "steps": [
             {
-              "explain": "Using part (i).",
-              "work": "\\(\\int\\dfrac{2}{x-2}dx+\\int\\dfrac{x-3}{x^2+2x+3}dx\\)"
+              "explain": "Split the integral using the fractions.",
+              "work": "\\(\\int\\dfrac{2}{x-2}dx+\\int\\dfrac{x-3}{x^{2}+2x+3}dx\\)"
             },
             {
-              "explain": "First integral.",
+              "explain": "Integrate the first.",
               "work": "\\(2\\ln|x-2|\\)"
             },
             {
-              "explain": "Write \\(x-3=\\dfrac{1}{2}(2x+2)-4\\).",
-              "work": "\\(\\int\\dfrac{x-3}{x^2+2x+3}dx=\\dfrac{1}{2}\\ln\\left(x^2+2x+3\\right)-4\\int\\dfrac{dx}{(x+1)^2+2}\\)"
+              "explain": "Split the second numerator.",
+              "work": "\\(\\dfrac12\\ln(x^{2}+2x+3)-4\\int\\dfrac{dx}{(x+1)^{2}+2}\\)"
             },
             {
-              "explain": "The last integral.",
-              "work": "\\(\\int\\dfrac{dx}{(x+1)^2+2}=\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)\\ \\Rightarrow\\ -\\dfrac{4}{\\sqrt{2}}=-2\\sqrt{2}\\)"
+              "explain": "Integrate with inverse tangent.",
+              "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(2\\ln|x-2|+\\dfrac{1}{2}\\ln\\left(x^2+2x+3\\right)-2\\sqrt{2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)+C\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Multiply by the factor four.",
+              "work": "\\(2\\ln|x-2|+\\dfrac12\\ln(x^{2}+2x+3)-2\\sqrt2\\tan^{-1}\\dfrac{x+1}{\\sqrt2}+C\\)"
             }
           ],
           "keyPoints": [
@@ -15565,15 +15577,23 @@
           "steps": [
             {
               "explain": "Complete the square.",
-              "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
+              "work": "\\(x^{2}+6x+13=(x+3)^{2}+4\\)"
             },
             {
-              "explain": "Rewrite the integral with \\(a=2\\).",
-              "work": "\\(\\int\\dfrac{dx}{(x+3)^2+2^2}\\)"
+              "explain": "Identify u and a.",
+              "work": "\\(u=x+3,\\quad a=2\\)"
             },
             {
-              "explain": "Standard integral.",
-              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Apply the inverse tangent integral.",
+              "work": "\\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+            },
+            {
+              "explain": "Substitute the values.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}\\)"
+            },
+            {
+              "explain": "Add the constant.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
             }
           ],
           "keyPoints": [
@@ -19329,20 +19349,24 @@
           "hint": "Integrate by parts with \\(u=x\\) and \\(dv=\\cos x\\,dx\\).",
           "steps": [
             {
-              "explain": "Parts.",
-              "work": "\\(\\int x\\cos x\\,dx=x\\sin x-\\int1\\cdot\\sin x\\,dx\\)"
+              "explain": "Choose u and dv for parts.",
+              "work": "\\(u=x,\\quad dv=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Find du and v.",
+              "work": "\\(du=dx,\\quad v=\\sin x\\)"
+            },
+            {
+              "explain": "Apply the parts formula.",
+              "work": "\\(x\\sin x-\\int\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "Integrate the sine.",
               "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
             },
             {
               "explain": "Combine.",
-              "work": "\\(x\\sin x-(-\\cos x)=x\\sin x+\\cos x\\) → <span style=\"color:#047857;font-weight:700\">B</span>"
-            },
-            {
-              "explain": "Check: \\(\\dfrac{d}{dx}(x\\sin x+\\cos x)=\\sin x+x\\cos x-\\sin x=x\\cos x\\) ✓.",
-              "work": ""
+              "work": "\\(x\\sin x+\\cos x\\)"
             }
           ],
           "keyPoints": [
@@ -27131,20 +27155,28 @@
           "hint": "Integrate by parts with \\(u=(1+x^4)^{-n}\\) and \\(dv=dx\\), then write \\(x^4=(1+x^4)-1\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=(1+x^4)^{-n}\\), \\(dv=dx\\), \\(du=-4nx^3(1+x^4)^{-n-1}dx\\), \\(v=x\\).",
-              "work": "\\(I_n=\\left[x(1+x^4)^{-n}\\right]_0^1+4n\\int_0^1\\dfrac{x^4}{(1+x^4)^{n+1}}dx\\)"
+              "explain": "Use parts with u as the power.",
+              "work": "\\(u=(1+x^{4})^{-n},\\quad dv=dx\\)"
             },
             {
-              "explain": "Evaluate the boundary term: \\(1\\times2^{-n}-0=\\dfrac{1}{2^n}\\). Write \\(x^4=(1+x^4)-1\\).",
-              "work": "\\(I_n=\\dfrac{1}{2^n}+4n\\int_0^1\\left[\\dfrac{1}{(1+x^4)^n}-\\dfrac{1}{(1+x^4)^{n+1}}\\right]dx=\\dfrac{1}{2^n}+4n\\left(I_n-I_{n+1}\\right)\\)"
+              "explain": "Evaluate the boundary term.",
+              "work": "\\(I_{n}=2^{-n}+4n\\int_{0}^{1}\\dfrac{x^{4}}{(1+x^{4})^{n+1}}dx\\)"
             },
             {
-              "explain": "Solve for \\(I_{n+1}\\).",
-              "work": "\\(4nI_{n+1}=\\dfrac{1}{2^n}+4nI_n-I_n=\\dfrac{1}{2^n}+(4n-1)I_n\\)"
+              "explain": "Write x to the fourth using the bracket.",
+              "work": "\\(x^{4}=(1+x^{4})-1\\)"
             },
             {
-              "explain": "Divide by \\(4n\\) and note \\(4n\\cdot2^n=n2^{n+2}\\).",
-              "work": "\\(I_{n+1}=\\dfrac{4n-1}{4n}I_n+\\dfrac{1}{n2^{n+2}}\\) ✓"
+              "explain": "Split into two integrals.",
+              "work": "\\(I_{n}=2^{-n}+4n(I_{n}-I_{n+1})\\)"
+            },
+            {
+              "explain": "Collect the new integral.",
+              "work": "\\(4nI_{n+1}=2^{-n}+(4n-1)I_{n}\\)"
+            },
+            {
+              "explain": "Divide by four n.",
+              "work": "\\(I_{n+1}=\\dfrac{4n-1}{4n}I_{n}+\\dfrac{1}{n2^{n+2}}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -35342,16 +35374,24 @@
           "hint": "Substitute \\(u=\\sin x\\) (the cosine is the derivative).",
           "steps": [
             {
-              "explain": "Let \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\). Limits: \\(x=0\\to u=0\\), \\(x=\\dfrac{\\pi}{2}\\to u=1\\).",
-              "work": ""
+              "explain": "Substitute u equals sine x.",
+              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(\\int_0^1u^{2k}\\,du\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\to u=0,\\quad x=\\dfrac{\\pi}{2}\\to u=1\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[\\dfrac{u^{2k+1}}{2k+1}\\right]_0^1=\\dfrac{1}{2k+1}\\) ✓"
+              "explain": "Write the integral in u.",
+              "work": "\\(\\int_{0}^{1}u^{2k}du\\)"
+            },
+            {
+              "explain": "Integrate the power.",
+              "work": "\\(\\left[\\dfrac{u^{2k+1}}{2k+1}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Evaluate the limits.",
+              "work": "\\(\\dfrac{1}{2k+1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -35380,20 +35420,24 @@
           "hint": "Write \\((\\cos x)^{2n+1}=(\\cos x)^{2n}\\cos x\\), expand with the binomial theorem, then use part (i).",
           "steps": [
             {
-              "explain": "Split off one cosine.",
-              "work": "\\((\\cos x)^{2n+1}=(\\cos x)^{2n}\\cos x=\\left(1-\\sin^2x\\right)^n\\cos x\\)"
+              "explain": "Split one cosine factor.",
+              "work": "\\(\\cos^{2n+1}x=\\cos^{2n}x\\cos x\\)"
             },
             {
-              "explain": "Binomial theorem.",
-              "work": "\\(\\left(1-\\sin^2x\\right)^n=\\sum_{k=0}^n\\binom{n}{k}(-1)^k(\\sin x)^{2k}\\)"
+              "explain": "Replace cosine squared.",
+              "work": "\\((1-\\sin^{2}x)^{n}\\cos x\\)"
             },
             {
-              "explain": "Integrate term by term and use part (i).",
-              "work": "\\(\\int_0^{\\frac{\\pi}{2}}(\\sin x)^{2k}\\cos x\\,dx=\\dfrac{1}{2k+1}\\)"
+              "explain": "Expand with the binomial theorem.",
+              "work": "\\(\\sum_{k=0}^{n}\\binom nk(-1)^{k}\\sin^{2k}x\\cos x\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\int_0^{\\frac{\\pi}{2}}(\\cos x)^{2n+1}dx=\\sum_{k=0}^n\\dfrac{(-1)^k}{2k+1}\\binom{n}{k}\\) ✓"
+              "explain": "Integrate term by term.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\sin^{2k}x\\cos x\\,dx=\\dfrac{1}{2k+1}\\)"
+            },
+            {
+              "explain": "Combine into the sum.",
+              "work": "\\(\\sum_{k=0}^{n}\\dfrac{(-1)^{k}}{2k+1}\\binom nk\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -35427,20 +35471,24 @@
           "hint": "\\((\\cos x)^5\\) is \\((\\cos x)^{2n+1}\\) with \\(n=2\\). Use the sum from part (ii).",
           "steps": [
             {
-              "explain": "Here \\(2n+1=5\\), so \\(n=2\\).",
-              "work": "\\(\\sum_{k=0}^2\\dfrac{(-1)^k}{2k+1}\\binom{2}{k}\\)"
+              "explain": "Here two n plus one equals five.",
+              "work": "\\(n=2\\)"
             },
             {
-              "explain": "Terms: \\(k=0\\): \\(1\\); \\(k=1\\): \\(-\\dfrac{2}{3}\\); \\(k=2\\): \\(\\dfrac{1}{5}\\).",
-              "work": "\\(1-\\dfrac{2}{3}+\\dfrac{1}{5}\\)"
+              "explain": "Write the sum with n equals two.",
+              "work": "\\(\\sum_{k=0}^{2}\\dfrac{(-1)^{k}}{2k+1}\\binom2k\\)"
             },
             {
-              "explain": "Common denominator 15.",
-              "work": "\\(\\dfrac{15-10+3}{15}=\\dfrac{8}{15}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Write out the three terms.",
+              "work": "\\(1-\\dfrac23+\\dfrac15\\)"
             },
             {
-              "explain": "Check with the reduction formula: \\(\\int_0^{\\frac{\\pi}{2}}\\cos^5x\\,dx=\\dfrac{4}{5}\\times\\dfrac{2}{3}=\\dfrac{8}{15}\\) ✓.",
-              "work": ""
+              "explain": "Use a common denominator.",
+              "work": "\\(\\dfrac{15-10+3}{15}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\dfrac8{15}\\)"
             }
           ],
           "keyPoints": [
