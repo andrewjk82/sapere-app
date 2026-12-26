@@ -2924,16 +2924,24 @@
           "hint": "The converse swaps the 'if' part and the 'then' part. It does not add or remove any negation.",
           "steps": [
             {
-              "explain": "For an implication \\(A\\Rightarrow B\\), the converse is \\(B\\Rightarrow A\\).",
-              "work": "\\(\\text{converse of }(A\\Rightarrow B)\\ \\text{is}\\ (B\\Rightarrow A)\\)"
+              "explain": "The converse swaps the two parts of implication.",
+              "work": "\\(A\\Rightarrow B\\ \\to\\ B\\Rightarrow A\\)"
             },
             {
-              "explain": "Identify \\(A\\) and \\(B\\) in this statement. The negation sign belongs to \\(A\\).",
-              "work": "\\(A=\\ \\sim P,\\qquad B=Q\\)"
+              "explain": "Identify the first part of the given statement.",
+              "work": "\\(A=\\,\\sim P\\)"
             },
             {
-              "explain": "Swap them.",
+              "explain": "Identify the second part of the given statement.",
+              "work": "\\(B=Q\\)"
+            },
+            {
+              "explain": "Swap these two parts to form the converse.",
               "work": "\\(Q\\Rightarrow\\,\\sim P\\)"
+            },
+            {
+              "explain": "Note this is not the contrapositive of it.",
+              "work": "\\(\\sim Q\\Rightarrow P\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -11350,24 +11358,28 @@
           "hint": "Suppose every pair is perpendicular and write down the three gradient conditions.",
           "steps": [
             {
-              "explain": "Assume the opposite: the three lines are all perpendicular to one another.",
-              "work": "\\(pq=-1,\\qquad qr=-1,\\qquad rp=-1\\)"
+              "explain": "Assume all three lines are perpendicular to each other.",
+              "work": "\\(pq=-1,\\ qr=-1,\\ rp=-1\\)"
             },
             {
-              "explain": "None of the gradients can be zero, since each product equals \\(-1\\).",
-              "work": "\\(p,q,r\\neq0\\)"
+              "explain": "None of the gradients can be equal to zero.",
+              "work": "\\(p,q,r\\ne0\\)"
             },
             {
-              "explain": "Subtract the second equation from the first.",
-              "work": "\\(pq-qr=0\\ \\Rightarrow\\ q(p-r)=0\\)"
+              "explain": "Subtract the second equation from the first one.",
+              "work": "\\(pq-qr=0\\)"
             },
             {
-              "explain": "Since \\(q\\neq0\\):",
+              "explain": "Factorise out the common gradient q from terms.",
+              "work": "\\(q(p-r)=0\\)"
+            },
+            {
+              "explain": "Since q is not zero, the bracket vanishes.",
               "work": "\\(p=r\\)"
             },
             {
-              "explain": "This contradicts the condition that \\(p,q,r\\) are distinct. So the assumption is false.",
-              "work": "\\(\\therefore\\ \\text{the three lines cannot all be perpendicular to one another}\\ \\blacksquare\\)"
+              "explain": "This contradicts the gradients being distinct values.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -11396,24 +11408,28 @@
           "hint": "Write the contrapositive first: negate both parts and swap them.",
           "steps": [
             {
-              "explain": "The contrapositive of 'if \\(x^2-6x+5\\) is even then \\(x\\) is odd' is:",
-              "work": "\\(\\text{if }x\\text{ is even, then }x^2-6x+5\\text{ is odd}\\)"
+              "explain": "State the contrapositive that will be proved here.",
+              "work": "\\(x\\ \\text{even}\\Rightarrow x^{2}-6x+5\\ \\text{odd}\\)"
             },
             {
-              "explain": "Let \\(x\\) be even.",
-              "work": "\\(x=2k,\\quad k\\in\\mathbf{Z}\\)"
+              "explain": "Write an even integer in terms of k.",
+              "work": "\\(x=2k,\\ k\\in\\mathbf{Z}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(x^2-6x+5=4k^2-12k+5\\)"
+              "explain": "Substitute this into the quadratic expression given.",
+              "work": "\\(4k^{2}-12k+5\\)"
             },
             {
-              "explain": "Show it has the form \\(2m+1\\).",
-              "work": "\\(=2(2k^2-6k+2)+1,\\quad 2k^2-6k+2\\in\\mathbf{Z}\\)"
+              "explain": "Rewrite as twice an integer plus one here.",
+              "work": "\\(2(2k^{2}-6k+2)+1\\)"
             },
             {
-              "explain": "So it is odd. The contrapositive is true, hence the original statement is true.",
-              "work": "\\(\\therefore\\ x^2-6x+5\\ \\text{even}\\Rightarrow x\\ \\text{odd}\\ \\blacksquare\\)"
+              "explain": "This is odd, so the contrapositive is true.",
+              "work": "\\(2k^{2}-6k+2\\in\\mathbf{Z}\\)"
+            },
+            {
+              "explain": "Therefore the original statement is also true.",
+              "work": "\\(x\\ \\text{odd}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -18457,20 +18473,24 @@
           "hint": "Apply the given inequality twice, with two different pairs.",
           "steps": [
             {
-              "explain": "Apply it to \\(a\\) and \\(b\\).",
+              "explain": "Apply the given inequality to a and b.",
               "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
             },
             {
-              "explain": "Apply it to \\(\\dfrac{1}{a}\\) and \\(\\dfrac{1}{b}\\), which are also positive.",
-              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge2\\sqrt{\\dfrac{1}{ab}}=\\dfrac{2}{\\sqrt{ab}}\\)"
+              "explain": "Apply it to the reciprocals of both numbers.",
+              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge\\dfrac{2}{\\sqrt{ab}}\\)"
             },
             {
-              "explain": "All sides are positive, so multiply.",
+              "explain": "Both sides are positive so we may multiply.",
               "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge2\\sqrt{ab}\\times\\dfrac{2}{\\sqrt{ab}}\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\ \\blacksquare\\)"
+              "explain": "Cancel the square roots on the right side.",
+              "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\)"
+            },
+            {
+              "explain": "Equality holds only when a equals b here.",
+              "work": "\\(a=b\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25700,28 +25720,28 @@
           "hint": "The base case is \\(n=0\\). In the step, start from the recursion for \\(a_{k+1}\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=0\\).",
-              "work": "\\(\\text{RHS}=\\dfrac{0\\times1\\times1}{2}=0=a_0\\ \\checkmark\\)"
+              "explain": "Check the formula at the first value zero.",
+              "work": "\\(\\dfrac{0\\times1\\times1}{2}=0=a_{0}\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
-              "work": "\\(a_k=\\dfrac{k(k+1)(2k+1)}{2}\\)"
+              "explain": "Assume the formula holds for some integer k.",
+              "work": "\\(a_{k}=\\dfrac{k(k+1)(2k+1)}{2}\\)"
             },
             {
-              "explain": "Use the recursion.",
-              "work": "\\(a_{k+1}=a_k+3(k+1)^2\\)"
+              "explain": "Use the recurrence to write the next term.",
+              "work": "\\(a_{k+1}=a_{k}+3(k+1)^{2}\\)"
             },
             {
-              "explain": "Substitute and take out \\(\\dfrac{k+1}{2}\\).",
-              "work": "\\(=\\dfrac{k+1}{2}\\left[k(2k+1)+6(k+1)\\right]\\)"
+              "explain": "Take out the common factor of the bracket.",
+              "work": "\\(\\dfrac{k+1}{2}\\left[k(2k+1)+6(k+1)\\right]\\)"
             },
             {
-              "explain": "Expand and factorise.",
-              "work": "\\(=\\dfrac{k+1}{2}\\left(2k^2+7k+6\\right)=\\dfrac{(k+1)(k+2)(2k+3)}{2}\\)"
+              "explain": "Simplify and factorise the quadratic inside here.",
+              "work": "\\(\\dfrac{(k+1)(k+2)(2k+3)}{2}\\)"
             },
             {
-              "explain": "This is the formula with \\(n=k+1\\).",
-              "work": "\\(\\text{True for }n=0\\text{ and }k\\Rightarrow k+1,\\ \\text{so true for all }n\\ge0.\\ \\blacksquare\\)"
+              "explain": "So it holds for all nonnegative integers n.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25750,32 +25770,32 @@
           "hint": "Odd integers go up in steps of 2, so prove \\(k\\Rightarrow k+2\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\).",
-              "work": "\\(4+5+6=15\\ \\checkmark\\)"
+              "explain": "Check the smallest odd value n equal one.",
+              "work": "\\(4+5+6=15\\)"
             },
             {
-              "explain": "Assume true for an odd \\(k\\).",
-              "work": "\\(4^k+5^k+6^k=15M,\\quad M\\in\\mathbf{Z}\\)"
+              "explain": "Assume it holds for an odd number k.",
+              "work": "\\(4^{k}+5^{k}+6^{k}=15M\\)"
             },
             {
-              "explain": "Consider the next odd integer \\(k+2\\).",
-              "work": "\\(4^{k+2}+5^{k+2}+6^{k+2}=16\\cdot4^k+25\\cdot5^k+36\\cdot6^k\\)"
+              "explain": "Consider the next odd number, k plus two.",
+              "work": "\\(16\\cdot4^{k}+25\\cdot5^{k}+36\\cdot6^{k}\\)"
             },
             {
-              "explain": "Take out 16 copies of the assumption.",
-              "work": "\\(=16\\left(4^k+5^k+6^k\\right)+9\\cdot5^k+20\\cdot6^k\\)"
+              "explain": "Separate out sixteen lots of the assumed sum.",
+              "work": "\\(16(4^{k}+5^{k}+6^{k})+9\\cdot5^{k}+20\\cdot6^{k}\\)"
             },
             {
-              "explain": "Each extra term is a multiple of 15, since \\(k\\ge1\\).",
-              "work": "\\(9\\cdot5^k=15\\cdot3\\cdot5^{k-1},\\qquad20\\cdot6^k=15\\cdot8\\cdot6^{k-1}\\)"
+              "explain": "Each extra term is a multiple of fifteen.",
+              "work": "\\(9\\cdot5^{k}=45\\cdot5^{k-1}\\)"
             },
             {
-              "explain": "So the whole expression is divisible by 15.",
-              "work": "\\(=15\\left(16M+3\\cdot5^{k-1}+8\\cdot6^{k-1}\\right)\\)"
+              "explain": "The second extra term also contains fifteen here.",
+              "work": "\\(20\\cdot6^{k}=120\\cdot6^{k-1}\\)"
             },
             {
-              "explain": "Conclude.",
-              "work": "\\(\\text{True for }n=1,\\ k\\Rightarrow k+2,\\ \\text{so true for all odd }n\\ge1.\\ \\blacksquare\\)"
+              "explain": "So the statement holds for all odd integers.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [

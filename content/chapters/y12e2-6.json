@@ -295,27 +295,27 @@
           "hint": "Check each integrand: is it odd, always positive or always negative on the interval?",
           "steps": [
             {
-              "explain": "(A): \\(x\\cos x\\) is odd (odd times even) and the limits are symmetric.",
-              "work": "\\(\\text{(A)}=0\\)"
-            },
-            {
-              "explain": "(B): \\(x^2+1\\ge1\\) so \\(\\ln(x^2+1)\\ge0\\), and it is positive except at \\(x=0\\).",
-              "work": "\\(\\text{(B)}>0\\)",
+              "explain": "Check the first integrand is an odd function.",
+              "work": "\\(I_{A}=0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 200\" width=\"100%\" height=\"auto\" style=\"max-width:720px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"20.9,95.0 20.9,32.2 23.2,34.6 25.5,37.6 27.8,41.2 30.1,45.3 32.4,49.7 34.7,54.3 37.0,59.2 39.3,64.2 41.6,69.1 43.9,74.1 46.2,78.8 48.5,83.4 50.8,87.6 53.1,91.5 55.4,95.0 57.7,98.1 60.1,100.7 62.4,102.8 64.7,104.4 67.0,105.5 69.3,106.1 71.6,106.2 73.9,105.9 76.2,105.2 78.5,104.1 80.8,102.7 83.1,101.0 85.4,99.1 87.7,97.1 90.0,95.0 92.3,92.9 94.6,90.9 96.9,89.0 99.2,87.3 101.5,85.9 103.8,84.8 106.1,84.1 108.4,83.8 110.7,83.9 113.0,84.5 115.3,85.6 117.6,87.2 119.9,89.3 122.3,91.9 124.6,95.0 126.9,98.5 129.2,102.4 131.5,106.6 133.8,111.2 136.1,115.9 138.4,120.9 140.7,125.8 143.0,130.8 145.3,135.7 147.6,140.3 149.9,144.7 152.2,148.8 154.5,152.4 156.8,155.4 159.1,157.8 159.1,95.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"12.0\" y1=\"95.0\" x2=\"169.2\" y2=\"95.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"174.0,95.0 168.0,97.4 168.0,92.6\" fill=\"#94a3b8\"/><line x1=\"90.0\" y1=\"165.0\" x2=\"90.0\" y2=\"21.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"90.0,17.0 92.4,23.0 87.6,23.0\" fill=\"#94a3b8\"/><polyline points=\"20.9,32.2 23.2,34.6 25.5,37.6 27.8,41.2 30.1,45.3 32.4,49.7 34.7,54.3 37.0,59.2 39.3,64.2 41.6,69.1 43.9,74.1 46.2,78.8 48.5,83.4 50.8,87.6 53.1,91.5 55.4,95.0 57.7,98.1 60.1,100.7 62.4,102.8 64.7,104.4 67.0,105.5 69.3,106.1 71.6,106.2 73.9,105.9 76.2,105.2 78.5,104.1 80.8,102.7 83.1,101.0 85.4,99.1 87.7,97.1 90.0,95.0 92.3,92.9 94.6,90.9 96.9,89.0 99.2,87.3 101.5,85.9 103.8,84.8 106.1,84.1 108.4,83.8 110.7,83.9 113.0,84.5 115.3,85.6 117.6,87.2 119.9,89.3 122.3,91.9 124.6,95.0 126.9,98.5 129.2,102.4 131.5,106.6 133.8,111.2 136.1,115.9 138.4,120.9 140.7,125.8 143.0,130.8 145.3,135.7 147.6,140.3 149.9,144.7 152.2,148.8 154.5,152.4 156.8,155.4 159.1,157.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(A) odd: areas cancel</text><polygon points=\"200.0,95.0 200.0,46.5 202.3,48.8 204.7,51.1 207.0,53.5 209.3,55.8 211.7,58.1 214.0,60.4 216.3,62.6 218.7,64.9 221.0,67.1 223.3,69.3 225.7,71.4 228.0,73.5 230.3,75.5 232.7,77.5 235.0,79.4 237.3,81.2 239.7,83.0 242.0,84.6 244.3,86.2 246.7,87.6 249.0,89.0 251.3,90.2 253.7,91.3 256.0,92.3 258.3,93.1 260.7,93.8 263.0,94.3 265.3,94.7 267.7,94.9 270.0,95.0 272.3,94.9 274.7,94.7 277.0,94.3 279.3,93.8 281.7,93.1 284.0,92.3 286.3,91.3 288.7,90.2 291.0,89.0 293.3,87.6 295.7,86.2 298.0,84.6 300.3,83.0 302.7,81.2 305.0,79.4 307.3,77.5 309.7,75.5 312.0,73.5 314.3,71.4 316.7,69.3 319.0,67.1 321.3,64.9 323.7,62.6 326.0,60.4 328.3,58.1 330.7,55.8 333.0,53.5 335.3,51.1 337.7,48.8 340.0,46.5 340.0,95.0\" fill=\"#16a34a\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"192.0\" y1=\"95.0\" x2=\"349.2\" y2=\"95.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"354.0,95.0 348.0,97.4 348.0,92.6\" fill=\"#94a3b8\"/><line x1=\"270.0\" y1=\"165.0\" x2=\"270.0\" y2=\"21.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"270.0,17.0 272.4,23.0 267.6,23.0\" fill=\"#94a3b8\"/><polyline points=\"200.0,46.5 202.3,48.8 204.7,51.1 207.0,53.5 209.3,55.8 211.7,58.1 214.0,60.4 216.3,62.6 218.7,64.9 221.0,67.1 223.3,69.3 225.7,71.4 228.0,73.5 230.3,75.5 232.7,77.5 235.0,79.4 237.3,81.2 239.7,83.0 242.0,84.6 244.3,86.2 246.7,87.6 249.0,89.0 251.3,90.2 253.7,91.3 256.0,92.3 258.3,93.1 260.7,93.8 263.0,94.3 265.3,94.7 267.7,94.9 270.0,95.0 272.3,94.9 274.7,94.7 277.0,94.3 279.3,93.8 281.7,93.1 284.0,92.3 286.3,91.3 288.7,90.2 291.0,89.0 293.3,87.6 295.7,86.2 298.0,84.6 300.3,83.0 302.7,81.2 305.0,79.4 307.3,77.5 309.7,75.5 312.0,73.5 314.3,71.4 316.7,69.3 319.0,67.1 321.3,64.9 323.7,62.6 326.0,60.4 328.3,58.1 330.7,55.8 333.0,53.5 335.3,51.1 337.7,48.8 340.0,46.5\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(B) all above axis</text><polygon points=\"450.0,95.0 450.0,95.0 451.2,96.1 452.3,97.3 453.5,98.4 454.7,99.5 455.8,100.6 457.0,101.7 458.2,102.8 459.3,103.8 460.5,104.9 461.7,105.9 462.8,106.9 464.0,107.9 465.2,108.9 466.3,109.9 467.5,110.9 468.7,111.9 469.8,112.8 471.0,113.8 472.2,114.7 473.3,115.6 474.5,116.5 475.7,117.4 476.8,118.3 478.0,119.2 479.2,120.1 480.3,120.9 481.5,121.8 482.7,122.6 483.8,123.5 485.0,124.3 486.2,125.1 487.3,125.9 488.5,126.7 489.7,127.5 490.8,128.3 492.0,129.0 493.2,129.8 494.3,130.5 495.5,131.3 496.7,132.0 497.8,132.7 499.0,133.4 500.2,134.1 501.3,134.8 502.5,135.5 503.7,136.2 504.8,136.9 506.0,137.6 507.2,138.2 508.3,138.9 509.5,139.5 510.7,140.2 511.8,140.8 513.0,141.4 514.2,142.0 515.3,142.6 516.5,143.2 517.7,143.8 518.8,144.4 520.0,145.0 520.0,95.0\" fill=\"#dc2626\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"372.0\" y1=\"95.0\" x2=\"529.2\" y2=\"95.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"534.0,95.0 528.0,97.4 528.0,92.6\" fill=\"#94a3b8\"/><line x1=\"450.0\" y1=\"165.0\" x2=\"450.0\" y2=\"21.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"450.0,17.0 452.4,23.0 447.6,23.0\" fill=\"#94a3b8\"/><polyline points=\"450.0,95.0 451.2,96.1 452.3,97.3 453.5,98.4 454.7,99.5 455.8,100.6 457.0,101.7 458.2,102.8 459.3,103.8 460.5,104.9 461.7,105.9 462.8,106.9 464.0,107.9 465.2,108.9 466.3,109.9 467.5,110.9 468.7,111.9 469.8,112.8 471.0,113.8 472.2,114.7 473.3,115.6 474.5,116.5 475.7,117.4 476.8,118.3 478.0,119.2 479.2,120.1 480.3,120.9 481.5,121.8 482.7,122.6 483.8,123.5 485.0,124.3 486.2,125.1 487.3,125.9 488.5,126.7 489.7,127.5 490.8,128.3 492.0,129.0 493.2,129.8 494.3,130.5 495.5,131.3 496.7,132.0 497.8,132.7 499.0,133.4 500.2,134.1 501.3,134.8 502.5,135.5 503.7,136.2 504.8,136.9 506.0,137.6 507.2,138.2 508.3,138.9 509.5,139.5 510.7,140.2 511.8,140.8 513.0,141.4 514.2,142.0 515.3,142.6 516.5,143.2 517.7,143.8 518.8,144.4 520.0,145.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"450.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C) below axis: negative</text><polygon points=\"567.2,95.0 567.2,154.0 569.3,146.3 571.4,139.6 573.5,133.7 575.5,128.6 577.6,124.1 579.7,120.1 581.8,116.6 583.9,113.5 586.0,110.8 588.1,108.4 590.2,106.3 592.3,104.5 594.4,102.9 596.5,101.5 598.6,100.3 600.7,99.2 602.8,98.4 604.9,97.6 607.0,97.0 609.1,96.5 611.2,96.1 613.2,95.8 615.3,95.5 617.4,95.3 619.5,95.2 621.6,95.1 623.7,95.0 625.8,95.0 627.9,95.0 630.0,95.0 632.1,95.0 634.2,95.0 636.3,95.0 638.4,94.9 640.5,94.8 642.6,94.7 644.7,94.5 646.8,94.2 648.8,93.9 650.9,93.5 653.0,93.0 655.1,92.4 657.2,91.6 659.3,90.8 661.4,89.7 663.5,88.5 665.6,87.1 667.7,85.5 669.8,83.7 671.9,81.6 674.0,79.2 676.1,76.5 678.2,73.4 680.3,69.9 682.4,65.9 684.5,61.4 686.5,56.3 688.6,50.4 690.7,43.7 692.8,36.0 692.8,95.0\" fill=\"#d97706\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"552.0\" y1=\"95.0\" x2=\"709.2\" y2=\"95.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"714.0,95.0 708.0,97.4 708.0,92.6\" fill=\"#94a3b8\"/><line x1=\"630.0\" y1=\"165.0\" x2=\"630.0\" y2=\"21.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"630.0,17.0 632.4,23.0 627.6,23.0\" fill=\"#94a3b8\"/><polyline points=\"567.2,154.0 569.3,146.3 571.4,139.6 573.5,133.7 575.5,128.6 577.6,124.1 579.7,120.1 581.8,116.6 583.9,113.5 586.0,110.8 588.1,108.4 590.2,106.3 592.3,104.5 594.4,102.9 596.5,101.5 598.6,100.3 600.7,99.2 602.8,98.4 604.9,97.6 607.0,97.0 609.1,96.5 611.2,96.1 613.2,95.8 615.3,95.5 617.4,95.3 619.5,95.2 621.6,95.1 623.7,95.0 625.8,95.0 627.9,95.0 630.0,95.0 632.1,95.0 634.2,95.0 636.3,95.0 638.4,94.9 640.5,94.8 642.6,94.7 644.7,94.5 646.8,94.2 648.8,93.9 650.9,93.5 653.0,93.0 655.1,92.4 657.2,91.6 659.3,90.8 661.4,89.7 663.5,88.5 665.6,87.1 667.7,85.5 669.8,83.7 671.9,81.6 674.0,79.2 676.1,76.5 678.2,73.4 680.3,69.9 682.4,65.9 684.5,61.4 686.5,56.3 688.6,50.4 690.7,43.7 692.8,36.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"630.0\" y=\"187.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(D) odd: areas cancel</text></svg>"
               }
             },
             {
-              "explain": "(C): for \\(0<x\\le1\\), \\(2^{-x}<1\\).",
-              "work": "\\(2^{-x}-1<0\\ \\Rightarrow\\ \\text{(C)}<0\\)"
+              "explain": "The second integrand is nonnegative over interval.",
+              "work": "\\(I_{B}>0\\)"
             },
             {
-              "explain": "(D): \\(\\left(\\sin^{-1}x\\right)^3\\) is odd and the limits are symmetric.",
-              "work": "\\(\\text{(D)}=0\\)"
+              "explain": "The third integrand is negative on most interval.",
+              "work": "\\(I_{C}<0\\)"
             },
             {
-              "explain": "Only (B) is positive, so it is the largest.",
-              "work": "\\(\\textbf{(B)}\\)"
+              "explain": "The fourth integrand is odd so integral vanishes.",
+              "work": "\\(I_{D}=0\\)"
+            },
+            {
+              "explain": "Only the second has a positive value here.",
+              "work": "\\(\\text{B is largest}\\)"
             }
           ],
           "keyPoints": [
@@ -5746,24 +5746,24 @@
           "hint": "Let \\(u=\\sqrt x\\) so that the square root disappears.",
           "steps": [
             {
-              "explain": "Substitute \\(u=\\sqrt x\\).",
-              "work": "\\(x=u^2,\\qquad dx=2u\\,du\\)"
+              "explain": "Let x equal u squared to remove root.",
+              "work": "\\(x=u^{2},\\ dx=2u\\,du\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int\\dfrac{u}{1+u^2}\\cdot2u\\,du=\\int\\dfrac{2u^2}{1+u^2}du\\)"
+              "explain": "Rewrite the integral in terms of u.",
+              "work": "\\(\\int\\dfrac{2u^{2}}{1+u^{2}}du\\)"
             },
             {
-              "explain": "Divide: write \\(2u^2=2(1+u^2)-2\\).",
-              "work": "\\(=\\int\\left(2-\\dfrac{2}{1+u^2}\\right)du\\)"
+              "explain": "Divide the numerator by denominator using splitting.",
+              "work": "\\(2-\\dfrac{2}{1+u^{2}}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=2u-2\\tan^{-1}u+c\\)"
+              "explain": "Integrate each term with respect to u.",
+              "work": "\\(2u-2\\tan^{-1}u+c\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
-              "work": "\\(=2\\sqrt x-2\\tan^{-1}\\sqrt x+c\\)"
+              "explain": "Return to x using u equals root.",
+              "work": "\\(2\\sqrt x-2\\tan^{-1}\\sqrt x+c\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -5807,20 +5807,24 @@
               "hint": "Call the integral \\(I\\), substitute and find \\(I\\) again on the right.",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(x=\\pi-u,\\quad dx=-du,\\quad x:0\\to\\pi\\ \\Rightarrow\\ u:\\pi\\to0\\)"
+                  "explain": "Substitute x equals pi minus u into integral.",
+                  "work": "\\(dx=-du,\\ x:0\\to\\pi,\\ u:\\pi\\to0\\)"
                 },
                 {
-                  "explain": "Rewrite, using \\(\\sin(\\pi-u)=\\sin u\\).",
-                  "work": "\\(I=\\int_0^{\\pi}(\\pi-u)f(\\sin u)\\,du\\)"
+                  "explain": "Use sine of pi minus u equals sine.",
+                  "work": "\\(I=\\int_{0}^{\\pi}(\\pi-u)f(\\sin u)du\\)"
                 },
                 {
-                  "explain": "Split.",
-                  "work": "\\(I=\\pi\\int_0^{\\pi}f(\\sin x)\\,dx-I\\)"
+                  "explain": "Split the integral into two separate parts.",
+                  "work": "\\(\\pi\\int_{0}^{\\pi}f(\\sin u)du-I\\)"
                 },
                 {
-                  "explain": "Solve for \\(I\\).",
-                  "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^{\\pi}f(\\sin x)\\,dx\\ \\blacksquare\\)"
+                  "explain": "Add I to both sides of equation.",
+                  "work": "\\(2I=\\pi\\int_{0}^{\\pi}f(\\sin x)dx\\)"
+                },
+                {
+                  "explain": "Divide by two to obtain the result.",
+                  "work": "\\(I=\\dfrac{\\pi}{2}\\int_{0}^{\\pi}f(\\sin x)dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -5849,27 +5853,27 @@
               "hint": "Split into two integrals. Write \\(\\cos^2x=1-\\sin^2x\\) to see that the integrand is a function of \\(\\sin x\\).",
               "steps": [
                 {
-                  "explain": "Let \\(f(\\sin x)=\\dfrac{\\sin^3x}{2-\\sin^2x}\\), which equals \\(\\dfrac{\\sin^3x}{1+\\cos^2x}\\).",
-                  "work": "\\(J=\\int_0^{\\pi}f(\\sin x)\\,dx\\)"
+                  "explain": "Call the integral of the function J here.",
+                  "work": "\\(J=\\int_{0}^{\\pi}f(\\sin x)dx\\)"
                 },
                 {
-                  "explain": "Split the integral and use (i).",
-                  "work": "\\(\\int_0^{\\pi}(1+2x)f\\,dx=J+2\\cdot\\dfrac{\\pi}{2}J=(1+\\pi)J\\)"
+                  "explain": "Use the result for x times the function.",
+                  "work": "\\(J+2\\times\\dfrac{\\pi}{2}J=(1+\\pi)J\\)"
                 },
                 {
-                  "explain": "For \\(J\\), let \\(u=\\cos x\\) and write \\(\\sin^2x=1-u^2\\).",
-                  "work": "\\(J=\\int_{-1}^{1}\\dfrac{1-u^2}{1+u^2}\\,du\\)"
+                  "explain": "Let u equal cosine of x to evaluate.",
+                  "work": "\\(J=\\int_{-1}^{1}\\dfrac{1-u^{2}}{1+u^{2}}du\\)"
                 },
                 {
-                  "explain": "Divide.",
-                  "work": "\\(\\dfrac{1-u^2}{1+u^2}=-1+\\dfrac{2}{1+u^2}\\)"
+                  "explain": "Split the fraction into simpler parts first.",
+                  "work": "\\(-1+\\dfrac{2}{1+u^{2}}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(J=\\left[-u+2\\tan^{-1}u\\right]_{-1}^{1}=-2+\\pi\\)"
+                  "explain": "Integrate and substitute the limits into expression.",
+                  "work": "\\(\\left[-u+2\\tan^{-1}u\\right]_{-1}^{1}=\\pi-2\\)"
                 },
                 {
-                  "explain": "Answer.",
+                  "explain": "Multiply by the factor to get answer.",
                   "work": "\\((1+\\pi)(\\pi-2)\\)"
                 },
                 {
@@ -12402,24 +12406,24 @@
               "hint": "Clear the denominators and substitute \\(x=1\\) first.",
               "steps": [
                 {
-                  "explain": "Clear the denominators.",
-                  "work": "\\(5x^2-x+5=(Ax+B)(x-1)+C(x^2+2)\\)"
+                  "explain": "Multiply both sides by the common denominator.",
+                  "work": "\\(5x^{2}-x+5=(Ax+B)(x-1)+C(x^{2}+2)\\)"
                 },
                 {
-                  "explain": "Put \\(x=1\\).",
-                  "work": "\\(9=3C\\ \\Rightarrow\\ C=3\\)"
+                  "explain": "Substitute x equal one to find C.",
+                  "work": "\\(9=3C,\\ C=3\\)"
                 },
                 {
-                  "explain": "Compare \\(x^2\\) coefficients.",
-                  "work": "\\(5=A+C\\ \\Rightarrow\\ A=2\\)"
+                  "explain": "Compare the coefficients of x squared terms.",
+                  "work": "\\(5=A+C,\\ A=2\\)"
                 },
                 {
-                  "explain": "Compare constants.",
-                  "work": "\\(5=-B+2C\\ \\Rightarrow\\ B=1\\)"
+                  "explain": "Compare the constant terms on both sides.",
+                  "work": "\\(5=-B+2C,\\ B=1\\)"
                 },
                 {
-                  "explain": "Check the \\(x\\) coefficient.",
-                  "work": "\\(B-A=1-2=-1\\ \\checkmark\\)"
+                  "explain": "Check the coefficient of x agrees too.",
+                  "work": "\\(B-A=-1\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -12457,24 +12461,24 @@
               "hint": "Split \\(\\dfrac{2x+1}{x^2+2}\\) into two fractions.",
               "steps": [
                 {
-                  "explain": "Use part (i) and split.",
-                  "work": "\\(\\int\\left(\\dfrac{2x}{x^2+2}+\\dfrac{1}{x^2+2}+\\dfrac{3}{x-1}\\right)dx\\)"
+                  "explain": "Use the partial fractions found in part one.",
+                  "work": "\\(\\int\\left(\\dfrac{2x}{x^{2}+2}+\\dfrac{1}{x^{2}+2}+\\dfrac{3}{x-1}\\right)dx\\)"
                 },
                 {
-                  "explain": "First term: the top is the derivative of the bottom.",
-                  "work": "\\(\\int\\dfrac{2x}{x^2+2}dx=\\ln(x^2+2)\\)"
+                  "explain": "Integrate the first term as a logarithm.",
+                  "work": "\\(\\ln(x^{2}+2)\\)"
                 },
                 {
-                  "explain": "Second term: inverse tangent with \\(a=\\sqrt2\\).",
-                  "work": "\\(\\int\\dfrac{dx}{x^2+(\\sqrt2)^2}=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}\\)"
+                  "explain": "Integrate the second using inverse tangent form.",
+                  "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "Third term.",
-                  "work": "\\(\\int\\dfrac{3}{x-1}dx=3\\ln|x-1|\\)"
+                  "explain": "Integrate the third term as a logarithm.",
+                  "work": "\\(3\\ln|x-1|\\)"
                 },
                 {
-                  "explain": "Add them.",
-                  "work": "\\(\\ln(x^2+2)+\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt2}\\right)+3\\ln|x-1|+c\\)"
+                  "explain": "Combine the three and add a constant.",
+                  "work": "\\(\\ln(x^{2}+2)+\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+3\\ln|x-1|+c\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -21118,16 +21122,24 @@
           "hint": "Integrate by parts with \\(dv=dx\\).",
           "steps": [
             {
-              "explain": "Choose the parts.",
-              "work": "\\(u=(\\ln x)^2,\\ \\ du=\\dfrac{2\\ln x}{x}dx;\\qquad dv=dx,\\ \\ v=x\\)"
+              "explain": "Choose u as the square of logarithm here.",
+              "work": "\\(u=(\\ln x)^{2},\\ dv=dx\\)"
             },
             {
-              "explain": "Apply the formula.",
-              "work": "\\(\\int(\\ln x)^2dx=x(\\ln x)^2-\\int x\\cdot\\dfrac{2\\ln x}{x}dx\\)"
+              "explain": "Differentiate u and integrate the other part.",
+              "work": "\\(du=\\dfrac{2\\ln x}{x}dx,\\ v=x\\)"
             },
             {
-              "explain": "The \\(x\\) cancels.",
-              "work": "\\(=x(\\ln x)^2-2\\int\\ln x\\,dx\\)"
+              "explain": "Apply the integration by parts formula here.",
+              "work": "\\(x(\\ln x)^{2}-\\int x\\cdot\\dfrac{2\\ln x}{x}dx\\)"
+            },
+            {
+              "explain": "Cancel x inside the remaining integral term.",
+              "work": "\\(x(\\ln x)^{2}-2\\int\\ln x\\,dx\\)"
+            },
+            {
+              "explain": "Match this with one of the options.",
+              "work": "\\(x(\\ln x)^{2}-2\\int\\ln x\\,dx\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -21171,16 +21183,24 @@
               "hint": "Integration by parts: differentiate \\(x\\), integrate \\(\\cos x\\).",
               "steps": [
                 {
-                  "explain": "Choose the parts.",
-                  "work": "\\(u=x,\\ du=dx;\\qquad dv=\\cos x\\,dx,\\ v=\\sin x\\)"
+                  "explain": "Choose u as x and dv as cosine.",
+                  "work": "\\(u=x,\\ dv=\\cos x\\,dx\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
-                  "work": "\\(\\int x\\cos x\\,dx=x\\sin x-\\int\\sin x\\,dx\\)"
+                  "explain": "Differentiate u and integrate the cosine part.",
+                  "work": "\\(du=dx,\\ v=\\sin x\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(=x\\sin x+\\cos x+c\\)"
+                  "explain": "Apply the integration by parts formula here.",
+                  "work": "\\(x\\sin x-\\int\\sin x\\,dx\\)"
+                },
+                {
+                  "explain": "Integrate the sine term which gives cosine.",
+                  "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
+                },
+                {
+                  "explain": "Combine and add the constant of integration.",
+                  "work": "\\(x\\sin x+\\cos x+c\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -21218,16 +21238,24 @@
               "hint": "Complete the square in the denominator.",
               "steps": [
                 {
-                  "explain": "Complete the square.",
-                  "work": "\\(x^2+4x+8=(x+2)^2+4\\)"
+                  "explain": "Complete the square in the denominator first.",
+                  "work": "\\(x^{2}+4x+8=(x+2)^{2}+4\\)"
                 },
                 {
-                  "explain": "This is the inverse tangent form with \\(a=2\\), \\(u=x+2\\).",
-                  "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+                  "explain": "Let u equal x plus two here.",
+                  "work": "\\(\\int\\dfrac{du}{u^{2}+2^{2}}\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+2}{2}\\right)+c\\)"
+                  "explain": "Recall the standard inverse tangent integral formula.",
+                  "work": "\\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+                },
+                {
+                  "explain": "Apply this formula with a equal two.",
+                  "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{u}{2}\\)"
+                },
+                {
+                  "explain": "Return to x and add the constant.",
+                  "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+2}{2}+c\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -24436,24 +24464,28 @@
           "hint": "\\(\\sec^2 2x\\) is closely related to the derivative of \\(\\tan 2x\\).",
           "steps": [
             {
-              "explain": "Differentiate the inside function.",
-              "work": "\\(\\dfrac{d}{dx}\\tan2x=2\\sec^22x\\)"
+              "explain": "Differentiate tangent of two x to find factor.",
+              "work": "\\(\\dfrac{d}{dx}\\tan2x=2\\sec^{2}2x\\)"
             },
             {
-              "explain": "Substitute \\(u=\\tan2x\\).",
-              "work": "\\(du=2\\sec^22x\\,dx\\ \\Rightarrow\\ \\sec^22x\\,dx=\\dfrac{1}{2}du\\)"
+              "explain": "Let u equal tangent of two x here.",
+              "work": "\\(du=2\\sec^{2}2x\\,dx\\)"
             },
             {
-              "explain": "Integrate the power.",
-              "work": "\\(\\int u^4\\cdot\\dfrac{1}{2}du=\\dfrac{1}{2}\\cdot\\dfrac{u^5}{5}\\)"
+              "explain": "Rewrite the integrand using the new variable.",
+              "work": "\\(\\dfrac12\\int u^{4}du\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
-              "work": "\\(=\\dfrac{1}{10}\\tan^52x\\)"
+              "explain": "Integrate the power of u using the rule.",
+              "work": "\\(\\dfrac12\\times\\dfrac{u^{5}}{5}\\)"
             },
             {
-              "explain": "Check by differentiating.",
-              "work": "\\(\\dfrac{d}{dx}\\dfrac{1}{10}\\tan^52x=\\dfrac{5}{10}\\tan^42x\\cdot2\\sec^22x=\\tan^42x\\sec^22x\\ \\checkmark\\)"
+              "explain": "Return to x to state the primitive.",
+              "work": "\\(\\dfrac1{10}\\tan^{5}2x\\)"
+            },
+            {
+              "explain": "Check by differentiating to get original function.",
+              "work": "\\(\\tan^{4}2x\\sec^{2}2x\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -30957,20 +30989,24 @@
               "hint": "Integrate by parts twice, each time differentiating the power of \\(x\\).",
               "steps": [
                 {
-                  "explain": "First parts: \\(u=x^n\\), \\(dv=\\sin x\\,dx\\).",
-                  "work": "\\(I_n=\\left[-x^n\\cos x\\right]_0^{\\frac{\\pi}{2}}+n\\int_0^{\\frac{\\pi}{2}}x^{n-1}\\cos x\\,dx\\)"
+                  "explain": "Integrate by parts taking u as x power.",
+                  "work": "\\(\\left[-x^{n}\\cos x\\right]_{0}^{\\dfrac{\\pi}{2}}+n\\int_{0}^{\\dfrac{\\pi}{2}}x^{n-1}\\cos x\\,dx\\)"
                 },
                 {
-                  "explain": "The boundary term is zero since \\(\\cos\\dfrac{\\pi}{2}=0\\) and \\(0^n=0\\).",
-                  "work": "\\(I_n=n\\int_0^{\\frac{\\pi}{2}}x^{n-1}\\cos x\\,dx\\)"
+                  "explain": "The boundary term vanishes at both of limits.",
+                  "work": "\\(n\\int_{0}^{\\dfrac{\\pi}{2}}x^{n-1}\\cos x\\,dx\\)"
                 },
                 {
-                  "explain": "Second parts: \\(u=x^{n-1}\\), \\(dv=\\cos x\\,dx\\).",
-                  "work": "\\(I_n=n\\left(\\left[x^{n-1}\\sin x\\right]_0^{\\frac{\\pi}{2}}-(n-1)\\int_0^{\\frac{\\pi}{2}}x^{n-2}\\sin x\\,dx\\right)\\)"
+                  "explain": "Integrate by parts again with cosine factor.",
+                  "work": "\\(\\left[x^{n-1}\\sin x\\right]_{0}^{\\dfrac{\\pi}{2}}-(n-1)\\int_{0}^{\\dfrac{\\pi}{2}}x^{n-2}\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate and name the integral.",
-                  "work": "\\(I_n=n\\left(\\dfrac{\\pi}{2}\\right)^{n-1}-n(n-1)I_{n-2}\\ \\blacksquare\\)"
+                  "explain": "Evaluate the boundary term at the limits.",
+                  "work": "\\(\\left(\\dfrac{\\pi}{2}\\right)^{n-1}-(n-1)I_{n-2}\\)"
+                },
+                {
+                  "explain": "Multiply through by n to finish the proof.",
+                  "work": "\\(I_{n}=n\\left(\\dfrac{\\pi}{2}\\right)^{n-1}-n(n-1)I_{n-2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30999,16 +31035,24 @@
               "hint": "Put \\(n=2\\) and find \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "Find \\(I_0\\).",
-                  "work": "\\(I_0=\\int_0^{\\frac{\\pi}{2}}\\sin x\\,dx=1\\)"
+                  "explain": "Calculate the starting value of the integral.",
+                  "work": "\\(I_{0}=\\int_{0}^{\\dfrac{\\pi}{2}}\\sin x\\,dx=1\\)"
                 },
                 {
-                  "explain": "Put \\(n=2\\).",
-                  "work": "\\(I_2=2\\left(\\dfrac{\\pi}{2}\\right)-2(1)I_0\\)"
+                  "explain": "Apply the reduction formula with n two.",
+                  "work": "\\(I_{2}=2\\left(\\dfrac{\\pi}{2}\\right)-2\\times1\\times I_{0}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(I_2=\\pi-2\\)"
+                  "explain": "Simplify the first term of the expression.",
+                  "work": "\\(\\pi-2I_{0}\\)"
+                },
+                {
+                  "explain": "Substitute the value of I zero here.",
+                  "work": "\\(\\pi-2\\)"
+                },
+                {
+                  "explain": "State the value of the required integral.",
+                  "work": "\\(\\pi-2\\)"
                 },
                 {
                   "explain": "Why not the other options?",

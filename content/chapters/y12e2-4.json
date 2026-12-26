@@ -9288,31 +9288,31 @@
           "hint": "Equate the components. Solve two equations, then test the third.",
           "steps": [
             {
-              "explain": "Equate components.",
-              "work": "\\(2+4\\lambda=4-5\\mu\\quad(1)\\)\n\\(-1-2\\lambda=-3+3\\mu\\quad(2)\\)\n\\(-5-5\\lambda=3+\\mu\\quad(3)\\)"
-            },
-            {
-              "explain": "From (2).",
-              "work": "\\(\\lambda=1-\\dfrac{3\\mu}{2}\\)"
-            },
-            {
-              "explain": "Substitute into (1).",
-              "work": "\\(2+4-6\\mu=4-5\\mu\\ \\Rightarrow\\ \\mu=2,\\ \\ \\lambda=-2\\)"
-            },
-            {
-              "explain": "Test equation (3): it must also hold.",
-              "work": "\\(-5-5(-2)=5,\\qquad3+2=5\\ \\checkmark\\)"
-            },
-            {
-              "explain": "The point of intersection.",
-              "work": "\\(\\underset{\\sim}{v}=\\begin{bmatrix}2-8\\\\ -1+4\\\\ -5+10\\end{bmatrix}=\\begin{bmatrix}-6\\\\ 3\\\\ 5\\end{bmatrix}\\)",
+              "explain": "Equate the three components of both lines.",
+              "work": "\\(2+4\\lambda=4-5\\mu,\\ -1-2\\lambda=-3+3\\mu\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 185\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"160.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"35.0\" y1=\"45.0\" x2=\"300.0\" y2=\"148.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"164.4\" cy=\"95.3\" r=\"6\" fill=\"#dc2626\"/><text x=\"164.4\" y=\"77.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−6, 3, 5)</text><text x=\"294.0\" y=\"24.0\" text-anchor=\"end\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v (λ = −2)</text><text x=\"296.0\" y=\"170.0\" text-anchor=\"end\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u (μ = 2)</text></svg>"
               }
             },
             {
-              "explain": "The direction vectors are not multiples of each other, so the lines are not the same line.",
-              "work": "\\((4,-2,-5)\\neq k(-5,3,1)\\ \\Rightarrow\\ \\text{exactly one point}\\ \\blacksquare\\)"
+              "explain": "Make lambda the subject of the second equation.",
+              "work": "\\(\\lambda=1-\\dfrac{3\\mu}{2}\\)"
+            },
+            {
+              "explain": "Substitute into the first to find mu.",
+              "work": "\\(\\mu=2,\\ \\lambda=-2\\)"
+            },
+            {
+              "explain": "Check the third equation is also satisfied.",
+              "work": "\\(-5+10=5=3+2\\)"
+            },
+            {
+              "explain": "Substitute lambda to find the common point.",
+              "work": "\\((-6,3,5)\\)"
+            },
+            {
+              "explain": "The directions are not parallel, so one point.",
+              "work": "\\((4,-2,-5)\\ne k(-5,3,1)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -13876,12 +13876,24 @@
               "hint": "\\(\\overrightarrow{AB}\\) is the position of \\(B\\) minus the position of \\(A\\).",
               "steps": [
                 {
-                  "explain": "Positions.",
-                  "work": "\\(A=(-p,\\ 5+4p,\\ 4+3p)\\)\n\\(B=(-2-q,\\ 4+2q,\\ 1+2q)\\)"
+                  "explain": "Write the coordinates of point A with p.",
+                  "work": "\\(A=(-p,\\ 5+4p,\\ 4+3p)\\)"
                 },
                 {
-                  "explain": "Subtract \\(A\\) from \\(B\\).",
-                  "work": "\\(\\overrightarrow{AB}=\\begin{bmatrix}-2-q+p\\\\ -1+2q-4p\\\\ -3+2q-3p\\end{bmatrix}\\)"
+                  "explain": "Write the coordinates of point B with q.",
+                  "work": "\\(B=(-2-q,\\ 4+2q,\\ 1+2q)\\)"
+                },
+                {
+                  "explain": "Subtract A from B to form the vector.",
+                  "work": "\\(\\overrightarrow{AB}=B-A\\)"
+                },
+                {
+                  "explain": "Simplify the first and second components here.",
+                  "work": "\\(-2-q+p,\\ -1+2q-4p\\)"
+                },
+                {
+                  "explain": "Simplify the third component of the vector too.",
+                  "work": "\\(-3+2q-3p\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -13919,27 +13931,31 @@
               "hint": "Dot \\(\\overrightarrow{AB}\\) with each direction vector and solve the two equations.",
               "steps": [
                 {
-                  "explain": "Perpendicular to \\((-1,4,3)\\).",
-                  "work": "\\((2+q-p)+(-4+8q-16p)+(-9+6q-9p)=0\\ \\Rightarrow\\ 15q-26p=11\\)"
-                },
-                {
-                  "explain": "Perpendicular to \\((-1,2,2)\\).",
-                  "work": "\\((2+q-p)+(-2+4q-8p)+(-6+4q-6p)=0\\ \\Rightarrow\\ 9q-15p=6\\)"
-                },
-                {
-                  "explain": "Solve.",
-                  "work": "\\(q=\\dfrac{2+5p}{3}\\ \\Rightarrow\\ 5(2+5p)-26p=11\\ \\Rightarrow\\ p=-1,\\ q=-1\\)"
-                },
-                {
-                  "explain": "Find the vector.",
-                  "work": "\\(\\overrightarrow{AB}=(-2,\\ 1,\\ -2)\\)",
+                  "explain": "Perpendicular to first line means zero scalar product.",
+                  "work": "\\((2+q-p)+(-4+8q-16p)+(-9+6q-9p)=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 215\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"280.0\" y2=\"95.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁</text><text x=\"290.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂</text><line x1=\"151.5\" y1=\"172.0\" x2=\"173.1\" y2=\"70.1\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"174.4,63.8 175.9,72.3 169.6,71.0\" fill=\"#dc2626\"/><circle cx=\"151.5\" cy=\"172.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"174.4\" cy=\"63.8\" r=\"5\" fill=\"#d97706\"/><text x=\"147.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"178.4\" y=\"52.8\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"172.9\" y=\"121.9\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|AB| = 3</text><polygon points=\"151.5,172.0 160.4,170.7 162.3,161.9 153.4,163.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"174.4,63.8 183.0,66.4 181.2,75.2 172.5,72.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Length.",
-                  "work": "\\(|\\overrightarrow{AB}|=\\sqrt{4+1+4}=3\\)"
+                  "explain": "Simplify this to the first equation in p q.",
+                  "work": "\\(15q-26p=11\\)"
+                },
+                {
+                  "explain": "Do the same with the second direction vector.",
+                  "work": "\\(9q-15p=6\\)"
+                },
+                {
+                  "explain": "Solve the two equations simultaneously for both.",
+                  "work": "\\(p=-1,\\ q=-1\\)"
+                },
+                {
+                  "explain": "Substitute to find the vector between points.",
+                  "work": "\\(\\overrightarrow{AB}=(-2,1,-2)\\)"
+                },
+                {
+                  "explain": "Calculate the length of this vector here.",
+                  "work": "\\(|AB|=\\sqrt{4+1+4}=3\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -13977,19 +13993,27 @@
               "hint": "The common perpendicular gives the shortest distance. Can the distance grow without limit?",
               "steps": [
                 {
-                  "explain": "The common perpendicular is the shortest distance between the lines.",
-                  "work": "\\(\\min|\\overrightarrow{AB}|=3\\)",
+                  "explain": "The shortest distance is along the common perpendicular.",
+                  "work": "\\(|AB|_{\\min}=3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 215\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"280.0\" y2=\"95.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁</text><text x=\"290.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂</text><line x1=\"151.5\" y1=\"172.0\" x2=\"173.1\" y2=\"70.1\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"174.4,63.8 175.9,72.3 169.6,71.0\" fill=\"#dc2626\"/><circle cx=\"151.5\" cy=\"172.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"174.4\" cy=\"63.8\" r=\"5\" fill=\"#d97706\"/><text x=\"147.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"178.4\" y=\"52.8\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"172.9\" y=\"121.9\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|AB| = 3</text><polygon points=\"151.5,172.0 160.4,170.7 162.3,161.9 153.4,163.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"174.4,63.8 183.0,66.4 181.2,75.2 172.5,72.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Moving \\(A\\) or \\(B\\) far along a line makes the distance arbitrarily large.",
-                  "work": "\\(|\\overrightarrow{AB}|\\to\\infty\\)"
+                  "explain": "This was found in the previous part here.",
+                  "work": "\\(p=q=-1\\)"
                 },
                 {
-                  "explain": "So the range is:",
-                  "work": "\\(|\\overrightarrow{AB}|\\ge3\\)"
+                  "explain": "The points can move far apart without limit.",
+                  "work": "\\(|AB|\\to\\infty\\)"
+                },
+                {
+                  "explain": "The length varies continuously between these values.",
+                  "work": "\\(\\text{continuous}\\)"
+                },
+                {
+                  "explain": "State the range of the length of AB.",
+                  "work": "\\(|AB|\\ge3\\)"
                 },
                 {
                   "explain": "Why not the other options?",
@@ -24033,20 +24057,24 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\). A negative dot product means the angle is obtuse.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\((2)(1)+(-3)(2)+(1)(-1)=2-6-1=-5\\)"
+              "explain": "Find the scalar product of the two vectors.",
+              "work": "\\(2-6-1=-5\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(|a|=\\sqrt{4+9+1}=\\sqrt{14},\\qquad|b|=\\sqrt{1+4+1}=\\sqrt6\\)"
+              "explain": "Find the length of the first vector here.",
+              "work": "\\(|a|=\\sqrt{4+9+1}=\\sqrt{14}\\)"
             },
             {
-              "explain": "Cosine of the angle.",
-              "work": "\\(\\cos\\theta=\\dfrac{-5}{\\sqrt{14}\\sqrt6}=\\dfrac{-5}{\\sqrt{84}}\\approx-0.5455\\)"
+              "explain": "Find the length of the second vector too.",
+              "work": "\\(|b|=\\sqrt{1+4+1}=\\sqrt6\\)"
             },
             {
-              "explain": "Inverse cosine.",
-              "work": "\\(\\theta\\approx123^\\circ\\)"
+              "explain": "Substitute into the cosine angle formula here.",
+              "work": "\\(\\cos\\theta=\\dfrac{-5}{\\sqrt{84}}\\approx-0.5455\\)"
+            },
+            {
+              "explain": "Take the inverse cosine to find angle.",
+              "work": "\\(\\theta\\approx123^{\\circ}\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -24084,20 +24112,24 @@
           "hint": "Perpendicular vectors have dot product zero.",
           "steps": [
             {
-              "explain": "Set the dot product to zero.",
-              "work": "\\((-2)(4)+\\lambda\\cdot\\lambda+(2\\lambda)(-1)=0\\)"
+              "explain": "Perpendicular vectors have scalar product equal zero.",
+              "work": "\\((-2)(4)+\\lambda^{2}+(2\\lambda)(-1)=0\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\lambda^2-2\\lambda-8=0\\)"
+              "explain": "Simplify this to a quadratic in lambda.",
+              "work": "\\(\\lambda^{2}-2\\lambda-8=0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the quadratic expression on left side.",
               "work": "\\((\\lambda-4)(\\lambda+2)=0\\)"
             },
             {
-              "explain": "Solutions.",
+              "explain": "Solve each factor equal to zero here.",
               "work": "\\(\\lambda=4\\ \\text{or}\\ \\lambda=-2\\)"
+            },
+            {
+              "explain": "Check one value in the scalar product.",
+              "work": "\\(-8+16-8=0\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -32194,23 +32226,27 @@
               "hint": "Go from \\(A\\) to \\(Q\\) through \\(B\\).",
               "steps": [
                 {
-                  "explain": "Walk \\(A\\to B\\to Q\\).",
+                  "explain": "Travel from A to B then on to Q.",
                   "work": "\\(\\overrightarrow{AQ}=\\overrightarrow{AB}+\\overrightarrow{BQ}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"136.0,212.0 330.0,27.0 34.0,71.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"136.0\" y1=\"212.0\" x2=\"182.0\" y2=\"49.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"27.0\" x2=\"85.0\" y2=\"141.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"71.0\" x2=\"233.0\" y2=\"119.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"189.3\" y1=\"170.8\" x2=\"179.7\" y2=\"160.7\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"286.3\" y1=\"78.3\" x2=\"276.7\" y2=\"68.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"256.9\" y1=\"30.8\" x2=\"259.0\" y2=\"44.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"253.0\" y1=\"31.4\" x2=\"255.1\" y2=\"45.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"108.9\" y1=\"52.8\" x2=\"111.0\" y2=\"66.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"53.4\" x2=\"107.1\" y2=\"67.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"51.5\" y1=\"107.1\" x2=\"62.8\" y2=\"98.9\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"53.8\" y1=\"110.4\" x2=\"65.2\" y2=\"102.1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"56.2\" y1=\"113.6\" x2=\"67.5\" y2=\"105.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"102.5\" y1=\"177.6\" x2=\"113.8\" y2=\"169.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.8\" y1=\"180.9\" x2=\"116.2\" y2=\"172.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"107.2\" y1=\"184.1\" x2=\"118.5\" y2=\"175.9\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"212.0\" x2=\"325.4\" y2=\"31.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"330.0,27.0 326.4,34.8 322.0,30.2\" fill=\"#2563eb\"/><line x1=\"330.0\" y1=\"27.0\" x2=\"188.3\" y2=\"48.1\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"182.0,49.0 189.4,44.7 190.4,51.0\" fill=\"#d97706\"/><line x1=\"136.0\" y1=\"212.0\" x2=\"180.3\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"182.0,49.0 182.9,57.6 176.7,55.8\" fill=\"#dc2626\"/><text x=\"132.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"344.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"20.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"247.0\" y=\"129.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"180.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"69.0\" y=\"151.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text></svg>"
                   }
                 },
                 {
-                  "explain": "\\(Q\\) is the midpoint of \\(BC\\).",
-                  "work": "\\(\\overrightarrow{BQ}=\\dfrac{1}{2}\\overrightarrow{BC}\\)"
+                  "explain": "Q is the midpoint of side BC here.",
+                  "work": "\\(\\overrightarrow{BQ}=\\dfrac12\\overrightarrow{BC}\\)"
                 },
                 {
-                  "explain": "Use position vectors.",
-                  "work": "\\(\\overrightarrow{AQ}=(\\underset{\\sim}{b}-\\underset{\\sim}{a})+\\dfrac{1}{2}(\\underset{\\sim}{c}-\\underset{\\sim}{b})\\)"
+                  "explain": "Write both vectors using position vectors given.",
+                  "work": "\\((b-a)+\\dfrac12(c-b)\\)"
                 },
                 {
-                  "explain": "Collect.",
-                  "work": "\\(=\\dfrac{1}{2}(\\underset{\\sim}{c}+\\underset{\\sim}{b})-\\underset{\\sim}{a}\\ \\blacksquare\\)"
+                  "explain": "Expand the brackets and collect like terms.",
+                  "work": "\\(\\dfrac12c+\\dfrac12b-a\\)"
+                },
+                {
+                  "explain": "This is the required expression for AQ.",
+                  "work": "\\(\\dfrac12(c+b)-a\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32239,19 +32275,31 @@
               "hint": "Write the other two medians by changing the letters in part (i).",
               "steps": [
                 {
-                  "explain": "By part (i) and symmetry.",
-                  "work": "\\(\\overrightarrow{AQ}=\\dfrac{1}{2}(\\underset{\\sim}{b}+\\underset{\\sim}{c})-\\underset{\\sim}{a}\\)\n\\(\\overrightarrow{BR}=\\dfrac{1}{2}(\\underset{\\sim}{c}+\\underset{\\sim}{a})-\\underset{\\sim}{b}\\)\n\\(\\overrightarrow{CP}=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})-\\underset{\\sim}{c}\\)",
+                  "explain": "Write the first median using part one here.",
+                  "work": "\\(\\overrightarrow{AQ}=\\dfrac12(b+c)-a\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"100%\" height=\"auto\" style=\"max-width:380px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"136.0,212.0 330.0,27.0 34.0,71.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"136.0\" y1=\"212.0\" x2=\"182.0\" y2=\"49.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"27.0\" x2=\"85.0\" y2=\"141.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"71.0\" x2=\"233.0\" y2=\"119.5\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"189.3\" y1=\"170.8\" x2=\"179.7\" y2=\"160.7\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"286.3\" y1=\"78.3\" x2=\"276.7\" y2=\"68.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"256.9\" y1=\"30.8\" x2=\"259.0\" y2=\"44.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"253.0\" y1=\"31.4\" x2=\"255.1\" y2=\"45.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"108.9\" y1=\"52.8\" x2=\"111.0\" y2=\"66.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"53.4\" x2=\"107.1\" y2=\"67.2\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"51.5\" y1=\"107.1\" x2=\"62.8\" y2=\"98.9\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"53.8\" y1=\"110.4\" x2=\"65.2\" y2=\"102.1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"56.2\" y1=\"113.6\" x2=\"67.5\" y2=\"105.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"102.5\" y1=\"177.6\" x2=\"113.8\" y2=\"169.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104.8\" y1=\"180.9\" x2=\"116.2\" y2=\"172.6\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"107.2\" y1=\"184.1\" x2=\"118.5\" y2=\"175.9\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"136.0\" y1=\"212.0\" x2=\"180.3\" y2=\"55.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"182.0,49.0 182.9,57.6 176.7,55.8\" fill=\"#dc2626\"/><line x1=\"330.0\" y1=\"27.0\" x2=\"90.8\" y2=\"138.8\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"85.0,141.5 90.9,135.2 93.6,141.0\" fill=\"#16a34a\"/><line x1=\"34.0\" y1=\"71.0\" x2=\"226.8\" y2=\"118.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"233.0,119.5 224.5,120.7 226.0,114.5\" fill=\"#7c3aed\"/><text x=\"132.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"344.0\" y=\"27.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"20.0\" y=\"73.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"247.0\" y=\"129.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"180.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"69.0\" y=\"151.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"18\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text></svg>"
                   }
                 },
                 {
-                  "explain": "Add the half terms: each vector appears twice.",
-                  "work": "\\(\\dfrac{1}{2}\\left(2\\underset{\\sim}{a}+2\\underset{\\sim}{b}+2\\underset{\\sim}{c}\\right)=\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}\\)"
+                  "explain": "Write the second median in the same pattern.",
+                  "work": "\\(\\overrightarrow{BR}=\\dfrac12(c+a)-b\\)"
                 },
                 {
-                  "explain": "Subtract the vertices.",
-                  "work": "\\((\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c})-(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c})=\\underset{\\sim}{0}\\ \\blacksquare\\)"
+                  "explain": "Write the third median in the same pattern.",
+                  "work": "\\(\\overrightarrow{CP}=\\dfrac12(a+b)-c\\)"
+                },
+                {
+                  "explain": "Add the halves, which give each vector once.",
+                  "work": "\\((a+b+c)\\)"
+                },
+                {
+                  "explain": "Subtract each vertex vector from this total.",
+                  "work": "\\((a+b+c)-(a+b+c)\\)"
+                },
+                {
+                  "explain": "So the sum of the medians is zero.",
+                  "work": "\\(0\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

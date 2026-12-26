@@ -2246,24 +2246,28 @@
           "hint": "Replace \\(dx\\), \\(\\sin x\\), \\(\\cos x\\) and the limits in terms of \\(t\\).",
           "steps": [
             {
-              "explain": "The substitutions.",
-              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
+              "explain": "Write the substitution formulas for sine and cosine.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\ \\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(x=0\\Rightarrow t=0,\\qquad x=\\dfrac{\\pi}{2}\\Rightarrow t=1\\)"
+              "explain": "Change the limits of integration to match t.",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{2},\\ t:0\\to1\\)"
             },
             {
-              "explain": "Simplify the denominator.",
-              "work": "\\(2+\\sin x+2\\cos x=\\dfrac{2+2t^2+2t+2-2t^2}{1+t^2}=\\dfrac{4+2t}{1+t^2}\\)"
+              "explain": "Simplify the denominator after the substitution here.",
+              "work": "\\(\\dfrac{4+2t}{1+t^{2}}\\)"
             },
             {
-              "explain": "Simplify the integral.",
-              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{4+2t}=\\int_0^1\\dfrac{dt}{t+2}\\)"
+              "explain": "Simplify the integrand to a single fraction.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{t+2}\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\left[\\ln(t+2)\\right]_0^1=\\ln3-\\ln2=\\ln\\dfrac{3}{2}\\)"
+              "explain": "Integrate and substitute both of the limits.",
+              "work": "\\(\\ln3-\\ln2\\)"
+            },
+            {
+              "explain": "Combine the logarithms using the quotient law.",
+              "work": "\\(\\ln\\dfrac32\\)"
             },
             {
               "explain": "Why not the other options?",
