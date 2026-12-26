@@ -22289,21 +22289,29 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\frac12kv^2\\). Which integral gives its maximum height?",
+          "stem": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\dfrac12kv^2\\). Which integral gives its maximum height?",
           "hint": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,dv/dx=a\\).",
-          "solution": "\\(\\int_0^u\\frac{v}{g+kv^2/2}\\,dv\\)",
+          "solution": "\\(\\int_0^u\\dfrac{v}{g+kv^2/2}\\,dv\\)",
           "steps": [
             {
-              "explain": "Write the acceleration while rising.",
-              "work": "\\(a=\\frac{dv}{dt}=-g-\\frac12kv^2.\\)"
+              "explain": "Gravity and resistance both act downwards on the way up.",
+              "work": "\\(a=-g-\\dfrac12kv^{2}\\)"
             },
             {
-              "explain": "Change independent variable from time to displacement.",
-              "work": "\\(a=v\\frac{dv}{dx}\\), so \\(dx=-\\frac{v}{g+kv^2/2}\\,dv.\\)"
+              "explain": "Write the acceleration in terms of distance.",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\left(g+\\dfrac12kv^{2}\\right)\\)"
             },
             {
-              "explain": "Integrate from launch to the highest point.",
-              "work": "\\(H=\\int_{u}^{0}-\\frac{v}{g+kv^2/2}dv=\\int_0^u\\frac{v}{g+kv^2/2}dv.\\)"
+              "explain": "Separate the variables for distance.",
+              "work": "\\(dx=-\\dfrac{v}{g+\\dfrac12kv^{2}}dv\\)"
+            },
+            {
+              "explain": "At the top the speed has fallen to zero.",
+              "work": "\\(H=\\int_{u}^{0}-\\dfrac{v}{g+\\dfrac12kv^{2}}dv\\)"
+            },
+            {
+              "explain": "Swapping the limits removes the negative sign.",
+              "work": "\\(H=\\int_{0}^{u}\\dfrac{v}{g+\\dfrac{kv^{2}}{2}}dv\\)"
             }
           ],
           "xp": 1,
@@ -22312,15 +22320,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\int_u^0\\frac{v}{g+kv^2/2}\\,dv\\)",
-            "\\(\\int_0^u\\frac{v}{g+kv^2/2}\\,dv\\)",
-            "\\(\\int_0^u\\frac{v}{g-kv^2/2}\\,dv\\)",
-            "\\(\\int_u^0\\frac{v}{g-kv^2/2}\\,dv\\)"
+            "\\(\\int_u^0\\dfrac{v}{g+kv^2/2}\\,dv\\)",
+            "\\(\\int_0^u\\dfrac{v}{g+kv^2/2}\\,dv\\)",
+            "\\(\\int_0^u\\dfrac{v}{g-kv^2/2}\\,dv\\)",
+            "\\(\\int_u^0\\dfrac{v}{g-kv^2/2}\\,dv\\)"
           ],
           "answer": 1,
           "keyPoints": [
             {
-              "text": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\frac12kv^2\\)",
+              "text": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\dfrac12kv^2\\)",
               "note": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,dv/dx=a\\)."
             }
           ]
@@ -22335,12 +22343,24 @@
           "solution": "\\(\\ddot x=g-v^2/100\\)",
           "steps": [
             {
-              "explain": "Apply Newton’s second law.",
-              "work": "\\(a=F/m.\\)"
+              "explain": "Take downward as the positive direction.",
+              "work": "\\(a=\\dfrac{F}{m},\\quad m=1\\)"
             },
             {
-              "explain": "Assign signs to the forces.",
-              "work": "Gravity contributes \\(+g\\); drag contributes \\(-v^2/100\\)."
+              "explain": "Gravity pulls down, so it is positive.",
+              "work": "\\(+g\\)"
+            },
+            {
+              "explain": "Resistance opposes the motion, so it is negative.",
+              "work": "\\(-\\dfrac{v^{2}}{100}\\)"
+            },
+            {
+              "explain": "Add the two forces together.",
+              "work": "\\(\\ddot x=g-\\dfrac{v^{2}}{100}\\)"
+            },
+            {
+              "explain": "At rest the body accelerates at g, which fits.",
+              "work": "\\(v=0:\\ \\ddot x=g\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -22372,12 +22392,24 @@
           "solution": "\\(10\\sqrt g\\)",
           "steps": [
             {
-              "explain": "Set acceleration to zero.",
-              "work": "\\(0=g-V^2/100.\\)"
+              "explain": "At terminal speed the acceleration is zero.",
+              "work": "\\(\\ddot x=0\\)"
             },
             {
-              "explain": "Solve for the positive speed.",
-              "work": "\\(V^2=100g\\Rightarrow V=10\\sqrt g.\\)"
+              "explain": "Set the right side of the equation to zero.",
+              "work": "\\(0=g-\\dfrac{V^{2}}{100}\\)"
+            },
+            {
+              "explain": "Multiply to isolate the square of the speed.",
+              "work": "\\(V^{2}=100g\\)"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "\\(V=10\\sqrt g\\)"
+            },
+            {
+              "explain": "Check that faster speeds would give deceleration.",
+              "work": "\\(v>V:\\ g-\\dfrac{v^{2}}{100}<0\\)"
             }
           ],
           "xp": 1,
@@ -22409,16 +22441,24 @@
           "solution": "\\(v^2=V^2(1-e^{-x/50})\\)",
           "steps": [
             {
-              "explain": "Set w=v².",
-              "work": "\\(\\frac12\\frac{dw}{dx}=g-\\frac{w}{100}.\\)"
+              "explain": "Write acceleration through w equal to v squared.",
+              "work": "\\(\\dfrac12\\dfrac{dw}{dx}=g-\\dfrac{w}{100}\\)"
             },
             {
-              "explain": "Separate and integrate with v=0 at x=0.",
-              "work": "\\(w=100g(1-e^{-x/50}).\\)"
+              "explain": "Separate the variables and integrate from rest.",
+              "work": "\\(\\int_{0}^{w}\\dfrac{dw}{100g-w}=\\int_{0}^{x}\\dfrac{dx}{50}\\)"
             },
             {
-              "explain": "Use terminal speed.",
-              "work": "\\(V^2=100g\\), hence \\(v^2=V^2(1-e^{-x/50}).\\)"
+              "explain": "Integrate both sides.",
+              "work": "\\(-\\ln\\dfrac{100g-w}{100g}=\\dfrac{x}{50}\\)"
+            },
+            {
+              "explain": "Solve for w with an exponential.",
+              "work": "\\(w=100g(1-e^{-\\dfrac{x}{50}})\\)"
+            },
+            {
+              "explain": "Use the terminal speed to tidy the result.",
+              "work": "\\(v^{2}=V^{2}(1-e^{-\\dfrac{x}{50}})\\)"
             }
           ],
           "xp": 1,
@@ -22450,16 +22490,24 @@
           "solution": "\\(50\\ln(4/3)\\text{ m}\\)",
           "steps": [
             {
-              "explain": "Substitute the half-terminal speed.",
-              "work": "\\(V^2/4=V^2(1-e^{-x/50}).\\)"
+              "explain": "Half the terminal speed means a quarter of its square.",
+              "work": "\\(v^{2}=\\dfrac{V^{2}}{4}\\)"
             },
             {
-              "explain": "Isolate the exponential.",
-              "work": "\\(e^{-x/50}=3/4.\\)"
+              "explain": "Substitute this into the speed formula.",
+              "work": "\\(\\dfrac{V^{2}}{4}=V^{2}(1-e^{-\\dfrac{x}{50}})\\)"
             },
             {
-              "explain": "Take logarithms.",
-              "work": "\\(-x/50=\\ln(3/4)\\Rightarrow x=50\\ln(4/3)\\text{ m}.\\)"
+              "explain": "Divide both sides by the squared speed.",
+              "work": "\\(e^{-\\dfrac{x}{50}}=\\dfrac34\\)"
+            },
+            {
+              "explain": "Take natural logarithms of both sides.",
+              "work": "\\(-\\dfrac{x}{50}=\\ln\\dfrac34\\)"
+            },
+            {
+              "explain": "Solve for the distance.",
+              "work": "\\(x=50\\ln\\dfrac43\\ \\text{m}\\)"
             }
           ],
           "xp": 1,
@@ -32313,16 +32361,24 @@
           "solution": "Option B",
           "steps": [
             {
-              "explain": "Compute the proposed mean for option B.",
-              "work": "\\((60+40)/2=50\\text{ km/h}.\\)"
+              "explain": "The arithmetic mean of the two speeds is computed first.",
+              "work": "\\(\\dfrac{60+40}{2}=50\\)"
             },
             {
-              "explain": "Compute the actual average.",
-              "work": "Total distance \\(=200\\) km; total time \\(=120/60+80/40=4\\) h, so average \\(=200/4=50\\) km/h."
+              "explain": "Find the time for each part of this journey.",
+              "work": "\\(\\dfrac{120}{60}=2\\ \\text{h},\\quad\\dfrac{80}{40}=2\\ \\text{h}\\)"
             },
             {
-              "explain": "Conclude this case agrees with the claim.",
-              "work": "Option B is not a counterexample."
+              "explain": "Find the total distance and total time.",
+              "work": "\\(200\\ \\text{km},\\quad4\\ \\text{h}\\)"
+            },
+            {
+              "explain": "The true average speed is distance over time.",
+              "work": "\\(\\dfrac{200}{4}=50\\ \\text{km/h}\\)"
+            },
+            {
+              "explain": "Equal times make the claim true, so it is no counterexample.",
+              "work": "\\(\\text{claim holds here}\\)"
             }
           ],
           "xp": 1,
@@ -32354,16 +32410,28 @@
           "solution": "\\(-49\\)",
           "steps": [
             {
-              "explain": "Write the minimum-distance condition.",
-              "work": "\\((r+5v)\\cdot v=0\\), equivalently \\(r\\cdot v+5|v|^2=0.\\)"
+              "explain": "Separation is smallest when the position is perpendicular to velocity.",
+              "work": "\\((r+5v)\\cdot v=0\\)"
             },
             {
-              "explain": "Calculate the dot products.",
-              "work": "\\(r\\cdot v=-3+9(a+2)-4=9a+11\\); \\(|v|^2=1+81+4=86.\\)"
+              "explain": "Expand this scalar product.",
+              "work": "\\(r\\cdot v+5|v|^{2}=0\\)"
             },
             {
-              "explain": "Solve for a.",
-              "work": "\\(9a+11+430=0\\Rightarrow a=-49.\\)"
+              "explain": "Find the first product from the components.",
+              "work": "\\(r\\cdot v=-3+9(a+2)-4=9a+11\\)"
+            },
+            {
+              "explain": "Find the squared speed of the relative motion.",
+              "work": "\\(|v|^{2}=1+81+4=86\\)"
+            },
+            {
+              "explain": "Substitute both values into the equation.",
+              "work": "\\(9a+11+430=0\\)"
+            },
+            {
+              "explain": "Solve this for the unknown constant.",
+              "work": "\\(a=-49\\)"
             }
           ],
           "xp": 1,
@@ -32375,7 +32443,7 @@
             "\\(-49\\)",
             "\\(49\\)",
             "\\(-11\\)",
-            "\\(-\\frac{11}{9}\\)"
+            "\\(-\\dfrac{11}{9}\\)"
           ],
           "answer": 0,
           "keyPoints": [

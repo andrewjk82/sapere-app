@@ -18,12 +18,24 @@
           "solution": "\\(i\\)",
           "steps": [
             {
-              "explain": "Reduce the exponent using the cycle length.",
-              "work": "\\(2025=4(506)+1\\), so \\(i^{2025}=(i^4)^{506}i.\\)"
+              "explain": "Powers of i repeat every four, so divide the index by four.",
+              "work": "\\(2025=4\\times506+1\\)"
             },
             {
-              "explain": "Use \\(i^4=1\\).",
-              "work": "\\((1)^{506}i=i.\\)"
+              "explain": "Split the power into a multiple of four and a remainder.",
+              "work": "\\(i^{2025}=(i^{4})^{506}\\times i\\)"
+            },
+            {
+              "explain": "The fourth power of i equals one.",
+              "work": "\\(i^{4}=1\\)"
+            },
+            {
+              "explain": "Raising one to any power still gives one.",
+              "work": "\\((1)^{506}\\times i=i\\)"
+            },
+            {
+              "explain": "So only the remainder of the index matters.",
+              "work": "\\(i^{2025}=i\\)"
             }
           ],
           "xp": 1,
@@ -55,12 +67,24 @@
           "solution": "\\(4-3i\\)",
           "steps": [
             {
-              "explain": "Subtract the complex numbers component by component.",
-              "work": "\\(z_1-z_2=(-1-5i)-(2-i)=-3-4i.\\\\)"
+              "explain": "Subtract the second number from the first, part by part.",
+              "work": "\\(z_{1}-z_{2}=(-1-5i)-(2-i)\\)"
             },
             {
-              "explain": "Multiply by i and simplify using i²=−1.",
-              "work": "\\(i(z_1-z_2)=i(-3-4i)=-3i-4i^2=4-3i.\\\\)"
+              "explain": "Combine the real parts and the imaginary parts.",
+              "work": "\\(z_{1}-z_{2}=-3-4i\\)"
+            },
+            {
+              "explain": "Multiply this difference by i.",
+              "work": "\\(i(-3-4i)=-3i-4i^{2}\\)"
+            },
+            {
+              "explain": "Replace i squared by negative one.",
+              "work": "\\(=-3i+4\\)"
+            },
+            {
+              "explain": "Write the answer with the real part first.",
+              "work": "\\(i(z_{1}-z_{2})=4-3i\\)"
             }
           ],
           "xp": 1,
@@ -87,17 +111,29 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Simplify \\(\\frac{a+ib}{2-i}\\), where a,b are real.",
+          "stem": "Simplify \\(\\dfrac{a+ib}{2-i}\\), where a,b are real.",
           "hint": "Multiply numerator and denominator by the conjugate \\(2+i\\).",
-          "solution": "\\(\\frac{(2a-b)+(a+2b)i}{5}\\)",
+          "solution": "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)",
           "steps": [
             {
-              "explain": "Multiply by the conjugate.",
-              "work": "\\(\\frac{(a+ib)(2+i)}{(2-i)(2+i)}.\\)"
+              "explain": "Multiply top and bottom by the conjugate of the denominator.",
+              "work": "\\(\\dfrac{(a+ib)(2+i)}{(2-i)(2+i)}\\)"
             },
             {
-              "explain": "Expand the numerator and denominator.",
-              "work": "Numerator \\(=2a+ai+2bi+b i^2=(2a-b)+(a+2b)i\\); denominator \\(=5\\)."
+              "explain": "Expand the numerator with each term times each term.",
+              "work": "\\((a+ib)(2+i)=2a+ai+2bi+bi^{2}\\)"
+            },
+            {
+              "explain": "Replace i squared and collect like terms.",
+              "work": "\\(=(2a-b)+(a+2b)i\\)"
+            },
+            {
+              "explain": "The denominator is the sum of two squares.",
+              "work": "\\((2-i)(2+i)=4+1=5\\)"
+            },
+            {
+              "explain": "Put the numerator over this real denominator.",
+              "work": "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)"
             }
           ],
           "xp": 1,
@@ -106,15 +142,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\frac{(2a-b)+(a+2b)i}{5}\\)",
-            "\\(\\frac{(2a+b)+(2b-a)i}{5}\\)",
+            "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)",
+            "\\(\\dfrac{(2a+b)+(2b-a)i}{5}\\)",
             "\\((2a-b)+(a+2b)i\\)",
-            "\\(\\frac{(a-2b)+(2a+b)i}{5}\\)"
+            "\\(\\dfrac{(a-2b)+(2a+b)i}{5}\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Simplify \\(\\frac{a+ib}{2-i}\\), where a,b are real",
+              "text": "Simplify \\(\\dfrac{a+ib}{2-i}\\), where a,b are real",
               "note": "Multiply numerator and denominator by the conjugate \\(2+i\\)."
             }
           ]
@@ -6092,12 +6128,24 @@
           "solution": "\\(z=-3\\) or \\(z=-2-5i\\)",
           "steps": [
             {
-              "explain": "Factor the quadratic.",
-              "work": "\\((z+3)(z+2+5i)=z^2+(5+5i)z+(6+15i).\\)"
+              "explain": "Look for two factors whose roots add to the given coefficient.",
+              "work": "\\((z+3)(z+2+5i)\\)"
             },
             {
-              "explain": "Set each factor equal to zero.",
-              "work": "\\(z+3=0\\) or \\(z+2+5i=0.\\)"
+              "explain": "Expand the product to confirm it matches.",
+              "work": "\\(=z^{2}+(5+5i)z+(6+15i)\\)"
+            },
+            {
+              "explain": "The product of zero means one factor is zero.",
+              "work": "\\(z+3=0\\ \\text{or}\\ z+2+5i=0\\)"
+            },
+            {
+              "explain": "Solve the first factor.",
+              "work": "\\(z=-3\\)"
+            },
+            {
+              "explain": "Solve the second factor to get the other root.",
+              "work": "\\(z=-2-5i\\)"
             }
           ],
           "xp": 1,
@@ -21100,21 +21148,33 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "The triangle ABC in the complex plane has vertices \\(A(\\alpha), B(\\beta), C(\\gamma)\\), where \\(\\frac{\\gamma-\\alpha}{\\beta-\\alpha}=1-i\\) and \\(\\alpha+\\beta+\\gamma=0\\). Calculate \\(|\\alpha|:|\\beta|\\).",
+          "stem": "The triangle ABC in the complex plane has vertices \\(A(\\alpha), B(\\beta), C(\\gamma)\\), where \\(\\dfrac{\\gamma-\\alpha}{\\beta-\\alpha}=1-i\\) and \\(\\alpha+\\beta+\\gamma=0\\). Calculate \\(|\\alpha|:|\\beta|\\).",
           "hint": "Let d=β−α, express α and β in terms of d, then compare their moduli.",
           "solution": "\\(|\\alpha|:|\\beta|=\\sqrt{10}:2\\)",
           "steps": [
             {
-              "explain": "Set d=β−α and use both given conditions to express the vertices.",
-              "work": "\\(\\gamma-\\alpha=(1-i)d,\\quad 3\\alpha+(2-i)d=0.\\"
+              "explain": "Let d stand for the vector from alpha to beta.",
+              "work": "\\(d=\\beta-\\alpha,\\quad\\gamma-\\alpha=(1-i)d\\)"
             },
             {
-              "explain": "Solve for α and β in terms of d.",
-              "work": "\\(\\alpha=-\\frac{2-i}{3}d,\\quad \\beta=\\alpha+d=\\frac{1+i}{3}d.\\"
+              "explain": "Use the condition that the three numbers add to zero.",
+              "work": "\\(3\\alpha+(2-i)d=0\\)"
             },
             {
-              "explain": "Take moduli and cancel the common factor |d|/3.",
-              "work": "\\(|\\alpha|:|\\beta|=|2-i|:|1+i|=\\sqrt5:\\sqrt2=\\sqrt{10}:2.\\"
+              "explain": "Solve for alpha in terms of d.",
+              "work": "\\(\\alpha=-\\dfrac{2-i}{3}d\\)"
+            },
+            {
+              "explain": "Find beta by adding d to alpha.",
+              "work": "\\(\\beta=\\alpha+d=\\dfrac{1+i}{3}d\\)"
+            },
+            {
+              "explain": "Take moduli; the common factor cancels in the ratio.",
+              "work": "\\(|\\alpha|:|\\beta|=|2-i|:|1+i|\\)"
+            },
+            {
+              "explain": "Evaluate both moduli with Pythagoras.",
+              "work": "\\(=\\sqrt5:\\sqrt2=\\sqrt{10}:2\\)"
             }
           ],
           "xp": 1,
@@ -25437,29 +25497,37 @@
           "solution": "The two exterior rays on \\(y=x+1\\): \\(x<-1\\) or \\(x>0\\), excluding \\(z=-1\\) and \\(z=i\\).",
           "steps": [
             {
-              "explain": "Represent z by coordinates and form the two vectors from the fixed points −1 and i.",
-              "work": "\\(z=x+iy:\\quad z-i=(x,y-1),\\quad z+1=(x+1,y).\\",
+              "explain": "Write z as x plus iy and find both vectors.",
+              "work": "\\(z-i=(x,y-1),\\quad z+1=(x+1,y)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
               }
             },
             {
-              "explain": "Set the determinant to zero to find where the directions are parallel.",
-              "work": "\\(xy-(y-1)(x+1)=0\\Rightarrow y=x+1.\\",
+              "explain": "Equal arguments mean the two vectors are parallel.",
+              "work": "\\(xy-(y-1)(x+1)=0\\)"
+            },
+            {
+              "explain": "Expand to get the line on which z must lie.",
+              "work": "\\(y=x+1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
               }
             },
             {
-              "explain": "Check that the parallel vectors point in the same direction, not opposite directions.",
-              "work": "On \\(y=x+1\\), their dot product is \\(x(x+1)+(y-1)y=2x(x+1)\\). It is positive only for \\(x<-1\\) or \\(x>0\\).",
+              "explain": "They must also point the same way, so the scalar product is positive.",
+              "work": "\\(x(x+1)+(y-1)y=2x(x+1)>0\\)"
+            },
+            {
+              "explain": "This holds only outside the interval between negative one and zero.",
+              "work": "\\(x<-1\\ \\text{or}\\ x>0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
               }
             },
             {
-              "explain": "Exclude the two points where one argument is undefined.",
-              "work": "\\(z=-1\\) and \\(z=i\\) are not in the locus; the segment between them gives opposite directions."
+              "explain": "The points negative one and i are excluded from the locus.",
+              "work": "\\(\\text{two open rays on}\\ y=x+1\\)"
             }
           ],
           "xp": 1,

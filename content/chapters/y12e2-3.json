@@ -18,16 +18,24 @@
           "solution": "\\(z^3-7z^2+17z-15\\)",
           "steps": [
             {
-              "explain": "Include the conjugate root.",
-              "work": "The roots are \\(3,2+i,2-i\\)."
+              "explain": "Real coefficients force the conjugate to be a root too.",
+              "work": "\\(\\text{roots}\\ 3,\\ 2+i,\\ 2-i\\)"
             },
             {
-              "explain": "Write the factorisation and multiply.",
-              "work": "\\(P(z)=(z-3)(z-(2+i))(z-(2-i))=(z-3)((z-2)^2+1).\\)"
+              "explain": "Write the polynomial as a product of linear factors.",
+              "work": "\\(P(z)=(z-3)(z-2-i)(z-2+i)\\)"
             },
             {
-              "explain": "Expand and identify the matching option.",
-              "work": "\\((z-3)(z^2-4z+5)=z^3-7z^2+17z-15.\\)"
+              "explain": "Multiply the conjugate pair into a real quadratic.",
+              "work": "\\((z-2)^{2}+1=z^{2}-4z+5\\)"
+            },
+            {
+              "explain": "Multiply by the remaining linear factor.",
+              "work": "\\((z-3)(z^{2}-4z+5)\\)"
+            },
+            {
+              "explain": "Collect like terms to get the cubic.",
+              "work": "\\(z^{3}-7z^{2}+17z-15\\)"
             }
           ],
           "xp": 1,
@@ -5957,21 +5965,29 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Given \\(z=\\frac{\\sqrt3+i}{1+i}\\), find \\(z^5\\).",
+          "stem": "Given \\(z=\\dfrac{\\sqrt3+i}{1+i}\\), find \\(z^5\\).",
           "hint": "Convert numerator and denominator to modulus-argument form before raising to the fifth power.",
           "solution": "\\(4\\sqrt2e^{19i\\pi/12}\\)",
           "steps": [
             {
-              "explain": "Find modulus and argument of each factor.",
-              "work": "\\(\\sqrt3+i=2e^{i\\pi/6},\\quad 1+i=\\sqrt2e^{i\\pi/4}.\\)"
+              "explain": "Write the numerator in modulus argument form.",
+              "work": "\\(\\sqrt3+i=2e^{\\dfrac{i\\pi}{6}}\\)"
             },
             {
-              "explain": "Divide in polar form.",
-              "work": "\\(z=\\sqrt2e^{-i\\pi/12}.\\)"
+              "explain": "Write the denominator in the same form.",
+              "work": "\\(1+i=\\sqrt2e^{\\dfrac{i\\pi}{4}}\\)"
             },
             {
-              "explain": "Apply De Moivre’s theorem.",
-              "work": "\\(z^5=(\\sqrt2)^5e^{-5i\\pi/12}=4\\sqrt2e^{19i\\pi/12}.\\)"
+              "explain": "Divide the moduli and subtract the arguments.",
+              "work": "\\(z=\\sqrt2e^{-\\dfrac{i\\pi}{12}}\\)"
+            },
+            {
+              "explain": "Raise to the fifth power with De Moivre's theorem.",
+              "work": "\\(z^{5}=4\\sqrt2e^{-\\dfrac{5i\\pi}{12}}\\)"
+            },
+            {
+              "explain": "Add a full turn to match the positive argument.",
+              "work": "\\(z^{5}=4\\sqrt2e^{\\dfrac{19i\\pi}{12}}\\)"
             }
           ],
           "xp": 1,
@@ -5988,7 +6004,7 @@
           "answer": 3,
           "keyPoints": [
             {
-              "text": "Given \\(z=\\frac{\\sqrt3+i}{1+i}\\), find \\(z^5\\)",
+              "text": "Given \\(z=\\dfrac{\\sqrt3+i}{1+i}\\), find \\(z^5\\)",
               "note": "Convert numerator and denominator to modulus-argument form before raising to the fifth power."
             }
           ]
@@ -6003,12 +6019,24 @@
           "solution": "\\(2e^{i\\pi/3}\\)",
           "steps": [
             {
-              "explain": "Find the modulus.",
-              "work": "\\(|z|=\\sqrt{1^2+(\\sqrt3)^2}=2.\\)"
+              "explain": "Find the modulus from the two parts of the number.",
+              "work": "\\(|z|=\\sqrt{1+3}=2\\)"
             },
             {
-              "explain": "Find the argument in quadrant I.",
-              "work": "\\(\\tan\\theta=\\sqrt3\\), so \\(\\theta=\\pi/3.\\)"
+              "explain": "The point lies in the first quadrant of the plane.",
+              "work": "\\(\\tan\\theta=\\dfrac{\\sqrt3}{1}\\)"
+            },
+            {
+              "explain": "Take the inverse tangent to find the angle.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Combine modulus and angle in exponential form.",
+              "work": "\\(z=2e^{\\dfrac{i\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Check by expanding back into cartesian form.",
+              "work": "\\(2\\left(\\dfrac12+\\dfrac{\\sqrt3}{2}i\\right)=1+i\\sqrt3\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -6040,12 +6068,24 @@
           "solution": "\\(-8\\)",
           "steps": [
             {
-              "explain": "Use the polar form.",
-              "work": "\\(z=2e^{i\\pi/3}.\\)"
+              "explain": "Use the exponential form found in the first part.",
+              "work": "\\(z=2e^{\\dfrac{i\\pi}{3}}\\)"
             },
             {
-              "explain": "Cube the modulus and argument.",
-              "work": "\\(z^3=8e^{i\\pi}=-8.\\)"
+              "explain": "Raise the modulus to the third power.",
+              "work": "\\(|z|^{3}=8\\)"
+            },
+            {
+              "explain": "Multiply the argument by three.",
+              "work": "\\(\\arg z^{3}=\\pi\\)"
+            },
+            {
+              "explain": "Put these together in exponential form.",
+              "work": "\\(z^{3}=8e^{i\\pi}\\)"
+            },
+            {
+              "explain": "Evaluate using the value of this exponential.",
+              "work": "\\(z^{3}=-8\\)"
             }
           ],
           "xp": 1,
@@ -6077,12 +6117,24 @@
           "solution": "No positive integer n",
           "steps": [
             {
-              "explain": "Equate arguments.",
-              "work": "\\(n\\pi/3=\\pi/2+k\\pi\\Rightarrow 2n=3+6k.\\)"
+              "explain": "Raise the exponential form to the power n.",
+              "work": "\\(z^{n}=2^{n}e^{\\dfrac{in\\pi}{3}}\\)"
             },
             {
-              "explain": "Check integer parity.",
-              "work": "The left side is even and the right side is odd, impossible for integer k."
+              "explain": "A purely imaginary number has argument a half turn off the real axis.",
+              "work": "\\(\\dfrac{n\\pi}{3}=\\dfrac{\\pi}{2}+k\\pi\\)"
+            },
+            {
+              "explain": "Multiply through by six over pi to clear fractions.",
+              "work": "\\(2n=3+6k\\)"
+            },
+            {
+              "explain": "The left side is even while the right side is odd.",
+              "work": "\\(\\text{even}\\ne\\text{odd}\\)"
+            },
+            {
+              "explain": "So no positive integer n satisfies the condition.",
+              "work": "\\(\\text{none}\\)"
             }
           ],
           "xp": 1,
@@ -6091,7 +6143,7 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(n=3k+\\frac32\\), for integers k",
+            "\\(n=3k+\\dfrac32\\), for integers k",
             "No positive integer n",
             "Every odd n",
             "Every n divisible by 3"
@@ -7807,19 +7859,27 @@
           "timeLimit": 60,
           "stem": "Using the multiple-angle expansion, select the correct expression for \\(\\sin^5\\theta\\).",
           "hint": "Use the imaginary part of the expansion of \\((\\cos\\theta+i\\sin\\theta)^5\\).",
-          "solution": "\\(\\frac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)",
+          "solution": "\\(\\dfrac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)",
           "steps": [
             {
-              "explain": "Expand using De Moivre.",
-              "work": "\\(\\sin5\\theta=5s-20s^3+16s^5\\), where \\(s=\\sin\\theta\\)."
+              "explain": "Start from the expansion of the fifth multiple angle.",
+              "work": "\\(\\sin5\\theta=5s-20s^{3}+16s^{5}\\)"
             },
             {
-              "explain": "Rearrange for the fifth power.",
-              "work": "\\(16s^5=\\sin5\\theta-5s+20s^3.\\)"
+              "explain": "Make the fifth power the subject of this identity.",
+              "work": "\\(16s^{5}=\\sin5\\theta-5s+20s^{3}\\)"
             },
             {
-              "explain": "Use \\(\\sin3\\theta=3s-4s^3\\).",
-              "work": "\\(20s^3=5(3s-\\sin3\\theta)\\), giving the selected identity."
+              "explain": "Replace the cube using the triple angle identity.",
+              "work": "\\(20s^{3}=5(3s-\\sin3\\theta)\\)"
+            },
+            {
+              "explain": "Substitute this and collect the sine terms.",
+              "work": "\\(16s^{5}=10s-5\\sin3\\theta+\\sin5\\theta\\)"
+            },
+            {
+              "explain": "Divide both sides by sixteen.",
+              "work": "\\(\\sin^{5}\\theta=\\dfrac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)"
             }
           ],
           "xp": 1,
@@ -7828,10 +7888,10 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\frac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)",
-            "\\(\\frac{10\\sin\\theta+5\\sin3\\theta+\\sin5\\theta}{16}\\)",
-            "\\(\\frac{5\\sin\\theta-10\\sin3\\theta+\\sin5\\theta}{16}\\)",
-            "\\(\\frac{10\\sin\\theta-5\\sin3\\theta-\\sin5\\theta}{16}\\)"
+            "\\(\\dfrac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)",
+            "\\(\\dfrac{10\\sin\\theta+5\\sin3\\theta+\\sin5\\theta}{16}\\)",
+            "\\(\\dfrac{5\\sin\\theta-10\\sin3\\theta+\\sin5\\theta}{16}\\)",
+            "\\(\\dfrac{10\\sin\\theta-5\\sin3\\theta-\\sin5\\theta}{16}\\)"
           ],
           "answer": 0,
           "keyPoints": [
@@ -7846,21 +7906,29 @@
           "type": "review",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "For \\(z=\\cos\\theta+i\\sin\\theta\\), prove \\(z^n-\\frac1{z^n}=2i\\sin n\\theta\\).",
+          "stem": "For \\(z=\\cos\\theta+i\\sin\\theta\\), prove \\(z^n-\\dfrac1{z^n}=2i\\sin n\\theta\\).",
           "hint": "Use De Moivre’s theorem and the fact that |z|=1, so the reciprocal reverses the sign of the imaginary part.",
           "solution": "Sample answer: By De Moivre, zⁿ=cos(nθ)+i sin(nθ). Since |z|=1, z⁻ⁿ=cos(nθ)−i sin(nθ). Subtracting gives 2i sin(nθ).",
           "steps": [
             {
-              "explain": "Apply De Moivre’s theorem to the nth power.",
-              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta.\\"
+              "explain": "De Moivre's theorem gives the positive power.",
+              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "Since z lies on the unit circle, its reciprocal has the opposite argument.",
-              "work": "\\(\\frac{1}{z^n}=\\cos n\\theta-i\\sin n\\theta.\\)"
+              "explain": "The modulus is one, so the reciprocal is the conjugate.",
+              "work": "\\(\\dfrac{1}{z^{n}}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract the expressions.",
-              "work": "\\(z^n-\\frac{1}{z^n}=2i\\sin n\\theta.\\)"
+              "explain": "Subtract the second equation from the first.",
+              "work": "\\(z^{n}-\\dfrac{1}{z^{n}}=(\\cos n\\theta-\\cos n\\theta)+2i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "The cosine terms cancel each other out.",
+              "work": "\\(z^{n}-\\dfrac{1}{z^{n}}=2i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "This proves the required identity for every integer n.",
+              "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -14588,12 +14656,24 @@
           "solution": "\\(-1\\)",
           "steps": [
             {
-              "explain": "Expand each square.",
-              "work": "\\((1+\\omega)^2+(1+\\omega^2)^2=2+2(\\omega+\\omega^2)+(\\omega^2+\\omega).\\)"
+              "explain": "Use the two facts about a cube root of unity.",
+              "work": "\\(\\omega^{3}=1,\\quad1+\\omega+\\omega^{2}=0\\)"
             },
             {
-              "explain": "Substitute the cube-root identity.",
-              "work": "\\(\\omega+\\omega^2=-1\\), so the expression is \\(2-2-1=-1.\\)"
+              "explain": "Replace each bracket using the sum being zero.",
+              "work": "\\(1+\\omega=-\\omega^{2},\\quad1+\\omega^{2}=-\\omega\\)"
+            },
+            {
+              "explain": "Square both of these expressions.",
+              "work": "\\((-\\omega^{2})^{2}+(-\\omega)^{2}=\\omega^{4}+\\omega^{2}\\)"
+            },
+            {
+              "explain": "Reduce the fourth power using the cube.",
+              "work": "\\(\\omega^{4}=\\omega\\)"
+            },
+            {
+              "explain": "The two remaining terms add to negative one.",
+              "work": "\\(\\omega+\\omega^{2}=-1\\)"
             }
           ],
           "xp": 1,
@@ -14625,16 +14705,24 @@
           "solution": "Sample answer: Consecutive nth roots lie on the unit circle and subtend angle 2π/n. Bisecting the isosceles triangle formed with the origin gives half a side sin(π/n), so each side is 2sin(π/n). There are n sides, hence P_n=2n sin(π/n).",
           "steps": [
             {
-              "explain": "Find the angle between adjacent roots.",
-              "work": "\\(\\Delta\\theta=2\\pi/n.\\)"
+              "explain": "The vertices are spaced equally around the unit circle.",
+              "work": "\\(\\Delta\\theta=\\dfrac{2\\pi}{n}\\)"
             },
             {
-              "explain": "Bisect the isosceles triangle.",
-              "work": "Each half has hypotenuse 1 and angle \\(\\pi/n\\), so half a side is \\(\\sin(\\pi/n)\\)."
+              "explain": "Bisect the isosceles triangle joining two vertices to the origin.",
+              "work": "\\(\\text{half angle}=\\dfrac{\\pi}{n}\\)"
             },
             {
-              "explain": "Find one side and multiply by n.",
-              "work": "Side \\(=2\\sin(\\pi/n)\\); therefore \\(P_n=2n\\sin(\\pi/n).\\)"
+              "explain": "In the right triangle the half side is opposite this angle.",
+              "work": "\\(\\text{half side}=\\sin\\dfrac{\\pi}{n}\\)"
+            },
+            {
+              "explain": "Double it to obtain the whole side length.",
+              "work": "\\(\\text{side}=2\\sin\\dfrac{\\pi}{n}\\)"
+            },
+            {
+              "explain": "Multiply by the number of sides of the polygon.",
+              "work": "\\(P_{n}=2n\\sin\\dfrac{\\pi}{n}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -14657,20 +14745,28 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "Given \\(P_n=2n\\sin(\\pi/n)\\) and \\(\\lim_{x\\\\to 0}\\sin x/x=1\\), find \\(\\lim_{n\\\\to \\infty}P_n\\).",
-          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\frac{\\sin(\\pi/n)}{\\pi/n}\\).",
+          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\pi/n)}{\\pi/n}\\).",
           "solution": "\\(2\\pi\\)",
           "steps": [
             {
-              "explain": "Factor out 2π.",
-              "work": "\\(P_n=2\\pi\\frac{\\sin(\\pi/n)}{\\pi/n}.\\)"
+              "explain": "Rewrite the perimeter to show a standard ratio.",
+              "work": "\\(P_{n}=2\\pi\\times\\dfrac{\\sin\\dfrac{\\pi}{n}}{\\dfrac{\\pi}{n}}\\)"
             },
             {
-              "explain": "Take the limit.",
-              "work": "As \\(n\\\\to \\infty\\), \\(\\pi/n\\\\to 0\\), so the ratio tends to 1."
+              "explain": "Let x stand for the small angle.",
+              "work": "\\(x=\\dfrac{\\pi}{n}\\)"
             },
             {
-              "explain": "Conclude.",
-              "work": "\\(P_n\\\\to 2\\pi.\\)"
+              "explain": "As n grows without bound, the angle shrinks to zero.",
+              "work": "\\(n\\to\\infty\\Rightarrow x\\to0\\)"
+            },
+            {
+              "explain": "The standard limit of sine over angle equals one.",
+              "work": "\\(\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1\\)"
+            },
+            {
+              "explain": "Multiply by the constant in front to get the limit.",
+              "work": "\\(\\lim_{n\\to\\infty}P_{n}=2\\pi\\)"
             }
           ],
           "xp": 1,
@@ -14688,7 +14784,7 @@
           "keyPoints": [
             {
               "text": "Given \\(P_n=2n\\sin(\\pi/n)\\) and \\(\\lim_{x\\\\to 0}\\sin x/x=1\\), find \\(\\lim_{n\\\\to \\infty}P_n\\)",
-              "note": "Rewrite the perimeter as \\(2\\pi\\,\\frac{\\sin(\\pi/n)}{\\pi/n}\\)."
+              "note": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\pi/n)}{\\pi/n}\\)."
             }
           ]
         },

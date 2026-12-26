@@ -122,16 +122,24 @@
           "solution": "\\(\\\\forall x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)",
           "steps": [
             {
-              "explain": "Negate the existential quantifier.",
-              "work": "\\(\\neg\\exists x\\) becomes \\(\\\\forall x\\)."
+              "explain": "The negation of there exists is for all.",
+              "work": "\\(\\neg\\exists x\\ \\to\\ \\forall x\\)"
             },
             {
-              "explain": "Negate the universal quantifier.",
-              "work": "\\(\\neg\\\\forall y\\) becomes \\(\\exists y\\)."
+              "explain": "The negation of for all is there exists.",
+              "work": "\\(\\neg\\forall y\\ \\to\\ \\exists y\\)"
             },
             {
-              "explain": "Negate the equality.",
-              "work": "\\(xy=1\\) becomes \\(xy \\neq 1\\)."
+              "explain": "The inner statement itself must be negated too.",
+              "work": "\\(\\neg(xy=1)\\ \\to\\ xy\\ne1\\)"
+            },
+            {
+              "explain": "Keep the same domains for both variables.",
+              "work": "\\(x,y\\in\\mathbb{R}^{+}\\)"
+            },
+            {
+              "explain": "Put the three parts together in order.",
+              "work": "\\(\\forall x\\in\\mathbb{R}^{+},\\ \\exists y\\in\\mathbb{R}^{+}:xy\\ne1\\)"
             }
           ],
           "xp": 1,
@@ -8830,16 +8838,24 @@
           "solution": "If you may enter, then you are authorised.",
           "steps": [
             {
-              "explain": "Name the hypothesis and conclusion.",
-              "work": "\\(P=\\text{may not enter},\\ Q=\\text{not authorised}.\\)"
+              "explain": "Name the two parts of the given statement.",
+              "work": "\\(P=\\text{may not enter},\\quad Q=\\text{not authorised}\\)"
             },
             {
-              "explain": "Form the contrapositive.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P.\\)"
+              "explain": "The statement has the form if P then Q.",
+              "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Translate back into words.",
-              "work": "\\(\\text{may enter}\\Rightarrow\\text{authorised}.\\)"
+              "explain": "Its contrapositive is logically equivalent to it.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negate each part in ordinary words.",
+              "work": "\\(\\neg Q=\\text{authorised},\\quad\\neg P=\\text{may enter}\\)"
+            },
+            {
+              "explain": "Choose the option matching the contrapositive meaning.",
+              "work": "\\(\\text{may enter}\\Rightarrow\\text{authorised}\\)"
             }
           ],
           "xp": 1,
@@ -8871,20 +8887,28 @@
           "solution": "Sample answer: The contrapositive is: if k is even, then k²−14k is even. Let k=2m for an integer m. Then k²−14k=4m²−28m=2(2m²−14m), which is even. Therefore the contrapositive is true, so the original statement is true.",
           "steps": [
             {
-              "explain": "Write the contrapositive of the implication.",
-              "work": "The contrapositive is: if k is even, then \\(k^2-14k\\) is even."
+              "explain": "Write the contrapositive, which is easier to prove here.",
+              "work": "\\(k\\ \\text{even}\\Rightarrow k^{2}-14k\\ \\text{even}\\)"
             },
             {
-              "explain": "Represent an even integer using an integer m.",
-              "work": "Let \\(k=2m\\), where \\(m\\) is an integer."
+              "explain": "Write the even number in terms of an integer.",
+              "work": "\\(k=2m\\)"
             },
             {
-              "explain": "Substitute and factor out 2.",
-              "work": "\\(k^2-14k=(2m)^2-14(2m)=4m^2-28m=2(2m^2-14m).\\\\)"
+              "explain": "Substitute this form into the expression.",
+              "work": "\\(k^{2}-14k=(2m)^{2}-14(2m)\\)"
             },
             {
-              "explain": "Conclude that the expression is even, so the contrapositive and original statement are true.",
-              "work": "Since \\(2m^2-14m\\) is an integer, \\(k^2-14k\\) is even."
+              "explain": "Expand the square and the product.",
+              "work": "\\(=4m^{2}-28m\\)"
+            },
+            {
+              "explain": "Take out a factor of two.",
+              "work": "\\(=2(2m^{2}-14m)\\)"
+            },
+            {
+              "explain": "The bracket is an integer, so the expression is even.",
+              "work": "\\(\\text{contrapositive true}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -8911,16 +8935,28 @@
           "solution": "The first argument.",
           "steps": [
             {
-              "explain": "Assume the opposite.",
-              "work": "Let \\(\\log_2 9=p/q\\) with positive integers p,q in lowest terms."
+              "explain": "Suppose the logarithm is rational, in lowest terms.",
+              "work": "\\(\\log_{2}9=\\dfrac pq\\)"
             },
             {
-              "explain": "Exponentiate.",
-              "work": "\\(2^{p/q}=9\\Rightarrow2^p=9^q=3^{2q}.\\)"
+              "explain": "Rewrite the logarithm as a power statement.",
+              "work": "\\(2^{\\dfrac pq}=9\\)"
             },
             {
-              "explain": "Use unique prime factorisation.",
-              "work": "The left side has only prime factor 2; the right side only prime factor 3, contradiction."
+              "explain": "Raise both sides to the power q.",
+              "work": "\\(2^{p}=9^{q}\\)"
+            },
+            {
+              "explain": "Write nine as a power of three.",
+              "work": "\\(2^{p}=3^{2q}\\)"
+            },
+            {
+              "explain": "The two sides have different prime factors, which is impossible.",
+              "work": "\\(\\text{contradiction}\\)"
+            },
+            {
+              "explain": "So the logarithm cannot be rational.",
+              "work": "\\(\\log_{2}9\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -8952,16 +8988,24 @@
           "solution": "\\(\\pi/4\\)",
           "steps": [
             {
-              "explain": "Combine the two equal angles.",
-              "work": "\\(\\tan(2\\arctan(1/4))=\\frac{2(1/4)}{1-(1/4)^2}=\\frac8{15}.\\)"
+              "explain": "Use the double angle formula for the tangent.",
+              "work": "\\(\\tan\\left(2\\arctan\\dfrac14\\right)=\\dfrac{2\\times\\dfrac14}{1-\\dfrac{1}{16}}\\)"
             },
             {
-              "explain": "Add the first angle using the tangent formula.",
-              "work": "\\(\\tan(A+B)=\\frac{7/23+8/15}{1-(7/23)(8/15)}=1.\\)"
+              "explain": "Simplify this fraction.",
+              "work": "\\(=\\dfrac{8}{15}\\)"
             },
             {
-              "explain": "Choose the correct angle.",
-              "work": "Both angles are positive and the total is less than \\(\\pi/2\\), so the sum is \\(\\pi/4.\\)"
+              "explain": "Apply the addition formula for the two angles.",
+              "work": "\\(\\tan(A+B)=\\dfrac{\\dfrac{7}{23}+\\dfrac{8}{15}}{1-\\dfrac{7}{23}\\times\\dfrac{8}{15}}\\)"
+            },
+            {
+              "explain": "The numerator and denominator are equal, so the tangent is one.",
+              "work": "\\(\\tan(A+B)=1\\)"
+            },
+            {
+              "explain": "Both angles are positive and less than a quarter turn in total.",
+              "work": "\\(A+B=\\dfrac{\\pi}{4}\\)"
             }
           ],
           "xp": 1,
@@ -13661,16 +13705,24 @@
           "solution": "\\(D\\le U\\le B\\le O\\)",
           "steps": [
             {
-              "explain": "Recall the four means.",
-              "work": "\\(D=\\frac{2ab}{a+b},\\ U=\\sqrt{ab},\\ B=\\frac{a+b}{2},\\ O=\\sqrt{\\frac{a^2+b^2}{2}}.\\)"
+              "explain": "Write the four means with their names.",
+              "work": "\\(D=\\dfrac{2ab}{a+b},\\ U=\\sqrt{ab},\\ B=\\dfrac{a+b}{2},\\ O=\\sqrt{\\dfrac{a^{2}+b^{2}}{2}}\\)"
             },
             {
-              "explain": "Compare harmonic and geometric means.",
-              "work": "\\(D\\le U\\) follows from \\((\\sqrt a-\\sqrt b)^2\\ge0.\\)"
+              "explain": "A square of roots shows the geometric mean is at most arithmetic.",
+              "work": "\\((\\sqrt a-\\sqrt b)^{2}\\ge0\\Rightarrow U\\le B\\)"
             },
             {
-              "explain": "Compare geometric, arithmetic and quadratic means.",
-              "work": "\\(U\\le B\\) follows from \\((a-b)^2\\ge0\\); \\(B\\le O\\) follows from \\((a-b)^2\\ge0\\)."
+              "explain": "Divide the product by this to compare the harmonic mean.",
+              "work": "\\(D=\\dfrac{U^{2}}{B}\\le U\\)"
+            },
+            {
+              "explain": "Compare squares of the arithmetic and quadratic means.",
+              "work": "\\(O^{2}-B^{2}=\\dfrac{(a-b)^{2}}{4}\\ge0\\)"
+            },
+            {
+              "explain": "So the quadratic mean is the largest of all.",
+              "work": "\\(D\\le U\\le B\\le O\\)"
             }
           ],
           "xp": 1,
@@ -21260,25 +21312,33 @@
           "type": "review",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Prove by induction that if \\(S_1=a\\) and \\(S_n-S_{n-1}=ar^{n-1}\\), then \\(S_n=\\frac{a(1-r^n)}{1-r}\\) for \\(r\\ne1\\).",
+          "stem": "Prove by induction that if \\(S_1=a\\) and \\(S_n-S_{n-1}=ar^{n-1}\\), then \\(S_n=\\dfrac{a(1-r^n)}{1-r}\\) for \\(r\\ne1\\).",
           "hint": "Verify n=1, then use the recurrence to add the next term to the assumed geometric sum.",
           "solution": "Sample answer: The base case is true. Assume the formula holds for n. Then S_(n+1)=S_n+ar^n = a(1−r^n)/(1−r)+ar^n = a(1−r^(n+1))/(1−r). By induction it holds for all n≥1.",
           "steps": [
             {
-              "explain": "Check the base case n=1.",
-              "work": "\\(\\frac{a(1-r)}{1-r}=a=S_1.\\)"
+              "explain": "Check the first term using the formula.",
+              "work": "\\(S_{1}=\\dfrac{a(1-r)}{1-r}=a\\)"
             },
             {
-              "explain": "Assume the formula for n.",
-              "work": "\\(S_n=\\frac{a(1-r^n)}{1-r}.\\)"
+              "explain": "Assume the formula holds for some n.",
+              "work": "\\(S_{n}=\\dfrac{a(1-r^{n})}{1-r}\\)"
             },
             {
-              "explain": "Use the given recurrence.",
-              "work": "\\(S_{n+1}=S_n+ar^n=\\frac{a(1-r^n)+ar^n(1-r)}{1-r}.\\)"
+              "explain": "Add the next term of the sequence.",
+              "work": "\\(S_{n+1}=S_{n}+ar^{n}\\)"
             },
             {
-              "explain": "Simplify and conclude.",
-              "work": "Numerator \\(=a(1-r^{n+1})\\), proving the formula for n+1."
+              "explain": "Put both parts over the common denominator.",
+              "work": "\\(=\\dfrac{a(1-r^{n})+ar^{n}(1-r)}{1-r}\\)"
+            },
+            {
+              "explain": "Expand and cancel the matching terms.",
+              "work": "\\(=\\dfrac{a(1-r^{n+1})}{1-r}\\)"
+            },
+            {
+              "explain": "This is the formula for n plus one, so induction holds.",
+              "work": "\\(\\text{true for all}\\ n\\ge1\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -21290,7 +21350,7 @@
           "manual": true,
           "keyPoints": [
             {
-              "text": "Prove by induction that if \\(S_1=a\\) and \\(S_n-S_{n-1}=ar^{n-1}\\), then \\(S_n=\\frac{a(1-r^n)}{1-r}\\) for \\(r\\ne1\\)",
+              "text": "Prove by induction that if \\(S_1=a\\) and \\(S_n-S_{n-1}=ar^{n-1}\\), then \\(S_n=\\dfrac{a(1-r^n)}{1-r}\\) for \\(r\\ne1\\)",
               "note": "Verify n=1, then use the recurrence to add the next term to the assumed geometric sum."
             }
           ]
@@ -21300,25 +21360,37 @@
           "type": "review",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Let \\(S_n=\\sum_{p=1}^{n}\\arctan\\left(\\frac{1}{2p^2}\\right)\\). Prove by induction that \\(\\tan S_n=\\frac{n}{n+1}\\).",
+          "stem": "Let \\(S_n=\\sum_{p=1}^{n}\\arctan\\left(\\dfrac{1}{2p^2}\\right)\\). Prove by induction that \\(\\tan S_n=\\dfrac{n}{n+1}\\).",
           "hint": "For the induction step, use the tangent addition formula with the new term arctan(1/(2(n+1)²)).",
           "solution": "Sample answer: Base case n=1 is immediate. Assume tan(S_n)=n/(n+1). The tangent addition formula gives tan(S_(n+1))=[n/(n+1)+1/(2(n+1)^2)]/[1−n/(2(n+1)^3)]=(n+1)/(n+2). Thus the claim follows by induction.",
           "steps": [
             {
-              "explain": "Check n=1.",
-              "work": "\\(\\tan S_1=1/2=1/(1+1).\\)"
+              "explain": "Check the first case, with one term in the sum.",
+              "work": "\\(\\tan S_{1}=\\dfrac12=\\dfrac{1}{1+1}\\)"
             },
             {
-              "explain": "Assume the result for n.",
-              "work": "\\(\\tan S_n=n/(n+1).\\)"
+              "explain": "Assume the result is true for n.",
+              "work": "\\(\\tan S_{n}=\\dfrac{n}{n+1}\\)"
             },
             {
-              "explain": "Add the next term.",
-              "work": "\\(\\tan S_{n+1}=\\frac{\\frac n{n+1}+\\frac1{2(n+1)^2}}{1-\\frac n{2(n+1)^3}}.\\)"
+              "explain": "The next sum adds one more inverse tangent term.",
+              "work": "\\(S_{n+1}=S_{n}+\\arctan\\dfrac{1}{2(n+1)^{2}}\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "Multiply numerator and denominator to obtain \\((n+1)/(n+2)\\); hence induction completes."
+              "explain": "Apply the tangent addition formula.",
+              "work": "\\(\\tan S_{n+1}=\\dfrac{\\dfrac{n}{n+1}+\\dfrac{1}{2(n+1)^{2}}}{1-\\dfrac{n}{2(n+1)^{3}}}\\)"
+            },
+            {
+              "explain": "Simplify the numerator over its common denominator.",
+              "work": "\\(\\text{numerator}=\\dfrac{2n^{2}+2n+1}{2(n+1)^{2}}\\)"
+            },
+            {
+              "explain": "The denominator factorises using the same quadratic.",
+              "work": "\\(2(n+1)^{3}-n=(n+2)(2n^{2}+2n+1)\\)"
+            },
+            {
+              "explain": "Cancel to obtain the formula for n plus one.",
+              "work": "\\(\\tan S_{n+1}=\\dfrac{n+1}{n+2}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -21330,7 +21402,7 @@
           "manual": true,
           "keyPoints": [
             {
-              "text": "Let \\(S_n=\\sum_{p=1}^{n}\\arctan\\left(\\frac{1}{2p^2}\\right)\\)",
+              "text": "Let \\(S_n=\\sum_{p=1}^{n}\\arctan\\left(\\dfrac{1}{2p^2}\\right)\\)",
               "note": "For the induction step, use the tangent addition formula with the new term arctan(1/(2(n+1)²))."
             }
           ]
@@ -27465,20 +27537,28 @@
           "solution": "Sample answer: Let u=a−b≥0 and v=b−c≥0. Then (a+b+c)²−(a²+3b²+5c²)=2(ab+ac+bc−b²−2c²)=2(ub+uc+2cv)≥0. Hence a²+3b²+5c²≤(a+b+c)²≤1.",
           "steps": [
             {
-              "explain": "Compare the given square with the expression to be bounded.",
-              "work": "\\((a+b+c)^2-(a^2+3b^2+5c^2)=2(ab+ac+bc-b^2-2c^2).\\\\)"
+              "explain": "Subtract the target expression from the squared sum.",
+              "work": "\\((a+b+c)^{2}-(a^{2}+3b^{2}+5c^{2})=2(ab+ac+bc-b^{2}-2c^{2})\\)"
             },
             {
-              "explain": "Use the ordering by writing a=b+u and b=c+v, where u,v≥0.",
-              "work": "\\(ab+ac+bc-b^2-2c^2=ub+uc+2cv.\\\\)"
+              "explain": "Introduce the gaps between the ordered numbers.",
+              "work": "\\(u=a-b\\ge0,\\quad v=b-c\\ge0\\)"
             },
             {
-              "explain": "Each term is nonnegative because b,c,u,v≥0.",
-              "work": "\\((a+b+c)^2-(a^2+3b^2+5c^2)=2(ub+uc+2cv)\\ge0.\\\\)"
+              "explain": "Rewrite the bracket using these gaps.",
+              "work": "\\(ab+ac+bc-b^{2}-2c^{2}=ub+uc+2cv\\)"
             },
             {
-              "explain": "Apply the stated upper bound.",
-              "work": "\\(a^2+3b^2+5c^2\\le(a+b+c)^2\\le1.\\\\)"
+              "explain": "Every term is non negative, so the difference is too.",
+              "work": "\\(2(ub+uc+2cv)\\ge0\\)"
+            },
+            {
+              "explain": "This shows the expression is at most the squared sum.",
+              "work": "\\(a^{2}+3b^{2}+5c^{2}\\le(a+b+c)^{2}\\)"
+            },
+            {
+              "explain": "The given condition bounds the square by one.",
+              "work": "\\(a^{2}+3b^{2}+5c^{2}\\le1\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
