@@ -18914,27 +18914,27 @@
           "hint": "Choose \\(u=x\\) (it simplifies when differentiated) and \\(v'=\\sec^{2}x\\) (we know \\(\\int\\sec^{2}x\\,dx=\\tan x\\)). Then \\(\\int u\\,v'\\,dx=uv-\\int v\\,u'\\,dx\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=x\\Rightarrow u'=1\\); \\(v'=\\sec^{2}x\\Rightarrow v=\\tan x\\).",
-              "work": "\\(u=x,\\ u'=1,\\ v'=\\sec^{2}x,\\ v=\\tan x\\)"
+              "explain": "Use integration by parts, choosing the parts so the integral gets simpler.",
+              "work": "\\(\\int u\\,v'\\,dx=uv-\\int u'v\\,dx\\)"
             },
             {
-              "explain": "Apply \\(uv-\\int vu'\\,dx\\).",
-              "work": "\\(\\int x\\sec^{2}x\\,dx=x\\tan x-\\int\\tan x\\,dx\\)"
+              "explain": "Differentiate the first part and integrate the second part.",
+              "work": "\\(u=x,\\ u'=1,\\ v'=\\sec^2x,\\ v=\\tan x\\)"
             },
             {
-              "explain": "Use \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\) (since \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) and the top is minus the derivative of the bottom).",
+              "explain": "Substitute all four of these into the formula.",
+              "work": "\\(x\\tan x-\\int\\tan x\\,dx\\)"
+            },
+            {
+              "explain": "The integral of tangent is found by writing it as sine over cosine.",
               "work": "\\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\)"
             },
             {
-              "explain": "Substitute: subtracting a negative gives a plus.",
-              "work": "\\(=x\\tan x-(-\\ln|\\cos x|)+C=x\\tan x+\\ln|\\cos x|+C\\)"
+              "explain": "Subtract this result, taking care with the two minus signs.",
+              "work": "\\(x\\tan x+\\ln|\\cos x|+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on the log; C integrates \\(x\\) and \\(\\sec^{2}x\\) separately (not allowed for a product); D uses \\(\\ln|\\sin x|\\), which is \\(\\int\\cot x\\,dx\\), not \\(\\int\\tan x\\,dx\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22510,32 +22510,24 @@
           "hint": "Evaluate each integral exactly. Useful: \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\) and \\(\\tan^{2}x=\\sec^{2}x-1\\), so \\(\\int\\tan^{2}x\\,dx=\\tan x-x\\).",
           "steps": [
             {
-              "explain": "(A): \\(\\int_{0}^{\\frac\\pi4}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_{0}^{\\frac\\pi4}=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1=\\dfrac{1}{2}\\ln2\\).",
-              "work": "\\(\\text{(A)}=\\dfrac{1}{2}\\ln2\\approx0.347\\)"
+              "explain": "Work out each of the four integrals, starting with the plain tangent.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_0^{\\frac{\\pi}{4}}=\\dfrac12\\ln2\\approx0.347\\)"
             },
             {
-              "explain": "(B): use \\(\\tan^{2}x=\\sec^{2}x-1\\), so \\(\\int\\tan^{2}x\\,dx=\\tan x-x\\). Limits: \\(\\left(\\tan\\dfrac\\pi4-\\dfrac\\pi4\\right)-(0-0)=1-\\dfrac\\pi4\\).",
-              "work": "\\(\\text{(B)}=1-\\dfrac\\pi4\\approx0.215\\)"
+              "explain": "For the squared tangent, replace it using the secant identity.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}(\\sec^2x-1)\\,dx=1-\\dfrac{\\pi}{4}\\approx0.215\\)"
             },
             {
-              "explain": "(C): \\(\\int_{0}^{\\frac\\pi4}1\\,dx=\\dfrac\\pi4\\), minus (A).",
-              "work": "\\(\\text{(C)}=\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\approx0.439\\)"
+              "explain": "The third integral is one minus tangent over the same interval.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\approx0.439\\)"
             },
             {
-              "explain": "(D): \\(\\dfrac\\pi4\\) minus (B).",
-              "work": "\\(\\text{(D)}=\\dfrac\\pi4-\\left(1-\\dfrac\\pi4\\right)=\\dfrac\\pi2-1\\approx0.571\\)"
+              "explain": "The fourth is one minus the squared tangent, which is the width minus the second.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\left(1-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{2}-1\\approx0.571\\)"
             },
             {
-              "explain": "Compare the four values: \\(0.215<0.347<0.439<0.571\\), so (D) is the largest.",
-              "work": ""
-            },
-            {
-              "explain": "Quick check without calculating: on \\(\\left[0,\\dfrac\\pi4\\right]\\), \\(0\\le\\tan x\\le1\\), so \\(\\tan^{2}x\\le\\tan x\\) and therefore \\(1-\\tan^{2}x\\ge1-\\tan x\\): the integrand of (D) is at least that of (C), so (D) \\(\\ge\\) (C) ✓.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
-              "work": ""
+              "explain": "Compare the four decimal values to find the largest one.",
+              "work": "\\(0.571>0.439>0.347>0.215\\)"
             }
           ],
           "keyPoints": [
@@ -22568,27 +22560,27 @@
           "hint": "The numerator is a SUM OF CUBES: \\(a^{3}+b^{3}=(a+b)\\left(a^{2}-ab+b^{2}\\right)\\). The factor \\(\\cos x+\\sin x\\) cancels with the denominator, and \\(\\cos^{2}x+\\sin^{2}x=1\\) simplifies the rest.",
           "steps": [
             {
-              "explain": "Factorise the sum of cubes with \\(a=\\cos x\\), \\(b=\\sin x\\).",
-              "work": "\\(\\cos^{3}x+\\sin^{3}x=(\\cos x+\\sin x)\\left(\\cos^{2}x-\\cos x\\sin x+\\sin^{2}x\\right)\\)"
+              "explain": "The top is a sum of two cubes, so factorise with that identity.",
+              "work": "\\(a^3+b^3=(a+b)(a^2-ab+b^2)\\)"
             },
             {
-              "explain": "Cancel the common factor \\(\\cos x+\\sin x\\) and use \\(\\cos^{2}x+\\sin^{2}x=1\\).",
-              "work": "\\(\\dfrac{\\cos^{3}x+\\sin^{3}x}{\\cos x+\\sin x}=1-\\sin x\\cos x\\)"
+              "explain": "Apply the identity using cosine and sine as the two terms.",
+              "work": "\\((\\cos x+\\sin x)(\\cos^2x-\\cos x\\sin x+\\sin^2x)\\)"
             },
             {
-              "explain": "Integrate \\(1\\) to get \\(x\\). For \\(\\int\\sin x\\cos x\\,dx\\), let \\(u=\\sin x\\) (\\(du=\\cos x\\,dx\\)): \\(\\int u\\,du=\\dfrac{u^{2}}{2}\\).",
-              "work": "\\(\\int\\sin x\\cos x\\,dx=\\dfrac{1}{2}\\sin^{2}x\\)"
+              "explain": "Cancel the common factor and use the Pythagorean identity.",
+              "work": "\\(1-\\sin x\\cos x\\)"
             },
             {
-              "explain": "Put it together.",
-              "work": "\\(\\int(1-\\sin x\\cos x)\\,dx=x-\\dfrac{1}{2}\\sin^{2}x+c\\)"
+              "explain": "Integrate the product using the reverse chain rule.",
+              "work": "\\(\\int\\sin x\\cos x\\,dx=\\dfrac12\\sin^2x\\)"
+            },
+            {
+              "explain": "Put both terms together with the constant of integration.",
+              "work": "\\(x-\\dfrac12\\sin^2x+c\\)"
             },
             {
               "explain": "Why not the others: A and B come from \\(\\sin x\\cos x=\\dfrac{1}{2}\\sin2x\\) integrated wrongly (\\(\\int\\sin2x\\,dx=-\\dfrac{1}{2}\\cos2x\\), giving \\(x+\\dfrac{1}{4}\\cos2x\\), not \\(\\dfrac{1}{2}\\cos2x\\)); C has a plus sign (the integrand is \\(1-\\sin x\\cos x\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -22622,31 +22614,27 @@
           "hint": "An ODD power of \\(\\cos x\\): split off one \\(\\cos x\\), turn the remaining \\(\\cos^{2}x\\) into \\(1-\\sin^{2}x\\), then let \\(u=\\sin x\\) (\\(du=\\cos x\\,dx\\)).",
           "steps": [
             {
-              "explain": "Split \\(\\cos^{3}x=\\cos^{2}x\\cdot\\cos x\\) and use \\(\\cos^{2}x=1-\\sin^{2}x\\).",
-              "work": "\\(\\int\\cos^{3}x\\,dx=\\int\\left(1-\\sin^{2}x\\right)\\cos x\\,dx\\)"
+              "explain": "The power is odd, so split off one cosine for the substitution.",
+              "work": "\\(\\cos^3x=\\cos^2x\\cos x\\)"
             },
             {
-              "explain": "Substitute \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\).",
-              "work": "\\(=\\int\\left(1-u^{2}\\right)du\\)"
+              "explain": "Replace the squared cosine using the Pythagorean identity.",
+              "work": "\\(\\int(1-\\sin^2x)\\cos x\\,dx\\)"
             },
             {
-              "explain": "Integrate term by term.",
-              "work": "\\(=u-\\dfrac{u^{3}}{3}+C\\)"
+              "explain": "Let the new variable equal sine, so its derivative is cosine.",
+              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\sin x\\).",
-              "work": "\\(=\\sin x-\\dfrac{\\sin^{3}x}{3}+C\\)"
+              "explain": "Integrate the polynomial in the new variable.",
+              "work": "\\(\\int(1-u^2)\\,du=u-\\dfrac{u^3}{3}+C\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\left(\\sin x-\\dfrac{\\sin^{3}x}{3}\\right)=\\cos x-\\sin^{2}x\\cos x=\\cos x\\left(1-\\sin^{2}x\\right)=\\cos^{3}x\\) ✓.",
-              "work": ""
+              "explain": "Return to the original variable to finish the question.",
+              "work": "\\(\\sin x-\\dfrac{\\sin^3x}{3}+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign (\\(1-u^{2}\\), not \\(1+u^{2}\\)); C applies the power rule to \\(\\cos x\\) as if it were a variable; D mixes \\(\\sin x\\) and \\(\\cos^{3}x\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26748,23 +26736,27 @@
           "hint": "Take \\(u=\\left(1+x^{2}\\right)^{-n}\\) and \\(v'=1\\) (so \\(v=x\\)): differentiating \\(u\\) with the CHAIN RULE brings the factor \\(x\\) that creates \\(x^{2}\\) in the new integral. Careful with the minus signs: \\(-\\int v\\,u'\\) with \\(u'\\) negative gives a PLUS.",
           "steps": [
             {
-              "explain": "Parts: \\(u=\\left(1+x^{2}\\right)^{-n}\\), \\(v'=1\\). Differentiate \\(u\\) by the chain rule: \\(u'=-n\\left(1+x^{2}\\right)^{-n-1}\\cdot2x\\). Integrate \\(v'\\): \\(v=x\\).",
-              "work": "\\(u'=\\dfrac{-2nx}{\\left(1+x^{2}\\right)^{n+1}},\\qquad v=x\\)"
+              "explain": "Use integration by parts, treating the fraction as the part to differentiate.",
+              "work": "\\(u=(1+x^2)^{-n},\\quad v'=1\\)"
             },
             {
-              "explain": "Apply \\(\\int uv'\\,dx=\\left[uv\\right]-\\int vu'\\,dx\\).",
-              "work": "\\(I_{n}=\\left[\\dfrac{x}{\\left(1+x^{2}\\right)^{n}}\\right]_{0}^{1}-\\int_{0}^{1}x\\cdot\\dfrac{-2nx}{\\left(1+x^{2}\\right)^{n+1}}dx\\)"
+              "explain": "Differentiate with the chain rule and integrate the other part.",
+              "work": "\\(u'=\\dfrac{-2nx}{(1+x^2)^{n+1}},\\quad v=x\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=1\\): \\(\\dfrac{1}{2^{n}}\\); at \\(x=0\\): 0. The integral: \\(x\\cdot(-2nx)=-2nx^{2}\\), and minus a negative gives plus.",
-              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}dx\\)"
+              "explain": "Substitute into the parts formula with the limits.",
+              "work": "\\(I_n=\\left[\\dfrac{x}{(1+x^2)^n}\\right]_0^1-\\int_0^1x\\,u'\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the first term at both ends.",
+              "work": "\\(\\left[\\dfrac{x}{(1+x^2)^n}\\right]_0^1=\\dfrac{1}{2^n}\\)"
+            },
+            {
+              "explain": "The two minus signs cancel in the remaining integral.",
+              "work": "\\(I_n=\\dfrac{1}{2^n}+2n\\int_0^1\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has a minus sign (it forgot that \\(-\\int vu'\\) with \\(u'<0\\) is positive); C chooses \\(u=1\\), which does not create the \\(x^{2}\\) term; D forgets the chain-rule factor \\(2x\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26798,27 +26790,27 @@
           "hint": "Put the left side over the common denominator \\(\\left(1+x^{2}\\right)^{n+1}\\). Then compare the NUMERATORS: \\(A\\left(1+x^{2}\\right)+B=x^{2}\\) for all \\(x\\).",
           "steps": [
             {
-              "explain": "Common denominator: multiply the first fraction by \\(\\dfrac{1+x^{2}}{1+x^{2}}\\).",
-              "work": "\\(\\dfrac{A\\left(1+x^{2}\\right)+B}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}\\)"
+              "explain": "Put the two fractions on the left over a common denominator.",
+              "work": "\\(\\dfrac{A(1+x^2)+B}{(1+x^2)^{n+1}}\\)"
             },
             {
-              "explain": "Equate numerators: \\(A+Ax^{2}+B=x^{2}\\) for all \\(x\\).",
-              "work": "\\(Ax^{2}+(A+B)=x^{2}+0\\)"
+              "explain": "The denominators match, so the numerators must be equal.",
+              "work": "\\(Ax^2+(A+B)=x^2\\)"
             },
             {
-              "explain": "Compare coefficients of \\(x^{2}\\) and the constant terms.",
-              "work": "\\(\\begin{aligned}&A&=1\\\\ &A+B&=0\\ \\Rightarrow\\ B=-1\\end{aligned}\\)"
+              "explain": "Compare the coefficients of the squared term.",
+              "work": "\\(A=1\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}-\\dfrac{1}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{\\left(1+x^{2}\\right)-1}{\\left(1+x^{2}\\right)^{n+1}}=\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}\\) ✓.",
+              "explain": "Compare the constant terms on each side.",
+              "work": "\\(A+B=0\\Rightarrow B=-1\\)"
+            },
+            {
+              "explain": "State both of the values found.",
               "work": "\\(A=1,\\ B=-1\\)"
             },
             {
               "explain": "Why not the others: B has the signs swapped (that gives \\(-x^{2}\\)); C gives \\(2+x^{2}\\) in the numerator; D gives \\(2+2x^{2}-1=1+2x^{2}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26846,20 +26838,24 @@
           "hint": "Use \\(A=1,B=-1\\) from (ii) to rewrite \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\) as a DIFFERENCE of two terms whose integrals are \\(I_{n}\\) and \\(I_{n+1}\\). Substitute that into the formula in (i) and solve for \\(I_{n+1}\\).",
           "steps": [
             {
-              "explain": "From (ii) with \\(A=1\\), \\(B=-1\\): \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\). Integrate from 0 to 1: the two integrals are \\(I_{n}\\) and \\(I_{n+1}\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\)"
+              "explain": "Use the identity from the previous part inside the integral.",
+              "work": "\\(\\int_0^1\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx=I_n-I_{n+1}\\)"
             },
             {
-              "explain": "Substitute into (i): \\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\).",
-              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\)"
+              "explain": "Substitute this into the result of the first part.",
+              "work": "\\(I_n=\\dfrac{1}{2^n}+2n(I_n-I_{n+1})\\)"
             },
             {
-              "explain": "Expand and collect the \\(I_{n+1}\\) term on one side: \\(I_{n}=\\dfrac1{2^{n}}+2nI_{n}-2nI_{n+1}\\).",
-              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^{n}}+2nI_{n}-I_{n}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\)"
+              "explain": "Expand and move the new term to the left.",
+              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^n}+2nI_n-I_n\\)"
             },
             {
-              "explain": "Divide by \\(2n\\): \\(\\dfrac{1}{2n\\cdot2^{n}}=\\dfrac{1}{n\\,2^{n+1}}\\).",
-              "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\)"
+              "explain": "Collect the like terms on the right side.",
+              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^n}+(2n-1)I_n\\)"
+            },
+            {
+              "explain": "Divide both sides by two n to finish.",
+              "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_n\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26892,31 +26888,31 @@
           "hint": "The required integral is \\(I_{3}\\). Use the recurrence twice: \\(n=1\\) gives \\(I_{2}\\) from \\(I_{1}=\\dfrac\\pi4\\); then \\(n=2\\) gives \\(I_{3}\\) from \\(I_{2}\\).",
           "steps": [
             {
-              "explain": "\\(I_{1}=\\displaystyle\\int_{0}^{1}\\dfrac{dx}{1+x^{2}}=\\left[\\tan^{-1}x\\right]_{0}^{1}=\\dfrac\\pi4\\).",
-              "work": "\\(I_{1}=\\dfrac\\pi4\\)"
+              "explain": "Start from the known first integral.",
+              "work": "\\(I_1=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Recurrence with \\(n=1\\): \\(I_{2}=\\dfrac{1}{1\\cdot2^{2}}+\\dfrac{2(1)-1}{2(1)}I_{1}=\\dfrac{1}{4}+\\dfrac12I_{1}\\).",
-              "work": "\\(I_{2}=\\dfrac{1}{4}+\\dfrac{1}{2}\\cdot\\dfrac\\pi4=\\dfrac{1}{4}+\\dfrac\\pi8\\)"
+              "explain": "Apply the recurrence with n equal to one.",
+              "work": "\\(I_2=\\dfrac14+\\dfrac12I_1\\)"
             },
             {
-              "explain": "Recurrence with \\(n=2\\): \\(I_{3}=\\dfrac{1}{2\\cdot2^{3}}+\\dfrac{2(2)-1}{2(2)}I_{2}=\\dfrac1{16}+\\dfrac34I_{2}\\).",
-              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{4}\\left(\\dfrac{1}{4}+\\dfrac\\pi8\\right)\\)"
+              "explain": "Substitute the first integral into this.",
+              "work": "\\(I_2=\\dfrac14+\\dfrac{\\pi}{8}\\)"
             },
             {
-              "explain": "Expand: \\(\\dfrac{3}{4}\\cdot\\dfrac{1}{4}=\\dfrac{3}{16}\\) and \\(\\dfrac{3}{4}\\cdot\\dfrac\\pi8=\\dfrac{3\\pi}{32}\\). Then \\(\\dfrac1{16}+\\dfrac{3}{16}=\\dfrac{4}{16}=\\dfrac{1}{4}\\).",
-              "work": "\\(I_{3}=\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\)"
+              "explain": "Apply the recurrence again with n equal to two.",
+              "work": "\\(I_3=\\dfrac{1}{16}+\\dfrac34I_2\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{1}{4}+\\dfrac{3\\pi}{32}\\approx0.5445\\) and \\(\\displaystyle\\int_{0}^{1}\\left(1+x^{2}\\right)^{-3}dx\\approx0.5445\\) ✓.",
-              "work": ""
+              "explain": "Substitute the second integral for this question.",
+              "work": "\\(I_3=\\dfrac1{16}+\\dfrac3{16}+\\dfrac{3\\pi}{32}\\)"
+            },
+            {
+              "explain": "Add the two fractions to finish.",
+              "work": "\\(I_3=\\dfrac14+\\dfrac{3\\pi}{32}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) in \\(\\dfrac12I_{1}\\); C forgets to add \\(\\dfrac{3}{4}\\cdot\\dfrac{1}{4}\\); D omits the constant terms.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -34048,27 +34044,27 @@
           "hint": "Let \\(F(t)\\) be an antiderivative of \\(\\dfrac{1}{1+t^{2}}\\). Then the integral equals \\(F(2x)-F(x)\\). Differentiate with the CHAIN RULE: \\(\\dfrac{d}{dx}F(2x)=2F'(2x)\\).",
           "steps": [
             {
-              "explain": "Let \\(F'(t)=\\dfrac{1}{1+t^{2}}\\) (e.g. \\(F(t)=\\tan^{-1}t\\)). The definite integral is \\(F(\\text{top})-F(\\text{bottom})\\).",
-              "work": "\\(\\int_{x}^{2x}\\dfrac{dt}{1+t^{2}}=F(2x)-F(x)=\\tan^{-1}(2x)-\\tan^{-1}x\\)"
+              "explain": "The integral of this fraction is the inverse tangent function.",
+              "work": "\\(\\int\\dfrac{1}{1+t^2}\\,dt=\\tan^{-1}t\\)"
             },
             {
-              "explain": "Differentiate \\(\\tan^{-1}(2x)\\) using the chain rule: \\(\\dfrac{d}{dx}\\tan^{-1}(u)=\\dfrac{u'}{1+u^{2}}\\) with \\(u=2x\\), \\(u'=2\\).",
-              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}(2x)=\\dfrac{2}{1+4x^{2}}\\)"
+              "explain": "Evaluate it between the two limits, which depend on the variable.",
+              "work": "\\(\\tan^{-1}(2x)-\\tan^{-1}x\\)"
             },
             {
-              "explain": "Differentiate \\(-\\tan^{-1}x\\).",
-              "work": "\\(\\dfrac{d}{dx}\\left(-\\tan^{-1}x\\right)=-\\dfrac{1}{1+x^{2}}\\)"
+              "explain": "Differentiate the first term using the chain rule.",
+              "work": "\\(\\dfrac{d}{dx}\\tan^{-1}(2x)=\\dfrac{2}{1+4x^2}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac{2}{1+4x^{2}}-\\dfrac{1}{1+x^{2}}\\)"
+              "explain": "Differentiate the second term and keep the minus sign.",
+              "work": "\\(-\\dfrac{d}{dx}\\tan^{-1}x=-\\dfrac{1}{1+x^2}\\)"
+            },
+            {
+              "explain": "Add the two derivatives together to get the answer.",
+              "work": "\\(\\dfrac{2}{1+4x^2}-\\dfrac{1}{1+x^2}\\)"
             },
             {
               "explain": "Why not the others: C forgets the chain-rule factor 2; D has a plus sign (the LOWER limit gives a minus); A ignores the upper limit \\(2x\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -34096,20 +34092,28 @@
           "hint": "Use the substitution \\(u=a+b-x\\). It maps the interval \\([a,b]\\) onto itself in REVERSE (a becomes b, b becomes a). Then add the new integral to the original.",
           "steps": [
             {
-              "explain": "Let \\(u=a+b-x\\). Then \\(du=-dx\\) and the limits become: \\(x=a\\Rightarrow u=b\\); \\(x=b\\Rightarrow u=a\\).",
-              "work": "\\(I=\\int_{a}^{b}f(x)\\,dx=\\int_{u=b}^{u=a}f(a+b-u)\\,(-du)\\)"
+              "explain": "Start with the integral and make a substitution that reverses the interval.",
+              "work": "\\(u=a+b-x,\\quad du=-dx\\)"
             },
             {
-              "explain": "The minus sign lets us swap the limits back (\\(-\\int_{b}^{a}=\\int_{a}^{b}\\)). The name of the variable does not matter, so rename \\(u\\) as \\(x\\).",
-              "work": "\\(I=\\int_{a}^{b}f(a+b-x)\\,dx\\)"
+              "explain": "Change the limits: each end of the interval swaps over.",
+              "work": "\\(x=a\\Rightarrow u=b,\\quad x=b\\Rightarrow u=a\\)"
             },
             {
-              "explain": "Add this to \\(I=\\int_{a}^{b}f(x)\\,dx\\).",
-              "work": "\\(2I=\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\)"
+              "explain": "Write the integral in the new variable.",
+              "work": "\\(I=\\int_b^af(a+b-u)\\,(-du)\\)"
             },
             {
-              "explain": "Divide by 2.",
-              "work": "\\(\\int_{a}^{b}f(x)\\,dx=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\)"
+              "explain": "Use the minus sign to swap the limits back.",
+              "work": "\\(I=\\int_a^bf(a+b-u)\\,du\\)"
+            },
+            {
+              "explain": "The name of the variable does not change the value.",
+              "work": "\\(I=\\int_a^bf(a+b-x)\\,dx\\)"
+            },
+            {
+              "explain": "Add this to the original integral and halve the result.",
+              "work": "\\(I=\\dfrac12\\int_a^b\\{f(x)+f(a+b-x)\\}\\,dx\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -34142,27 +34146,31 @@
           "hint": "Use the result of part (i) with \\(a=3\\), \\(b=7\\), so \\(a+b=10\\): compare \\(f(x)\\) and \\(f(10-x)\\). First FACTORISE \\(24+10x-x^{2}=(x+2)(12-x)\\) so the log splits into a sum.",
           "steps": [
             {
-              "explain": "Factorise: \\((x+2)(12-x)=12x-x^{2}+24-2x=24+10x-x^{2}\\) ✓. So \\(\\ln\\left(24+10x-x^{2}\\right)=\\ln(x+2)+\\ln(12-x)\\).",
+              "explain": "Factorise the quadratic inside the logarithm on the bottom.",
+              "work": "\\(24+10x-x^2=(x+2)(12-x)\\)"
+            },
+            {
+              "explain": "So the denominator splits into a sum of two logarithms.",
               "work": "\\(f(x)=\\dfrac{\\ln(x+2)}{\\ln(x+2)+\\ln(12-x)}\\)"
             },
             {
-              "explain": "Reflect: \\(a+b-x=10-x\\). Then \\(10-x+2=12-x\\) and \\(12-(10-x)=x+2\\): the two factors swap places, so the denominator is the same.",
+              "explain": "Here the two limits add to ten, so replace the variable by ten minus it.",
               "work": "\\(f(10-x)=\\dfrac{\\ln(12-x)}{\\ln(12-x)+\\ln(x+2)}\\)"
             },
             {
-              "explain": "Add: the numerators add up to the common denominator.",
-              "work": "\\(f(x)+f(10-x)=\\dfrac{\\ln(x+2)+\\ln(12-x)}{\\ln(x+2)+\\ln(12-x)}=1\\)"
+              "explain": "Adding the two fractions gives exactly one.",
+              "work": "\\(f(x)+f(10-x)=1\\)"
             },
             {
-              "explain": "Apply part (i): \\(I=\\dfrac{1}{2}\\int_{3}^{7}1\\,dx\\).",
-              "work": "\\(I=\\dfrac{1}{2}\\left[x\\right]_{3}^{7}=\\dfrac{1}{2}(7-3)=2\\)"
+              "explain": "Apply the result of the previous part.",
+              "work": "\\(I=\\dfrac12\\int_3^71\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the remaining simple integral for this question.",
+              "work": "\\(\\dfrac12(7-3)=2\\)"
             },
             {
               "explain": "Why not the others: 4 forgets the \\(\\dfrac{1}{2}\\); 1 and 5 do not follow from \\(\\dfrac{1}{2}\\times\\)(width 4).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
