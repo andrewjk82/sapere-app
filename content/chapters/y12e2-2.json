@@ -2097,20 +2097,24 @@
           "hint": "The converse of \\(P\\Rightarrow Q\\) is \\(Q\\Rightarrow P\\): swap the two parts, do NOT negate anything. (The inverse negates both; the contrapositive swaps AND negates.)",
           "steps": [
             {
-              "explain": "Identify the parts of ‘if \\(P\\) then \\(Q\\)’.",
-              "work": "\\(\\begin{aligned}P&:\\ p=0\\\\ Q&:\\ pq=0\\end{aligned}\\)"
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ p=0,\\qquad Q:\\ pq=0\\)"
             },
             {
-              "explain": "The converse swaps them: \\(Q\\Rightarrow P\\), with no negations.",
-              "work": "\\(\\text{If } pq=0 \\text{ then } p=0\\)"
+              "explain": "The statement has the form if P then Q.",
+              "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Related statements for comparison: inverse \\(\\neg P\\Rightarrow\\neg Q\\) is ‘if \\(p\\ne0\\) then \\(pq\\ne0\\)’ (option B); contrapositive \\(\\neg Q\\Rightarrow\\neg P\\) is ‘if \\(pq\\ne0\\) then \\(p\\ne0\\)’.",
-              "work": ""
+              "explain": "The converse of a statement swaps its two parts around.",
+              "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Note: the converse is FALSE here (\\(p=1,\\ q=0\\) gives \\(pq=0\\) but \\(p\\ne0\\)) — but the question only asks for the converse, not whether it is true. D is the true zero-product statement but it is not the converse. A has \\(P\\) negated only.",
-              "work": ""
+              "explain": "Now write the converse out in ordinary words.",
+              "work": "\\(\\text{If }pq=0\\text{ then }p=0\\)"
+            },
+            {
+              "explain": "Note that the converse can be false.",
+              "work": "\\(p=1,\\ q=0:\\ pq=0\\ \\text{but}\\ p\\ne0\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -5735,30 +5739,34 @@
           "hint": "A statement ‘\\(\\forall a,b\\ \\ f(a)<f(b)\\Rightarrow a<b\\)’ is true exactly when \\(f\\) is INCREASING on that domain. To disprove one, find a single counter-example. Sketch \\(\\sin\\) and \\(\\cos\\).",
           "steps": [
             {
-              "explain": "‘\\(f(a)<f(b)\\Rightarrow a<b\\)’ for all \\(a,b\\) in a domain means: whenever the output is smaller, the input is smaller, i.e. \\(f\\) is (strictly) increasing there. We need a domain where \\(\\sin\\) or \\(\\cos\\) is increasing.",
-              "work": ""
-            },
-            {
-              "explain": "(A) False. \\(\\sin\\) is not increasing on all of \\(\\mathbb{R}\\). Counter-example \\(a=\\pi,\\ b=\\dfrac{\\pi}{2}\\): \\(\\sin\\pi=0<1=\\sin\\dfrac{\\pi}{2}\\) but \\(a>b\\).",
-              "work": "\\(a=\\pi,\\ b=\\dfrac{\\pi}{2}:\\ 0<1\\ \\text{but}\\ \\pi\\not<\\dfrac{\\pi}{2}\\)",
+              "explain": "Check the statement about the sine function on its interval.",
+              "work": "\\(a,b\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"119.5\" x2=\"329.8\" y2=\"119.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,119.5 327.6,122.3 327.6,116.8\" fill=\"#1e293b\"/><line x1=\"174.2\" y1=\"226.0\" x2=\"174.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"174.2,16.0 176.9,22.4 171.4,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"134.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"51.8\" y1=\"116.5\" x2=\"51.8\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.8\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"296.5\" y1=\"116.5\" x2=\"296.5\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.5\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"171.2\" y1=\"64.9\" x2=\"177.2\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"68.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"171.2\" y1=\"174.1\" x2=\"177.2\" y2=\"174.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"178.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"41.8,105.6 43.5,107.9 45.2,110.3 47.0,112.7 48.7,115.1 50.4,117.5 52.2,120.0 53.9,122.4 55.6,124.8 57.3,127.2 59.1,129.6 60.8,132.0 62.5,134.3 64.2,136.6 66.0,138.9 67.7,141.2 69.4,143.4 71.2,145.5 72.9,147.6 74.6,149.7 76.3,151.7 78.1,153.6 79.8,155.5 81.5,157.2 83.3,159.0 85.0,160.6 86.7,162.1 88.4,163.6 90.2,165.0 91.9,166.3 93.6,167.5 95.3,168.6 97.1,169.6 98.8,170.5 100.5,171.4 102.3,172.1 104.0,172.7 105.7,173.2 107.4,173.6 109.2,173.9 110.9,174.1 112.6,174.1 114.3,174.1 116.1,174.0 117.8,173.7 119.5,173.4 121.3,172.9 123.0,172.4 124.7,171.7 126.4,170.9 128.2,170.0 129.9,169.1 131.6,168.0 133.4,166.8 135.1,165.6 136.8,164.2 138.5,162.8 140.3,161.3 142.0,159.7 143.7,158.0 145.4,156.3 147.2,154.4 148.9,152.5 150.6,150.6 152.4,148.5 154.1,146.5 155.8,144.3 157.5,142.1 159.3,139.9 161.0,137.7 162.7,135.3 164.5,133.0 166.2,130.7 167.9,128.3 169.6,125.9 171.4,123.5 173.1,121.0 174.8,118.6 176.5,116.2 178.3,113.8 180.0,111.4 181.7,109.0 183.5,106.6 185.2,104.3 186.9,102.0 188.6,99.7 190.4,97.5 192.1,95.3 193.8,93.1 195.5,91.0 197.3,89.0 199.0,87.0 200.7,85.1 202.5,83.3 204.2,81.5 205.9,79.8 207.6,78.2 209.4,76.6 211.1,75.2 212.8,73.8 214.6,72.5 216.3,71.3 218.0,70.3 219.7,69.3 221.5,68.4 223.2,67.6 224.9,66.9 226.6,66.3 228.4,65.8 230.1,65.4 231.8,65.2 233.6,65.0 235.3,64.9 237.0,65.0 238.7,65.2 240.5,65.4 242.2,65.8 243.9,66.3 245.7,66.9 247.4,67.5 249.1,68.3 250.8,69.2 252.6,70.2 254.3,71.3 256.0,72.5 257.7,73.8 259.5,75.1 261.2,76.6 262.9,78.1 264.7,79.7 266.4,81.4 268.1,83.2 269.8,85.0 271.6,86.9 273.3,88.9 275.0,91.0 276.7,93.1 278.5,95.2 280.2,97.4 281.9,99.6 283.7,101.9 285.4,104.2 287.1,106.5 288.8,108.9 290.6,111.3 292.3,113.7 294.0,116.1 295.8,118.5 297.5,121.0 299.2,123.4 300.9,125.8 302.7,128.2 304.4,130.6 306.1,132.9 307.8,135.3 309.6,137.6 311.3,139.8 313.0,142.1 314.8,144.2 316.5,146.4 318.2,148.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><rect x=\"113.0\" y=\"37.6\" width=\"122.3\" height=\"163.8\" fill=\"#bbf7d0\" fill-opacity=\"0.5\"/><polyline points=\"113.0,174.1 113.8,174.1 114.5,174.1 115.3,174.0 116.1,174.0 116.8,173.9 117.6,173.8 118.4,173.6 119.1,173.5 119.9,173.3 120.6,173.1 121.4,172.9 122.2,172.6 122.9,172.4 123.7,172.1 124.5,171.8 125.2,171.5 126.0,171.1 126.8,170.8 127.5,170.4 128.3,170.0 129.1,169.6 129.8,169.1 130.6,168.7 131.4,168.2 132.1,167.7 132.9,167.2 133.6,166.6 134.4,166.1 135.2,165.5 135.9,164.9 136.7,164.3 137.5,163.7 138.2,163.1 139.0,162.4 139.8,161.7 140.5,161.1 141.3,160.4 142.1,159.6 142.8,158.9 143.6,158.1 144.3,157.4 145.1,156.6 145.9,155.8 146.6,155.0 147.4,154.2 148.2,153.3 148.9,152.5 149.7,151.6 150.5,150.8 151.2,149.9 152.0,149.0 152.8,148.1 153.5,147.1 154.3,146.2 155.0,145.3 155.8,144.3 156.6,143.4 157.3,142.4 158.1,141.4 158.9,140.4 159.6,139.4 160.4,138.4 161.2,137.4 161.9,136.4 162.7,135.4 163.5,134.4 164.2,133.3 165.0,132.3 165.8,131.2 166.5,130.2 167.3,129.1 168.0,128.1 168.8,127.0 169.6,126.0 170.3,124.9 171.1,123.8 171.9,122.8 172.6,121.7 173.4,120.6 174.2,119.5 174.9,118.5 175.7,117.4 176.5,116.3 177.2,115.3 178.0,114.2 178.7,113.1 179.5,112.1 180.3,111.0 181.0,109.9 181.8,108.9 182.6,107.8 183.3,106.8 184.1,105.8 184.9,104.7 185.6,103.7 186.4,102.7 187.2,101.7 187.9,100.6 188.7,99.6 189.4,98.6 190.2,97.7 191.0,96.7 191.7,95.7 192.5,94.8 193.3,93.8 194.0,92.9 194.8,91.9 195.6,91.0 196.3,90.1 197.1,89.2 197.9,88.3 198.6,87.5 199.4,86.6 200.2,85.7 200.9,84.9 201.7,84.1 202.4,83.3 203.2,82.5 204.0,81.7 204.7,80.9 205.5,80.2 206.3,79.5 207.0,78.7 207.8,78.0 208.6,77.3 209.3,76.7 210.1,76.0 210.9,75.4 211.6,74.8 212.4,74.1 213.1,73.6 213.9,73.0 214.7,72.4 215.4,71.9 216.2,71.4 217.0,70.9 217.7,70.4 218.5,70.0 219.3,69.5 220.0,69.1 220.8,68.7 221.6,68.3 222.3,68.0 223.1,67.6 223.8,67.3 224.6,67.0 225.4,66.7 226.1,66.5 226.9,66.2 227.7,66.0 228.4,65.8 229.2,65.6 230.0,65.5 230.7,65.3 231.5,65.2 232.3,65.1 233.0,65.0 233.8,65.0 234.6,65.0 235.3,64.9\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><circle cx=\"296.5\" cy=\"119.5\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"235.3\" cy=\"64.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"300.5\" y=\"109.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a=π</text><text x=\"211.3\" y=\"58.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b =</text><text x=\"223.3\" y=\"52.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"219.6\" y1=\"55.9\" x2=\"227.0\" y2=\"55.9\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"223.3\" y=\"66.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"37.9\" y=\"212.4\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">increasing only on the green piece</text></svg>"
               }
             },
             {
-              "explain": "(B) TRUE. On \\(\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\) (green) \\(\\sin\\) is strictly increasing (derivative \\(\\cos x\\ge0\\)), so a smaller sine value means a smaller angle.",
-              "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\ge0\\ \\text{on}\\ \\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\)"
+              "explain": "The derivative of sine is never negative on this interval.",
+              "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\ge0\\)"
             },
             {
-              "explain": "(C) False. \\(\\cos\\) is not increasing on \\(\\mathbb{R}\\): \\(a=\\pi,\\ b=0\\): \\(\\cos\\pi=-1<1=\\cos0\\) but \\(a>b\\).",
-              "work": "\\(a=\\pi,\\ b=0\\)"
+              "explain": "So sine is increasing and the order of the angles is preserved.",
+              "work": "\\(\\sin a<\\sin b\\ \\Rightarrow\\ a<b\\)"
             },
             {
-              "explain": "(D) False. On \\([0,\\pi]\\) \\(\\cos\\) is DEcreasing (red): \\(\\cos a<\\cos b\\) gives \\(a>b\\), the opposite. (\\(a=\\pi,\\ b=0\\) again.)",
-              "work": "\\(\\cos a<\\cos b\\Rightarrow a>b\\ \\text{on}\\ [0,\\pi]\\)",
+              "explain": "Show that the rule fails outside the interval.",
+              "work": "\\(a=\\pi,\\ b=\\dfrac{\\pi}{2}:\\ 0<1\\ \\text{but}\\ \\pi>\\dfrac{\\pi}{2}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"119.5\" x2=\"329.8\" y2=\"119.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,119.5 327.6,122.3 327.6,116.8\" fill=\"#1e293b\"/><line x1=\"174.2\" y1=\"226.0\" x2=\"174.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"174.2,16.0 176.9,22.4 171.4,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"134.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"51.8\" y1=\"116.5\" x2=\"51.8\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.8\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"296.5\" y1=\"116.5\" x2=\"296.5\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.5\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"171.2\" y1=\"64.9\" x2=\"177.2\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"68.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"171.2\" y1=\"174.1\" x2=\"177.2\" y2=\"174.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"178.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"41.8,172.3 43.5,172.9 45.2,173.4 47.0,173.7 48.7,174.0 50.4,174.1 52.2,174.1 53.9,174.1 55.6,173.9 57.3,173.6 59.1,173.2 60.8,172.7 62.5,172.1 64.2,171.4 66.0,170.6 67.7,169.7 69.4,168.7 71.2,167.6 72.9,166.4 74.6,165.1 76.3,163.7 78.1,162.2 79.8,160.7 81.5,159.0 83.3,157.3 85.0,155.5 86.7,153.7 88.4,151.8 90.2,149.8 91.9,147.7 93.6,145.6 95.3,143.5 97.1,141.3 98.8,139.0 100.5,136.7 102.3,134.4 104.0,132.1 105.7,129.7 107.4,127.3 109.2,124.9 110.9,122.5 112.6,120.1 114.3,117.7 116.1,115.2 117.8,112.8 119.5,110.4 121.3,108.1 123.0,105.7 124.7,103.4 126.4,101.1 128.2,98.8 129.9,96.6 131.6,94.4 133.4,92.3 135.1,90.2 136.8,88.2 138.5,86.2 140.3,84.4 142.0,82.5 143.7,80.8 145.4,79.1 147.2,77.5 148.9,76.0 150.6,74.6 152.4,73.3 154.1,72.0 155.8,70.9 157.5,69.8 159.3,68.9 161.0,68.0 162.7,67.3 164.5,66.6 166.2,66.1 167.9,65.6 169.6,65.3 171.4,65.1 173.1,65.0 174.8,65.0 176.5,65.0 178.3,65.3 180.0,65.6 181.7,66.0 183.5,66.5 185.2,67.1 186.9,67.8 188.6,68.7 190.4,69.6 192.1,70.6 193.8,71.8 195.5,73.0 197.3,74.3 199.0,75.7 200.7,77.2 202.5,78.7 204.2,80.4 205.9,82.1 207.6,83.9 209.4,85.8 211.1,87.7 212.8,89.7 214.6,91.8 216.3,93.9 218.0,96.1 219.7,98.3 221.5,100.5 223.2,102.8 224.9,105.1 226.6,107.5 228.4,109.9 230.1,112.3 231.8,114.7 233.6,117.1 235.3,119.5 237.0,121.9 238.7,124.3 240.5,126.7 242.2,129.1 243.9,131.5 245.7,133.9 247.4,136.2 249.1,138.5 250.8,140.7 252.6,142.9 254.3,145.1 256.0,147.2 257.7,149.3 259.5,151.3 261.2,153.2 262.9,155.1 264.7,156.9 266.4,158.6 268.1,160.3 269.8,161.9 271.6,163.3 273.3,164.7 275.0,166.1 276.7,167.3 278.5,168.4 280.2,169.4 281.9,170.4 283.7,171.2 285.4,171.9 287.1,172.6 288.8,173.1 290.6,173.5 292.3,173.8 294.0,174.0 295.8,174.1 297.5,174.1 299.2,174.0 300.9,173.8 302.7,173.4 304.4,173.0 306.1,172.5 307.8,171.8 309.6,171.1 311.3,170.2 313.0,169.3 314.8,168.2 316.5,167.1 318.2,165.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"174.2,64.9 174.9,65.0 175.7,65.0 176.5,65.0 177.2,65.1 178.0,65.2 178.7,65.3 179.5,65.5 180.3,65.6 181.0,65.8 181.8,66.0 182.6,66.2 183.3,66.5 184.1,66.7 184.9,67.0 185.6,67.3 186.4,67.6 187.2,68.0 187.9,68.3 188.7,68.7 189.4,69.1 190.2,69.5 191.0,70.0 191.7,70.4 192.5,70.9 193.3,71.4 194.0,71.9 194.8,72.4 195.6,73.0 196.3,73.6 197.1,74.1 197.9,74.8 198.6,75.4 199.4,76.0 200.2,76.7 200.9,77.3 201.7,78.0 202.4,78.7 203.2,79.5 204.0,80.2 204.7,80.9 205.5,81.7 206.3,82.5 207.0,83.3 207.8,84.1 208.6,84.9 209.3,85.7 210.1,86.6 210.9,87.5 211.6,88.3 212.4,89.2 213.1,90.1 213.9,91.0 214.7,91.9 215.4,92.9 216.2,93.8 217.0,94.8 217.7,95.7 218.5,96.7 219.3,97.7 220.0,98.6 220.8,99.6 221.6,100.6 222.3,101.7 223.1,102.7 223.8,103.7 224.6,104.7 225.4,105.8 226.1,106.8 226.9,107.8 227.7,108.9 228.4,109.9 229.2,111.0 230.0,112.1 230.7,113.1 231.5,114.2 232.3,115.3 233.0,116.3 233.8,117.4 234.6,118.5 235.3,119.5 236.1,120.6 236.8,121.7 237.6,122.8 238.4,123.8 239.1,124.9 239.9,126.0 240.7,127.0 241.4,128.1 242.2,129.1 243.0,130.2 243.7,131.2 244.5,132.3 245.3,133.3 246.0,134.4 246.8,135.4 247.5,136.4 248.3,137.4 249.1,138.4 249.8,139.4 250.6,140.4 251.4,141.4 252.1,142.4 252.9,143.4 253.7,144.3 254.4,145.3 255.2,146.2 256.0,147.1 256.7,148.1 257.5,149.0 258.2,149.9 259.0,150.8 259.8,151.6 260.5,152.5 261.3,153.3 262.1,154.2 262.8,155.0 263.6,155.8 264.4,156.6 265.1,157.4 265.9,158.1 266.7,158.9 267.4,159.6 268.2,160.4 269.0,161.1 269.7,161.7 270.5,162.4 271.2,163.1 272.0,163.7 272.8,164.3 273.5,164.9 274.3,165.5 275.1,166.1 275.8,166.6 276.6,167.2 277.4,167.7 278.1,168.2 278.9,168.7 279.7,169.1 280.4,169.6 281.2,170.0 281.9,170.4 282.7,170.8 283.5,171.1 284.2,171.5 285.0,171.8 285.8,172.1 286.5,172.4 287.3,172.6 288.1,172.9 288.8,173.1 289.6,173.3 290.4,173.5 291.1,173.6 291.9,173.8 292.7,173.9 293.4,174.0 294.2,174.0 294.9,174.1 295.7,174.1 296.5,174.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><circle cx=\"174.2\" cy=\"64.9\" r=\"5\" fill=\"#d97706\"/><circle cx=\"296.5\" cy=\"174.1\" r=\"5\" fill=\"#d97706\"/><text x=\"183.9\" y=\"58.9\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos 0 = 1</text><text x=\"296.5\" y=\"192.1\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos π = −1</text><text x=\"37.9\" y=\"212.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos is DEcreasing on the red piece</text></svg>"
               }
+            },
+            {
+              "explain": "Cosine is decreasing from zero to pi, so its rule is reversed.",
+              "work": "\\(\\cos a<\\cos b\\ \\Rightarrow\\ a>b\\)"
+            },
+            {
+              "explain": "So the sine statement is the correct one.",
+              "work": "\\(\\sin a<\\sin b\\ \\Rightarrow\\ a<b\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -10090,20 +10098,28 @@
           "hint": "Factorise the difference of squares: \\(4p^{2}-q^{2}=(2p+q)(2p-q)\\). Because \\(p,q\\) are positive integers, the two factors are integers whose product is \\(25\\): list the factor pairs and test each.",
           "steps": [
             {
-              "explain": "Factorise (difference of two squares).",
+              "explain": "Factorise the left side as a difference of two squares.",
               "work": "\\((2p+q)(2p-q)=25\\)"
             },
             {
-              "explain": "The factors are integers with product \\(25>0\\). Since \\(2p+q>0\\), the other factor \\(2p-q\\) is positive too. Also \\(2p+q>2p-q\\) because \\(q>0\\).",
+              "explain": "Both factors are integers and the first one is bigger.",
               "work": "\\(2p+q>2p-q>0\\)"
             },
             {
-              "explain": "Positive factor pairs of \\(25\\): \\(1\\times25\\) and \\(5\\times5\\). Because the factors are different, only \\(1\\times25\\) works.",
-              "work": "\\(\\begin{aligned}2p+q&=25\\\\ 2p-q&=1\\end{aligned}\\)"
+              "explain": "The only factor pairs of twenty five with different factors.",
+              "work": "\\(2p+q=25,\\qquad 2p-q=1\\)"
             },
             {
-              "explain": "Add the two equations: \\(4p=26\\), so \\(p=\\dfrac{13}{2}\\) — not an integer. (The pair \\(5\\times5\\) would need \\(q=0\\), but \\(q\\) is positive.) So no positive integers satisfy the equation.",
-              "work": "\\(p=\\dfrac{13}{2}\\notin\\mathbb{Z}\\ \\Rightarrow\\ \\text{contradiction}\\)"
+              "explain": "Add the two equations to remove q.",
+              "work": "\\(4p=26,\\qquad p=\\dfrac{13}{2}\\)"
+            },
+            {
+              "explain": "The other pair five times five gives q equal to zero.",
+              "work": "\\(2p+q=5,\\ 2p-q=5\\ \\Rightarrow\\ q=0\\)"
+            },
+            {
+              "explain": "Neither pair gives positive integers, so no solution exists.",
+              "work": "\\(\\text{No such }p,q\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10130,24 +10146,28 @@
           "hint": "Assume \\(\\log_{2}n=\\dfrac ab\\) (rational, positive integers \\(a,b\\)). Rewrite as \\(2^{a}=n^{b}\\) and compare PARITY (even/odd) of both sides.",
           "steps": [
             {
-              "explain": "Proof by contradiction: assume \\(\\log_{2}n\\) IS rational. Since \\(n\\ge3\\), \\(\\log_2n>\\log_22=1>0\\), so we can write it as a positive fraction of integers.",
-              "work": "\\(\\log_{2}n=\\dfrac{a}{b},\\qquad a,b\\in\\mathbb{Z}^{+}\\)"
+              "explain": "Suppose the logarithm is rational with positive integers.",
+              "work": "\\(\\log_{2}n=\\dfrac ab,\\quad a,b\\in\\mathbb Z^{+}\\)"
             },
             {
-              "explain": "Convert the logarithm: \\(\\log_2n=\\dfrac ab\\) means \\(2^{\\frac ab}=n\\). Raise both sides to the power \\(b\\) (get rid of the fraction).",
-              "work": "\\(\\begin{aligned}2^{\\frac{\\mathit{a}}{b}}&=n\\\\ 2^{\\mathit{a}}&=n^{b}\\end{aligned}\\)"
+              "explain": "Rewrite the logarithm in index form.",
+              "work": "\\(2^{\\frac ab}=n\\)"
             },
             {
-              "explain": "Parity: \\(a\\ge1\\) so \\(2^{a}=2\\cdot2^{a-1}\\) is EVEN.",
+              "explain": "Raise both sides to the power b.",
+              "work": "\\(2^{a}=n^{b}\\)"
+            },
+            {
+              "explain": "The left side is even because a is at least one.",
               "work": "\\(2^{a}\\ \\text{is even}\\)"
             },
             {
-              "explain": "\\(n\\) is odd, and a product of odd numbers is odd, so \\(n^{b}=n\\cdot n\\cdots n\\) is ODD.",
+              "explain": "The right side is odd because n is odd.",
               "work": "\\(n^{b}\\ \\text{is odd}\\)"
             },
             {
-              "explain": "An even number cannot equal an odd number: CONTRADICTION. So \\(\\log_2n\\) is not rational, i.e. it is irrational.",
-              "work": ""
+              "explain": "An even number cannot equal an odd number, so the assumption fails.",
+              "work": "\\(\\log_{2}n\\ \\text{is irrational}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16323,24 +16343,28 @@
           "hint": "You may ADD inequalities pointing the same way, but you may NOT subtract, multiply or divide them in general. Test each false option with a small counter-example (e.g. negative numbers).",
           "steps": [
             {
-              "explain": "(A) Add the two inequalities: \\(a>b\\) and \\(c>d\\). Adding the left sides and right sides keeps the direction. TRUE.",
-              "work": "\\(\\begin{aligned}\\mathit{a}-b&>0\\quad\\text{and}\\quad c-d>0\\\\ \\Rightarrow(\\mathit{a}+c)-(b+d)&=(\\mathit{a}-b)+(c-d)>0\\end{aligned}\\)"
+              "explain": "Take the true statement and write both inequalities as differences.",
+              "work": "\\(a-b>0,\\qquad c-d>0\\)"
             },
             {
-              "explain": "(B) Subtracting reverses the effect. Counter-example \\(a=5,b=1,c=4,d=0\\): \\(a-c=1\\) and \\(b-d=1\\): not \\(>\\). (Or \\(c=10,d=0\\): \\(a-c=-5<1=b-d\\).)",
-              "work": "\\(a=5,\\ b=1,\\ c=10,\\ d=0:\\ -5>1\\ \\text{is false}\\)"
+              "explain": "Add the two positive differences.",
+              "work": "\\((a+c)-(b+d)=(a-b)+(c-d)>0\\)"
             },
             {
-              "explain": "(C) Multiplying needs positive numbers. Counter-example \\(a=-1,b=-2,c=-3,d=-4\\): \\(ac=3\\) and \\(bd=8\\), so \\(3>8\\) is false.",
-              "work": "\\(a=-1,\\ b=-2,\\ c=-3,\\ d=-4:\\ ac=3<8=bd\\)"
+              "explain": "So adding inequalities in the same direction is valid.",
+              "work": "\\(a+c>b+d\\)"
             },
             {
-              "explain": "(D) Dividing also fails. Counter-example \\(a=2,b=1,c=3,d=1\\): \\(\\dfrac ac=\\dfrac23\\) and \\(\\dfrac bd=1\\), so \\(\\dfrac23>1\\) is false.",
-              "work": "\\(\\dfrac{2}{3}>1\\ \\text{is false}\\)"
+              "explain": "Subtracting inequalities can fail with numbers.",
+              "work": "\\(a=5,b=1,c=10,d=0:\\ -5>1\\ \\text{false}\\)"
             },
             {
-              "explain": "Only (A) is always true.",
-              "work": ""
+              "explain": "Multiplying can fail with negative numbers.",
+              "work": "\\(a=-1,b=-2,c=-3,d=-4:\\ ac=3<8=bd\\)"
+            },
+            {
+              "explain": "So only the addition statement is always true.",
+              "work": "\\(a+c>b+d\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -16377,20 +16401,28 @@
           "hint": "To prove ‘\\(P\\ge Q\\)’ by contradiction, ASSUME the negation: \\(P<Q\\). Square both sides (legitimate because both sides are non-negative) and rearrange until you reach something impossible, like \\((x-y)^{2}<0\\).",
           "steps": [
             {
-              "explain": "The negation of ‘\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)’ is ‘\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)’. ASSUME this is true for some non-negative \\(x,y\\).",
+              "explain": "Suppose the opposite inequality holds for some values.",
               "work": "\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)"
             },
             {
-              "explain": "Both sides are non-negative (\\(x,y\\ge0\\)), so squaring keeps the inequality.",
-              "work": "\\(\\dfrac{(x+y)^{2}}{4}<xy\\ \\Rightarrow\\ (x+y)^{2}<4xy\\)"
+              "explain": "Both sides are non negative, so square them.",
+              "work": "\\(\\dfrac{(x+y)^{2}}{4}<xy\\)"
             },
             {
-              "explain": "Expand and collect.",
-              "work": "\\(\\begin{aligned}x^{2}+2xy+y^{2}&<4xy\\\\ x^{2}-2xy+y^{2}&<0\\\\ (x-y)^{2}&<0\\end{aligned}\\)"
+              "explain": "Multiply by four.",
+              "work": "\\((x+y)^{2}<4xy\\)"
             },
             {
-              "explain": "A square of a real number cannot be negative: CONTRADICTION. So the assumption is false and \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) is true.",
-              "work": ""
+              "explain": "Expand the bracket on the left.",
+              "work": "\\(x^{2}+2xy+y^{2}<4xy\\)"
+            },
+            {
+              "explain": "Move everything to one side.",
+              "work": "\\(x^{2}-2xy+y^{2}<0,\\qquad(x-y)^{2}<0\\)"
+            },
+            {
+              "explain": "A real square is never negative, so we have a contradiction.",
+              "work": "\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B assumes the wrong negation (\\(>\\) instead of \\(<\\)) and reaches no contradiction; C reaches \\(x^{2}+y^{2}<2xy\\) correctly but then claims a contradiction with \\(x^{2}+y^{2}\\ge0\\), which is not one (\\(2xy\\ge0\\) is not negative): the real contradiction is \\(x^{2}+y^{2}\\ge2xy\\), i.e. \\((x-y)^{2}\\ge0\\); D checks one case only.",
@@ -16431,23 +16463,27 @@
           "hint": "Write \\(P\\) and \\(A\\) in terms of \\(x\\) and \\(y\\): \\(P=2(x+y)\\), \\(A=xy\\). Then relate \\(\\dfrac{x+y}{2}\\) to \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\). Use the inequality and square both sides.",
           "steps": [
             {
-              "explain": "Perimeter and area of an \\(x\\) by \\(y\\) rectangle.",
-              "work": "\\(\\begin{aligned}P&=2(x+y)\\\\ \\mathit{A}&=xy\\end{aligned}\\)"
+              "explain": "Write the perimeter and area of the rectangle.",
+              "work": "\\(P=2(x+y),\\qquad A=xy\\)"
             },
             {
-              "explain": "Express the left side of the inequality using \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{2(x+y)}{4}=\\dfrac{x+y}{2}\\). And \\(\\sqrt{xy}=\\sqrt A\\).",
-              "work": "\\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt{A}\\)"
+              "explain": "Relate a quarter of the perimeter to the mean.",
+              "work": "\\(\\dfrac P4=\\dfrac{x+y}{2}\\)"
             },
             {
-              "explain": "Both sides are non-negative (lengths), so square both sides.",
+              "explain": "Apply the inequality from the previous part.",
+              "work": "\\(\\dfrac P4\\ge\\sqrt{xy}=\\sqrt A\\)"
+            },
+            {
+              "explain": "Both sides are non negative, so square them.",
               "work": "\\(\\dfrac{P^{2}}{16}\\ge A\\)"
             },
             {
-              "explain": "Multiply by \\(16\\).",
-              "work": "\\(P^{2}\\ge16A\\)"
+              "explain": "Multiply by sixteen.",
+              "work": "\\(P^{2}\\ge16A\\quad\\blacksquare\\)"
             },
             {
-              "explain": "Check with a square \\(x=y=1\\): \\(P=4\\), \\(A=1\\): \\(16\\ge16\\) ✓ (equality). With \\(x=1,y=4\\): \\(P=10\\), \\(A=4\\): \\(100\\ge64\\) ✓. Why not the others: B and C mis-write the perimeter or square \\(4\\sqrt A\\) wrongly (\\((4\\sqrt A)^{2}=16A\\), not \\(4A\\)); D reverses the inequality.",
+              "explain": "Why not the others: B and C mis-write the perimeter or square \\(4\\sqrt A\\) wrongly (\\((4\\sqrt A)^{2}=16A\\), not \\(4A\\)); D reverses the inequality.",
               "work": ""
             },
             {
@@ -23043,27 +23079,35 @@
           "hint": "Induction: BASE CASE \\(n=1\\); ASSUMPTION for \\(n=k\\); STEP for \\(n=k+1\\) using the recursion. In the step, write \\(4k^{2}-1=(2k-1)(2k+1)\\) (difference of squares) so the factor \\((2k-1)\\) CANCELS.",
           "steps": [
             {
-              "explain": "BASE CASE: \\(n=1\\). The formula gives \\(4(1)^{2}-1=3\\), which equals the given \\(T_{1}=3\\).",
-              "work": "\\(4(1)^{2}-1=3=T_{1}\\ \\checkmark\\)"
+              "explain": "Check the formula for the first term.",
+              "work": "\\(4(1)^{2}-1=3=T_{1}\\)"
             },
             {
-              "explain": "ASSUMPTION: for some integer \\(k\\ge1\\), \\(T_{k}=4k^{2}-1\\).",
+              "explain": "Assume the formula is true for term k.",
               "work": "\\(T_{k}=4k^{2}-1\\)"
             },
             {
-              "explain": "STEP: prove \\(T_{k+1}=4(k+1)^{2}-1\\). By the recursion with \\(n=k+1\\): \\(\\dfrac{2(k+1)+1}{2(k+1)-3}=\\dfrac{2k+3}{2k-1}\\). Use the assumption.",
-              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times T_{k}=\\dfrac{2k+3}{2k-1}\\left(4k^{2}-1\\right)\\)"
+              "explain": "Use the recursion to get the next term.",
+              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times T_{k}\\)"
             },
             {
-              "explain": "Factorise \\(4k^{2}-1=(2k-1)(2k+1)\\): the factor \\((2k-1)\\) cancels.",
-              "work": "\\(\\begin{aligned}T_{k+1}&=\\dfrac{2k+3}{2k-1}\\cdot(2k-1)(2k+1)\\\\ &=(2k+3)(2k+1)=4k^{2}+8k+3\\end{aligned}\\)"
+              "explain": "Substitute the assumption.",
+              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times(4k^{2}-1)\\)"
             },
             {
-              "explain": "Compare with \\(4(k+1)^{2}-1=4k^{2}+8k+4-1=4k^{2}+8k+3\\) ✓ equal.",
-              "work": "\\(T_{k+1}=4(k+1)^{2}-1\\)"
+              "explain": "Factorise the difference of squares and cancel.",
+              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times(2k-1)(2k+1)\\)"
             },
             {
-              "explain": "Conclusion: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); by mathematical induction \\(T_n=4n^{2}-1\\) for all \\(n\\ge1\\). Why not the others: B drops brackets (\\(\\dfrac{2k+3}{2k-1}\\times4k^{2}-1\\ne\\dfrac{2k+3}{2k-1}(4k^2-1)\\)); C assumes what has to be proved; D checks examples only.",
+              "explain": "Expand the remaining product.",
+              "work": "\\(=(2k+3)(2k+1)=4k^{2}+8k+3\\)"
+            },
+            {
+              "explain": "Recognise the formula with k plus one.",
+              "work": "\\(T_{k+1}=4(k+1)^{2}-1\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B drops brackets (\\(\\dfrac{2k+3}{2k-1}\\times4k^{2}-1\\ne\\dfrac{2k+3}{2k-1}(4k^2-1)\\)); C assumes what has to be proved; D checks examples only.",
               "work": ""
             },
             {
@@ -23101,23 +23145,31 @@
           "hint": "\\(\\displaystyle S_n=\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum r^{2}-\\sum1\\). The sum of a constant \\(1\\) added \\(n\\) times is \\(n\\). Then take out a common factor \\(n\\) and put over a common denominator.",
           "steps": [
             {
-              "explain": "Write the sum and split it using the linearity of \\(\\sum\\).",
-              "work": "\\(S_n=\\displaystyle\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum_{r=1}^{n}r^{2}-\\sum_{r=1}^{n}1\\)"
+              "explain": "Split the sum into two simpler sums.",
+              "work": "\\(S_{n}=\\sum_{r=1}^{n}(4r^{2}-1)=4\\sum_{r=1}^{n}r^{2}-n\\)"
             },
             {
-              "explain": "Substitute the given formula, and \\(\\displaystyle\\sum_{r=1}^{n}1=n\\) (the number \\(1\\) added \\(n\\) times).",
-              "work": "\\(S_n=4\\cdot\\dfrac{n(n+1)(2n+1)}{6}-n=\\dfrac{2n(n+1)(2n+1)}{3}-n\\)"
+              "explain": "Use the given sum of squares.",
+              "work": "\\(S_{n}=4\\times\\dfrac{n(n+1)(2n+1)}{6}-n\\)"
             },
             {
-              "explain": "Common denominator \\(3\\): write \\(n=\\dfrac{3n}{3}\\). Then factor out \\(n\\).",
-              "work": "\\(S_n=\\dfrac{2n(n+1)(2n+1)-3n}{3}=\\dfrac{n\\left[2(n+1)(2n+1)-3\\right]}{3}\\)"
+              "explain": "Simplify the fraction.",
+              "work": "\\(=\\dfrac{2n(n+1)(2n+1)}{3}-n\\)"
             },
             {
-              "explain": "Expand \\(2(n+1)(2n+1)=2\\left(2n^{2}+3n+1\\right)=4n^{2}+6n+2\\), then subtract \\(3\\).",
-              "work": "\\(\\begin{aligned}S_n&=\\dfrac{n\\left(4n^{2}+6n+2-3\\right)}{3}\\\\ &=\\dfrac{n\\left(4n^{2}+6n-1\\right)}{3}\\end{aligned}\\)"
+              "explain": "Put over a common denominator.",
+              "work": "\\(=\\dfrac{2n(n+1)(2n+1)-3n}{3}\\)"
             },
             {
-              "explain": "Check \\(n=2\\): \\(T_1+T_2=3+15=18\\). Formula: \\(\\dfrac{2(16+12-1)}{3}=\\dfrac{2\\times27}{3}=18\\) ✓. Why not the others: B is not simplified/factorised (and has the wrong coefficient \\(1\\) instead of \\(4\\)); C forgets to subtract the \\(-1\\) terms; D has \\(+1\\) instead of \\(-1\\).",
+              "explain": "Take out the factor n.",
+              "work": "\\(=\\dfrac{n\\left[2(n+1)(2n+1)-3\\right]}{3}\\)"
+            },
+            {
+              "explain": "Expand inside the bracket.",
+              "work": "\\(=\\dfrac{n(4n^{2}+6n+2-3)}{3}=\\dfrac{n(4n^{2}+6n-1)}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: B is not simplified/factorised (and has the wrong coefficient \\(1\\) instead of \\(4\\)); C forgets to subtract the \\(-1\\) terms; D has \\(+1\\) instead of \\(-1\\).",
               "work": ""
             },
             {

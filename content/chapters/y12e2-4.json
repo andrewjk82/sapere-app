@@ -1923,15 +1923,27 @@
           "hint": "\\(\\overrightarrow{RT}\\) is a vector (a displacement from \\(R\\)). The position of \\(T\\) is \\(R\\) plus that displacement: \\(T=R+\\overrightarrow{RT}\\).",
           "steps": [
             {
-              "explain": "Compute the displacement \\(\\overrightarrow{RT}=3\\overrightarrow{RS}\\) (multiply each component by \\(3\\)).",
-              "work": "\\(\\overrightarrow{RT}=3\\begin{pmatrix}-4\\\\ -1\\\\ 2\\end{pmatrix}=\\begin{pmatrix}-12\\\\ -3\\\\ 6\\end{pmatrix}\\)"
+              "explain": "Multiply the direction vector from R to S by three.",
+              "work": "\\(\\overrightarrow{RT}=3\\overrightarrow{RS}=3(-4,\\ -1,\\ 2)\\)"
             },
             {
-              "explain": "\\(\\overrightarrow{RT}=\\overrightarrow{OT}-\\overrightarrow{OR}\\), so \\(\\overrightarrow{OT}=\\overrightarrow{OR}+\\overrightarrow{RT}\\): add the displacement to the position of \\(R\\).",
-              "work": "\\(\\overrightarrow{OT}=\\begin{pmatrix}2\\\\ 1\\\\ -1\\end{pmatrix}+\\begin{pmatrix}-12\\\\ -3\\\\ 6\\end{pmatrix}=\\begin{pmatrix}-10\\\\ -2\\\\ 5\\end{pmatrix}\\)"
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{RT}=(-12,\\ -3,\\ 6)\\)"
             },
             {
-              "explain": "So \\(T=(-10,-2,5)\\). Why not the others: B is the displacement \\(\\overrightarrow{RT}\\) itself (forgot to add \\(R\\)); C is \\(R+\\overrightarrow{RS}\\) (the point \\(S\\)); D subtracts instead of adds.",
+              "explain": "The position of T is the position of R plus this vector.",
+              "work": "\\(\\overrightarrow{OT}=\\overrightarrow{OR}+\\overrightarrow{RT}\\)"
+            },
+            {
+              "explain": "Substitute the coordinates of R.",
+              "work": "\\(\\overrightarrow{OT}=(2,1,-1)+(-12,-3,6)\\)"
+            },
+            {
+              "explain": "Add the matching components.",
+              "work": "\\(\\overrightarrow{OT}=(-10,\\ -2,\\ 5)\\)"
+            },
+            {
+              "explain": "Why not the others: B is the displacement \\(\\overrightarrow{RT}\\) itself (forgot to add \\(R\\)); C is \\(R+\\overrightarrow{RS}\\) (the point \\(S\\)); D subtracts instead of adds.",
               "work": ""
             },
             {
@@ -12418,28 +12430,28 @@
           "hint": "Two lines are perpendicular when their DIRECTION vectors have dot product \\(0\\) (ignore the position vectors; the intersection point is already given).",
           "steps": [
             {
-              "explain": "Only the direction vectors (the vectors multiplied by \\(\\lambda\\)) matter for the angle. Compute \\(\\underset{\\sim}{d_1}\\cdot\\underset{\\sim}{d_2}\\) for each pair.",
-              "work": ""
+              "explain": "Two lines are perpendicular when their direction vectors have zero dot product.",
+              "work": "\\(d_{1}\\cdot d_{2}=0\\)"
             },
             {
-              "explain": "(A) \\((-1,-2,1)\\cdot(2,-1,0)=-2+2+0=0\\). Perpendicular!",
-              "work": "\\((-1)(2)+(-2)(-1)+(1)(0)=0\\)"
+              "explain": "Test the pair with directions negative one, negative two, one and two, negative one, zero.",
+              "work": "\\((-1)(2)+(-2)(-1)+(1)(0)=-2+2+0=0\\)"
             },
             {
-              "explain": "(B) \\((1,2,3)\\cdot(3,1,3)=3+2+9=14\\ne0\\).",
-              "work": "\\(3+2+9=14\\)"
+              "explain": "This dot product is zero, so that pair is perpendicular.",
+              "work": "\\(\\ell_{1}\\perp\\ell_{2}\\)"
             },
             {
-              "explain": "(C) \\((-1,2,-3)\\cdot(1,2,3)=-1+4-9=-6\\ne0\\).",
-              "work": "\\(-1+4-9=-6\\)"
+              "explain": "The other pairs give a non zero value, for example this one.",
+              "work": "\\(3+2+9=14\\ne0\\)"
             },
             {
-              "explain": "(D) \\((-2,4,-5)\\cdot(3,1,1)=-6+4-5=-7\\ne0\\).",
-              "work": "\\(-6+4-5=-7\\)"
+              "explain": "Check another of the other pairs.",
+              "work": "\\(-1+4-9=-6\\ne0\\)"
             },
             {
-              "explain": "Only (A) has a zero dot product. (Check that A really intersects at \\((1,2,3)\\): \\(\\ell_1\\) with \\(\\lambda=0\\), and \\(\\ell_2\\) with \\(\\lambda=-1\\): \\((3-2,\\ 1+1,\\ 3)=(1,2,3)\\) ✓.)",
-              "work": ""
+              "explain": "Check the last of the other pairs.",
+              "work": "\\(-6+4-5=-7\\ne0\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -29297,23 +29309,34 @@
           "hint": "The angle between two lines is the angle between their DIRECTION vectors (the vectors multiplied by \\(\\lambda\\) and \\(\\mu\\)): \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{d_1}\\cdot\\underset{\\sim}{d_2}}{|\\underset{\\sim}{d_1}||\\underset{\\sim}{d_2}|}\\). Remember to MULTIPLY the magnitudes in the denominator.",
           "steps": [
             {
-              "explain": "\\(\\angle BAD\\) is the angle at \\(A\\) between the two sides, in the directions of \\(\\underset{\\sim}{d_1}=(1,2,2)\\) (green) and \\(\\underset{\\sim}{d_2}=(2,1,2)\\) (red).",
-              "work": "",
+              "explain": "The angle between the sides is the angle between the direction vectors.",
+              "work": "\\(d_{1}=(1,2,2),\\qquad d_{2}=(2,1,2)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 190\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"205.0\" y1=\"36.0\" x2=\"365.0\" y2=\"36.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"365.0\" y1=\"36.0\" x2=\"330.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"160.0\" x2=\"205.0\" y2=\"36.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"160.0\" x2=\"330.0\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M204.0,160.0 A34,34 0 0 0 179.2,127.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"214.0\" y=\"134.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∠BAD</text><text x=\"176.0\" y=\"100.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d₁ = (1, 2, 2)</text><text x=\"250.0\" y=\"181.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d₂ = (2, 1, 2)</text><circle cx=\"170.0\" cy=\"160.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"174.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"330.0\" cy=\"160.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"339.0\" y=\"174.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"205.0\" cy=\"36.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"196.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"365.0\" cy=\"36.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"374.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
               }
             },
             {
-              "explain": "Dot product: multiply matching components and add.",
-              "work": "\\(\\underset{\\sim}{d_1}\\cdot\\underset{\\sim}{d_2}=(1)(2)+(2)(1)+(2)(2)=2+2+4=8\\)"
+              "explain": "Calculate the dot product component by component.",
+              "work": "\\(d_{1}\\cdot d_{2}=2+2+4=8\\)"
             },
             {
-              "explain": "Magnitudes.",
-              "work": "\\(\\begin{aligned}|\\underset{\\sim}{d_1}|&=\\sqrt{1^{2}+2^{2}+2^{2}}=\\sqrt9=3\\\\ |\\underset{\\sim}{d_2}|&=\\sqrt{2^{2}+1^{2}+2^{2}}=\\sqrt9=3\\end{aligned}\\)"
+              "explain": "Find the length of the first direction.",
+              "work": "\\(|d_{1}|=\\sqrt{1+4+4}=\\sqrt9=3\\)"
             },
             {
-              "explain": "Formula \\(\\cos\\angle BAD=\\dfrac{\\underset{\\sim}{d_1}\\cdot\\underset{\\sim}{d_2}}{|\\underset{\\sim}{d_1}||\\underset{\\sim}{d_2}|}\\).",
-              "work": "\\(\\cos\\angle BAD=\\dfrac{8}{3\\times3}=\\dfrac89\\)"
+              "explain": "Find the length of the second direction.",
+              "work": "\\(|d_{2}|=\\sqrt{4+1+4}=\\sqrt9=3\\)"
+            },
+            {
+              "explain": "Substitute into the cosine formula.",
+              "work": "\\(\\cos\\angle BAD=\\dfrac{d_{1}\\cdot d_{2}}{|d_{1}||d_{2}|}=\\dfrac{8}{3\\times3}\\)"
+            },
+            {
+              "explain": "Simplify to get the required result.",
+              "work": "\\(\\cos\\angle BAD=\\dfrac89\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 190\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"205.0\" y1=\"36.0\" x2=\"365.0\" y2=\"36.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"365.0\" y1=\"36.0\" x2=\"330.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"160.0\" x2=\"205.0\" y2=\"36.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"160.0\" x2=\"330.0\" y2=\"160.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M204.0,160.0 A34,34 0 0 0 179.2,127.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"214.0\" y=\"134.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∠BAD</text><text x=\"176.0\" y=\"100.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d₁ = (1, 2, 2)</text><text x=\"250.0\" y=\"181.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d₂ = (2, 1, 2)</text><circle cx=\"170.0\" cy=\"160.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"161.0\" y=\"174.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"330.0\" cy=\"160.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"339.0\" y=\"174.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"205.0\" cy=\"36.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"196.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"365.0\" cy=\"36.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"374.0\" y=\"30.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B uses the position vectors (they only locate the point \\(A\\)); C ADDS the magnitudes instead of multiplying; D squares the magnitudes incorrectly.",
@@ -29357,16 +29380,24 @@
           "hint": "\\(\\lambda\\) and \\(\\mu\\) control how far along each side \\(B\\) and \\(D\\) are from \\(A\\): \\(\\overrightarrow{AB}=\\lambda(1,2,2)\\) and \\(\\overrightarrow{AD}=\\mu(2,1,2)\\). Compare the LENGTHS of the adjacent sides, using the key property of a rhombus.",
           "steps": [
             {
-              "explain": "With \\(A=(1,2,1)\\) the points \\(B\\) and \\(D\\) are given by \\(\\overrightarrow{AB}=\\lambda(1,2,2)\\) and \\(\\overrightarrow{AD}=\\mu(2,1,2)\\).",
-              "work": "\\(\\overrightarrow{AB}=\\lambda\\begin{pmatrix}1\\\\ 2\\\\ 2\\end{pmatrix},\\qquad\\overrightarrow{AD}=\\mu\\begin{pmatrix}2\\\\ 1\\\\ 2\\end{pmatrix}\\)"
+              "explain": "All four sides of a rhombus have equal length.",
+              "work": "\\(|AB|=|AD|\\)"
             },
             {
-              "explain": "Key property: all sides of a rhombus are equal, so \\(|\\overrightarrow{AB}|=|\\overrightarrow{AD}|\\).",
+              "explain": "Write the sides using the parameters.",
+              "work": "\\(\\overrightarrow{AB}=\\lambda(1,2,2),\\qquad\\overrightarrow{AD}=\\mu(2,1,2)\\)"
+            },
+            {
+              "explain": "Find the length of each side.",
               "work": "\\(|\\lambda|\\sqrt{1+4+4}=|\\mu|\\sqrt{4+1+4}\\)"
             },
             {
-              "explain": "Both direction vectors have length \\(3\\) (from part (i)): \\(3|\\lambda|=3|\\mu|\\), so \\(|\\lambda|=|\\mu|\\). Both are positive (\\(B\\) and \\(D\\) lie in the positive direction from \\(A\\), as drawn), so \\(\\lambda=\\mu\\).",
-              "work": "\\(3\\lambda=3\\mu\\ \\Rightarrow\\ \\lambda=\\mu\\)"
+              "explain": "Both square roots equal three.",
+              "work": "\\(3|\\lambda|=3|\\mu|\\)"
+            },
+            {
+              "explain": "The points lie in the positive direction, so the parameters are equal.",
+              "work": "\\(\\mu=\\lambda\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B confuses the two lines (\\(AB\\) and \\(DC\\) use different position vectors, not the same \\(\\lambda\\)); C is a coincidence of the numbers, not a reason; D is true of a rhombus but is not what links \\(\\lambda\\) and \\(\\mu\\).",
@@ -29410,16 +29441,24 @@
           "hint": "Area of a rhombus (parallelogram) with side \\(s\\) and angle \\(\\theta\\): \\(s^{2}\\sin\\theta\\). Use \\(\\cos\\angle BAD=\\dfrac89\\) to find \\(\\sin\\angle BAD\\) from the right-angled triangle with hypotenuse \\(9\\) and adjacent side \\(8\\), then the side length \\(s=3\\mu\\).",
           "steps": [
             {
-              "explain": "Side length: \\(\\mu=\\lambda=3\\), and \\(|\\overrightarrow{AD}|=\\mu\\,|(2,1,2)|=3\\times3=9\\). All sides are \\(9\\).",
+              "explain": "Substitute mu equals three into the side length.",
               "work": "\\(s=|\\overrightarrow{AD}|=3\\times3=9\\)"
             },
             {
-              "explain": "Angle: \\(\\cos\\angle BAD=\\dfrac{8}{9}\\). Right-angled triangle with adjacent \\(8\\) and hypotenuse \\(9\\): the opposite side is \\(\\sqrt{9^{2}-8^{2}}=\\sqrt{81-64}=\\sqrt{17}\\), so \\(\\sin\\angle BAD=\\dfrac{\\sqrt{17}}{9}\\).",
+              "explain": "Find the sine of the angle from the cosine.",
               "work": "\\(\\sin\\angle BAD=\\sqrt{1-\\dfrac{64}{81}}=\\dfrac{\\sqrt{17}}{9}\\)"
             },
             {
-              "explain": "Area of a rhombus \\(=s\\times s\\times\\sin\\theta\\) (two triangles \\(\\dfrac12s^{2}\\sin\\theta\\) each).",
-              "work": "\\(\\begin{aligned}\\text{Area}&=2\\times\\dfrac12\\times9\\times9\\times\\sin\\angle BAD\\\\ &=81\\times\\dfrac{\\sqrt{17}}{9}=9\\sqrt{17}\\ \\text{units}^{2}\\end{aligned}\\)"
+              "explain": "The rhombus is made of two identical triangles.",
+              "work": "\\(\\text{Area}=2\\times\\dfrac12\\times s\\times s\\times\\sin\\angle BAD\\)"
+            },
+            {
+              "explain": "Substitute the side length and sine.",
+              "work": "\\(\\text{Area}=9\\times9\\times\\dfrac{\\sqrt{17}}{9}\\)"
+            },
+            {
+              "explain": "Cancel the nine to finish.",
+              "work": "\\(\\text{Area}=9\\sqrt{17}\\)"
             },
             {
               "explain": "Why not the others: B is \\(81\\times\\dfrac{8}{9}\\) (used \\(\\cos\\) instead of \\(\\sin\\)); C forgets to divide by \\(9\\); D halves the area (a single triangle).",
@@ -33936,12 +33975,24 @@
           "hint": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\): end point MINUS start point, component by component.",
           "steps": [
             {
-              "explain": "Start \\(A=(1,0,1)\\), end \\(B=(3,1,2)\\). \\(\\overrightarrow{AB}=B-A\\).",
-              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}3\\\\ 1\\\\ 2\\end{pmatrix}-\\begin{pmatrix}1\\\\ 0\\\\ 1\\end{pmatrix}\\)"
+              "explain": "Subtract the coordinates of A from those of B.",
+              "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
             },
             {
-              "explain": "Subtract each component: \\(3-1=2\\), \\(1-0=1\\), \\(2-1=1\\).",
-              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}2\\\\ 1\\\\ 1\\end{pmatrix}\\)"
+              "explain": "Substitute the two points.",
+              "work": "\\(\\overrightarrow{AB}=(3,1,2)-(1,0,1)\\)"
+            },
+            {
+              "explain": "Subtract each component.",
+              "work": "\\((3-1,\\ 1-0,\\ 2-1)\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(\\overrightarrow{AB}=(2,\\ 1,\\ 1)\\)"
+            },
+            {
+              "explain": "Check by adding back to A.",
+              "work": "\\((1,0,1)+(2,1,1)=(3,1,2)\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B is \\(\\overrightarrow{BA}\\) (start minus end); C adds the points; D has \\(2+1=3\\) instead of \\(2-1=1\\) in the last component.",
@@ -33982,12 +34033,24 @@
           "hint": "The vector projection of \\(\\underset{\\sim}{a}\\) onto \\(\\underset{\\sim}{u}\\) is \\(\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{u}}{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{u}}\\,\\underset{\\sim}{u}\\): the projection is a multiple of \\(\\underset{\\sim}{u}\\), not of \\(\\underset{\\sim}{a}\\).",
           "steps": [
             {
-              "explain": "Let \\(\\underset{\\sim}{u}=(2,-1,1)\\). Compute the dot products.",
-              "work": "\\(\\begin{aligned}\\overrightarrow{AB}\\cdot\\underset{\\sim}{u}&=(2)(2)+(1)(-1)+(1)(1)=4-1+1=4\\\\ \\underset{\\sim}{u}\\cdot\\underset{\\sim}{u}&=4+1+1=6\\end{aligned}\\)"
+              "explain": "Use the projection formula onto the vector u.",
+              "work": "\\(\\text{proj}_{u}\\overrightarrow{AB}=\\dfrac{\\overrightarrow{AB}\\cdot u}{|u|^{2}}u\\)"
             },
             {
-              "explain": "Formula: \\(\\text{proj}_{\\underset{\\sim}{u}}\\overrightarrow{AB}=\\dfrac{\\overrightarrow{AB}\\cdot\\underset{\\sim}{u}}{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{u}}\\underset{\\sim}{u}\\).",
-              "work": "\\(=\\dfrac{4}{6}\\begin{pmatrix}2\\\\ -1\\\\ 1\\end{pmatrix}=\\dfrac23\\begin{pmatrix}2\\\\ -1\\\\ 1\\end{pmatrix}=\\begin{pmatrix}\\dfrac{4}{3}\\\\ -\\dfrac{2}{3}\\\\ \\dfrac{2}{3}\\end{pmatrix}\\)"
+              "explain": "Calculate the dot product.",
+              "work": "\\(\\overrightarrow{AB}\\cdot u=(2)(2)+(1)(-1)+(1)(1)=4\\)"
+            },
+            {
+              "explain": "Calculate the squared length of u.",
+              "work": "\\(|u|^{2}=4+1+1=6\\)"
+            },
+            {
+              "explain": "Substitute into the formula.",
+              "work": "\\(=\\dfrac46(2,-1,1)\\)"
+            },
+            {
+              "explain": "Simplify the fraction.",
+              "work": "\\(=\\dfrac23(2,-1,1)\\)"
             },
             {
               "explain": "Why not the others: B forgets to divide by \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{u}=6\\); C is the SCALAR projection divided by the wrong thing (a number, not a vector; the scalar projection would be \\(\\dfrac{4}{\\sqrt6}\\)); D multiplies the wrong vector.",
@@ -34031,23 +34094,34 @@
           "hint": "The shortest distance from a point to a line is the PERPENDICULAR distance. If \\(A\\) is on the line and \\(B\\) is the point, then \\(\\overrightarrow{DB}=\\overrightarrow{AB}-\\text{proj}\\,\\overrightarrow{AB}\\) (the part of \\(\\overrightarrow{AB}\\) NOT along the line) and the distance is \\(|\\overrightarrow{DB}|\\).",
           "steps": [
             {
-              "explain": "Take \\(A(1,0,1)\\) on the line and \\(B(3,1,2)\\) the point. \\(\\overrightarrow{AB}=(2,1,1)\\) and, from part (ii), the projection of \\(\\overrightarrow{AB}\\) onto the direction of the line is \\(\\overrightarrow{AD}=\\dfrac23(2,-1,1)\\) (orange), where \\(D\\) is the foot of the perpendicular from \\(B\\).",
-              "work": "\\(\\overrightarrow{AD}=\\dfrac23\\begin{pmatrix}2\\\\ -1\\\\ 1\\end{pmatrix}\\)",
+              "explain": "The foot of the perpendicular is found using the projection.",
+              "work": "\\(A=(1,0,1),\\quad\\overrightarrow{AD}=\\dfrac23(2,-1,1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 215\" width=\"100%\" style=\"max-width:470px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"176.2\" x2=\"367.6\" y2=\"135.3\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"288.2\" y2=\"144.9\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"288.2\" y1=\"144.9\" x2=\"274.9\" y2=\"35.7\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"274.9\" y2=\"35.7\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"278.3,146.1 277.1,136.2 287.0,135.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"164.1\" y=\"180.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">proj = (2/3)(2, −1, 1)</text><text x=\"300.2\" y=\"94.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DB: shortest distance</text><text x=\"143.5\" y=\"99.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AB = (2, 1, 1)</text><circle cx=\"40.0\" cy=\"175.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"274.9\" cy=\"35.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"179.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"284.9\" y=\"39.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (3, 1, 2)</text><circle cx=\"288.2\" cy=\"144.9\" r=\"4\" fill=\"#1e293b\"/><text x=\"298.2\" y=\"162.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"337.8\" y=\"126.9\" font-size=\"12\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line</text></svg>"
               }
             },
             {
-              "explain": "Pythagoras/vector triangle: \\(\\overrightarrow{AB}=\\overrightarrow{AD}+\\overrightarrow{DB}\\), so \\(\\overrightarrow{DB}=\\overrightarrow{AB}-\\overrightarrow{AD}\\) (red).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{DB}&=\\begin{pmatrix}2\\\\ 1\\\\ 1\\end{pmatrix}-\\begin{pmatrix}\\dfrac{4}{3}\\\\ -\\dfrac{2}{3}\\\\ \\dfrac{2}{3}\\end{pmatrix}\\\\ &=\\begin{pmatrix}\\dfrac{2}{3}\\\\ \\dfrac{5}{3}\\\\ \\dfrac{1}{3}\\end{pmatrix}=\\dfrac13\\begin{pmatrix}2\\\\ 5\\\\ 1\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "Subtract the projection from the vector to the point.",
+              "work": "\\(\\overrightarrow{DB}=(2,1,1)-\\left(\\dfrac43,-\\dfrac23,\\dfrac23\\right)\\)"
             },
             {
-              "explain": "Magnitude: \\(|\\overrightarrow{DB}|=\\dfrac13\\sqrt{2^{2}+5^{2}+1^{2}}=\\dfrac13\\sqrt{30}\\).",
-              "work": "\\(|\\overrightarrow{DB}|=\\dfrac{\\sqrt{30}}{3}\\approx1.83\\)"
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{DB}=\\left(\\dfrac23,\\ \\dfrac53,\\ \\dfrac13\\right)\\)"
             },
             {
-              "explain": "Check with Pythagoras: \\(|\\overrightarrow{AB}|^{2}=6\\), \\(|\\overrightarrow{AD}|^{2}=\\dfrac49\\times6=\\dfrac83\\), so \\(|\\overrightarrow{DB}|^{2}=6-\\dfrac83=\\dfrac{10}{3}\\) and \\(\\sqrt{\\dfrac{10}{3}}=\\dfrac{\\sqrt{30}}{3}\\) ✓. Check perpendicular: \\(\\dfrac13(2,5,1)\\cdot(2,-1,1)=\\dfrac13(4-5+1)=0\\) ✓.",
-              "work": ""
+              "explain": "Find the length with Pythagoras.",
+              "work": "\\(|\\overrightarrow{DB}|=\\sqrt{\\dfrac{4+25+1}{9}}\\)"
+            },
+            {
+              "explain": "Simplify the surd.",
+              "work": "\\(=\\dfrac{\\sqrt{30}}{3}\\approx1.83\\)"
+            },
+            {
+              "explain": "This is the shortest distance from the point to the line.",
+              "work": "\\(d=\\dfrac{\\sqrt{30}}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 215\" width=\"100%\" style=\"max-width:470px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"176.2\" x2=\"367.6\" y2=\"135.3\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"288.2\" y2=\"144.9\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"288.2\" y1=\"144.9\" x2=\"274.9\" y2=\"35.7\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"274.9\" y2=\"35.7\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"278.3,146.1 277.1,136.2 287.0,135.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"164.1\" y=\"180.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">proj = (2/3)(2, −1, 1)</text><text x=\"300.2\" y=\"94.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">DB: shortest distance</text><text x=\"143.5\" y=\"99.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AB = (2, 1, 1)</text><circle cx=\"40.0\" cy=\"175.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"274.9\" cy=\"35.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"179.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"284.9\" y=\"39.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (3, 1, 2)</text><circle cx=\"288.2\" cy=\"144.9\" r=\"4\" fill=\"#1e293b\"/><text x=\"298.2\" y=\"162.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"337.8\" y=\"126.9\" font-size=\"12\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B (\\(\\sqrt6\\)) is \\(|\\overrightarrow{AB}|\\) (not perpendicular); C is \\(|\\overrightarrow{AD}|\\) (the projection, not the distance); D has an arithmetic slip.",

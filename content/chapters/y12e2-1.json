@@ -1949,28 +1949,32 @@
           "hint": "Put \\(z=x+iy\\): \\(\\omega=(1+k)x+i(1-k)y\\). Purely imaginary \\(\\Leftrightarrow\\) real part \\(0\\); purely real \\(\\Leftrightarrow\\) imaginary part \\(0\\). For D look for ONE example where \\(\\omega\\) and \\(z\\) have the same argument (\\(\\omega\\) a positive multiple of \\(z\\)).",
           "steps": [
             {
-              "explain": "Let \\(z=x+iy\\), so \\(\\overline z=x-iy\\). Then:",
-              "work": "\\(\\begin{aligned}\\omega&=(x+iy)+k(x-iy)\\\\ &=(1+k)x+i(1-k)y\\end{aligned}\\)"
+              "explain": "Write z in rectangular form and find its conjugate.",
+              "work": "\\(z=x+iy,\\qquad\\bar z=x-iy\\)"
             },
             {
-              "explain": "(A) \\(\\omega\\) purely imaginary means \\(\\operatorname{Re}\\omega=(1+k)x=0\\): \\(k=-1\\) (when \\(x\\ne0\\)). So for any \\(z\\) not on the imaginary axis (\\(x\\ne0\\)), \\(k=-1\\) is needed (if \\(x=0\\) it is imaginary for every \\(k\\)).",
-              "work": "\\((1+k)x=0\\Rightarrow k=-1\\)"
+              "explain": "Substitute both into the formula for omega.",
+              "work": "\\(\\omega=(x+iy)+k(x-iy)\\)"
             },
             {
-              "explain": "(B) \\(\\omega\\) purely real means \\(\\operatorname{Im}\\omega=(1-k)y=0\\): \\(k=1\\) (when \\(y\\ne0\\)). Same reasoning (it needs \\(y\\ne0\\) to force \\(k=1\\)).",
-              "work": "\\((1-k)y=0\\Rightarrow k=1\\)"
+              "explain": "Group the real and imaginary parts.",
+              "work": "\\(\\omega=(1+k)x+i(1-k)y\\)"
             },
             {
-              "explain": "(D) ‘\\(\\omega\\) and \\(z\\) must have different arguments’ is FALSE: take \\(z\\) real, \\(z=2\\) and \\(k=1\\): \\(\\omega=2+2=4\\). Both have argument \\(0\\). (Any real \\(z\\) and \\(k>-1\\) gives \\(\\omega=(1+k)z\\), a positive multiple of \\(z\\).)",
+              "explain": "The real part of omega vanishes only for a special value of k.",
+              "work": "\\((1+k)x=0\\ \\Rightarrow\\ k=-1\\)"
+            },
+            {
+              "explain": "The imaginary part of omega vanishes only for another special value.",
+              "work": "\\((1-k)y=0\\ \\Rightarrow\\ k=1\\)"
+            },
+            {
+              "explain": "Test a real positive z when k equals one.",
               "work": "\\(z=2,\\ k=1:\\ \\omega=4,\\quad\\arg\\omega=\\arg z=0\\)"
             },
             {
-              "explain": "So D is the INCORRECT statement (it says ‘must’ but a counter-example exists), which is the printed answer.",
-              "work": ""
-            },
-            {
-              "explain": "Note: (C) can also fail in special cases (e.g. real \\(z\\) and \\(k=-2\\) give \\(|\\omega|=|z|\\)); the printed key chooses D.",
-              "work": ""
+              "explain": "The arguments can be equal, so the claim that they must differ is false.",
+              "work": "\\(\\text{INCORRECT: different arguments}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -6859,19 +6863,27 @@
           "hint": "Let \\((x+iy)^{2}=2i\\). Expand, then equate REAL and IMAGINARY parts: \\(x^{2}-y^{2}=0\\) and \\(2xy=2\\).",
           "steps": [
             {
-              "explain": "Set \\((x+iy)^{2}=2i\\) and expand: \\(x^{2}+2ixy+i^{2}y^{2}=(x^{2}-y^{2})+2xy\\,i\\).",
-              "work": "\\((x^{2}-y^{2})+2xy\\,i=0+2i\\)"
+              "explain": "Let the square root be x plus iy and square it.",
+              "work": "\\((x+iy)^{2}=x^{2}-y^{2}+2xyi=2i\\)"
             },
             {
-              "explain": "Equate real parts and imaginary parts.",
-              "work": "\\(\\begin{aligned}x^{2}-y^{2}&=0\\quad(1)\\\\ 2xy&=2\\quad(2)\\end{aligned}\\)"
+              "explain": "Equate the real parts and the imaginary parts.",
+              "work": "\\(x^{2}-y^{2}=0,\\qquad 2xy=2\\)"
             },
             {
-              "explain": "From (1): \\(y=\\pm x\\). From (2): \\(xy=1>0\\), so \\(x\\) and \\(y\\) have the SAME sign: \\(y=x\\). Then \\(x^{2}=1\\), \\(x=\\pm1\\).",
-              "work": "\\(y=x,\\quad x^{2}=1\\Rightarrow x=\\pm1\\)"
+              "explain": "Since xy equals one, x and y have the same sign.",
+              "work": "\\(xy=1\\ \\Rightarrow\\ y=x\\)"
             },
             {
-              "explain": "The two square roots (by inspection \\((1+i)^{2}=1+2i-1=2i\\) ✓).",
+              "explain": "Substitute y equals x into the product.",
+              "work": "\\(x^{2}=1,\\qquad x=\\pm1\\)"
+            },
+            {
+              "explain": "Find the matching value of y for each x.",
+              "work": "\\(x=1:\\ y=1,\\quad x=-1:\\ y=-1\\)"
+            },
+            {
+              "explain": "Write the two square roots.",
               "work": "\\(\\pm(1+i)\\)"
             },
             {
@@ -6913,23 +6925,31 @@
           "hint": "Use the quadratic formula \\(z=\\dfrac{-b\\pm\\sqrt\\Delta}{2a}\\) with \\(a=2,\\ b=2\\sqrt2,\\ c=1-i\\). Find \\(\\Delta\\), then express \\(\\sqrt\\Delta\\) using the square root of \\(2i\\) from part (i).",
           "steps": [
             {
-              "explain": "Discriminant: \\(\\Delta=b^{2}-4ac\\).",
-              "work": "\\(\\begin{aligned}\\Delta&=\\left(2\\sqrt2\\right)^{2}-4(2)(1-i)\\\\ &=8-8+8i=8i\\end{aligned}\\)"
+              "explain": "Identify the coefficients of the quadratic.",
+              "work": "\\(a=2,\\quad b=2\\sqrt2,\\quad c=1-i\\)"
             },
             {
-              "explain": "\\(8i=4\\times2i\\), so \\(\\sqrt{8i}=2\\sqrt{2i}=2(1+i)\\) using part (i) (a square root of \\(2i\\) is \\(1+i\\)). Check: \\((2+2i)^{2}=4+8i-4=8i\\) ✓.",
-              "work": "\\(\\sqrt\\Delta=2(1+i)=2+2i\\)"
+              "explain": "Calculate the discriminant.",
+              "work": "\\(\\Delta=(2\\sqrt2)^{2}-4(2)(1-i)\\)"
             },
             {
-              "explain": "Quadratic formula with \\(2a=4\\): \\(z=\\dfrac{-2\\sqrt2\\pm(2+2i)}{4}\\). Divide numerator and denominator by \\(2\\).",
-              "work": "\\(z=\\dfrac{-\\sqrt2\\pm(1+i)}{2}\\)"
+              "explain": "Expand and simplify.",
+              "work": "\\(\\Delta=8-8+8i=8i\\)"
             },
             {
-              "explain": "The two roots: plus gives \\(\\dfrac{-\\sqrt2+1+i}{2}\\); minus gives \\(\\dfrac{-\\sqrt2-1-i}{2}\\).",
-              "work": "\\(\\begin{aligned}z_{1}&=\\dfrac{-\\sqrt2+1+i}{2}\\\\ z_{2}&=\\dfrac{-\\sqrt2-1-i}{2}\\end{aligned}\\)"
+              "explain": "Use the square roots of two i from the previous part.",
+              "work": "\\(\\sqrt{\\Delta}=\\sqrt4\\sqrt{2i}=2(1+i)\\)"
             },
             {
-              "explain": "Check: sum \\(z_1+z_2=-\\sqrt2=\\dfrac{-b}{a}=\\dfrac{-2\\sqrt2}{2}\\) ✓. Why not the others: B divides by \\(4\\) after already halving; C swaps the signs on \\(i\\); D forgets to divide by \\(2\\).",
+              "explain": "Substitute into the quadratic formula.",
+              "work": "\\(z=\\dfrac{-2\\sqrt2\\pm2(1+i)}{4}=\\dfrac{-\\sqrt2\\pm(1+i)}{2}\\)"
+            },
+            {
+              "explain": "Write the two solutions separately.",
+              "work": "\\(\\begin{aligned}z_{1}=\\dfrac{-\\sqrt2+1+i}{2}\\\\ z_{2}=\\dfrac{-\\sqrt2-1-i}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B divides by \\(4\\) after already halving; C swaps the signs on \\(i\\); D forgets to divide by \\(2\\).",
               "work": ""
             },
             {
@@ -12616,27 +12636,34 @@
           "hint": "Write \\(z=2\\,\\text{cis}(-\\theta)\\). Then \\(\\dfrac1z\\) has modulus \\(\\dfrac{1}{|z|}\\) and argument \\(-\\arg z\\). Use BOTH facts: how far from the origin and which quadrant.",
           "steps": [
             {
-              "explain": "Write \\(z\\) in mod-arg form. \\(z\\) is in the 4th quadrant with \\(|z|=2\\), so \\(z=2\\,\\text{cis}(-\\theta)\\) for some acute \\(\\theta\\).",
-              "work": "\\(z=2\\left(\\cos\\theta-i\\sin\\theta\\right)\\)"
-            },
-            {
-              "explain": "Reciprocal rule: \\(\\left|\\dfrac1z\\right|=\\dfrac{1}{|z|}\\) and \\(\\arg\\dfrac1z=-\\arg z\\). Here the modulus is \\(\\dfrac12\\) and the argument is \\(-(-\\theta)=+\\theta\\).",
-              "work": "\\(\\begin{aligned}\\left|\\dfrac{1}{z}\\right|&=\\dfrac{1}{2}\\\\ \\arg\\dfrac{1}{z}&=\\theta>0\\end{aligned}\\)"
-            },
-            {
-              "explain": "Modulus \\(\\dfrac12<1\\): \\(\\dfrac1z\\) lies INSIDE the unit circle. Only \\(C\\) and \\(D\\) are inside. (\\(A\\) and \\(B\\) have modulus about \\(2\\).)",
-              "work": ""
-            },
-            {
-              "explain": "Argument \\(+\\theta\\) is positive and acute: the FIRST quadrant (upper half-plane). \\(D\\) is in the fourth quadrant (it is \\(\\dfrac{1}{\\overline z}\\), not \\(\\dfrac1z\\)). So \\(\\dfrac1z\\) is \\(C\\).",
-              "work": "\\(\\dfrac1z=\\dfrac{\\overline z}{|z|^{2}}=\\dfrac{\\overline z}{4}\\)",
+              "explain": "The point z is in the fourth quadrant with modulus two.",
+              "work": "\\(z=2(\\cos\\theta-i\\sin\\theta),\\quad\\theta>0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"139.8\" x2=\"329.8\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,139.8 327.6,142.5 327.6,137.1\" fill=\"#1e293b\"/><line x1=\"173.9\" y1=\"276.0\" x2=\"173.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"173.9,16.0 176.6,22.4 171.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"154.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"183.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"113.1\" y1=\"136.8\" x2=\"113.1\" y2=\"142.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.1\" y=\"155.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"234.8\" y1=\"136.8\" x2=\"234.8\" y2=\"142.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.8\" y=\"155.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"170.9\" y1=\"207.9\" x2=\"176.9\" y2=\"207.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.9\" y=\"211.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"170.9\" y1=\"71.7\" x2=\"176.9\" y2=\"71.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.9\" y=\"75.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><circle cx=\"173.9\" cy=\"139.8\" r=\"60.8\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"277.1\" y1=\"212.0\" x2=\"277.1\" y2=\"67.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"173.9\" y1=\"139.8\" x2=\"195.3\" y2=\"124.8\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"199.7,121.7 194.9,129.4 190.9,123.6\" fill=\"#047857\"/><text x=\"285.1\" y=\"228.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"285.1\" y=\"59.6\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄</text><text x=\"199.7\" y=\"149.7\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/z</text><circle cx=\"277.1\" cy=\"67.6\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"277.1\" cy=\"212.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"199.7\" cy=\"121.7\" r=\"5\" fill=\"#047857\"/></svg>"
               }
             },
             {
-              "explain": "In the diagram: reflect \\(z\\) in the real axis to get \\(\\overline z\\) (point \\(B\\), modulus 2), then shrink it to a quarter of its length (divide by \\(|z|^{2}=4\\)): this lands on \\(C\\) (green).",
-              "work": ""
+              "explain": "The reciprocal uses the conjugate divided by the modulus squared.",
+              "work": "\\(\\dfrac1z=\\dfrac{\\bar z}{|z|^{2}}=\\dfrac{\\bar z}{4}\\)"
+            },
+            {
+              "explain": "Find the modulus of the reciprocal.",
+              "work": "\\(\\left|\\dfrac1z\\right|=\\dfrac12\\)"
+            },
+            {
+              "explain": "Find the argument of the reciprocal.",
+              "work": "\\(\\arg\\dfrac1z=-\\arg z=\\theta>0\\)"
+            },
+            {
+              "explain": "So the point lies in the first quadrant at half a unit from the origin.",
+              "work": "\\(\\dfrac1z=\\dfrac12(\\cos\\theta+i\\sin\\theta)\\)"
+            },
+            {
+              "explain": "This position is the point labelled C on the diagram.",
+              "work": "\\(\\text{Point C}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"139.8\" x2=\"329.8\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,139.8 327.6,142.5 327.6,137.1\" fill=\"#1e293b\"/><line x1=\"173.9\" y1=\"276.0\" x2=\"173.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"173.9,16.0 176.6,22.4 171.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"154.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"183.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"113.1\" y1=\"136.8\" x2=\"113.1\" y2=\"142.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.1\" y=\"155.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"234.8\" y1=\"136.8\" x2=\"234.8\" y2=\"142.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.8\" y=\"155.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"170.9\" y1=\"207.9\" x2=\"176.9\" y2=\"207.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.9\" y=\"211.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"170.9\" y1=\"71.7\" x2=\"176.9\" y2=\"71.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.9\" y=\"75.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><circle cx=\"173.9\" cy=\"139.8\" r=\"60.8\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.6\"/><line x1=\"277.1\" y1=\"212.0\" x2=\"277.1\" y2=\"67.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"173.9\" y1=\"139.8\" x2=\"195.3\" y2=\"124.8\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"199.7,121.7 194.9,129.4 190.9,123.6\" fill=\"#047857\"/><text x=\"285.1\" y=\"228.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"285.1\" y=\"59.6\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z̄</text><text x=\"199.7\" y=\"149.7\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/z</text><circle cx=\"277.1\" cy=\"67.6\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"277.1\" cy=\"212.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"199.7\" cy=\"121.7\" r=\"5\" fill=\"#047857\"/></svg>"
+              }
             },
             {
               "explain": "Why not the others: \\(B\\) is \\(\\overline z\\) (the argument is right but the modulus is not); \\(A\\) has both wrong; \\(D\\) has the right modulus but the argument is \\(-\\theta\\) (it is \\(\\dfrac{1}{\\overline z}\\)).",
@@ -12677,26 +12704,34 @@
           "hint": "Write \\(z+1=(1+\\cos\\theta)+i\\sin\\theta\\), square the modulus, and use the double-angle identities \\(1+\\cos\\theta=2\\cos^{2}\\dfrac\\theta2\\) and \\(\\sin\\theta=2\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2\\).",
           "steps": [
             {
-              "explain": "Write \\(z+1\\) in real and imaginary parts.",
+              "explain": "First add one to the complex number on both parts.",
               "work": "\\(z+1=(1+\\cos\\theta)+i\\sin\\theta\\)"
             },
             {
-              "explain": "Use the double-angle identities: \\(1+\\cos\\theta=2\\cos^{2}\\dfrac{\\theta}{2}\\) and \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\). Factor out \\(2\\cos\\dfrac{\\theta}{2}\\).",
-              "work": "\\(\\begin{aligned}z+1&=2\\cos^{2}\\dfrac\\theta2+2i\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2\\\\ &=2\\cos\\dfrac\\theta2\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)\\end{aligned}\\)"
+              "explain": "Use the half angle identities on both parts.",
+              "work": "\\(1+\\cos\\theta=2\\cos^{2}\\dfrac{\\theta}{2},\\quad\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "The bracket has modulus \\(1\\) (\\(\\cos^{2}+\\sin^{2}=1\\)). So the modulus of \\(z+1\\) is \\(\\left|2\\cos\\dfrac\\theta2\\right|\\), which is \\(2\\cos\\dfrac\\theta2\\) for \\(-\\pi\\le\\theta\\le\\pi\\).",
-              "work": "\\(|z+1|=2\\cos\\dfrac{\\theta}{2}\\)"
-            },
-            {
-              "explain": "Geometric picture (see the diagram): \\(0,\\ 1,\\ z,\\ z+1\\) form a RHOMBUS with sides of length \\(1\\). The diagonal from \\(0\\) to \\(z+1\\) (green) bisects the angle \\(\\theta\\) (orange) between the two sides, so it makes the angle \\(\\dfrac\\theta2\\) (red) with the real axis. In the isosceles triangle its length is \\(2\\cos\\dfrac\\theta2\\).",
-              "work": "\\(|z+1|=2\\cdot1\\cdot\\cos\\dfrac\\theta2\\)",
+              "explain": "Now take out the common factor shared by both terms.",
+              "work": "\\(z+1=2\\cos\\dfrac{\\theta}{2}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"163.0\" x2=\"299.8\" y2=\"163.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,163.0 297.6,165.8 297.6,160.3\" fill=\"#1e293b\"/><line x1=\"116.7\" y1=\"276.0\" x2=\"116.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"116.7,16.0 119.5,22.4 114.0,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"178.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"126.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"185.7\" y1=\"160.0\" x2=\"185.7\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"185.7\" y=\"179.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"113.7\" y1=\"76.1\" x2=\"119.7\" y2=\"76.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"108.7\" y=\"80.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><circle cx=\"116.7\" cy=\"163.0\" r=\"68.9\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"116.7\" y1=\"163.0\" x2=\"185.7\" y2=\"163.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116.7\" y1=\"163.0\" x2=\"140.3\" y2=\"81.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"185.7\" y1=\"163.0\" x2=\"209.3\" y2=\"81.4\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"140.3\" y1=\"81.4\" x2=\"209.3\" y2=\"81.4\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"116.7\" y1=\"163.0\" x2=\"209.3\" y2=\"81.4\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M150.7,163.0 A34,34 0 0 0 128.4,131.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><path d=\"M186.7,163.0 A70,70 0 0 0 174.1,122.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"160.7\" y=\"133.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"200.7\" y=\"145.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ/2</text><text x=\"132.3\" y=\"73.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"217.3\" y=\"75.4\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z + 1</text><circle cx=\"140.3\" cy=\"81.4\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"209.3\" cy=\"81.4\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"185.7\" cy=\"163.0\" r=\"4\" fill=\"#2563eb\"/></svg>"
               }
             },
             {
-              "explain": "Check \\(\\theta=0\\): \\(z=1\\), \\(|z+1|=2=2\\cos0\\) ✓. Why not the others: B and D have a stray \\(+1\\); C \\(2\\cos\\theta\\) gives \\(2\\cos\\theta=2\\) at \\(\\theta=0\\) but \\(0\\) at \\(\\theta=\\dfrac\\pi2\\) (while \\(|1+i|=\\sqrt2\\)).",
+              "explain": "The expression inside the bracket has a modulus of one.",
+              "work": "\\(\\left|\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right|=1\\)"
+            },
+            {
+              "explain": "So the modulus is the factor in front.",
+              "work": "\\(|z+1|=2\\cos\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "Check the answer by testing theta equal to zero.",
+              "work": "\\(|1+1|=2=2\\cos0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B and D have a stray \\(+1\\); C \\(2\\cos\\theta\\) gives \\(2\\cos\\theta=2\\) at \\(\\theta=0\\) but \\(0\\) at \\(\\theta=\\dfrac\\pi2\\) (while \\(|1+i|=\\sqrt2\\)).",
               "work": ""
             },
             {
@@ -12734,15 +12769,27 @@
           "hint": "The modulus of a product is the product of the moduli: \\(|wz|=|w||z|\\). The modulus is the number in front of \\(e^{i\\theta}\\).",
           "steps": [
             {
-              "explain": "Read the moduli from the exponential form \\(re^{i\\theta}\\): \\(|z|=4\\) and \\(|w|=2\\).",
-              "work": "\\(\\begin{aligned}|z|&=4\\\\ |w|&=2\\end{aligned}\\)"
+              "explain": "Read the modulus of z from its exponential form.",
+              "work": "\\(|z|=4\\)"
             },
             {
-              "explain": "Rule: \\(|wz|=|w|\\,|z|\\) (moduli multiply; arguments add).",
+              "explain": "Read the modulus of w in the same way.",
+              "work": "\\(|w|=2\\)"
+            },
+            {
+              "explain": "The modulus of a product is the product of the moduli.",
+              "work": "\\(|wz|=|w|\\times|z|\\)"
+            },
+            {
+              "explain": "Substitute the two values.",
               "work": "\\(|wz|=2\\times4=8\\)"
             },
             {
-              "explain": "Check by multiplying out: \\(wz=8e^{i\\left(\\frac{\\pi}{6}+\\frac{\\pi}{3}\\right)}=8e^{\\frac{\\pi}{2}i}=8i\\), and \\(|8i|=8\\) ✓. Why not the others: \\(6=4+2\\) adds the moduli; \\(4\\) and \\(2\\) are just one of them.",
+              "explain": "Check using the exponential form of the product.",
+              "work": "\\(wz=8e^{\\frac{\\pi}{2}i},\\quad|wz|=8\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: \\(6=4+2\\) adds the moduli; \\(4\\) and \\(2\\) are just one of them.",
               "work": ""
             },
             {
@@ -12780,16 +12827,24 @@
           "hint": "For a quotient: DIVIDE the moduli and SUBTRACT the arguments: \\(\\dfrac{r_1e^{i\\theta_1}}{r_2e^{i\\theta_2}}=\\dfrac{r_1}{r_2}e^{i(\\theta_1-\\theta_2)}\\).",
           "steps": [
             {
-              "explain": "Divide the moduli: \\(\\dfrac{4}{2}=2\\).",
+              "explain": "Divide the moduli of the two numbers.",
               "work": "\\(r=\\dfrac42=2\\)"
             },
             {
-              "explain": "Subtract the arguments (numerator \\(-\\) denominator): \\(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{6}-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{6}\\).",
-              "work": "\\(\\theta=\\dfrac\\pi3-\\dfrac\\pi6=\\dfrac\\pi6\\)"
+              "explain": "Subtract the argument of w from the argument of z.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{3}-\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Work out the difference with a common denominator.",
+              "work": "\\(\\theta=\\dfrac{2\\pi}{6}-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{6}\\)"
+            },
+            {
+              "explain": "Write the quotient in exponential form.",
               "work": "\\(\\dfrac zw=2e^{\\frac{\\pi}{6}i}\\)"
+            },
+            {
+              "explain": "Check that this matches the form of w.",
+              "work": "\\(\\dfrac zw=w\\)"
             },
             {
               "explain": "Why not the others: B adds the arguments (\\(\\dfrac\\pi3+\\dfrac\\pi6=\\dfrac\\pi2\\)); C multiplies the moduli; D subtracts in the wrong order (\\(\\dfrac\\pi6-\\dfrac\\pi3=-\\dfrac\\pi6\\)).",
@@ -12830,16 +12885,24 @@
           "hint": "Spot that \\(\\dfrac zw\\) is exactly \\(w\\). Then \\(z=w\\cdot w=w^{2}\\). Or square directly: \\(w^{2}=(2)^{2}e^{i\\left(2\\cdot\\frac\\pi6\\right)}\\).",
           "steps": [
             {
-              "explain": "Compare with part (ii): \\(\\dfrac zw=2e^{\\frac\\pi6i}\\) and \\(w=2e^{\\frac\\pi6i}\\). They are EQUAL.",
-              "work": "\\(\\dfrac{z}{w}=w\\)"
+              "explain": "Use the previous result for the quotient.",
+              "work": "\\(\\dfrac zw=2e^{\\frac{\\pi}{6}i}\\)"
             },
             {
-              "explain": "Multiply both sides by \\(w\\): \\(z=w^{2}\\). So \\(w^{2}=z=4e^{\\frac{\\pi}{3}i}\\).",
-              "work": "\\(w^{2}=z=4e^{\\frac{\\pi}{3}i}\\)"
+              "explain": "This is exactly the number w.",
+              "work": "\\(\\dfrac zw=w\\)"
             },
             {
-              "explain": "Check by squaring directly (de Moivre: square the modulus, double the argument): \\(w^{2}=2^{2}e^{i\\cdot2\\cdot\\frac\\pi6}=4e^{\\frac\\pi3i}\\) ✓.",
-              "work": ""
+              "explain": "Multiply both sides by w.",
+              "work": "\\(z=w^{2}\\)"
+            },
+            {
+              "explain": "So w squared equals z.",
+              "work": "\\(w^{2}=4e^{\\frac{\\pi}{3}i}\\)"
+            },
+            {
+              "explain": "Check by squaring w directly.",
+              "work": "\\((2e^{\\frac{\\pi}{6}i})^{2}=4e^{\\frac{\\pi}{3}i}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B only squares nothing (modulus \\(2\\)); C halves the argument; D forgets to double the argument.",
@@ -22229,19 +22292,30 @@
           "hint": "In an equilateral triangle \\(OA=OB\\) and the angle \\(AOB=60^{\\circ}=\\dfrac{\\pi}{3}\\). Going from \\(B\\) to \\(A\\) is a rotation about \\(O\\) by \\(\\dfrac\\pi3\\): COUNTER-clockwise or clockwise? Look at the diagram: \\(A\\) is above \\(B\\).",
           "steps": [
             {
-              "explain": "Equilateral: all sides equal and all angles \\(60^{\\circ}\\). So \\(|z|=|w|\\) (\\(OA=OB\\)) and \\(\\angle AOB=\\dfrac{\\pi}{3}\\).",
-              "work": "\\(|z|=|w|,\\qquad\\angle AOB=\\dfrac\\pi3\\)"
-            },
-            {
-              "explain": "Direction: \\(OB\\) makes the angle \\(\\theta\\) with the real axis and \\(OA\\) is steeper (above \\(OB\\)): \\(A\\) is reached from \\(B\\) by turning COUNTER-clockwise through \\(60^{\\circ}\\) (orange arc). So \\(\\arg z=\\arg w+\\dfrac\\pi3\\).",
-              "work": "\\(\\arg z=\\arg w+\\dfrac\\pi3\\)",
+              "explain": "The triangle is equilateral, so both sides have equal length.",
+              "work": "\\(|z|=|w|\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"234.0\" x2=\"329.8\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,234.0 327.6,236.7 327.6,231.3\" fill=\"#1e293b\"/><line x1=\"103.5\" y1=\"276.0\" x2=\"103.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"103.5,16.0 106.2,22.4 100.8,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"249.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"113.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"110.8\" y1=\"66.2\" x2=\"227.4\" y2=\"157.7\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"103.5\" y1=\"234.0\" x2=\"110.8\" y2=\"66.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"103.5\" y1=\"234.0\" x2=\"227.4\" y2=\"157.7\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M165.9,202.2 A70,70 0 0 0 107.2,164.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"163.5\" y=\"172.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M143.5,234.0 A40,40 0 0 0 139.2,215.8\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\"/><text x=\"151.5\" y=\"226.0\" font-size=\"13\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"120.8\" y=\"60.2\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A  (z)</text><text x=\"237.4\" y=\"153.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B  (w)</text><text x=\"189.7\" y=\"76.9\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|z| = |w|</text><circle cx=\"103.5\" cy=\"234.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"95.5\" y=\"250.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"110.8\" cy=\"66.2\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"227.4\" cy=\"157.7\" r=\"4\" fill=\"#1e293b\"/></svg>"
               }
             },
             {
-              "explain": "Multiplying by \\(e^{i\\frac\\pi3}\\) rotates a complex number counter-clockwise by \\(\\dfrac\\pi3\\) and keeps the modulus.",
-              "work": "\\(z=we^{\\frac{\\pi}{3}i}=w\\left(\\cos\\dfrac\\pi3+i\\sin\\dfrac\\pi3\\right)\\)"
+              "explain": "The angle between the two arrows is sixty degrees.",
+              "work": "\\(\\angle AOB=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "So the argument of z is the argument of w plus sixty degrees.",
+              "work": "\\(\\arg z=\\arg w+\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Multiplying by a unit number turns without changing length.",
+              "work": "\\(z=we^{\\frac{\\pi}{3}i}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"234.0\" x2=\"329.8\" y2=\"234.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,234.0 327.6,236.7 327.6,231.3\" fill=\"#1e293b\"/><line x1=\"103.5\" y1=\"276.0\" x2=\"103.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"103.5,16.0 106.2,22.4 100.8,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"249.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"113.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"110.8\" y1=\"66.2\" x2=\"227.4\" y2=\"157.7\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"103.5\" y1=\"234.0\" x2=\"110.8\" y2=\"66.2\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"103.5\" y1=\"234.0\" x2=\"227.4\" y2=\"157.7\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M165.9,202.2 A70,70 0 0 0 107.2,164.1\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"163.5\" y=\"172.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><path d=\"M143.5,234.0 A40,40 0 0 0 139.2,215.8\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\"/><text x=\"151.5\" y=\"226.0\" font-size=\"13\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"120.8\" y=\"60.2\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A  (z)</text><text x=\"237.4\" y=\"153.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B  (w)</text><text x=\"189.7\" y=\"76.9\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|z| = |w|</text><circle cx=\"103.5\" cy=\"234.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"95.5\" y=\"250.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"110.8\" cy=\"66.2\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"227.4\" cy=\"157.7\" r=\"4\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write it with cosine and sine.",
+              "work": "\\(z=w\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
             },
             {
               "explain": "Why not the others: B rotates the wrong way (\\(A\\) would be below \\(B\\)); C rotates by \\(120^{\\circ}\\); D rotates by \\(90^{\\circ}\\).",
@@ -22282,19 +22356,27 @@
           "hint": "Cube \\(z=we^{\\frac\\pi3i}\\) using de Moivre: \\(\\left(e^{\\frac\\pi3i}\\right)^{3}=e^{\\pi i}=-1\\). Then add \\(w^{3}\\).",
           "steps": [
             {
-              "explain": "Cube both sides: \\(z^{3}=w^{3}\\left(e^{\\frac{\\pi}{3}i}\\right)^{3}\\).",
+              "explain": "Cube the expression for z.",
+              "work": "\\(z^{3}=w^{3}\\left(e^{\\frac{\\pi}{3}i}\\right)^{3}\\)"
+            },
+            {
+              "explain": "Multiply the angle by three.",
               "work": "\\(z^{3}=w^{3}e^{\\pi i}\\)"
             },
             {
-              "explain": "Euler/de Moivre: \\(e^{\\pi i}=\\cos\\pi+i\\sin\\pi=-1\\).",
+              "explain": "An angle of pi gives negative one.",
+              "work": "\\(e^{\\pi i}=-1\\)"
+            },
+            {
+              "explain": "So z cubed is the negative of w cubed.",
               "work": "\\(z^{3}=-w^{3}\\)"
             },
             {
-              "explain": "Add \\(w^{3}\\).",
+              "explain": "Add the two cubes.",
               "work": "\\(z^{3}+w^{3}=-w^{3}+w^{3}=0\\)"
             },
             {
-              "explain": "Check: \\(z\\) and \\(w\\) are \\(60^{\\circ}\\) apart, so \\(z^{3}\\) and \\(w^{3}\\) are \\(180^{\\circ}\\) apart and have equal moduli: they cancel ✓. Why not the others: B and C come from \\(e^{\\pi i}=\\pm1\\) mistakes (\\(e^{\\pi i}=1\\) or the wrong sign); D forgets to add the \\(w^{3}\\) term.",
+              "explain": "Why not the others: B and C come from \\(e^{\\pi i}=\\pm1\\) mistakes (\\(e^{\\pi i}=1\\) or the wrong sign); D forgets to add the \\(w^{3}\\) term.",
               "work": ""
             },
             {
@@ -28194,19 +28276,30 @@
           "hint": "\\(|z-c|=r\\) is a CIRCLE with centre \\(c\\) and radius \\(r\\) (all points at distance \\(r\\) from \\(c\\)). Read the centre from \\(z-2i\\) carefully: the centre is \\(+2i\\).",
           "steps": [
             {
-              "explain": "Rewrite \\(|z-2i|=2\\) as ‘distance from \\(z\\) to \\(2i\\) equals \\(2\\)’. So \\(z\\) lies on a circle with centre \\(2i\\) (the point \\((0,2)\\)) and radius \\(2\\).",
-              "work": "\\(|z-2i|=2:\\ \\text{centre }(0,2),\\ \\text{radius }2\\)"
-            },
-            {
-              "explain": "The circle passes through the origin \\((0,0)\\) (distance \\(2\\) from the centre) and through \\((0,4)\\), \\((2,2)\\), \\((-2,2)\\).",
-              "work": "\\(\\text{points }(0,0),\\ (0,4),\\ (\\pm2,2)\\)",
+              "explain": "The equation says z is two units from the point two i.",
+              "work": "\\(|z-2i|=2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"213.0\" x2=\"309.8\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,213.0 307.6,215.7 307.6,210.3\" fill=\"#1e293b\"/><line x1=\"110.5\" y1=\"276.0\" x2=\"110.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.5,16.0 113.2,22.4 107.8,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"228.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"120.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"195.5\" y1=\"210.0\" x2=\"195.5\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"195.5\" y=\"229.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"134.2\" x2=\"113.5\" y2=\"134.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"138.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"55.5\" x2=\"113.5\" y2=\"55.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"59.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"110.5\" cy=\"134.2\" r=\"85.0\" fill=\"#c4cae5\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"263.5\" y2=\"71.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"191.5\" y2=\"137.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"195.5,134.2 191.8,142.5 187.0,137.3\" fill=\"#dc2626\"/><circle cx=\"110.5\" cy=\"134.2\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.5\" cy=\"134.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"203.5\" y=\"150.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 2)</text><line x1=\"110.5\" y1=\"134.2\" x2=\"195.5\" y2=\"134.2\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"126.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"233.8\" y=\"84.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z =</text><text x=\"287.8\" y=\"77.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"284.2\" y1=\"80.9\" x2=\"291.3\" y2=\"80.9\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"287.8\" y=\"91.4\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
               }
             },
             {
-              "explain": "Compare: A has centre \\((0,2)\\), radius \\(2\\) ✓. B has centre \\((0,-2)\\) (sign error); C has centre \\((2,0)\\) (real instead of imaginary); D has centre \\((0,2)\\) but radius \\(4\\).",
-              "work": ""
+              "explain": "This is a circle with centre on the imaginary axis.",
+              "work": "\\(\\text{centre }(0,2),\\quad r=2\\)"
+            },
+            {
+              "explain": "Find the points at the top and bottom.",
+              "work": "\\((0,4),\\quad(0,0)\\)"
+            },
+            {
+              "explain": "Find the points at the sides.",
+              "work": "\\((-2,2),\\quad(2,2)\\)"
+            },
+            {
+              "explain": "Pick the diagram with this circle touching the origin.",
+              "work": "\\(\\text{Diagram A}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"213.0\" x2=\"309.8\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,213.0 307.6,215.7 307.6,210.3\" fill=\"#1e293b\"/><line x1=\"110.5\" y1=\"276.0\" x2=\"110.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.5,16.0 113.2,22.4 107.8,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"228.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"120.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"195.5\" y1=\"210.0\" x2=\"195.5\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"195.5\" y=\"229.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"134.2\" x2=\"113.5\" y2=\"134.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"138.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"55.5\" x2=\"113.5\" y2=\"55.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"59.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"110.5\" cy=\"134.2\" r=\"85.0\" fill=\"#c4cae5\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"263.5\" y2=\"71.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"191.5\" y2=\"137.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"195.5,134.2 191.8,142.5 187.0,137.3\" fill=\"#dc2626\"/><circle cx=\"110.5\" cy=\"134.2\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.5\" cy=\"134.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"203.5\" y=\"150.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 2)</text><line x1=\"110.5\" y1=\"134.2\" x2=\"195.5\" y2=\"134.2\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"126.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"233.8\" y=\"84.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z =</text><text x=\"287.8\" y=\"77.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"284.2\" y1=\"80.9\" x2=\"291.3\" y2=\"80.9\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"287.8\" y=\"91.4\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -28243,22 +28336,34 @@
           "hint": "\\(\\arg z=\\dfrac{\\pi}{4}\\) means \\(z=x+iy\\) with \\(y=x\\) and \\(x>0\\) (a ray from the origin at \\(45^{\\circ}\\)). Substitute into the circle equation \\(x^{2}+(y-2)^{2}=4\\).",
           "steps": [
             {
-              "explain": "Write \\(z=x+iy\\). \\(\\arg z=\\dfrac\\pi4\\) gives \\(y=x\\) with \\(x>0\\) (ray at \\(45^{\\circ}\\)).",
-              "work": "\\(z=x+ix,\\quad x>0\\)"
-            },
-            {
-              "explain": "\\(|z-2i|=2\\) gives \\(|x+(x-2)i|=2\\), i.e. \\(x^{2}+(x-2)^{2}=4\\).",
-              "work": "\\(\\begin{aligned}x^{2}+x^{2}-4x+4&=4\\\\ 2x^{2}-4x&=0\\\\ 2x(x-2)&=0\\end{aligned}\\)"
-            },
-            {
-              "explain": "\\(x=0\\) is rejected (\\(z=0\\) has no argument, and we need \\(x>0\\)). So \\(x=2\\) and \\(y=2\\).",
-              "work": "\\(z=2+2i\\)",
+              "explain": "An argument of forty five degrees means equal real and imaginary parts.",
+              "work": "\\(z=x+ix,\\quad x>0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"213.0\" x2=\"309.8\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,213.0 307.6,215.7 307.6,210.3\" fill=\"#1e293b\"/><line x1=\"110.5\" y1=\"276.0\" x2=\"110.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.5,16.0 113.2,22.4 107.8,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"228.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"120.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"195.5\" y1=\"210.0\" x2=\"195.5\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"195.5\" y=\"229.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"134.2\" x2=\"113.5\" y2=\"134.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"138.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"107.5\" y1=\"55.5\" x2=\"113.5\" y2=\"55.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.5\" y=\"59.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"110.5\" cy=\"134.2\" r=\"85.0\" fill=\"#c4cae5\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"263.5\" y2=\"71.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"110.5\" y1=\"213.0\" x2=\"191.5\" y2=\"137.9\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"195.5,134.2 191.8,142.5 187.0,137.3\" fill=\"#dc2626\"/><circle cx=\"110.5\" cy=\"134.2\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"195.5\" cy=\"134.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"203.5\" y=\"150.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 2)</text><line x1=\"110.5\" y1=\"134.2\" x2=\"195.5\" y2=\"134.2\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><text x=\"153.0\" y=\"126.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"233.8\" y=\"84.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z =</text><text x=\"287.8\" y=\"77.9\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"284.2\" y1=\"80.9\" x2=\"291.3\" y2=\"80.9\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"287.8\" y=\"91.4\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
               }
             },
             {
-              "explain": "Check: \\(|2+2i-2i|=|2|=2\\) ✓ and \\(\\arg(2+2i)=\\tan^{-1}1=\\dfrac\\pi4\\) ✓. Why not the others: \\(\\sqrt2+\\sqrt2i\\) has the right argument but \\(|\\sqrt2+(\\sqrt2-2)i|\\ne2\\); \\(1+i\\) fails similarly; \\(2\\) has argument \\(0\\).",
+              "explain": "Substitute into the circle equation.",
+              "work": "\\(x^{2}+(x-2)^{2}=4\\)"
+            },
+            {
+              "explain": "Expand the brackets.",
+              "work": "\\(x^{2}+x^{2}-4x+4=4\\)"
+            },
+            {
+              "explain": "Simplify and factorise.",
+              "work": "\\(2x^{2}-4x=0,\\qquad 2x(x-2)=0\\)"
+            },
+            {
+              "explain": "Reject zero because x must be positive.",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Write the complex number.",
+              "work": "\\(z=2+2i\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\sqrt2+\\sqrt2i\\) has the right argument but \\(|\\sqrt2+(\\sqrt2-2)i|\\ne2\\); \\(1+i\\) fails similarly; \\(2\\) has argument \\(0\\).",
               "work": ""
             },
             {

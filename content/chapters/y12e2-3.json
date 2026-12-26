@@ -1748,29 +1748,37 @@
           "hint": "Write \\(f\\) in completed-square (vertex) form using the roots: \\(f(x)=(x-1)(x-3)=(x-2)^{2}-1\\). Then \\(f(x+m)+n\\) is the same parabola shifted. Roots \\(\\pm2i\\) mean \\(f(x+m)+n=x^{2}+4\\): the vertex must be at \\(x=0\\).",
           "steps": [
             {
-              "explain": "The roots \\(1\\) and \\(3\\) with leading coefficient \\(1\\) give \\(f(x)=(x-1)(x-3)=x^{2}-4x+3\\). Complete the square: \\(f(x)=(x-2)^{2}-1\\) (vertex \\((2,-1)\\), blue).",
-              "work": "\\(f(x)=(x-2)^{2}-1\\)",
+              "explain": "Find the quadratic from its two roots.",
+              "work": "\\(f(x)=(x-1)(x-3)=x^{2}-4x+3\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"195.6\" x2=\"309.8\" y2=\"195.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,195.6 307.6,198.3 307.6,192.9\" fill=\"#1e293b\"/><line x1=\"160.2\" y1=\"236.0\" x2=\"160.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.2,16.0 162.9,22.4 157.5,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"210.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.1\" y1=\"192.6\" x2=\"104.1\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"104.1\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.3\" y1=\"192.6\" x2=\"216.3\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.3\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"272.4\" y1=\"192.6\" x2=\"272.4\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.4\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"114.9\" x2=\"163.2\" y2=\"114.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"118.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"215.8\" x2=\"163.2\" y2=\"215.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"219.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"165.8,150.4 166.5,152.2 167.2,154.0 167.9,155.7 168.6,157.5 169.3,159.2 170.0,160.8 170.7,162.5 171.4,164.1 172.1,165.7 172.8,167.3 173.5,168.9 174.2,170.4 174.9,171.9 175.6,173.4 176.3,174.8 177.0,176.2 177.7,177.6 178.4,179.0 179.1,180.4 179.8,181.7 180.5,183.0 181.2,184.3 181.9,185.5 182.6,186.7 183.3,187.9 184.0,189.1 184.7,190.3 185.4,191.4 186.1,192.5 186.8,193.5 187.5,194.6 188.2,195.6 188.9,196.6 189.6,197.6 190.3,198.5 191.0,199.5 191.7,200.4 192.4,201.2 193.1,202.1 193.8,202.9 194.5,203.7 195.2,204.5 195.9,205.2 196.6,205.9 197.3,206.6 198.0,207.3 198.7,207.9 199.4,208.5 200.1,209.1 200.8,209.7 201.5,210.2 202.2,210.8 202.9,211.3 203.6,211.7 204.4,212.2 205.1,212.6 205.8,213.0 206.5,213.3 207.2,213.7 207.9,214.0 208.6,214.3 209.3,214.5 210.0,214.8 210.7,215.0 211.4,215.2 212.1,215.4 212.8,215.5 213.5,215.6 214.2,215.7 214.9,215.8 215.6,215.8 216.3,215.8 217.0,215.8 217.7,215.8 218.4,215.7 219.1,215.6 219.8,215.5 220.5,215.4 221.2,215.2 221.9,215.0 222.6,214.8 223.3,214.5 224.0,214.3 224.7,214.0 225.4,213.7 226.1,213.3 226.8,213.0 227.5,212.6 228.2,212.2 228.9,211.7 229.6,211.3 230.3,210.8 231.0,210.2 231.7,209.7 232.4,209.1 233.1,208.5 233.8,207.9 234.5,207.3 235.2,206.6 235.9,205.9 236.6,205.2 237.3,204.5 238.0,203.7 238.7,202.9 239.4,202.1 240.1,201.2 240.8,200.4 241.5,199.5 242.2,198.5 242.9,197.6 243.6,196.6 244.3,195.6 245.0,194.6 245.7,193.5 246.4,192.5 247.1,191.4 247.8,190.3 248.5,189.1 249.2,187.9 249.9,186.7 250.6,185.5 251.3,184.3 252.0,183.0 252.7,181.7 253.4,180.4 254.1,179.0 254.8,177.6 255.5,176.2 256.2,174.8 256.9,173.4 257.6,171.9 258.3,170.4 259.0,168.9 259.7,167.3 260.4,165.7 261.1,164.1 261.8,162.5 262.5,160.8 263.2,159.2 263.9,157.5 264.6,155.7 265.3,154.0 266.0,152.2 266.7,150.4 267.4,148.6 268.1,146.7 268.8,144.8 269.5,142.9 270.2,141.0 270.9,139.0 271.6,137.1 272.4,135.0 273.1,133.0 273.8,131.0 274.5,128.9 275.2,126.8 275.9,124.6 276.6,122.5 277.3,120.3 278.0,118.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"188.2\" cy=\"195.6\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"244.3\" cy=\"195.6\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.2\" y=\"187.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"250.3\" y=\"187.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
               }
             },
             {
-              "explain": "Replace \\(x\\) by \\(x+m\\) and add \\(n\\).",
+              "explain": "Complete the square to find the centre of the parabola.",
+              "work": "\\(f(x)=(x-2)^{2}-1\\)"
+            },
+            {
+              "explain": "Substitute x plus m and add n.",
               "work": "\\(f(x+m)+n=(x+m-2)^{2}-1+n\\)"
             },
             {
-              "explain": "Roots \\(\\pm2i\\) mean the equation is \\(x^{2}+4=0\\) (\\((x-2i)(x+2i)=x^{2}+4\\)). So \\(f(x+m)+n=x^{2}+4\\) for all \\(x\\). Compare: the squared bracket must be \\(x^{2}\\), so \\(m-2=0\\); the constant must be \\(4\\), so \\(n-1=4\\).",
-              "work": "\\(\\begin{aligned}m-2&=0\\Rightarrow m=2\\\\ -1+n&=4\\Rightarrow n=5\\end{aligned}\\)"
-            },
-            {
-              "explain": "Geometric meaning (red curve): shift \\(f\\) LEFT by \\(2\\) (\\(m=2\\)) so the vertex is on the \\(y\\)-axis, then UP by \\(5\\) (\\(n=5\\)) so the vertex is at \\((0,4)\\) above the axis: no real roots, only \\(\\pm2i\\).",
-              "work": "\\(f(x+2)+5=x^{2}+4\\)",
+              "explain": "The roots are plus and minus two i, so the form is x squared plus four.",
+              "work": "\\((x-0)^{2}+4=0\\ \\text{ from }\\ x=\\pm2i\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"195.6\" x2=\"309.8\" y2=\"195.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,195.6 307.6,198.3 307.6,192.9\" fill=\"#1e293b\"/><line x1=\"160.2\" y1=\"236.0\" x2=\"160.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.2,16.0 162.9,22.4 157.5,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"210.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.1\" y1=\"192.6\" x2=\"104.1\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"104.1\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.3\" y1=\"192.6\" x2=\"216.3\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.3\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"272.4\" y1=\"192.6\" x2=\"272.4\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.4\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"114.9\" x2=\"163.2\" y2=\"114.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"118.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"215.8\" x2=\"163.2\" y2=\"215.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"219.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"165.8,150.4 166.5,152.2 167.2,154.0 167.9,155.7 168.6,157.5 169.3,159.2 170.0,160.8 170.7,162.5 171.4,164.1 172.1,165.7 172.8,167.3 173.5,168.9 174.2,170.4 174.9,171.9 175.6,173.4 176.3,174.8 177.0,176.2 177.7,177.6 178.4,179.0 179.1,180.4 179.8,181.7 180.5,183.0 181.2,184.3 181.9,185.5 182.6,186.7 183.3,187.9 184.0,189.1 184.7,190.3 185.4,191.4 186.1,192.5 186.8,193.5 187.5,194.6 188.2,195.6 188.9,196.6 189.6,197.6 190.3,198.5 191.0,199.5 191.7,200.4 192.4,201.2 193.1,202.1 193.8,202.9 194.5,203.7 195.2,204.5 195.9,205.2 196.6,205.9 197.3,206.6 198.0,207.3 198.7,207.9 199.4,208.5 200.1,209.1 200.8,209.7 201.5,210.2 202.2,210.8 202.9,211.3 203.6,211.7 204.4,212.2 205.1,212.6 205.8,213.0 206.5,213.3 207.2,213.7 207.9,214.0 208.6,214.3 209.3,214.5 210.0,214.8 210.7,215.0 211.4,215.2 212.1,215.4 212.8,215.5 213.5,215.6 214.2,215.7 214.9,215.8 215.6,215.8 216.3,215.8 217.0,215.8 217.7,215.8 218.4,215.7 219.1,215.6 219.8,215.5 220.5,215.4 221.2,215.2 221.9,215.0 222.6,214.8 223.3,214.5 224.0,214.3 224.7,214.0 225.4,213.7 226.1,213.3 226.8,213.0 227.5,212.6 228.2,212.2 228.9,211.7 229.6,211.3 230.3,210.8 231.0,210.2 231.7,209.7 232.4,209.1 233.1,208.5 233.8,207.9 234.5,207.3 235.2,206.6 235.9,205.9 236.6,205.2 237.3,204.5 238.0,203.7 238.7,202.9 239.4,202.1 240.1,201.2 240.8,200.4 241.5,199.5 242.2,198.5 242.9,197.6 243.6,196.6 244.3,195.6 245.0,194.6 245.7,193.5 246.4,192.5 247.1,191.4 247.8,190.3 248.5,189.1 249.2,187.9 249.9,186.7 250.6,185.5 251.3,184.3 252.0,183.0 252.7,181.7 253.4,180.4 254.1,179.0 254.8,177.6 255.5,176.2 256.2,174.8 256.9,173.4 257.6,171.9 258.3,170.4 259.0,168.9 259.7,167.3 260.4,165.7 261.1,164.1 261.8,162.5 262.5,160.8 263.2,159.2 263.9,157.5 264.6,155.7 265.3,154.0 266.0,152.2 266.7,150.4 267.4,148.6 268.1,146.7 268.8,144.8 269.5,142.9 270.2,141.0 270.9,139.0 271.6,137.1 272.4,135.0 273.1,133.0 273.8,131.0 274.5,128.9 275.2,126.8 275.9,124.6 276.6,122.5 277.3,120.3 278.0,118.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polyline points=\"90.1,-11.3 91.0,-8.2 91.8,-5.1 92.7,-2.0 93.6,1.0 94.5,3.9 95.3,6.9 96.2,9.8 97.1,12.6 98.0,15.5 98.8,18.2 99.7,21.0 100.6,23.7 101.5,26.3 102.4,29.0 103.2,31.6 104.1,34.1 105.0,36.6 105.9,39.1 106.7,41.5 107.6,43.9 108.5,46.2 109.4,48.5 110.2,50.8 111.1,53.0 112.0,55.2 112.9,57.4 113.7,59.5 114.6,61.5 115.5,63.6 116.4,65.6 117.2,67.5 118.1,69.4 119.0,71.3 119.9,73.1 120.8,74.9 121.6,76.7 122.5,78.4 123.4,80.1 124.3,81.7 125.1,83.3 126.0,84.9 126.9,86.4 127.8,87.9 128.6,89.3 129.5,90.7 130.4,92.1 131.3,93.4 132.1,94.7 133.0,95.9 133.9,97.1 134.8,98.3 135.6,99.4 136.5,100.5 137.4,101.5 138.3,102.5 139.2,103.5 140.0,104.4 140.9,105.3 141.8,106.2 142.7,107.0 143.5,107.7 144.4,108.5 145.3,109.2 146.2,109.8 147.0,110.4 147.9,111.0 148.8,111.5 149.7,112.0 150.5,112.5 151.4,112.9 152.3,113.3 153.2,113.6 154.1,113.9 154.9,114.1 155.8,114.4 156.7,114.5 157.6,114.7 158.4,114.8 159.3,114.8 160.2,114.9 161.1,114.8 161.9,114.8 162.8,114.7 163.7,114.5 164.6,114.4 165.4,114.1 166.3,113.9 167.2,113.6 168.1,113.3 168.9,112.9 169.8,112.5 170.7,112.0 171.6,111.5 172.5,111.0 173.3,110.4 174.2,109.8 175.1,109.2 176.0,108.5 176.8,107.7 177.7,107.0 178.6,106.2 179.5,105.3 180.3,104.4 181.2,103.5 182.1,102.5 183.0,101.5 183.8,100.5 184.7,99.4 185.6,98.3 186.5,97.1 187.4,95.9 188.2,94.7 189.1,93.4 190.0,92.1 190.9,90.7 191.7,89.3 192.6,87.9 193.5,86.4 194.4,84.9 195.2,83.3 196.1,81.7 197.0,80.1 197.9,78.4 198.7,76.7 199.6,74.9 200.5,73.1 201.4,71.3 202.2,69.4 203.1,67.5 204.0,65.6 204.9,63.6 205.8,61.5 206.6,59.5 207.5,57.4 208.4,55.2 209.3,53.0 210.1,50.8 211.0,48.5 211.9,46.2 212.8,43.9 213.6,41.5 214.5,39.1 215.4,36.6 216.3,34.1 217.1,31.6 218.0,29.0 218.9,26.3 219.8,23.7 220.6,21.0 221.5,18.2 222.4,15.5 223.3,12.6 224.2,9.8 225.0,6.9 225.9,3.9 226.8,1.0 227.7,-2.0 228.5,-5.1 229.4,-8.2 230.3,-11.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"216.3\" cy=\"215.8\" r=\"5\" fill=\"#2563eb\"/><text x=\"216.3\" y=\"247.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><circle cx=\"160.2\" cy=\"114.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"168.2\" y=\"118.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 4)</text><line x1=\"216.3\" y1=\"215.8\" x2=\"168.4\" y2=\"215.8\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"163.0,215.8 171.3,212.3 171.3,219.3\" fill=\"#047857\"/><text x=\"188.2\" y=\"231.8\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">left 2 (m = 2)</text><line x1=\"160.2\" y1=\"215.8\" x2=\"160.2\" y2=\"114.3\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"160.2,108.9 163.7,117.1 156.7,117.1\" fill=\"#d97706\"/><text x=\"154.2\" y=\"165.3\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">up 5</text></svg>"
               }
             },
             {
-              "explain": "Check: \\(f(x+2)=(x+2)^{2}-4(x+2)+3=x^{2}+4x+4-4x-8+3=x^{2}-1\\), and \\(x^{2}-1+5=x^{2}+4\\) ✓. Why not the others: \\(m=-2\\) shifts the wrong way (vertex at \\(x=4\\)); \\(n=-5\\) gives \\(x^{2}-6=0\\) (real roots); \\(m=1\\) leaves the vertex off the \\(y\\)-axis.",
+              "explain": "Match the bracket in our expression with plain x.",
+              "work": "\\(m-2=0,\\qquad m=2\\)"
+            },
+            {
+              "explain": "Now match the constant term with four on the other side.",
+              "work": "\\(-1+n=4,\\qquad n=5\\)"
+            },
+            {
+              "explain": "Why not the others: \\(m=-2\\) shifts the wrong way (vertex at \\(x=4\\)); \\(n=-5\\) gives \\(x^{2}-6=0\\) (real roots); \\(m=1\\) leaves the vertex off the \\(y\\)-axis.",
               "work": ""
             },
             {
@@ -10302,16 +10310,24 @@
           "hint": "Use Euler’s formula \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) with \\(\\phi=n\\theta\\) and \\(\\phi=-n\\theta\\), then use \\(\\cos(-x)=\\cos x\\) and \\(\\sin(-x)=-\\sin x\\).",
           "steps": [
             {
-              "explain": "Euler’s formula (de Moivre): \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). With \\(\\phi=n\\theta\\):",
+              "explain": "Write the positive exponential with cosine and sine.",
               "work": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "With \\(\\phi=-n\\theta\\) and the parity of the trig functions (\\(\\cos\\) even, \\(\\sin\\) odd): \\(\\cos(-n\\theta)=\\cos n\\theta\\) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\).",
+              "explain": "Write the negative exponential in the same way.",
+              "work": "\\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+            },
+            {
+              "explain": "Cosine is even and sine is odd.",
               "work": "\\(e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract: the cosines cancel and the sines double.",
-              "work": "\\(\\begin{aligned}e^{in\\theta}-e^{-in\\theta}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\end{aligned}\\)"
+              "explain": "Subtract the two expressions.",
+              "work": "\\(e^{in\\theta}-e^{-in\\theta}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\)"
+            },
+            {
+              "explain": "The cosine terms cancel.",
+              "work": "\\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10344,20 +10360,32 @@
           "hint": "Evaluate \\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}\\) in TWO ways: (1) using part (i), \\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\), cube it; (2) binomial expansion, regroup into the combos \\(e^{in\\theta}-e^{-in\\theta}\\), and use part (i) again. Then equate.",
           "steps": [
             {
-              "explain": "Way 1: cube using part (i). \\((2i\\sin\\theta)^{3}=8i^{3}\\sin^{3}\\theta\\) and \\(i^{3}=i^{2}\\cdot i=-i\\).",
-              "work": "\\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}=-8i\\sin^{3}\\theta\\quad\\text{(1)}\\)"
+              "explain": "Use the previous result with n equal to one.",
+              "work": "\\((e^{i\\theta}-e^{-i\\theta})^{3}=(2i\\sin\\theta)^{3}=-8i\\sin^{3}\\theta\\)"
             },
             {
-              "explain": "Way 2: binomial theorem for \\((p-q)^{3}=p^{3}-3p^{2}q+3pq^{2}-q^{3}\\) with \\(p=e^{i\\theta},\\ q=e^{-i\\theta}\\), \\(pq=1\\).",
+              "explain": "Expand the cube with the binomial theorem.",
               "work": "\\(=e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}\\)"
             },
             {
-              "explain": "Group: \\(\\left(e^{3i\\theta}-e^{-3i\\theta}\\right)-3\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\) and use part (i) with \\(n=3\\) and \\(n=1\\).",
-              "work": "\\(=2i\\sin3\\theta-3(2i\\sin\\theta)=2i\\sin3\\theta-6i\\sin\\theta\\quad\\text{(2)}\\)"
+              "explain": "Group together the terms that form matching exponential pairs.",
+              "work": "\\(=(e^{3i\\theta}-e^{-3i\\theta})-3(e^{i\\theta}-e^{-i\\theta})\\)"
             },
             {
-              "explain": "Equate (1) and (2), then divide by \\(2i\\).",
-              "work": "\\(\\begin{aligned}-8i\\sin^{3}\\theta&=2i\\sin3\\theta-6i\\sin\\theta\\\\ -4\\sin^{3}\\theta&=\\sin3\\theta-3\\sin\\theta\\\\ \\sin3\\theta&=3\\sin\\theta-4\\sin^{3}\\theta\\end{aligned}\\)"
+              "explain": "Apply the previous result to each pair.",
+              "work": "\\(=2i\\sin3\\theta-6i\\sin\\theta\\)"
+            },
+            {
+              "explain": "Both forms equal the same cube, so set them equal.",
+              "work": "\\(-8i\\sin^{3}\\theta=2i\\sin3\\theta-6i\\sin\\theta\\)"
+            },
+            {
+              "explain": "Divide every term on both sides by two i.",
+              "work": "\\(-4\\sin^{3}\\theta=\\sin3\\theta-3\\sin\\theta\\)"
+            },
+            {
+              "explain": "Finally rearrange this equation to reach the required identity.",
+              "work": "\\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(i^{3}=i\\) (it is \\(-i\\)); C wrongly says \\((p-q)^{3}=p^{3}-q^{3}\\); D has \\((2i\\sin\\theta)^{3}\\) with the wrong power of \\(i\\).",
@@ -10398,27 +10426,35 @@
           "hint": "From part (ii): \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\). So the equation becomes \\(\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\). Solve for \\(3\\theta\\), divide by \\(3\\), then keep only the DISTINCT values of \\(\\sin\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute \\(x=\\sin\\theta\\): \\(4x^{3}-3x=4\\sin^{3}\\theta-3\\sin\\theta\\). From part (ii), \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\), so \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\).",
-              "work": "\\(-\\sin3\\theta=\\dfrac{1}{\\sqrt2}\\ \\Rightarrow\\ \\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\)"
+              "explain": "Substitute x equals sine theta into the polynomial.",
+              "work": "\\(4\\sin^{3}\\theta-3\\sin\\theta=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Solve for \\(3\\theta\\) in one period \\([0,6\\pi)\\) (we need \\(\\theta\\in[0,2\\pi)\\)). \\(\\sin\\) is \\(-\\dfrac1{\\sqrt2}\\) in the 3rd and 4th quadrants: \\(\\dfrac{5\\pi}{4}\\) and \\(\\dfrac{7\\pi}{4}\\), plus multiples of \\(2\\pi\\).",
-              "work": "\\(3\\theta=\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{13\\pi}{4},\\ \\dfrac{15\\pi}{4},\\ \\dfrac{21\\pi}{4},\\ \\dfrac{23\\pi}{4}\\)"
+              "explain": "The left side is the negative of sine three theta.",
+              "work": "\\(-\\sin3\\theta=\\dfrac{1}{\\sqrt2},\\qquad\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Divide by \\(3\\).",
-              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{15\\pi}{12},\\ \\dfrac{21\\pi}{12},\\ \\dfrac{23\\pi}{12}\\)"
+              "explain": "Solve for three theta over three full turns.",
+              "work": "\\(3\\theta=\\dfrac{5\\pi}{4},\\dfrac{7\\pi}{4},\\dfrac{13\\pi}{4},\\dfrac{15\\pi}{4},\\dfrac{21\\pi}{4},\\dfrac{23\\pi}{4}\\)"
             },
             {
-              "explain": "Six values of \\(\\theta\\) but a cubic has only 3 roots: find which \\(\\sin\\theta\\) coincide. \\(\\sin\\dfrac{7\\pi}{12}=\\sin\\left(\\pi-\\dfrac{7\\pi}{12}\\right)=\\sin\\dfrac{5\\pi}{12}\\). \\(\\sin\\dfrac{23\\pi}{12}=\\sin\\left(2\\pi-\\dfrac{\\pi}{12}\\right)=-\\sin\\dfrac{\\pi}{12}=\\sin\\dfrac{13\\pi}{12}\\). \\(\\sin\\dfrac{21\\pi}{12}=\\sin\\dfrac{7\\pi}{4}=-\\dfrac{1}{\\sqrt2}=\\sin\\dfrac{15\\pi}{12}\\).",
-              "work": "\\(\\begin{aligned}\\sin\\dfrac{7\\pi}{12}&=\\sin\\dfrac{5\\pi}{12}\\\\ \\sin\\dfrac{23\\pi}{12}&=\\sin\\dfrac{13\\pi}{12}\\\\ \\sin\\dfrac{21\\pi}{12}&=\\sin\\dfrac{15\\pi}{12}=\\sin\\dfrac{5\\pi}{4}\\end{aligned}\\)"
+              "explain": "Divide each angle by three.",
+              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\dfrac{7\\pi}{12},\\dfrac{13\\pi}{12},\\dfrac{15\\pi}{12},\\dfrac{21\\pi}{12},\\dfrac{23\\pi}{12}\\)"
             },
             {
-              "explain": "The three distinct real roots:",
+              "explain": "Pairs of angles give the same sine value.",
+              "work": "\\(\\sin\\dfrac{7\\pi}{12}=\\sin\\dfrac{5\\pi}{12},\\quad\\sin\\dfrac{23\\pi}{12}=\\sin\\dfrac{13\\pi}{12}\\)"
+            },
+            {
+              "explain": "The last pair also repeats.",
+              "work": "\\(\\sin\\dfrac{21\\pi}{12}=\\sin\\dfrac{15\\pi}{12}\\)"
+            },
+            {
+              "explain": "So there are three distinct roots.",
               "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\quad\\sin\\dfrac{13\\pi}{12},\\quad\\sin\\dfrac{5\\pi}{4}\\)"
             },
             {
-              "explain": "Check numerically: \\(x=\\sin75^{\\circ}\\approx0.9659\\): \\(4(0.9012)-3(0.9659)=3.605-2.898=0.707\\) ✓. \\(x=\\sin\\dfrac{5\\pi}{4}=-\\dfrac{1}{\\sqrt2}\\): \\(4(-0.3536)+2.1213=0.7071\\) ✓. Why not the others: B and D use angles whose sine does not satisfy \\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\); C uses \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) (wrong, e.g. \\(\\sin\\dfrac{9\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) gives \\(4x^3-3x=-\\dfrac{1}{\\sqrt{2}}\\)).",
+              "explain": "Why not the others: B and D use angles whose sine does not satisfy \\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\); C uses \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) (wrong, e.g. \\(\\sin\\dfrac{9\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) gives \\(4x^3-3x=-\\dfrac{1}{\\sqrt{2}}\\)).",
               "work": ""
             },
             {
