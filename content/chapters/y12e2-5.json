@@ -2363,20 +2363,24 @@
           "hint": "Use \\(t=\\tan\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "The substitution formulae.",
-              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\ \\cos x=\\dfrac{1-t^2}{1+t^2},\\ dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Use the half angle substitution for sine and cosine.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\ \\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Simplify the denominator.",
-              "work": "\\(2\\sin x+3\\cos x=\\dfrac{4t+3-3t^2}{1+t^2}\\)"
+              "explain": "Combine the denominator of the integrand.",
+              "work": "\\(2\\sin x+3\\cos x=\\dfrac{4t+3-3t^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "Divide.",
-              "work": "\\(\\int\\dfrac{2\\,dt}{-3t^2+4t+3}\\)"
+              "explain": "Substitute and cancel the common factor.",
+              "work": "\\(\\int\\dfrac{2\\,dt}{-3t^{2}+4t+3}\\)"
             },
             {
-              "explain": "Factor out the negative.",
-              "work": "\\(=-2\\int\\dfrac{dt}{3t^2-4t-3}\\)"
+              "explain": "Take out negative two to match the options.",
+              "work": "\\(=-2\\int\\dfrac{dt}{3t^{2}-4t-3}\\)"
+            },
+            {
+              "explain": "This matches the listed expression.",
+              "work": "\\(-2\\int\\dfrac{dt}{3t^{2}-4t-3}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

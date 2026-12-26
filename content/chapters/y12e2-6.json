@@ -5936,19 +5936,23 @@
           "hint": "The derivative of \\(\\ln x\\) is sitting in the integrand.",
           "steps": [
             {
-              "explain": "Substitute.",
+              "explain": "Let u be the natural logarithm.",
               "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Change limits.",
-              "work": "\\(x=1\\Rightarrow u=0,\\quad x=e\\Rightarrow u=1\\)"
+              "explain": "Change the limits to values of u.",
+              "work": "\\(x=1\\to u=0,\\quad x=e\\to u=1\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\int_0^1\\cos u\\,du=\\left[\\sin u\\right]_0^1\\)"
+              "explain": "Rewrite the integral in terms of u.",
+              "work": "\\(\\int_{0}^{1}\\cos u\\,du\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Integrate the cosine function.",
+              "work": "\\(\\left[\\sin u\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Substitute the two limits.",
               "work": "\\(=\\sin1\\)"
             },
             {
@@ -5987,32 +5991,28 @@
           "hint": "Change the limits, \\(dx\\) and the root.",
           "steps": [
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the substitution.",
               "work": "\\(dx=8\\sin\\theta\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(x=0\\Rightarrow\\theta=0,\\quad x=2\\Rightarrow\\sin^2\\theta=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
+              "explain": "Change the limits to angles.",
+              "work": "\\(x=0\\to\\theta=0,\\quad x=2\\to\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "The root.",
-              "work": "\\(\\sqrt{\\dfrac{4\\sin^2\\theta}{4\\cos^2\\theta}}=\\tan\\theta\\)"
+              "explain": "Simplify the square root using an identity.",
+              "work": "\\(\\sqrt{\\dfrac{4\\sin^{2}\\theta}{4\\cos^{2}\\theta}}=\\tan\\theta\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan\\theta\\cdot8\\sin\\theta\\cos\\theta\\,d\\theta=8\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\,d\\theta\\)"
+              "explain": "Multiply and cancel the cosine.",
+              "work": "\\(8\\int_{0}^{\\dfrac{\\pi}{4}}\\sin^{2}\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use the double angle.",
-              "work": "\\(=4\\int_0^{\\frac{\\pi}{4}}(1-\\cos2\\theta)\\,d\\theta\\)"
+              "explain": "Use the double angle identity for sine squared.",
+              "work": "\\(4\\int_{0}^{\\dfrac{\\pi}{4}}(1-\\cos2\\theta)d\\theta\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=4\\left[\\theta-\\dfrac{1}{2}\\sin2\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
-            },
-            {
-              "explain": "Evaluate.",
-              "work": "\\(=4\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)=\\pi-2\\)"
+              "explain": "Integrate and substitute the limits.",
+              "work": "\\(4\\left(\\dfrac{\\pi}{4}-\\dfrac12\\right)=\\pi-2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12409,32 +12409,28 @@
           "hint": "Let \\(x=u^2\\), then use partial fractions.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(x=u^2,\\quad dx=2u\\,du\\)"
+              "explain": "Substitute x equals u squared.",
+              "work": "\\(x=u^{2},\\quad dx=2u\\,du\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(x=1\\Rightarrow u=1,\\quad x=9\\Rightarrow u=3\\)"
+              "explain": "Change the limits of integration.",
+              "work": "\\(x=1\\to u=1,\\quad x=9\\to u=3\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int_1^3\\dfrac{2u\\,du}{u^2(2u-1)}=\\int_1^3\\dfrac{2\\,du}{u(2u-1)}\\)"
+              "explain": "Simplify the integrand in u.",
+              "work": "\\(\\int_{1}^{3}\\dfrac{2\\,du}{u(2u-1)}\\)"
             },
             {
-              "explain": "Partial fractions.",
-              "work": "\\(\\dfrac{2}{u(2u-1)}=\\dfrac{A}{u}+\\dfrac{B}{2u-1}\\)"
+              "explain": "Split into partial fractions.",
+              "work": "\\(\\dfrac{2}{u(2u-1)}=-\\dfrac2u+\\dfrac{4}{2u-1}\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(A=-2,\\quad B=4\\)"
+              "explain": "Integrate both terms using logarithms.",
+              "work": "\\(\\left[-2\\ln u+2\\ln(2u-1)\\right]_{1}^{3}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[-2\\ln u+2\\ln(2u-1)\\right]_1^3\\)"
-            },
-            {
-              "explain": "Evaluate.",
-              "work": "\\(=-2\\ln3+2\\ln5=\\ln\\dfrac{25}{9}\\)"
+              "explain": "Evaluate the limits and combine.",
+              "work": "\\(-2\\ln3+2\\ln5=\\ln\\dfrac{25}{9}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16982,16 +16978,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
-              "work": "\\(3-2x-x^2=4-(x+1)^2\\)"
+              "explain": "Complete the square under the root.",
+              "work": "\\(3-2x-x^{2}=4-(x+1)^{2}\\)"
             },
             {
-              "explain": "This is the inverse sine form with \\(a=2\\).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^2-(x+1)^2}}\\)"
+              "explain": "This matches the inverse sine form.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^{2}-(x+1)^{2}}}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
+              "explain": "Identify the variable and the constant.",
+              "work": "\\(u=x+1,\\quad a=2\\)"
+            },
+            {
+              "explain": "Apply the standard integral.",
+              "work": "\\(\\sin^{-1}\\dfrac{x+1}{2}\\)"
+            },
+            {
+              "explain": "Add the constant of integration.",
+              "work": "\\(\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20898,20 +20902,24 @@
           "hint": "Split it, and use parts on one piece only.",
           "steps": [
             {
-              "explain": "Split.",
-              "work": "\\(\\int e^{x^2}\\,dx+\\int x\\cdot2xe^{x^2}\\,dx\\)"
+              "explain": "Split the integral into two pieces.",
+              "work": "\\(\\int e^{x^{2}}dx+\\int x\\times2xe^{x^{2}}dx\\)"
             },
             {
-              "explain": "Parts on the second with \\(u=x\\), \\(dv=2xe^{x^2}dx\\).",
-              "work": "\\(\\int x\\cdot2xe^{x^2}\\,dx=xe^{x^2}-\\int e^{x^2}\\,dx\\)"
+              "explain": "Use parts on the second piece with v as the exponential.",
+              "work": "\\(\\int x\\times2xe^{x^{2}}dx=xe^{x^{2}}-\\int e^{x^{2}}dx\\)"
             },
             {
-              "explain": "The awkward integrals cancel.",
-              "work": "\\(=xe^{x^2}+C\\)"
+              "explain": "Add the two pieces together.",
+              "work": "\\(\\text{the integrals cancel}\\)"
             },
             {
-              "explain": "Check by differentiating.",
-              "work": "\\(e^{x^2}+2x^2e^{x^2}\\)"
+              "explain": "This leaves only the product term.",
+              "work": "\\(xe^{x^{2}}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating the result.",
+              "work": "\\(e^{x^{2}}+2x^{2}e^{x^{2}}\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -30854,28 +30862,28 @@
               "hint": "The step uses integration by parts once.",
               "steps": [
                 {
-                  "explain": "\\(n=0\\).",
-                  "work": "\\(I_0=\\int_0^xe^{-t}dt=1-e^{-x}\\)"
+                  "explain": "Check the case n equal zero.",
+                  "work": "\\(I_{0}=\\int_{0}^{x}e^{-t}dt=1-e^{-x}\\)"
                 },
                 {
-                  "explain": "Assume true for \\(n=k\\).",
-                  "work": "\\(I_k=k!\\left[1-e^{-x}\\left(1+x+\\cdots+\\dfrac{x^k}{k!}\\right)\\right]\\)"
+                  "explain": "Assume the formula for n equal k.",
+                  "work": "\\(I_{k}=k!\\left[1-e^{-x}\\left(1+x+\\dots+\\dfrac{x^{k}}{k!}\\right)\\right]\\)"
                 },
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_{k+1}=\\left[-t^{k+1}e^{-t}\\right]_0^x+(k+1)I_k\\)"
+                  "explain": "Integrate by parts to reduce the power.",
+                  "work": "\\(I_{k+1}=\\left[-t^{k+1}e^{-t}\\right]_{0}^{x}+(k+1)I_{k}\\)"
                 },
                 {
-                  "explain": "Substitute the assumption.",
-                  "work": "\\(I_{k+1}=-x^{k+1}e^{-x}+(k+1)!\\left[1-e^{-x}\\left(1+\\cdots+\\dfrac{x^k}{k!}\\right)\\right]\\)"
+                  "explain": "Substitute the assumption into this.",
+                  "work": "\\(I_{k+1}=-x^{k+1}e^{-x}+(k+1)!\\left[1-e^{-x}\\left(1+\\dots+\\dfrac{x^{k}}{k!}\\right)\\right]\\)"
                 },
                 {
-                  "explain": "Take the first term inside.",
-                  "work": "\\(I_{k+1}=(k+1)!\\left[1-e^{-x}\\left(1+\\cdots+\\dfrac{x^k}{k!}+\\dfrac{x^{k+1}}{(k+1)!}\\right)\\right]\\)"
+                  "explain": "Take out the factorial as a factor.",
+                  "work": "\\(I_{k+1}=(k+1)!\\left[1-e^{-x}\\left(1+\\dots+\\dfrac{x^{k+1}}{(k+1)!}\\right)\\right]\\)"
                 },
                 {
-                  "explain": "By induction it is true for all \\(n\\ge0\\).",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "This is the formula for k plus one.",
+                  "work": "\\(\\text{proved by induction}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30904,20 +30912,24 @@
               "hint": "Bound \\(e^{-t}\\) on the interval.",
               "steps": [
                 {
-                  "explain": "On \\(0\\le t\\le1\\).",
+                  "explain": "On this interval the exponential lies between zero and one.",
                   "work": "\\(0\\le e^{-t}\\le1\\)"
                 },
                 {
-                  "explain": "Multiply by \\(t^n\\ge0\\).",
-                  "work": "\\(0\\le t^ne^{-t}\\le t^n\\)"
+                  "explain": "Multiply by the positive power of t.",
+                  "work": "\\(0\\le t^{n}e^{-t}\\le t^{n}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(0\\le\\int_0^1t^ne^{-t}dt\\le\\int_0^1t^ndt\\)"
+                  "explain": "Integrate from zero to one.",
+                  "work": "\\(0\\le\\int_{0}^{1}t^{n}e^{-t}dt\\le\\int_{0}^{1}t^{n}dt\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(=\\dfrac{1}{n+1}\\ \\blacksquare\\)"
+                  "explain": "Evaluate the right hand integral.",
+                  "work": "\\(\\int_{0}^{1}t^{n}dt=\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "So the required bounds hold.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30946,16 +30958,24 @@
               "hint": "Put \\(x=1\\) in part (i).",
               "steps": [
                 {
-                  "explain": "Part (i) with \\(x=1\\).",
-                  "work": "\\(I_n(1)=n!\\left[1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\right]\\)"
+                  "explain": "Put x equal to one in the first result.",
+                  "work": "\\(I_{n}(1)=n!\\left[1-e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\right]\\)"
                 },
                 {
-                  "explain": "Use part (ii).",
-                  "work": "\\(0\\le I_n(1)\\le\\dfrac{1}{n+1}\\)"
+                  "explain": "Use the bounds from the second part.",
+                  "work": "\\(0\\le I_{n}(1)\\le\\dfrac{1}{n+1}\\)"
                 },
                 {
-                  "explain": "Divide by \\(n!\\).",
-                  "work": "\\(0\\le1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\le\\dfrac{1}{(n+1)!}\\ \\blacksquare\\)"
+                  "explain": "Divide every part by n factorial.",
+                  "work": "\\(0\\le1-e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\le\\dfrac{1}{(n+1)n!}\\)"
+                },
+                {
+                  "explain": "The product in the denominator is a factorial.",
+                  "work": "\\((n+1)n!=(n+1)!\\)"
+                },
+                {
+                  "explain": "So the inequality is proved.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30984,20 +31004,24 @@
               "hint": "Squeeze with part (iii).",
               "steps": [
                 {
-                  "explain": "As \\(n\\) grows,",
+                  "explain": "The upper bound goes to zero for large n.",
                   "work": "\\(\\dfrac{1}{(n+1)!}\\to0\\)"
                 },
                 {
-                  "explain": "So by the squeeze,",
-                  "work": "\\(1-e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\to0\\)"
+                  "explain": "The squeeze theorem forces the middle to zero.",
+                  "work": "\\(1-e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\to0\\)"
                 },
                 {
-                  "explain": "Therefore",
-                  "work": "\\(e^{-1}\\left(1+\\cdots+\\dfrac{1}{n!}\\right)\\to1\\)"
+                  "explain": "So the product tends to one.",
+                  "work": "\\(e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\to1\\)"
                 },
                 {
-                  "explain": "Multiply by \\(e\\).",
-                  "work": "\\(1+\\dfrac{1}{1!}+\\cdots+\\dfrac{1}{n!}\\to e\\)"
+                  "explain": "Multiply through by e.",
+                  "work": "\\(1+\\dfrac{1}{1!}+\\dots+\\dfrac{1}{n!}\\to e\\)"
+                },
+                {
+                  "explain": "The limit of the series is e.",
+                  "work": "\\(e\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -36884,16 +36908,24 @@
           "hint": "Suppose the option were false: what would that say about the integrals?",
           "steps": [
             {
-              "explain": "An integral compares totals, not every point. So the “for all” statements need not hold.",
-              "work": "\\(f\\) may dip below \\(g\\), and \\(g\\) may be negative somewhere."
+              "explain": "A single point need not have f bigger everywhere.",
+              "work": "\\(f\\ \\text{may dip below }g\\)"
             },
             {
-              "explain": "Suppose instead \\(f(x)\\le g(x)\\) everywhere.",
-              "work": "\\(\\int_a^bf\\,dx\\le\\int_a^bg\\,dx\\)"
+              "explain": "Suppose f were never above g anywhere.",
+              "work": "\\(f(x)\\le g(x)\\ \\forall x\\)"
             },
             {
-              "explain": "That contradicts what is given.",
-              "work": "\\(\\exists x\\in[a,b]\\ (f(x)>g(x))\\)"
+              "explain": "Then the integrals would satisfy the reverse order.",
+              "work": "\\(\\int f\\le\\int g\\)"
+            },
+            {
+              "explain": "This contradicts the given inequality.",
+              "work": "\\(\\text{contradiction}\\)"
+            },
+            {
+              "explain": "So somewhere f must exceed g.",
+              "work": "\\(\\exists x\\in[a,b]:\\ f(x)>g(x)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -36937,20 +36969,24 @@
               "hint": "Substitute \\(u=a+b-x\\).",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(u=a+b-x,\\ du=-dx\\)"
+                  "explain": "Use the substitution u equal a plus b minus x.",
+                  "work": "\\(u=a+b-x,\\quad du=-dx\\)"
                 },
                 {
-                  "explain": "Limits swap.",
-                  "work": "\\(x=a\\Rightarrow u=b,\\quad x=b\\Rightarrow u=a\\)"
+                  "explain": "Change the limits of integration.",
+                  "work": "\\(x=a\\to u=b,\\quad x=b\\to u=a\\)"
                 },
                 {
-                  "explain": "Rewrite the right side.",
-                  "work": "\\(\\int_b^ag(u)(-du)=\\int_a^bg(u)\\,du\\)"
+                  "explain": "Substitute into the right side.",
+                  "work": "\\(\\int_{b}^{a}g(u)(-du)\\)"
                 },
                 {
-                  "explain": "\\(u\\) is a dummy variable.",
-                  "work": "\\(=\\int_a^bg(x)\\,dx\\ \\blacksquare\\)"
+                  "explain": "The minus sign swaps the limits.",
+                  "work": "\\(\\int_{a}^{b}g(u)du\\)"
+                },
+                {
+                  "explain": "Rename the variable to finish.",
+                  "work": "\\(=\\int_{a}^{b}g(x)dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -36979,24 +37015,24 @@
               "hint": "Apply part (i) with limits \\(-a\\) and \\(a\\), then add.",
               "steps": [
                 {
-                  "explain": "Call the integral \\(I\\) and replace \\(x\\) by \\(-x\\).",
-                  "work": "\\(I=\\int_{-a}^a\\dfrac{f(-x)}{1+e^{-x}}\\,dx\\)"
+                  "explain": "Replace x by negative x using part one.",
+                  "work": "\\(I=\\int_{-a}^{a}\\dfrac{f(-x)}{1+e^{-x}}dx\\)"
                 },
                 {
-                  "explain": "Use \\(f\\) even and multiply by \\(\\dfrac{e^x}{e^x}\\).",
-                  "work": "\\(I=\\int_{-a}^a\\dfrac{e^xf(x)}{e^x+1}\\,dx\\)"
+                  "explain": "The function is even, so simplify the fraction.",
+                  "work": "\\(I=\\int_{-a}^{a}\\dfrac{e^{x}f(x)}{e^{x}+1}dx\\)"
                 },
                 {
-                  "explain": "Add the two forms.",
-                  "work": "\\(2I=\\int_{-a}^af(x)\\,dx\\)"
+                  "explain": "Add this to the original integral.",
+                  "work": "\\(2I=\\int_{-a}^{a}f(x)dx\\)"
                 },
                 {
-                  "explain": "\\(f\\) is even.",
-                  "work": "\\(2I=2\\int_0^af(x)\\,dx\\)"
+                  "explain": "An even function has twice the half integral.",
+                  "work": "\\(2I=2\\int_{0}^{a}f(x)dx\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(I=\\int_0^af(x)\\,dx\\ \\blacksquare\\)"
+                  "explain": "Halve both sides to finish.",
+                  "work": "\\(I=\\int_{0}^{a}f(x)dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

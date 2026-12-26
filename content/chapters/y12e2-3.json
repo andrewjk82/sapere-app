@@ -12632,20 +12632,24 @@
               "hint": "Expand with the binomial theorem.",
               "steps": [
                 {
-                  "explain": "De Moivre.",
-                  "work": "\\((c+is)^7=\\cos7\\theta+i\\sin7\\theta\\)"
+                  "explain": "De Moivre's theorem expands the seventh power.",
+                  "work": "\\((c+is)^{7}=\\cos7\\theta+i\\sin7\\theta\\)"
                 },
                 {
-                  "explain": "Imaginary part.",
-                  "work": "\\(\\sin7\\theta=7c^6s-35c^4s^3+21c^2s^5-s^7\\)"
+                  "explain": "Take the imaginary part of the binomial expansion.",
+                  "work": "\\(\\sin7\\theta=7c^{6}s-35c^{4}s^{3}+21c^{2}s^{5}-s^{7}\\)"
                 },
                 {
-                  "explain": "Real part.",
-                  "work": "\\(\\cos7\\theta=c^7-21c^5s^2+35c^3s^4-7cs^6\\)"
+                  "explain": "Take the real part of the expansion.",
+                  "work": "\\(\\cos7\\theta=c^{7}-21c^{5}s^{2}+35c^{3}s^{4}-7cs^{6}\\)"
                 },
                 {
-                  "explain": "Divide, then divide top and bottom by \\(c^7\\).",
-                  "work": "\\(\\tan7\\theta=\\dfrac{7t-35t^3+21t^5-t^7}{1-21t^2+35t^4-7t^6}\\ \\blacksquare\\)"
+                  "explain": "Divide the first by the second, then by c to the seventh.",
+                  "work": "\\(\\tan7\\theta=\\dfrac{\\sin7\\theta}{\\cos7\\theta}\\)"
+                },
+                {
+                  "explain": "This expresses everything through t.",
+                  "work": "\\(\\tan7\\theta=\\dfrac{7t-35t^{3}+21t^{5}-t^{7}}{1-21t^{2}+35t^{4}-7t^{6}}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -12674,24 +12678,24 @@
               "hint": "Set the numerator to zero.",
               "steps": [
                 {
-                  "explain": "\\(\\tan7\\theta=0\\) when",
+                  "explain": "Set the tangent of seven theta to zero.",
                   "work": "\\(\\theta=\\dfrac{n\\pi}{7}\\)"
                 },
                 {
-                  "explain": "Then the numerator is zero.",
-                  "work": "\\(-t(t^6-21t^4+35t^2-7)=0\\)"
+                  "explain": "So the numerator must be zero.",
+                  "work": "\\(-t(t^{6}-21t^{4}+35t^{2}-7)=0\\)"
                 },
                 {
-                  "explain": "The non-zero values of \\(t\\) satisfy the sextic. Let \\(x=t^2\\).",
-                  "work": "\\(x^3-21x^2+35x-7=0\\)"
+                  "explain": "Put x equal to t squared, ignoring t zero.",
+                  "work": "\\(x^{3}-21x^{2}+35x-7=0\\)"
                 },
                 {
-                  "explain": "\\(\\tan^2\\) of \\(\\dfrac{n\\pi}{7}\\) and \\(\\dfrac{(7-n)\\pi}{7}\\) are equal, so three distinct values remain.",
-                  "work": "\\(x=\\tan^2\\dfrac{\\pi}{7},\\ \\tan^2\\dfrac{2\\pi}{7},\\ \\tan^2\\dfrac{3\\pi}{7}\\)"
+                  "explain": "The three distinct positive values are squares of tangents.",
+                  "work": "\\(\\tan^{2}\\dfrac{\\pi}{7},\\ \\tan^{2}\\dfrac{2\\pi}{7},\\ \\tan^{2}\\dfrac{3\\pi}{7}\\)"
                 },
                 {
-                  "explain": "A cubic has only three roots, so these are all of them.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "A cubic has exactly three roots, so these are all.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

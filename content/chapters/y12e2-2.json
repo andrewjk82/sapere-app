@@ -3291,16 +3291,24 @@
           "hint": "When is an “if … then” statement false?",
           "steps": [
             {
-              "explain": "Name the parts.",
-              "work": "\\(F\\): today is Friday. \\(E\\): I have a maths exam."
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(F:\\ \\text{Friday},\\quad E:\\ \\text{exam}\\)"
             },
             {
-              "explain": "The statement \\(F\\Rightarrow E\\) is false in only one case: \\(F\\) is true and \\(E\\) is false.",
+              "explain": "Negating an implication keeps the condition and denies the result.",
               "work": "\\(\\neg(F\\Rightarrow E)\\equiv F\\wedge\\neg E\\)"
             },
             {
-              "explain": "Write that in words.",
-              "work": "Today is Friday and I do not have a maths exam."
+              "explain": "Negate the second statement.",
+              "work": "\\(\\neg E:\\ \\text{no maths exam}\\)"
+            },
+            {
+              "explain": "Join them with the word and.",
+              "work": "\\(F\\wedge\\neg E\\)"
+            },
+            {
+              "explain": "This gives the required negation.",
+              "work": "\\(\\text{Friday and no maths exam}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7826,20 +7834,28 @@
           "hint": "Reverse each statement and look for a counterexample.",
           "steps": [
             {
-              "explain": "Converse of the first: if \\(a+b\\) is even then both are even. Counterexample:",
+              "explain": "A converse swaps the condition and result.",
+              "work": "\\(Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "Check the first type with a counter example.",
               "work": "\\(a=1,\\ b=3\\)"
             },
             {
-              "explain": "Converse of the second: if \\(a\\) is even then 8 divides \\(a\\). Counterexample:",
+              "explain": "Test another with a single value.",
               "work": "\\(a=2\\)"
             },
             {
-              "explain": "Converse of the fourth: if \\(a-b\\) is even then both are odd. Counterexample:",
+              "explain": "Test the pair of even numbers.",
               "work": "\\(a=4,\\ b=2\\)"
             },
             {
-              "explain": "Converse of the third: if \\(ab\\) is odd then both are odd. This is true, because one even factor makes the product even.",
+              "explain": "A product is odd only when both factors are odd.",
               "work": "\\(ab\\ \\text{odd}\\Rightarrow a,b\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "So that converse is always true.",
+              "work": "\\(\\text{odd product statement}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11262,12 +11278,24 @@
               "hint": "Swap and negate.",
               "steps": [
                 {
-                  "explain": "Contrapositive of \\(A\\Rightarrow B\\).",
+                  "explain": "Name the two parts of the statement P.",
+                  "work": "\\(A:\\ 4\\mid x^{2}+y^{2},\\quad B:\\ \\text{not both odd}\\)"
+                },
+                {
+                  "explain": "The contrapositive negates and swaps them.",
                   "work": "\\(\\neg B\\Rightarrow\\neg A\\)"
                 },
                 {
-                  "explain": "\\(\\neg B\\): both are odd. \\(\\neg A\\): not divisible by 4.",
-                  "work": "If \\(x\\) and \\(y\\) are both odd then \\(x^2+y^2\\) is not divisible by 4."
+                  "explain": "Negating not both odd gives both odd.",
+                  "work": "\\(\\neg B:\\ x,y\\ \\text{odd}\\)"
+                },
+                {
+                  "explain": "Negate the divisibility statement.",
+                  "work": "\\(\\neg A:\\ 4\\nmid x^{2}+y^{2}\\)"
+                },
+                {
+                  "explain": "Put these together in order.",
+                  "work": "\\(x,y\\ \\text{odd}\\Rightarrow4\\nmid x^{2}+y^{2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11305,24 +11333,24 @@
               "hint": "Write two odd numbers algebraically.",
               "steps": [
                 {
-                  "explain": "Let both be odd.",
-                  "work": "\\(x=2k+1,\\ y=2j+1,\\quad k,j\\in\\mathbb{Z}\\)"
+                  "explain": "Write each odd number in terms of an integer.",
+                  "work": "\\(x=2k+1,\\quad y=2j+1\\)"
                 },
                 {
-                  "explain": "Square and add.",
-                  "work": "\\(x^2+y^2=4k^2+4k+1+4j^2+4j+1\\)"
+                  "explain": "Square both and add them.",
+                  "work": "\\(x^{2}+y^{2}=4k^{2}+4k+1+4j^{2}+4j+1\\)"
                 },
                 {
-                  "explain": "Factor out 4.",
-                  "work": "\\(=4(k^2+k+j^2+j)+2\\)"
+                  "explain": "Collect the multiples of four.",
+                  "work": "\\(=4(k^{2}+k+j^{2}+j)+2\\)"
                 },
                 {
-                  "explain": "This leaves remainder 2 on division by 4.",
-                  "work": "\\(4\\nmid x^2+y^2\\)"
+                  "explain": "The remainder on dividing by four is two.",
+                  "work": "\\(4\\nmid x^{2}+y^{2}\\)"
                 },
                 {
-                  "explain": "The contrapositive is true, so \\(P\\) is true.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "The contrapositive is true, so P is true.",
+                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -11351,16 +11379,24 @@
               "hint": "Check the three parity cases.",
               "steps": [
                 {
-                  "explain": "Both odd gives remainder 2.",
-                  "work": "\\(\\text{not divisible}\\)"
+                  "explain": "Both odd gives a remainder of two.",
+                  "work": "\\(\\text{odd, odd}\\to\\text{not divisible}\\)"
                 },
                 {
-                  "explain": "One odd, one even gives an odd sum.",
-                  "work": "\\(\\text{not divisible}\\)"
+                  "explain": "One odd and one even gives an odd sum of squares.",
+                  "work": "\\(\\text{odd, even}\\to\\text{not divisible}\\)"
                 },
                 {
-                  "explain": "Both even gives a multiple of 4.",
-                  "work": "\\((2k)^2+(2j)^2=4(k^2+j^2)\\)"
+                  "explain": "Both even gives a multiple of four.",
+                  "work": "\\((2k)^{2}+(2j)^{2}=4(k^{2}+j^{2})\\)"
+                },
+                {
+                  "explain": "So only one case is divisible by four.",
+                  "work": "\\(x,y\\ \\text{even}\\)"
+                },
+                {
+                  "explain": "The condition is that both numbers are even.",
+                  "work": "\\(x\\ \\text{and}\\ y\\ \\text{even}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -18358,28 +18394,28 @@
           "hint": "Look at LHS minus RHS as a single fraction.",
           "steps": [
             {
-              "explain": "Subtract.",
-              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{4}{a+b}\\)"
+              "explain": "Subtract the right side from the left side.",
+              "work": "\\(\\dfrac1a+\\dfrac1b-\\dfrac{4}{a+b}\\)"
             },
             {
-              "explain": "Common denominator.",
-              "work": "\\(=\\dfrac{b(a+b)+a(a+b)-4ab}{ab(a+b)}\\)"
+              "explain": "Use the common denominator of all three terms.",
+              "work": "\\(\\dfrac{b(a+b)+a(a+b)-4ab}{ab(a+b)}\\)"
             },
             {
-              "explain": "Expand the top.",
-              "work": "\\(=\\dfrac{a^2-2ab+b^2}{ab(a+b)}\\)"
+              "explain": "Expand and collect the numerator.",
+              "work": "\\(=\\dfrac{a^{2}-2ab+b^{2}}{ab(a+b)}\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\(=\\dfrac{(a-b)^2}{ab(a+b)}\\)"
+              "explain": "The numerator is a perfect square.",
+              "work": "\\(=\\dfrac{(a-b)^{2}}{ab(a+b)}\\)"
             },
             {
-              "explain": "Top is a square and the bottom is positive.",
+              "explain": "Positive numbers make the whole fraction non negative.",
               "work": "\\(\\ge0\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}\\ge\\dfrac{4}{a+b}\\ \\blacksquare\\)"
+              "explain": "This proves the inequality.",
+              "work": "\\(\\dfrac1a+\\dfrac1b\\ge\\dfrac{4}{a+b}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

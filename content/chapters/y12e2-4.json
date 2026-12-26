@@ -3352,12 +3352,24 @@
           "hint": "Velocity is the change in displacement divided by the time.",
           "steps": [
             {
-              "explain": "Change in displacement: final minus initial.",
-              "work": "\\((-\\underset{\\sim}{i}+5\\underset{\\sim}{j})-(3\\underset{\\sim}{i}+\\underset{\\sim}{j})=-4\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\)"
+              "explain": "Find the change in displacement between the times.",
+              "work": "\\((-i+5j)-(3i+j)=-4i+4j\\)"
             },
             {
-              "explain": "Divide by the 2 seconds.",
-              "work": "\\(v=\\dfrac{-4\\underset{\\sim}{i}+4\\underset{\\sim}{j}}{2}=-2\\underset{\\sim}{i}+2\\underset{\\sim}{j}\\)"
+              "explain": "Velocity is the change divided by time.",
+              "work": "\\(v=\\dfrac{-4i+4j}{2}\\)"
+            },
+            {
+              "explain": "The time interval is two seconds.",
+              "work": "\\(\\Delta t=2\\)"
+            },
+            {
+              "explain": "Divide each component by two.",
+              "work": "\\(v=-2i+2j\\)"
+            },
+            {
+              "explain": "Check that two seconds of this gives the change.",
+              "work": "\\(2(-2i+2j)=-4i+4j\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9293,12 +9305,24 @@
               "hint": "A point and a direction.",
               "steps": [
                 {
-                  "explain": "Direction.",
-                  "work": "\\(\\overrightarrow{AB}=B-A=(1,-1,1)\\)"
+                  "explain": "A line through two points uses their difference.",
+                  "work": "\\(\\overrightarrow{AB}=B-A\\)"
                 },
                 {
-                  "explain": "Use point \\(A\\).",
-                  "work": "\\(\\underset{\\sim}{r}=(-2,4,7)+\\lambda(1,-1,1)\\)"
+                  "explain": "Subtract the components of A from B.",
+                  "work": "\\(\\overrightarrow{AB}=(1,-1,1)\\)"
+                },
+                {
+                  "explain": "Use A as the point on the line.",
+                  "work": "\\(r=(-2,4,7)+\\lambda(1,-1,1)\\)"
+                },
+                {
+                  "explain": "Check that lambda one gives B.",
+                  "work": "\\((-1,3,8)\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "State the vector equation.",
+                  "work": "\\(r=(-2,4,7)+\\lambda(1,-1,1)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9336,20 +9360,24 @@
               "hint": "Use the two vectors starting at \\(B\\).",
               "steps": [
                 {
-                  "explain": "Vectors from \\(B\\).",
+                  "explain": "Form the vectors from B to P and A.",
                   "work": "\\(\\overrightarrow{BP}=(1,-1,-5),\\quad\\overrightarrow{BA}=(-1,1,-1)\\)"
                 },
                 {
-                  "explain": "Dot product.",
-                  "work": "\\(-1-1+5=3\\)"
+                  "explain": "Take the scalar product of the two.",
+                  "work": "\\(\\overrightarrow{BP}\\cdot\\overrightarrow{BA}=-1-1+5=3\\)"
                 },
                 {
-                  "explain": "Lengths.",
+                  "explain": "Find the length of each vector.",
                   "work": "\\(|BP|=\\sqrt{27}=3\\sqrt3,\\quad|BA|=\\sqrt3\\)"
                 },
                 {
-                  "explain": "Cosine.",
-                  "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt3\\cdot\\sqrt3}=\\dfrac{1}{3}\\ \\blacksquare\\)"
+                  "explain": "Substitute into the cosine formula.",
+                  "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt3\\times\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Simplify to the required value.",
+                  "work": "\\(\\cos\\theta=\\dfrac13\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9378,12 +9406,24 @@
               "hint": "Parallel lines share a direction.",
               "steps": [
                 {
-                  "explain": "Same direction as \\(\\ell_1\\).",
-                  "work": "\\((1,-1,1)\\)"
+                  "explain": "Parallel lines share a direction vector.",
+                  "work": "\\(d=(1,-1,1)\\)"
                 },
                 {
-                  "explain": "Through \\(P\\).",
-                  "work": "\\(\\underset{\\sim}{r}=(0,2,3)+\\mu(1,-1,1)\\)"
+                  "explain": "The second line passes through point P.",
+                  "work": "\\(P=(0,2,3)\\)"
+                },
+                {
+                  "explain": "Use a different parameter for the second line.",
+                  "work": "\\(r=(0,2,3)+\\mu(1,-1,1)\\)"
+                },
+                {
+                  "explain": "Check that mu equal zero gives P.",
+                  "work": "\\((0,2,3)\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "State the vector equation.",
+                  "work": "\\(r=(0,2,3)+\\mu(1,-1,1)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9421,22 +9461,26 @@
               "hint": "How many direction vectors long is \\(AB\\)?",
               "steps": [
                 {
-                  "explain": "Length of \\(AB\\).",
+                  "explain": "Find the length of AB first.",
                   "work": "\\(|AB|=\\sqrt3\\)"
                 },
                 {
-                  "explain": "The direction vector also has length \\(\\sqrt3\\), so",
-                  "work": "\\(\\mu=\\pm1\\)"
-                },
-                {
-                  "explain": "\\(\\mu=1\\) gives a positive \\(x\\)-coordinate.",
-                  "work": "\\(C=(1,1,4)\\)",
+                  "explain": "Points on the second line are a distance mu root three away.",
+                  "work": "\\(|\\mu|\\sqrt3=\\sqrt3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"380.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₂</text><text x=\"394.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₁</text><circle cx=\"70.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"160.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"250.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"160.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"250.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
                 },
                 {
-                  "explain": "\\(\\mu=-1\\).",
+                  "explain": "So mu is plus or minus one.",
+                  "work": "\\(\\mu=\\pm1\\)"
+                },
+                {
+                  "explain": "The positive x coordinate belongs to C.",
+                  "work": "\\(C=(1,1,4)\\)"
+                },
+                {
+                  "explain": "The other value gives D.",
                   "work": "\\(D=(-1,3,2)\\)"
                 },
                 {
@@ -9475,32 +9519,32 @@
               "hint": "Find the two parallel sides and the distance between the lines.",
               "steps": [
                 {
-                  "explain": "Parallel sides.",
+                  "explain": "Find both parallel sides of the trapezium.",
                   "work": "\\(AB=\\sqrt3,\\quad CD=2\\sqrt3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"380.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₂</text><text x=\"394.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₁</text><circle cx=\"70.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"160.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"250.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"160.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"250.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
                 },
                 {
-                  "explain": "\\(\\overrightarrow{AP}=(2,-2,-4)\\) is perpendicular to the direction.",
-                  "work": "\\(2+2-4=0\\)"
+                  "explain": "The sides are parallel as they share a direction.",
+                  "work": "\\((1,-1,1)\\)"
                 },
                 {
-                  "explain": "So the height is its length.",
-                  "work": "\\(h=|AP|=\\sqrt{24}=2\\sqrt6\\)",
+                  "explain": "Find the height from the perpendicular distance.",
+                  "work": "\\(h=\\sqrt{27}\\times\\dfrac{2\\sqrt2}{3}=2\\sqrt6\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"380.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₂</text><text x=\"394.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₁</text><circle cx=\"70.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"160.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"250.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"160.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"250.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"160.0,150.0 170.0,150.0 170.0,160.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"134.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = √24</text><text x=\"115.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"205.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"205.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text></svg>"
                   }
                 },
                 {
-                  "explain": "Trapezium area.",
-                  "work": "\\(\\dfrac{1}{2}(\\sqrt3+2\\sqrt3)(2\\sqrt6)\\)",
+                  "explain": "Apply the trapezium area formula.",
+                  "work": "\\(\\dfrac12(\\sqrt3+2\\sqrt3)(2\\sqrt6)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" width=\"100%\" height=\"auto\" style=\"max-width:410px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"380.0\" y2=\"160.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₂</text><text x=\"394.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ₁</text><circle cx=\"70.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"160.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"250.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"160.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"250.0\" cy=\"160.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"160.0,150.0 170.0,150.0 170.0,160.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"134.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = √24</text><text x=\"115.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"205.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"205.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text></svg>"
                   }
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Multiply the surds and simplify.",
                   "work": "\\(=3\\sqrt{18}=9\\sqrt2\\)"
                 },
                 {
@@ -13617,24 +13661,28 @@
           "hint": "Both dot products with the unknown vector must be zero.",
           "steps": [
             {
-              "explain": "Let the vector be \\((a,b,c)\\). First condition.",
+              "explain": "Let the vector be a, b, c and use two dot products.",
               "work": "\\(3a-2b+c=0\\)"
             },
             {
-              "explain": "Second condition.",
+              "explain": "Write the second condition.",
               "work": "\\(4a+2b-5c=0\\)"
             },
             {
-              "explain": "Add to remove \\(b\\).",
-              "work": "\\(7a-4c=0\\Rightarrow a=\\dfrac{4c}{7}\\)"
+              "explain": "Add the two equations to remove b.",
+              "work": "\\(7a-4c=0,\\quad a=\\dfrac{4c}{7}\\)"
             },
             {
-              "explain": "Choose \\(c=14\\) to avoid fractions.",
-              "work": "\\(a=8\\)"
+              "explain": "Choose c equal fourteen to clear fractions.",
+              "work": "\\(a=8,\\quad c=14\\)"
             },
             {
-              "explain": "Find \\(b\\).",
-              "work": "\\(2b=3(8)+14=38\\Rightarrow b=19\\)"
+              "explain": "Substitute to find b.",
+              "work": "\\(2b=3(8)+14=38,\\quad b=19\\)"
+            },
+            {
+              "explain": "State the perpendicular vector.",
+              "work": "\\(8i+19j+14k\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16526,23 +16574,27 @@
           "hint": "A tangent is perpendicular to the radius.",
           "steps": [
             {
-              "explain": "The radius to the point.",
-              "work": "\\(\\overrightarrow{OP}=-3\\underset{\\sim}{i}+4\\underset{\\sim}{j}\\)",
+              "explain": "The radius to the point of contact is OP.",
+              "work": "\\(\\overrightarrow{OP}=-3i+4j\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-4.0\" y1=\"140.0\" x2=\"297.6\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"304.0,140.0 296.0,143.2 296.0,136.8\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"272.0\" x2=\"150.0\" y2=\"14.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 153.2,16.0 146.8,16.0\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"150.0\" y=\"0.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"150\" cy=\"140\" r=\"110\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"84.0\" y2=\"52.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"101.5\" x2=\"172.0\" y2=\"-14.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"84.0\" cy=\"52.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"58.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, 4)</text><text x=\"270.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"30.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text></svg>"
               }
             },
             {
-              "explain": "A perpendicular direction: swap the components and change one sign.",
-              "work": "\\(d=4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)"
+              "explain": "The tangent is perpendicular to this radius.",
+              "work": "\\(d=4i+3j\\)"
             },
             {
-              "explain": "Check.",
-              "work": "\\((-3)(4)+(4)(3)=0\\)"
+              "explain": "Check the scalar product is zero.",
+              "work": "\\((-3)(4)+(4)(3)=0\\ \\checkmark\\)"
             },
             {
-              "explain": "Line through \\(P\\) in that direction.",
-              "work": "\\(\\underset{\\sim}{r}=(-3\\underset{\\sim}{i}+4\\underset{\\sim}{j})+\\lambda(4\\underset{\\sim}{i}+3\\underset{\\sim}{j})\\)"
+              "explain": "The tangent passes through the point P.",
+              "work": "\\(P=(-3,4)\\)"
+            },
+            {
+              "explain": "Write the vector equation of the line.",
+              "work": "\\(r=(-3i+4j)+\\lambda(4i+3j)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -23801,20 +23853,24 @@
           "hint": "The projection onto \\(b\\) points along \\(b\\).",
           "steps": [
             {
-              "explain": "Formula.",
-              "work": "\\(\\text{proj}_{b}a=\\dfrac{a\\cdot b}{|b|^2}\\,b\\)"
+              "explain": "The projection onto b uses a scalar factor.",
+              "work": "\\(\\text{proj}=\\dfrac{a\\cdot b}{|b|^{2}}\\,b\\)"
             },
             {
-              "explain": "Dot product.",
-              "work": "\\(a\\cdot b=(3)(2)+(-4)(2)+(12)(-1)\\)\n\\(=6-8-12=-14\\)"
+              "explain": "Multiply matching components of a and b.",
+              "work": "\\(a\\cdot b=6-8-12=-14\\)"
             },
             {
-              "explain": "Length of \\(b\\) squared.",
-              "work": "\\(|b|^2=2^2+2^2+(-1)^2=9\\)"
+              "explain": "Square the length of b.",
+              "work": "\\(|b|^{2}=4+4+1=9\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(\\text{proj}_{b}a=-\\dfrac{14}{9}(2\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k})\\)"
+              "explain": "Substitute both values into the formula.",
+              "work": "\\(\\text{proj}=-\\dfrac{14}{9}b\\)"
+            },
+            {
+              "explain": "Write the result with components.",
+              "work": "\\(-\\dfrac{14}{9}(2i+2j-k)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
