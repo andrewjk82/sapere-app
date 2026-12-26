@@ -1192,7 +1192,7 @@
             },
             {
               "explain": "Multiply the two factors that were taken out.",
-              "work": "\\((-\\alpha)(-\\beta)=\\alpha\\beta=1\\)"
+              "work": "\\(\\begin{aligned}(-\\alpha)(-\\beta)=\\alpha\\beta=1\\\\ (Z-\\alpha)(Z-\\beta)=1\\times\\left(1-\\dfrac{Z}{\\alpha}\\right)\\left(1-\\dfrac{Z}{\\beta}\\right)\\end{aligned}\\)"
             },
             {
               "explain": "So only the two brackets remain.",
@@ -1242,7 +1242,7 @@
             },
             {
               "explain": "Choose \\(Z=\\alpha\\) so that the second term disappears. Remember that \\(\\dfrac{1}{\\beta}=\\alpha\\).",
-              "work": "\\(1-2x\\alpha=A(1-\\alpha^{2})\\)"
+              "work": "\\(\\begin{aligned}Z=\\alpha:\\ 1-2x\\alpha=A\\left(1-\\dfrac{\\alpha}{\\beta}\\right)\\\\ \\beta=\\dfrac{1}{\\alpha}:\\ \\ 1-2x\\alpha=A(1-\\alpha^{2})\\end{aligned}\\)"
             },
             {
               "explain": "Because \\(\\alpha\\) is a root of the quadratic, its square can be replaced.",
@@ -1254,11 +1254,11 @@
             },
             {
               "explain": "Cancel the common factor, which is not zero.",
-              "work": "\\(A=\\dfrac{1}{2}\\)"
+              "work": "\\(\\begin{aligned}1-2x\\alpha=A\\cdot 2(1-2x\\alpha)\\\\ A=\\dfrac{1}{2}\\end{aligned}\\)"
             },
             {
               "explain": "The other constant follows in the same way. Check with \\(Z=0\\).",
-              "work": "\\(B=\\dfrac{1}{2},\\qquad A+B=1\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}Z=0:\\ 1=A+B\\\\ B=1-\\dfrac{1}{2}=\\dfrac{1}{2}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B and C do not satisfy \\(A+B=1\\) (put \\(Z=0\\)); D has \\(A+B=2\\).",
@@ -9361,7 +9361,7 @@
             },
             {
               "explain": "Evaluate the powers of \\(2\\cos\\theta\\).",
-              "work": "\\(2\\cos 5\\theta=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\)"
+              "work": "\\(\\begin{aligned}(2\\cos\\theta)^{5}=32\\cos^{5}\\theta\\\\ 5(2\\cos\\theta)^{3}=40\\cos^{3}\\theta,\\qquad 5(2\\cos\\theta)=10\\cos\\theta\\\\ 2\\cos 5\\theta=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\end{aligned}\\)"
             },
             {
               "explain": "Divide every term by two to finish.",
@@ -9407,7 +9407,7 @@
           "steps": [
             {
               "explain": "Substitute \\(x=\\cos\\theta\\) and use part (i) to shorten the polynomial.",
-              "work": "\\(16x^{5}-20x^{3}+5x-1=\\cos 5\\theta-1\\)"
+              "work": "\\(\\begin{aligned}16x^{5}-20x^{3}+5x-1=0,\\qquad x=\\cos\\theta\\\\ \\Rightarrow\\cos 5\\theta-1=0\\end{aligned}\\)"
             },
             {
               "explain": "So the equation to solve becomes a simple trigonometric equation.",
@@ -9478,11 +9478,11 @@
             },
             {
               "explain": "Divide using synthetic division with the coefficients of the quintic.",
-              "work": "\\(16,\\ 0,\\ -20,\\ 0,\\ 5,\\ -1\\)"
+              "work": "\\(\\text{divide by }(x-1),\\ \\text{coefficients: }16,\\ 0,\\ -20,\\ 0,\\ 5,\\ -1\\)"
             },
             {
               "explain": "Bring down the first number, then multiply by one and add repeatedly.",
-              "work": "\\(16,\\ 16,\\ -4,\\ -4,\\ 1,\\ \\text{remainder }0\\)"
+              "work": "\\(\\begin{aligned}\\text{bring down }16;\\ 16\\times 1=16,\\ 0+16=16\\\\ -20+16=-4,\\quad 0-4=-4,\\quad 5-4=1,\\quad -1+1=0\\\\ 16,\\ 16,\\ -4,\\ -4,\\ 1,\\ \\text{remainder }0\\end{aligned}\\)"
             },
             {
               "explain": "The results are the coefficients of the quotient.",
@@ -9535,7 +9535,7 @@
           "steps": [
             {
               "explain": "Expand the square on the right side, including all the cross terms.",
-              "work": "\\(16x^{4}+8bx^{3}+(b^{2}+8c)x^{2}+2bcx+c^{2}\\)"
+              "work": "\\(\\begin{aligned}(4x^{2}+bx+c)^{2}\\\\ =16x^{4}+8bx^{3}+(b^{2}+8c)x^{2}+2bcx+c^{2}\\end{aligned}\\)"
             },
             {
               "explain": "Match the coefficients of the cubed term.",
@@ -9547,7 +9547,7 @@
             },
             {
               "explain": "Use the coefficient of \\(x\\) to choose the correct sign.",
-              "work": "\\(2bc=-4,\\qquad c=-1\\)"
+              "work": "\\(\\begin{aligned}2bc=-4,\\qquad 2(2)c=-4\\\\ c=-1\\end{aligned}\\)"
             },
             {
               "explain": "Check with the remaining coefficient.",
@@ -9604,11 +9604,11 @@
             },
             {
               "explain": "Solve the quadratic with the formula.",
-              "work": "\\(x=\\dfrac{-2\\pm\\sqrt{4+16}}{8}\\)"
+              "work": "\\(\\begin{aligned}x=\\dfrac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}=\\dfrac{-2\\pm\\sqrt{4-4(4)(-1)}}{8}\\\\ =\\dfrac{-2\\pm\\sqrt{20}}{8}\\end{aligned}\\)"
             },
             {
               "explain": "Simplify the square root and cancel the common factor.",
-              "work": "\\(x=\\dfrac{-1\\pm\\sqrt{5}}{4}\\)"
+              "work": "\\(\\begin{aligned}\\sqrt{20}=2\\sqrt{5}\\\\ x=\\dfrac{-2\\pm 2\\sqrt{5}}{8}=\\dfrac{-1\\pm\\sqrt{5}}{4}\\end{aligned}\\)"
             },
             {
               "explain": "The smaller angle is in the first quadrant, so its cosine is the positive value.",
@@ -16424,7 +16424,7 @@
             },
             {
               "explain": "Raise to the powers. The even power removes the sign and the odd power keeps it.",
-              "work": "\\(\\begin{aligned}(-\\omega)^{2020}(-\\omega^{2})^{2021}\\\\ =\\omega^{2020}\\times(-\\omega^{4042})\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}(-\\omega)^{2020}=\\omega^{2020}\\quad\\text{(even power)}\\\\ (-\\omega^{2})^{2021}=-\\omega^{4042}\\quad\\text{(odd power)}\\\\ \\text{product}=-\\omega^{2020}\\,\\omega^{4042}\\end{aligned}\\)"
             },
             {
               "explain": "Reduce each power using the remainder after dividing the index by \\(3\\).",
@@ -16432,7 +16432,7 @@
             },
             {
               "explain": "Multiply, then write the answer in the form used by the options.",
-              "work": "\\(\\omega\\times(-\\omega)=-\\omega^{2}=-\\dfrac{1}{\\omega}\\)"
+              "work": "\\(\\begin{aligned}-\\,\\omega^{2020}\\,\\omega^{4042}=-\\omega\\times\\omega=-\\omega^{2}\\\\ \\omega^{3}=1:\\ \\ -\\omega^{2}=-\\dfrac{1}{\\omega}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B and C come from reducing a power wrongly (e.g. treating \\(\\left(-\\omega^{2}\\right)^{2021}\\) as \\(\\omega\\)); D would need the whole product to equal 1, which it does not.",

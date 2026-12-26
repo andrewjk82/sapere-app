@@ -20671,7 +20671,7 @@
             },
             {
               "explain": "Both bonds have the same length.",
-              "work": "\\(|\\overrightarrow{NA}|=|\\overrightarrow{NB}|=\\dfrac{\\sqrt{3}}{2}\\)"
+              "work": "\\(\\begin{aligned}|\\overrightarrow{NA}|=\\sqrt{\\dfrac{1}{4}+\\dfrac{1}{4}+\\dfrac{1}{4}}=\\dfrac{\\sqrt{3}}{2}\\\\ |\\overrightarrow{NB}|=\\dfrac{\\sqrt{3}}{2}\\end{aligned}\\)"
             },
             {
               "explain": "Put these into the angle formula \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\).",
@@ -28519,7 +28519,7 @@
             },
             {
               "explain": "Simplify each component separately.",
-              "work": "\\(\\begin{aligned}\\text{first: }b^{2}-ab=-b(a-b)\\\\ \\text{second: }a-b\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\text{first component: }(1+b^{2})-(1+ab)=b^{2}-ab=-b(a-b)\\\\ \\text{second: }a(1+b^{2})-b(1+ab)=a+ab^{2}-b-ab^{2}=a-b\\end{aligned}\\)"
             },
             {
               "explain": "Take out the common factor and find the length of what is left.",
@@ -28527,7 +28527,7 @@
             },
             {
               "explain": "Divide by \\(|u|=\\sqrt{1+b^{2}}\\), so the square roots cancel.",
-              "work": "\\(A=|a-b|\\)"
+              "work": "\\(\\begin{aligned}A=\\dfrac{|a-b|\\sqrt{1+b^{2}}}{|u|},\\qquad|u|=\\sqrt{1+b^{2}}\\\\ A=|a-b|\\end{aligned}\\)"
             },
             {
               "explain": "The diagram shows \\(\\alpha\\) larger than \\(\\beta\\), so the difference is positive.",
@@ -33383,11 +33383,11 @@
             },
             {
               "explain": "Add the first components of all four vectors.",
-              "work": "\\((1-p)+(-p)+(-p)+(1-p)=2-4p\\)"
+              "work": "\\(\\begin{aligned}x:\\ (1-p)+(-p)+(-p)+(1-p)\\\\ =2-4p\\end{aligned}\\)"
             },
             {
               "explain": "The other two components add up in the same pattern.",
-              "work": "\\(2-4q,\\qquad 2-4r\\)"
+              "work": "\\(\\begin{aligned}y:\\ (-q)+(1-q)+(-q)+(1-q)=2-4q\\\\ z:\\ (-r)+(-r)+(1-r)+(1-r)=2-4r\\end{aligned}\\)"
             },
             {
               "explain": "The question says the total is the zero vector, so each component is zero.",

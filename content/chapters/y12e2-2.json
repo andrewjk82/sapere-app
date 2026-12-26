@@ -9649,7 +9649,7 @@
             },
             {
               "explain": "Factorise using \\(a^{2}-b^{2}=(a-b)(a+b)\\).",
-              "work": "\\(4^{n}-1=(4^{k}-1)(4^{k}+1)\\)"
+              "work": "\\(\\begin{aligned}4^{n}-1=(4^{k}-1)(4^{k}+1)\\\\ k=1:\\ 4^{2}-1=15=3\\times 5\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Both factors are bigger than one, so the number has a proper factor.",
@@ -15274,7 +15274,7 @@
             },
             {
               "explain": "Group the terms in pairs and take out a factor from each pair.",
-              "work": "\\(=a^{2}(a-b)-b^{2}(a-b)\\)"
+              "work": "\\(\\begin{aligned}a^{3}-a^{2}b=a^{2}(a-b)\\\\ b^{3}-ab^{2}=-b^{2}(a-b)\\\\ =a^{2}(a-b)-b^{2}(a-b)\\end{aligned}\\)"
             },
             {
               "explain": "Both groups contain the same bracket, so take it out.",
@@ -15282,7 +15282,7 @@
             },
             {
               "explain": "Factorise the difference of two squares.",
-              "work": "\\(=(a-b)^{2}(a+b)\\)"
+              "work": "\\(\\begin{aligned}a^{2}-b^{2}=(a-b)(a+b)\\\\ (a-b)(a-b)(a+b)=(a-b)^{2}(a+b)\\end{aligned}\\)"
             },
             {
               "explain": "A square is never negative, and the sum of two positive numbers is positive.",
@@ -15344,15 +15344,15 @@
             },
             {
               "explain": "Call the sum of the cubes \\(K\\) and put both bounds into the expansion.",
-              "work": "\\((a+b+c)^{3}\\le K+3(2K)+2K\\)"
+              "work": "\\(\\begin{aligned}K=a^{3}+b^{3}+c^{3},\\qquad a^{2}b+\\dots+c^{2}b\\le 2K,\\qquad 6abc\\le 2K\\\\ (a+b+c)^{3}=K+3(a^{2}b+\\dots+c^{2}b)+6abc\\\\ (a+b+c)^{3}\\le K+3(2K)+2K\\end{aligned}\\)"
             },
             {
               "explain": "Add up the copies of \\(K\\).",
-              "work": "\\((a+b+c)^{3}\\le 9K\\)"
+              "work": "\\(\\begin{aligned}K+6K+2K=9K\\\\ (a+b+c)^{3}\\le 9K\\end{aligned}\\)"
             },
             {
               "explain": "Divide both sides by twenty seven and join the two parts.",
-              "work": "\\(abc\\le\\left(\\dfrac{a+b+c}{3}\\right)^{3}\\le\\dfrac{a^{3}+b^{3}+c^{3}}{3}\\quad\\blacksquare\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{(a+b+c)^{3}}{27}\\le\\dfrac{9K}{27}=\\dfrac{K}{3}\\\\ a+b+c\\ge 3\\sqrt[3]{abc}\\ \\Rightarrow\\ abc\\le\\left(\\dfrac{a+b+c}{3}\\right)^{3}\\\\ abc\\le\\left(\\dfrac{a+b+c}{3}\\right)^{3}\\le\\dfrac{a^{3}+b^{3}+c^{3}}{3}\\quad\\blacksquare\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B replaces \\(6abc\\) by 0 (which makes the bound too small: not allowed); C reverses the inequality of part (i); D skips the work for the right-hand inequality and the left one is not identical to the assumption (it needs cubing).",
@@ -22223,7 +22223,7 @@
             },
             {
               "explain": "The recurrence says that this combination is zero from the squared term onwards.",
-              "work": "\\(T_{k}-4xT_{k-1}+T_{k-2}=0\\quad(k\\ge 2)\\)"
+              "work": "\\(\\begin{aligned}Z^{k}:\\ T_{k}-4xT_{k-1}+T_{k-2}\\\\ T_{k}=4xT_{k-1}-T_{k-2}\\ \\Rightarrow\\ T_{k}-4xT_{k-1}+T_{k-2}=0\\end{aligned}\\)"
             },
             {
               "explain": "Only the constant term and the term in \\(Z\\) are left. First the constant.",
@@ -22235,7 +22235,7 @@
             },
             {
               "explain": "So the whole product is very short.",
-              "work": "\\((1-4xZ+Z^{2})F(Z)=1-2xZ\\)"
+              "work": "\\(\\begin{aligned}\\text{constant term: }T_{0}=1,\\quad Z\\text{ term: }-2x\\\\ (1-4xZ+Z^{2})F(Z)=1-2xZ\\end{aligned}\\)"
             },
             {
               "explain": "Divide by the quadratic to get the formula for the series.",
@@ -22351,7 +22351,7 @@
             },
             {
               "explain": "Add the two coefficients of this power.",
-              "work": "\\(A\\left(\\dfrac{1}{\\alpha}\\right)^{k}+B\\left(\\dfrac{1}{\\beta}\\right)^{k}\\)"
+              "work": "\\(\\text{coefficient of }Z^{k}:\\ A\\left(\\dfrac{1}{\\alpha}\\right)^{k}+B\\left(\\dfrac{1}{\\beta}\\right)^{k}\\)"
             },
             {
               "explain": "By its definition, the series has \\(T_{k}(x)\\) as this coefficient.",
@@ -22409,11 +22409,11 @@
             },
             {
               "explain": "Check the formula at \\(k=0\\).",
-              "work": "\\(\\dfrac{1}{2}+\\dfrac{1}{2}=1=T_{0}\\ \\checkmark\\)"
+              "work": "\\(k=0:\\ \\dfrac{1}{2}(1)+\\dfrac{1}{2}(1)=1=T_{0}\\ \\checkmark\\)"
             },
             {
               "explain": "Check the formula at \\(k=1\\), using the sum and product of the roots.",
-              "work": "\\(\\dfrac{1}{2}\\cdot\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=2x=T_{1}\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}k=1:\\ \\dfrac{1}{2}\\left(\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}\\right)=\\dfrac{1}{2}\\cdot\\dfrac{\\alpha+\\beta}{\\alpha\\beta}\\\\ \\alpha+\\beta=4x,\\ \\alpha\\beta=1:\\ \\ \\dfrac{4x}{2}=2x=T_{1}\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B omits the factor \\(\\dfrac{1}{2}\\) (then \\(T_{0}=2\\), but \\(T_{0}=1\\)); C has a minus sign (then \\(T_{0}=0\\)); D has the power \\(k-1\\) (then \\(T_{0}\\) would be \\(\\dfrac{1}{2}(\\alpha+\\beta)\\), not 1).",
@@ -22463,7 +22463,7 @@
             },
             {
               "explain": "Divide the top and the bottom by the largest power, which is \\(\\alpha^{n}\\).",
-              "work": "\\(=\\dfrac{\\alpha+\\beta\\left(\\dfrac{\\beta}{\\alpha}\\right)^{n}}{1+\\left(\\dfrac{\\beta}{\\alpha}\\right)^{n}}\\)"
+              "work": "\\(\\begin{aligned}\\text{divide top and bottom by }\\alpha^{n}:\\\\ \\dfrac{\\alpha+\\beta\\left(\\dfrac{\\beta}{\\alpha}\\right)^{n}}{1+\\left(\\dfrac{\\beta}{\\alpha}\\right)^{n}}\\end{aligned}\\)"
             },
             {
               "explain": "For \\(x>1\\) one root is bigger than one and the other is smaller than one.",
@@ -27622,7 +27622,7 @@
             },
             {
               "explain": "The area under the curve lies between the areas of these two rectangles.",
-              "work": "\\(\\dfrac{1}{m+1}<\\int_{m}^{m+1}\\dfrac{dx}{x}<\\dfrac{1}{m}\\)",
+              "work": "\\(\\begin{aligned}\\text{width of strip}=1\\\\ \\dfrac{1}{m+1}\\times 1<\\int_{m}^{m+1}\\dfrac{dx}{x}<\\dfrac{1}{m}\\times 1\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 235\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\"><polygon points=\"150.0,200.0 150.0,93.3 159.0,96.8 168.0,100.0 177.0,103.0 186.0,105.9 195.0,108.6 204.0,111.1 213.0,113.5 222.0,115.8 231.0,117.9 240.0,120.0 249.0,122.0 258.0,123.8 267.0,125.6 276.0,127.3 285.0,128.9 294.0,130.4 303.0,131.9 312.0,133.3 321.0,134.7 330.0,136.0 330.0,200.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"0\"/><line x1=\"12.0\" y1=\"200.0\" x2=\"378.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"378.0,200.0 368.9,195.9 368.9,204.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"40.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 35.9,21.1 44.1,21.1\" fill=\"#1e293b\"/><text x=\"376.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"56.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"69.0,47.6 79.8,55.9 90.6,63.2 101.4,69.9 112.2,76.0 123.0,81.5 133.8,86.5 144.6,91.2 155.4,95.4 166.2,99.4 177.0,103.0 187.8,106.4 198.6,109.6 209.4,112.6 220.2,115.3 231.0,117.9 241.8,120.4 252.6,122.7 263.4,124.9 274.2,126.9 285.0,128.9 295.8,130.7 306.6,132.5 317.4,134.2 328.2,135.7 339.0,137.3 349.8,138.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"150.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m</text><text x=\"330.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m + 1</text><text x=\"95.0\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = 1/x</text></svg>"
               }
@@ -27671,14 +27671,14 @@
           "steps": [
             {
               "explain": "Add the left inequality of part (i) for \\(m=1\\) up to \\(m=k-1\\).",
-              "work": "\\(\\dfrac{1}{2}+\\dfrac{1}{3}+\\dots+\\dfrac{1}{k}<\\sum_{m=1}^{k-1}\\left[\\ln(m+1)-\\ln m\\right]\\)",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{m+1}<\\ln(m+1)-\\ln m,\\qquad m=1,\\dots,k-1\\\\ \\dfrac{1}{2}+\\dfrac{1}{3}+\\dots+\\dfrac{1}{k}<\\sum_{m=1}^{k-1}\\left[\\ln(m+1)-\\ln m\\right]\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 235\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\"><polygon points=\"150.0,200.0 150.0,136.0 330.0,136.0 330.0,200.0\" fill=\"#047857\" fill-opacity=\"0.3\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"12.0\" y1=\"200.0\" x2=\"378.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"378.0,200.0 368.9,195.9 368.9,204.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"40.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 35.9,21.1 44.1,21.1\" fill=\"#1e293b\"/><text x=\"376.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"56.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"69.0,47.6 79.8,55.9 90.6,63.2 101.4,69.9 112.2,76.0 123.0,81.5 133.8,86.5 144.6,91.2 155.4,95.4 166.2,99.4 177.0,103.0 187.8,106.4 198.6,109.6 209.4,112.6 220.2,115.3 231.0,117.9 241.8,120.4 252.6,122.7 263.4,124.9 274.2,126.9 285.0,128.9 295.8,130.7 306.6,132.5 317.4,134.2 328.2,135.7 339.0,137.3 349.8,138.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"150.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m</text><text x=\"330.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m + 1</text><text x=\"95.0\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = 1/x</text><text x=\"240.0\" y=\"164.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">height 1/(m + 1)</text></svg>"
               }
             },
             {
               "explain": "The logarithms cancel in pairs, leaving only the last and the first.",
-              "work": "\\(\\text{right side}=\\ln k-\\ln 1=\\ln k\\)"
+              "work": "\\(\\begin{aligned}(\\ln 2-\\ln 1)+(\\ln 3-\\ln 2)+\\dots+(\\ln k-\\ln(k-1))\\\\ =\\ln k-\\ln 1=\\ln k\\end{aligned}\\)"
             },
             {
               "explain": "The left side is the whole sum without its first term.",
@@ -27686,14 +27686,14 @@
             },
             {
               "explain": "Now add the right inequality of part (i) for \\(m=1\\) up to \\(m=k\\).",
-              "work": "\\(\\sum_{m=1}^{k}\\left[\\ln(m+1)-\\ln m\\right]<1+\\dfrac{1}{2}+\\dots+\\dfrac{1}{k}\\)",
+              "work": "\\(\\begin{aligned}\\ln(m+1)-\\ln m<\\dfrac{1}{m},\\qquad m=1,\\dots,k\\\\ \\sum_{m=1}^{k}\\left[\\ln(m+1)-\\ln m\\right]<1+\\dfrac{1}{2}+\\dots+\\dfrac{1}{k}\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 235\" width=\"100%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto\"><polygon points=\"150.0,200.0 150.0,93.3 330.0,93.3 330.0,200.0\" fill=\"#dc2626\" fill-opacity=\"0.18\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"12.0\" y1=\"200.0\" x2=\"378.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"378.0,200.0 368.9,195.9 368.9,204.1\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"40.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,12.0 35.9,21.1 44.1,21.1\" fill=\"#1e293b\"/><text x=\"376.0\" y=\"217.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"56.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><polyline points=\"69.0,47.6 79.8,55.9 90.6,63.2 101.4,69.9 112.2,76.0 123.0,81.5 133.8,86.5 144.6,91.2 155.4,95.4 166.2,99.4 177.0,103.0 187.8,106.4 198.6,109.6 209.4,112.6 220.2,115.3 231.0,117.9 241.8,120.4 252.6,122.7 263.4,124.9 274.2,126.9 285.0,128.9 295.8,130.7 306.6,132.5 317.4,134.2 328.2,135.7 339.0,137.3 349.8,138.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"150.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m</text><text x=\"330.0\" y=\"218.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">m + 1</text><text x=\"95.0\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = 1/x</text><text x=\"124.0\" y=\"93.3\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/m</text></svg>"
               }
             },
             {
               "explain": "Again the logarithms cancel in pairs.",
-              "work": "\\(\\ln(k+1)<S_{k}\\qquad(2)\\)"
+              "work": "\\(\\begin{aligned}\\text{left side}=\\ln(k+1)-\\ln 1=\\ln(k+1)\\\\ \\ln(k+1)<S_{k}\\qquad(2)\\end{aligned}\\)"
             },
             {
               "explain": "Put the two results together to get the required inequality.",

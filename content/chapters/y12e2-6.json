@@ -19155,7 +19155,7 @@
             },
             {
               "explain": "Write \\(\\tan x\\) as a fraction; the top is minus the derivative of the bottom.",
-              "work": "\\(\\int\\dfrac{\\sin x}{\\cos x}\\,dx=-\\ln|\\cos x|\\)"
+              "work": "\\(\\begin{aligned}\\int\\tan x\\,dx=\\int\\dfrac{\\sin x}{\\cos x}\\,dx\\\\ u=\\cos x,\\ du=-\\sin x\\,dx:\\ \\ -\\int\\dfrac{du}{u}=-\\ln|\\cos x|\\end{aligned}\\)"
             },
             {
               "explain": "Put this back. Subtracting a negative gives a plus sign.",
@@ -22837,7 +22837,7 @@
           "steps": [
             {
               "explain": "Work out option A. The integral of \\(\\tan x\\) is \\(-\\ln(\\cos x)\\).",
-              "work": "\\(\\left[-\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac{1}{2}\\ln 2\\approx 0.347\\)",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac{\\pi}{4}}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}\\\\ =-\\ln\\dfrac{1}{\\sqrt{2}}=\\dfrac{1}{2}\\ln 2\\approx 0.347\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"190.0\" x2=\"318.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,190.0 308.9,185.9 308.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"200.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"203.8\" x2=\"290.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"217.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><polyline points=\"50.0,190.0 57.9,186.3 65.7,182.7 73.6,179.0 81.4,175.3 89.3,171.6 97.1,167.8 105.0,164.1 112.8,160.2 120.7,156.4 128.5,152.5 136.4,148.5 144.2,144.5 152.1,140.4 160.0,136.3 167.8,132.0 175.7,127.7 183.5,123.2 191.4,118.7 199.2,114.0 207.1,109.2 214.9,104.2 222.8,99.1 230.6,93.8 238.5,88.3 246.3,82.6 254.2,76.6 262.1,70.4 269.9,63.9 277.8,57.1 285.6,50.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"50.0,190.0 57.9,189.9 65.7,189.6 73.6,189.1 81.4,188.5 89.3,187.6 97.1,186.5 105.0,185.2 112.8,183.7 120.7,181.9 128.5,179.9 136.4,177.7 144.2,175.2 152.1,172.4 160.0,169.4 167.8,166.0 175.7,162.2 183.5,158.1 191.4,153.7 199.2,148.7 207.1,143.3 214.9,137.4 222.8,131.0 230.6,123.9 238.5,116.1 246.3,107.6 254.2,98.2 262.1,87.9 269.9,76.5 277.8,63.9 285.6,50.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><text x=\"300.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan x</text><text x=\"300.0\" y=\"110.0\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">tan² x</text></svg>"
               }
@@ -22992,7 +22992,7 @@
             },
             {
               "explain": "Check by differentiating the answer, which must give the integrand back.",
-              "work": "\\(\\cos x-\\sin^{2}x\\cos x=\\cos^{3}x\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(\\sin x-\\dfrac{\\sin^{3}x}{3}\\right)=\\cos x-\\sin^{2}x\\cos x\\\\ =\\cos x(1-\\sin^{2}x)=\\cos^{3}x\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign (\\(1-u^{2}\\), not \\(1+u^{2}\\)); C applies the power rule to \\(\\cos x\\) as if it were a variable; D mixes \\(\\sin x\\) and \\(\\cos^{3}x\\).",
@@ -27285,7 +27285,7 @@
             },
             {
               "explain": "Expand the bracket and move the term with \\(I_{n+1}\\) to the left.",
-              "work": "\\(2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\)"
+              "work": "\\(\\begin{aligned}I_{n}=\\dfrac{1}{2^{n}}+2nI_{n}-2nI_{n+1}\\\\ 2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\end{aligned}\\)"
             },
             {
               "explain": "Divide every term by \\(2n\\).",
@@ -27330,7 +27330,7 @@
             },
             {
               "explain": "Use the recurrence with \\(n=1\\) to get the next integral.",
-              "work": "\\(I_{2}=\\dfrac{1}{4}+\\dfrac{1}{2}I_{1}\\)"
+              "work": "\\(n=1:\\ I_{2}=\\dfrac{1}{1\\times 2^{2}}+\\dfrac{1}{2}I_{1}=\\dfrac{1}{4}+\\dfrac{1}{2}I_{1}\\)"
             },
             {
               "explain": "Substitute the value of the first integral.",
@@ -27338,11 +27338,11 @@
             },
             {
               "explain": "Use the recurrence again with \\(n=2\\).",
-              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{4}I_{2}\\)"
+              "work": "\\(n=2:\\ I_{3}=\\dfrac{1}{2\\times 2^{3}}+\\dfrac{3}{4}I_{2}=\\dfrac{1}{16}+\\dfrac{3}{4}I_{2}\\)"
             },
             {
               "explain": "Substitute and expand the bracket.",
-              "work": "\\(I_{3}=\\dfrac{1}{16}+\\dfrac{3}{16}+\\dfrac{3\\pi}{32}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{3}{4}\\left(\\dfrac{1}{4}+\\dfrac{\\pi}{8}\\right)=\\dfrac{3}{16}+\\dfrac{3\\pi}{32}\\\\ I_{3}=\\dfrac{1}{16}+\\dfrac{3}{16}+\\dfrac{3\\pi}{32}\\end{aligned}\\)"
             },
             {
               "explain": "Add the two constant fractions, and check that the decimal value matches the red area.",
@@ -34674,7 +34674,7 @@
             },
             {
               "explain": "Rewrite the integral in terms of \\(u\\), using \\(x=a+b-u\\).",
-              "work": "\\(I=\\int_{b}^{a}f(a+b-u)\\,(-du)\\)"
+              "work": "\\(\\begin{aligned}I=\\int_{a}^{b}f(x)\\,dx\\\\ x=a+b-u:\\ \\ I=\\int_{b}^{a}f(a+b-u)\\,(-du)\\end{aligned}\\)"
             },
             {
               "explain": "The minus sign swaps the limits back into the usual order.",
@@ -34736,7 +34736,7 @@
             },
             {
               "explain": "Adding the two fractions makes the top equal to the bottom.",
-              "work": "\\(f(x)+f(10-x)=1\\)"
+              "work": "\\(f(x)+f(10-x)=\\dfrac{\\ln(x+2)+\\ln(12-x)}{\\ln(x+2)+\\ln(12-x)}=1\\)"
             },
             {
               "explain": "Use the result of part (i) with this sum.",
