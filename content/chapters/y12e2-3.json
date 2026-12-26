@@ -181,24 +181,28 @@
               "hint": "Use the sum of zeroes for a, then the product of zeroes for b.",
               "steps": [
                 {
-                  "explain": "Real coefficients, so the conjugates are zeroes too.",
-                  "work": "\\(2a\\pm bi,\\qquad3a\\pm2bi\\)"
+                  "explain": "Real coefficients force roots into conjugate pairs.",
+                  "work": "\\(2a\\pm bi,\\quad3a\\pm2bi\\)"
                 },
                 {
-                  "explain": "Sum of the zeroes \\(=-\\frac ba=10\\). The imaginary parts cancel.",
-                  "work": "\\(2(2a)+2(3a)=10a=10\\ \\Rightarrow\\ a=1\\)"
+                  "explain": "The sum of the four roots equals ten.",
+                  "work": "\\(2(2a)+2(3a)=10a=10,\\quad a=1\\)"
                 },
                 {
-                  "explain": "Product of the zeroes \\(=\\frac ea=1460\\). Multiply conjugate pairs: \\((p+qi)(p-qi)=p^2+q^2\\).",
-                  "work": "\\(\\left(4+b^2\\right)\\left(9+4b^2\\right)=1460\\ \\Rightarrow\\ 4b^4+25b^2+36=1460\\ \\Rightarrow\\ 4b^4+25b^2-1424=0\\)"
+                  "explain": "The product of the roots equals the constant.",
+                  "work": "\\((4+b^{2})(9+4b^{2})=1460\\)"
                 },
                 {
-                  "explain": "Solve as a quadratic in \\(b^2\\).",
-                  "work": "\\(b^2=\\frac{-25\\pm\\sqrt{625+22784}}{8}=\\frac{-25\\pm153}{8}=16\\) or \\(-\\tfrac{89}{4}\\)"
+                  "explain": "Expand into a quadratic in b squared.",
+                  "work": "\\(4b^{4}+25b^{2}-1424=0\\)"
                 },
                 {
-                  "explain": "\\(b\\) is an integer, so \\(b^2=16\\), \\(b=\\pm4\\). The zeroes are \\(2\\pm4i\\) and \\(3\\pm8i\\).",
-                  "work": "\\(P(2+4i)=0,\\ P(3+8i)=0\\ \\checkmark\\)"
+                  "explain": "Apply the quadratic formula to this equation in b squared.",
+                  "work": "\\(b^{2}=\\dfrac{-25+\\sqrt{625+22784}}{8}=\\dfrac{-25+153}{8}=16\\)"
+                },
+                {
+                  "explain": "So b is four or negative four.",
+                  "work": "\\(2\\pm4i,\\ 3\\pm8i\\)"
                 }
               ],
               "xp": 1,
@@ -231,19 +235,24 @@
               "hint": "Each conjugate pair p ± qi gives z² − 2pz + (p² + q²).",
               "steps": [
                 {
-                  "explain": "A conjugate pair \\(p\\pm qi\\) gives the factor \\(z^2-(\\text{sum})z+(\\text{product})=z^2-2pz+(p^2+q^2)\\)."
+                  "explain": "A conjugate pair gives a real quadratic factor.",
+                  "work": "\\((z-2-4i)(z-2+4i)\\)"
                 },
                 {
-                  "explain": "For \\(2\\pm4i\\): sum 4, product \\(4+16=20\\).",
-                  "work": "\\(z^2-4z+20\\)"
+                  "explain": "Expand the first pair.",
+                  "work": "\\((z-2)^{2}+16=z^{2}-4z+20\\)"
                 },
                 {
-                  "explain": "For \\(3\\pm8i\\): sum 6, product \\(9+64=73\\).",
-                  "work": "\\(z^2-6z+73\\)"
+                  "explain": "Expand the second pair.",
+                  "work": "\\((z-3)^{2}+64=z^{2}-6z+73\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(P(z)=\\left(z^2-4z+20\\right)\\left(z^2-6z+73\\right)\\)"
+                  "explain": "Write P as the product of the two.",
+                  "work": "\\((z^{2}-4z+20)(z^{2}-6z+73)\\)"
+                },
+                {
+                  "explain": "Check that the constant matches.",
+                  "work": "\\(20\\times73=1460\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -6282,23 +6291,28 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "The argument of a complex number \\(z\\) is \\(\\frac{\\pi}{7}\\).\nWhat is \\(\\operatorname{Arg}\\left(z^{10}\\right)\\) equal to?",
+          "stem": "The argument of a complex number \\(z\\) is \\(\\dfrac{\\pi}{7}\\).\nWhat is \\(\\operatorname{Arg}\\left(z^{10}\\right)\\) equal to?",
           "hint": "Multiply the argument by 10, then bring it into (−π, π] by subtracting 2π.",
           "steps": [
             {
-              "explain": "Write \\(z\\) in modulus–argument form.",
-              "work": "\\(z=r\\operatorname{cis}\\frac{\\pi}{7}\\)"
+              "explain": "Write z in polar form with its argument.",
+              "work": "\\(z=r\\,\\mathrm{cis}\\dfrac{\\pi}{7}\\)"
             },
             {
-              "explain": "By de Moivre's theorem, raising to the 10th power multiplies the argument by 10.",
-              "work": "\\(z^{10}=r^{10}\\operatorname{cis}\\frac{10\\pi}{7}\\)"
+              "explain": "De Moivre's theorem multiplies the argument by ten.",
+              "work": "\\(z^{10}=r^{10}\\mathrm{cis}\\dfrac{10\\pi}{7}\\)"
             },
             {
-              "explain": "\\(\\operatorname{Arg}\\) (capital A) means the principal argument, which must lie in \\((-\\pi,\\pi]\\). \\(\\frac{10\\pi}{7}\\gt\\pi\\), so subtract \\(2\\pi\\).",
-              "work": "\\(\\frac{10\\pi}{7}-2\\pi=\\frac{10\\pi-14\\pi}{7}=-\\frac{4\\pi}{7}\\)"
+              "explain": "The principal argument lies between negative pi and pi.",
+              "work": "\\(\\dfrac{10\\pi}{7}>\\pi\\)"
             },
             {
-              "explain": "So \\(\\operatorname{Arg}(z^{10})=\\frac{-4\\pi}{7}\\), option D. (\\(\\frac{3\\pi}{7}\\) comes from subtracting only \\(\\pi\\).)"
+              "explain": "Subtract a full turn from the angle.",
+              "work": "\\(\\dfrac{10\\pi}{7}-2\\pi=-\\dfrac{4\\pi}{7}\\)"
+            },
+            {
+              "explain": "This is the principal argument.",
+              "work": "\\(\\operatorname{Arg}(z^{10})=-\\dfrac{4\\pi}{7}\\)"
             }
           ],
           "xp": 1,
@@ -6309,10 +6323,10 @@
             "number": "1"
           },
           "options": [
-            "\\(\\frac{3\\pi}{7}\\)",
-            "\\(\\frac{-3\\pi}{7}\\)",
-            "\\(\\frac{4\\pi}{7}\\)",
-            "\\(\\frac{-4\\pi}{7}\\)"
+            "\\(\\dfrac{3\\pi}{7}\\)",
+            "\\(\\dfrac{-3\\pi}{7}\\)",
+            "\\(\\dfrac{4\\pi}{7}\\)",
+            "\\(\\dfrac{-4\\pi}{7}\\)"
           ],
           "answer": 3,
           "keyPoints": [
@@ -8443,12 +8457,24 @@
               "hint": "Put −θ into Euler's formula; cos is even, sin is odd.",
               "steps": [
                 {
-                  "explain": "Replace \\(\\theta\\) by \\(-\\theta\\) in Euler's formula.",
+                  "explain": "Replace theta by negative theta in Euler's formula.",
                   "work": "\\(e^{-i\\theta}=\\cos(-\\theta)+i\\sin(-\\theta)\\)"
                 },
                 {
-                  "explain": "\\(\\cos\\) is even and \\(\\sin\\) is odd.",
-                  "work": "\\(\\cos(-\\theta)=\\cos\\theta,\\quad\\sin(-\\theta)=-\\sin\\theta\\ \\Rightarrow\\ e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
+                  "explain": "Cosine is an even function.",
+                  "work": "\\(\\cos(-\\theta)=\\cos\\theta\\)"
+                },
+                {
+                  "explain": "Sine is an odd function.",
+                  "work": "\\(\\sin(-\\theta)=-\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Substitute both of these results.",
+                  "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "This is the conjugate of the original expression.",
+                  "work": "\\(\\overline{e^{i\\theta}}\\)"
                 }
               ],
               "xp": 1,
@@ -8477,20 +8503,28 @@
               "type": "review",
               "difficulty": "easy",
               "timeLimit": 60,
-              "stem": "Hence show that \\(\\sin\\theta=\\frac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\).",
+              "stem": "Hence show that \\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\).",
               "hint": "Subtract e^(−iθ) from e^(iθ): the cosines cancel.",
               "steps": [
                 {
-                  "explain": "Subtract the result of (i) from Euler's formula.",
+                  "explain": "Write Euler's formula for both exponentials.",
+                  "work": "\\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Use the result from the first part.",
+                  "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Subtract the second from the first.",
                   "work": "\\(e^{i\\theta}-e^{-i\\theta}=(\\cos\\theta+i\\sin\\theta)-(\\cos\\theta-i\\sin\\theta)\\)"
                 },
                 {
-                  "explain": "The cosines cancel.",
+                  "explain": "The cosine terms cancel out.",
                   "work": "\\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\)"
                 },
                 {
-                  "explain": "Divide by \\(2i\\).",
-                  "work": "\\(\\sin\\theta=\\frac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\)"
+                  "explain": "Divide both sides by two i.",
+                  "work": "\\(\\sin\\theta=\\dfrac{1}{2i}(e^{i\\theta}-e^{-i\\theta})\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -8500,7 +8534,7 @@
                 "year": 2025,
                 "number": "11(b)(ii)"
               },
-              "answer": "\\(e^{i\\theta}-e^{-i\\theta}=(\\cos\\theta+i\\sin\\theta)-(\\cos\\theta-i\\sin\\theta)=2i\\sin\\theta\\), so \\(\\sin\\theta=\\frac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\).",
+              "answer": "\\(e^{i\\theta}-e^{-i\\theta}=(\\cos\\theta+i\\sin\\theta)-(\\cos\\theta-i\\sin\\theta)=2i\\sin\\theta\\), so \\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -8514,24 +8548,32 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Use the result from part (ii) to show that \\(\\sin^3\\theta=\\frac34\\sin\\theta-\\frac14\\sin3\\theta\\).",
+              "stem": "Use the result from part (ii) to show that \\(\\sin^3\\theta=\\dfrac34\\sin\\theta-\\dfrac14\\sin3\\theta\\).",
               "hint": "Cube both sides of (ii), expand the binomial, then regroup into sin 3θ and sin θ.",
               "steps": [
                 {
-                  "explain": "Cube the result of (ii). Note \\((2i)^3=8i^3=-8i\\).",
-                  "work": "\\(\\sin^3\\theta=\\frac{\\left(e^{i\\theta}-e^{-i\\theta}\\right)^3}{(2i)^3}=\\frac{\\left(e^{i\\theta}-e^{-i\\theta}\\right)^3}{-8i}\\)"
+                  "explain": "Cube the expression from the previous part.",
+                  "work": "\\(\\sin^{3}\\theta=\\dfrac{(e^{i\\theta}-e^{-i\\theta})^{3}}{(2i)^{3}}\\)"
                 },
                 {
-                  "explain": "Expand with the binomial pattern \\((p-q)^3=p^3-3p^2q+3pq^2-q^3\\), using \\(e^{i\\theta}e^{-i\\theta}=1\\).",
-                  "work": "\\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^3=e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}\\)"
+                  "explain": "Expand the cube using the binomial coefficients.",
+                  "work": "\\(e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}\\)"
                 },
                 {
-                  "explain": "Group into pairs that match (ii) with \\(\\theta\\) and \\(3\\theta\\).",
-                  "work": "\\(=\\left(e^{3i\\theta}-e^{-3i\\theta}\\right)-3\\left(e^{i\\theta}-e^{-i\\theta}\\right)=2i\\sin3\\theta-6i\\sin\\theta\\)"
+                  "explain": "Group terms into differences of exponentials.",
+                  "work": "\\((e^{3i\\theta}-e^{-3i\\theta})-3(e^{i\\theta}-e^{-i\\theta})\\)"
                 },
                 {
-                  "explain": "Divide by \\(-8i\\).",
-                  "work": "\\(\\sin^3\\theta=\\frac{2i\\sin3\\theta-6i\\sin\\theta}{-8i}=\\frac{6\\sin\\theta-2\\sin3\\theta}{8}=\\frac34\\sin\\theta-\\frac14\\sin3\\theta\\)"
+                  "explain": "Turn each difference back into sine.",
+                  "work": "\\(2i\\sin3\\theta-6i\\sin\\theta\\)"
+                },
+                {
+                  "explain": "Divide by the denominator negative eight i.",
+                  "work": "\\(\\sin^{3}\\theta=\\dfrac{2i\\sin3\\theta-6i\\sin\\theta}{-8i}\\)"
+                },
+                {
+                  "explain": "Simplify to the required identity.",
+                  "work": "\\(=\\dfrac34\\sin\\theta-\\dfrac14\\sin3\\theta\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -8541,7 +8583,7 @@
                 "year": 2025,
                 "number": "11(b)(iii)"
               },
-              "answer": "\\(\\sin^3\\theta=\\frac{(e^{i\\theta}-e^{-i\\theta})^3}{(2i)^3}=\\frac{e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}}{-8i}=\\frac{(e^{3i\\theta}-e^{-3i\\theta})-3(e^{i\\theta}-e^{-i\\theta})}{-8i}=\\frac{2i\\sin3\\theta-6i\\sin\\theta}{-8i}=\\frac34\\sin\\theta-\\frac14\\sin3\\theta\\).",
+              "answer": "\\(\\sin^3\\theta=\\dfrac{(e^{i\\theta}-e^{-i\\theta})^3}{(2i)^3}=\\dfrac{e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}}{-8i}=\\dfrac{(e^{3i\\theta}-e^{-3i\\theta})-3(e^{i\\theta}-e^{-i\\theta})}{-8i}=\\dfrac{2i\\sin3\\theta-6i\\sin\\theta}{-8i}=\\dfrac34\\sin\\theta-\\dfrac14\\sin3\\theta\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -15042,23 +15084,32 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Let \\(z\\) be a complex number such that \\(z^3=\\frac{i}{\\overline{z}}\\).\nWhich of the following is a possible value for \\(z\\)?",
+          "stem": "Let \\(z\\) be a complex number such that \\(z^3=\\dfrac{i}{\\overline{z}}\\).\nWhich of the following is a possible value for \\(z\\)?",
           "hint": "Multiply by z̄ and use z = re^(iθ): you get r⁴e^(2iθ) = i.",
           "steps": [
             {
-              "explain": "Multiply both sides by \\(\\overline z\\).",
-              "work": "\\(z^3\\overline{z}=i\\)"
+              "explain": "Multiply both sides by the conjugate of z.",
+              "work": "\\(z^{3}\\overline z=i\\)"
             },
             {
-              "explain": "Write \\(z=re^{i\\theta}\\), so \\(\\overline z=re^{-i\\theta}\\).",
-              "work": "\\(r^3e^{3i\\theta}\\cdot re^{-i\\theta}=r^4e^{2i\\theta}=i=e^{i\\frac{\\pi}{2}}\\)"
+              "explain": "Write z in polar form.",
+              "work": "\\(r^{3}e^{3i\\theta}\\times re^{-i\\theta}=r^{4}e^{2i\\theta}\\)"
             },
             {
-              "explain": "Compare moduli and arguments.",
-              "work": "\\(r^4=1\\Rightarrow r=1,\\qquad2\\theta=\\frac{\\pi}{2}+2k\\pi\\Rightarrow\\theta=\\frac{\\pi}{4}+k\\pi\\)"
+              "explain": "Write i in polar form.",
+              "work": "\\(i=e^{\\dfrac{\\pi}{2}i}\\)"
             },
             {
-              "explain": "So \\(z=e^{i\\pi/4}\\) (or \\(e^{-3i\\pi/4}\\)). Check A: \\(z^3\\overline z=e^{3i\\pi/4}e^{-i\\pi/4}=e^{i\\pi/2}=i\\) ✓. The others give \\(-i\\), \\(e^{2i\\pi/3}\\), \\(e^{-2i\\pi/3}\\)."
+              "explain": "Compare the moduli.",
+              "work": "\\(r^{4}=1,\\quad r=1\\)"
+            },
+            {
+              "explain": "Compare the arguments.",
+              "work": "\\(2\\theta=\\dfrac{\\pi}{2}+2k\\pi,\\quad\\theta=\\dfrac{\\pi}{4}+k\\pi\\)"
+            },
+            {
+              "explain": "One of these values is listed.",
+              "work": "\\(z=e^{\\dfrac{\\pi}{4}i}\\)"
             }
           ],
           "xp": 1,
@@ -15077,7 +15128,7 @@
           "answer": 0,
           "keyPoints": [
             {
-              "text": "\\(z^3=\\frac{i}{\\overline{z}}\\)",
+              "text": "\\(z^3=\\dfrac{i}{\\overline{z}}\\)",
               "note": "Multiply by z̄: z³z̄ = r⁴e^(2iθ). Compare with i = e^(iπ/2)."
             }
           ]
