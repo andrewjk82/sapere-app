@@ -6796,20 +6796,28 @@
           "hint": "Raise the exponential form to the power: \\(\\left(re^{i\\theta}\\right)^{n}=r^{n}e^{in\\theta}\\). Then REDUCE the angle by multiples of \\(2\\pi\\) (a full turn) to find a simple angle.",
           "steps": [
             {
-              "explain": "Raise to the power 22: modulus \\(2^{22}\\), argument multiplied by 22.",
+              "explain": "Use the exponential form found in the previous part.",
+              "work": "\\(z=2e^{-\\frac{i\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Raise to the power twenty two with De Moivre's theorem.",
               "work": "\\(z^{22}=2^{22}e^{-\\frac{22i\\pi}{4}}=2^{22}e^{-\\frac{11i\\pi}{2}}\\)"
             },
             {
-              "explain": "Reduce the angle: add \\(6\\pi=\\dfrac{12\\pi}{2}\\) (three full turns) to \\(-\\dfrac{11\\pi}{2}\\).",
-              "work": "\\(-\\dfrac{11\\pi}{2}+6\\pi=\\dfrac\\pi2\\)"
+              "explain": "Add three full turns to bring the angle into range.",
+              "work": "\\(-\\dfrac{11\\pi}{2}+6\\pi=\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "So \\(e^{-\\frac{11i\\pi}{2}}=e^{\\frac{i\\pi}{2}}=\\cos\\dfrac\\pi2+i\\sin\\dfrac\\pi2=i\\).",
-              "work": "\\(z^{22}=2^{22}i=4\\,194\\,304\\,i\\)"
+              "explain": "An angle of a right angle points along the imaginary axis.",
+              "work": "\\(e^{\\frac{i\\pi}{2}}=i\\)"
             },
             {
-              "explain": "Check another way: \\(z^{2}=4e^{-\\frac{i\\pi}{2}}=-4i\\), and \\(\\left(-4i\\right)^{11}=(-4)^{11}i^{11}=-4^{11}\\cdot(-i)=4^{11}i=2^{22}i\\) ✓.",
-              "work": ""
+              "explain": "Write the final number.",
+              "work": "\\(z^{22}=2^{22}i\\)"
+            },
+            {
+              "explain": "Check the size of the real and imaginary parts.",
+              "work": "\\(2^{22}=4194304,\\quad z^{22}=0+4194304\\,i\\)"
             },
             {
               "explain": "Why not the others: \\(-2^{22}i\\) has the sign of the angle wrong after reducing; \\(2^{22}\\) and \\(-2^{22}\\) are real (the angle \\(\\dfrac\\pi2\\) gives a purely imaginary number).",
@@ -9865,16 +9873,24 @@
           "hint": "De Moivre: \\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\). For \\(Z^{-n}\\) use \\(n\\to-n\\) and the facts \\(\\cos(-x)=\\cos x\\), \\(\\sin(-x)=-\\sin x\\). Add.",
           "steps": [
             {
-              "explain": "De Moivre: \\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\).",
+              "explain": "Use De Moivre's theorem for the positive power.",
               "work": "\\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "\\(Z^{-n}=\\left(\\cos\\theta+i\\sin\\theta\\right)^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\).",
+              "explain": "Apply it to the negative power as well.",
+              "work": "\\(Z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+            },
+            {
+              "explain": "Cosine is even and sine is odd.",
               "work": "\\(Z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Add: the imaginary parts cancel and the cosines double.",
+              "explain": "Add the two expressions, so the sine terms cancel.",
               "work": "\\(Z^{n}+Z^{-n}=2\\cos n\\theta\\)"
+            },
+            {
+              "explain": "Check with n equal to zero.",
+              "work": "\\(Z^{0}+Z^{0}=2=2\\cos0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B is \\(Z^{n}-Z^{-n}\\); C has \\(\\theta^{n}\\) in the wrong place; D drops the 2 and the \\(i\\).",
@@ -9915,20 +9931,32 @@
           "hint": "Replace each \\(\\cos n\\theta\\) by \\(\\dfrac{1}{2}\\left(Z^{n}+Z^{-n}\\right)\\). The series splits into two GPs: \\(\\sum(kZ)^{n}\\) and \\(\\sum(kZ^{-1})^{n}\\), each with \\(|\\text{ratio}|=|k|<1\\), so each sums to \\(\\dfrac{1}{1-\\text{ratio}}\\). Combine over a common denominator and use \\(Z+Z^{-1}=2\\cos\\theta\\), \\(ZZ^{-1}=1\\).",
           "steps": [
             {
-              "explain": "From part (i), \\(\\cos n\\theta=\\dfrac{1}{2}\\left(Z^{n}+Z^{-n}\\right)\\). The \\(n=0\\) term is \\(\\dfrac{1}{2}(1+1)=1\\) ✓.",
-              "work": "\\(f(\\theta)=\\dfrac{1}{2}\\sum_{n=0}^{\\infty}(kZ)^{n}+\\dfrac{1}{2}\\sum_{n=0}^{\\infty}\\left(kZ^{-1}\\right)^{n}\\)"
+              "explain": "Write each cosine term using the powers of Z.",
+              "work": "\\(k^{n}\\cos n\\theta=\\dfrac12k^{n}(Z^{n}+Z^{-n})\\)"
             },
             {
-              "explain": "Each is an infinite GP with first term 1 and ratio \\(kZ\\) or \\(kZ^{-1}\\). Since \\(|Z|=1\\), the ratios have modulus \\(|k|<1\\), so the sums are \\(\\dfrac{1}{1-\\text{ratio}}\\).",
-              "work": "\\(f=\\dfrac{1}{2}\\left[\\dfrac{1}{1-kZ}+\\dfrac{1}{1-kZ^{-1}}\\right]\\)"
+              "explain": "Split the series into two geometric series.",
+              "work": "\\(f=\\dfrac12\\sum_{n=0}^{\\infty}(kZ)^{n}+\\dfrac12\\sum_{n=0}^{\\infty}(kZ^{-1})^{n}\\)"
             },
             {
-              "explain": "Common denominator: \\((1-kZ)\\left(1-kZ^{-1}\\right)=1-k\\left(Z+Z^{-1}\\right)+k^{2}ZZ^{-1}=1-2k\\cos\\theta+k^{2}\\). Numerator: \\(\\left(1-kZ^{-1}\\right)+(1-kZ)=2-k\\left(Z+Z^{-1}\\right)=2-2k\\cos\\theta\\).",
-              "work": "\\(f=\\dfrac{1}{2}\\cdot\\dfrac{2-2k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\)"
+              "explain": "Both ratios have size less than one, so both series converge.",
+              "work": "\\(|kZ|=|kZ^{-1}|=|k|<1\\)"
             },
             {
-              "explain": "Cancel the \\(\\dfrac{1}{2}\\) with the 2.",
-              "work": "\\(f(\\theta)=\\dfrac{1-k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\)"
+              "explain": "Use the limiting sum on each.",
+              "work": "\\(f=\\dfrac12\\left[\\dfrac{1}{1-kZ}+\\dfrac{1}{1-kZ^{-1}}\\right]\\)"
+            },
+            {
+              "explain": "Combine over a common denominator.",
+              "work": "\\(f=\\dfrac12\\times\\dfrac{2-k(Z+Z^{-1})}{1-k(Z+Z^{-1})+k^{2}}\\)"
+            },
+            {
+              "explain": "Replace the sum of the powers with twice the cosine.",
+              "work": "\\(f=\\dfrac12\\times\\dfrac{2-2k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\)"
+            },
+            {
+              "explain": "Cancel the two to finish.",
+              "work": "\\(f(\\theta)=\\dfrac{1-k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (the result would be doubled); C treats \\(\\cos n\\theta\\) as \\(\\cos^{n}\\theta\\); D uses \\(\\dfrac{Z^{n}-Z^{-n}}{2}\\) (that is \\(i\\sin n\\theta\\), not \\(\\cos n\\theta\\)).",
@@ -9969,20 +9997,28 @@
           "hint": "Substitute \\(\\theta=\\dfrac\\pi2\\) in BOTH sides. For the series list \\(\\cos\\dfrac{n\\pi}{2}\\) for \\(n=0,1,2,3,4\\): \\(1,0,-1,0,1\\). The series becomes a GP; compare its sum with the formula (use \\(\\cos\\dfrac\\pi2=0\\)).",
           "steps": [
             {
-              "explain": "Series: \\(\\cos0=1\\); \\(\\cos\\dfrac\\pi2=0\\); \\(\\cos\\pi=-1\\); \\(\\cos\\dfrac{3\\pi}{2}=0\\); \\(\\cos2\\pi=1\\); … So only EVEN terms survive.",
-              "work": "\\(f\\left(\\dfrac\\pi2\\right)=1+0-k^{2}+0+k^{4}-\\cdots=1-k^{2}+k^{4}-k^{6}+\\cdots\\)"
+              "explain": "Put the angle of a right angle into the series.",
+              "work": "\\(f\\left(\\dfrac{\\pi}{2}\\right)=1+k\\cos\\dfrac{\\pi}{2}+k^{2}\\cos\\pi+k^{3}\\cos\\dfrac{3\\pi}{2}+\\dots\\)"
             },
             {
-              "explain": "A GP with first term 1 and common ratio \\(-k^{2}\\); \\(|-k^{2}|<1\\), so the sum is \\(\\dfrac{1}{1-(-k^{2})}\\).",
-              "work": "\\(f\\left(\\dfrac\\pi2\\right)=\\dfrac{1}{1+k^{2}}\\)"
+              "explain": "The odd terms vanish and the even terms alternate in sign.",
+              "work": "\\(=1-k^{2}+k^{4}-k^{6}+\\dots\\)"
             },
             {
-              "explain": "Formula: \\(\\cos\\dfrac\\pi2=0\\).",
-              "work": "\\(\\dfrac{1-k\\cdot0}{1-2k\\cdot0+k^{2}}=\\dfrac{1}{1+k^{2}}\\)"
+              "explain": "This is a geometric series with ratio negative k squared.",
+              "work": "\\(a=1,\\quad r=-k^{2}\\)"
             },
             {
-              "explain": "Both agree, so the result is verified for \\(\\theta=\\dfrac\\pi2\\).",
-              "work": ""
+              "explain": "Use the limiting sum formula.",
+              "work": "\\(S=\\dfrac{1}{1-(-k^{2})}=\\dfrac{1}{1+k^{2}}\\)"
+            },
+            {
+              "explain": "Substitute the same angle into the formula.",
+              "work": "\\(\\dfrac{1-k\\times0}{1-2k\\times0+k^{2}}=\\dfrac{1}{1+k^{2}}\\)"
+            },
+            {
+              "explain": "Both sides agree, so the result is verified.",
+              "work": "\\(\\dfrac{1}{1+k^{2}}=\\dfrac{1}{1+k^{2}}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B takes \\(\\cos\\dfrac{n\\pi}{2}=1\\) always (false); C takes the ratio as \\(k^{2}\\) (the signs alternate: ratio \\(-k^{2}\\)); D uses \\(\\cos\\dfrac\\pi2=1\\).",
@@ -16623,15 +16659,31 @@
           "hint": "Let \\((a+ib)^{2}=-35+12i\\), expand, and equate real and imaginary parts. Look for integers \\(a\\), \\(b\\) with \\(ab=\\) half the imaginary part. Remember there are TWO square roots.",
           "steps": [
             {
-              "explain": "Expand \\((a+ib)^{2}\\) and equate.",
-              "work": "\\(\\begin{aligned}&a^{2}-b^{2}&=-35\\quad(1)\\\\ &2ab&=12\\ \\Rightarrow\\ ab=6\\quad(2)\\end{aligned}\\)"
+              "explain": "Let the square root be a plus ib and square it.",
+              "work": "\\((a+ib)^{2}=a^{2}-b^{2}+2abi=-35+12i\\)"
             },
             {
-              "explain": "Integer pairs with \\(ab=6\\): \\((1,6),(2,3),(3,2),(6,1)\\) and negatives. Test (1): \\(a=1,b=6\\): \\(1-36=-35\\) ✓.",
-              "work": "\\(a=1,\\ b=6\\quad\\text{or}\\quad a=-1,\\ b=-6\\)"
+              "explain": "Equate real and imaginary parts.",
+              "work": "\\(a^{2}-b^{2}=-35,\\qquad 2ab=12,\\ ab=6\\)"
             },
             {
-              "explain": "Check: \\((1+6i)^{2}=1+12i+36i^{2}=1+12i-36=-35+12i\\) ✓.",
+              "explain": "Substitute b into the first equation.",
+              "work": "\\(a^{2}-\\dfrac{36}{a^{2}}=-35\\)"
+            },
+            {
+              "explain": "Multiply through by a squared.",
+              "work": "\\(a^{4}+35a^{2}-36=0\\)"
+            },
+            {
+              "explain": "Factorise as a quadratic in a squared.",
+              "work": "\\((a^{2}+36)(a^{2}-1)=0,\\qquad a=\\pm1\\)"
+            },
+            {
+              "explain": "Find the matching values of b.",
+              "work": "\\(a=1:\\ b=6,\\quad a=-1:\\ b=-6\\)"
+            },
+            {
+              "explain": "Write the two square roots.",
               "work": "\\(\\sqrt{-35+12i}=\\pm(1+6i)\\)"
             },
             {
@@ -16667,16 +16719,24 @@
           "hint": "The cube roots of 1 satisfy \\(z^{3}=1\\), i.e. \\(z^{3}-1=0\\). Factorise the difference of two cubes: \\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)\\). A non-real root is NOT a root of the factor \\((z-1)\\), so it must be a root of the other factor.",
           "steps": [
             {
-              "explain": "Each cube root \\(z\\) satisfies \\(z^{3}-1=0\\). Factorise (difference of two cubes \\(a^{3}-b^{3}=(a-b)\\left(a^{2}+ab+b^{2}\\right)\\)).",
-              "work": "\\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)=0\\)"
+              "explain": "Each cube root satisfies the equation z cubed equals one.",
+              "work": "\\(\\omega_{1}^{3}=1,\\quad\\omega_{1}^{3}-1=0\\)"
             },
             {
-              "explain": "For \\(\\omega_{1}\\) (which is NOT equal to 1), \\(\\omega_{1}-1\\ne0\\). A product is zero only if a factor is zero, so the other factor must be zero.",
+              "explain": "Factorise the difference of two cubes.",
+              "work": "\\((\\omega_{1}-1)(\\omega_{1}^{2}+\\omega_{1}+1)=0\\)"
+            },
+            {
+              "explain": "The root is not equal to one, so the first factor is not zero.",
+              "work": "\\(\\omega_{1}-1\\ne0\\)"
+            },
+            {
+              "explain": "So the second factor must be zero.",
               "work": "\\(\\omega_{1}^{2}+\\omega_{1}+1=0\\)"
             },
             {
-              "explain": "The same reasoning for \\(\\omega_{2}\\ne1\\).",
-              "work": "\\(\\omega_{2}^{2}+\\omega_{2}+1=0\\)"
+              "explain": "The same argument works for the other non real root.",
+              "work": "\\(\\omega_{2}^{2}+\\omega_{2}+1=0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16709,20 +16769,28 @@
           "hint": "\\(x^{2}+x+1\\) divides \\(P(x)\\) exactly when \\(P(\\omega)=P(\\omega^{2})=0\\) (they are the two roots of \\(x^{2}+x+1\\)). Use \\(\\omega^{3}=1\\) and part (i). Key: if \\(n\\) is NOT a multiple of 3, then \\(\\omega^{n}\\ne1\\).",
           "steps": [
             {
-              "explain": "Roots of \\(x^{2}+x+1=0\\) are \\(\\omega\\) and \\(\\omega^{2}\\) (\\(\\omega=\\operatorname{cis}\\dfrac{2\\pi}{3}\\)). \\(P(x)\\) is divisible by \\(x^{2}+x+1\\) if \\(P(\\omega)=0\\) and \\(P(\\omega^{2})=0\\).",
+              "explain": "The roots of the quadratic are the two complex cube roots of one.",
+              "work": "\\(x^{2}+x+1=0\\ \\Rightarrow\\ x=\\omega,\\ \\omega^{2}\\)"
+            },
+            {
+              "explain": "It is enough to show the polynomial is zero at both roots.",
               "work": "\\(P(x)=x^{2n}+x^{n}+1\\)"
             },
             {
-              "explain": "\\(P(\\omega)=\\left(\\omega^{n}\\right)^{2}+\\omega^{n}+1\\). Since \\(\\omega^{3}=1\\), \\(\\omega^{n}\\) depends only on the remainder of \\(n\\) divided by 3. If \\(n\\) is not a multiple of 3 the remainder is 1 or 2, so \\(\\omega^{n}=\\omega\\) or \\(\\omega^{2}\\): a complex cube root of 1 other than 1.",
-              "work": "\\(\\omega^{n}\\in\\{\\omega,\\omega^{2}\\}\\)"
+              "explain": "Since n is not a multiple of three, this power is another cube root.",
+              "work": "\\(\\omega^{n}\\in\\{\\omega,\\ \\omega^{2}\\}\\)"
             },
             {
-              "explain": "By part (i), each of \\(\\omega\\) and \\(\\omega^{2}\\) satisfies \\(z^{2}+z+1=0\\). So \\(\\left(\\omega^{n}\\right)^{2}+\\omega^{n}+1=0\\), i.e. \\(P(\\omega)=0\\). The same for \\(P(\\omega^{2})\\) (\\(\\left(\\omega^{2}\\right)^{n}\\) is also \\(\\omega\\) or \\(\\omega^{2}\\)).",
-              "work": "\\(P(\\omega)=0,\\quad P(\\omega^{2})=0\\)"
+              "explain": "Write the value at the first root.",
+              "work": "\\(P(\\omega)=(\\omega^{n})^{2}+\\omega^{n}+1\\)"
             },
             {
-              "explain": "Hence \\(\\omega\\) and \\(\\omega^{2}\\) are both roots of \\(P(x)\\), so \\(\\left(x-\\omega\\right)\\left(x-\\omega^{2}\\right)=x^{2}+x+1\\) is a factor of \\(P(x)\\).",
-              "work": "\\(x^{2}+x+1\\mid x^{2n}+x^{n}+1\\)"
+              "explain": "By the previous part this sum is zero.",
+              "work": "\\(P(\\omega)=0\\)"
+            },
+            {
+              "explain": "The second root works the same way.",
+              "work": "\\(P(\\omega^{2})=0,\\qquad x^{2}+x+1\\mid P(x)\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\omega^{n}=1\\) (false if \\(n\\) is not a multiple of 3); C checks one case (not a proof); D is meaningless (divisibility by \\(x\\) is irrelevant).",

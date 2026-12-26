@@ -1479,23 +1479,31 @@
           "hint": "With \\(t=\\tan\\dfrac\\theta2\\): \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits: \\(\\theta=0\\to t=0\\); \\(\\theta=\\dfrac\\pi2\\to t=1\\). The result is \\(\\int\\dfrac{2}{t^{2}+3}dt\\), a \\(\\tan^{-1}\\) integral.",
           "steps": [
             {
-              "explain": "Substitute: \\(\\dfrac{1}{2+\\dfrac{1-t^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{2\\left(1+t^{2}\\right)+1-t^{2}}\\)"
+              "explain": "Use the half angle substitution for theta.",
+              "work": "\\(t=\\tan\\dfrac{\\theta}{2},\\quad d\\theta=\\dfrac{2\\,dt}{1+t^{2}},\\quad\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "Simplify the denominator: \\(2+2t^{2}+1-t^{2}=t^{2}+3\\).",
-              "work": "\\(=\\int_{0}^{1}\\dfrac{2}{t^{2}+3}\\,dt=\\int_{0}^{1}\\dfrac{2}{t^{2}+\\left(\\sqrt3\\right)^{2}}\\,dt\\)"
+              "explain": "Change the limits to values of t.",
+              "work": "\\(\\theta=0\\to t=0,\\quad\\theta=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Standard integral \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{t}{a}\\) with \\(a=\\sqrt3\\) (times the constant 2).",
+              "explain": "Substitute and multiply by one plus t squared.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{2(1+t^{2})+1-t^{2}}\\)"
+            },
+            {
+              "explain": "Simplify the denominator.",
+              "work": "\\(=\\int_{0}^{1}\\dfrac{2\\,dt}{t^{2}+3}\\)"
+            },
+            {
+              "explain": "Use the inverse tangent integral with a equal to root three.",
               "work": "\\(=\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{t}{\\sqrt3}\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Limits: \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac\\pi6\\) and \\(\\tan^{-1}0=0\\).",
-              "work": "\\(=\\dfrac{2}{\\sqrt3}\\cdot\\dfrac\\pi6=\\dfrac{\\pi}{3\\sqrt3}\\)"
+              "explain": "Substitute the limits.",
+              "work": "\\(=\\dfrac{2}{\\sqrt3}\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3\\sqrt3}\\)"
             },
             {
-              "explain": "Rationalise: multiply top and bottom by \\(\\sqrt3\\).",
+              "explain": "Rationalise the denominator.",
               "work": "\\(=\\dfrac{\\pi\\sqrt3}{9}\\)"
             },
             {

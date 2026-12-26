@@ -7949,20 +7949,24 @@
           "hint": "Two lines in 3D intersect only if ONE pair \\((\\lambda,\\mu)\\) satisfies ALL THREE component equations. Solve two equations, then CHECK the third. Non-parallel directions alone do not prove they meet (they could be skew).",
           "steps": [
             {
-              "explain": "Equate the \\(x\\)-, \\(y\\)-, \\(z\\)-components.",
-              "work": "\\(\\begin{aligned}&1&=2+\\mu\\quad(1)\\\\ &\\lambda&=3\\mu\\quad(2)\\\\ &1+\\lambda&=2\\mu\\quad(3)\\end{aligned}\\)"
+              "explain": "Equate the three components of the two lines.",
+              "work": "\\(\\begin{aligned}1=2+\\mu\\quad(1)\\\\ \\lambda=3\\mu\\quad(2)\\\\ 1+\\lambda=2\\mu\\quad(3)\\end{aligned}\\)"
             },
             {
-              "explain": "(1): \\(\\mu=-1\\). (2): \\(\\lambda=3(-1)=-3\\).",
-              "work": "\\(\\mu=-1,\\qquad\\lambda=-3\\)"
+              "explain": "Solve the first equation for mu.",
+              "work": "\\(\\mu=1-2=-1\\)"
             },
             {
-              "explain": "CHECK in (3): LHS \\(=1+\\lambda=1-3=-2\\); RHS \\(=2\\mu=-2\\). They are equal ✓, so all three equations hold.",
-              "work": "\\(-2=-2\\ \\checkmark\\)"
+              "explain": "Substitute into the second equation.",
+              "work": "\\(\\lambda=3\\times(-1)=-3\\)"
             },
             {
-              "explain": "The lines intersect. Point: \\(\\lambda=-3\\) in \\(\\underset{\\sim}{r_{1}}\\): \\(\\begin{pmatrix}1\\\\-3\\\\-2\\end{pmatrix}\\); \\(\\mu=-1\\) in \\(\\underset{\\sim}{r_{2}}\\): \\(\\begin{pmatrix}2-1\\\\-3\\\\-2\\end{pmatrix}=\\begin{pmatrix}1\\\\-3\\\\-2\\end{pmatrix}\\) ✓ (same point).",
-              "work": "\\(\\text{intersection }(1,-3,-2)\\)"
+              "explain": "Check the third equation, which was not used.",
+              "work": "\\(\\text{LHS}=1+(-3)=-2,\\quad\\text{RHS}=2(-1)=-2\\)"
+            },
+            {
+              "explain": "All three equations hold, so the lines meet.",
+              "work": "\\((1,\\ 0+(-3),\\ 1+(-3))=(1,-3,-2)\\)"
             }
           ],
           "keyPoints": [
@@ -12287,20 +12291,28 @@
           "hint": "Perpendicular vectors have DOT PRODUCT zero. Multiply matching components, add, and solve the quadratic in \\(m\\).",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=m\\cdot m+4\\cdot m+3(-4)=m^{2}+4m-12\\)"
+              "explain": "Perpendicular vectors have a dot product of zero.",
+              "work": "\\(a\\cdot b=0\\)"
             },
             {
-              "explain": "Set equal to zero and factorise: two numbers multiplying to \\(-12\\) and adding to \\(4\\): \\(6\\) and \\(-2\\).",
-              "work": "\\(m^{2}+4m-12=(m+6)(m-2)=0\\)"
+              "explain": "Multiply matching components.",
+              "work": "\\(m\\times m+4\\times m+3\\times(-4)\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Simplify the expression.",
+              "work": "\\(m^{2}+4m-12=0\\)"
+            },
+            {
+              "explain": "Factorise by finding two numbers with product negative twelve.",
+              "work": "\\((m+6)(m-2)=0\\)"
+            },
+            {
+              "explain": "Solve each factor.",
               "work": "\\(m=-6\\quad\\text{or}\\quad m=2\\)"
             },
             {
-              "explain": "Check \\(m=2\\): \\(\\underset{\\sim}{a}=(2,4,3)\\), \\(\\underset{\\sim}{b}=(2,2,-4)\\): \\(4+8-12=0\\) ✓.",
-              "work": ""
+              "explain": "Check one value.",
+              "work": "\\(m=2:\\ 4+8-12=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: \\(m=\\pm1\\), \\(-2,0\\), \\(-2,6\\) do not make \\(m^{2}+4m-12=0\\).",
@@ -12341,23 +12353,31 @@
           "hint": "The shortest distance from a point to a line is the PERPENDICULAR distance. Take a point \\(A\\) on the line, form \\(\\overrightarrow{AP}\\), subtract its component ALONG the line direction (the projection). The length of what is left is the distance.",
           "steps": [
             {
-              "explain": "Point on the line: \\(A=(1,0,1)\\) (\\(\\lambda=0\\)). Direction \\(\\underset{\\sim}{d}=(0,1,1)\\). Vector \\(\\overrightarrow{AP}=P-A\\).",
-              "work": "\\(\\overrightarrow{AP}=\\begin{pmatrix}1-1\\\\ 2-0\\\\ 0-1\\end{pmatrix}=\\begin{pmatrix}0\\\\ 2\\\\-1\\end{pmatrix}\\)"
-            },
-            {
-              "explain": "Projection of \\(\\overrightarrow{AP}\\) onto \\(\\underset{\\sim}{d}\\): \\(\\dfrac{\\overrightarrow{AP}\\cdot\\underset{\\sim}{d}}{|\\underset{\\sim}{d}|^{2}}\\underset{\\sim}{d}\\). Dot product \\(=0+2-1=1\\); \\(|\\underset{\\sim}{d}|^{2}=2\\).",
-              "work": "\\(\\text{proj}=\\dfrac{1}{2}\\begin{pmatrix}0\\\\ 1\\\\ 1\\end{pmatrix}=\\begin{pmatrix}0\\\\ \\dfrac{1}{2}\\\\ \\dfrac{1}{2}\\end{pmatrix}\\)"
-            },
-            {
-              "explain": "Perpendicular vector from the line to \\(P\\): \\(\\overrightarrow{FP}=\\overrightarrow{AP}-\\text{proj}\\) (the green part is along the line; the RED part is perpendicular).",
-              "work": "\\(\\overrightarrow{FP}=\\begin{pmatrix}0\\\\ 2-\\dfrac{1}{2}\\\\-1-\\dfrac{1}{2}\\end{pmatrix}=\\begin{pmatrix}0\\\\ \\dfrac{3}{2}\\\\-\\dfrac{3}{2}\\end{pmatrix}\\)",
+              "explain": "Take the point A on the line and form the vector to P.",
+              "work": "\\(A=(1,0,1),\\quad\\overrightarrow{AP}=(0,\\ 2,\\ -1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"20.0\" y1=\"179.7\" x2=\"380.0\" y2=\"107.5\" stroke=\"#475569\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"107.5\" x2=\"371.3\" y2=\"105.1\" stroke=\"#475569\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"107.5\" x2=\"373.6\" y2=\"113.8\" stroke=\"#475569\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"320.0\" y2=\"60.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"320.0\" y1=\"60.0\" x2=\"335.2\" y2=\"119.1\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"335.2\" y2=\"119.1\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"325.2,119.1 325.2,109.1 335.2,109.1\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><circle cx=\"60.0\" cy=\"190.0\" r=\"4.8\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (1, 0, 1)</text><circle cx=\"320.0\" cy=\"60.0\" r=\"4.8\" fill=\"#1e293b\"/><text x=\"330.0\" y=\"56.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P (1, 2, 0)</text><circle cx=\"335.2\" cy=\"119.1\" r=\"4.8\" fill=\"#dc2626\"/><text x=\"343.2\" y=\"137.1\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><text x=\"160.0\" y=\"115.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AP = (0, 2, −1)</text><text x=\"337.6\" y=\"93.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">d</text><text x=\"197.6\" y=\"174.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">projection of AP on the line</text><text x=\"30.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">line r₁ (direction (0, 1, 1))</text></svg>"
               }
             },
             {
-              "explain": "Check it is perpendicular to \\(\\underset{\\sim}{d}\\): \\(0+\\dfrac{3}{2}-\\dfrac{3}{2}=0\\) ✓. Its length is the distance.",
-              "work": "\\(d=\\sqrt{0+\\dfrac{9}{4}+\\dfrac{9}{4}}=\\sqrt{\\dfrac{9}{2}}=\\dfrac{3}{\\sqrt2}=\\dfrac{3\\sqrt2}{2}\\approx2.12\\)"
+              "explain": "The direction of the line is read from the parameter.",
+              "work": "\\(d=(0,\\ 1,\\ 1)\\)"
+            },
+            {
+              "explain": "Project the vector AP onto the direction of the line.",
+              "work": "\\(\\text{proj}=\\dfrac{\\overrightarrow{AP}\\cdot d}{|d|^{2}}d=\\dfrac{2-1}{2}(0,1,1)=\\left(0,\\dfrac12,\\dfrac12\\right)\\)"
+            },
+            {
+              "explain": "Subtract the projection to get the perpendicular part.",
+              "work": "\\(\\overrightarrow{FP}=\\left(0,\\ 2-\\dfrac12,\\ -1-\\dfrac12\\right)=\\left(0,\\dfrac32,-\\dfrac32\\right)\\)"
+            },
+            {
+              "explain": "Find the length of this perpendicular vector with Pythagoras.",
+              "work": "\\(d=\\sqrt{0+\\dfrac94+\\dfrac94}=\\sqrt{\\dfrac92}\\)"
+            },
+            {
+              "explain": "Simplify the surd and rationalise to get the distance.",
+              "work": "\\(d=\\dfrac{3}{\\sqrt2}=\\dfrac{3\\sqrt2}{2}\\approx2.12\\)"
             },
             {
               "explain": "Why not the others: \\(\\sqrt5=|\\overrightarrow{AP}|\\) is the distance to the point \\(A\\) (not perpendicular); \\(\\dfrac{3}{2}\\) forgets the second component; \\(3\\sqrt2\\) doubles the answer.",
@@ -18465,16 +18485,24 @@
           "hint": "Differentiate the position vector TWICE with respect to \\(t\\), component by component: velocity \\(=\\dot{\\underset{\\sim}{x}}\\), acceleration \\(=\\ddot{\\underset{\\sim}{x}}\\).",
           "steps": [
             {
-              "explain": "Velocity: differentiate each component once.",
-              "work": "\\(\\dot{\\underset{\\sim}{x}}=\\begin{pmatrix}1\\\\ t\\\\ t^{2}\\end{pmatrix}\\)"
+              "explain": "Read the position of the particle in components.",
+              "work": "\\(x(t)=\\left(t,\\ \\dfrac12t^{2},\\ \\dfrac13t^{3}\\right)\\)"
             },
             {
-              "explain": "Acceleration: differentiate again.",
-              "work": "\\(\\ddot{\\underset{\\sim}{x}}=\\begin{pmatrix}0\\\\ 1\\\\ 2t\\end{pmatrix}\\)"
+              "explain": "Differentiate once for the velocity.",
+              "work": "\\(\\dot x(t)=(1,\\ t,\\ t^{2})\\)"
             },
             {
-              "explain": "At \\(t=1\\).",
-              "work": "\\(\\ddot{\\underset{\\sim}{x}}(1)=\\begin{pmatrix}0\\\\ 1\\\\ 2\\end{pmatrix}=\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+              "explain": "Differentiate again for the acceleration.",
+              "work": "\\(\\ddot x(t)=(0,\\ 1,\\ 2t)\\)"
+            },
+            {
+              "explain": "Substitute t equals one.",
+              "work": "\\(\\ddot x(1)=(0,\\ 1,\\ 2)\\)"
+            },
+            {
+              "explain": "Write this with unit vectors.",
+              "work": "\\(\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
             },
             {
               "explain": "Why not the others: A has \\(k\\) coefficient 1 (that is the velocity's \\(k\\)-component, \\(t^{2}\\), at \\(t=1\\)); C swaps the coefficients; D includes \\(\\underset{\\sim}{i}\\) (the \\(\\underset{\\sim}{i}\\)-component of acceleration is 0).",
@@ -20951,20 +20979,32 @@
           "hint": "Perpendicular \\(\\Rightarrow\\) dot product 0. Write the three conditions, add and subtract them to show all pairwise dot products are 0. Then expand \\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}|^{2}\\).",
           "steps": [
             {
-              "explain": "Write the three perpendicularity conditions as dot products.",
-              "work": "\\(\\begin{aligned}&\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}&=0\\quad(1)\\\\ &\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}+\\underset{\\sim}{b}\\cdot\\underset{\\sim}{a}&=0\\quad(2)\\\\ &\\underset{\\sim}{c}\\cdot\\underset{\\sim}{a}+\\underset{\\sim}{c}\\cdot\\underset{\\sim}{b}&=0\\quad(3)\\end{aligned}\\)"
+              "explain": "Write each perpendicular condition as a zero dot product.",
+              "work": "\\(a\\cdot b+a\\cdot c=0\\)"
             },
             {
-              "explain": "Let \\(x=\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\), \\(y=\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}\\), \\(z=\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}\\). Then \\(x+z=0\\), \\(y+x=0\\), \\(z+y=0\\). Add all three: \\(2(x+y+z)=0\\), so \\(x+y+z=0\\). Subtract each equation: \\(y=0\\) (from \\(x+y+z=0\\) and \\(x+z=0\\)), and similarly \\(z=0\\) and \\(x=0\\).",
-              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}=\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=0\\)"
+              "explain": "Write the second condition.",
+              "work": "\\(b\\cdot c+b\\cdot a=0\\)"
             },
             {
-              "explain": "Expand \\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}|^{2}=a^{2}+b^{2}+c^{2}+2\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}+\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}\\right)\\).",
-              "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}|^{2}=9+16+25+2(0)=50\\)"
+              "explain": "Write the third condition.",
+              "work": "\\(c\\cdot a+c\\cdot b=0\\)"
+            },
+            {
+              "explain": "Add all three equations and halve.",
+              "work": "\\(2(a\\cdot b+b\\cdot c+c\\cdot a)=0\\)"
+            },
+            {
+              "explain": "Expand the square of the length of the sum.",
+              "work": "\\(|a+b+c|^{2}=|a|^{2}+|b|^{2}+|c|^{2}+2(a\\cdot b+b\\cdot c+c\\cdot a)\\)"
+            },
+            {
+              "explain": "Substitute the three lengths.",
+              "work": "\\(=9+16+25+0=50\\)"
             },
             {
               "explain": "Take the square root.",
-              "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}|=\\sqrt{50}=5\\sqrt2\\)"
+              "work": "\\(|a+b+c|=\\sqrt{50}=5\\sqrt2\\)"
             },
             {
               "explain": "Why not the others: 5 is \\(\\sqrt{25}\\); \\(5\\sqrt3\\) is \\(\\sqrt{75}\\); 12 is the sum of the magnitudes (it would need all vectors parallel).",
@@ -21005,19 +21045,27 @@
           "hint": "The angle between two lines is the (acute) angle between their DIRECTION vectors: \\(\\cos\\theta=\\dfrac{|\\underset{\\sim}{d_{1}}\\cdot\\underset{\\sim}{d_{2}}|}{|\\underset{\\sim}{d_{1}}||\\underset{\\sim}{d_{2}}|}\\).",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\underset{\\sim}{d_{1}}\\cdot\\underset{\\sim}{d_{2}}=0(1)+1(3)+1(2)=5\\)"
+              "explain": "The angle between lines uses their direction vectors.",
+              "work": "\\(d_{1}=(0,1,1),\\quad d_{2}=(1,3,2)\\)"
             },
             {
-              "explain": "Magnitudes.",
-              "work": "\\(|\\underset{\\sim}{d_{1}}|=\\sqrt{0+1+1}=\\sqrt2,\\qquad|\\underset{\\sim}{d_{2}}|=\\sqrt{1+9+4}=\\sqrt{14}\\)"
+              "explain": "Compute the dot product of the directions.",
+              "work": "\\(d_{1}\\cdot d_{2}=0+3+2=5\\)"
             },
             {
-              "explain": "Substitute: \\(\\sqrt2\\sqrt{14}=\\sqrt{28}=2\\sqrt7\\).",
-              "work": "\\(\\cos\\theta=\\dfrac{5}{2\\sqrt7}\\approx0.9449\\)"
+              "explain": "Find both lengths with Pythagoras.",
+              "work": "\\(|d_{1}|=\\sqrt2,\\qquad|d_{2}|=\\sqrt{1+9+4}=\\sqrt{14}\\)"
             },
             {
-              "explain": "Inverse cosine (degrees mode). The dot product is positive so the angle is already acute.",
+              "explain": "Substitute into the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{5}{\\sqrt2\\sqrt{14}}=\\dfrac{5}{2\\sqrt7}\\)"
+            },
+            {
+              "explain": "Evaluate the fraction as a decimal.",
+              "work": "\\(\\cos\\theta\\approx\\dfrac{5}{5.2915}=0.9449\\)"
+            },
+            {
+              "explain": "Take the inverse cosine.",
               "work": "\\(\\theta\\approx19.1^{\\circ}\\)"
             },
             {
@@ -28903,20 +28951,35 @@
           "hint": "Choose \\(A\\) as the origin with \\(\\overrightarrow{AB}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{AD}=\\underset{\\sim}{b}\\) (so \\(\\overrightarrow{AC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)). Write the position of \\(F\\) in TWO ways (along \\(DE\\) and along \\(AC\\)) and equate the coefficients of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) (they are not parallel).",
           "steps": [
             {
-              "explain": "Origin \\(A\\). From the diagram: \\(\\overrightarrow{AB}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{AD}=\\underset{\\sim}{b}\\) (opposite sides are equal: \\(\\overrightarrow{DC}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{BC}=\\underset{\\sim}{b}\\)). So \\(\\overrightarrow{AC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\) and \\(\\overrightarrow{AE}=\\dfrac{1}{2}\\underset{\\sim}{a}\\).",
-              "work": "\\(\\overrightarrow{AC}=\\underset{\\sim}{a}+\\underset{\\sim}{b},\\quad\\overrightarrow{AE}=\\dfrac{1}{2}\\underset{\\sim}{a}\\)"
+              "explain": "Place A at the origin and name the two sides.",
+              "work": "\\(\\overrightarrow{AB}=a,\\quad\\overrightarrow{AD}=b,\\quad\\overrightarrow{AC}=a+b\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><polygon points=\"40,225 260,225 390,60 170,60\" fill=\"#c4cae5\" fill-opacity=\"0.35\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"390.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"150.0\" y2=\"225.0\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"260.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"247.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"280.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"91.0\" y=\"146.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><text x=\"339.0\" y=\"146.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><circle cx=\"40.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"241.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"260.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"268.0\" y=\"241.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"390.0\" cy=\"60.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"398.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"170.0\" cy=\"60.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"164.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"150.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"156.7\" cy=\"170.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"148.7\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><text x=\"215.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AF : FC = 1 : 2</text></svg>"
+              }
             },
             {
-              "explain": "Along \\(DE\\): \\(\\overrightarrow{AF}=\\overrightarrow{AD}+s\\,\\overrightarrow{DE}=\\underset{\\sim}{b}+s\\left(\\dfrac{1}{2}\\underset{\\sim}{a}-\\underset{\\sim}{b}\\right)\\), because \\(\\overrightarrow{DE}=\\overrightarrow{AE}-\\overrightarrow{AD}\\). Along \\(AC\\): \\(\\overrightarrow{AF}=t\\left(\\underset{\\sim}{a}+\\underset{\\sim}{b}\\right)\\).",
-              "work": "\\(\\dfrac{s}{2}\\underset{\\sim}{a}+(1-s)\\underset{\\sim}{b}=t\\underset{\\sim}{a}+t\\underset{\\sim}{b}\\)"
+              "explain": "The point E is the midpoint of the side AB.",
+              "work": "\\(\\overrightarrow{AE}=\\dfrac12a\\)"
             },
             {
-              "explain": "\\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) are not parallel, so the coefficients must match.",
-              "work": "\\(\\begin{aligned}&\\dfrac{s}{2}&=t\\\\ &1-s&=t\\end{aligned}\\)"
+              "explain": "A point on DE is D plus part of DE.",
+              "work": "\\(\\overrightarrow{AF}=b+s\\left(\\dfrac12a-b\\right)=\\dfrac s2a+(1-s)b\\)"
             },
             {
-              "explain": "Solve: \\(\\dfrac{s}{2}=1-s\\Rightarrow s=\\dfrac{2}{3}\\), then \\(t=\\dfrac{s}{2}=\\dfrac{1}{3}\\). So \\(\\overrightarrow{AF}=\\dfrac{1}{3}\\overrightarrow{AC}\\).",
-              "work": "\\(AF=\\dfrac13AC,\\quad FC=\\dfrac23AC\\ \\Rightarrow\\ AF:FC=1:2\\)",
+              "explain": "The same point lies on the diagonal AC.",
+              "work": "\\(\\overrightarrow{AF}=t(a+b)\\)"
+            },
+            {
+              "explain": "Since a and b are independent, match their coefficients.",
+              "work": "\\(\\dfrac s2=t,\\qquad1-s=t\\)"
+            },
+            {
+              "explain": "Solve these two equations together for s and t.",
+              "work": "\\(1-s=\\dfrac s2,\\quad s=\\dfrac23,\\quad t=\\dfrac13\\)"
+            },
+            {
+              "explain": "So the diagonal is divided in the ratio one to two.",
+              "work": "\\(AF:FC=\\dfrac13:\\dfrac23=1:2\\quad\\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><polygon points=\"40,225 260,225 390,60 170,60\" fill=\"#c4cae5\" fill-opacity=\"0.35\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"390.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"150.0\" y2=\"225.0\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"260.0\" y2=\"225.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"247.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"280.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"91.0\" y=\"146.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><text x=\"339.0\" y=\"146.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><circle cx=\"40.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"241.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"260.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"268.0\" y=\"241.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"390.0\" cy=\"60.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"398.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"170.0\" cy=\"60.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"164.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"150.0\" cy=\"225.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"243.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">E</text><circle cx=\"156.7\" cy=\"170.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"148.7\" y=\"162.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><text x=\"215.0\" y=\"205.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AF : FC = 1 : 2</text></svg>"
               }
