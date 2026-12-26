@@ -5761,23 +5761,27 @@
           "hint": "For \\(P\\Rightarrow Q\\) the contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two halves AND negate both. The negation of \\(\\textit{odd}\\) is \\(\\textit{even}\\) and of \\(\\textit{even}\\) is \\(\\textit{odd}\\).",
           "steps": [
             {
-              "explain": "Name the two halves: \\(P:\\ n^{2}+4n+1\\) is even, and \\(Q:\\ n\\) is odd. The statement is \\(P\\Rightarrow Q\\).",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ n^2+4n+1\\ \\text{even},\\ Q:\\ n\\ \\text{odd}\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). Negate each half: \\(\\neg Q\\) = \\(n\\) is NOT odd = \\(n\\) is even; \\(\\neg P\\) = \\(n^{2}+4n+1\\) is NOT even = \\(n^{2}+4n+1\\) is odd.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P:\\ \\ n\\text{ even}\\Rightarrow n^{2}+4n+1\\text{ odd}\\)"
+              "explain": "The contrapositive swaps and negates both parts.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Sanity check with \\(n=2\\) (even): \\(2^{2}+4(2)+1=13\\), which is odd ✓. A contrapositive is always logically equivalent to the original.",
-              "work": "\\(n=2\\Rightarrow4+8+1=13\\ \\text{(odd)}\\)"
+              "explain": "Negate the conclusion of the statement.",
+              "work": "\\(\\neg Q:\\ n\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Negate the condition of the statement.",
+              "work": "\\(\\neg P:\\ n^2+4n+1\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "Check with one even value of \\(n\\).",
+              "work": "\\(n=2:\\ 4+8+1=13\\ \\text{(odd)}\\)"
             },
             {
               "explain": "Why not the others: B negates both halves but does NOT swap them (the INVERSE). C swaps without negating (the CONVERSE). D keeps \\(P\\) and negates only \\(Q\\) (not a related statement at all).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16221,20 +16225,24 @@
           "hint": "Start from something that is ALWAYS true: a real number squared is \\(\\ge0\\). Which square expands to \\(a^{2}-2ab+b^{2}\\)?",
           "steps": [
             {
-              "explain": "A square of a real number is never negative. The square that produces the cross-term \\(-2ab\\) is \\((a-b)^{2}\\).",
-              "work": "\\((a-b)^{2}\\ge0\\quad\\forall a,b\\in\\mathbb{R}\\)"
+              "explain": "Start from the fact that a square is never negative.",
+              "work": "\\((a-b)^2\\ge0\\)"
             },
             {
-              "explain": "Expand the square.",
-              "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+              "explain": "Expand the square on the left.",
+              "work": "\\(a^2-2ab+b^2\\ge0\\)"
             },
             {
-              "explain": "Add \\(2ab\\) to both sides (adding the same quantity keeps the inequality).",
-              "work": "\\(a^{2}+b^{2}\\ge2ab\\ \\blacksquare\\)"
+              "explain": "Add twice the product to both sides.",
+              "work": "\\(a^2+b^2\\ge2ab\\)"
             },
             {
-              "explain": "Equality holds exactly when \\((a-b)^{2}=0\\), i.e. \\(a=b\\).",
-              "work": ""
+              "explain": "The steps work for any real numbers.",
+              "work": "\\(\\forall a,b\\in\\mathbb R\\)"
+            },
+            {
+              "explain": "This completes the proof for this question.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16261,16 +16269,24 @@
           "hint": "Because \\(x\\) and \\(y\\) are POSITIVE you may multiply by \\(xy\\) without flipping the inequality. Then use part (i).",
           "steps": [
             {
-              "explain": "Because \\(x>0\\) and \\(y>0\\), we have \\(xy>0\\), so multiplying an inequality by \\(xy\\) does not reverse it.",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\iff x^{2}+y^{2}\\ge2xy\\)"
+              "explain": "Both numbers are positive, so multiply by their product.",
+              "work": "\\(xy>0\\)"
             },
             {
-              "explain": "Check the multiplication: \\(\\dfrac{x}{y}\\cdot xy=x^{2}\\), \\(\\dfrac{y}{x}\\cdot xy=y^{2}\\), \\(2\\cdot xy=2xy\\).",
-              "work": "\\(\\begin{aligned}xy\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)&=x^{2}+y^{2}\\\\ xy\\cdot2&=2xy\\end{aligned}\\)"
+              "explain": "Multiply the left side for this question.",
+              "work": "\\(xy\\left(\\dfrac xy+\\dfrac yx\\right)=x^2+y^2\\)"
             },
             {
-              "explain": "The right-hand inequality is Part (i) with \\(a=x\\), \\(b=y\\): \\(x^{2}+y^{2}\\ge2xy\\) (it comes from \\((x-y)^{2}\\ge0\\)). It is true, so the equivalent inequality is true.",
-              "work": "\\(x^{2}+y^{2}\\ge2xy\\ \\Longrightarrow\\ \\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\ \\blacksquare\\)"
+              "explain": "Multiply the right side for this question.",
+              "work": "\\(2xy\\)"
+            },
+            {
+              "explain": "This holds by the result of part (i).",
+              "work": "\\(x^2+y^2\\ge2xy\\)"
+            },
+            {
+              "explain": "Divide by the product again to finish.",
+              "work": "\\(\\dfrac xy+\\dfrac yx\\ge2\\ \\blacksquare\\)"
             },
             {
               "explain": "Why positivity matters: if \\(xy<0\\) the inequality would flip; e.g. \\(x=1,y=-1\\) gives \\(\\dfrac{x}{y}+\\dfrac{y}{x}=-2<2\\).",

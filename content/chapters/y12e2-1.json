@@ -21912,27 +21912,27 @@
           "hint": "Triangle law: \\(\\overrightarrow{OP}=\\overrightarrow{OQ}+\\overrightarrow{QP}\\). The right angle at \\(Q\\) means \\(\\overrightarrow{QP}\\) is \\(\\overrightarrow{OQ}\\) rotated by \\(90^{\\circ}\\) (here clockwise: from the diagram \\(P\\) is to the right of line \\(OQ\\)). Rotation by \\(-90^{\\circ}\\) is multiplication by \\(-i\\); the length factor is \\(k\\).",
           "steps": [
             {
-              "explain": "\\(M\\) is the midpoint of \\(OP\\), so \\(\\overrightarrow{OM}\\) is half of \\(\\overrightarrow{OP}=z\\).",
-              "work": "\\(\\overrightarrow{OM}=\\dfrac{1}{2}z\\)"
+              "explain": "The midpoint of \\(OP\\) halves the vector.",
+              "work": "\\(\\overrightarrow{OM}=\\dfrac12z\\)"
             },
             {
-              "explain": "Triangle law (the red path in the figure): \\(\\overrightarrow{OP}=\\overrightarrow{OQ}+\\overrightarrow{QP}\\).",
+              "explain": "Go from \\(O\\) to \\(P\\) through \\(Q\\).",
               "work": "\\(z=w+\\overrightarrow{QP}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"245.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,150.0 243.6,152.7 243.6,147.3\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"180.0\" x2=\"60.0\" y2=\"44.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,40.0 62.7,46.4 57.3,46.4\" fill=\"#1e293b\"/><text x=\"254.0\" y=\"154.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"65.0\" y=\"38.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polygon points=\"60,150 88.0,72.9 226.7,123.4\" fill=\"#fef3c7\" fill-opacity=\"0.55\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"86.2\" y2=\"78.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"88.0,72.9 88.5,81.9 81.9,79.5\" fill=\"#2563eb\"/><line x1=\"88.0\" y1=\"72.9\" x2=\"221.7\" y2=\"121.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.7,123.4 217.8,123.9 220.2,117.3\" fill=\"#dc2626\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"221.4\" y2=\"124.3\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"226.7,123.4 219.1,128.2 218.0,121.3\" fill=\"#047857\"/><circle cx=\"143.4\" cy=\"136.7\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"111.5\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"161.4\" y=\"86.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">QP = −ikw</text><text x=\"159.4\" y=\"180.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = w − ikw</text><polyline points=\"84.6,82.3 94.0,85.8 97.4,76.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"92.0\" y=\"63.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(w)</text><text x=\"234.7\" y=\"119.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(z)</text><text x=\"48.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"141.4\" y=\"126.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text></svg>"
               }
             },
             {
-              "explain": "Find \\(\\overrightarrow{QP}\\): it is perpendicular to \\(OQ\\) (right angle at \\(Q\\)) and \\(k\\) times as long. Going from the direction of \\(w\\) to the direction of \\(QP\\) is a CLOCKWISE quarter-turn \\((-90^{\\circ})\\). Multiplying by \\(-i\\) rotates \\(-90^{\\circ}\\) and multiplying by \\(k\\) scales the length.",
-              "work": "\\(\\overrightarrow{QP}=k\\cdot(-i)\\cdot w=-ikw\\)"
+              "explain": "Turning at \\(Q\\) is a clockwise quarter turn of \\(w\\).",
+              "work": "\\(\\overrightarrow{QP}=-ikw\\)"
             },
             {
-              "explain": "Substitute and factor out \\(w\\).",
-              "work": "\\(\\begin{aligned}z&=w-ikw=w\\left(1-ki\\right)\\end{aligned}\\)"
+              "explain": "Add the two parts for this question.",
+              "work": "\\(z=w(1-ki)\\)"
             },
             {
-              "explain": "Halve it for the midpoint.",
-              "work": "\\(\\overrightarrow{OM}=\\dfrac{1}{2}z=\\dfrac{1}{2}(1-ki)w\\ \\blacksquare\\)"
+              "explain": "Halve to get the midpoint vector.",
+              "work": "\\(\\overrightarrow{OM}=\\dfrac12(1-ki)w\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -21962,27 +21962,27 @@
           "hint": "\\(\\overrightarrow{OM}+\\overrightarrow{MQ}=\\overrightarrow{OQ}\\), so \\(\\overrightarrow{MQ}=w-\\overrightarrow{OM}\\). Then use \\(|ab|=|a||b|\\) and \\(|x+iy|=\\sqrt{x^{2}+y^{2}}\\) for both vectors.",
           "steps": [
             {
-              "explain": "Triangle law \\(O\\to M\\to Q\\): \\(\\overrightarrow{OM}+\\overrightarrow{MQ}=\\overrightarrow{OQ}\\).",
-              "work": "\\(\\overrightarrow{MQ}=\\overrightarrow{OQ}-\\overrightarrow{OM}=w-\\dfrac{1}{2}(1-ki)w\\)",
+              "explain": "Go from \\(M\\) to \\(Q\\) by subtracting.",
+              "work": "\\(\\overrightarrow{MQ}=w-\\dfrac12(1-ki)w\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"245.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"250.0,150.0 243.6,152.7 243.6,147.3\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"180.0\" x2=\"60.0\" y2=\"44.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,40.0 62.7,46.4 57.3,46.4\" fill=\"#1e293b\"/><text x=\"254.0\" y=\"154.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"65.0\" y=\"38.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"143.4\" cy=\"136.7\" r=\"84.4\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"88.0\" y2=\"72.9\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"72.9\" x2=\"226.7\" y2=\"123.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"226.7\" y2=\"123.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"138.0\" y2=\"137.6\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"143.4,136.7 135.7,141.5 134.6,134.6\" fill=\"#2563eb\"/><line x1=\"143.4\" y1=\"136.7\" x2=\"91.6\" y2=\"77.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"88.0,72.9 96.1,76.9 90.8,81.5\" fill=\"#dc2626\"/><circle cx=\"143.4\" cy=\"136.7\" r=\"3.8\" fill=\"#1e293b\"/><line x1=\"100.9\" y1=\"138.4\" x2=\"102.5\" y2=\"148.3\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"111.9\" y1=\"108.1\" x2=\"119.5\" y2=\"101.6\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"97.7\" y=\"131.4\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OM</text><text x=\"127.7\" y=\"116.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">MQ</text><polyline points=\"84.6,82.3 94.0,85.8 97.4,76.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"92.0\" y=\"63.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(w)</text><text x=\"234.7\" y=\"119.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(z)</text><text x=\"48.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"145.4\" y=\"160.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text></svg>"
               }
             },
             {
-              "explain": "Factor \\(w\\) and combine: \\(1-\\dfrac{1}{2}(1-ki)=\\dfrac{2-1+ki}{2}=\\dfrac{1+ki}{2}\\).",
-              "work": "\\(\\overrightarrow{MQ}=\\dfrac{1}{2}(1+ki)\\,w\\)"
+              "explain": "Simplify the bracket for this question.",
+              "work": "\\(\\overrightarrow{MQ}=\\dfrac12(1+ki)w\\)"
             },
             {
-              "explain": "Modulus of a product is the product of moduli: \\(\\left|\\dfrac{1}{2}(1+ki)w\\right|=\\dfrac{1}{2}|1+ki||w|\\), and \\(|1+ki|=\\sqrt{1^{2}+k^{2}}\\).",
-              "work": "\\(\\left|\\overrightarrow{MQ}\\right|=\\dfrac{1}{2}|w|\\sqrt{1+k^{2}}\\)"
+              "explain": "Find the modulus of this vector.",
+              "work": "\\(\\dfrac12|w|\\sqrt{1+k^2}\\)"
             },
             {
-              "explain": "Same for \\(\\overrightarrow{OM}\\): \\(|1-ki|=\\sqrt{1^{2}+(-k)^{2}}=\\sqrt{1+k^{2}}\\) (the sign of the imaginary part does not change the modulus).",
-              "work": "\\(\\left|\\overrightarrow{OM}\\right|=\\dfrac{1}{2}|w|\\sqrt{1+k^{2}}\\)"
+              "explain": "Find the modulus of the midpoint vector.",
+              "work": "\\(|\\overrightarrow{OM}|=\\dfrac12|w|\\sqrt{1+k^2}\\)"
             },
             {
-              "explain": "The two moduli are equal. \\(\\blacksquare\\) Geometric meaning: \\(M\\) is the midpoint of the hypotenuse, so it is the centre of the circle through \\(O,Q,P\\) (dashed in the figure), and \\(MO=MQ=MP\\) are radii.",
-              "work": "\\(\\left|\\overrightarrow{OM}\\right|=\\left|\\overrightarrow{MQ}\\right|\\ \\blacksquare\\)"
+              "explain": "The two moduli are equal for this question.",
+              "work": "\\(|\\overrightarrow{OM}|=|\\overrightarrow{MQ}|\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27681,23 +27681,31 @@
           "hint": "\\(|z-w|\\) means DISTANCE from \\(z\\) to \\(w\\). Equal distances from two fixed points describe the perpendicular bisector of the segment joining them. Or substitute \\(z=x+iy\\) and square both sides.",
           "steps": [
             {
-              "explain": "Read the moduli as distances: \\(|z-6|=\\) distance from \\(P\\) to \\(A(6,0)\\); \\(|z+2i|=|z-(-2i)|=\\) distance from \\(P\\) to \\(B(0,-2)\\).",
-              "work": "\\(PA=PB\\)"
+              "explain": "The equation says \\(P\\) is equally far from two points.",
+              "work": "\\(PA=PB,\\ A=(6,0),\\ B=(0,-2)\\)"
             },
             {
-              "explain": "Points equidistant from \\(A\\) and \\(B\\) lie on the PERPENDICULAR BISECTOR of \\(AB\\) (the red line in the figure). Find its midpoint and gradient.",
-              "work": "\\(\\begin{aligned}\\text{midpoint}&=\\left(\\dfrac{6+0}{2},\\dfrac{0+(-2)}{2}\\right)=(3,-1)\\\\ m_{AB}&=\\dfrac{-2-0}{0-6}=\\dfrac{1}{3}\\ \\Rightarrow\\ m_{\\perp}=-3\\end{aligned}\\)",
+              "explain": "The path is the perpendicular bisector of \\(AB\\).",
+              "work": "\\(\\text{midpoint }(3,-1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"210.0\" x2=\"303.8\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,210.0 301.6,212.7 301.6,207.3\" fill=\"#1e293b\"/><line x1=\"87.1\" y1=\"278.0\" x2=\"87.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"87.1,14.0 89.8,20.4 84.4,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"225.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"97.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"139.0\" y1=\"207.0\" x2=\"139.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"139.0\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"191.0\" y1=\"207.0\" x2=\"191.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"242.9\" y1=\"207.0\" x2=\"242.9\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.9\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"294.8\" y1=\"207.0\" x2=\"294.8\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"294.8\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"84.1\" y1=\"250.0\" x2=\"90.1\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"84.1\" y1=\"170.0\" x2=\"90.1\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"174.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"84.1\" y1=\"130.0\" x2=\"90.1\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"84.1\" y1=\"90.0\" x2=\"90.1\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"94.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"84.1\" y1=\"50.0\" x2=\"90.1\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"54.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"75.4\" y1=\"23.0\" x2=\"176.7\" y2=\"257.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"121.1\" y=\"104.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3x + y − 8 = 0</text><line x1=\"242.9\" y1=\"210.0\" x2=\"87.1\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"242.9\" cy=\"210.0\" r=\"4.4\" fill=\"#047857\"/><circle cx=\"87.1\" cy=\"250.0\" r=\"4.4\" fill=\"#047857\"/><text x=\"250.9\" y=\"202.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"97.1\" y=\"264.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2i</text><circle cx=\"165.0\" cy=\"230.0\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"173.0\" y=\"246.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −1)</text></svg>"
               }
             },
             {
-              "explain": "Point–gradient form through \\((3,-1)\\).",
-              "work": "\\(\\begin{aligned}y+1&=-3(x-3)\\\\ y&=-3x+8\\\\ 3x+y-8&=0\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Find the gradient of the segment.",
+              "work": "\\(m_{AB}=\\dfrac13\\)"
             },
             {
-              "explain": "Algebraic check: with \\(z=x+iy\\), \\(|z-6|^{2}=(x-6)^{2}+y^{2}\\) and \\(|z+2i|^{2}=x^{2}+(y+2)^{2}\\). Setting them equal and expanding: \\(-12x+36=4y+4\\), i.e. \\(3x+y-8=0\\) ✓.",
-              "work": ""
+              "explain": "Take the negative reciprocal for this question.",
+              "work": "\\(m_\\perp=-3\\)"
+            },
+            {
+              "explain": "Use point gradient form for this question.",
+              "work": "\\(y+1=-3(x-3)\\)"
+            },
+            {
+              "explain": "Rearrange into the given form for this question.",
+              "work": "\\(3x+y-8=0\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27733,26 +27741,30 @@
           "hint": "\\(|z|\\) is the distance from the origin to \\(P\\). It is smallest at the foot of the PERPENDICULAR from \\(O\\) to the line. Use the point–line distance formula \\(\\dfrac{|ax_{0}+by_{0}+c|}{\\sqrt{a^{2}+b^{2}}}\\) (or find the foot by solving two lines).",
           "steps": [
             {
-              "explain": "\\(|z|=OP\\) is the distance from the origin to the moving point. It is smallest when \\(OP\\) is perpendicular to the line (the blue segment in the figure).",
-              "work": "\\(|z|_{\\min}=\\text{perpendicular distance from }O\\text{ to }3x+y-8=0\\)",
+              "explain": "The smallest modulus is the distance from the origin.",
+              "work": "\\(|z|_{\\min}=d(O,\\text{line})\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"210.0\" x2=\"303.8\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,210.0 301.6,212.7 301.6,207.3\" fill=\"#1e293b\"/><line x1=\"87.1\" y1=\"278.0\" x2=\"87.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"87.1,14.0 89.8,20.4 84.4,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"225.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"97.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"139.0\" y1=\"207.0\" x2=\"139.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"139.0\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"191.0\" y1=\"207.0\" x2=\"191.0\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"242.9\" y1=\"207.0\" x2=\"242.9\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.9\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"294.8\" y1=\"207.0\" x2=\"294.8\" y2=\"213.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"294.8\" y=\"226.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"84.1\" y1=\"250.0\" x2=\"90.1\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"254.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"84.1\" y1=\"170.0\" x2=\"90.1\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"174.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"84.1\" y1=\"130.0\" x2=\"90.1\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"84.1\" y1=\"90.0\" x2=\"90.1\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"94.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"84.1\" y1=\"50.0\" x2=\"90.1\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"79.1\" y=\"54.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"75.4\" y1=\"23.0\" x2=\"176.7\" y2=\"257.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"121.1\" y=\"104.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3x + y − 8 = 0</text><line x1=\"242.9\" y1=\"210.0\" x2=\"87.1\" y2=\"250.0\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"242.9\" cy=\"210.0\" r=\"4.4\" fill=\"#047857\"/><circle cx=\"87.1\" cy=\"250.0\" r=\"4.4\" fill=\"#047857\"/><text x=\"250.9\" y=\"202.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"97.1\" y=\"264.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2i</text><circle cx=\"165.0\" cy=\"230.0\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"173.0\" y=\"246.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −1)</text><line x1=\"87.1\" y1=\"210.0\" x2=\"149.4\" y2=\"194.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"149.4\" cy=\"194.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"158.4\" y=\"186.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Z (12/5, 4/5)</text><text x=\"92.8\" y=\"183.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|z|min</text></svg>"
               }
             },
             {
-              "explain": "Method 1 — distance formula with \\((x_{0},y_{0})=(0,0)\\), \\(a=3\\), \\(b=1\\), \\(c=-8\\).",
-              "work": "\\(\\begin{aligned}d&=\\dfrac{|3(0)+1(0)-8|}{\\sqrt{3^{2}+1^{2}}}=\\dfrac{8}{\\sqrt{10}}\\\\ &=\\dfrac{8\\sqrt{10}}{10}=\\dfrac{4\\sqrt{10}}{5}\\end{aligned}\\)"
+              "explain": "Use the distance from a point to a line.",
+              "work": "\\(d=\\dfrac{|Ax_0+By_0+C|}{\\sqrt{A^2+B^2}}\\)"
             },
             {
-              "explain": "Method 2 — foot of the perpendicular. The line \\(3x+y=8\\) has gradient \\(-3\\), so the perpendicular through \\(O\\) is \\(y=\\dfrac{1}{3}x\\). Solve together.",
-              "work": "\\(\\begin{aligned}\\dfrac{x}{3}&=-3x+8\\ \\Rightarrow\\ \\dfrac{10x}{3}=8\\\\ x&=\\dfrac{12}{5},\\quad y=\\dfrac{4}{5}\\\\ |z|&=\\sqrt{\\left(\\dfrac{12}{5}\\right)^{2}+\\left(\\dfrac{4}{5}\\right)^{2}}=\\dfrac{\\sqrt{160}}{5}=\\dfrac{4\\sqrt{10}}{5}\\end{aligned}\\)"
+              "explain": "Substitute the line and origin for this question.",
+              "work": "\\(\\dfrac{|-8|}{\\sqrt{10}}\\)"
+            },
+            {
+              "explain": "Rationalise the denominator for this question.",
+              "work": "\\(\\dfrac{8\\sqrt{10}}{10}\\)"
+            },
+            {
+              "explain": "Simplify the fraction for this question.",
+              "work": "\\(\\dfrac{4\\sqrt{10}}5\\)"
             },
             {
               "explain": "Why not the others: B (\\(\\dfrac{8}{3}\\)) is the \\(x\\)-intercept distance; C (\\(8\\)) is the \\(y\\)-intercept distance; D is exactly twice the correct value (\\(\\dfrac{16}{\\sqrt{10}}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

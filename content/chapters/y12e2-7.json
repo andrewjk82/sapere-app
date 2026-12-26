@@ -3060,16 +3060,24 @@
           "hint": "The acceleration is given in terms of \\(x\\), so use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). Integrate \\((3x+4)^{\\frac{1}{2}}\\) with the reverse chain rule: divide by the new power \\(\\dfrac{3}{2}\\) AND by the inner derivative \\(3\\).",
           "steps": [
             {
-              "explain": "When acceleration is a function of \\(x\\), use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\).",
-              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)=(3x+4)^{\\frac{1}{2}}\\)"
+              "explain": "Write acceleration using velocity and position.",
+              "work": "\\(\\dfrac d{dx}\\left(\\dfrac12v^2\\right)=(3x+4)^{\\frac12}\\)"
             },
             {
-              "explain": "Integrate both sides with respect to \\(x\\). Reverse chain rule: \\(\\displaystyle\\int(3x+4)^{\\frac{1}{2}}dx=\\dfrac{(3x+4)^{\\frac{3}{2}}}{\\frac{3}{2}\\cdot3}\\) (divide by the new power \\(\\dfrac{3}{2}\\) and by the derivative of the inside, \\(3\\)).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{2}v^{2}&=\\dfrac{(3x+4)^{\\frac{3}{2}}}{\\frac{9}{2}}+C_{1}\\\\ &=\\dfrac{2}{9}(3x+4)^{\\frac{3}{2}}+C_{1}\\end{aligned}\\)"
+              "explain": "Integrate both sides with respect to \\(x\\).",
+              "work": "\\(\\dfrac12v^2=\\int(3x+4)^{\\frac12}dx\\)"
             },
             {
-              "explain": "Multiply both sides by \\(2\\) and let \\(C=2C_{1}\\) (just another constant).",
-              "work": "\\(v^{2}=\\dfrac{4}{9}(3x+4)^{\\frac{3}{2}}+C\\ \\blacksquare\\)"
+              "explain": "Use the reverse chain rule for this question.",
+              "work": "\\(\\dfrac{(3x+4)^{\\frac32}}{\\frac32\\times3}+C_1\\)"
+            },
+            {
+              "explain": "Simplify the constant in front for this question.",
+              "work": "\\(\\dfrac12v^2=\\dfrac29(3x+4)^{\\frac32}+C_1\\)"
+            },
+            {
+              "explain": "Double both sides and rename the constant.",
+              "work": "\\(v^2=\\dfrac49(3x+4)^{\\frac32}+C\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -3102,24 +3110,24 @@
           "hint": "\\\"Commences from rest at \\(x=0\\)\\\" gives two numbers to substitute: \\(v=0\\) and \\(x=0\\). Be careful with \\(4^{\\frac{3}{2}}=\\left(\\sqrt{4}\\right)^{3}=8\\).",
           "steps": [
             {
-              "explain": "Substitute the initial conditions \\(x=0\\), \\(v=0\\) (from rest) into the formula.",
-              "work": "\\(0=\\dfrac{4}{9}(3\\cdot0+4)^{\\frac{3}{2}}+C\\)"
+              "explain": "At rest the velocity is zero at the origin.",
+              "work": "\\(x=0,\\ v=0\\)"
             },
             {
-              "explain": "Evaluate the power: \\(4^{\\frac{3}{2}}=\\left(\\sqrt{4}\\right)^{3}=2^{3}=8\\).",
-              "work": "\\(0=\\dfrac{4}{9}\\times8+C=\\dfrac{32}{9}+C\\)"
+              "explain": "Substitute into the formula for this question.",
+              "work": "\\(0=\\dfrac49(4)^{\\frac32}+C\\)"
             },
             {
-              "explain": "Solve for \\(C\\).",
-              "work": "\\(C=-\\dfrac{32}{9}\\)"
+              "explain": "Evaluate the power for this question.",
+              "work": "\\(4^{\\frac32}=8\\)"
             },
             {
-              "explain": "So \\(v^{2}=\\dfrac{4}{9}(3x+4)^{\\frac{3}{2}}-\\dfrac{32}{9}\\). Why not the others: B forgets the minus sign; C uses \\(4^{\\frac{3}{2}}=4\\); D forgets the initial condition (not \\(0\\)).",
-              "work": ""
+              "explain": "Simplify the equation for this question.",
+              "work": "\\(0=\\dfrac{32}9+C\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Solve for the constant for this question.",
+              "work": "\\(C=-\\dfrac{32}9\\)"
             }
           ],
           "keyPoints": [
@@ -7601,24 +7609,28 @@
           "hint": "\\(\\cos^{2}t\\) is not in the form \\(a\\cos(nt)\\): first use the double-angle identity \\(\\cos^{2}t=\\dfrac{1}{2}(1+\\cos2t)\\). Then differentiate twice and recognise \\(3\\cos2t=x-1\\).",
           "steps": [
             {
-              "explain": "Rewrite \\(\\cos^{2}t\\) using \\(\\cos2t=2\\cos^{2}t-1\\Rightarrow\\cos^{2}t=\\dfrac{1+\\cos2t}{2}\\).",
-              "work": "\\(\\begin{aligned}x&=6\\cdot\\dfrac{1+\\cos2t}{2}-2\\\\ &=3+3\\cos2t-2=1+3\\cos2t\\end{aligned}\\)"
+              "explain": "Use the double angle formula for cosine squared.",
+              "work": "\\(\\cos^2t=\\dfrac{1+\\cos2t}2\\)"
             },
             {
-              "explain": "Isolate the cosine term: it will be needed at the end.",
+              "explain": "Substitute it into the displacement for this question.",
+              "work": "\\(x=1+3\\cos2t\\)"
+            },
+            {
+              "explain": "Rearrange for later use for this question.",
               "work": "\\(x-1=3\\cos2t\\)"
             },
             {
-              "explain": "Differentiate once with respect to \\(t\\) (chain rule: derivative of \\(\\cos2t\\) is \\(-2\\sin2t\\)).",
-              "work": "\\(\\dot{x}=-3(2)\\sin2t=-6\\sin2t\\)"
+              "explain": "Differentiate once to get velocity for this question.",
+              "work": "\\(\\dot x=-6\\sin2t\\)"
             },
             {
-              "explain": "Differentiate again (derivative of \\(\\sin2t\\) is \\(2\\cos2t\\)).",
-              "work": "\\(\\ddot{x}=-6(2)\\cos2t=-12\\cos2t\\)"
+              "explain": "Differentiate again to get acceleration for this question.",
+              "work": "\\(\\ddot x=-12\\cos2t\\)"
             },
             {
-              "explain": "Rewrite \\(-12\\cos2t=-4\\left(3\\cos2t\\right)\\) and substitute \\(3\\cos2t=x-1\\).",
-              "work": "\\(\\ddot{x}=-4\\left(3\\cos2t\\right)=-4(x-1)\\ \\blacksquare\\)"
+              "explain": "Write this using the displacement for this question.",
+              "work": "\\(\\ddot x=-4(x-1)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -7651,26 +7663,30 @@
           "hint": "Compare \\(\\ddot{x}=-4(x-1)\\) with the SHM form \\(\\ddot{x}=-n^{2}(x-x_{0})\\): the centre is \\(x_{0}\\) and the period is \\(\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Standard SHM equation: \\(\\ddot{x}=-n^{2}(x-x_{0})\\). Match with \\(\\ddot{x}=-4(x-1)\\).",
-              "work": "\\(\\begin{aligned}n^{2}&=4\\Rightarrow n=2\\\\ x_{0}&=1\\end{aligned}\\)"
+              "explain": "Compare with the standard form of the motion.",
+              "work": "\\(\\ddot x=-n^2(x-x_0)\\)"
             },
             {
-              "explain": "The centre of motion is \\(x_{0}=1\\) (where \\(\\ddot{x}=0\\)).",
-              "work": "\\(\\text{centre}:\\ x=1\\)"
+              "explain": "Read the constant and the centre.",
+              "work": "\\(n^2=4,\\ x_0=1\\)"
             },
             {
-              "explain": "Period: \\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{2}=\\pi\\) seconds. (Figure: \\(x=1+3\\cos2t\\) repeats every \\(\\pi\\), oscillating between \\(-2\\) and \\(4\\) about \\(x=1\\).)",
-              "work": "\\(T=\\dfrac{2\\pi}{2}=\\pi\\ \\text{s}\\)",
+              "explain": "The centre of motion is this point.",
+              "work": "\\(x=1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"38.0\" y1=\"124.8\" x2=\"295.8\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,124.8 293.6,127.5 293.6,122.0\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"188.0\" x2=\"38.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"38.0,14.0 40.7,20.4 35.3,20.4\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"139.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"48.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"95.0\" y1=\"121.8\" x2=\"95.0\" y2=\"127.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"140.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/2</text><line x1=\"152.0\" y1=\"121.8\" x2=\"152.0\" y2=\"127.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"140.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"209.0\" y1=\"121.8\" x2=\"209.0\" y2=\"127.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"209.0\" y=\"140.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π/2</text><line x1=\"266.0\" y1=\"121.8\" x2=\"266.0\" y2=\"127.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"140.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"35.0\" y1=\"164.3\" x2=\"41.0\" y2=\"164.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"168.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"35.0\" y1=\"105.0\" x2=\"41.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"109.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"35.0\" y1=\"45.7\" x2=\"41.0\" y2=\"45.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"49.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"38.0\" y1=\"105.0\" x2=\"292.0\" y2=\"105.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"45.7\" x2=\"292.0\" y2=\"45.7\" stroke=\"#fecaca\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"164.3\" x2=\"292.0\" y2=\"164.3\" stroke=\"#fecaca\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><polyline points=\"38.0,45.7 39.5,45.9 40.9,46.5 42.4,47.4 43.8,48.7 45.3,50.4 46.7,52.4 48.2,54.8 49.6,57.4 51.1,60.4 52.5,63.7 54.0,67.2 55.4,71.0 56.9,75.0 58.3,79.2 59.8,83.5 61.2,88.0 62.7,92.6 64.1,97.3 65.6,102.0 67.0,106.7 68.5,111.5 69.9,116.2 71.4,120.8 72.8,125.3 74.3,129.7 75.7,133.9 77.2,137.9 78.6,141.8 80.1,145.4 81.5,148.7 83.0,151.8 84.4,154.5 85.9,157.0 87.3,159.1 88.8,160.9 90.3,162.3 91.7,163.3 93.2,164.0 94.6,164.3 96.1,164.2 97.5,163.7 99.0,162.9 100.4,161.7 101.9,160.1 103.3,158.2 104.8,155.9 106.2,153.3 107.7,150.4 109.1,147.2 110.6,143.8 112.0,140.0 113.5,136.1 114.9,132.0 116.4,127.7 117.8,123.2 119.3,118.7 120.7,114.0 122.2,109.3 123.6,104.5 125.1,99.8 126.5,95.1 128.0,90.5 129.4,85.9 130.9,81.5 132.3,77.2 133.8,73.1 135.2,69.2 136.7,65.6 138.1,62.2 139.6,59.0 141.1,56.2 142.5,53.6 144.0,51.4 145.4,49.6 146.9,48.1 148.3,46.9 149.8,46.2 151.2,45.8 152.7,45.8 154.1,46.1 155.6,46.9 157.0,48.0 158.5,49.4 159.9,51.3 161.4,53.5 162.8,56.0 164.3,58.8 165.7,61.9 167.2,65.3 168.6,68.9 170.1,72.8 171.5,76.9 173.0,81.2 174.4,85.6 175.9,90.1 177.3,94.7 178.8,99.4 180.2,104.2 181.7,108.9 183.1,113.6 184.6,118.3 186.0,122.9 187.5,127.3 188.9,131.6 190.4,135.8 191.9,139.7 193.3,143.5 194.8,146.9 196.2,150.2 197.7,153.1 199.1,155.7 200.6,158.0 202.0,160.0 203.5,161.6 204.9,162.8 206.4,163.7 207.8,164.2 209.3,164.3 210.7,164.0 212.2,163.4 213.6,162.4 215.1,161.0 216.5,159.2 218.0,157.2 219.4,154.7 220.9,152.0 222.3,149.0 223.8,145.7 225.2,142.1 226.7,138.3 228.1,134.2 229.6,130.0 231.0,125.6 232.5,121.1 233.9,116.5 235.4,111.8 236.8,107.1 238.3,102.4 239.7,97.6 241.2,93.0 242.7,88.4 244.1,83.9 245.6,79.5 247.0,75.3 248.5,71.3 249.9,67.5 251.4,64.0 252.8,60.7 254.3,57.7 255.7,55.0 257.2,52.6 258.6,50.5 260.1,48.8 261.5,47.5 263.0,46.5 264.4,45.9 265.9,45.7 267.3,45.9 268.8,46.4 270.2,47.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"39.0\" y1=\"105.0\" x2=\"39.0\" y2=\"45.7\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"60.5\" y=\"74.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 3</text><text x=\"290.2\" y=\"99.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre x = 1</text><line x1=\"38.0\" y1=\"176.1\" x2=\"152.0\" y2=\"176.1\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"191.1\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">period T = π</text></svg>"
               }
             },
             {
-              "explain": "Why not the others: B uses \\(n=1\\); C takes the constant \\(-2\\) in \\(6\\cos^{2}t-2\\) as the centre; D takes the maximum \\(x=4\\) as the centre.",
-              "work": ""
+              "explain": "Find the period from the constant.",
+              "work": "\\(T=\\dfrac{2\\pi}n=\\dfrac{2\\pi}2\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "explain": "State the period with units for this question.",
+              "work": "\\(\\pi\\ \\text{s}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(n=1\\); C takes the constant \\(-2\\) in \\(6\\cos^{2}t-2\\) as the centre; D takes the maximum \\(x=4\\) as the centre.",
               "work": ""
             }
           ],
@@ -13829,26 +13845,30 @@
           "hint": "Complete the square to match \\(v^{2}=n^{2}\\left[a^{2}-(x-x_{0})^{2}\\right]\\). Then the centre is \\(x_{0}\\), the amplitude is \\(a\\) and the period is \\(\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Factor out \\(-1\\) and complete the square on \\(x^{2}+4x\\): add and subtract \\(\\left(\\dfrac{4}{2}\\right)^{2}=4\\).",
-              "work": "\\(\\begin{aligned}v^{2}&=-\\left(x^{2}+4x\\right)+12\\\\ &=-\\left(x^{2}+4x+4-4\\right)+12\\\\ &=-(x+2)^{2}+4+12=16-(x+2)^{2}\\end{aligned}\\)"
+              "explain": "Complete the square in the expression for speed.",
+              "work": "\\(v^2=-(x^2+4x+4)+16\\)"
             },
             {
-              "explain": "Write the \\(16\\) as \\(4^{2}\\) and put it in SHM form with \\(n=1\\): \\(v^{2}=1^{2}\\left[4^{2}-(x-(-2))^{2}\\right]\\).",
-              "work": "\\(\\begin{aligned}n&=1,\\quad \\mathit{a}=4,\\quad x_{0}=-2\\end{aligned}\\)"
+              "explain": "Write it in standard form for this question.",
+              "work": "\\(v^2=16-(x+2)^2\\)"
             },
             {
-              "explain": "Centre \\(x_{0}=-2\\); period \\(T=\\dfrac{2\\pi}{n}=2\\pi\\) seconds. (Figure: the particle is moving where \\(v^{2}\\ge0\\), i.e. between \\(x=-6\\) and \\(x=2\\), symmetric about \\(-2\\).)",
-              "work": "\\(\\text{centre}=-2,\\quad T=2\\pi\\)",
+              "explain": "Compare with the standard formula for this question.",
+              "work": "\\(v^2=n^2\\big(a^2-(x-x_0)^2\\big)\\)"
+            },
+            {
+              "explain": "Read the constants from the comparison.",
+              "work": "\\(n=1,\\ x_0=-2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"218.2\" x2=\"299.8\" y2=\"218.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,218.2 297.6,220.9 297.6,215.5\" fill=\"#1e293b\"/><line x1=\"208.7\" y1=\"228.0\" x2=\"208.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"208.7,14.0 211.4,20.4 205.9,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"233.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><line x1=\"54.5\" y1=\"215.2\" x2=\"54.5\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.5\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><line x1=\"157.3\" y1=\"215.2\" x2=\"157.3\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.3\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"260.0\" y1=\"215.2\" x2=\"260.0\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"205.7\" y1=\"43.8\" x2=\"211.7\" y2=\"43.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.7\" y=\"47.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><polyline points=\"54.5,218.2 55.8,213.9 57.1,209.6 58.4,205.4 59.7,201.2 61.0,197.1 62.3,193.0 63.5,189.0 64.8,185.1 66.1,181.2 67.4,177.3 68.7,173.5 70.0,169.8 71.2,166.1 72.5,162.5 73.8,158.9 75.1,155.4 76.4,151.9 77.7,148.5 79.0,145.2 80.2,141.9 81.5,138.7 82.8,135.5 84.1,132.3 85.4,129.3 86.7,126.2 87.9,123.3 89.2,120.3 90.5,117.5 91.8,114.7 93.1,111.9 94.4,109.2 95.6,106.6 96.9,104.0 98.2,101.5 99.5,99.0 100.8,96.6 102.1,94.2 103.4,91.9 104.6,89.6 105.9,87.4 107.2,85.2 108.5,83.1 109.8,81.1 111.1,79.1 112.3,77.2 113.6,75.3 114.9,73.5 116.2,71.7 117.5,70.0 118.8,68.3 120.0,66.7 121.3,65.2 122.6,63.7 123.9,62.2 125.2,60.8 126.5,59.5 127.8,58.2 129.0,57.0 130.3,55.8 131.6,54.7 132.9,53.6 134.2,52.6 135.5,51.7 136.7,50.8 138.0,49.9 139.3,49.1 140.6,48.4 141.9,47.7 143.2,47.1 144.5,46.5 145.7,46.0 147.0,45.5 148.3,45.1 149.6,44.8 150.9,44.5 152.2,44.2 153.4,44.0 154.7,43.9 156.0,43.8 157.3,43.8 158.6,43.8 159.9,43.9 161.1,44.0 162.4,44.2 163.7,44.5 165.0,44.8 166.3,45.1 167.6,45.5 168.9,46.0 170.1,46.5 171.4,47.1 172.7,47.7 174.0,48.4 175.3,49.1 176.6,49.9 177.8,50.8 179.1,51.7 180.4,52.6 181.7,53.6 183.0,54.7 184.3,55.8 185.5,57.0 186.8,58.2 188.1,59.5 189.4,60.8 190.7,62.2 192.0,63.7 193.3,65.2 194.5,66.7 195.8,68.3 197.1,70.0 198.4,71.7 199.7,73.5 201.0,75.3 202.2,77.2 203.5,79.1 204.8,81.1 206.1,83.1 207.4,85.2 208.7,87.4 210.0,89.6 211.2,91.9 212.5,94.2 213.8,96.6 215.1,99.0 216.4,101.5 217.7,104.0 218.9,106.6 220.2,109.2 221.5,111.9 222.8,114.7 224.1,117.5 225.4,120.3 226.6,123.3 227.9,126.2 229.2,129.3 230.5,132.3 231.8,135.5 233.1,138.7 234.4,141.9 235.6,145.2 236.9,148.5 238.2,151.9 239.5,155.4 240.8,158.9 242.1,162.5 243.3,166.1 244.6,169.8 245.9,173.5 247.2,177.3 248.5,181.2 249.8,185.1 251.0,189.0 252.3,193.0 253.6,197.1 254.9,201.2 256.2,205.4 257.5,209.6 258.8,213.9 260.0,218.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"157.3\" y1=\"218.2\" x2=\"157.3\" y2=\"43.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"157.3\" cy=\"43.8\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"148.3\" y=\"39.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max v² = 16</text><line x1=\"54.5\" y1=\"218.2\" x2=\"260.0\" y2=\"218.2\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"54.5\" cy=\"218.2\" r=\"4.2\" fill=\"#047857\"/><circle cx=\"260.0\" cy=\"218.2\" r=\"4.2\" fill=\"#047857\"/><text x=\"97.3\" y=\"245.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v² ≥ 0 for −6 ≤ x ≤ 2</text></svg>"
               }
             },
             {
-              "explain": "Why not the others: B drops the sign (centre \\(+2\\)); C and D use \\(n=2\\) or \\(n=\\dfrac12\\).",
-              "work": ""
+              "explain": "State the centre and the period.",
+              "work": "\\(x=-2,\\ T=2\\pi\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "explain": "Why not the others: B drops the sign (centre \\(+2\\)); C and D use \\(n=2\\) or \\(n=\\dfrac12\\).",
               "work": ""
             }
           ],
@@ -13882,27 +13902,27 @@
           "hint": "Speed is largest at the centre of motion. Write \\(v^{2}=16-(x+2)^{2}\\) and find its greatest value, then take the square root.",
           "steps": [
             {
-              "explain": "Complete the square: \\(v^{2}=-x^{2}-4x+12=16-(x+2)^{2}\\).",
-              "work": "\\(v^{2}=16-(x+2)^{2}\\)"
+              "explain": "Use the completed square form for this question.",
+              "work": "\\(v^2=16-(x+2)^2\\)"
             },
             {
-              "explain": "\\((x+2)^{2}\\ge0\\), so \\(v^{2}\\) is largest when \\((x+2)^{2}=0\\), i.e. at the centre \\(x=-2\\) (see the figure: the peak of the parabola).",
-              "work": "\\(v^{2}_{\\max}=16\\ \\ \\text{at}\\ x=-2\\)",
+              "explain": "The square is never negative for this question.",
+              "work": "\\((x+2)^2\\ge0\\)"
+            },
+            {
+              "explain": "Speed is greatest when the square is zero.",
+              "work": "\\(x=-2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"218.2\" x2=\"299.8\" y2=\"218.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,218.2 297.6,220.9 297.6,215.5\" fill=\"#1e293b\"/><line x1=\"208.7\" y1=\"228.0\" x2=\"208.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"208.7,14.0 211.4,20.4 205.9,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"233.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"218.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><line x1=\"54.5\" y1=\"215.2\" x2=\"54.5\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.5\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><line x1=\"157.3\" y1=\"215.2\" x2=\"157.3\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.3\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"260.0\" y1=\"215.2\" x2=\"260.0\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"205.7\" y1=\"43.8\" x2=\"211.7\" y2=\"43.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.7\" y=\"47.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><polyline points=\"54.5,218.2 55.8,213.9 57.1,209.6 58.4,205.4 59.7,201.2 61.0,197.1 62.3,193.0 63.5,189.0 64.8,185.1 66.1,181.2 67.4,177.3 68.7,173.5 70.0,169.8 71.2,166.1 72.5,162.5 73.8,158.9 75.1,155.4 76.4,151.9 77.7,148.5 79.0,145.2 80.2,141.9 81.5,138.7 82.8,135.5 84.1,132.3 85.4,129.3 86.7,126.2 87.9,123.3 89.2,120.3 90.5,117.5 91.8,114.7 93.1,111.9 94.4,109.2 95.6,106.6 96.9,104.0 98.2,101.5 99.5,99.0 100.8,96.6 102.1,94.2 103.4,91.9 104.6,89.6 105.9,87.4 107.2,85.2 108.5,83.1 109.8,81.1 111.1,79.1 112.3,77.2 113.6,75.3 114.9,73.5 116.2,71.7 117.5,70.0 118.8,68.3 120.0,66.7 121.3,65.2 122.6,63.7 123.9,62.2 125.2,60.8 126.5,59.5 127.8,58.2 129.0,57.0 130.3,55.8 131.6,54.7 132.9,53.6 134.2,52.6 135.5,51.7 136.7,50.8 138.0,49.9 139.3,49.1 140.6,48.4 141.9,47.7 143.2,47.1 144.5,46.5 145.7,46.0 147.0,45.5 148.3,45.1 149.6,44.8 150.9,44.5 152.2,44.2 153.4,44.0 154.7,43.9 156.0,43.8 157.3,43.8 158.6,43.8 159.9,43.9 161.1,44.0 162.4,44.2 163.7,44.5 165.0,44.8 166.3,45.1 167.6,45.5 168.9,46.0 170.1,46.5 171.4,47.1 172.7,47.7 174.0,48.4 175.3,49.1 176.6,49.9 177.8,50.8 179.1,51.7 180.4,52.6 181.7,53.6 183.0,54.7 184.3,55.8 185.5,57.0 186.8,58.2 188.1,59.5 189.4,60.8 190.7,62.2 192.0,63.7 193.3,65.2 194.5,66.7 195.8,68.3 197.1,70.0 198.4,71.7 199.7,73.5 201.0,75.3 202.2,77.2 203.5,79.1 204.8,81.1 206.1,83.1 207.4,85.2 208.7,87.4 210.0,89.6 211.2,91.9 212.5,94.2 213.8,96.6 215.1,99.0 216.4,101.5 217.7,104.0 218.9,106.6 220.2,109.2 221.5,111.9 222.8,114.7 224.1,117.5 225.4,120.3 226.6,123.3 227.9,126.2 229.2,129.3 230.5,132.3 231.8,135.5 233.1,138.7 234.4,141.9 235.6,145.2 236.9,148.5 238.2,151.9 239.5,155.4 240.8,158.9 242.1,162.5 243.3,166.1 244.6,169.8 245.9,173.5 247.2,177.3 248.5,181.2 249.8,185.1 251.0,189.0 252.3,193.0 253.6,197.1 254.9,201.2 256.2,205.4 257.5,209.6 258.8,213.9 260.0,218.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"157.3\" y1=\"218.2\" x2=\"157.3\" y2=\"43.8\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"157.3\" cy=\"43.8\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"148.3\" y=\"39.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max v² = 16</text><line x1=\"54.5\" y1=\"218.2\" x2=\"260.0\" y2=\"218.2\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"54.5\" cy=\"218.2\" r=\"4.2\" fill=\"#047857\"/><circle cx=\"260.0\" cy=\"218.2\" r=\"4.2\" fill=\"#047857\"/><text x=\"97.3\" y=\"245.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v² ≥ 0 for −6 ≤ x ≤ 2</text></svg>"
               }
             },
             {
-              "explain": "Take the (positive) square root: speed \\(=|v|\\).",
-              "work": "\\(v_{\\max}=\\sqrt{16}=4\\ \\text{m s}^{-1}\\)"
+              "explain": "The largest value of the speed squared is this.",
+              "work": "\\(v^2_{\\max}=16\\)"
             },
             {
-              "explain": "Check with SHM: \\(v_{\\max}=na=1\\times4=4\\) ✓. Why not the others: \\(16\\) is \\(v^{2}\\) (not \\(v\\)); \\(12\\) is \\(v^{2}\\) at \\(x=0\\); \\(2\\) is a guess from \\(n=2\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
-              "work": ""
+              "explain": "Take the square root for the speed.",
+              "work": "\\(v_{\\max}=4\\ \\text{m s}^{-1}\\)"
             }
           ],
           "keyPoints": [
@@ -19603,23 +19623,27 @@
           "hint": "To relate \\(t\\) and \\(v\\) use \\(a=\\dfrac{dv}{dt}\\). Separate the variables so that \\(dt\\) is on one side and everything with \\(v\\) on the other, then integrate.",
           "steps": [
             {
-              "explain": "Choose the form of acceleration that contains \\(t\\) and \\(v\\): \\(a=\\dfrac{dv}{dt}\\).",
-              "work": "\\(m\\dfrac{dv}{dt}=-kv^{2}\\)"
+              "explain": "Acceleration is the rate of change of velocity.",
+              "work": "\\(m\\dfrac{dv}{dt}=-kv^2\\)"
             },
             {
-              "explain": "Make \\(\\dfrac{dt}{dv}\\) the subject: invert both sides (\\(\\dfrac{dt}{dv}=\\dfrac{1}{\\,dv/dt\\,}\\)).",
-              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=-\\dfrac{kv^{2}}{m}\\\\ \\dfrac{dt}{dv}&=-\\dfrac{m}{kv^{2}}\\end{aligned}\\)"
+              "explain": "Divide both sides by the mass.",
+              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{kv^2}m\\)"
             },
             {
-              "explain": "Integrate both sides with respect to \\(v\\).",
-              "work": "\\(t=\\displaystyle\\int\\dfrac{-m}{kv^{2}}\\,dv\\)"
+              "explain": "Turn the derivative upside down for this question.",
+              "work": "\\(\\dfrac{dt}{dv}=-\\dfrac{m}{kv^2}\\)"
+            },
+            {
+              "explain": "Integrate with respect to velocity for this question.",
+              "work": "\\(t=\\int\\dfrac{-m}{kv^2}\\,dv\\)"
+            },
+            {
+              "explain": "This integral links time and velocity.",
+              "work": "\\(\\text{as required}\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign (the particle slows down). C and D have \\(k\\) and \\(m\\) swapped: \\(\\dfrac{m}{k}\\) not \\(\\dfrac{k}{m}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19694,32 +19718,28 @@
           "hint": "Separate variables (\\(v\\,dv\\) on one side, \\(dx\\) on the other). Write \\(\\dfrac{v}{P-kv^{2}}\\) as \\(-\\dfrac{1}{2k}\\cdot\\dfrac{-2kv}{P-kv^{2}}\\) (top = derivative of bottom). Use the initial condition \\(x=0,\\ v=0\\) to find the constant, then take exponentials. For the maximum speed look at \\(x\\to\\infty\\).",
           "steps": [
             {
-              "explain": "Separate the variables: \\(\\dfrac{dv}{dx}=\\dfrac{P-kv^{2}}{v}\\Rightarrow\\dfrac{v}{P-kv^{2}}\\,dv=dx\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{v}{P-kv^{2}}\\,dv=\\int dx\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(\\int\\dfrac{v}{P-kv^2}dv=\\int dx\\)"
             },
             {
-              "explain": "Make the top the derivative of the bottom: \\(\\dfrac{d}{dv}\\left(P-kv^{2}\\right)=-2kv\\), so write \\(v=-\\dfrac{1}{2k}(-2kv)\\).",
-              "work": "\\(\\begin{aligned}-\\dfrac{1}{2k}\\displaystyle\\int\\dfrac{-2kv}{P-kv^{2}}\\,dv&=x+C_{1}\\\\ -\\dfrac{1}{2k}\\ln\\left(P-kv^{2}\\right)&=x+C_{1}\\end{aligned}\\)"
+              "explain": "Integrate into a logarithm for this question.",
+              "work": "\\(-\\dfrac1{2k}\\ln(P-kv^2)=x+C_1\\)"
             },
             {
-              "explain": "Initial condition: the car starts from rest at \\(x=0\\), so \\(v=0\\) when \\(x=0\\).",
-              "work": "\\(\\begin{aligned}-\\dfrac{1}{2k}\\ln P&=C_{1}\\end{aligned}\\)"
+              "explain": "Use the start from rest for this question.",
+              "work": "\\(C_1=-\\dfrac1{2k}\\ln P\\)"
             },
             {
-              "explain": "Substitute \\(C_{1}\\) and multiply by \\(-2k\\).",
-              "work": "\\(\\begin{aligned}-\\dfrac{1}{2k}\\ln\\left(P-kv^{2}\\right)&=x-\\dfrac{1}{2k}\\ln P\\\\ \\ln\\left(P-kv^{2}\\right)&=-2kx+\\ln P\\end{aligned}\\)"
+              "explain": "Rearrange into exponential form for this question.",
+              "work": "\\(P-kv^2=Pe^{-2kx}\\)"
             },
             {
-              "explain": "Take \\(e\\) of both sides: \\(e^{\\ln A}=A\\) and \\(e^{-2kx+\\ln P}=Pe^{-2kx}\\).",
-              "work": "\\(\\begin{aligned}P-kv^{2}&=Pe^{-2kx}\\\\ kv^{2}&=P-Pe^{-2kx}\\\\ v^{2}&=\\dfrac{P}{k}\\left(1-e^{-2kx}\\right)\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Make the squared speed the subject.",
+              "work": "\\(v^2=\\dfrac Pk\\left(1-e^{-2kx}\\right)\\)"
             },
             {
-              "explain": "Maximum speed: the car keeps moving forward, so \\(x\\) increases without bound. As \\(x\\to\\infty\\), \\(e^{-2kx}\\to0\\) (since \\(k>0\\)). Also \\(e^{-2kx}>0\\), so \\(v^{2}<\\dfrac{P}{k}\\) ALWAYS: the car approaches but never passes this speed.",
-              "work": "\\(x\\to\\infty:\\ v^{2}\\to\\dfrac{P}{k}\\ \\Rightarrow\\ v_{M}=\\sqrt{\\dfrac{P}{k}}\\)"
-            },
-            {
-              "explain": "Physical meaning: at \\(v_{M}\\) the resistance \\(mkv_{M}^{2}=mP\\) exactly balances the engine force, so the acceleration is zero (terminal velocity). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "For large distance the exponential vanishes.",
+              "work": "\\(v_M=\\sqrt{\\dfrac Pk}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27494,20 +27514,24 @@
           "hint": "The velocity is given, so integrate each component with respect to \\(t\\); the ball starts at the origin so both constants are \\(0\\). Then eliminate \\(t\\) using the horizontal equation.",
           "steps": [
             {
-              "explain": "Integrate the horizontal component: \\(\\dot{x}=10\\).",
-              "work": "\\(x=10t+C_{1}\\)"
+              "explain": "Integrate the horizontal component of velocity.",
+              "work": "\\(x=10t+C_1\\)"
             },
             {
-              "explain": "Integrate the vertical component: \\(\\dot{y}=10\\sqrt{3}-10t\\).",
-              "work": "\\(y=10\\sqrt{3}\\,t-5t^{2}+C_{2}\\)"
+              "explain": "Integrate the vertical component for this question.",
+              "work": "\\(y=10\\sqrt3\\,t-5t^2+C_2\\)"
             },
             {
-              "explain": "The ball starts at the base of the hill, the origin: at \\(t=0\\), \\(x=0\\) and \\(y=0\\), so \\(C_{1}=C_{2}=0\\).",
-              "work": "\\(\\begin{aligned}x&=10t\\\\ y&=10\\sqrt{3}\\,t-5t^{2}\\end{aligned}\\)"
+              "explain": "The ball starts at the base of the hill.",
+              "work": "\\(C_1=C_2=0\\)"
             },
             {
-              "explain": "Eliminate the parameter: from \\(x=10t\\), \\(t=\\dfrac{x}{10}\\). Substitute into \\(y\\).",
-              "work": "\\(\\begin{aligned}y&=10\\sqrt{3}\\left(\\dfrac{x}{10}\\right)-5\\left(\\dfrac{x}{10}\\right)^{2}\\\\ &=x\\sqrt{3}-\\dfrac{5x^{2}}{100}=x\\sqrt{3}-\\dfrac{x^{2}}{20}\\ \\blacksquare\\end{aligned}\\)",
+              "explain": "Make time the subject from the first equation.",
+              "work": "\\(t=\\dfrac x{10}\\)"
+            },
+            {
+              "explain": "Substitute to remove time for this question.",
+              "work": "\\(y=x\\sqrt3-\\dfrac{x^2}{20}\\ \\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"28.0\" y1=\"200.0\" x2=\"300.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"305.0,200.0 298.6,202.7 298.6,197.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"40.0\" y2=\"30.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,26.0 42.7,32.4 37.3,32.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"204.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"200.0\" x2=\"215.0\" y2=\"99.0\" stroke=\"#1e293b\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><polygon points=\"219.7,96.3 214.3,103.4 210.8,97.4\" fill=\"#1e293b\"/><polyline points=\"40.0,200.0 41.8,196.8 43.7,193.7 45.5,190.6 47.4,187.6 49.2,184.7 51.1,181.8 52.9,178.9 54.8,176.1 56.6,173.4 58.5,170.7 60.3,168.0 62.2,165.5 64.0,162.9 65.8,160.5 67.7,158.0 69.5,155.7 71.4,153.3 73.2,151.1 75.1,148.9 76.9,146.7 78.8,144.6 80.6,142.5 82.5,140.5 84.3,138.6 86.2,136.7 88.0,134.9 89.9,133.1 91.7,131.3 93.5,129.7 95.4,128.0 97.2,126.5 99.1,125.0 100.9,123.5 102.8,122.1 104.6,120.7 106.5,119.4 108.3,118.2 110.2,117.0 112.0,115.8 113.9,114.7 115.7,113.7 117.5,112.7 119.4,111.8 121.2,110.9 123.1,110.1 124.9,109.3 126.8,108.6 128.6,107.9 130.5,107.3 132.3,106.7 134.2,106.2 136.0,105.8 137.9,105.4 139.7,105.0 141.6,104.7 143.4,104.5 145.2,104.3 147.1,104.2 148.9,104.1 150.8,104.1 152.6,104.1 154.5,104.2 156.3,104.3 158.2,104.5 160.0,104.7 161.9,105.0 163.7,105.4 165.6,105.8 167.4,106.2 169.2,106.7 171.1,107.3 172.9,107.9 174.8,108.6 176.6,109.3 178.5,110.1 180.3,110.9 182.2,111.8 184.0,112.7 185.9,113.7 187.7,114.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/><text x=\"55.8\" y=\"138.0\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">ṙ(t)</text><text x=\"139.1\" y=\"164.8\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text></svg>"
               }
@@ -27546,31 +27570,31 @@
           "hint": "Find the Cartesian equation of the hill from its direction \\(\\left(10\\sqrt{3},\\,10\\right)\\) (gradient \\(=\\dfrac{10}{10\\sqrt{3}}\\)), then solve it simultaneously with the trajectory. The ball lands where they meet again (not at the origin).",
           "steps": [
             {
-              "explain": "The hill passes through the origin with direction \\((10\\sqrt{3},\\,10)\\), so its gradient is \\(\\dfrac{10}{10\\sqrt{3}}=\\dfrac{1}{\\sqrt{3}}\\) (a \\(30^{\\circ}\\) slope).",
-              "work": "\\(\\text{hill: }y=\\dfrac{1}{\\sqrt{3}}\\,x\\)"
+              "explain": "Write the hill as a Cartesian line.",
+              "work": "\\(y=\\dfrac{x}{\\sqrt3}\\)"
             },
             {
-              "explain": "Landing = intersection of trajectory and hill: set the two expressions for \\(y\\) equal.",
-              "work": "\\(x\\sqrt{3}-\\dfrac{x^{2}}{20}=\\dfrac{x}{\\sqrt{3}}\\)"
+              "explain": "Set the two heights equal for this question.",
+              "work": "\\(x\\sqrt3-\\dfrac{x^2}{20}=\\dfrac x{\\sqrt3}\\)"
             },
             {
-              "explain": "Move everything to one side and factor out \\(x\\). The solution \\(x=0\\) is the launch point; the other factor gives the landing point.",
-              "work": "\\(\\begin{aligned}x\\left(\\sqrt{3}-\\dfrac{1}{\\sqrt{3}}-\\dfrac{x}{20}\\right)&=0\\\\ \\sqrt{3}-\\dfrac{1}{\\sqrt{3}}&=\\dfrac{3-1}{\\sqrt{3}}=\\dfrac{2}{\\sqrt{3}}\\end{aligned}\\)"
+              "explain": "Factor out \\(x\\), ignoring the start point.",
+              "work": "\\(\\sqrt3-\\dfrac1{\\sqrt3}=\\dfrac x{20}\\)"
             },
             {
-              "explain": "Solve \\(\\dfrac{x}{20}=\\dfrac{2}{\\sqrt{3}}\\).",
-              "work": "\\(\\begin{aligned}x&=\\dfrac{40}{\\sqrt{3}}\\\\ y&=\\dfrac{x}{\\sqrt{3}}=\\dfrac{40}{3}\\end{aligned}\\)"
+              "explain": "Simplify the left side for this question.",
+              "work": "\\(\\dfrac2{\\sqrt3}=\\dfrac x{20}\\)"
             },
             {
-              "explain": "Landing point \\(L\\left(\\dfrac{40}{\\sqrt{3}},\\dfrac{40}{3}\\right)\\) (see figure). Why not the others: B uses \\(\\dfrac{x}{10}\\) instead of \\(\\dfrac{x}{20}\\); C is the point \\(\\lambda=1\\) on the hill, not the landing point; D forgets to divide by \\(\\sqrt{3}\\).",
-              "work": "\\(L=\\left(\\dfrac{40}{\\sqrt{3}},\\ \\dfrac{40}{3}\\right)\\approx(23.1,\\ 13.3)\\)",
+              "explain": "Solve for the horizontal position for this question.",
+              "work": "\\(x=\\dfrac{40}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Find the height from the line.",
+              "work": "\\(\\left(\\dfrac{40}{\\sqrt3},\\dfrac{40}3\\right)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"28.0\" y1=\"200.0\" x2=\"300.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"305.0,200.0 298.6,202.7 298.6,197.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"40.0\" y2=\"30.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,26.0 42.7,32.4 37.3,32.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"204.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"200.0\" x2=\"215.0\" y2=\"99.0\" stroke=\"#1e293b\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><polygon points=\"219.7,96.3 214.3,103.4 210.8,97.4\" fill=\"#1e293b\"/><polyline points=\"40.0,200.0 41.8,196.8 43.7,193.7 45.5,190.6 47.4,187.6 49.2,184.7 51.1,181.8 52.9,178.9 54.8,176.1 56.6,173.4 58.5,170.7 60.3,168.0 62.2,165.5 64.0,162.9 65.8,160.5 67.7,158.0 69.5,155.7 71.4,153.3 73.2,151.1 75.1,148.9 76.9,146.7 78.8,144.6 80.6,142.5 82.5,140.5 84.3,138.6 86.2,136.7 88.0,134.9 89.9,133.1 91.7,131.3 93.5,129.7 95.4,128.0 97.2,126.5 99.1,125.0 100.9,123.5 102.8,122.1 104.6,120.7 106.5,119.4 108.3,118.2 110.2,117.0 112.0,115.8 113.9,114.7 115.7,113.7 117.5,112.7 119.4,111.8 121.2,110.9 123.1,110.1 124.9,109.3 126.8,108.6 128.6,107.9 130.5,107.3 132.3,106.7 134.2,106.2 136.0,105.8 137.9,105.4 139.7,105.0 141.6,104.7 143.4,104.5 145.2,104.3 147.1,104.2 148.9,104.1 150.8,104.1 152.6,104.1 154.5,104.2 156.3,104.3 158.2,104.5 160.0,104.7 161.9,105.0 163.7,105.4 165.6,105.8 167.4,106.2 169.2,106.7 171.1,107.3 172.9,107.9 174.8,108.6 176.6,109.3 178.5,110.1 180.3,110.9 182.2,111.8 184.0,112.7 185.9,113.7 187.7,114.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/><text x=\"55.8\" y=\"138.0\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">ṙ(t)</text><text x=\"139.1\" y=\"164.8\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><circle cx=\"187.7\" cy=\"114.7\" r=\"5\" fill=\"#dc2626\"/><text x=\"197.7\" y=\"144.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L(40/√3, 40/3)</text><line x1=\"187.7\" y1=\"114.7\" x2=\"187.7\" y2=\"200.0\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"114.7\" x2=\"187.7\" y2=\"114.7\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"187.7\" y=\"215.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40/√3</text><text x=\"36.0\" y=\"118.7\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40/3</text></svg>"
               }
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

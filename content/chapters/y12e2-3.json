@@ -6762,16 +6762,24 @@
           "hint": "Use de Moivre's theorem for \\(z^{n}\\) and then for \\(z^{-n}\\) (replace \\(n\\) by \\(-n\\)). Remember that cosine is EVEN and sine is ODD.",
           "steps": [
             {
-              "explain": "de Moivre's theorem for the \\(n\\)-th power.",
-              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "Apply De Moivre's theorem to the positive power.",
+              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "Same theorem with exponent \\(-n\\); then use \\(\\cos(-A)=\\cos A\\) (even) and \\(\\sin(-A)=-\\sin A\\) (odd).",
-              "work": "\\(\\begin{aligned}z^{-n}&=\\cos(-n\\theta)+i\\sin(-n\\theta)\\\\ &=\\cos n\\theta-i\\sin n\\theta\\end{aligned}\\)"
+              "explain": "Apply it to the negative power too.",
+              "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
             },
             {
-              "explain": "Add: the \\(i\\sin n\\theta\\) terms cancel and the cosines double.",
-              "work": "\\(\\begin{aligned}z^{n}+z^{-n}&=(\\cos n\\theta+i\\sin n\\theta)+(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2\\cos n\\theta\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Cosine is even and sine is odd.",
+              "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "Add the two expressions for this question.",
+              "work": "\\(z^n+z^{-n}=2\\cos n\\theta\\)"
+            },
+            {
+              "explain": "The imaginary parts cancel, as required.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6804,28 +6812,24 @@
           "hint": "Cube \\(u=z+\\dfrac{1}{z}\\) with the binomial theorem \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\). The middle terms simplify to \\(3z+\\dfrac{3}{z}=3u\\).",
           "steps": [
             {
-              "explain": "Cube both sides of \\(u=z+\\dfrac{1}{z}\\) and expand with \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\), \\(p=z\\), \\(q=\\dfrac{1}{z}\\).",
-              "work": "\\(\\begin{aligned}u^{3}&=z^{3}+3z^{2}\\cdot\\dfrac{1}{z}+3z\\cdot\\dfrac{1}{z^{2}}+\\dfrac{1}{z^{3}}\\end{aligned}\\)"
+              "explain": "Cube both sides of the given equation.",
+              "work": "\\(u^3=\\left(z+\\dfrac1z\\right)^3\\)"
             },
             {
-              "explain": "Simplify the middle terms: \\(3z^{2}\\cdot\\dfrac{1}{z}=3z\\) and \\(3z\\cdot\\dfrac{1}{z^{2}}=\\dfrac{3}{z}\\).",
-              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3\\left(z+\\dfrac{1}{z}\\right)\\)"
+              "explain": "Expand using the binomial theorem for this question.",
+              "work": "\\(z^3+3z+\\dfrac3z+\\dfrac1{z^3}\\)"
             },
             {
-              "explain": "Recognise \\(z+\\dfrac{1}{z}=u\\) inside the bracket.",
-              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3u\\)"
+              "explain": "Group the middle terms together for this question.",
+              "work": "\\(z^3+\\dfrac1{z^3}+3\\left(z+\\dfrac1z\\right)\\)"
             },
             {
-              "explain": "Make \\(z^{3}+\\dfrac{1}{z^{3}}\\) the subject.",
-              "work": "\\(z^{3}+\\dfrac{1}{z^{3}}=u^{3}-3u\\)"
+              "explain": "Replace the bracket with \\(u\\) for this question.",
+              "work": "\\(u^3=z^3+\\dfrac1{z^3}+3u\\)"
             },
             {
-              "explain": "Check with \\(z=1\\): \\(u=2\\), \\(z^{3}+\\dfrac{1}{z^{3}}=2\\) and \\(u^{3}-3u=8-6=2\\) ✓. Why not the others: B has the wrong sign of the \\(3u\\) term; C drops the \\(u\\) from \\(3u\\); D has a coefficient \\(1\\) instead of \\(3\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Rearrange for the required expression for this question.",
+              "work": "\\(u^3-3u\\)"
             }
           ],
           "keyPoints": [
@@ -10290,24 +10294,28 @@
           "hint": "Part (i) gives \\(u=z+\\dfrac{1}{z}=2\\cos\\theta\\) and \\(z^{5}+\\dfrac{1}{z^{5}}=2\\cos5\\theta\\). Put these in the given identity to find \\(\\cos5\\theta\\). Then use the double-angle formula \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
           "steps": [
             {
-              "explain": "From part (i) with \\(n=1\\) and \\(n=5\\): the two sides of the given identity become cosines.",
-              "work": "\\(\\begin{aligned}u&=z+\\dfrac{1}{z}=2\\cos\\theta\\\\ z^{5}+\\dfrac{1}{z^{5}}&=2\\cos5\\theta\\end{aligned}\\)"
+              "explain": "Write \\(u\\) and the fifth power in terms of the angle.",
+              "work": "\\(u=2\\cos\\theta,\\ z^5+z^{-5}=2\\cos5\\theta\\)"
             },
             {
-              "explain": "Substitute these into \\(z^{5}+\\dfrac{1}{z^{5}}=u^{5}-5u^{3}+5u\\).",
-              "work": "\\(\\begin{aligned}2\\cos5\\theta&=(2\\cos\\theta)^{5}-5(2\\cos\\theta)^{3}+5(2\\cos\\theta)\\\\ &=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\end{aligned}\\)"
+              "explain": "Substitute into the given identity for this question.",
+              "work": "\\(2\\cos5\\theta=32c^5-40c^3+10c\\)"
             },
             {
-              "explain": "Divide by \\(2\\) to get \\(\\cos5\\theta\\).",
-              "work": "\\(\\cos5\\theta=16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\)"
+              "explain": "Divide both sides by two for this question.",
+              "work": "\\(\\cos5\\theta=16c^5-20c^3+5c\\)"
             },
             {
-              "explain": "Now the left side: use \\(\\cos2A=2\\cos^{2}A-1\\) with \\(A=5\\theta\\), so \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
-              "work": "\\(\\begin{aligned}1+\\cos10\\theta&=1+2\\cos^{2}5\\theta-1\\\\ &=2\\cos^{2}5\\theta\\end{aligned}\\)"
+              "explain": "Use the double angle formula for this question.",
+              "work": "\\(1+\\cos10\\theta=2\\cos^25\\theta\\)"
             },
             {
-              "explain": "Replace \\(\\cos5\\theta\\) using the result above.",
-              "work": "\\(1+\\cos10\\theta=2\\left(16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\right)^{2}\\ \\blacksquare\\)"
+              "explain": "Substitute the expression for cosine for this question.",
+              "work": "\\(2\\left(16c^5-20c^3+5c\\right)^2\\)"
+            },
+            {
+              "explain": "Here \\(c\\) means cosine of theta.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
