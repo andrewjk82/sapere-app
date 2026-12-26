@@ -1065,24 +1065,24 @@
           "hint": "The t-formulae: \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^2}\\). Substitute into the denominator and the differential, simplify, and change the limits.",
           "steps": [
             {
-              "explain": "Substitution rules for \\(t=\\tan\\dfrac{x}{2}\\).",
-              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\qquad dx=\\dfrac{2}{1+t^2}\\,dt\\)"
+              "explain": "Use the half angle substitution.",
+              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Change the limits.",
-              "work": "\\(x=0\\;\\Rightarrow\\;t=\\tan0=0;\\qquad x=\\dfrac{\\pi}{2}\\;\\Rightarrow\\;t=\\tan\\dfrac{\\pi}{4}=1\\)"
+              "explain": "Change the limits of integration.",
+              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Simplify the denominator \\(3+5\\cos x\\).",
-              "work": "\\(3+5\\cdot\\dfrac{1-t^2}{1+t^2}=\\dfrac{3(1+t^2)+5(1-t^2)}{1+t^2}=\\dfrac{8-2t^2}{1+t^2}\\)"
+              "explain": "Simplify the denominator.",
+              "work": "\\(3+5\\cos x=\\dfrac{8-2t^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "Substitute into the integral and combine.",
-              "work": "\\(I=\\int_0^1\\dfrac{2}{\\left(\\dfrac{8-2t^2}{1+t^2}\\right)}\\times\\dfrac{2}{1+t^2}\\,dt=\\int_0^1\\dfrac{2(1+t^2)}{8-2t^2}\\times\\dfrac{2}{1+t^2}\\,dt\\)"
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{4}{8-2t^{2}}dt\\)"
             },
             {
-              "explain": "The factors \\((1+t^2)\\) cancel.",
-              "work": "\\(I=\\int_0^1\\dfrac{4}{8-2t^2}\\,dt=\\int_0^1\\dfrac{2}{4-t^2}\\,dt\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Cancel the common factor two.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2}{4-t^{2}}dt\\)"
             }
           ],
           "keyPoints": [

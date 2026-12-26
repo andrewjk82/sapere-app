@@ -2436,24 +2436,24 @@
           "hint": "Substitute \\(u=\\log_ex\\): then \\(du=\\dfrac{1}{x}dx\\), and the integrand becomes a simple power of \\(u\\).",
           "steps": [
             {
-              "explain": "Let \\(u=\\log_ex\\).",
-              "work": "\\(du=\\dfrac{1}{x}\\,dx\\)"
+              "explain": "Substitute u equals the logarithm.",
+              "work": "\\(u=\\log_{e}x,\\quad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Rewrite the integral: \\(\\dfrac{1}{x}dx=du\\) and \\((\\log_ex)^2=u^2\\).",
-              "work": "\\(\\int\\dfrac{1}{u^2}\\,du=\\int u^{-2}\\,du\\)"
+              "explain": "Rewrite the integral in u.",
+              "work": "\\(\\int u^{-2}du\\)"
             },
             {
-              "explain": "Integrate the power.",
-              "work": "\\(\\dfrac{u^{-1}}{-1}+C=-\\dfrac{1}{u}+C\\)"
+              "explain": "Integrate with the power rule.",
+              "work": "\\(\\dfrac{u^{-1}}{-1}+C\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(-\\dfrac{1}{\\log_ex}+C\\) → <span style=\"color:#047857;font-weight:700\">D</span>"
+              "explain": "Simplify the expression.",
+              "work": "\\(-\\dfrac{1}{u}+C\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\left(-(\\ln x)^{-1}\\right)=(\\ln x)^{-2}\\cdot\\dfrac{1}{x}\\) ✓.",
-              "work": ""
+              "explain": "Return to x.",
+              "work": "\\(-\\dfrac{1}{\\log_{e}x}+C\\)"
             }
           ],
           "keyPoints": [
@@ -2486,28 +2486,28 @@
           "hint": "Substitute \\(s=u+1\\) so the root becomes \\(\\sqrt{s}\\) and \\(u=s-1\\). CHANGE THE LIMITS: \\(u=0\\to s=1\\) and \\(u=3\\to s=4\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(s=u+1,\\ ds=du,\\ u=s-1;\\qquad u:0\\to3\\ \\Rightarrow\\ s:1\\to4\\)"
+              "explain": "Substitute s equals u plus one.",
+              "work": "\\(u=s-1,\\quad s:1\\to4\\)"
             },
             {
-              "explain": "Rewrite the integral.",
-              "work": "\\(\\int_1^4(s-1)\\sqrt{s}\\,ds=\\int_1^4\\left(s^{\\frac{3}{2}}-s^{\\frac{1}{2}}\\right)ds\\)"
+              "explain": "Rewrite the integral in s.",
+              "work": "\\(\\int_{1}^{4}\\left(s^{\\dfrac32}-s^{\\dfrac12}\\right)ds\\)"
             },
             {
               "explain": "Integrate each power.",
-              "work": "\\(\\left[\\dfrac{2}{5}s^{\\frac{5}{2}}-\\dfrac{2}{3}s^{\\frac{3}{2}}\\right]_1^4\\)"
+              "work": "\\(\\left[\\dfrac25s^{\\dfrac52}-\\dfrac23s^{\\dfrac32}\\right]_{1}^{4}\\)"
             },
             {
-              "explain": "Upper limit \\(s=4\\) (\\(4^{\\frac{5}{2}}=32\\), \\(4^{\\frac{3}{2}}=8\\)).",
-              "work": "\\(\\dfrac{2}{5}(32)-\\dfrac{2}{3}(8)=\\dfrac{64}{5}-\\dfrac{16}{3}=\\dfrac{192-80}{15}=\\dfrac{112}{15}\\)"
+              "explain": "Evaluate at the upper limit.",
+              "work": "\\(\\dfrac{64}{5}-\\dfrac{16}{3}=\\dfrac{112}{15}\\)"
             },
             {
-              "explain": "Lower limit \\(s=1\\).",
-              "work": "\\(\\dfrac{2}{5}-\\dfrac{2}{3}=\\dfrac{6-10}{15}=-\\dfrac{4}{15}\\)"
+              "explain": "Evaluate at the lower limit.",
+              "work": "\\(\\dfrac25-\\dfrac23=-\\dfrac{4}{15}\\)"
             },
             {
-              "explain": "Subtract (upper − lower).",
-              "work": "\\(\\dfrac{112}{15}-\\left(-\\dfrac{4}{15}\\right)=\\dfrac{116}{15}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Subtract the values.",
+              "work": "\\(\\dfrac{116}{15}\\)"
             }
           ],
           "keyPoints": [
@@ -10131,24 +10131,28 @@
           "hint": "Use PARTIAL FRACTIONS: \\(\\dfrac{2}{4-t^2}=\\dfrac{2}{(2-t)(2+t)}=\\dfrac{A}{2-t}+\\dfrac{B}{2+t}\\). Then integrate each log term.",
           "steps": [
             {
-              "explain": "Partial fractions: put over the common denominator.",
+              "explain": "Write the partial fraction form.",
               "work": "\\(2=A(2+t)+B(2-t)\\)"
             },
             {
-              "explain": "Substitute \\(t=2\\) and \\(t=-2\\).",
-              "work": "\\(t=2:\\ 2=4A\\Rightarrow A=\\dfrac{1}{2};\\qquad t=-2:\\ 2=4B\\Rightarrow B=\\dfrac{1}{2}\\)"
+              "explain": "Find both constants by substitution.",
+              "work": "\\(A=\\dfrac12,\\quad B=\\dfrac12\\)"
             },
             {
-              "explain": "So.",
-              "work": "\\(\\dfrac{2}{4-t^2}=\\dfrac{1}{2}\\left(\\dfrac{1}{2-t}+\\dfrac{1}{2+t}\\right)\\)"
+              "explain": "Rewrite the integrand.",
+              "work": "\\(\\dfrac12\\left(\\dfrac{1}{2-t}+\\dfrac{1}{2+t}\\right)\\)"
             },
             {
-              "explain": "Integrate (\\(\\int\\dfrac{dt}{2-t}=-\\ln|2-t|\\)).",
-              "work": "\\(I=\\dfrac{1}{2}\\Big[-\\ln(2-t)+\\ln(2+t)\\Big]_0^1=\\dfrac{1}{2}\\Big[\\ln\\dfrac{2+t}{2-t}\\Big]_0^1\\)"
+              "explain": "Integrate with logarithms.",
+              "work": "\\(\\dfrac12\\left[\\ln\\dfrac{2+t}{2-t}\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Substitute the limits.",
-              "work": "\\(I=\\dfrac{1}{2}\\left[\\ln\\dfrac{3}{1}-\\ln\\dfrac{2}{2}\\right]=\\dfrac{1}{2}\\ln3=\\ln\\sqrt{3}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Evaluate at both limits.",
+              "work": "\\(\\dfrac12\\ln3\\)"
+            },
+            {
+              "explain": "Write in the required form.",
+              "work": "\\(\\ln\\sqrt3\\)"
             }
           ],
           "keyPoints": [
@@ -10181,24 +10185,28 @@
           "hint": "Multiply both sides by \\((x^2+2)(1-x)\\) to clear the fractions, then find \\(c\\) by substituting \\(x=1\\), and \\(a,b\\) by comparing coefficients.",
           "steps": [
             {
-              "explain": "Clear the fractions.",
-              "work": "\\(-x^2+2x+5=(ax+b)(1-x)+c(x^2+2)\\)"
+              "explain": "Multiply by the common denominator.",
+              "work": "\\(-x^{2}+2x+5=(ax+b)(1-x)+c(x^{2}+2)\\)"
             },
             {
-              "explain": "Substitute \\(x=1\\) (kills the first bracket).",
-              "work": "\\(-1+2+5=c(1+2)\\;\\Rightarrow\\;6=3c\\;\\Rightarrow\\;c=2\\)"
+              "explain": "Put x equal to one.",
+              "work": "\\(6=3c,\\quad c=2\\)"
             },
             {
               "explain": "Expand the right side.",
-              "work": "\\((ax+b)(1-x)+c(x^2+2)=(c-a)x^2+(a-b)x+(b+2c)\\)"
+              "work": "\\((c-a)x^{2}+(a-b)x+(b+2c)\\)"
             },
             {
-              "explain": "Compare coefficients of \\(x^2\\): \\(-1=c-a\\); constant: \\(5=b+2c\\).",
-              "work": "\\(-1=2-a\\Rightarrow a=3,\\qquad5=b+4\\Rightarrow b=1\\)"
+              "explain": "Compare the x squared coefficient.",
+              "work": "\\(-1=2-a,\\quad a=3\\)"
             },
             {
-              "explain": "Check the \\(x\\) term: \\(a-b=3-1=2\\) ✓ (matches \\(2x\\)).",
-              "work": "\\(\\dfrac{-x^2+2x+5}{(x^2+2)(1-x)}=\\dfrac{3x+1}{x^2+2}+\\dfrac{2}{1-x}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Compare the constant term.",
+              "work": "\\(5=b+4,\\quad b=1\\)"
+            },
+            {
+              "explain": "Write the final form.",
+              "work": "\\(\\dfrac{3x+1}{x^{2}+2}+\\dfrac{2}{1-x}\\)"
             }
           ],
           "keyPoints": [
@@ -15448,24 +15456,24 @@
           "hint": "Complete the square under the root so that it looks like \\(a^2-u^2\\), then use \\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}+C\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(8-2x-x^2=-(x^2+2x)+8\\).",
-              "work": "\\(x^2+2x=(x+1)^2-1\\)"
+              "explain": "Complete the square under the root.",
+              "work": "\\(8-2x-x^{2}=9-(x+1)^{2}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(8-2x-x^2=8-\\left[(x+1)^2-1\\right]=9-(x+1)^2\\)"
+              "explain": "Identify u and a.",
+              "work": "\\(u=x+1,\\quad a=3\\)"
             },
             {
-              "explain": "The integral is now in standard form with \\(a=3\\) and \\(u=x+1\\) (\\(du=dx\\)).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{3^2-(x+1)^2}}\\)"
+              "explain": "Apply the inverse sine integral.",
+              "work": "\\(\\sin^{-1}\\dfrac ua+C\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\sin^{-1}\\left(\\dfrac{x+1}{3}\\right)+C\\) → <span style=\"color:#047857;font-weight:700\">D</span>"
+              "explain": "Substitute u and a.",
+              "work": "\\(\\sin^{-1}\\dfrac{x+1}{3}\\)"
             },
             {
-              "explain": "Check the domain: \\(9-(x+1)^2>0\\) needs \\(-4<x<2\\) ✓.",
-              "work": ""
+              "explain": "Add the constant.",
+              "work": "\\(\\sin^{-1}\\dfrac{1+x}{3}+C\\)"
             }
           ],
           "keyPoints": [
@@ -15498,24 +15506,24 @@
           "hint": "Split \\(\\dfrac{3x+1}{x^2+2}\\) into \\(\\dfrac{3x}{x^2+2}\\) (a log: numerator is a multiple of the derivative of the denominator) and \\(\\dfrac{1}{x^2+2}\\) (an inverse tangent). The last term is a log with a \\(-\\) from the chain rule.",
           "steps": [
             {
-              "explain": "Split the integral into three.",
-              "work": "\\(\\int\\dfrac{3x}{x^2+2}\\,dx+\\int\\dfrac{1}{x^2+2}\\,dx+\\int\\dfrac{2}{1-x}\\,dx\\)"
+              "explain": "Split the integral into three parts.",
+              "work": "\\(\\int\\dfrac{3x}{x^{2}+2}dx+\\int\\dfrac{dx}{x^{2}+2}+\\int\\dfrac{2}{1-x}dx\\)"
             },
             {
-              "explain": "First: \\(\\dfrac{d}{dx}(x^2+2)=2x\\), so \\(3x=\\dfrac{3}{2}(2x)\\).",
-              "work": "\\(\\int\\dfrac{3x}{x^2+2}\\,dx=\\dfrac{3}{2}\\ln(x^2+2)\\)"
+              "explain": "Integrate the first with a logarithm.",
+              "work": "\\(\\dfrac32\\ln(x^{2}+2)\\)"
             },
             {
-              "explain": "Second: \\(\\int\\dfrac{dx}{a^2+x^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\) with \\(a=\\sqrt{2}\\).",
-              "work": "\\(\\int\\dfrac{1}{x^2+2}\\,dx=\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)\\)"
+              "explain": "Integrate the second with inverse tangent.",
+              "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}\\)"
             },
             {
-              "explain": "Third: the derivative of \\(1-x\\) is \\(-1\\), so there is a minus sign.",
-              "work": "\\(\\int\\dfrac{2}{1-x}\\,dx=-2\\ln|1-x|\\)"
+              "explain": "Integrate the third, watching the sign.",
+              "work": "\\(-2\\ln|1-x|\\)"
             },
             {
-              "explain": "Add the three results.",
-              "work": "\\(\\dfrac{3}{2}\\ln(x^2+2)+\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)-2\\ln|1-x|+C\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Add them with a constant.",
+              "work": "\\(\\dfrac32\\ln(x^{2}+2)+\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}-2\\ln|1-x|+C\\)"
             }
           ],
           "keyPoints": [
@@ -19259,28 +19267,28 @@
           "hint": "Use \\(\\sin(-x)=-\\sin x\\) first. Then integrate \\(e^{-x}\\sin x\\) by parts TWICE and rearrange (the original integral reappears).",
           "steps": [
             {
-              "explain": "Simplify: sine is an odd function.",
-              "work": "\\(\\int e^{-x}\\sin(-x)\\,dx=-\\int e^{-x}\\sin x\\,dx\\)"
+              "explain": "Use the sine of a negative angle.",
+              "work": "\\(-\\int e^{-x}\\sin x\\,dx\\)"
             },
             {
-              "explain": "Let \\(J=\\int e^{-x}\\sin x\\,dx\\). Parts with \\(u=\\sin x\\), \\(dv=e^{-x}dx\\) (\\(v=-e^{-x}\\)).",
+              "explain": "Let J be the integral without the minus.",
               "work": "\\(J=-e^{-x}\\sin x+\\int e^{-x}\\cos x\\,dx\\)"
             },
             {
-              "explain": "Parts again with \\(u=\\cos x\\), \\(dv=e^{-x}dx\\).",
-              "work": "\\(\\int e^{-x}\\cos x\\,dx=-e^{-x}\\cos x-\\int e^{-x}\\sin x\\,dx=-e^{-x}\\cos x-J\\)"
+              "explain": "Integrate by parts again.",
+              "work": "\\(\\int e^{-x}\\cos x\\,dx=-e^{-x}\\cos x-J\\)"
             },
             {
-              "explain": "Substitute back: \\(J\\) appears on both sides.",
-              "work": "\\(J=-e^{-x}\\sin x-e^{-x}\\cos x-J\\;\\Rightarrow\\;2J=-e^{-x}(\\sin x+\\cos x)\\)"
+              "explain": "Substitute back to solve for J.",
+              "work": "\\(2J=-e^{-x}(\\sin x+\\cos x)\\)"
             },
             {
-              "explain": "Solve for \\(J\\) (include \\(C\\)).",
-              "work": "\\(J=-\\dfrac{1}{2}e^{-x}(\\sin x+\\cos x)+C\\)"
+              "explain": "Divide by two.",
+              "work": "\\(J=-\\dfrac12e^{-x}(\\sin x+\\cos x)+C\\)"
             },
             {
-              "explain": "Remember the minus sign from step 1.",
-              "work": "\\(\\int e^{-x}\\sin(-x)\\,dx=-J=\\dfrac{1}{2}e^{-x}(\\sin x+\\cos x)+C\\)  ✓ (differentiate to check)"
+              "explain": "The required integral is negative J.",
+              "work": "\\(\\dfrac12e^{-x}(\\sin x+\\cos x)+C\\)"
             }
           ],
           "keyPoints": [
@@ -27005,32 +27013,32 @@
           "hint": "Split \\(\\cos^nx=\\cos^{n-1}x\\cdot\\cos x\\) so that \\(\\sin^2x\\cos x\\) is a clean thing to integrate; differentiate the \\(\\cos^{n-1}x\\) part.",
           "steps": [
             {
-              "explain": "Split the integrand and choose parts.",
-              "work": "\\(I_n=\\int_0^{\\frac{\\pi}{2}}\\cos^{n-1}x\\cdot\\left(\\sin^2x\\cos x\\right)dx;\\qquad u=\\cos^{n-1}x,\\ dv=\\sin^2x\\cos x\\,dx\\)"
+              "explain": "Split a cosine factor for parts.",
+              "work": "\\(u=\\cos^{n-1}x,\\quad dv=\\sin^{2}x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Differentiate \\(u\\) and integrate \\(dv\\).",
-              "work": "\\(du=-(n-1)\\cos^{n-2}x\\sin x\\,dx,\\qquad v=\\dfrac{\\sin^3x}{3}\\)"
+              "explain": "Find du and v.",
+              "work": "\\(du=-(n-1)\\cos^{n-2}x\\sin x\\,dx,\\quad v=\\dfrac{\\sin^{3}x}{3}\\)"
             },
             {
-              "explain": "Integration by parts: \\(\\int u\\,dv=uv-\\int v\\,du\\).",
-              "work": "\\(I_n=\\left[\\dfrac{\\cos^{n-1}x\\sin^3x}{3}\\right]_0^{\\frac{\\pi}{2}}+\\dfrac{n-1}{3}\\int_0^{\\frac{\\pi}{2}}\\cos^{n-2}x\\sin^4x\\,dx\\)"
+              "explain": "The boundary term is zero at both ends.",
+              "work": "\\([uv]_{0}^{\\dfrac{\\pi}{2}}=0\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=\\dfrac{\\pi}{2}\\) \\(\\cos x=0\\) (for \\(n\\ge2\\)), at \\(x=0\\) \\(\\sin x=0\\). So it is 0.",
-              "work": "\\(I_n=\\dfrac{n-1}{3}\\int_0^{\\frac{\\pi}{2}}\\cos^{n-2}x\\sin^4x\\,dx\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(I_{n}=\\dfrac{n-1}{3}\\int\\cos^{n-2}x\\sin^{4}x\\,dx\\)"
             },
             {
-              "explain": "Write \\(\\sin^4x=\\sin^2x\\left(1-\\cos^2x\\right)\\) and split.",
-              "work": "\\(I_n=\\dfrac{n-1}{3}\\left[\\int\\cos^{n-2}x\\sin^2x\\,dx-\\int\\cos^nx\\sin^2x\\,dx\\right]=\\dfrac{n-1}{3}\\left(I_{n-2}-I_n\\right)\\)"
+              "explain": "Replace sine squared once.",
+              "work": "\\(\\sin^{4}x=\\sin^{2}x(1-\\cos^{2}x)\\)"
             },
             {
-              "explain": "Multiply by 3 and collect the \\(I_n\\) terms.",
-              "work": "\\(3I_n=(n-1)I_{n-2}-(n-1)I_n\\;\\Rightarrow\\;(n+2)I_n=(n-1)I_{n-2}\\)"
+              "explain": "Split into two reduction integrals.",
+              "work": "\\(I_{n}=\\dfrac{n-1}{3}(I_{n-2}-I_{n})\\)"
             },
             {
-              "explain": "Divide by \\(n+2\\).",
-              "work": "\\(I_n=\\left(\\dfrac{n-1}{n+2}\\right)I_{n-2}\\)  ∎"
+              "explain": "Collect the I n terms.",
+              "work": "\\(I_{n}=\\dfrac{n-1}{n+2}I_{n-2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27058,20 +27066,24 @@
           "hint": "Put \\(n=2\\) in the reduction formula, then evaluate the base case \\(I_0\\) directly (use \\(\\sin^2x=\\dfrac{1-\\cos2x}{2}\\)).",
           "steps": [
             {
-              "explain": "Reduction formula with \\(n=2\\).",
-              "work": "\\(I_2=\\dfrac{2-1}{2+2}I_0=\\dfrac{1}{4}I_0\\)"
+              "explain": "Apply the formula with n equals two.",
+              "work": "\\(I_{2}=\\dfrac14I_{0}\\)"
             },
             {
-              "explain": "\\(I_0\\) has \\(\\cos^0x=1\\).",
-              "work": "\\(I_0=\\int_0^{\\frac{\\pi}{2}}\\sin^2x\\,dx=\\int_0^{\\frac{\\pi}{2}}\\dfrac{1-\\cos2x}{2}\\,dx\\)"
+              "explain": "Write I zero as an integral.",
+              "work": "\\(I_{0}=\\int_{0}^{\\dfrac{\\pi}{2}}\\sin^{2}x\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(I_0=\\dfrac{1}{2}\\left[x-\\dfrac{\\sin2x}{2}\\right]_0^{\\frac{\\pi}{2}}=\\dfrac{1}{2}\\left(\\dfrac{\\pi}{2}-0\\right)=\\dfrac{\\pi}{4}\\)"
+              "explain": "Use the double angle identity.",
+              "work": "\\(\\int\\dfrac{1-\\cos2x}{2}dx\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(I_2=\\dfrac{1}{4}\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{16}\\)  ∎"
+              "explain": "Integrate and evaluate.",
+              "work": "\\(I_{0}=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Multiply by one quarter.",
+              "work": "\\(I_{2}=\\dfrac{\\pi}{16}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

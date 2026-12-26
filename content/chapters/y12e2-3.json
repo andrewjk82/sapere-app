@@ -611,28 +611,28 @@
           "hint": "The polynomial has REAL coefficients, so complex roots come in CONJUGATE pairs: \\(3+2i\\) is also a root. The two roots give a real quadratic factor, then divide.",
           "steps": [
             {
-              "explain": "Conjugate root theorem: the roots \\(3-2i\\) and \\(3+2i\\).",
-              "work": "\\(\\text{sum}=6,\\qquad\\text{product}=(3)^2+(2)^2=13\\)"
+              "explain": "Real coefficients give the conjugate root.",
+              "work": "\\(3-2i,\\quad3+2i\\)"
             },
             {
-              "explain": "Quadratic factor: \\(z^2-(\\text{sum})z+\\text{product}\\).",
-              "work": "\\(z^2-6z+13\\)"
+              "explain": "Find the quadratic factor from sum and product.",
+              "work": "\\(z^{2}-6z+13\\)"
             },
             {
-              "explain": "Divide \\(P(z)\\) by \\(z^2-6z+13\\) (long division / inspection): the other factor has leading term \\(z^2\\) and constant \\(-4\\) (since \\(13\\times(-4)=-52\\)). Match the \\(z^3\\) term: \\(-6+b=-4\\) gives \\(b=2\\).",
-              "work": "\\(P(z)=(z^2-6z+13)(z^2+2z-4)\\)"
+              "explain": "Divide the polynomial by this factor.",
+              "work": "\\(P(z)=(z^{2}-6z+13)(z^{2}+2z-4)\\)"
             },
             {
-              "explain": "Check by expanding.",
-              "work": "\\(z^4+2z^3-4z^2-6z^3-12z^2+24z+13z^2+26z-52=z^4-4z^3-3z^2+50z-52\\) ✓"
+              "explain": "Solve the second factor with the formula.",
+              "work": "\\(z=\\dfrac{-2\\pm\\sqrt{4+16}}{2}\\)"
             },
             {
-              "explain": "Solve \\(z^2+2z-4=0\\) with the quadratic formula.",
-              "work": "\\(z=\\dfrac{-2\\pm\\sqrt{4+16}}{2}=\\dfrac{-2\\pm2\\sqrt{5}}{2}=-1\\pm\\sqrt{5}\\)"
+              "explain": "Simplify the surds.",
+              "work": "\\(z=-1\\pm\\sqrt5\\)"
             },
             {
-              "explain": "All four roots.",
-              "work": "\\(z=3\\pm2i,\\ -1\\pm\\sqrt{5}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "State all four roots.",
+              "work": "\\(3\\pm2i,\\ -1\\pm\\sqrt5\\)"
             }
           ],
           "keyPoints": [
@@ -660,24 +660,28 @@
           "hint": "Factorise \\(z^5-1\\) using ALL its roots from (i), then group the CONJUGATE roots in pairs (each pair gives a real quadratic).",
           "steps": [
             {
-              "explain": "Factor theorem with the five roots from (i).",
-              "work": "\\(z^5-1=(z-1)(z-\\omega)(z-\\bar{\\omega})(z-\\omega^2)(z-\\bar{\\omega}^2),\\quad\\omega=\\text{cis}\\dfrac{2\\pi}{5}\\)"
+              "explain": "Write the roots of z to the fifth minus one.",
+              "work": "\\(1,\\ \\mathrm{cis}\\left(\\pm\\dfrac{2\\pi}{5}\\right),\\ \\mathrm{cis}\\left(\\pm\\dfrac{4\\pi}{5}\\right)\\)"
             },
             {
-              "explain": "Divide by \\(z-1\\) (\\(z\\ne1\\)).",
-              "work": "\\(\\dfrac{z^5-1}{z-1}=(z-\\omega)(z-\\bar{\\omega})\\times(z-\\omega^2)(z-\\bar{\\omega}^2)\\)"
+              "explain": "Remove the root one by dividing.",
+              "work": "\\(\\dfrac{z^{5}-1}{z-1}=\\text{product of the other four}\\)"
             },
             {
-              "explain": "Multiply a conjugate pair: sum of roots \\(\\omega+\\bar{\\omega}=2\\cos\\dfrac{2\\pi}{5}\\) and product \\(\\omega\\bar{\\omega}=|\\omega|^2=1\\).",
-              "work": "\\((z-\\omega)(z-\\bar{\\omega})=z^2-\\left(\\omega+\\bar{\\omega}\\right)z+\\omega\\bar{\\omega}=z^2-2z\\cos\\dfrac{2\\pi}{5}+1\\)"
+              "explain": "Pair each root with its conjugate.",
+              "work": "\\((z-\\omega)(z-\\bar\\omega)=z^{2}-(\\omega+\\bar\\omega)z+\\omega\\bar\\omega\\)"
             },
             {
-              "explain": "The same for the second pair (angle \\(\\dfrac{4\\pi}{5}\\)).",
-              "work": "\\((z-\\omega^2)(z-\\bar{\\omega}^2)=z^2-2z\\cos\\dfrac{4\\pi}{5}+1\\)"
+              "explain": "The sum is twice the cosine.",
+              "work": "\\(z^{2}-2z\\cos\\dfrac{2\\pi}{5}+1\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac{z^5-1}{z-1}=\\left(z^2-2z\\cos\\dfrac{2\\pi}{5}+1\\right)\\left(z^2-2z\\cos\\dfrac{4\\pi}{5}+1\\right)\\)  ∎"
+              "explain": "Do the same for the other pair.",
+              "work": "\\(z^{2}-2z\\cos\\dfrac{4\\pi}{5}+1\\)"
+            },
+            {
+              "explain": "Multiply the two quadratics.",
+              "work": "\\(\\text{as required}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6602,20 +6606,24 @@
           "hint": "Write \\(i\\) in exponential form \\(e^{\\frac{i\\pi}{2}}\\), cube it, then take the square root by HALVING the exponent.",
           "steps": [
             {
-              "explain": "Exponential form of \\(i\\).",
-              "work": "\\(i=e^{\\frac{i\\pi}{2}}\\)"
+              "explain": "Write i in exponential form.",
+              "work": "\\(i=e^{\\dfrac{\\pi}{2}i}\\)"
             },
             {
-              "explain": "Cube (multiply the exponent by 3).",
-              "work": "\\(i^3=\\left(e^{\\frac{i\\pi}{2}}\\right)^3=e^{\\frac{3i\\pi}{2}}\\)"
+              "explain": "Cube it by multiplying the exponent.",
+              "work": "\\(i^{3}=e^{\\dfrac{3\\pi}{2}i}\\)"
             },
             {
-              "explain": "Square root (halve the exponent).",
-              "work": "\\(\\sqrt{i^3}=\\left(e^{\\frac{3i\\pi}{2}}\\right)^{\\frac{1}{2}}=e^{\\frac{3i\\pi}{4}}\\) → <span style=\"color:#047857;font-weight:700\">C</span>"
+              "explain": "Take the square root by halving.",
+              "work": "\\(\\sqrt{i^{3}}=e^{\\dfrac{3\\pi}{4}i}\\)"
             },
             {
-              "explain": "Check: \\(\\left(e^{\\frac{3i\\pi}{4}}\\right)^2=e^{\\frac{3i\\pi}{2}}=-i=i^3\\) ✓.",
-              "work": ""
+              "explain": "The principal value uses this exponent.",
+              "work": "\\(\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "State the matching option.",
+              "work": "\\(e^{\\dfrac{3\\pi}{4}i}\\)"
             }
           ],
           "keyPoints": [
@@ -6649,20 +6657,24 @@
           "hint": "Square first to simplify: \\((1-i)^2\\) is a pure number times \\(i\\). Then use powers of \\(i\\) (\\(i^2=-1\\)).",
           "steps": [
             {
-              "explain": "Square \\(\\alpha\\).",
-              "work": "\\(\\alpha^2=(1-i)^2=1-2i+i^2=-2i\\)"
+              "explain": "Square the number first.",
+              "work": "\\((1-i)^{2}=1-2i-1=-2i\\)"
             },
             {
-              "explain": "\\(\\alpha^{10}=(\\alpha^2)^5\\).",
-              "work": "\\(\\alpha^{10}=(-2i)^5=(-2)^5\\,i^5=-32\\,i^5\\)"
+              "explain": "Raise to the fifth power.",
+              "work": "\\(\\alpha^{10}=(-2i)^{5}\\)"
             },
             {
-              "explain": "Powers of \\(i\\) repeat every 4: \\(i^5=i\\).",
+              "explain": "Separate the constants.",
+              "work": "\\((-2)^{5}i^{5}=-32i^{5}\\)"
+            },
+            {
+              "explain": "Simplify the power of i.",
+              "work": "\\(i^{5}=i\\)"
+            },
+            {
+              "explain": "So the value has no real part.",
               "work": "\\(\\alpha^{10}=-32i\\)"
-            },
-            {
-              "explain": "The value is a real number times \\(i\\) and has no real part.",
-              "work": "purely imaginary → <span style=\"color:#047857;font-weight:700\">B</span>"
             },
             {
               "explain": "Why not D? It equals \\(32\\left(\\cos\\dfrac{5\\pi}{2}+i\\sin\\dfrac{5\\pi}{2}\\right)=32i\\), which has the wrong sign (the argument of \\(\\alpha^{10}\\) is \\(-\\dfrac{5\\pi}{2}\\)).",
@@ -6699,20 +6711,24 @@
           "hint": "Find \\(w\\bar{z}\\) in polar form (the conjugate has the SAME modulus and the OPPOSITE argument), then use de Moivre's theorem: \\((r\\,\\text{cis}\\theta)^8=r^8\\,\\text{cis}(8\\theta)\\).",
           "steps": [
             {
-              "explain": "Conjugate of \\(z\\).",
-              "work": "\\(\\bar{z}=\\sqrt{2}\\,\\text{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)"
+              "explain": "Take the conjugate of z.",
+              "work": "\\(\\bar z=\\sqrt2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Multiply: moduli multiply, arguments add.",
-              "work": "\\(w\\bar{z}=1\\times\\sqrt{2}\\,\\text{cis}\\left(\\dfrac{\\pi}{6}-\\dfrac{\\pi}{4}\\right)=\\sqrt{2}\\,\\text{cis}\\left(-\\dfrac{\\pi}{12}\\right)\\)"
+              "explain": "Multiply by w, adding the arguments.",
+              "work": "\\(w\\bar z=\\sqrt2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{12}\\right)\\)"
             },
             {
-              "explain": "de Moivre's theorem.",
-              "work": "\\((w\\bar{z})^8=(\\sqrt{2})^8\\,\\text{cis}\\left(-\\dfrac{8\\pi}{12}\\right)=16\\,\\text{cis}\\left(-\\dfrac{2\\pi}{3}\\right)\\)"
+              "explain": "Raise to the eighth power.",
+              "work": "\\((w\\bar z)^{8}=16\\,\\mathrm{cis}\\left(-\\dfrac{2\\pi}{3}\\right)\\)"
             },
             {
-              "explain": "Evaluate the cosine and sine (\\(\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}\\), \\(\\sin\\left(-\\dfrac{2\\pi}{3}\\right)=-\\dfrac{\\sqrt{3}}{2}\\)).",
-              "work": "\\(=16\\left(-\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i\\right)=-8-8\\sqrt{3}\\,i\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Evaluate the cosine and sine.",
+              "work": "\\(16\\left(-\\dfrac12-\\dfrac{\\sqrt3}{2}i\\right)\\)"
+            },
+            {
+              "explain": "Simplify the expression.",
+              "work": "\\(-8-8\\sqrt3i\\)"
             }
           ],
           "keyPoints": [
@@ -8844,28 +8860,28 @@
           "hint": "The left side is \\(z^4+z^3+z^2+z+1\\). Expand the right side in terms of \\(a\\) and \\(b\\), compare coefficients, and use the sum and product of roots.",
           "steps": [
             {
-              "explain": "The left side: \\(\\dfrac{z^5-1}{z-1}=z^4+z^3+z^2+z+1\\) (geometric series).",
-              "work": "\\(z^4+z^3+z^2+z+1\\)"
+              "explain": "Divide by the root one.",
+              "work": "\\(z^{4}+z^{3}+z^{2}+z+1\\)"
             },
             {
-              "explain": "Let \\(a=\\cos\\dfrac{2\\pi}{5}\\) and \\(b=\\cos\\dfrac{4\\pi}{5}\\). Expand the right side.",
-              "work": "\\((z^2-2az+1)(z^2-2bz+1)=z^4-2(a+b)z^3+(2+4ab)z^2-2(a+b)z+1\\)"
+              "explain": "Let a and b be the two cosines.",
+              "work": "\\((z^{2}-2az+1)(z^{2}-2bz+1)\\)"
             },
             {
-              "explain": "Compare coefficients of \\(z^3\\).",
-              "work": "\\(-2(a+b)=1\\;\\Rightarrow\\;a+b=-\\dfrac{1}{2}\\)"
+              "explain": "Expand the product.",
+              "work": "\\(z^{4}-2(a+b)z^{3}+(2+4ab)z^{2}-2(a+b)z+1\\)"
             },
             {
-              "explain": "Compare coefficients of \\(z^2\\).",
-              "work": "\\(2+4ab=1\\;\\Rightarrow\\;ab=-\\dfrac{1}{4}\\)"
+              "explain": "Compare the cubic coefficients.",
+              "work": "\\(a+b=-\\dfrac12\\)"
             },
             {
-              "explain": "A quadratic with roots \\(a\\) and \\(b\\) is \\(x^2-(a+b)x+ab=0\\).",
-              "work": "\\(x^2+\\dfrac{1}{2}x-\\dfrac{1}{4}=0\\)"
+              "explain": "Compare the squared coefficients.",
+              "work": "\\(ab=-\\dfrac14\\)"
             },
             {
-              "explain": "Multiply by 4.",
-              "work": "\\(4x^2+2x-1=0\\) — so \\(\\cos\\dfrac{2\\pi}{5}\\) and \\(\\cos\\dfrac{4\\pi}{5}\\) are its roots.  ∎"
+              "explain": "Form the quadratic and clear fractions.",
+              "work": "\\(4x^{2}+2x-1=0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16054,16 +16070,24 @@
           "hint": "Write \\(1=\\text{cis}(2k\\pi)\\) and take the fifth root: divide the angle by 5. The five roots are equally spaced on the unit circle, \\(\\dfrac{2\\pi}{5}\\) apart.",
           "steps": [
             {
-              "explain": "Write \\(1\\) in polar form with the full set of arguments.",
-              "work": "\\(1=\\cos2k\\pi+i\\sin2k\\pi,\\quad k\\in\\mathbb{Z}\\)"
+              "explain": "Write one with a full turn argument.",
+              "work": "\\(1=\\cos2k\\pi+i\\sin2k\\pi\\)"
             },
             {
-              "explain": "de Moivre: take the fifth root (divide the argument by 5, modulus \\(1^{\\frac{1}{5}}=1\\)).",
+              "explain": "Take the fifth root by De Moivre.",
               "work": "\\(z=\\cos\\dfrac{2k\\pi}{5}+i\\sin\\dfrac{2k\\pi}{5}\\)"
             },
             {
-              "explain": "Choose five consecutive values of \\(k\\) (principal arguments).",
-              "work": "\\(k=0,\\ \\pm1,\\ \\pm2:\\quad z=1,\\ \\text{cis}\\dfrac{\\pm2\\pi}{5},\\ \\text{cis}\\dfrac{\\pm4\\pi}{5}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Choose five consecutive values of k.",
+              "work": "\\(k=0,\\pm1,\\pm2\\)"
+            },
+            {
+              "explain": "This gives the root one.",
+              "work": "\\(k=0:\\ z=1\\)"
+            },
+            {
+              "explain": "The others are conjugate pairs.",
+              "work": "\\(\\mathrm{cis}\\left(\\pm\\dfrac{2\\pi}{5}\\right),\\ \\mathrm{cis}\\left(\\pm\\dfrac{4\\pi}{5}\\right)\\)"
             },
             {
               "explain": "Why not C? \\(k=1,\\ldots,6\\) gives SIX values, and \\(k=6\\) repeats \\(k=1\\).",
@@ -16101,19 +16125,23 @@
           "steps": [
             {
               "explain": "Move everything to one side.",
-              "work": "\\((z+1)^5-z^5=0\\)"
+              "work": "\\((z+1)^{5}-z^{5}=0\\)"
             },
             {
-              "explain": "Expand: \\((z+1)^5=z^5+5z^4+10z^3+10z^2+5z+1\\).",
-              "work": "\\((z+1)^5-z^5=5z^4+10z^3+10z^2+5z+1\\)"
+              "explain": "Expand with the binomial theorem.",
+              "work": "\\(5z^{4}+10z^{3}+10z^{2}+5z+1=0\\)"
             },
             {
-              "explain": "The \\(z^5\\) terms CANCEL: the highest power is \\(z^4\\), so this is a polynomial of degree 4.",
-              "work": "\\(5z^4+10z^3+10z^2+5z+1=0\\)"
+              "explain": "The fifth power terms cancel.",
+              "work": "\\(z^{5}-z^{5}=0\\)"
             },
             {
-              "explain": "A degree-4 polynomial has at most 4 roots, so the equation has 4 roots (not 5).",
-              "work": "<span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "So the equation has degree four.",
+              "work": "\\(\\text{degree }4\\)"
+            },
+            {
+              "explain": "It has at most four roots.",
+              "work": "\\(\\text{not five}\\)"
             }
           ],
           "keyPoints": [
@@ -16146,32 +16174,28 @@
           "hint": "Divide both sides by \\(z^5\\) (note \\(z=0\\) is not a root) to get \\(\\left(\\dfrac{z+1}{z}\\right)^5=1\\), so \\(\\dfrac{z+1}{z}\\) is a fifth root of unity. Then solve for \\(z\\) and use a half-angle identity.",
           "steps": [
             {
-              "explain": "Divide by \\(z^5\\).",
-              "work": "\\(\\left(\\dfrac{z+1}{z}\\right)^5=1\\)"
+              "explain": "Divide both sides by z to the fifth.",
+              "work": "\\(\\left(\\dfrac{z+1}{z}\\right)^{5}=1\\)"
             },
             {
-              "explain": "So \\(\\dfrac{z+1}{z}=1+\\dfrac{1}{z}=\\omega\\), a fifth root of unity, but \\(\\omega\\ne1\\) (else \\(\\dfrac{1}{z}=0\\) is impossible).",
-              "work": "\\(\\omega=\\text{cis}\\dfrac{2k\\pi}{5},\\ k=1,2,3,4\\)"
+              "explain": "Use the fifth roots of one except one.",
+              "work": "\\(\\omega=\\mathrm{cis}\\dfrac{2k\\pi}{5},\\ k=1,2,3,4\\)"
             },
             {
-              "explain": "Solve for \\(z\\).",
-              "work": "\\(\\dfrac{1}{z}=\\omega-1\\;\\Rightarrow\\;z=\\dfrac{1}{\\omega-1}\\)"
+              "explain": "Solve for z.",
+              "work": "\\(1+\\dfrac{1}{z}=\\omega,\\quad z=\\dfrac{1}{\\omega-1}\\)"
             },
             {
-              "explain": "Write \\(\\omega-1\\) with half angles: \\(\\omega-1=\\cos\\theta-1+i\\sin\\theta=-2\\sin^2\\dfrac{\\theta}{2}+2i\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\), where \\(\\theta=\\dfrac{2k\\pi}{5}\\).",
-              "work": "\\(\\omega-1=2i\\sin\\dfrac{\\theta}{2}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\)"
+              "explain": "Factor the denominator with half angles.",
+              "work": "\\(\\omega-1=2i\\sin\\dfrac{\\theta}{2}\\mathrm{cis}\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "Take the reciprocal: \\(\\dfrac{1}{\\cos\\phi+i\\sin\\phi}=\\cos\\phi-i\\sin\\phi\\) with \\(\\phi=\\dfrac{\\theta}{2}=\\dfrac{k\\pi}{5}\\).",
-              "work": "\\(z=\\dfrac{\\cos\\phi-i\\sin\\phi}{2i\\sin\\phi}=\\dfrac{\\cos\\phi}{2i\\sin\\phi}-\\dfrac{i\\sin\\phi}{2i\\sin\\phi}\\)"
+              "explain": "Divide and split the parts.",
+              "work": "\\(z=-\\dfrac12-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "Simplify: \\(\\dfrac{1}{i}=-i\\).",
-              "work": "\\(z=-\\dfrac{1}{2}-\\dfrac{i}{2}\\cot\\phi=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5},\\quad k=1,2,3,4\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
-            },
-            {
-              "explain": "All roots have real part \\(-\\dfrac{1}{2}\\) (on a vertical line).",
-              "work": ""
+              "explain": "Replace the half angle.",
+              "work": "\\(z=-\\dfrac12-\\dfrac12i\\cot\\dfrac{k\\pi}{5}\\)"
             }
           ],
           "keyPoints": [
@@ -16204,20 +16228,28 @@
           "hint": "Let \\(w=iz\\). Then the new equation is \\(w^5=(w+1)^5\\), the SAME equation, so \\(w\\) takes the old values. Then \\(z=\\dfrac{w}{i}=-iw\\): what does multiplying by \\(-i\\) do geometrically?",
           "steps": [
             {
-              "explain": "Put \\(w=iz\\) in the new equation.",
-              "work": "\\((iz)^5=(iz+1)^5\\;\\Rightarrow\\;w^5=(w+1)^5\\)"
+              "explain": "Let w equal iz.",
+              "work": "\\(w^{5}=(w+1)^{5}\\)"
             },
             {
-              "explain": "So \\(w\\) is one of the OLD roots.",
-              "work": "\\(w=-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\)"
+              "explain": "Use the roots from before.",
+              "work": "\\(w=-\\dfrac12-\\dfrac12i\\cot\\dfrac{k\\pi}{5}\\)"
             },
             {
-              "explain": "Solve for the new root \\(z\\): \\(z=\\dfrac{w}{i}=-iw\\).",
-              "work": "\\(z=-i\\left(-\\dfrac{1}{2}-\\dfrac{1}{2}i\\cot\\dfrac{k\\pi}{5}\\right)=\\dfrac{i}{2}-\\dfrac{1}{2}\\cot\\dfrac{k\\pi}{5}\\)"
+              "explain": "Solve for z by multiplying by negative i.",
+              "work": "\\(z=-iw\\)"
             },
             {
-              "explain": "Multiplying by \\(-i\\) rotates a point by \\(90^\\circ\\) CLOCKWISE about the origin (modulus unchanged, argument \\(-\\dfrac{\\pi}{2}\\)). The old roots lay on the vertical line \\(\\text{Re}(z)=-\\dfrac{1}{2}\\); the new roots lie on the horizontal line \\(\\text{Im}(z)=\\dfrac{1}{2}\\).",
-              "work": "rotation by 90° clockwise about the origin → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Simplify the product.",
+              "work": "\\(z=-\\dfrac12\\cot\\dfrac{k\\pi}{5}+\\dfrac{i}{2}\\)"
+            },
+            {
+              "explain": "The imaginary part is constant.",
+              "work": "\\(\\text{Im}\\,z=\\dfrac12\\)"
+            },
+            {
+              "explain": "This is a clockwise quarter turn.",
+              "work": "\\(\\text{rotation by }90^{\\circ}\\)"
             }
           ],
           "keyPoints": [

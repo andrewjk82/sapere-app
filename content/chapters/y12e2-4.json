@@ -676,20 +676,24 @@
           "hint": "A line needs a POINT on it and a DIRECTION: use \\(A\\) as the point and \\(\\overrightarrow{AB}\\) as the direction.",
           "steps": [
             {
-              "explain": "Position vector of the point \\(A\\).",
-              "work": "\\(\\mathbf{a}=\\mathbf{i}+3\\mathbf{j}-2\\mathbf{k}\\)"
+              "explain": "Use A as the position vector.",
+              "work": "\\(\\mathbf a=\\mathbf i+3\\mathbf j-2\\mathbf k\\)"
             },
             {
-              "explain": "Direction vector: end minus start.",
-              "work": "\\(\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}=(2-1)\\mathbf{i}+(-1-3)\\mathbf{j}+(5-(-2))\\mathbf{k}\\)"
+              "explain": "Subtract A from B for the direction.",
+              "work": "\\(\\overrightarrow{AB}=(2-1)\\mathbf i+(-1-3)\\mathbf j+(5+2)\\mathbf k\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\overrightarrow{AB}=\\mathbf{i}-4\\mathbf{j}+7\\mathbf{k}\\)"
+              "explain": "Simplify the direction.",
+              "work": "\\(\\overrightarrow{AB}=\\mathbf i-4\\mathbf j+7\\mathbf k\\)"
             },
             {
-              "explain": "Vector equation of a line: point plus a multiple of the direction.",
-              "work": "\\(\\mathbf{r}=(\\mathbf{i}+3\\mathbf{j}-2\\mathbf{k})+\\lambda_1(\\mathbf{i}-4\\mathbf{j}+7\\mathbf{k}),\\ \\lambda_1\\in\\mathbb{R}\\)  ∎"
+              "explain": "Write the general line form.",
+              "work": "\\(\\mathbf r=\\mathbf a+\\lambda\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Substitute to get the equation.",
+              "work": "\\(\\mathbf r=(\\mathbf i+3\\mathbf j-2\\mathbf k)+\\lambda_{1}(\\mathbf i-4\\mathbf j+7\\mathbf k)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -722,20 +726,24 @@
           "hint": "The point is on the line only if ONE value of \\(\\lambda_1\\) gives ALL THREE coordinates. Find \\(\\lambda_1\\) from one coordinate, then test the other two.",
           "steps": [
             {
-              "explain": "Write the coordinates of a general point on the line.",
-              "work": "\\(x=1+\\lambda_1,\\quad y=3-4\\lambda_1,\\quad z=-2+7\\lambda_1\\)"
+              "explain": "Write the parametric equations of the line.",
+              "work": "\\(x=1+\\lambda,\\ y=3-4\\lambda,\\ z=-2+7\\lambda\\)"
             },
             {
-              "explain": "Match \\(x=3\\).",
-              "work": "\\(1+\\lambda_1=3\\;\\Rightarrow\\;\\lambda_1=2\\)"
+              "explain": "Use the x coordinate of C.",
+              "work": "\\(1+\\lambda=3,\\quad\\lambda=2\\)"
             },
             {
-              "explain": "Test this in the \\(y\\) and \\(z\\) equations.",
-              "work": "\\(y=3-4(2)=-5\\ne4\\quad✗,\\qquad z=-2+7(2)=12\\ne9\\quad✗\\)"
+              "explain": "Find y at this value.",
+              "work": "\\(y=3-8=-5\\)"
             },
             {
-              "explain": "The value does not give \\(C\\)'s coordinates, so \\(C\\) is NOT on the line.",
-              "work": "<span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Find z at this value.",
+              "work": "\\(z=-2+14=12\\)"
+            },
+            {
+              "explain": "These differ from C.",
+              "work": "\\(C\\ \\text{is not on the line}\\)"
             }
           ],
           "keyPoints": [
@@ -7589,24 +7597,28 @@
           "hint": "Set the two lines equal. Use TWO of the three coordinate equations to find \\(\\lambda_1\\) and \\(\\lambda_2\\), then CHECK those values in the third. If the third fails, the lines are skew.",
           "steps": [
             {
-              "explain": "Equate the coordinates (line 1: \\((1+\\lambda_1,\\ 3-4\\lambda_1,\\ -2+7\\lambda_1)\\)).",
-              "work": "\\(1+\\lambda_1=1-\\lambda_2,\\quad3-4\\lambda_1=2+3\\lambda_2,\\quad-2+7\\lambda_1=-1+\\lambda_2\\)"
+              "explain": "Equate the three coordinates of the lines.",
+              "work": "\\(1+\\lambda_{1}=1-\\lambda_{2},\\quad3-4\\lambda_{1}=2+3\\lambda_{2}\\)"
             },
             {
-              "explain": "From the first equation.",
-              "work": "\\(\\lambda_1=-\\lambda_2\\)"
+              "explain": "From the first equation find a relation.",
+              "work": "\\(\\lambda_{1}=-\\lambda_{2}\\)"
             },
             {
-              "explain": "Substitute into the second.",
-              "work": "\\(3+4\\lambda_2=2+3\\lambda_2\\;\\Rightarrow\\;\\lambda_2=-1,\\ \\lambda_1=1\\)"
+              "explain": "Substitute into the second equation.",
+              "work": "\\(\\lambda_{2}=-1,\\ \\lambda_{1}=1\\)"
             },
             {
-              "explain": "Test in the THIRD equation.",
-              "work": "\\(\\text{LHS}=-2+7(1)=5,\\qquad\\text{RHS}=-1+(-1)=-2\\) — not equal ✗"
+              "explain": "Test the left side of the third.",
+              "work": "\\(-2+7(1)=5\\)"
             },
             {
-              "explain": "No values satisfy all three equations, so the lines never meet. They are not parallel (assumed), so they are SKEW.",
-              "work": "<span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Test the right side of the third.",
+              "work": "\\(-1+(-1)=-2\\)"
+            },
+            {
+              "explain": "They differ, so the lines are skew.",
+              "work": "\\(5\\ne-2\\)"
             }
           ],
           "keyPoints": [
@@ -15041,20 +15053,24 @@
           "hint": "A sphere with centre \\((h,k,l)\\) and radius \\(r\\) has equation \\((x-h)^2+(y-k)^2+(z-l)^2=r^2\\). The radius is the distance from the centre to a point on the sphere.",
           "steps": [
             {
-              "explain": "Centre and the point on the sphere.",
-              "work": "\\(c=(2,2,2),\\qquad a=(4,4,4)\\)"
+              "explain": "Identify the centre of the sphere.",
+              "work": "\\(\\mathbf c=(2,2,2)\\)"
             },
             {
-              "explain": "Radius squared = (distance from centre to \\(a\\))².",
-              "work": "\\(r^2=(4-2)^2+(4-2)^2+(4-2)^2=4+4+4=12\\)"
+              "explain": "Find the squared radius to point a.",
+              "work": "\\(r^{2}=(4-2)^{2}+(4-2)^{2}+(4-2)^{2}\\)"
             },
             {
-              "explain": "Write the equation.",
-              "work": "\\((x-2)^2+(y-2)^2+(z-2)^2=12\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Add the squares.",
+              "work": "\\(r^{2}=12\\)"
             },
             {
-              "explain": "Check \\((4,4,4)\\): \\(4+4+4=12\\) ✓. (D has the wrong centre, B uses \\(r\\) instead of \\(r^2\\).)",
-              "work": ""
+              "explain": "Use the standard sphere equation.",
+              "work": "\\((x-h)^{2}+(y-k)^{2}+(z-l)^{2}=r^{2}\\)"
+            },
+            {
+              "explain": "Substitute the values.",
+              "work": "\\((x-2)^{2}+(y-2)^{2}+(z-2)^{2}=12\\)"
             }
           ],
           "keyPoints": [
@@ -15087,28 +15103,28 @@
           "hint": "Points on BOTH spheres satisfy both equations. SUBTRACT the equations: the \\(x\\) and \\(y\\) terms cancel, leaving a PLANE (the plane of the circle). Substitute back to get the circle.",
           "steps": [
             {
-              "explain": "Subtract \\(S_2\\) from \\(S_1\\): only the \\(z\\) terms remain.",
-              "work": "\\((z-2)^2-(z-5)^2=12-1=11\\)"
+              "explain": "Subtract the two sphere equations.",
+              "work": "\\((z-2)^{2}-(z-5)^{2}=12-1\\)"
             },
             {
               "explain": "Expand the squares.",
-              "work": "\\((z^2-4z+4)-(z^2-10z+25)=6z-21=11\\)"
+              "work": "\\(6z-21=11\\)"
             },
             {
-              "explain": "Solve: the intersection lies in the plane.",
-              "work": "\\(6z=32\\;\\Rightarrow\\;z=\\dfrac{16}{3}\\)"
+              "explain": "Solve for z.",
+              "work": "\\(z=\\dfrac{16}{3}\\)"
             },
             {
-              "explain": "Substitute \\(z=\\dfrac{16}{3}\\) into \\(S_1\\).",
-              "work": "\\((x-2)^2+(y-2)^2+\\left(\\dfrac{16}{3}-2\\right)^2=12\\;\\Rightarrow\\;(x-2)^2+(y-2)^2=12-\\dfrac{100}{9}=\\dfrac{8}{9}\\)"
+              "explain": "Substitute into the first sphere.",
+              "work": "\\((x-2)^{2}+(y-2)^{2}=12-\\dfrac{100}{9}\\)"
             },
             {
-              "explain": "Read the circle: it lies in the plane \\(z=\\dfrac{16}{3}\\), centre directly above the sphere centres' line.",
-              "work": "\\(\\text{centre}\\left(2,2,\\dfrac{16}{3}\\right),\\quad\\text{radius}=\\sqrt{\\dfrac{8}{9}}=\\dfrac{2\\sqrt{2}}{3}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Simplify the right side.",
+              "work": "\\(=\\dfrac89\\)"
             },
             {
-              "explain": "Check in \\(S_2\\): \\(\\dfrac{8}{9}+\\left(\\dfrac{16}{3}-5\\right)^2=\\dfrac{8}{9}+\\dfrac{1}{9}=1\\) ✓.",
-              "work": ""
+              "explain": "Read off centre and radius.",
+              "work": "\\(\\left(2,2,\\dfrac{16}{3}\\right),\\quad r=\\dfrac{2\\sqrt2}{3}\\)"
             }
           ],
           "keyPoints": [
@@ -20573,20 +20589,24 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|}\\). Calculate the dot product and the two lengths separately.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\mathbf{a}\\cdot\\mathbf{b}=2(-1)+1(1)+3(2)=-2+1+6=5\\)"
+              "explain": "Compute the scalar product.",
+              "work": "\\(\\mathbf a\\cdot\\mathbf b=-2+1+6=5\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(|\\mathbf{a}|=\\sqrt{4+1+9}=\\sqrt{14},\\qquad|\\mathbf{b}|=\\sqrt{1+1+4}=\\sqrt{6}\\)"
+              "explain": "Find the first magnitude.",
+              "work": "\\(|\\mathbf a|=\\sqrt{14}\\)"
             },
             {
-              "explain": "Cosine of the angle.",
-              "work": "\\(\\cos\\theta=\\dfrac{5}{\\sqrt{14}\\sqrt{6}}=\\dfrac{5}{\\sqrt{84}}=0.5455\\ldots\\)"
+              "explain": "Find the second magnitude.",
+              "work": "\\(|\\mathbf b|=\\sqrt6\\)"
             },
             {
-              "explain": "Inverse cosine and round.",
-              "work": "\\(\\theta=\\cos^{-1}(0.5455)=56.9^\\circ\\approx57^\\circ\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
+              "explain": "Use the angle formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{5}{\\sqrt{84}}\\)"
+            },
+            {
+              "explain": "Take the inverse cosine.",
+              "work": "\\(\\theta\\approx56.9^{\\circ}\\approx57^{\\circ}\\)"
             }
           ],
           "keyPoints": [
@@ -34349,16 +34369,24 @@
           "hint": "The \\(x\\)-\\(z\\) plane is the plane \\(y=0\\). The distance of a point from it is the absolute value of its \\(y\\)-coordinate.",
           "steps": [
             {
-              "explain": "The \\(xz\\)-plane contains every point whose \\(y\\)-coordinate is 0.",
+              "explain": "The x z plane has y equal to zero.",
               "work": "\\(y=0\\)"
             },
             {
-              "explain": "Moving straight from \\((2,3,7)\\) to the plane means changing only \\(y\\) from 3 to 0: the point becomes \\((2,0,7)\\).",
+              "explain": "Project the point onto this plane.",
               "work": "\\((2,3,7)\\to(2,0,7)\\)"
             },
             {
-              "explain": "Distance.",
-              "work": "\\(|3-0|=3\\) units → <span style=\"color:#047857;font-weight:700\">B</span>"
+              "explain": "Only the y coordinate changes.",
+              "work": "\\(3-0=3\\)"
+            },
+            {
+              "explain": "The distance is its absolute value.",
+              "work": "\\(|3|=3\\)"
+            },
+            {
+              "explain": "So the distance is three units.",
+              "work": "\\(3\\)"
             },
             {
               "explain": "Why not 2 or 7? Those are the distances from the \\(yz\\)-plane and the \\(xy\\)-plane.",
@@ -34395,28 +34423,28 @@
           "hint": "Pick a point \\(P\\) on the line (try \\(\\lambda=0\\)), form \\(\\overrightarrow{PR}\\), and remove its component ALONG the line: the leftover (perpendicular) part is the distance. Use \\(d^2=|\\overrightarrow{PR}|^2-(\\text{projection})^2\\).",
           "steps": [
             {
-              "explain": "Point on the line (\\(\\lambda=0\\)) and direction.",
-              "work": "\\(P(3,2,5),\\qquad\\mathbf{d}=\\begin{pmatrix}-1\\\\ 2\\\\ -2\\end{pmatrix},\\ |\\mathbf{d}|=\\sqrt{1+4+4}=3\\)"
+              "explain": "Take the point and direction of the line.",
+              "work": "\\(P(3,2,5),\\quad\\mathbf d=(-1,2,-2)\\)"
             },
             {
-              "explain": "Vector from \\(P\\) to \\(R\\).",
-              "work": "\\(\\overrightarrow{PR}=(3,2,-1)-(3,2,5)=\\begin{pmatrix}0\\\\ 0\\\\ -6\\end{pmatrix},\\quad|\\overrightarrow{PR}|^2=36\\)"
+              "explain": "Find the vector from P to R.",
+              "work": "\\(\\overrightarrow{PR}=(0,0,-6)\\)"
             },
             {
-              "explain": "Component of \\(\\overrightarrow{PR}\\) ALONG the line: \\(\\dfrac{\\overrightarrow{PR}\\cdot\\mathbf{d}}{|\\mathbf{d}|}\\).",
-              "work": "\\(\\overrightarrow{PR}\\cdot\\mathbf{d}=0+0+12=12\\;\\Rightarrow\\;\\text{projection}=\\dfrac{12}{3}=4\\)"
+              "explain": "Project it onto the direction.",
+              "work": "\\(\\dfrac{\\overrightarrow{PR}\\cdot\\mathbf d}{|\\mathbf d|}=\\dfrac{12}{3}=4\\)"
             },
             {
-              "explain": "Pythagoras: distance² = length² − projection².",
-              "work": "\\(d^2=36-4^2=20\\)"
+              "explain": "Use Pythagoras for the distance.",
+              "work": "\\(d^{2}=|\\overrightarrow{PR}|^{2}-4^{2}=36-16\\)"
+            },
+            {
+              "explain": "Simplify the square.",
+              "work": "\\(d^{2}=20\\)"
             },
             {
               "explain": "Take the square root.",
-              "work": "\\(d=\\sqrt{20}=2\\sqrt{5}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
-            },
-            {
-              "explain": "Check with the cross product: \\(\\dfrac{|\\overrightarrow{PR}\\times\\mathbf{d}|}{|\\mathbf{d}|}=\\dfrac{|(12,6,0)|}{3}=\\dfrac{6\\sqrt{5}}{3}=2\\sqrt{5}\\) ✓.",
-              "work": ""
+              "work": "\\(d=2\\sqrt5\\)"
             }
           ],
           "keyPoints": [
