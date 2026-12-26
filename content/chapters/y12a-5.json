@@ -9855,24 +9855,24 @@
           "hint": "Find the tangent gradient, then take the negative reciprocal.",
           "steps": [
             {
-              "explain": "Differentiate the logarithm with base two.",
-              "work": "\\(y'=\\dfrac{1}{x\\ln2}\\)"
+              "explain": "Differentiate to get the gradient of the tangent. For a log with base 2, divide by \\(\\ln2\\).",
+              "work": "\\(y=\\log_2 x\\ \\Rightarrow\\ y'=\\dfrac{1}{x\\ln2}\\)"
             },
             {
-              "explain": "Substitute the point's horizontal coordinate into this.",
-              "work": "\\(m_t=\\dfrac1{8\\ln2}\\)"
+              "explain": "Substitute the \\(x\\)-value of the point, which is 8.",
+              "work": "\\(m_t=\\dfrac{1}{8\\ln2}\\)"
             },
             {
-              "explain": "The normal is perpendicular to the tangent.",
+              "explain": "The normal is perpendicular to the tangent, so their gradients multiply to \\(-1\\).",
               "work": "\\(m_t\\times m_n=-1\\)"
             },
             {
-              "explain": "Take the negative reciprocal of the gradient.",
-              "work": "\\(m_n=-8\\ln2\\)"
+              "explain": "So the normal's gradient is the negative reciprocal.",
+              "work": "\\(m_n=-\\dfrac{1}{m_t}=-8\\ln2\\)"
             },
             {
-              "explain": "Check the point lies on the curve.",
-              "work": "\\(\\log_28=3\\)"
+              "explain": "Check that the given point really is on the curve.",
+              "work": "\\(\\log_2 8=\\log_2 2^3=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9910,23 +9910,23 @@
           "hint": "Derivative over the function.",
           "steps": [
             {
-              "explain": "Use the chain rule for logarithm functions.",
+              "explain": "For the log of a function, differentiate the inside and divide by the inside.",
               "work": "\\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\)"
             },
             {
-              "explain": "Identify the inside function of the logarithm.",
+              "explain": "Identify the inside function for this question.",
               "work": "\\(u=\\cos x\\)"
             },
             {
-              "explain": "Differentiate the cosine function carefully now.",
+              "explain": "Differentiate cosine. It gives negative sine so the working can continue.",
               "work": "\\(u'=-\\sin x\\)"
             },
             {
-              "explain": "Substitute both into the rule above.",
-              "work": "\\(\\dfrac{-\\sin x}{\\cos x}\\)"
+              "explain": "Substitute into the rule for this question.",
+              "work": "\\(\\dfrac{u'}{u}=\\dfrac{-\\sin x}{\\cos x}\\)"
             },
             {
-              "explain": "Simplify using the definition of tangent.",
+              "explain": "Sine divided by cosine is tangent so the working can continue.",
               "work": "\\(-\\tan x\\)"
             },
             {
@@ -14342,23 +14342,23 @@
           "hint": "Use the rule for a number to a power.",
           "steps": [
             {
-              "explain": "Use the rule for an exponential with base.",
-              "work": "\\(\\dfrac{d}{dx}a^u=a^u\\ln a\\cdot u'\\)"
+              "explain": "The function is a constant base raised to a function of \\(x\\), so use this rule.",
+              "work": "\\(\\dfrac{d}{dx}a^{u}=a^{u}\\ln a\\times u'\\)"
             },
             {
-              "explain": "Identify the base and the exponent here.",
-              "work": "\\(a=10,\\ u=x+4\\)"
+              "explain": "Identify the base and the exponent so the working can continue.",
+              "work": "\\(a=10,\\quad u=x+4\\)"
             },
             {
-              "explain": "Differentiate the exponent with respect to x.",
+              "explain": "Differentiate the exponent for this question so the working can continue.",
               "work": "\\(u'=1\\)"
             },
             {
-              "explain": "Substitute these into the general rule.",
-              "work": "\\(10^{x+4}\\ln10\\times1\\)"
+              "explain": "Substitute into the rule for this question.",
+              "work": "\\(10^{x+4}\\times\\ln10\\times1\\)"
             },
             {
-              "explain": "Write the simplified derivative as answer.",
+              "explain": "Write the simplified answer for this question.",
               "work": "\\(10^{x+4}\\ln10\\)"
             },
             {

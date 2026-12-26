@@ -23378,24 +23378,28 @@
           "hint": "Factorise top and bottom.",
           "steps": [
             {
-              "explain": "Factorise the numerator using difference of squares.",
+              "explain": "The numerator is a difference of two squares.",
               "work": "\\(x^2-4=(x-2)(x+2)\\)"
             },
             {
-              "explain": "Find two numbers to split the middle term.",
-              "work": "\\(2x^2+4x-x-2\\)"
+              "explain": "For the denominator find two numbers that multiply to \\(2\\times(-2)=-4\\) and add to 3. They are 4 and \\(-1\\).",
+              "work": "\\(2x^2+3x-2=2x^2+4x-x-2\\)"
             },
             {
-              "explain": "Factorise the denominator by grouping pairs.",
-              "work": "\\((2x-1)(x+2)\\)"
+              "explain": "Group in pairs and take out the common bracket.",
+              "work": "\\(2x(x+2)-1(x+2)=(2x-1)(x+2)\\)"
             },
             {
-              "explain": "Write the fraction with factorised parts.",
+              "explain": "Write the fraction in factorised form so the working can continue.",
               "work": "\\(\\dfrac{(x-2)(x+2)}{(2x-1)(x+2)}\\)"
             },
             {
-              "explain": "Cancel the factor common to both parts.",
+              "explain": "Cancel the common factor \\(x+2\\), which is allowed when \\(x\\ne-2\\).",
               "work": "\\(\\dfrac{x-2}{2x-1}\\)"
+            },
+            {
+              "explain": "Check with \\(x=1\\) in the original and in the answer.",
+              "work": "\\(\\dfrac{-3}{3}=-1,\\quad\\dfrac{-1}{1}=-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",

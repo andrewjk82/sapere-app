@@ -4172,28 +4172,32 @@
               "hint": "Find the overlap, then decide which regions count.",
               "steps": [
                 {
-                  "explain": "Find how many residents were willing for neither.",
+                  "explain": "Draw two circles for AstraZeneca and Pfizer. The people willing for neither sit outside both.",
                   "work": "\\(\\text{neither}=12\\)"
                 },
                 {
-                  "explain": "Subtract to count those willing for something.",
+                  "explain": "So the number willing for at least one vaccine is everyone else.",
                   "work": "\\(50-12=38\\)"
                 },
                 {
-                  "explain": "Use inclusion and exclusion for the overlap.",
-                  "work": "\\(26+22-38=10\\)"
+                  "explain": "The two circle totals add to more than 38 because people in the overlap are counted twice.",
+                  "work": "\\(n(A\\cup P)=n(A)+n(P)-n(A\\cap P)\\)"
                 },
                 {
-                  "explain": "Fill the Venn diagram regions from these.",
-                  "work": "\\(\\text{Pfizer only }16,\\ \\text{both }10,\\ \\text{AZ only }12\\)"
+                  "explain": "Substitute and solve for the overlap so the working can continue.",
+                  "work": "\\(38=22+26-n(A\\cap P)\\ \\Rightarrow\\ n(A\\cap P)=10\\)"
                 },
                 {
-                  "explain": "Probability is favourable over total residents.",
-                  "work": "\\(\\dfrac{38}{50}=\\dfrac{19}{25}\\)"
+                  "explain": "Fill in each region of the diagram.",
+                  "work": "\\(\\text{AZ only}=12,\\ \\text{both}=10,\\ \\text{Pfizer only}=16,\\ \\text{neither}=12\\)"
                 },
                 {
-                  "explain": "Note the school's other reading of question.",
-                  "work": "\\(\\text{both: }\\dfrac{10}{50}=\\dfrac15\\)"
+                  "explain": "Willing for either vaccine means inside at least one circle.",
+                  "work": "\\(P=\\dfrac{12+10+16}{50}=\\dfrac{38}{50}=\\dfrac{19}{25}\\)"
+                },
+                {
+                  "explain": "The school solution reads the wording as both vaccines, which would give a different value.",
+                  "work": "\\(\\dfrac{10}{50}=\\dfrac{1}{5}\\)"
                 }
               ],
               "keyPoints": [
@@ -4222,23 +4226,23 @@
               "hint": "Use one minus the chance that neither is willing.",
               "steps": [
                 {
-                  "explain": "Use the complement rule for at least one.",
-                  "work": "\\(1-P(\\text{neither willing})\\)"
+                  "explain": "At least one willing is easiest through its complement, which is neither resident willing.",
+                  "work": "\\(P(\\text{at least one})=1-P(\\text{neither willing})\\)"
                 },
                 {
-                  "explain": "Twelve residents were willing for neither vaccine.",
-                  "work": "\\(P(\\text{first not})=\\dfrac{12}{50}\\)"
+                  "explain": "From the diagram 12 of the 50 residents are not willing.",
+                  "work": "\\(P(\\text{first not willing})=\\dfrac{12}{50}\\)"
                 },
                 {
-                  "explain": "One fewer remains for the second pick.",
-                  "work": "\\(P(\\text{second not})=\\dfrac{11}{49}\\)"
+                  "explain": "The pick is without replacement, so both counts drop by one for the second pick.",
+                  "work": "\\(P(\\text{second not willing})=\\dfrac{11}{49}\\)"
                 },
                 {
-                  "explain": "Multiply the two probabilities together for this question.",
-                  "work": "\\(\\dfrac{12}{50}\\times\\dfrac{11}{49}=\\dfrac{66}{1225}\\)"
+                  "explain": "Both must happen, so multiply for this question.",
+                  "work": "\\(\\dfrac{12}{50}\\times\\dfrac{11}{49}=\\dfrac{132}{2450}=\\dfrac{66}{1225}\\)"
                 },
                 {
-                  "explain": "Subtract from one to get the answer.",
+                  "explain": "Subtract from 1 for this question so the working can continue.",
                   "work": "\\(1-\\dfrac{66}{1225}=\\dfrac{1159}{1225}\\)"
                 },
                 {
@@ -21594,24 +21598,24 @@
           "hint": "Use the conditional probability formula.",
           "steps": [
             {
-              "explain": "Recall the formula for conditional probability.",
+              "explain": "The question gives a conditional probability and an intersection, so use the formula that links them.",
               "work": "\\(P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}\\)"
             },
             {
-              "explain": "Substitute the two probabilities that are given.",
+              "explain": "Substitute the two given values for this question.",
               "work": "\\(0.25=\\dfrac{0.2}{P(B)}\\)"
             },
             {
-              "explain": "Multiply both sides by the unknown probability.",
-              "work": "\\(0.25P(B)=0.2\\)"
+              "explain": "Multiply both sides by \\(P(B)\\) to remove the fraction.",
+              "work": "\\(0.25\\times P(B)=0.2\\)"
             },
             {
-              "explain": "Divide both sides by the known value.",
-              "work": "\\(P(B)=\\dfrac{0.2}{0.25}\\)"
+              "explain": "Divide both sides by 0.25 for this question.",
+              "work": "\\(P(B)=\\dfrac{0.2}{0.25}=0.8\\)"
             },
             {
-              "explain": "Carry out the division to finish.",
-              "work": "\\(P(B)=0.8\\)"
+              "explain": "Check that the answer makes sense: \\(P(B)\\) cannot be smaller than the intersection.",
+              "work": "\\(0.2\\le0.8\\le1\\)"
             },
             {
               "explain": "Why are the other options wrong?",

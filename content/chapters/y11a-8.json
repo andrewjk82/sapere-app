@@ -12032,24 +12032,24 @@
           "hint": "Write 16 as a power of 2.",
           "steps": [
             {
-              "explain": "Write the top argument as a power of two.",
+              "explain": "Both logs have base 4, and the top argument 16 is a power of the bottom argument 2.",
               "work": "\\(16=2^4\\)"
             },
             {
-              "explain": "Write the bottom expression using the same base.",
-              "work": "\\(\\log_42\\)"
+              "explain": "Rewrite the numerator using this power so the working can continue.",
+              "work": "\\(\\log_4 16=\\log_4 2^4\\)"
             },
             {
-              "explain": "Use the power law on the numerator.",
-              "work": "\\(\\log_416=\\log_4 2^4=4\\log_42\\)"
+              "explain": "The power law brings the index to the front of the logarithm.",
+              "work": "\\(\\log_a x^n=n\\log_a x\\ \\Rightarrow\\ \\log_4 2^4=4\\log_4 2\\)"
             },
             {
-              "explain": "Substitute this into the original fraction.",
-              "work": "\\(\\dfrac{4\\log_42}{\\log_42}\\)"
+              "explain": "Put this into the fraction. The same factor now appears on top and bottom, so it cancels.",
+              "work": "\\(\\dfrac{4\\log_4 2}{\\log_4 2}=4\\)"
             },
             {
-              "explain": "Cancel the common logarithm from both parts.",
-              "work": "\\(4\\)"
+              "explain": "Check with numbers: 4 squared is 16, and the square root of 4 is 2.",
+              "work": "\\(\\dfrac{\\log_4 16}{\\log_4 2}=2\\div\\dfrac{1}{2}=4\\)"
             },
             {
               "explain": "Why are the other options wrong?",

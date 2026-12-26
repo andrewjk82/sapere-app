@@ -10402,23 +10402,23 @@
           "hint": "Chain rule.",
           "steps": [
             {
-              "explain": "Use the chain rule for exponential functions.",
-              "work": "\\(\\dfrac{d}{dx}e^{u}=e^u u'\\)"
+              "explain": "For \\(e\\) raised to a function, the function stays and is multiplied by its derivative.",
+              "work": "\\(\\dfrac{d}{dx}e^{u}=e^{u}\\times u'\\)"
             },
             {
               "explain": "Identify the inside function in the exponent.",
               "work": "\\(u=x^2-1\\)"
             },
             {
-              "explain": "Differentiate this inside function with care.",
+              "explain": "Differentiate it for this question so the working can continue.",
               "work": "\\(u'=2x\\)"
             },
             {
-              "explain": "Substitute into the chain rule formula.",
+              "explain": "Substitute both into the rule for this question.",
               "work": "\\(e^{x^2-1}\\times2x\\)"
             },
             {
-              "explain": "Write the factor in front for neatness.",
+              "explain": "Write the factor \\(2x\\) in front so the working can continue.",
               "work": "\\(2xe^{x^2-1}\\)"
             },
             {
@@ -10463,24 +10463,24 @@
               "hint": "Product rule.",
               "steps": [
                 {
-                  "explain": "Use the product rule for two factors.",
+                  "explain": "The function is a product of two factors, so use the product rule.",
                   "work": "\\((uv)'=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Identify the two factors in function.",
-                  "work": "\\(u=x,\\ v=e^{2x}\\)"
+                  "explain": "Name the two factors for this question.",
+                  "work": "\\(u=x,\\quad v=e^{2x}\\)"
                 },
                 {
-                  "explain": "Differentiate each factor on its own.",
-                  "work": "\\(u'=1,\\ v'=2e^{2x}\\)"
+                  "explain": "Differentiate each. The exponential brings down a factor of 2.",
+                  "work": "\\(u'=1,\\quad v'=2e^{2x}\\)"
                 },
                 {
-                  "explain": "Substitute these into the product rule.",
-                  "work": "\\(e^{2x}+2xe^{2x}\\)"
+                  "explain": "Substitute into the rule for this question.",
+                  "work": "\\(y'=1\\times e^{2x}+x\\times2e^{2x}\\)"
                 },
                 {
-                  "explain": "Take the common exponential factor out.",
-                  "work": "\\((1+2x)e^{2x}\\)"
+                  "explain": "Take out the common factor for this question.",
+                  "work": "\\(y'=(1+2x)e^{2x}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10518,23 +10518,23 @@
               "hint": "The integrand is 3 times the derivative in (a).",
               "steps": [
                 {
-                  "explain": "Take a factor three out of integrand.",
+                  "explain": "Factor 3 out of the integrand so it looks like the derivative from part (a).",
                   "work": "\\(3+6x=3(1+2x)\\)"
                 },
                 {
-                  "explain": "Recognise the derivative found in part a.",
-                  "work": "\\(\\dfrac{d}{dx}xe^{2x}=(1+2x)e^{2x}\\)"
+                  "explain": "From part (a) we know what differentiates to this product.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(xe^{2x}\\right)=(1+2x)e^{2x}\\)"
                 },
                 {
-                  "explain": "So the integral reverses that derivative.",
-                  "work": "\\(3\\left[xe^{2x}\\right]_0^2\\)"
+                  "explain": "So integration reverses it for this question.",
+                  "work": "\\(\\int_0^2e^{2x}(3+6x)\\,dx=3\\left[xe^{2x}\\right]_0^2\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit into bracket.",
-                  "work": "\\(3\\times2e^4\\)"
+                  "explain": "Substitute the upper limit, then subtract the value at the lower limit.",
+                  "work": "\\(3\\left(2e^{4}-0\\times e^{0}\\right)\\)"
                 },
                 {
-                  "explain": "The lower limit gives zero, so finish.",
+                  "explain": "Simplify for this question so the working can continue.",
                   "work": "\\(6e^4\\)"
                 },
                 {

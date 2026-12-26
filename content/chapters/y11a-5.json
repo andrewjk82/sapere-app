@@ -7962,24 +7962,24 @@
           "hint": "Right means subtract inside; up means add outside.",
           "steps": [
             {
-              "explain": "Start with the original function given here.",
-              "work": "\\(f(x)=\\dfrac1x\\)"
+              "explain": "Begin with the original function and apply the two translations one at a time.",
+              "work": "\\(f(x)=\\dfrac{1}{x}\\)"
             },
             {
-              "explain": "Moving right replaces x by x minus two.",
-              "work": "\\(\\dfrac{1}{x-2}\\)"
+              "explain": "Moving 2 units to the right means replacing \\(x\\) with \\(x-2\\). The sign is opposite to the direction.",
+              "work": "\\(f(x-2)=\\dfrac{1}{x-2}\\)"
             },
             {
-              "explain": "Moving up adds three to the whole function.",
-              "work": "\\(\\dfrac1{x-2}+3\\)"
+              "explain": "Moving 3 units up means adding 3 to the whole function.",
+              "work": "\\(g(x)=f(x-2)+3=\\dfrac{1}{x-2}+3\\)"
             },
             {
-              "explain": "Check the new vertical asymptote position.",
-              "work": "\\(x=2\\)"
+              "explain": "Check the vertical asymptote. It was at \\(x=0\\) and should now be 2 units further right.",
+              "work": "\\(x-2=0\\ \\Rightarrow\\ x=2\\)"
             },
             {
-              "explain": "Check the new horizontal asymptote and state function.",
-              "work": "\\(g(x)=\\dfrac1{x-2}+3\\)"
+              "explain": "Check the horizontal asymptote. It was at \\(y=0\\) and should now be 3 units higher.",
+              "work": "\\(x\\to\\infty:\\ g(x)\\to 0+3=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22733,28 +22733,24 @@
           "hint": "Two cases.",
           "steps": [
             {
-              "explain": "An absolute value gives two possible cases.",
-              "work": "\\(|4x-2|=10\\)"
+              "explain": "An absolute value equal to 10 means the inside is 10 units from zero, so it is 10 or \\(-10\\).",
+              "work": "\\(|4x-2|=10\\ \\Rightarrow\\ 4x-2=\\pm10\\)"
             },
             {
-              "explain": "First case: the inside equals positive ten.",
-              "work": "\\(4x-2=10\\)"
+              "explain": "Solve the positive case. Add 2, then divide by 4.",
+              "work": "\\(4x-2=10\\ \\Rightarrow\\ 4x=12\\ \\Rightarrow\\ x=3\\)"
             },
             {
-              "explain": "Solve this first equation for the unknown.",
-              "work": "\\(x=3\\)"
+              "explain": "Solve the negative case in the same way.",
+              "work": "\\(4x-2=-10\\ \\Rightarrow\\ 4x=-8\\ \\Rightarrow\\ x=-2\\)"
             },
             {
-              "explain": "Second case: the inside equals negative ten.",
-              "work": "\\(4x-2=-10\\)"
+              "explain": "Check the first answer in the original equation.",
+              "work": "\\(|4(3)-2|=|10|=10\\)"
             },
             {
-              "explain": "Solve this second equation for the unknown.",
-              "work": "\\(x=-2\\)"
-            },
-            {
-              "explain": "Check both values in the original equation.",
-              "work": "\\(|10|=10,\\ |-10|=10\\)"
+              "explain": "Check the second answer as well, so both are kept.",
+              "work": "\\(|4(-2)-2|=|-10|=10\\)"
             },
             {
               "explain": "Why are the other options wrong?",
