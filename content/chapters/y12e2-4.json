@@ -7631,28 +7631,32 @@
           "hint": "At the intersection both lines give the SAME point: set the \\(\\mathbf{i}\\), \\(\\mathbf{j}\\), \\(\\mathbf{k}\\) components equal. Use two equations to find \\(\\lambda\\) and \\(\\mu\\), check the third, then substitute back.",
           "steps": [
             {
-              "explain": "Write both lines in components. \\(l_{1}\\): \\((9+\\lambda,\\ 13+4\\lambda,\\ -3-2\\lambda)\\). \\(l_{2}\\): \\((2+2\\mu,\\ -1+\\mu,\\ 1+\\mu)\\).",
+              "explain": "Equate the three components of the two lines at the meeting point.",
               "work": "\\(9+\\lambda=2+2\\mu,\\quad13+4\\lambda=-1+\\mu,\\quad-3-2\\lambda=1+\\mu\\)"
             },
             {
-              "explain": "From the \\(\\mathbf{i}\\) equation: \\(\\lambda=2\\mu-7\\). (\\(\\dagger\\))",
-              "work": "\\(9+\\lambda=2+2\\mu\\ \\Rightarrow\\ \\lambda=2\\mu-7\\)"
+              "explain": "Make lambda the subject of the first equation.",
+              "work": "\\(\\lambda=2\\mu-7\\)"
             },
             {
-              "explain": "Substitute into the \\(\\mathbf{j}\\) equation \\(13+4\\lambda=-1+\\mu\\).",
-              "work": "\\(13+4(2\\mu-7)=-1+\\mu\\ \\Rightarrow\\ 8\\mu-15=\\mu-1\\)"
+              "explain": "Substitute it into the second equation.",
+              "work": "\\(13+4(2\\mu-7)=-1+\\mu\\)"
             },
             {
-              "explain": "Solve: \\(7\\mu=14\\).",
-              "work": "\\(\\mu=2,\\qquad\\lambda=2(2)-7=-3\\)"
+              "explain": "Solve the linear equation for mu, then find lambda.",
+              "work": "\\(7\\mu=14,\\quad\\mu=2,\\quad\\lambda=-3\\)"
             },
             {
-              "explain": "Check with the \\(\\mathbf{k}\\) equation: \\(-3-2(-3)=3\\) and \\(1+\\mu=3\\) ✓ (so the lines really meet).",
-              "work": "\\(-3-2\\lambda=3=1+\\mu\\ \\checkmark\\)"
+              "explain": "Check the unused third equation with these values.",
+              "work": "\\(-3-2(-3)=3=1+2\\ \\checkmark\\)"
             },
             {
-              "explain": "Substitute \\(\\lambda=-3\\) into \\(l_{1}\\) (or \\(\\mu=2\\) into \\(l_{2}\\)).",
-              "work": "\\((9-3,\\ 13-12,\\ -3+6)=(6,1,3)\\ \\Rightarrow\\ 6\\mathbf{i}+\\mathbf{j}+3\\mathbf{k}\\)"
+              "explain": "Substitute lambda into the first line to get the point.",
+              "work": "\\((9-3,\\ 13-12,\\ -3+6)=(6,1,3)\\)"
+            },
+            {
+              "explain": "Write the point as a position vector.",
+              "work": "\\(6\\mathbf i+\\mathbf j+3\\mathbf k\\)"
             },
             {
               "explain": "Why not the others: \\(9\\mathbf{i}+13\\mathbf{j}-3\\mathbf{k}\\) is the point of \\(l_{1}\\) with \\(\\lambda=0\\), \\(2\\mathbf{i}-\\mathbf{j}+\\mathbf{k}\\) is the point with \\(\\mu=0\\); the last option has a wrong \\(\\mathbf{k}\\)-component.",
@@ -7693,24 +7697,28 @@
           "hint": "The angle between two lines is the angle between their DIRECTION vectors (the vectors multiplying \\(\\lambda\\) and \\(\\mu\\)). Use \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{a}||\\underset{\\sim}{b}|}\\). If it is obtuse, take the acute angle.",
           "steps": [
             {
-              "explain": "Direction vectors: \\(\\underset{\\sim}{a}=(1,4,-2)\\) for \\(l_{1}\\) and \\(\\underset{\\sim}{b}=(2,1,1)\\) for \\(l_{2}\\).",
-              "work": "\\(\\underset{\\sim}{a}=\\begin{pmatrix}1\\\\ 4\\\\ -2\\end{pmatrix},\\quad\\underset{\\sim}{b}=\\begin{pmatrix}2\\\\ 1\\\\ 1\\end{pmatrix}\\)"
+              "explain": "The angle between lines comes from their direction vectors.",
+              "work": "\\(a=(1,4,-2),\\qquad b=(2,1,1)\\)"
             },
             {
-              "explain": "Dot product.",
-              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=1(2)+4(1)+(-2)(1)=4\\)"
+              "explain": "Multiply matching components to form the dot product.",
+              "work": "\\(a\\cdot b=2+4-2=4\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(|\\underset{\\sim}{a}|=\\sqrt{1+16+4}=\\sqrt{21},\\qquad|\\underset{\\sim}{b}|=\\sqrt{4+1+1}=\\sqrt{6}\\)"
+              "explain": "Find the length of each direction vector.",
+              "work": "\\(|a|=\\sqrt{21},\\qquad|b|=\\sqrt6\\)"
             },
             {
-              "explain": "Angle formula.",
-              "work": "\\(\\cos\\theta=\\dfrac{4}{\\sqrt{21}\\sqrt{6}}=\\dfrac{4}{\\sqrt{126}}=0.3563\\ldots\\)"
+              "explain": "Substitute into the formula for the cosine of the angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{4}{\\sqrt{21}\\sqrt6}=\\dfrac{4}{\\sqrt{126}}\\)"
             },
             {
-              "explain": "Inverse cosine (degree mode). The cosine is POSITIVE, so \\(\\theta\\) is already acute.",
-              "work": "\\(\\theta=\\cos^{-1}(0.3563\\ldots)=69.1^{\\circ}\\)"
+              "explain": "Evaluate the fraction as a decimal.",
+              "work": "\\(\\cos\\theta\\approx0.3563\\)"
+            },
+            {
+              "explain": "The cosine is positive, so this inverse cosine is already acute.",
+              "work": "\\(\\theta\\approx69.1^{\\circ}\\)"
             },
             {
               "explain": "Why not the others: \\(110.9^{\\circ}=180^{\\circ}-69.1^{\\circ}\\) is the obtuse angle (not asked); \\(20.9^{\\circ}=90^{\\circ}-69.1^{\\circ}\\); \\(54.7^{\\circ}\\) comes from a wrong length.",
@@ -12168,28 +12176,28 @@
           "hint": "\\(P\\) is on \\(l_{1}\\), so \\(P=(9+\\lambda,\\ 13+4\\lambda,\\ -3-2\\lambda)\\) for some \\(\\lambda\\). Find \\(\\overrightarrow{AP}=\\overrightarrow{OP}-\\overrightarrow{OA}\\), then use \\(\\overrightarrow{AP}\\cdot\\underset{\\sim}{d}=0\\) where \\(\\underset{\\sim}{d}\\) is the direction vector of \\(l_{1}\\).",
           "steps": [
             {
-              "explain": "A general point of \\(l_{1}\\).",
-              "work": "\\(P=(x_{1},y_{1},z_{1})=(9+\\lambda,\\ 13+4\\lambda,\\ -3-2\\lambda)\\)"
+              "explain": "A general point on the first line uses the parameter lambda.",
+              "work": "\\(P=(9+\\lambda,\\ 13+4\\lambda,\\ -3-2\\lambda)\\)"
             },
             {
-              "explain": "Vector \\(\\overrightarrow{AP}=\\overrightarrow{OP}-\\overrightarrow{OA}\\) with \\(A=(4,16,-3)\\).",
-              "work": "\\(\\overrightarrow{AP}=\\begin{pmatrix}5+\\lambda\\\\ 4\\lambda-3\\\\ -2\\lambda\\end{pmatrix}\\)"
+              "explain": "Subtract the position of A to get the vector from A to P.",
+              "work": "\\(\\overrightarrow{AP}=(5+\\lambda,\\ 4\\lambda-3,\\ -2\\lambda)\\)"
             },
             {
-              "explain": "\\(AP\\perp l_{1}\\) means \\(\\overrightarrow{AP}\\) is perpendicular to the direction vector \\((1,4,-2)\\): their dot product is 0.",
+              "explain": "AP is perpendicular to the line, so its dot with the direction is zero.",
               "work": "\\(1(5+\\lambda)+4(4\\lambda-3)-2(-2\\lambda)=0\\)"
             },
             {
-              "explain": "Expand and collect \\(\\lambda\\)-terms and constants.",
-              "work": "\\(5+\\lambda+16\\lambda-12+4\\lambda=0\\ \\Rightarrow\\ 21\\lambda-7=0\\)"
+              "explain": "Expand and collect the terms in lambda.",
+              "work": "\\(21\\lambda-7=0\\)"
             },
             {
-              "explain": "Solve for \\(\\lambda\\).",
-              "work": "\\(\\lambda=\\dfrac{1}{3}\\)"
+              "explain": "Solve for the parameter.",
+              "work": "\\(\\lambda=\\dfrac13\\)"
             },
             {
-              "explain": "Substitute \\(\\lambda=\\dfrac{1}{3}\\) into the point of \\(l_{1}\\).",
-              "work": "\\(P=\\left(9+\\dfrac{1}{3},\\ 13+\\dfrac{4}{3},\\ -3-\\dfrac{2}{3}\\right)=\\left(\\dfrac{28}{3},\\dfrac{43}{3},-\\dfrac{11}{3}\\right)\\)"
+              "explain": "Substitute back to find the exact coordinates of P.",
+              "work": "\\(P=\\left(\\dfrac{28}{3},\\ \\dfrac{43}{3},\\ -\\dfrac{11}{3}\\right)\\)"
             },
             {
               "explain": "Why not the others: \\((10,17,-5)\\) is the point with \\(\\lambda=1\\); \\((6,1,3)\\) is the intersection with \\(l_{2}\\) (\\(\\lambda=-3\\)); the last option uses a wrong \\(\\lambda\\).",
@@ -14900,27 +14908,31 @@
           "hint": "Write \\(x,y,z\\) in terms of the parameter \\(t\\), substitute into the sphere's equation, solve the quadratic in \\(t\\), then find each point.",
           "steps": [
             {
-              "explain": "Components of the line.",
-              "work": "\\(x=1+t,\\qquad y=3+2t,\\qquad z=-4+2t\\)"
+              "explain": "Write each coordinate of a point on the line in terms of t.",
+              "work": "\\(x=1+t,\\quad y=3+2t,\\quad z=-4+2t\\)"
             },
             {
-              "explain": "Substitute into \\((x-1)^{2}+(y-3)^{2}+(z+4)^{2}=81\\). Notice \\(x-1=t\\), \\(y-3=2t\\), \\(z+4=2t\\).",
+              "explain": "Substitute these into the equation of the sphere.",
               "work": "\\(t^{2}+(2t)^{2}+(2t)^{2}=81\\)"
             },
             {
-              "explain": "Simplify and solve (both roots).",
-              "work": "\\(9t^{2}=81\\ \\Rightarrow\\ t^{2}=9\\ \\Rightarrow\\ t=3\\ \\text{or}\\ t=-3\\)"
+              "explain": "Add the squared terms and solve for t squared.",
+              "work": "\\(9t^{2}=81,\\qquad t^{2}=9\\)"
             },
             {
-              "explain": "For \\(t=3\\): \\(x=1+3=4\\), \\(y=3+6=9\\), \\(z=-4+6=2\\).",
-              "work": "\\((4,9,2)\\)"
+              "explain": "Both square roots are valid, giving two points.",
+              "work": "\\(t=3\\ \\text{or}\\ t=-3\\)"
             },
             {
-              "explain": "For \\(t=-3\\): \\(x=1-3=-2\\), \\(y=3-6=-3\\), \\(z=-4-6=-10\\).",
-              "work": "\\((-2,-3,-10)\\)"
+              "explain": "Substitute t equals three into the line.",
+              "work": "\\((4,\\ 9,\\ 2)\\)"
             },
             {
-              "explain": "Two intersection points (the line passes through the CENTRE \\((1,3,-4)\\) of the sphere at \\(t=0\\), radius 9, so it meets the sphere twice, symmetrically at \\(t=\\pm3\\); \\(|t|\\times3=9\\) ✓). Why not the others: B misses the root \\(t=-3\\); C has a sign slip in the \\(z\\)-coordinate; D uses \\(t=\\pm9\\).",
+              "explain": "Substitute t equals negative three into the line.",
+              "work": "\\((-2,\\ -3,\\ -10)\\)"
+            },
+            {
+              "explain": "Why not the others: B misses the root \\(t=-3\\); C has a sign slip in the \\(z\\)-coordinate; D uses \\(t=\\pm9\\).",
               "work": ""
             },
             {
@@ -20069,24 +20081,24 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\). Find the dot product and the two lengths separately.",
           "steps": [
             {
-              "explain": "Dot product: multiply matching components and add.",
-              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=1(1)+1(2)+0(2)=3\\)"
+              "explain": "Multiply matching components of the two vectors.",
+              "work": "\\(u\\cdot v=1(1)+1(2)+0(2)=3\\)"
             },
             {
-              "explain": "Length of \\(\\underset{\\sim}{u}\\).",
-              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{1^{2}+1^{2}+0^{2}}=\\sqrt{2}\\)"
+              "explain": "Find the length of the first vector with Pythagoras.",
+              "work": "\\(|u|=\\sqrt{1+1+0}=\\sqrt2\\)"
             },
             {
-              "explain": "Length of \\(\\underset{\\sim}{v}\\).",
-              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{1^{2}+2^{2}+2^{2}}=\\sqrt{9}=3\\)"
+              "explain": "Find the length of the second vector the same way.",
+              "work": "\\(|v|=\\sqrt{1+4+4}=3\\)"
             },
             {
-              "explain": "Substitute into the angle formula.",
-              "work": "\\(\\cos\\theta=\\dfrac{3}{\\sqrt{2}\\times3}=\\dfrac{1}{\\sqrt{2}}\\)"
+              "explain": "Divide the dot product by the product of the lengths.",
+              "work": "\\(\\cos\\theta=\\dfrac{3}{\\sqrt2\\times3}=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt{2}}\\) is an exact value: \\(\\theta=45^{\\circ}\\).",
-              "work": "\\(\\theta=\\cos^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)=45^{\\circ}\\)"
+              "explain": "Recognise the exact value of this cosine.",
+              "work": "\\(\\theta=45^{\\circ}\\)"
             },
             {
               "explain": "Why not the others: \\(0^{\\circ}\\) would need \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) parallel (they are not); \\(\\cos30^{\\circ}=\\dfrac{\\sqrt{3}}{2}\\) and \\(\\cos22.5^{\\circ}\\) do not equal \\(\\dfrac{1}{\\sqrt{2}}\\).",
@@ -20127,24 +20139,24 @@
           "hint": "Two conditions: (1) PERPENDICULAR means dot product \\(=0\\). (2) UNIT vector means length \\(=1\\). Check both conditions for each option.",
           "steps": [
             {
-              "explain": "Options A and C are multiples of \\(\\left(5,1,-2\\right)\\) itself, so they are PARALLEL to the given vector, not perpendicular. Check the dot product: \\(5\\cdot5+1\\cdot1+(-2)(-2)=30\\ne0\\).",
-              "work": "\\((5,1,-2)\\cdot(5,1,-2)=25+1+4=30\\ne0\\)"
+              "explain": "A perpendicular vector must have a zero dot product with the given vector.",
+              "work": "\\((5,1,-2)\\cdot(x,y,z)=0\\)"
             },
             {
-              "explain": "Options B and D point along \\((2,-4,3)\\). Test perpendicularity with the dot product.",
-              "work": "\\((5,1,-2)\\cdot(2,-4,3)=10-4-6=0\\ \\checkmark\\)"
+              "explain": "The given vector with itself is not zero, so it is not perpendicular.",
+              "work": "\\(25+1+4=30\\ne0\\)"
             },
             {
-              "explain": "Now the length of \\((2,-4,3)\\).",
-              "work": "\\(|(2,-4,3)|=\\sqrt{4+16+9}=\\sqrt{29}\\)"
+              "explain": "Test the chosen vector, which gives zero.",
+              "work": "\\((5,1,-2)\\cdot(2,-4,3)=10-4-6=0\\)"
             },
             {
-              "explain": "A unit vector is the vector divided by its LENGTH, so we need \\(\\dfrac{1}{\\sqrt{29}}\\), not \\(\\dfrac{1}{29}\\). In B the length is \\(\\dfrac{\\sqrt{29}}{29}\\ne1\\).",
-              "work": "\\(\\dfrac{1}{\\sqrt{29}}(2,-4,3)\\ \\text{has length}\\ \\dfrac{\\sqrt{29}}{\\sqrt{29}}=1\\)"
+              "explain": "Find its length so that it can be scaled to length one.",
+              "work": "\\(|(2,-4,3)|=\\sqrt{29}\\)"
             },
             {
-              "explain": "Only D is both perpendicular and of length 1.",
-              "work": ""
+              "explain": "Divide the vector by its length to make a unit vector.",
+              "work": "\\(\\dfrac{1}{\\sqrt{29}}(2,-4,3)\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -20181,23 +20193,27 @@
           "hint": "Vector projection of \\(\\underset{\\sim}{v}\\) onto \\(\\underset{\\sim}{u}\\) \\(=\\dfrac{\\underset{\\sim}{v}\\cdot\\underset{\\sim}{u}}{|\\underset{\\sim}{u}|^{2}}\\,\\underset{\\sim}{u}\\). Compute the dot product (it contains \\(a\\)) and \\(|\\underset{\\sim}{u}|^{2}\\), then match one component.",
           "steps": [
             {
-              "explain": "Dot product \\(\\underset{\\sim}{v}\\cdot\\underset{\\sim}{u}\\).",
-              "work": "\\(\\underset{\\sim}{v}\\cdot\\underset{\\sim}{u}=a(2)+2(-1)+(-1)(-2)=2a-2+2=2a\\)"
+              "explain": "Find the dot product of the two vectors in terms of a.",
+              "work": "\\(v\\cdot u=2a-2+2=2a\\)"
             },
             {
-              "explain": "Length squared of \\(\\underset{\\sim}{u}\\).",
-              "work": "\\(|\\underset{\\sim}{u}|^{2}=2^{2}+(-1)^{2}+(-2)^{2}=9\\)"
+              "explain": "Find the squared length of the direction vector.",
+              "work": "\\(|u|^{2}=4+1+4=9\\)"
             },
             {
-              "explain": "Vector projection \\(=\\dfrac{\\underset{\\sim}{v}\\cdot\\underset{\\sim}{u}}{|\\underset{\\sim}{u}|^{2}}\\underset{\\sim}{u}=\\dfrac{2a}{9}\\underset{\\sim}{u}\\).",
-              "work": "\\(\\dfrac{2a}{9}\\begin{pmatrix}2\\\\ -1\\\\ -2\\end{pmatrix}=\\begin{pmatrix}\\dfrac{4a}{9}\\\\ -\\dfrac{2a}{9}\\\\ -\\dfrac{4a}{9}\\end{pmatrix}\\)"
+              "explain": "The vector projection is the dot product over the squared length, times u.",
+              "work": "\\(\\dfrac{2a}{9}(2,-1,-2)\\)"
             },
             {
-              "explain": "Match with the given projection: compare the first components (all three give the same equation).",
-              "work": "\\(\\dfrac{4a}{9}=\\dfrac{4}{9}\\ \\Rightarrow\\ a=1\\)"
+              "explain": "Multiply the scalar into each component.",
+              "work": "\\(\\left(\\dfrac{4a}{9},\\ -\\dfrac{2a}{9},\\ -\\dfrac{4a}{9}\\right)\\)"
             },
             {
-              "explain": "Check the second: \\(-\\dfrac{2a}{9}=-\\dfrac{2}{9}\\) ✓. Why not the others: \\(a=2\\) would give \\(\\dfrac{8}{9}\\) in the first component; \\(a=-1\\) the wrong sign; \\(a=\\dfrac{3}{2}\\) gives \\(\\dfrac{2}{3}\\).",
+              "explain": "Match the first component with the given projection.",
+              "work": "\\(\\dfrac{4a}{9}=\\dfrac49,\\qquad a=1\\)"
+            },
+            {
+              "explain": "Why not the others: \\(a=2\\) would give \\(\\dfrac{8}{9}\\) in the first component; \\(a=-1\\) the wrong sign; \\(a=\\dfrac{3}{2}\\) gives \\(\\dfrac{2}{3}\\).",
               "work": ""
             },
             {
@@ -28182,30 +28198,37 @@
           "hint": "Two lines are perpendicular when the DOT PRODUCT of their direction vectors is 0. Write \\(P=(x,y)\\) with \\(x^{2}+y^{2}=1\\) (it is on the unit semicircle). Find the vectors \\(\\overrightarrow{AP}\\) and \\(\\overrightarrow{BP}\\) where \\(A=(-1,0)\\), \\(B=(1,0)\\).",
           "steps": [
             {
-              "explain": "The point \\(P(x,y)\\) lies on \\(y=\\sqrt{1-x^{2}}\\), so \\(y^{2}=1-x^{2}\\), i.e. \\(x^{2}+y^{2}=1\\). Let \\(A=(-1,0)\\) and \\(B=(1,0)\\).",
-              "work": "\\(x^{2}+y^{2}=1\\)"
-            },
-            {
-              "explain": "Vector from \\(A\\) to \\(P\\) (blue): subtract coordinates, \\(P-A\\).",
-              "work": "\\(\\overrightarrow{AP}=\\begin{pmatrix}x\\\\ y\\end{pmatrix}-\\begin{pmatrix}-1\\\\ 0\\end{pmatrix}=\\begin{pmatrix}x+1\\\\ y\\end{pmatrix}\\)"
-            },
-            {
-              "explain": "Vector from \\(B\\) to \\(P\\) (red): \\(P-B\\).",
-              "work": "\\(\\overrightarrow{BP}=\\begin{pmatrix}x\\\\ y\\end{pmatrix}-\\begin{pmatrix}1\\\\ 0\\end{pmatrix}=\\begin{pmatrix}x-1\\\\ y\\end{pmatrix}\\)",
+              "explain": "A point on the semicircle satisfies the equation of the unit circle.",
+              "work": "\\(x^{2}+y^{2}=1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><path d=\"M 50 165 A 115 115 0 0 1 280 165\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"32.0\" y1=\"165.0\" x2=\"298.0\" y2=\"165.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"165.0\" x2=\"116.4\" y2=\"60.8\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"165.0\" x2=\"116.4\" y2=\"60.8\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"165.0\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"165.0\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"116.4\" cy=\"60.8\" r=\"5.5\" fill=\"#047857\"/><polyline points=\"110.5,70.1 119.8,76.0 125.7,66.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"116.4\" y=\"46.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P(x, y)</text><text x=\"50.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"280.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"86.0\" y=\"151.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x+1, y)</text><text x=\"178.0\" y=\"151.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x−1, y)</text></svg>"
               }
             },
             {
-              "explain": "Dot product: multiply matching components and add. \\((x+1)(x-1)\\) is a difference of two squares.",
-              "work": "\\(\\overrightarrow{AP}\\cdot\\overrightarrow{BP}=(x+1)(x-1)+y\\cdot y=x^{2}-1+y^{2}\\)"
+              "explain": "Form the vector from the point negative one to P.",
+              "work": "\\(\\overrightarrow{AP}=(x+1,\\ y)\\)"
             },
             {
-              "explain": "Substitute \\(x^{2}+y^{2}=1\\).",
-              "work": "\\(=1-1=0\\)"
+              "explain": "Form the vector from the point one to P.",
+              "work": "\\(\\overrightarrow{BP}=(x-1,\\ y)\\)"
             },
             {
-              "explain": "Dot product \\(=0\\) \\(\\Rightarrow\\) the lines are perpendicular (angle in a semicircle is a right angle). Why not the others: B has \\(y\\) instead of \\(y^{2}\\) (\\(y\\cdot y\\)); C uses the position vector of \\(P\\) only and the dot product is not 0; D equal distances do not imply perpendicular.",
+              "explain": "Take the dot product of these two vectors.",
+              "work": "\\(\\overrightarrow{AP}\\cdot\\overrightarrow{BP}=(x+1)(x-1)+y^{2}\\)"
+            },
+            {
+              "explain": "Expand the brackets and use the circle equation.",
+              "work": "\\(=x^{2}+y^{2}-1=0\\)"
+            },
+            {
+              "explain": "A zero dot product means the two lines are perpendicular.",
+              "work": "\\(AP\\perp BP\\quad\\blacksquare\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><path d=\"M 50 165 A 115 115 0 0 1 280 165\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"32.0\" y1=\"165.0\" x2=\"298.0\" y2=\"165.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"165.0\" x2=\"116.4\" y2=\"60.8\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"165.0\" x2=\"116.4\" y2=\"60.8\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"165.0\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"280.0\" cy=\"165.0\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"116.4\" cy=\"60.8\" r=\"5.5\" fill=\"#047857\"/><polyline points=\"110.5,70.1 119.8,76.0 125.7,66.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"116.4\" y=\"46.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P(x, y)</text><text x=\"50.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"280.0\" y=\"187.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"86.0\" y=\"151.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x+1, y)</text><text x=\"178.0\" y=\"151.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x−1, y)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B has \\(y\\) instead of \\(y^{2}\\) (\\(y\\cdot y\\)); C uses the position vector of \\(P\\) only and the dot product is not 0; D equal distances do not imply perpendicular.",
               "work": ""
             },
             {
@@ -28243,23 +28266,27 @@
           "hint": "Find \\(\\overrightarrow{QR}=\\overrightarrow{OR}-\\overrightarrow{OQ}\\) and collect terms in \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\). Parallel to \\(\\underset{\\sim}{p}\\) means \\(\\overrightarrow{QR}=\\lambda\\underset{\\sim}{p}\\). Since \\(O,P,Q\\) are not collinear, \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\) are NOT parallel, so their coefficients must match separately.",
           "steps": [
             {
-              "explain": "Vector from \\(Q\\) to \\(R\\): \\(\\overrightarrow{QR}=\\overrightarrow{OR}-\\overrightarrow{OQ}\\).",
-              "work": "\\(\\overrightarrow{QR}=k(2\\underset{\\sim}{p}+\\underset{\\sim}{q})-\\underset{\\sim}{q}\\)"
+              "explain": "Subtract the position of Q from that of R.",
+              "work": "\\(\\overrightarrow{QR}=k(2p+q)-q\\)"
             },
             {
-              "explain": "Expand and collect \\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\) terms.",
-              "work": "\\(\\overrightarrow{QR}=2k\\,\\underset{\\sim}{p}+(k-1)\\,\\underset{\\sim}{q}\\)"
+              "explain": "Collect the terms in p and in q separately.",
+              "work": "\\(\\overrightarrow{QR}=2kp+(k-1)q\\)"
             },
             {
-              "explain": "Parallel to \\(\\underset{\\sim}{p}\\): \\(\\overrightarrow{QR}=\\lambda\\underset{\\sim}{p}\\) for some non-zero real number \\(\\lambda\\).",
-              "work": "\\(2k\\,\\underset{\\sim}{p}+(k-1)\\,\\underset{\\sim}{q}=\\lambda\\,\\underset{\\sim}{p}\\)"
+              "explain": "Parallel to p means this vector is a multiple of p.",
+              "work": "\\(2kp+(k-1)q=\\lambda p\\)"
             },
             {
-              "explain": "\\(\\underset{\\sim}{p}\\) and \\(\\underset{\\sim}{q}\\) are not parallel (since \\(O,P,Q\\) are not collinear), so the coefficients of \\(\\underset{\\sim}{q}\\) on both sides must be equal: left \\(k-1\\), right \\(0\\).",
-              "work": "\\(k-1=0\\ \\Rightarrow\\ k=1\\)"
+              "explain": "Since p and q are not parallel, the coefficient of q must vanish.",
+              "work": "\\(k-1=0\\)"
             },
             {
-              "explain": "Then \\(\\lambda=2k=2\\), non-zero ✓, so \\(\\overrightarrow{QR}=2\\underset{\\sim}{p}\\). Why not the others: other values of \\(k\\) leave a non-zero multiple of \\(\\underset{\\sim}{q}\\), so \\(\\overrightarrow{QR}\\) is not parallel to \\(\\underset{\\sim}{p}\\).",
+              "explain": "This gives the value of the constant.",
+              "work": "\\(k=1\\)"
+            },
+            {
+              "explain": "Why not the others: other values of \\(k\\) leave a non-zero multiple of \\(\\underset{\\sim}{q}\\), so \\(\\overrightarrow{QR}\\) is not parallel to \\(\\underset{\\sim}{p}\\).",
               "work": ""
             },
             {

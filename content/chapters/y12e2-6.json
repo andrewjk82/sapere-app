@@ -2589,20 +2589,24 @@
           "hint": "When you substitute in a DEFINITE integral you must change the LIMITS too (or go back to \\(x\\)). Let \\(u\\) be the expression inside the brackets.",
           "steps": [
             {
-              "explain": "Choose \\(u=x^{2}+1\\) (the inside of the bracket).",
-              "work": "\\(u=x^{2}+1\\)"
+              "explain": "Let u be the expression inside the power.",
+              "work": "\\(u=x^{2}+1,\\qquad du=2x\\,dx\\)"
             },
             {
-              "explain": "Differentiate: \\(du=2x\\,dx\\), so \\(x\\,dx=\\dfrac{1}{2}du\\). The factor \\(x\\,dx\\) in the integral becomes \\(\\dfrac{1}{2}du\\).",
-              "work": "\\(du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\dfrac{1}{2}\\,du\\)"
+              "explain": "Rearrange so that x dx can be replaced.",
+              "work": "\\(x\\,dx=\\dfrac12du\\)"
             },
             {
-              "explain": "Change the limits: when \\(x=a\\), \\(u=a^{2}+1\\); when \\(x=b\\), \\(u=b^{2}+1\\).",
-              "work": "\\(x=a\\Rightarrow u=a^{2}+1;\\qquad x=b\\Rightarrow u=b^{2}+1\\)"
+              "explain": "Change each limit into a value of u.",
+              "work": "\\(x=a\\to u=a^{2}+1,\\quad x=b\\to u=b^{2}+1\\)"
             },
             {
-              "explain": "Substitute everything.",
-              "work": "\\(\\displaystyle\\int_{a}^{b}x(x^{2}+1)^{5}dx=\\dfrac{1}{2}\\displaystyle\\int_{a^{2}+1}^{b^{2}+1}u^{5}\\,du\\)"
+              "explain": "Substitute everything into the integral.",
+              "work": "\\(\\int_{a}^{b}x(x^{2}+1)^{5}dx=\\dfrac12\\int_{a^{2}+1}^{b^{2}+1}u^{5}du\\)"
+            },
+            {
+              "explain": "Check the factor one half comes from the derivative of u.",
+              "work": "\\(\\dfrac{du}{dx}=2x\\)"
             },
             {
               "explain": "Why not the others: B and D keep the old limits \\(a,b\\) (wrong for \\(u\\)); C and D use a factor 2 instead of \\(\\dfrac{1}{2}\\) (since \\(x\\,dx=\\dfrac{1}{2}du\\)).",
@@ -2643,23 +2647,27 @@
           "hint": "Look for a function and its derivative: \\(\\ln x\\) has derivative \\(\\dfrac{1}{x}\\), and \\(\\dfrac{1}{x}\\) appears in the integrand. Try \\(u=\\ln x\\).",
           "steps": [
             {
-              "explain": "Let \\(u=\\ln x\\), so \\(du=\\dfrac{1}{x}dx\\).",
+              "explain": "The derivative of the logarithm is present, so substitute for it.",
               "work": "\\(u=\\ln x,\\qquad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Rewrite the integral, pulling out the constant \\(\\dfrac{1}{2}\\): \\(\\dfrac{dx}{2x\\sqrt{\\ln x}}=\\dfrac{1}{2}\\cdot\\dfrac{1}{\\sqrt{u}}\\cdot\\dfrac{dx}{x}\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{dx}{2x\\sqrt{\\ln x}}=\\dfrac{1}{2}\\displaystyle\\int u^{-\\frac{1}{2}}du\\)"
+              "explain": "Rewrite the integral using the new variable.",
+              "work": "\\(\\int\\dfrac{dx}{2x\\sqrt{\\ln x}}=\\dfrac12\\int u^{-\\frac12}du\\)"
             },
             {
-              "explain": "Integrate: add 1 to the power and divide by the new power: \\(\\dfrac{u^{\\frac{1}{2}}}{\\dfrac{1}{2}}=2u^{\\frac{1}{2}}\\).",
-              "work": "\\(\\dfrac{1}{2}\\times2u^{\\frac{1}{2}}+c=u^{\\frac{1}{2}}+c\\)"
+              "explain": "Raise the power by one and divide by the new power.",
+              "work": "\\(=\\dfrac12\\times2u^{\\frac12}+c\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\ln x\\).",
-              "work": "\\(\\sqrt{\\ln x}+c\\)"
+              "explain": "Simplify the constant factors.",
+              "work": "\\(=u^{\\frac12}+c\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\sqrt{\\ln x}=\\dfrac{1}{2\\sqrt{\\ln x}}\\cdot\\dfrac{1}{x}\\) ✓. Why not the others: B forgets the \\(\\dfrac{1}{2}\\) in front; C has an extra \\(\\dfrac{1}{2}\\); D integrates as a logarithm.",
+              "explain": "Return to the original variable.",
+              "work": "\\(=\\sqrt{\\ln x}+c\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) in front; C has an extra \\(\\dfrac{1}{2}\\); D integrates as a logarithm.",
               "work": ""
             },
             {
@@ -2697,24 +2705,28 @@
           "hint": "With \\(u=\\sqrt{x^{2}-1}\\) you need \\(x\\) and \\(dx\\) in terms of \\(u\\): square to get \\(u^{2}=x^{2}-1\\), so \\(x^{2}=u^{2}+1\\), and differentiate.",
           "steps": [
             {
-              "explain": "Square: \\(u^{2}=x^{2}-1\\), so \\(x=\\sqrt{u^{2}+1}\\) (take \\(x>1\\)).",
+              "explain": "Rearrange the substitution so that x is in terms of u.",
               "work": "\\(x=\\sqrt{u^{2}+1}\\)"
             },
             {
-              "explain": "Differentiate \\(x=(u^{2}+1)^{\\frac{1}{2}}\\) with respect to \\(u\\) (chain rule).",
-              "work": "\\(\\dfrac{dx}{du}=\\dfrac{u}{\\sqrt{u^{2}+1}}\\ \\Rightarrow\\ dx=\\dfrac{u}{\\sqrt{u^{2}+1}}\\,du\\)"
+              "explain": "Differentiate with respect to u to replace dx.",
+              "work": "\\(dx=\\dfrac{u}{\\sqrt{u^{2}+1}}du\\)"
             },
             {
-              "explain": "Substitute \\(x=\\sqrt{u^{2}+1}\\), \\(\\sqrt{x^{2}-1}=u\\) and \\(dx\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{1}{\\sqrt{u^{2}+1}\\cdot u}\\cdot\\dfrac{u}{\\sqrt{u^{2}+1}}\\,du\\)"
+              "explain": "Substitute x, the root and dx into the integral.",
+              "work": "\\(\\int\\dfrac{1}{\\sqrt{u^{2}+1}\\times u}\\times\\dfrac{u}{\\sqrt{u^{2}+1}}du\\)"
             },
             {
-              "explain": "Simplify: the \\(u\\)'s cancel and \\(\\sqrt{u^{2}+1}\\times\\sqrt{u^{2}+1}=u^{2}+1\\).",
-              "work": "\\(=\\displaystyle\\int\\dfrac{du}{u^{2}+1}\\)"
+              "explain": "The factors of u cancel and the roots multiply together.",
+              "work": "\\(=\\int\\dfrac{du}{u^{2}+1}\\)"
             },
             {
-              "explain": "Standard integral \\(\\displaystyle\\int\\dfrac{du}{1+u^{2}}=\\tan^{-1}u\\), then substitute back \\(u=\\sqrt{x^{2}-1}\\).",
-              "work": "\\(=\\tan^{-1}u+c=\\tan^{-1}\\left(\\sqrt{x^{2}-1}\\right)+c\\)"
+              "explain": "This is the standard inverse tangent integral.",
+              "work": "\\(=\\tan^{-1}u+c\\)"
+            },
+            {
+              "explain": "Replace u with the original square root.",
+              "work": "\\(=\\tan^{-1}\\left(\\sqrt{x^{2}-1}\\right)+c\\)"
             },
             {
               "explain": "Why not the others: B uses the wrong standard integral; C has \\(\\dfrac{1}{u}\\) inside (its derivative has the opposite sign); D is the integral of \\(\\dfrac{1}{\\sqrt{x^{2}-1}}\\), not of this function.",
@@ -10138,24 +10150,24 @@
           "hint": "The denominator has a REPEATED linear factor \\((x+c)^{2}\\). A repeated factor needs one term for EACH power: \\(\\dfrac{A}{x+c}\\) and \\(\\dfrac{B}{(x+c)^{2}}\\). The constant 3 is just a number and goes into \\(A\\) and \\(B\\).",
           "steps": [
             {
-              "explain": "Factor the denominator: \\(3(x+c)^{2}\\) contains the linear factor \\((x+c)\\) repeated twice, times the constant 3.",
-              "work": "\\(3(x+c)^{2}=3\\times(x+c)\\times(x+c)\\)"
+              "explain": "The denominator has one repeated linear factor and a constant three.",
+              "work": "\\(3(x+c)^{2}\\)"
             },
             {
-              "explain": "Rule for a repeated linear factor \\((x+c)^{2}\\): include a separate fraction for \\((x+c)\\) AND for \\((x+c)^{2}\\), each with its own constant.",
-              "work": "\\(\\dfrac{x}{3(x+c)^{2}}\\equiv\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
+              "explain": "A repeated factor needs one term for each power of it.",
+              "work": "\\(\\dfrac{x}{3(x+c)^{2}}=\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
             },
             {
-              "explain": "The constant 3 does not create a new factor, so there is no \\(3x+c\\) in the denominator (that is not a factor of \\(3(x+c)^{2}\\)).",
-              "work": ""
+              "explain": "Show this by writing the top as a difference.",
+              "work": "\\(\\dfrac{(x+c)-c}{3(x+c)^{2}}\\)"
             },
             {
-              "explain": "Check by finding \\(A\\) and \\(B\\): write \\(x=(x+c)-c\\), then divide by \\(3(x+c)^{2}\\).",
-              "work": "\\(\\dfrac{x}{3(x+c)^{2}}=\\dfrac{(x+c)-c}{3(x+c)^{2}}=\\dfrac{1}{3}\\cdot\\dfrac{1}{x+c}-\\dfrac{c}{3}\\cdot\\dfrac{1}{(x+c)^{2}}\\)"
+              "explain": "Split into two fractions and cancel.",
+              "work": "\\(=\\dfrac13\\times\\dfrac{1}{x+c}-\\dfrac c3\\times\\dfrac{1}{(x+c)^{2}}\\)"
             },
             {
-              "explain": "So \\(A=\\dfrac{1}{3}\\) and \\(B=-\\dfrac{c}{3}\\): real numbers, as required. Option A has the same denominator twice (cannot make a repeated factor); B and D contain the non-factor \\(3x+c\\).",
-              "work": ""
+              "explain": "So both terms appear, with constants one third and minus c over three.",
+              "work": "\\(A=\\dfrac13,\\quad B=-\\dfrac c3\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -10192,23 +10204,31 @@
           "hint": "Multiply both sides by the common denominator \\((x-2)(x^{2}+2x+3)\\) to get an identity with no fractions, then substitute convenient values of \\(x\\).",
           "steps": [
             {
-              "explain": "Multiply both sides by \\((x-2)(x^{2}+2x+3)\\).",
-              "work": "\\(3x^{2}-x+12\\equiv A(x^{2}+2x+3)+(Bx-3)(x-2)\\)"
+              "explain": "Multiply through by the denominator to get an identity.",
+              "work": "\\(3x^{2}-x+12=A(x^{2}+2x+3)+(Bx-3)(x-2)\\)"
             },
             {
-              "explain": "Let \\(x=2\\): this makes \\((x-2)=0\\) so the \\(B\\) term disappears.",
-              "work": "\\(3(4)-2+12=A(4+4+3)\\ \\Rightarrow\\ 22=11A\\ \\Rightarrow\\ A=2\\)"
+              "explain": "Put x equal to two so that the second term vanishes.",
+              "work": "\\(3(4)-2+12=A(4+4+3),\\qquad22=11A\\)"
             },
             {
-              "explain": "Let \\(x=1\\) (an easy value).",
-              "work": "\\(3-1+12=A(1+2+3)+(B-3)(1-2)\\ \\Rightarrow\\ 14=6A-(B-3)\\)"
+              "explain": "Solve for the first constant.",
+              "work": "\\(A=2\\)"
             },
             {
-              "explain": "Substitute \\(A=2\\) and solve for \\(B\\).",
-              "work": "\\(14=12-B+3\\ \\Rightarrow\\ 14=15-B\\ \\Rightarrow\\ B=1\\)"
+              "explain": "Put x equal to one to find the other constant.",
+              "work": "\\(3-1+12=6A+(B-3)(-1)\\)"
             },
             {
-              "explain": "Check by comparing the \\(x^{2}\\) coefficients: left \\(3\\); right \\(A+B=2+1=3\\) ✓. Why not the others: they fail the check at \\(x=2\\) (\\(A\\ne2\\)) or at \\(x^{2}\\) (\\(A+B\\ne3\\)).",
+              "explain": "Substitute A equals two and solve.",
+              "work": "\\(14=12-B+3,\\qquad B=1\\)"
+            },
+            {
+              "explain": "State both constants.",
+              "work": "\\(A=2,\\ B=1\\)"
+            },
+            {
+              "explain": "Why not the others: they fail the check at \\(x=2\\) (\\(A\\ne2\\)) or at \\(x^{2}\\) (\\(A+B\\ne3\\)).",
               "work": ""
             },
             {
@@ -15148,28 +15168,28 @@
           "hint": "Use the partial fractions from part (i): \\(\\dfrac{2}{x-2}+\\dfrac{x-3}{x^{2}+2x+3}\\). For the second fraction write the numerator as (a multiple of the DERIVATIVE of the denominator) plus a constant, then complete the square.",
           "steps": [
             {
-              "explain": "Split the integral using part (i) with \\(A=2,\\ B=1\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{2}{x-2}dx+\\displaystyle\\int\\dfrac{x-3}{x^{2}+2x+3}dx\\)"
+              "explain": "Write the integral as two parts using the constants found.",
+              "work": "\\(\\int\\dfrac{2}{x-2}dx+\\int\\dfrac{x-3}{x^{2}+2x+3}dx\\)"
             },
             {
-              "explain": "First integral is a standard log: \\(\\displaystyle\\int\\dfrac{2}{x-2}dx=2\\ln|x-2|\\).",
-              "work": "\\(2\\ln|x-2|\\)"
+              "explain": "The first part is a simple logarithm.",
+              "work": "\\(=2\\ln|x-2|+\\int\\dfrac{x-3}{x^{2}+2x+3}dx\\)"
             },
             {
-              "explain": "Second: the derivative of the denominator \\(x^{2}+2x+3\\) is \\(2x+2\\). Write \\(x-3=\\dfrac{1}{2}(2x+2)-4\\).",
-              "work": "\\(\\dfrac{x-3}{x^{2}+2x+3}=\\dfrac{1}{2}\\cdot\\dfrac{2x+2}{x^{2}+2x+3}-\\dfrac{4}{x^{2}+2x+3}\\)"
+              "explain": "Split the top into the derivative of the bottom and a constant.",
+              "work": "\\(\\dfrac{x-3}{x^{2}+2x+3}=\\dfrac12\\times\\dfrac{2x+2}{x^{2}+2x+3}-\\dfrac{4}{x^{2}+2x+3}\\)"
             },
             {
-              "explain": "The first piece integrates to \\(\\dfrac{1}{2}\\ln|x^{2}+2x+3|\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{1}{2}\\cdot\\dfrac{2x+2}{x^{2}+2x+3}dx=\\dfrac{1}{2}\\ln\\left|x^{2}+2x+3\\right|\\)"
+              "explain": "The first of these integrates to half a logarithm.",
+              "work": "\\(\\dfrac12\\ln(x^{2}+2x+3)\\)"
             },
             {
-              "explain": "Complete the square in the other piece: \\(x^{2}+2x+3=(x+1)^{2}+2\\), then use \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\) with \\(a=\\sqrt{2}\\).",
-              "work": "\\(-4\\displaystyle\\int\\dfrac{dx}{(x+1)^{2}+2}=-\\dfrac{4}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)=-2\\sqrt{2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)\\)"
+              "explain": "Complete the square for the second and use inverse tangent.",
+              "work": "\\(-4\\int\\dfrac{dx}{(x+1)^{2}+2}=-\\dfrac{4}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Combine all the pieces.",
-              "work": "\\(2\\ln|x-2|+\\dfrac{1}{2}\\ln\\left|x^{2}+2x+3\\right|-2\\sqrt{2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt{2}}\\right)+c\\)"
+              "explain": "Simplify the surd and collect the three terms.",
+              "work": "\\(2\\ln|x-2|+\\dfrac12\\ln(x^{2}+2x+3)-2\\sqrt2\\tan^{-1}\\dfrac{x+1}{\\sqrt2}+c\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on the arctan; C has coefficient 1 instead of \\(\\dfrac{1}{2}\\) on the log; D drops the \\(\\sqrt{2}\\) inside the arctan and uses the wrong coefficient.",
@@ -18984,28 +19004,24 @@
           "hint": "Integration by parts: \\(\\int u\\,v'dx=uv-\\int u'v\\,dx\\). Choose \\(u=x^{2}\\) (it gets simpler when differentiated) and \\(v'=\\cos x\\). You will need to do it TWICE.",
           "steps": [
             {
-              "explain": "First application: \\(u=x^{2},\\ v'=\\cos x\\), so \\(u'=2x,\\ v=\\sin x\\).",
-              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}x^{2}\\cos x\\,dx=\\left[x^{2}\\sin x\\right]_{0}^{\\frac{\\pi}{4}}-\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}2x\\sin x\\,dx\\)"
+              "explain": "Use parts with u as x squared and dv as cosine.",
+              "work": "\\(\\int_{0}^{\\frac{\\pi}{4}}x^{2}\\cos x\\,dx=\\left[x^{2}\\sin x\\right]_{0}^{\\frac{\\pi}{4}}-\\int_{0}^{\\frac{\\pi}{4}}2x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Evaluate the first part: \\(\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt{2}}\\) and the lower limit gives 0.",
-              "work": "\\(\\left[x^{2}\\sin x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac{\\pi^{2}}{16}\\cdot\\dfrac{1}{\\sqrt{2}}=\\dfrac{\\pi^{2}}{16\\sqrt{2}}\\)"
+              "explain": "Evaluate the first bracket at the limits.",
+              "work": "\\(\\left[x^{2}\\sin x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac{\\pi^{2}}{16\\sqrt2}\\)"
             },
             {
-              "explain": "Second application for \\(\\int2x\\sin x\\,dx\\): \\(u=2x,\\ v'=\\sin x\\), so \\(u'=2,\\ v=-\\cos x\\).",
-              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}2x\\sin x\\,dx=\\left[-2x\\cos x\\right]_{0}^{\\frac{\\pi}{4}}+\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}2\\cos x\\,dx\\)"
+              "explain": "Apply parts again to the remaining integral.",
+              "work": "\\(\\int2x\\sin x\\,dx=\\left[-2x\\cos x\\right]+\\int2\\cos x\\,dx\\)"
             },
             {
-              "explain": "Evaluate each piece: \\(-2\\cdot\\dfrac{\\pi}{4}\\cdot\\dfrac{1}{\\sqrt{2}}=-\\dfrac{\\pi}{2\\sqrt{2}}\\) and \\(\\left[2\\sin x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}\\).",
-              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}2x\\sin x\\,dx=-\\dfrac{\\pi}{2\\sqrt{2}}+\\sqrt{2}\\)"
+              "explain": "Evaluate this second integral between the limits.",
+              "work": "\\(=-\\dfrac{\\pi}{2\\sqrt2}+\\sqrt2\\)"
             },
             {
-              "explain": "Put together: subtract this from the first part.",
-              "work": "\\(\\dfrac{\\pi^{2}}{16\\sqrt{2}}-\\left(-\\dfrac{\\pi}{2\\sqrt{2}}+\\sqrt{2}\\right)=\\dfrac{\\pi^{2}}{16\\sqrt{2}}+\\dfrac{\\pi}{2\\sqrt{2}}-\\sqrt{2}\\)"
-            },
-            {
-              "explain": "Check: \\(\\approx0.4362+1.1107-1.4142=0.133\\), a small positive number, sensible since \\(x^{2}\\cos x\\) is small on \\([0,0.785]\\). The other options contain sign errors in the last two terms.",
-              "work": ""
+              "explain": "Subtract the second result from the first.",
+              "work": "\\(\\dfrac{\\pi^{2}}{16\\sqrt2}+\\dfrac{\\pi}{2\\sqrt2}-\\sqrt2\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -26666,20 +26682,24 @@
           "hint": "Integration by parts: \\(\\displaystyle\\int u\\,v'dx=uv-\\displaystyle\\int u'v\\,dx\\). Choose \\(u=x^{n}\\) (power goes down when differentiated) and \\(v'=e^{-3x}\\). Watch the signs and the constant \\(-\\dfrac{1}{3}\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=x^{n}\\) and \\(v'=e^{-3x}\\). Differentiate \\(u\\) and integrate \\(v'\\) (note \\(\\displaystyle\\int e^{-3x}dx=-\\dfrac{1}{3}e^{-3x}\\)).",
-              "work": "\\(u'=nx^{n-1},\\qquad v=-\\dfrac{1}{3}e^{-3x}\\)"
+              "explain": "Use parts with u as the power and dv as the exponential.",
+              "work": "\\(u=x^{n},\\quad du=nx^{n-1}dx,\\quad v=-\\dfrac13e^{-3x}\\)"
             },
             {
-              "explain": "Apply the by-parts formula \\(uv-\\displaystyle\\int u'v\\,dx\\).",
-              "work": "\\(I_{n}=x^{n}\\left(-\\dfrac{1}{3}e^{-3x}\\right)-\\displaystyle\\int\\left(-\\dfrac{1}{3}e^{-3x}\\right)nx^{n-1}dx\\)"
+              "explain": "Apply the integration by parts formula.",
+              "work": "\\(I_{n}=x^{n}\\left(-\\dfrac13e^{-3x}\\right)-\\int\\left(-\\dfrac13e^{-3x}\\right)nx^{n-1}dx\\)"
             },
             {
-              "explain": "Two minus signs make a PLUS. Pull the constants \\(\\dfrac{n}{3}\\) outside the integral.",
-              "work": "\\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}\\displaystyle\\int x^{n-1}e^{-3x}dx\\)"
+              "explain": "Take the constants outside the integral.",
+              "work": "\\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac n3\\int x^{n-1}e^{-3x}dx\\)"
             },
             {
-              "explain": "The remaining integral is exactly \\(I_{n-1}\\).",
-              "work": "\\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\ \\ \\blacksquare\\)"
+              "explain": "The remaining integral has the same form with power one lower.",
+              "work": "\\(\\int x^{n-1}e^{-3x}dx=I_{n-1}\\)"
+            },
+            {
+              "explain": "This gives the required reduction formula.",
+              "work": "\\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac n3I_{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26712,31 +26732,31 @@
           "hint": "Apply the reduction formula repeatedly: \\(I_{3}\\) uses \\(I_{2}\\), \\(I_{2}\\) uses \\(I_{1}\\), \\(I_{1}\\) uses \\(I_{0}=\\displaystyle\\int e^{-3x}dx\\). Keep every coefficient \\(\\dfrac{n}{3}\\).",
           "steps": [
             {
-              "explain": "Apply the formula with \\(n=3\\).",
-              "work": "\\(I_{3}=-\\dfrac{x^{3}e^{-3x}}{3}+\\dfrac{3}{3}I_{2}=-\\dfrac{x^{3}e^{-3x}}{3}+I_{2}\\)"
+              "explain": "Apply the formula with n equal to three.",
+              "work": "\\(I_{3}=-\\dfrac{x^{3}e^{-3x}}{3}+I_{2}\\)"
             },
             {
-              "explain": "Apply with \\(n=2\\).",
-              "work": "\\(I_{2}=-\\dfrac{x^{2}e^{-3x}}{3}+\\dfrac{2}{3}I_{1}\\)"
+              "explain": "Apply it again with n equal to two.",
+              "work": "\\(I_{2}=-\\dfrac{x^{2}e^{-3x}}{3}+\\dfrac23I_{1}\\)"
             },
             {
-              "explain": "Apply with \\(n=1\\).",
-              "work": "\\(I_{1}=-\\dfrac{xe^{-3x}}{3}+\\dfrac{1}{3}I_{0}\\)"
+              "explain": "Apply it once more with n equal to one.",
+              "work": "\\(I_{1}=-\\dfrac{xe^{-3x}}{3}+\\dfrac13I_{0}\\)"
             },
             {
-              "explain": "\\(I_{0}=\\displaystyle\\int e^{-3x}dx=-\\dfrac{1}{3}e^{-3x}\\) (no more \\(x\\) powers).",
-              "work": "\\(I_{0}=-\\dfrac{1}{3}e^{-3x}\\)"
+              "explain": "The last integral is a plain exponential.",
+              "work": "\\(I_{0}=-\\dfrac13e^{-3x}\\)"
             },
             {
-              "explain": "Work back up. First \\(I_{1}\\).",
-              "work": "\\(I_{1}=-\\dfrac{xe^{-3x}}{3}+\\dfrac{1}{3}\\left(-\\dfrac{1}{3}e^{-3x}\\right)=-\\dfrac{xe^{-3x}}{3}-\\dfrac{e^{-3x}}{9}\\)"
+              "explain": "Substitute back into the expression for the first index.",
+              "work": "\\(I_{1}=-\\dfrac{xe^{-3x}}{3}-\\dfrac{e^{-3x}}{9}\\)"
             },
             {
-              "explain": "Then \\(I_{2}\\): multiply \\(I_{1}\\) by \\(\\dfrac{2}{3}\\).",
+              "explain": "Substitute this into the expression for index two.",
               "work": "\\(I_{2}=-\\dfrac{x^{2}e^{-3x}}{3}-\\dfrac{2xe^{-3x}}{9}-\\dfrac{2e^{-3x}}{27}\\)"
             },
             {
-              "explain": "Finally \\(I_{3}=-\\dfrac{x^{3}e^{-3x}}{3}+I_{2}\\), adding the constant of integration.",
+              "explain": "Finally substitute into the first equation and add the constant.",
               "work": "\\(I_{3}=-\\dfrac{x^{3}e^{-3x}}{3}-\\dfrac{x^{2}e^{-3x}}{3}-\\dfrac{2xe^{-3x}}{9}-\\dfrac{2e^{-3x}}{27}+C\\)"
             },
             {
