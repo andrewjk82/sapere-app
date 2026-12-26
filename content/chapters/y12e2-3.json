@@ -6045,10 +6045,10 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(2e^{i\\pi/3}\\)",
-            "\\(2e^{-i\\pi/3}\\)",
-            "\\(\\sqrt3e^{i\\pi/4}\\)",
-            "\\(4e^{i\\pi/3}\\)"
+            "\\(2e^{\\frac{\\pi}{3}i}\\)",
+            "\\(2e^{-\\frac{\\pi}{3}i}\\)",
+            "\\(\\sqrt3e^{\\frac{\\pi}{4}i}\\)",
+            "\\(4e^{\\frac{\\pi}{3}i}\\)"
           ],
           "answer": 0,
           "keyPoints": [
@@ -6113,7 +6113,7 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "For which positive integers n is \\((1+i\\sqrt3)^n\\) purely imaginary?",
-          "hint": "Its argument is \\(n\\pi/3\\). A nonzero purely imaginary number has argument \\(\\pi/2+k\\pi\\).",
+          "hint": "Its argument is \\(\\dfrac{n\\pi}{3}\\). A nonzero purely imaginary number has argument \\(\\dfrac{\\pi}{2}+k\\pi\\).",
           "solution": "No positive integer n",
           "steps": [
             {
@@ -6152,7 +6152,7 @@
           "keyPoints": [
             {
               "text": "For which positive integers n is \\((1+i\\sqrt3)^n\\) purely imaginary?",
-              "note": "Its argument is \\(n\\pi/3\\). A nonzero purely imaginary number has argument \\(\\pi/2+k\\pi\\)."
+              "note": "Its argument is \\(\\dfrac{n\\pi}{3}\\). A nonzero purely imaginary number has argument \\(\\dfrac{\\pi}{2}+k\\pi\\)."
             }
           ]
         },
@@ -14700,7 +14700,7 @@
           "type": "review",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "The roots of \\(z^n=1\\) form a regular n-gon on the unit circle. Prove its perimeter is \\(P_n=2n\\sin(\\pi/n)\\).",
+          "stem": "The roots of \\(z^n=1\\) form a regular n-gon on the unit circle. Prove its perimeter is \\(P_n=2n\\sin(\\dfrac{\\pi}{n})\\).",
           "hint": "Adjacent roots subtend a central angle of 2π/n; use the isosceles triangle chord length.",
           "solution": "Sample answer: Consecutive nth roots lie on the unit circle and subtend angle 2π/n. Bisecting the isosceles triangle formed with the origin gives half a side sin(π/n), so each side is 2sin(π/n). There are n sides, hence P_n=2n sin(π/n).",
           "steps": [
@@ -14744,8 +14744,8 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Given \\(P_n=2n\\sin(\\pi/n)\\) and \\(\\lim_{x\\\\to 0}\\sin x/x=1\\), find \\(\\lim_{n\\\\to \\infty}P_n\\).",
-          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\pi/n)}{\\pi/n}\\).",
+          "stem": "Given \\(P_n=2n\\sin(\\dfrac{\\pi}{n})\\) and \\(\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1\\), find \\(\\lim_{n\\to \\infty}P_n\\).",
+          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\dfrac{\\pi}{n})}{\\pi/n}\\).",
           "solution": "\\(2\\pi\\)",
           "steps": [
             {
@@ -14783,8 +14783,8 @@
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Given \\(P_n=2n\\sin(\\pi/n)\\) and \\(\\lim_{x\\\\to 0}\\sin x/x=1\\), find \\(\\lim_{n\\\\to \\infty}P_n\\)",
-              "note": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\pi/n)}{\\pi/n}\\)."
+              "text": "Given \\(P_n=2n\\sin(\\dfrac{\\pi}{n})\\) and \\(\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1\\), find \\(\\lim_{n\\to \\infty}P_n\\)",
+              "note": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\dfrac{\\pi}{n})}{\\pi/n}\\)."
             }
           ]
         },
