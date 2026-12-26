@@ -8931,7 +8931,7 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "Which argument proves that \\(\\log_2 9\\) is irrational?",
-          "hint": "Assume \\(\\log_2 9=p/q\\) in lowest terms, then exponentiate and compare prime factors.",
+          "hint": "Assume \\(\\log_2 9=\\dfrac{p}{q}\\) in lowest terms, then exponentiate and compare prime factors.",
           "solution": "The first argument.",
           "steps": [
             {
@@ -8965,7 +8965,7 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "Assume it is rational p/q in lowest terms; then \\(2^p=3^{2q}\\), impossible by prime factorisation.",
+            "Assume it is rational \\(\\dfrac{p}{q}\\) in lowest terms; then \\(2^p=3^{2q}\\), impossible by prime factorisation.",
             "Because 9 is odd, its logarithm is irrational.",
             "The decimal expansion does not terminate, so it is irrational.",
             "Assume it is rational and use \\(2^p=9+q\\)."
@@ -9014,10 +9014,10 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\arctan(7/23)+2\\arctan(1/4)=\\pi/4\\)",
-            "The left side equals \\(\\pi/2\\).",
-            "The left side equals \\(\\pi/3\\).",
-            "The left side equals \\(\\pi/6\\)."
+            "\\(\\arctan(\\dfrac{7}{23})+2\\arctan(\\dfrac{1}{4})=\\dfrac{\\pi}{4}\\)",
+            "The left side equals \\(\\dfrac{\\pi}{2}\\).",
+            "The left side equals \\(\\dfrac{\\pi}{3}\\).",
+            "The left side equals \\(\\dfrac{\\pi}{6}\\)."
           ],
           "answer": 0,
           "keyPoints": [

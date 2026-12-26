@@ -25498,10 +25498,7 @@
           "steps": [
             {
               "explain": "Write z as x plus iy and find both vectors.",
-              "work": "\\(z-i=(x,y-1),\\quad z+1=(x+1,y)\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
-              }
+              "work": "\\(z-i=(x,y-1),\\quad z+1=(x+1,y)\\)"
             },
             {
               "explain": "Equal arguments mean the two vectors are parallel.",
@@ -25509,10 +25506,7 @@
             },
             {
               "explain": "Expand to get the line on which z must lie.",
-              "work": "\\(y=x+1\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
-              }
+              "work": "\\(y=x+1\\)"
             },
             {
               "explain": "They must also point the same way, so the scalar product is positive.",
@@ -25520,14 +25514,14 @@
             },
             {
               "explain": "This holds only outside the interval between negative one and zero.",
-              "work": "\\(x<-1\\ \\text{or}\\ x>0\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
-              }
+              "work": "\\(x<-1\\ \\text{or}\\ x>0\\)"
             },
             {
               "explain": "The points negative one and i are excluded from the locus.",
-              "work": "\\(\\text{two open rays on}\\ y=x+1\\)"
+              "work": "\\(\\text{two open rays on}\\ y=x+1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
+              }
             }
           ],
           "xp": 1,
@@ -25542,9 +25536,6 @@
             "The line \\(y=-x+1\\)"
           ],
           "answer": 0,
-          "figure": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
-          },
           "keyPoints": [
             {
               "text": "arg(z-i)=arg(z+1)",
