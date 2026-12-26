@@ -10354,15 +10354,15 @@
             },
             {
               "explain": "Take the imaginary part of the first term using the given form.",
-              "work": "\\(\\operatorname{Im}\\dfrac{nz}{1-z}=\\dfrac{n\\cos\\frac{\\theta}{2}}{2\\sin\\frac{\\theta}{2}}\\)"
+              "work": "\\(\\operatorname{Im}\\dfrac{nz}{1-z}=\\dfrac{n\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}\\)"
             },
             {
               "explain": "Write it over the same denominator with the double angle identity.",
-              "work": "\\(=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
+              "work": "\\(=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
             },
             {
               "explain": "Square the given expression to find the second coefficient.",
-              "work": "\\(\\dfrac{z^{2}}{(1-z)^{2}}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
+              "work": "\\(\\dfrac{z^{2}}{(1-z)^{2}}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
             },
             {
               "explain": "Take the imaginary part of z times one minus z to the n.",
@@ -10370,11 +10370,11 @@
             },
             {
               "explain": "The two minus signs make the second term positive.",
-              "work": "\\(\\operatorname{Im}(\\text{2nd})=\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\)"
+              "work": "\\(\\operatorname{Im}(\\text{2nd})=\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
             },
             {
               "explain": "Add the two imaginary parts to reach the result.",
-              "work": "\\(\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\frac{\\theta}{2}}\\quad\\blacksquare\\)"
+              "work": "\\(\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong imaginary part for the first term and no common denominator; C drops terms of the left side; D uses \\(i^{2}=+1\\) (it is \\(-1\\)).",
