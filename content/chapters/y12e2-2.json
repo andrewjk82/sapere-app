@@ -1759,28 +1759,32 @@
             "\\(\\Rightarrow\\)",
             "\\(\\Leftrightarrow\\)"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "The box must hold a LOGICAL CONNECTIVE between two statements (not a quantifier). Decide whether the statement works in ONE direction (\\(\\Rightarrow\\)) or BOTH (\\(\\Leftrightarrow\\)). Notice \\(\\log_{e}y\\) is only defined for \\(y>0\\).",
           "steps": [
             {
-              "explain": "\\(\\forall\\) and \\(\\exists\\) are QUANTIFIERS (“for all”, “there exists”); they cannot sit between two equations. So A and B are out.",
-              "work": "\\(y=e^{x}\\ \\Box\\ x=\\log_{e}y\\)"
+              "explain": "We must decide in which direction each statement implies the other.",
+              "work": "\\(y=e^x\\quad\\boxed{\\ }\\quad x=\\log_ey\\)"
             },
             {
-              "explain": "\\(y=e^{x}\\Rightarrow x=\\log_{e}y\\): taking \\(\\log_{e}\\) of both sides of \\(y=e^{x}\\) gives \\(\\log_{e}y=x\\). Since \\(e^{x}>0\\) for every real \\(x\\), \\(y>0\\) automatically and \\(\\log_{e}y\\) is defined. So the implication holds.",
-              "work": "\\(y=e^{x}\\Rightarrow x=\\log_{e}y\\)"
+              "explain": "Left to right: take the natural log of both sides of the first statement.",
+              "work": "\\(y=e^x\\ \\Rightarrow\\ \\log_ey=x\\)"
             },
             {
-              "explain": "The marking solution chooses \\(\\Rightarrow\\): the statement on the right says “there is an \\(x\\) such that \\(x=\\log_{e}y\\)” and that follows from \\(y=e^{x}\\). The equivalence \\(\\Leftrightarrow\\) is not claimed because the right-hand side is not defined for \\(y\\le0\\) (the two statements do not have the same domain).",
-              "work": ""
+              "explain": "Right to left: raise \\(e\\) to the power of both sides of the second statement.",
+              "work": "\\(x=\\log_ey\\ \\Rightarrow\\ e^x=y\\)"
+            },
+            {
+              "explain": "Both directions are true, so the statements are equivalent.",
+              "work": "\\(y=e^x\\ \\Leftrightarrow\\ x=\\log_ey\\)"
+            },
+            {
+              "explain": "The symbols \\(\\forall\\) and \\(\\exists\\) are quantifiers and cannot join two statements.",
+              "work": "\\(\\Leftrightarrow\\)"
             },
             {
               "explain": "Why not the others: \\(\\forall\\) and \\(\\exists\\) are not connectives; \\(\\Leftrightarrow\\) over-claims for all real \\(y\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
-              "work": ""
+              "work": "\\(\\forall\\) and \\(\\exists\\) are quantifiers, not links between statements. \\(\\Rightarrow\\) is true but incomplete, because the reverse direction is true as well."
             }
           ],
           "keyPoints": [
@@ -1813,27 +1817,27 @@
           "hint": "To negate: swap each quantifier IN ORDER (\\(\\forall\\to\\exists\\), \\(\\exists\\to\\forall\\)) and negate the condition at the end. The negation of “\\(<\\)” is “\\(\\ge\\)” (NOT “\\(>\\)”).",
           "steps": [
             {
-              "explain": "Original: \\(\\forall m\\ \\exists n:\\ \\dfrac{1}{n}-\\dfrac1{n+1}<\\dfrac{1}{m}\\).",
-              "work": "\\(\\forall m\\in\\mathbb Z^{+}\\ \\exists n\\in\\mathbb Z^{+}:\\ \\dfrac{1}{n}-\\dfrac1{n+1}<\\dfrac{1}{m}\\)"
+              "explain": "To negate a quantified statement, swap each quantifier and negate the final condition.",
+              "work": "\\(\\neg(\\forall\\,\\exists\\,P)\\equiv\\exists\\,\\forall\\,\\neg P\\)"
             },
             {
-              "explain": "Negate the outer \\(\\forall\\): becomes \\(\\exists m\\). Negate the inner \\(\\exists\\): becomes \\(\\forall n\\).",
-              "work": "\\(\\exists m\\ \\forall n\\)"
+              "explain": "The first quantifier changes from for all to there exists.",
+              "work": "\\(\\forall m\\ \\to\\ \\exists m\\)"
             },
             {
-              "explain": "Negate the condition: not \\((a<b)\\) means \\(a\\ge b\\) (equal is also “not less than”).",
-              "work": "\\(\\dfrac{1}{n}-\\dfrac1{n+1}\\ge\\dfrac{1}{m}\\)"
+              "explain": "The second changes from there exists to for all.",
+              "work": "\\(\\exists n\\ \\to\\ \\forall n\\)"
             },
             {
-              "explain": "Result.",
-              "work": "\\(\\exists m\\in\\mathbb Z^{+},\\ \\forall n\\in\\mathbb Z^{+}:\\ \\dfrac{1}{n}-\\dfrac{1}{n+1}\\ge\\dfrac{1}{m}\\)"
+              "explain": "The opposite of less than is greater than or equal to.",
+              "work": "\\(\\neg(a<b)\\equiv a\\ge b\\)"
+            },
+            {
+              "explain": "Put the three changes together. The sets do not change.",
+              "work": "\\(\\exists m\\in\\mathbb{Z}^+,\\ \\forall n\\in\\mathbb{Z}^+:\\ \\dfrac1n-\\dfrac{1}{n+1}\\ge\\dfrac1m\\)"
             },
             {
               "explain": "Why not the others: B negates “\\(<\\)” as “\\(>\\)” (misses equality); C keeps the quantifiers unchanged; D changes \\(\\forall n\\) to \\(\\exists n\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1861,20 +1865,28 @@
           "hint": "For a “\\(\\forall m\\ \\exists n\\)” statement: take an ARBITRARY \\(m\\), then EXHIBIT a suitable \\(n\\) (it may depend on \\(m\\)). Try \\(n=m\\) and simplify \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{n(n+1)}\\).",
           "steps": [
             {
-              "explain": "Let \\(m\\) be any positive integer (arbitrary).",
-              "work": "\\(m\\in\\mathbb Z^{+}\\ \\text{arbitrary}\\)"
+              "explain": "We must show that for every \\(m\\) we can choose a suitable \\(n\\). So let \\(m\\) be any positive integer.",
+              "work": "\\(m\\in\\mathbb{Z}^+\\)"
             },
             {
-              "explain": "CHOOSE \\(n=m\\) (a positive integer). Common denominator: \\(\\dfrac{1}{m}-\\dfrac1{m+1}=\\dfrac{(m+1)-m}{m(m+1)}\\).",
-              "work": "\\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{m(m+1)}\\)"
+              "explain": "Choose \\(n\\) to be equal to \\(m\\), which is allowed.",
+              "work": "\\(n=m\\)"
             },
             {
-              "explain": "Compare with \\(\\dfrac{1}{m}\\): \\(m(m+1)=m\\cdot(m+1)>m\\cdot1\\) since \\(m+1>1\\). A bigger denominator gives a smaller fraction.",
-              "work": "\\(\\dfrac{1}{m(m+1)}<\\dfrac{1}{m}\\)"
+              "explain": "Write the difference with a common denominator.",
+              "work": "\\(\\dfrac1m-\\dfrac{1}{m+1}=\\dfrac{(m+1)-m}{m(m+1)}=\\dfrac{1}{m(m+1)}\\)"
             },
             {
-              "explain": "So for every \\(m\\) there is an \\(n\\) (namely \\(n=m\\)) that works: the statement is TRUE. (Its negation from part (i) is therefore false.)",
-              "work": ""
+              "explain": "Since \\(m+1\\) is greater than 1, the denominator is bigger than \\(m\\).",
+              "work": "\\(m(m+1)>m\\)"
+            },
+            {
+              "explain": "A bigger positive denominator gives a smaller fraction.",
+              "work": "\\(\\dfrac{1}{m(m+1)}<\\dfrac1m\\)"
+            },
+            {
+              "explain": "So a suitable \\(n\\) exists for every \\(m\\), and the statement is true.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -1907,19 +1919,27 @@
           "hint": "For \\(P\\Rightarrow Q\\) the CONVERSE is \\(Q\\Rightarrow P\\) (just swap the two parts, do NOT negate). Identify \\(P\\) and \\(Q\\) first.",
           "steps": [
             {
-              "explain": "\\(P\\): “\\(n\\) is composite”. \\(Q\\): “there exists a factor of \\(n\\) not equal to 1 and at most \\(\\sqrt n\\)”. The proposition is \\(P\\Rightarrow Q\\).",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "The converse swaps the two parts of an if-then statement.",
+              "work": "\\(P\\Rightarrow Q\\ \\text{ becomes }\\ Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Converse: swap the parts: \\(Q\\Rightarrow P\\).",
-              "work": "\\(Q\\Rightarrow P:\\ \\text{“If }n\\text{ has a factor}\\ne1\\text{ at most }\\sqrt n,\\text{ then }n\\text{ is composite.”}\\)"
+              "explain": "Name the first part so the working can continue.",
+              "work": "\\(P:\\ n\\ \\text{is composite}\\)"
+            },
+            {
+              "explain": "Name the second part so the working can continue.",
+              "work": "\\(Q:\\ n\\ \\text{has a factor}\\ne1,\\ \\text{at most}\\ \\sqrt n\\)"
+            },
+            {
+              "explain": "Write the second part as the condition.",
+              "work": "\\(\\text{If }Q,\\ \\text{then }P\\)"
+            },
+            {
+              "explain": "In words this gives the converse so the working can continue.",
+              "work": "If there is a factor of n, not 1 and at most the square root of n, then n is composite."
             },
             {
               "explain": "Why not the others: B is the INVERSE (\\(\\neg P\\Rightarrow\\neg Q\\)); C is the CONTRAPOSITIVE (\\(\\neg Q\\Rightarrow\\neg P\\)); D is a different statement.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6826,20 +6846,28 @@
           "hint": "Composite means \\(n=pq\\) with \\(1<p\\le q<n\\) (two factors, both bigger than 1). Take the SMALLER one \\(p\\). If BOTH factors were bigger than \\(\\sqrt n\\), their product would exceed \\(n\\) — impossible. So the smaller factor is \\(\\le\\sqrt n\\).",
           "steps": [
             {
-              "explain": "\\(n\\) composite \\(\\Rightarrow\\) \\(n=pq\\) with integers \\(1<p<n\\), \\(1<q<n\\). Relabel so that \\(p\\le q\\).",
-              "work": "\\(n=pq,\\qquad1<p\\le q<n\\)"
+              "explain": "A composite number can be written as a product of two smaller factors. Let \\(p\\) be the smaller one.",
+              "work": "\\(n=pq,\\quad1<p\\le q<n\\)"
             },
             {
-              "explain": "Suppose (for contradiction) \\(p>\\sqrt n\\). Then \\(q\\ge p>\\sqrt n\\) too.",
-              "work": "\\(pq>\\sqrt n\\cdot\\sqrt n=n\\)"
+              "explain": "Suppose, for contradiction, that the smaller factor is bigger than root \\(n\\).",
+              "work": "\\(p>\\sqrt n\\)"
             },
             {
-              "explain": "But \\(pq=n\\): contradiction. So \\(p\\le\\sqrt n\\).",
-              "work": "\\(1<p\\le\\sqrt n\\)"
+              "explain": "The other factor is at least as big.",
+              "work": "\\(q\\ge p>\\sqrt n\\)"
             },
             {
-              "explain": "So \\(p\\) is a factor of \\(n\\), different from 1, and at most \\(\\sqrt n\\).",
-              "work": ""
+              "explain": "Multiply the two inequalities so the working can continue.",
+              "work": "\\(pq>\\sqrt n\\times\\sqrt n=n\\)"
+            },
+            {
+              "explain": "This contradicts \\(pq=n\\), so the assumption is false.",
+              "work": "\\(p\\le\\sqrt n\\)"
+            },
+            {
+              "explain": "So there is a factor that is not 1 and is at most root \\(n\\).",
+              "work": "\\(1<p\\le\\sqrt n\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9624,23 +9652,27 @@
           "hint": "Look at the STRUCTURE: does the proof start by ASSUMING the opposite of what we want and finish with an impossible result? That is contradiction. A direct proof goes straight from the hypotheses to the conclusion; a contrapositive proof proves \\(\\neg Q\\Rightarrow\\neg P\\).",
           "steps": [
             {
-              "explain": "We want to show \\(\\sqrt2\\) is IRRATIONAL. The proof starts with “Let \\(\\sqrt2=\\dfrac{p}{q}\\) (rational) with NO common factors”: it ASSUMES the opposite (rational).",
-              "work": "\\(\\text{assume }\\sqrt2=\\dfrac{p}{q},\\ \\gcd(p,q)=1\\)"
+              "explain": "The solution begins by supposing the opposite of what it wants to prove.",
+              "work": "\\(\\text{assume }\\sqrt2=\\dfrac{p}{q}\\ \\text{(no common factors)}\\)"
             },
             {
-              "explain": "Derives \\(p\\) even and then \\(q\\) even. So \\(p\\) and \\(q\\) BOTH have the factor 2.",
-              "work": "\\(2\\mid p\\ \\text{and}\\ 2\\mid q\\)"
+              "explain": "Squaring gives an equation between whole numbers.",
+              "work": "\\(p^2=2q^2\\)"
             },
             {
-              "explain": "This contradicts “no common factors”. The assumption is false, so \\(\\sqrt2\\) is irrational. A proof that assumes the negation and reaches a contradiction is a PROOF BY CONTRADICTION.",
-              "work": "\\(\\text{contradiction}\\ \\Rightarrow\\ \\sqrt2\\notin\\mathbb Q\\)"
+              "explain": "So \\(p\\) is even. Writing \\(p=2k\\) then shows that \\(q\\) is even too.",
+              "work": "\\(p=2k\\ \\Rightarrow\\ q^2=2k^2\\)"
+            },
+            {
+              "explain": "Both being even means they share a factor of 2, which breaks the starting assumption.",
+              "work": "\\(2\\mid p,\\ 2\\mid q\\)"
+            },
+            {
+              "explain": "An assumption that leads to an impossibility must be false. This method is proof by contradiction.",
+              "work": "\\(\\sqrt2\\notin\\mathbb{Q}\\)"
             },
             {
               "explain": "Why not the others: it is not direct (it assumes the opposite); not contrapositive (there is no statement \\(P\\Rightarrow Q\\) being replaced); a counter-example would disprove a “for all” claim.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -9674,23 +9706,27 @@
           "hint": "Contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): NEGATE both parts AND swap them. A statement and its contrapositive are logically equivalent.",
           "steps": [
             {
-              "explain": "\\(P\\): \\(n\\) composite; \\(Q\\): \\(\\exists\\) a factor \\(\\ne1\\) that is \\(\\le\\sqrt n\\).",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "The contrapositive negates both parts and swaps their order.",
+              "work": "\\(P\\Rightarrow Q\\ \\text{ becomes }\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "\\(\\neg Q\\): “there does NOT exist a factor of \\(n\\) other than 1 that is at most \\(\\sqrt n\\)”. \\(\\neg P\\): “\\(n\\) is NOT composite”.",
+              "explain": "Negate the second part so the working can continue.",
+              "work": "\\(\\neg Q:\\ \\text{no factor}\\ne1\\ \\text{at most}\\ \\sqrt n\\)"
+            },
+            {
+              "explain": "Negate the first part so the working can continue.",
+              "work": "\\(\\neg P:\\ n\\ \\text{is not composite}\\)"
+            },
+            {
+              "explain": "Join them in the new order so the working can continue.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "This is the prime-testing rule: if no number from 2 up to \\(\\sqrt n\\) divides \\(n\\), then \\(n\\) is prime (or 1).",
-              "work": ""
+              "explain": "A number that is not composite is prime or equal to 1.",
+              "work": "If n has no factor other than 1 that is at most the square root of n, then n is prime or 1."
             },
             {
               "explain": "Why not the others: B is the INVERSE; C is the CONVERSE; D contradicts the proposition (negates only \\(Q\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15423,16 +15459,28 @@
           "hint": "Move 2 to the left side, combine over the common denominator \\(xy\\), and recognise a PERFECT SQUARE: \\(x^{2}-2xy+y^{2}=(x-y)^{2}\\ge0\\). The denominator \\(xy>0\\) (both positive).",
           "steps": [
             {
-              "explain": "Common denominator \\(xy\\).",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}-2=\\dfrac{x^{2}+y^{2}-2xy}{xy}\\)"
+              "explain": "Look at the difference between the two sides and show it cannot be negative.",
+              "work": "\\(\\dfrac xy+\\dfrac yx-2\\)"
             },
             {
-              "explain": "Numerator is a perfect square.",
-              "work": "\\(=\\dfrac{(x-y)^{2}}{xy}\\)"
+              "explain": "Put everything over the common denominator so the working can continue.",
+              "work": "\\(=\\dfrac{x^2+y^2-2xy}{xy}\\)"
             },
             {
-              "explain": "\\((x-y)^{2}\\ge0\\) and \\(xy>0\\), so the fraction is \\(\\ge0\\). Hence \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
-              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\)"
+              "explain": "The top is a perfect square so the working can continue.",
+              "work": "\\(=\\dfrac{(x-y)^2}{xy}\\)"
+            },
+            {
+              "explain": "A square is never negative and \\(xy\\) is positive since both numbers are positive.",
+              "work": "\\(\\dfrac{(x-y)^2}{xy}\\ge0\\)"
+            },
+            {
+              "explain": "Add 2 back to both sides so the working can continue.",
+              "work": "\\(\\dfrac xy+\\dfrac yx\\ge2\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Equality happens only when the two numbers are equal.",
+              "work": "\\(x=y\\)"
             }
           ],
           "keyPoints": [
@@ -15465,23 +15513,27 @@
           "hint": "Expand the product (FOIL): four terms, two of which are \\(\\dfrac{x}{x}=1\\) and \\(\\dfrac{y}{y}=1\\). The other two form \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\), which is at least 2 by part (i).",
           "steps": [
             {
-              "explain": "Expand.",
-              "work": "\\((x+y)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}\\right)=\\dfrac{x}{x}+\\dfrac{x}{y}+\\dfrac{y}{x}+\\dfrac{y}{y}\\)"
+              "explain": "Expand the product, multiplying each term by each term.",
+              "work": "\\((x+y)\\left(\\dfrac1x+\\dfrac1y\\right)=\\dfrac xx+\\dfrac xy+\\dfrac yx+\\dfrac yy\\)"
             },
             {
-              "explain": "\\(\\dfrac{x}{x}=\\dfrac{y}{y}=1\\), leaving \\(2+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)\\).",
-              "work": "\\(=2+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)\\)"
+              "explain": "A number divided by itself is 1.",
+              "work": "\\(=1+\\dfrac xy+\\dfrac yx+1\\)"
             },
             {
-              "explain": "Use part (i): \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
-              "work": "\\(\\ge2+2=4\\)"
+              "explain": "Collect the constants so the working can continue.",
+              "work": "\\(=2+\\left(\\dfrac xy+\\dfrac yx\\right)\\)"
+            },
+            {
+              "explain": "Use the result of part (i) on the bracket.",
+              "work": "\\(\\dfrac xy+\\dfrac yx\\ge2\\)"
+            },
+            {
+              "explain": "Add the two parts so the working can continue.",
+              "work": "\\(\\ge2+2=4\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses only 1 for the sum (it is at least 2); C multiplies instead of adding the four terms; D checks only the equal case \\(x=y\\) (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15515,23 +15567,27 @@
           "hint": "Expand the product of the two 3-term brackets: 9 terms. Three are \\(\\dfrac{x}{x}\\), \\(\\dfrac{y}{y}\\), \\(\\dfrac{z}{z}\\) (each 1). The other six pair up as \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\), \\(\\dfrac{x}{z}+\\dfrac{z}{x}\\), \\(\\dfrac{y}{z}+\\dfrac{z}{y}\\) — each pair is \\(\\ge2\\) by part (i).",
           "steps": [
             {
-              "explain": "Multiply every term of the first bracket by every term of the second: the DIAGONAL terms are \\(1+1+1=3\\).",
-              "work": "\\((x+y+z)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)=3+\\dfrac{x}{y}+\\dfrac{x}{z}+\\dfrac{y}{x}+\\dfrac{y}{z}+\\dfrac{z}{x}+\\dfrac{z}{y}\\)"
+              "explain": "Expand the product. There are nine terms, and three of them equal 1.",
+              "work": "\\((x+y+z)\\left(\\dfrac1x+\\dfrac1y+\\dfrac1z\\right)\\)"
             },
             {
-              "explain": "Group the six remaining terms in RECIPROCAL pairs.",
-              "work": "\\(=3+\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)+\\left(\\dfrac{x}{z}+\\dfrac{z}{x}\\right)+\\left(\\dfrac{y}{z}+\\dfrac{z}{y}\\right)\\)"
+              "explain": "Write the three ones and the six ratios.",
+              "work": "\\(=3+\\dfrac xy+\\dfrac xz+\\dfrac yx+\\dfrac yz+\\dfrac zx+\\dfrac zy\\)"
             },
             {
-              "explain": "Apply part (i) (\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)) to each of the three pairs.",
-              "work": "\\(\\ge3+2+2+2=9\\)"
+              "explain": "Pair each ratio with its reciprocal so the working can continue.",
+              "work": "\\(=3+\\left(\\dfrac xy+\\dfrac yx\\right)+\\left(\\dfrac xz+\\dfrac zx\\right)+\\left(\\dfrac yz+\\dfrac zy\\right)\\)"
+            },
+            {
+              "explain": "By part (i) each pair is at least 2.",
+              "work": "\\(\\ge3+2+2+2\\)"
+            },
+            {
+              "explain": "Add them so the working can continue.",
+              "work": "\\(=9\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\ge1\\) for each pair (it is \\(\\ge2\\)); C wrongly adds three copies of part (ii) (the expression is not a sum of such products); D tests only one case.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22108,35 +22164,35 @@
           "hint": "Induction: BASE case, ASSUME for \\(n=k\\) (\\(=7M\\)), then for \\(n=k+1\\) write \\(8^{k+1}=8\\cdot8^{k}\\) and \\(7^{k+1}=7\\cdot7^{k}\\); SUBSTITUTE \\(8^{k}\\) from the assumption so that everything is a multiple of 7; CONCLUDE.",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=1\\): \\(8^{1}+2\\cdot7^{1}-1=8+14-1=21=7\\times3\\) ✓.",
-              "work": "\\(21=7\\times3\\)"
+              "explain": "Induction needs a base case first. Put \\(n=1\\).",
+              "work": "\\(8+14-1=21=7\\times3\\)"
             },
             {
-              "explain": "ASSUME for some integer \\(k\\ge1\\): \\(8^{k}+2\\cdot7^{k}-1=7M\\), \\(M\\in\\mathbb Z\\). Rearrange to isolate \\(8^{k}\\).",
-              "work": "\\(8^{k}=7M-2\\cdot7^{k}+1\\)"
+              "explain": "Assume the result is true for \\(n=k\\).",
+              "work": "\\(8^k+2\\times7^k-1=7M\\)"
             },
             {
-              "explain": "STEP: \\(n=k+1\\): \\(8^{k+1}+2\\cdot7^{k+1}-1=8\\cdot8^{k}+14\\cdot7^{k}-1\\). Substitute \\(8^{k}\\).",
-              "work": "\\(=8\\left(7M-2\\cdot7^{k}+1\\right)+14\\cdot7^{k}-1\\)"
+              "explain": "Rearrange so that \\(8^k\\) can be replaced later.",
+              "work": "\\(8^k=7M-2\\times7^k+1\\)"
             },
             {
-              "explain": "Expand: \\(56M-16\\cdot7^{k}+8+14\\cdot7^{k}-1=56M-2\\cdot7^{k}+7\\).",
-              "work": "\\(=56M-2\\cdot7^{k}+7\\)"
+              "explain": "Write the expression for \\(n=k+1\\) so the working can continue.",
+              "work": "\\(8^{k+1}+2\\times7^{k+1}-1=8\\times8^k+14\\times7^k-1\\)"
             },
             {
-              "explain": "Every term is a multiple of 7: \\(56M=7(8M)\\); \\(2\\cdot7^{k}=7\\left(2\\cdot7^{k-1}\\right)\\) (\\(k\\ge1\\)); \\(7=7(1)\\).",
-              "work": "\\(=7\\left(8M-2\\cdot7^{k-1}+1\\right)\\)"
+              "explain": "Substitute the assumption so the working can continue.",
+              "work": "\\(8(7M-2\\times7^k+1)+14\\times7^k-1\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); so true for all integers \\(n\\ge1\\).",
-              "work": ""
+              "explain": "Expand and collect like terms so the working can continue.",
+              "work": "\\(56M-2\\times7^k+7\\)"
+            },
+            {
+              "explain": "Every term has a factor of 7, so the result holds for \\(k+1\\) and therefore for all \\(n\\ge1\\).",
+              "work": "\\(7(8M-2\\times7^{k-1}+1)\\)"
             },
             {
               "explain": "Why not the others: B adds \\(8+14\\) (wrong: the new terms are \\(7\\cdot8^{k}\\) and \\(12\\cdot7^{k}\\), not 8 and 14); C is false (multiplying by 8 does not produce the \\(-1\\) term); D uses \\(n=0\\) (outside the statement).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22170,27 +22226,31 @@
           "hint": "Induction with a RECURRENCE: BASE \\(a_{1}\\); ASSUME \\(a_{k}=\\dfrac{2}{k!}\\); use the recurrence for \\(a_{k+1}=\\dfrac{a_{k}}{k+1}\\) (divide by the NEW index \\(k+1\\)) and \\((k+1)\\,k!=(k+1)!\\).",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=1\\): \\(a_{1}=2\\) and \\(\\dfrac{2}{1!}=2\\) ✓.",
-              "work": "\\(a_{1}=2=\\dfrac{2}{1!}\\)"
+              "explain": "Check the first case using the given starting value.",
+              "work": "\\(a_1=2=\\dfrac{2}{1!}\\)"
             },
             {
-              "explain": "ASSUME \\(a_{k}=\\dfrac{2}{k!}\\) for some \\(k\\ge1\\). The recurrence with \\(n=k+1\\): \\(a_{k+1}=\\dfrac{a_{k}}{k+1}\\).",
-              "work": "\\(a_{k+1}=\\dfrac{a_{k}}{k+1}=\\dfrac{2}{k!}\\cdot\\dfrac{1}{k+1}\\)"
+              "explain": "Assume the formula is true for \\(n=k\\).",
+              "work": "\\(a_k=\\dfrac{2}{k!}\\)"
             },
             {
-              "explain": "Use \\((k+1)\\cdot k!=(k+1)!\\).",
-              "work": "\\(a_{k+1}=\\dfrac{2}{(k+1)\\,k!}=\\dfrac{2}{(k+1)!}\\)"
+              "explain": "Use the rule that builds the next term.",
+              "work": "\\(a_{k+1}=\\dfrac{a_k}{k+1}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so \\(a_{n}=\\dfrac{2}{n!}\\) for all \\(n\\ge1\\).",
-              "work": ""
+              "explain": "Substitute the assumption so the working can continue.",
+              "work": "\\(a_{k+1}=\\dfrac{2}{k!\\,(k+1)}\\)"
+            },
+            {
+              "explain": "Use the factorial property so the working can continue.",
+              "work": "\\(k!\\,(k+1)=(k+1)!\\)"
+            },
+            {
+              "explain": "This is the formula for \\(n=k+1\\), so it holds for all \\(n\\ge1\\).",
+              "work": "\\(a_{k+1}=\\dfrac{2}{(k+1)!}\\)"
             },
             {
               "explain": "Why not the others: B divides by \\(k\\) (the recurrence divides by the NEW index \\(k+1\\)); C multiplies instead of divides; D checks only three cases (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22224,31 +22284,31 @@
           "hint": "Induction with a calculus step: (1) BASE \\(n=1\\) from part (i); (2) ASSUME \\(e^{x}\\ge\\dfrac{x^{k}}{k!}\\) for all \\(x\\ge0\\); (3) INTEGRATE both sides from 0 to \\(x\\) (integrating a larger function gives a larger area), using the limit 0 to handle the constant; (4) CONCLUDE.",
           "steps": [
             {
-              "explain": "BASE \\(n=1\\): \\(\\dfrac{x^{1}}{1!}=x\\) and \\(e^{x}>x\\) for \\(x\\ge0\\) by part (i) ✓.",
-              "work": "\\(e^{x}\\ge x\\)"
+              "explain": "Base case \\(n=1\\): this is the result of part (i).",
+              "work": "\\(e^x>x=\\dfrac{x^1}{1!}\\)"
             },
             {
-              "explain": "ASSUME \\(e^{x}\\ge\\dfrac{x^{k}}{k!}\\) for all \\(x\\ge0\\), for some \\(k\\ge1\\). To prove \\(e^{x}\\ge\\dfrac{x^{k+1}}{(k+1)!}\\).",
-              "work": "\\(e^{t}\\ge\\dfrac{t^{k}}{k!}\\quad(t\\ge0)\\)"
+              "explain": "Assume the result for \\(n=k\\), for every \\(t\\) that is zero or more.",
+              "work": "\\(e^t\\ge\\dfrac{t^k}{k!}\\)"
             },
             {
-              "explain": "Integrate both sides from \\(t=0\\) to \\(t=x\\) (if \\(f(t)\\ge g(t)\\) on \\([0,x]\\) then \\(\\int_{0}^{x}f\\ge\\int_{0}^{x}g\\)).",
-              "work": "\\(\\int_{0}^{x}e^{t}dt\\ge\\int_{0}^{x}\\dfrac{t^{k}}{k!}dt\\ \\Rightarrow\\ \\left[e^{t}\\right]_{0}^{x}\\ge\\left[\\dfrac{t^{k+1}}{(k+1)!}\\right]_{0}^{x}\\)"
+              "explain": "Integrate both sides from 0 to \\(x\\). The direction of the inequality is kept.",
+              "work": "\\(\\int_0^xe^t\\,dt\\ge\\int_0^x\\dfrac{t^k}{k!}\\,dt\\)"
             },
             {
-              "explain": "Evaluate: \\(e^{x}-1\\ge\\dfrac{x^{k+1}}{(k+1)!}\\). Add 1: \\(e^{x}\\ge1+\\dfrac{x^{k+1}}{(k+1)!}\\).",
-              "work": "\\(e^{x}\\ge1+\\dfrac{x^{k+1}}{(k+1)!}>\\dfrac{x^{k+1}}{(k+1)!}\\)"
+              "explain": "Evaluate both integrals so the working can continue.",
+              "work": "\\(e^x-1\\ge\\dfrac{x^{k+1}}{(k+1)!}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so \\(e^{x}\\ge\\dfrac{x^{n}}{n!}\\) for all \\(n\\in\\mathbb Z^{+}\\).",
-              "work": ""
+              "explain": "Add 1 to both sides so the working can continue.",
+              "work": "\\(e^x\\ge1+\\dfrac{x^{k+1}}{(k+1)!}\\)"
+            },
+            {
+              "explain": "Dropping the positive 1 gives the result for \\(k+1\\), so it is true for all \\(n\\).",
+              "work": "\\(e^x>\\dfrac{x^{k+1}}{(k+1)!}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B differentiates (the inequality between functions is NOT preserved by differentiation); C multiplies by \\(x\\) but the denominator is wrong; D omits the limits (the lower limit 0 handles the constant, and \\(-1\\) is part of the result).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27427,27 +27487,31 @@
           "hint": "Differentiate: \\(f'(x)=e^{x}-1\\). Show \\(f'(x)>0\\) for \\(x>0\\) (so \\(f\\) is increasing) and find the STARTING value \\(f(0)\\). Increasing from a positive value stays positive.",
           "steps": [
             {
-              "explain": "\\(f(x)=e^{x}-x\\Rightarrow f'(x)=e^{x}-1\\).",
-              "work": "\\(f'(x)=e^{x}-1\\)"
+              "explain": "Differentiate the function to study whether it rises or falls.",
+              "work": "\\(f(x)=e^x-x\\ \\Rightarrow\\ f'(x)=e^x-1\\)"
             },
             {
-              "explain": "For \\(x>0\\): \\(e^{x}>e^{0}=1\\) (exponentials are increasing), so \\(f'(x)>0\\).",
-              "work": "\\(f'(x)>0\\ \\text{for }x>0\\ \\Rightarrow\\ f\\text{ is increasing}\\)"
+              "explain": "For positive \\(x\\) the exponential is larger than 1.",
+              "work": "\\(e^x>e^0=1\\ (x>0)\\)"
             },
             {
-              "explain": "Starting value: \\(f(0)=e^{0}-0=1>0\\).",
-              "work": "\\(f(0)=1>0\\)"
+              "explain": "So the derivative is positive and the function is increasing.",
+              "work": "\\(f'(x)>0\\)"
             },
             {
-              "explain": "\\(f\\) starts at 1 and is increasing, so \\(f(x)\\ge1>0\\) for all \\(x\\ge0\\): \\(e^{x}-x>0\\).",
-              "work": "\\(e^{x}>x\\quad(x\\ge0)\\)"
+              "explain": "Find where it starts so the working can continue.",
+              "work": "\\(f(0)=e^0-0=1>0\\)"
+            },
+            {
+              "explain": "Starting positive and increasing, it stays positive.",
+              "work": "\\(f(x)>0\\ (x\\ge0)\\)"
+            },
+            {
+              "explain": "Rearrange to the required inequality so the working can continue.",
+              "work": "\\(e^x>x\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong derivative (\\(\\dfrac{d}{dx}x=1\\), so \\(f'=e^{x}-1\\)); C forgets the starting value (an increasing function could still be negative); D finds a minimum value 0 (but \\(f(0)=1\\), not 0).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

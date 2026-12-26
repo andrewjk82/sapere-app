@@ -3441,31 +3441,35 @@
           "hint": "\\(u^{2}=4-x^{2}\\) gives \\(2u\\,du=-2x\\,dx\\), i.e. \\(x\\,dx=-u\\,du\\). Split \\(x^{3}\\,dx=x^{2}\\cdot x\\,dx\\) and replace \\(x^{2}=4-u^{2}\\). Change the LIMITS: \\(x=0\\to u=2\\); \\(x=2\\to u=0\\).",
           "steps": [
             {
-              "explain": "Differentiate \\(u^{2}=4-x^{2}\\): \\(2u\\,du=-2x\\,dx\\Rightarrow x\\,dx=-u\\,du\\). Also \\(x^{2}=4-u^{2}\\) and \\(\\sqrt{4-x^{2}}=u\\). Limits: \\(x=0\\Rightarrow u=2\\); \\(x=2\\Rightarrow u=0\\).",
-              "work": "\\(\\int_{0}^{2}x^{3}\\sqrt{4-x^{2}}dx=\\int_{x=0}^{x=2}x^{2}\\cdot u\\cdot x\\,dx\\)"
+              "explain": "Use the substitution to remove the square root.",
+              "work": "\\(u^2=4-x^2,\\quad u=\\sqrt{4-x^2}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(=\\int_{u=2}^{u=0}\\left(4-u^{2}\\right)u\\left(-u\\,du\\right)=\\int_{2}^{0}-\\left(4u^{2}-u^{4}\\right)du\\)"
+              "explain": "Differentiate both sides to replace \\(x\\,dx\\) so the working can continue.",
+              "work": "\\(2u\\,du=-2x\\,dx\\ \\Rightarrow\\ x\\,dx=-u\\,du\\)"
             },
             {
-              "explain": "Swap the limits to remove the minus: \\(\\int_{2}^{0}-(\\cdots)=\\int_{0}^{2}(\\cdots)\\).",
-              "work": "\\(=\\int_{0}^{2}\\left(4u^{2}-u^{4}\\right)du\\)"
+              "explain": "Change the limits: put each \\(x\\) into \\(u\\).",
+              "work": "\\(x=0\\Rightarrow u=2,\\quad x=2\\Rightarrow u=0\\)"
             },
             {
-              "explain": "Integrate: \\(\\dfrac{4u^{3}}{3}-\\dfrac{u^{5}}{5}\\). Limits \\(0\\) to \\(2\\): \\(\\dfrac{4\\cdot8}{3}-\\dfrac{32}{5}\\).",
-              "work": "\\(=\\dfrac{32}{3}-\\dfrac{32}{5}=\\dfrac{160-96}{15}\\)"
+              "explain": "Write \\(x^3\\,dx\\) as \\(x^2\\) times \\(x\\,dx\\) and substitute.",
+              "work": "\\(\\int_2^0(4-u^2)\\,u\\,(-u\\,du)\\)"
             },
             {
-              "explain": "Result.",
-              "work": "\\(=\\dfrac{64}{15}\\)"
+              "explain": "Use the minus sign to swap the limits.",
+              "work": "\\(\\int_0^2(4u^2-u^4)\\,du\\)"
+            },
+            {
+              "explain": "Integrate with the power rule so the working can continue.",
+              "work": "\\(\\left[\\dfrac{4u^3}{3}-\\dfrac{u^5}{5}\\right]_0^2\\)"
+            },
+            {
+              "explain": "Substitute the limits so the working can continue.",
+              "work": "\\(\\dfrac{32}{3}-\\dfrac{32}{5}=\\dfrac{64}{15}\\)"
             },
             {
               "explain": "Why not the others: \\(\\dfrac{32}{15}\\) halves the answer; \\(\\dfrac{128}{15}\\) doubles it; \\(\\dfrac{8}{3}\\) comes from a wrong antiderivative.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15540,23 +15544,27 @@
           "hint": "Write the denominator as \\(\\sqrt{a^{2}-u^{2}}\\): here \\(1-4x^{2}=1^{2}-(2x)^{2}\\), so \\(u=2x\\) and \\(du=2\\,dx\\). The factor 2 from the chain rule gives a \\(\\dfrac{1}{2}\\) in front.",
           "steps": [
             {
-              "explain": "\\(1-4x^{2}=1-(2x)^{2}\\). Let \\(u=2x\\), so \\(du=2\\,dx\\) and \\(dx=\\dfrac12du\\).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{2}\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
+              "explain": "The integrand looks like the inverse sine form, but with \\(4x^2\\) instead of \\(x^2\\).",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{1-u^2}}=\\sin^{-1}u+C\\)"
             },
             {
-              "explain": "Standard integral \\(\\int\\dfrac{du}{\\sqrt{1-u^{2}}}=\\sin^{-1}u\\).",
-              "work": "\\(=\\dfrac{1}{2}\\sin^{-1}u+C=\\dfrac{1}{2}\\sin^{-1}(2x)+C\\)"
+              "explain": "Write \\(4x^2\\) as a square so we can substitute.",
+              "work": "\\(4x^2=(2x)^2,\\quad u=2x\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\dfrac{1}{2}\\sin^{-1}2x=\\dfrac{1}{2}\\cdot\\dfrac{2}{\\sqrt{1-4x^{2}}}=\\dfrac{1}{\\sqrt{1-4x^{2}}}\\) ✓.",
-              "work": ""
+              "explain": "Differentiate to replace \\(dx\\) so the working can continue.",
+              "work": "\\(du=2\\,dx\\ \\Rightarrow\\ dx=\\dfrac{1}{2}du\\)"
+            },
+            {
+              "explain": "Substitute into the integral so the working can continue.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{du}{\\sqrt{1-u^2}}\\)"
+            },
+            {
+              "explain": "Integrate, then put \\(x\\) back so the working can continue.",
+              "work": "\\(\\dfrac{1}{2}\\sin^{-1}u+C=\\dfrac{1}{2}\\sin^{-1}2x+C\\)"
             },
             {
               "explain": "Why not the others: A and C divide \\(x\\) by 2 (they would come from \\(\\sqrt{4-x^{2}}\\)); D forgets the \\(\\dfrac{1}{2}\\) from the chain rule.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -15590,31 +15598,35 @@
           "hint": "Factor the cubic by grouping, then partial fractions \\(\\dfrac{A}{x+1}+\\dfrac{Bx+C}{x^{2}+1}\\). Split \\(\\dfrac{1-x}{x^{2}+1}\\) into \\(\\dfrac{1}{x^{2}+1}\\) (gives \\(\\tan^{-1}x\\)) and \\(-\\dfrac{x}{x^{2}+1}\\) (gives \\(-\\dfrac{1}{2}\\ln(x^{2}+1)\\)).",
           "steps": [
             {
-              "explain": "Group: \\(x^{3}+x^{2}+x+1=x^{2}(x+1)+1(x+1)\\).",
-              "work": "\\(x^{3}+x^{2}+x+1=(x+1)\\left(x^{2}+1\\right)\\)"
+              "explain": "Factorise the denominator by grouping so the working can continue.",
+              "work": "\\(x^3+x^2+x+1=x^2(x+1)+(x+1)=(x+1)(x^2+1)\\)"
             },
             {
-              "explain": "Partial fractions: \\(2=A\\left(x^{2}+1\\right)+(Bx+C)(x+1)\\). \\(x=-1\\): \\(2=2A\\), \\(A=1\\). \\(x^{2}\\): \\(0=A+B\\), \\(B=-1\\). Constants: \\(2=A+C\\), \\(C=1\\).",
-              "work": "\\(\\dfrac{2}{(x+1)\\left(x^{2}+1\\right)}=\\dfrac{1}{x+1}+\\dfrac{1-x}{x^{2}+1}\\)"
+              "explain": "Set up partial fractions. The quadratic factor needs a linear numerator.",
+              "work": "\\(\\dfrac{2}{(x+1)(x^2+1)}=\\dfrac{A}{x+1}+\\dfrac{Bx+C}{x^2+1}\\)"
             },
             {
-              "explain": "Split the second fraction: \\(\\dfrac{1}{x^{2}+1}-\\dfrac{x}{x^{2}+1}\\).",
-              "work": "\\(\\int\\left[\\dfrac{1}{x+1}+\\dfrac{1}{x^{2}+1}-\\dfrac{x}{x^{2}+1}\\right]dx\\)"
+              "explain": "Multiply by the denominator so the working can continue.",
+              "work": "\\(2=A(x^2+1)+(Bx+C)(x+1)\\)"
             },
             {
-              "explain": "Integrate: \\(\\ln|x+1|\\); \\(\\tan^{-1}x\\); \\(-\\dfrac{1}{2}\\ln\\left(x^{2}+1\\right)\\) (the numerator \\(x\\) is half of the derivative \\(2x\\)).",
-              "work": "\\(=\\ln|x+1|+\\tan^{-1}x-\\dfrac{1}{2}\\ln\\left(x^{2}+1\\right)+C\\)"
+              "explain": "Put \\(x=-1\\) to find \\(A\\), then compare coefficients.",
+              "work": "\\(A=1,\\quad A+B=0\\Rightarrow B=-1,\\quad A+C=2\\Rightarrow C=1\\)"
             },
             {
-              "explain": "Combine the logs: \\(\\ln|x+1|-\\ln\\sqrt{x^{2}+1}=\\ln\\left|\\dfrac{x+1}{\\sqrt{x^{2}+1}}\\right|\\).",
-              "work": "\\(=\\ln\\left|\\dfrac{x+1}{\\sqrt{x^{2}+1}}\\right|+\\tan^{-1}x+C\\)"
+              "explain": "Split into three simple integrals so the working can continue.",
+              "work": "\\(\\int\\left(\\dfrac{1}{x+1}+\\dfrac{1}{x^2+1}-\\dfrac{x}{x^2+1}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate each part so the working can continue.",
+              "work": "\\(\\ln|x+1|+\\tan^{-1}x-\\dfrac12\\ln(x^2+1)+C\\)"
+            },
+            {
+              "explain": "Combine the logarithms so the working can continue.",
+              "work": "\\(\\ln\\left|\\dfrac{x+1}{\\sqrt{x^2+1}}\\right|+\\tan^{-1}x+C\\)"
             },
             {
               "explain": "Why not the others: B factors wrongly (the cubic is not \\((x+1)^{3}\\)); C has wrong coefficients \\(B,C\\); D forgets the \\(\\dfrac{1}{x^{2}+1}\\) part.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15648,23 +15660,31 @@
           "hint": "Evaluate \\(F(2)-F\\left(\\dfrac{1}{2}\\right)\\). The logarithm terms are EQUAL at \\(x=2\\) and \\(x=\\dfrac{1}{2}\\), so they cancel. Then combine \\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\) with the formula \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\).",
           "steps": [
             {
-              "explain": "At \\(x=2\\): \\(\\dfrac{x+1}{\\sqrt{x^{2}+1}}=\\dfrac{3}{\\sqrt5}\\). At \\(x=\\dfrac{1}{2}\\): \\(\\dfrac{\\dfrac{3}{2}}{\\sqrt{\\dfrac{5}{4}}}=\\dfrac{\\dfrac{3}{2}}{\\dfrac{\\sqrt5}{2}}=\\dfrac{3}{\\sqrt5}\\). The SAME value, so the logs cancel in \\(F(2)-F\\left(\\dfrac{1}{2}\\right)\\).",
-              "work": "\\(\\ln\\dfrac{3}{\\sqrt5}-\\ln\\dfrac{3}{\\sqrt5}=0\\)"
+              "explain": "Use the antiderivative from part (i) with these limits.",
+              "work": "\\(F(x)=\\ln\\left|\\dfrac{x+1}{\\sqrt{x^2+1}}\\right|+\\tan^{-1}x\\)"
             },
             {
-              "explain": "Remaining: \\(\\tan^{-1}2-\\tan^{-1}\\dfrac{1}{2}\\). Let \\(A=\\tan^{-1}2\\) (\\(\\tan A=2\\)) and \\(B=\\tan^{-1}\\dfrac{1}{2}\\) (\\(\\tan B=\\dfrac{1}{2}\\)).",
-              "work": "\\(\\tan(A-B)=\\dfrac{2-\\dfrac{1}{2}}{1+2\\cdot\\dfrac{1}{2}}=\\dfrac{\\dfrac{3}{2}}{2}=\\dfrac{3}{4}\\)"
+              "explain": "Evaluate at the upper limit so the working can continue.",
+              "work": "\\(F(2)=\\ln\\dfrac{3}{\\sqrt5}+\\tan^{-1}2\\)"
             },
             {
-              "explain": "\\(A-B\\) is between 0 and \\(\\dfrac\\pi2\\) (\\(2>\\dfrac{1}{2}\\)), so \\(A-B=\\tan^{-1}\\dfrac{3}{4}\\).",
-              "work": "\\(\\int_{\\frac12}^{2}\\dfrac{2\\,dx}{x^{3}+x^{2}+x+1}=\\tan^{-1}\\left(\\dfrac{3}{4}\\right)\\)"
+              "explain": "Evaluate at the lower limit and simplify the log.",
+              "work": "\\(F\\left(\\dfrac12\\right)=\\ln\\dfrac{3/2}{\\sqrt5/2}+\\tan^{-1}\\dfrac12=\\ln\\dfrac{3}{\\sqrt5}+\\tan^{-1}\\dfrac12\\)"
+            },
+            {
+              "explain": "Subtract. The logarithms cancel so the working can continue.",
+              "work": "\\(\\tan^{-1}2-\\tan^{-1}\\dfrac12\\)"
+            },
+            {
+              "explain": "Use the tangent of a difference so the working can continue.",
+              "work": "\\(\\tan(A-B)=\\dfrac{2-\\frac12}{1+2\\times\\frac12}=\\dfrac34\\)"
+            },
+            {
+              "explain": "The difference is an acute angle, so it equals the inverse tangent.",
+              "work": "\\(\\tan^{-1}\\dfrac34\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B ADDS the two \\(\\tan^{-1}\\) terms (it is a SUBTRACTION); C computes \\(\\tan(A-B)\\) wrongly; D claims the logs do not cancel (they are equal).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19052,27 +19072,31 @@
           "hint": "Write \\(\\tan^{-1}x=1\\times\\tan^{-1}x\\) and integrate BY PARTS with \\(u=\\tan^{-1}x\\), \\(v'=1\\) (so \\(v=x\\)). The new integral \\(\\int\\dfrac{x}{1+x^{2}}dx\\) has numerator \\(=\\dfrac{1}{2}\\) of the derivative of the denominator.",
           "steps": [
             {
-              "explain": "Parts: \\(u=\\tan^{-1}x\\Rightarrow u'=\\dfrac{1}{1+x^{2}}\\); \\(v'=1\\Rightarrow v=x\\).",
-              "work": "\\(\\int_{0}^{1}\\tan^{-1}x\\,dx=\\left[x\\tan^{-1}x\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\)"
+              "explain": "The inverse tangent cannot be integrated directly, so use integration by parts.",
+              "work": "\\(\\int u\\,dv=uv-\\int v\\,du\\)"
             },
             {
-              "explain": "Boundary term: \\(1\\cdot\\tan^{-1}1-0=\\dfrac\\pi4\\).",
-              "work": "\\(\\left[x\\tan^{-1}x\\right]_{0}^{1}=\\dfrac\\pi4\\)"
+              "explain": "Choose the two parts so the working can continue.",
+              "work": "\\(u=\\tan^{-1}x,\\ dv=dx\\ \\Rightarrow\\ du=\\dfrac{dx}{1+x^2},\\ v=x\\)"
             },
             {
-              "explain": "\\(\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\). Limits: \\(\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Substitute into the rule so the working can continue.",
+              "work": "\\(\\left[x\\tan^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{1+x^2}dx\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\approx0.439\\)"
+              "explain": "Evaluate the first part so the working can continue.",
+              "work": "\\(1\\times\\tan^{-1}1-0=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "In the second part the top is half the derivative of the bottom, so it gives a logarithm.",
+              "work": "\\(\\int_0^1\\dfrac{x}{1+x^2}dx=\\left[\\dfrac12\\ln(1+x^2)\\right]_0^1=\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Subtract the second part so the working can continue.",
+              "work": "\\(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign; C forgets the \\(\\dfrac{1}{2}\\); D has \\(\\tan^{-1}1=\\dfrac\\pi2\\) (it is \\(\\dfrac\\pi4\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22764,27 +22788,31 @@
           "hint": "Compare the INTEGRANDS on \\(\\left[0,\\dfrac\\pi4\\right]\\): there \\(0<\\sin x<\\cos x<1\\). Multiply inequalities carefully. Or evaluate each integral exactly (\\(\\sin^{2}x=\\dfrac{1-\\cos2x}{2}\\) etc.).",
           "steps": [
             {
-              "explain": "On \\(0<x<\\dfrac\\pi4\\): \\(0<\\sin x<\\cos x<1\\).",
-              "work": "\\(0<\\sin x<\\cos x<1\\)"
+              "explain": "All four integrals have the same limits, so the smallest integrand gives the smallest value.",
+              "work": "\\(0\\le x\\le\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Multiply \\(\\sin x<\\cos x\\) by \\(\\sin x>0\\): \\(\\sin^{2}x<\\sin x\\cos x\\). Multiply by \\(\\cos x\\): \\(\\sin x\\cos x<\\cos^{2}x\\).",
-              "work": "\\(\\sin^{2}x<\\sin x\\cos x<\\cos^{2}x\\)"
+              "explain": "On this interval sine is never bigger than cosine.",
+              "work": "\\(0\\le\\sin x\\le\\cos x\\)"
             },
             {
-              "explain": "\\(\\sin x\\tan x=\\dfrac{\\sin^{2}x}{\\cos x}\\). Since \\(0<\\cos x<1\\), dividing by \\(\\cos x\\) makes it BIGGER: \\(\\dfrac{\\sin^{2}x}{\\cos x}>\\sin^{2}x\\).",
-              "work": "\\(\\sin x\\tan x>\\sin^{2}x\\)"
+              "explain": "Multiply through by \\(\\sin x\\), then by \\(\\cos x\\).",
+              "work": "\\(\\sin^2x\\le\\sin x\\cos x\\le\\cos^2x\\)"
             },
             {
-              "explain": "So \\(\\sin^{2}x\\) is the smallest integrand on the whole interval; its integral is the smallest. Exact values: \\(\\text{(A)}=\\dfrac\\pi8-\\dfrac{1}{4}\\approx0.143\\); (D) \\(=\\ln(\\sqrt2+1)-\\dfrac{\\sqrt2}{2}\\approx0.174\\); (C) \\(=0.25\\); (B) \\(\\approx0.643\\).",
-              "work": "\\(\\int_{0}^{\\frac\\pi4}\\sin^{2}x\\,dx\\ \\text{is the smallest}\\)"
+              "explain": "Compare with the fourth option. Tangent is sine over cosine, and cosine is at most 1.",
+              "work": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\ge\\sin x\\)"
+            },
+            {
+              "explain": "So the fourth integrand is also at least as big as sine squared.",
+              "work": "\\(\\sin x\\tan x\\ge\\sin^2x\\)"
+            },
+            {
+              "explain": "Therefore sine squared has the smallest integral.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\sin^2x\\,dx\\)"
             },
             {
               "explain": "Why not the others: (B), (C), (D) each have a larger integrand than \\(\\sin^{2}x\\) at every point of \\(\\left(0,\\dfrac\\pi4\\right)\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

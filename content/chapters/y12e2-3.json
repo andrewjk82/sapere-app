@@ -1455,23 +1455,27 @@
           "hint": "Each CONJUGATE PAIR \\(p\\pm qi\\) gives a real quadratic \\(x^{2}-2p\\,x+\\left(p^{2}+q^{2}\\right)\\) (sum of roots \\(=2p\\), product \\(=p^{2}+q^{2}\\)). Multiply the two quadratics to check.",
           "steps": [
             {
-              "explain": "Pair \\(-2\\pm4i\\): sum \\(=-4\\), product \\(=(-2)^{2}+4^{2}=20\\). Quadratic: \\(x^{2}-(\\text{sum})x+\\text{product}\\).",
-              "work": "\\(x^{2}+4x+20\\)"
+              "explain": "For real coefficients, roots come in conjugate pairs. Each pair makes one quadratic.",
+              "work": "\\((x-\\alpha)(x-\\bar\\alpha)=x^2-2\\,\\mathrm{Re}(\\alpha)x+|\\alpha|^2\\)"
             },
             {
-              "explain": "Pair \\(-6\\pm2i\\): sum \\(=-12\\), product \\(=36+4=40\\).",
-              "work": "\\(x^{2}+12x+40\\)"
+              "explain": "Use the pair \\(-2\\pm4i\\) so the working can continue.",
+              "work": "\\(x^2-2(-2)x+(4+16)=x^2+4x+20\\)"
             },
             {
-              "explain": "Check by expanding: \\(\\left(x^{2}+4x+20\\right)\\left(x^{2}+12x+40\\right)=x^{4}+12x^{3}+40x^{2}+4x^{3}+48x^{2}+160x+20x^{2}+240x+800\\).",
-              "work": "\\(=x^{4}+16x^{3}+108x^{2}+400x+800\\ \\checkmark\\)"
+              "explain": "Use the pair \\(-6\\pm2i\\) so the working can continue.",
+              "work": "\\(x^2-2(-6)x+(36+4)=x^2+12x+40\\)"
+            },
+            {
+              "explain": "Multiply the quadratics to form the polynomial.",
+              "work": "\\(P(x)=(x^2+4x+20)(x^2+12x+40)\\)"
+            },
+            {
+              "explain": "Check the constant term and the coefficient of \\(x^3\\).",
+              "work": "\\(20\\times40=800,\\quad4+12=16\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of the middle terms (roots would be positive); C uses \\(16\\) and \\(36\\) (squares of the real parts only); D uses \\(x^{2}+6x+10\\) (the sum of roots is \\(-12\\), not \\(-6\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
