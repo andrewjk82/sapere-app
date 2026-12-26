@@ -320,19 +320,24 @@
               "hint": "Show LM is a multiple of MN.",
               "steps": [
                 {
-                  "explain": "Find \\(\\overrightarrow{LM}\\).",
-                  "work": "\\(\\overrightarrow{LM}=(7+5)\\mathbf{i}+(-2-6)\\mathbf{j}+(-1+5)\\mathbf{k}=12\\mathbf{i}-8\\mathbf{j}+4\\mathbf{k}\\)"
+                  "explain": "Find the vector from L to M.",
+                  "work": "\\(\\overrightarrow{LM}=(12,-8,4)\\)"
                 },
                 {
-                  "explain": "Find \\(\\overrightarrow{MN}\\).",
-                  "work": "\\(\\overrightarrow{MN}=(10-7)\\mathbf{i}+(-4+2)\\mathbf{j}+(0+1)\\mathbf{k}=3\\mathbf{i}-2\\mathbf{j}+\\mathbf{k}\\)"
+                  "explain": "Find the vector from M to N.",
+                  "work": "\\(\\overrightarrow{MN}=(3,-2,1)\\)"
                 },
                 {
-                  "explain": "Compare.",
-                  "work": "\\(\\overrightarrow{LM}=4\\left(3\\mathbf{i}-2\\mathbf{j}+\\mathbf{k}\\right)=4\\overrightarrow{MN}\\)"
+                  "explain": "Compare the two vectors by scale.",
+                  "work": "\\((12,-8,4)=4(3,-2,1)\\)"
                 },
                 {
-                  "explain": "The vectors are parallel and share the point \\(M\\), so \\(L\\), \\(M\\), \\(N\\) lie on one line."
+                  "explain": "So the vectors are parallel.",
+                  "work": "\\(\\overrightarrow{LM}\\parallel\\overrightarrow{MN}\\)"
+                },
+                {
+                  "explain": "They share the point M, so collinear.",
+                  "work": "\\(L,M,N\\ \\text{collinear}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -360,11 +365,24 @@
               "hint": "Use LM = 4MN.",
               "steps": [
                 {
-                  "explain": "From (i), \\(\\overrightarrow{LM}=4\\overrightarrow{MN}\\): \\(LM\\) is 4 times as long as \\(MN\\), in the same direction.",
+                  "explain": "Use the scale factor from part one.",
+                  "work": "\\(\\overrightarrow{LM}=4\\overrightarrow{MN}\\)"
+                },
+                {
+                  "explain": "Lengths are in the same ratio.",
+                  "work": "\\(LM=4\\,MN\\)"
+                },
+                {
+                  "explain": "M lies between L and N.",
+                  "work": "\\(\\overrightarrow{LM}\\ \\text{and}\\ \\overrightarrow{MN}\\ \\text{same direction}\\)"
+                },
+                {
+                  "explain": "So the ratio of the parts is four to one.",
                   "work": "\\(LM:MN=4:1\\)"
                 },
                 {
-                  "explain": "So \\(M\\) divides \\(LN\\) internally in the ratio \\(4:1\\)."
+                  "explain": "State the ratio in which M divides LN.",
+                  "work": "\\(4:1\\)"
                 }
               ],
               "xp": 1,
@@ -410,12 +428,24 @@
               "hint": "Point (−3, 5, −1) + λ × PQ.",
               "steps": [
                 {
-                  "explain": "Direction: parallel to \\(PQ\\).",
-                  "work": "\\(\\overrightarrow{PQ}=\\begin{pmatrix}5\\\\ 0\\\\ 2\\end{pmatrix}-\\begin{pmatrix}3\\\\ 1\\\\ -1\\end{pmatrix}=\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\)"
+                  "explain": "The line is parallel to the join of P and Q.",
+                  "work": "\\(d=\\overrightarrow{PQ}\\)"
                 },
                 {
-                  "explain": "Line through \\((-3,5,-1)\\) with that direction.",
-                  "work": "\\(\\mathbf{r}=\\begin{pmatrix}-3\\\\ 5\\\\ -1\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\)"
+                  "explain": "Subtract the coordinates of P from Q.",
+                  "work": "\\(d=(5-3,\\,0-1,\\,2-(-1))\\)"
+                },
+                {
+                  "explain": "Simplify the direction vector.",
+                  "work": "\\(d=(2,-1,3)\\)"
+                },
+                {
+                  "explain": "Use the given point as the start.",
+                  "work": "\\(a=(-3,5,-1)\\)"
+                },
+                {
+                  "explain": "Write the vector equation.",
+                  "work": "\\(r=(-3,5,-1)+\\lambda(2,-1,3)\\)"
                 }
               ],
               "xp": 1,
@@ -448,15 +478,24 @@
               "hint": "Find λ from one component and check the others.",
               "steps": [
                 {
-                  "explain": "Find \\(\\lambda\\) from the first component.",
-                  "work": "\\(-3+2\\lambda=7\\ \\Rightarrow\\ \\lambda=5\\)"
+                  "explain": "Equate the first components.",
+                  "work": "\\(-3+2\\lambda=7\\)"
                 },
                 {
-                  "explain": "Check the other components with \\(\\lambda=5\\).",
-                  "work": "\\(y=5-5=0\\ \\checkmark,\\qquad z=-1+3(5)=14\\ \\checkmark\\)"
+                  "explain": "Solve for the parameter.",
+                  "work": "\\(\\lambda=5\\)"
                 },
                 {
-                  "explain": "One value of \\(\\lambda\\) gives all three coordinates, so the point is on the line."
+                  "explain": "Check the second component.",
+                  "work": "\\(5-5=0\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "Check the third component.",
+                  "work": "\\(-1+3(5)=14\\ \\checkmark\\)"
+                },
+                {
+                  "explain": "All three agree, so the point is on the line.",
+                  "work": "\\((7,0,14)\\ \\text{lies on line}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -18477,23 +18516,28 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Let \\(\\mathbf{r}(t)=\\left(1-\\sqrt{a}\\cos t\\right)\\mathbf{i}+\\left(1-\\frac1b\\sin t\\right)\\mathbf{j}\\) for \\(t\\ge0\\) and \\(a,b\\in R^+\\) be the path of a particle moving in the Cartesian plane.\n\nThe path of the particle will always be a circle if",
+          "stem": "Let \\(\\mathbf{r}(t)=\\left(1-\\sqrt{a}\\cos t\\right)\\mathbf{i}+\\left(1-\\dfrac1b\\sin t\\right)\\mathbf{j}\\) for \\(t\\ge0\\) and \\(a,b\\in R^+\\) be the path of a particle moving in the Cartesian plane.\n\nThe path of the particle will always be a circle if",
           "hint": "Eliminate t with cos²t + sin²t = 1, then make the two coefficients equal.",
           "steps": [
             {
-              "explain": "Write the two components and make \\(\\cos t\\) and \\(\\sin t\\) the subjects.",
-              "work": "\\(x=1-\\sqrt{a}\\cos t\\Rightarrow\\cos t=\\frac{1-x}{\\sqrt a},\\qquad y=1-\\frac1b\\sin t\\Rightarrow\\sin t=b(1-y)\\)"
+              "explain": "Write x and y from the position vector.",
+              "work": "\\(x=1-\\sqrt a\\cos t,\\quad y=1-\\dfrac{1}{b}\\sin t\\)"
             },
             {
-              "explain": "Use \\(\\cos^2t+\\sin^2t=1\\).",
-              "work": "\\(\\frac{(1-x)^2}{a}+b^2(1-y)^2=1\\)"
+              "explain": "Make cosine and sine the subjects.",
+              "work": "\\(\\cos t=\\dfrac{1-x}{\\sqrt a},\\quad\\sin t=b(1-y)\\)"
             },
             {
-              "explain": "This is a circle (centre \\((1,1)\\)) only when the coefficients of the two squares are equal.",
-              "work": "\\(\\frac1a=b^2\\ \\Rightarrow\\ ab^2=1\\)"
+              "explain": "Use the Pythagorean identity.",
+              "work": "\\(\\dfrac{(1-x)^{2}}{a}+b^{2}(1-y)^{2}=1\\)"
             },
             {
-              "explain": "Then the radius is \\(\\sqrt a\\). Otherwise the path is an ellipse."
+              "explain": "A circle needs equal coefficients.",
+              "work": "\\(\\dfrac{1}{a}=b^{2}\\)"
+            },
+            {
+              "explain": "Rearrange this condition.",
+              "work": "\\(ab^{2}=1\\)"
             }
           ],
           "xp": 1,
@@ -19907,23 +19951,24 @@
           "hint": "proj_b a = (a·b / b·b) b.",
           "steps": [
             {
-              "explain": "The projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\) points along \\(\\mathbf{b}\\).",
-              "work": "\\(\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\,\\mathbf{b}\\)"
+              "explain": "The projection of a onto b has a formula.",
+              "work": "\\(\\text{proj}_{b}a=\\dfrac{a\\cdot b}{b\\cdot b}\\,b\\)"
             },
             {
-              "explain": "Dot product, term by term.",
-              "work": "\\(\\mathbf{a}\\cdot\\mathbf{b}=(2)(3)+(-5)(-1)+(10)(-5)=6+5-50=-39\\)"
+              "explain": "Take the scalar product of the vectors.",
+              "work": "\\(a\\cdot b=6+5-50=-39\\)"
             },
             {
-              "explain": "\\(\\mathbf{b}\\cdot\\mathbf{b}=|\\mathbf{b}|^2\\).",
-              "work": "\\(\\mathbf{b}\\cdot\\mathbf{b}=3^2+(-1)^2+(-5)^2=9+1+25=35\\)"
+              "explain": "Find the square of the length of b.",
+              "work": "\\(b\\cdot b=9+1+25=35\\)"
             },
             {
-              "explain": "Put it together.",
-              "work": "\\(\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=-\\frac{39}{35}\\left(3\\mathbf{i}-\\mathbf{j}-5\\mathbf{k}\\right)\\)"
+              "explain": "Substitute both values.",
+              "work": "\\(\\text{proj}_{b}a=-\\dfrac{39}{35}b\\)"
             },
             {
-              "explain": "C divides by \\(|\\mathbf{b}|=\\sqrt{35}\\) instead of \\(|\\mathbf{b}|^2\\); A and B project onto \\(\\mathbf{a}\\) instead."
+              "explain": "Write b in component form.",
+              "work": "\\(-\\dfrac{39}{35}(3i-j-5k)\\)"
             }
           ],
           "xp": 1,
@@ -19934,10 +19979,10 @@
             "number": "7"
           },
           "options": [
-            "\\(-\\frac{13}{\\sqrt{43}}\\left(2\\mathbf{i}-5\\mathbf{j}+10\\mathbf{k}\\right)\\)",
-            "\\(-\\frac{13}{43}\\left(2\\mathbf{i}-5\\mathbf{j}+10\\mathbf{k}\\right)\\)",
-            "\\(-\\frac{39}{\\sqrt{35}}\\left(3\\mathbf{i}-\\mathbf{j}-5\\mathbf{k}\\right)\\)",
-            "\\(-\\frac{39}{35}\\left(3\\mathbf{i}-\\mathbf{j}-5\\mathbf{k}\\right)\\)"
+            "\\(-\\dfrac{13}{\\sqrt{43}}\\left(2\\mathbf{i}-5\\mathbf{j}+10\\mathbf{k}\\right)\\)",
+            "\\(-\\dfrac{13}{43}\\left(2\\mathbf{i}-5\\mathbf{j}+10\\mathbf{k}\\right)\\)",
+            "\\(-\\dfrac{39}{\\sqrt{35}}\\left(3\\mathbf{i}-\\mathbf{j}-5\\mathbf{k}\\right)\\)",
+            "\\(-\\dfrac{39}{35}\\left(3\\mathbf{i}-\\mathbf{j}-5\\mathbf{k}\\right)\\)"
           ],
           "answer": 3,
           "keyPoints": [
@@ -19967,12 +20012,24 @@
               "hint": "AB = B − A.",
               "steps": [
                 {
-                  "explain": "End minus start.",
-                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=(0-4)\\mathbf{i}+(-1+2)\\mathbf{j}+(4+3)\\mathbf{k}\\)"
+                  "explain": "The vector from A to B is B minus A.",
+                  "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=-4\\mathbf{i}+\\mathbf{j}+7\\mathbf{k}\\)"
+                  "explain": "Subtract the first components.",
+                  "work": "\\(0-4=-4\\)"
+                },
+                {
+                  "explain": "Subtract the second components.",
+                  "work": "\\(-1-(-2)=1\\)"
+                },
+                {
+                  "explain": "Subtract the third components.",
+                  "work": "\\(4-(-3)=7\\)"
+                },
+                {
+                  "explain": "Write the vector with unit vectors.",
+                  "work": "\\(-4i+j+7k\\)"
                 }
               ],
               "xp": 1,
@@ -20005,15 +20062,28 @@
               "hint": "Show AB · BC = 0.",
               "steps": [
                 {
-                  "explain": "The angle at \\(B\\) is between sides \\(AB\\) and \\(BC\\). Find \\(\\overrightarrow{BC}\\).",
-                  "work": "\\(\\overrightarrow{BC}=(-4-0)\\mathbf{i}+(4+1)\\mathbf{j}+(1-4)\\mathbf{k}=-4\\mathbf{i}+5\\mathbf{j}-3\\mathbf{k}\\)"
+                  "explain": "Find the vector from B to C.",
+                  "work": "\\(\\overrightarrow{BC}=(-4,5,-3)\\)"
                 },
                 {
-                  "explain": "Dot product with \\(\\overrightarrow{AB}\\) from (i).",
-                  "work": "\\(\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=(-4)(-4)+(1)(5)+(7)(-3)=16+5-21=0\\)"
+                  "explain": "Recall the vector from A to B.",
+                  "work": "\\(\\overrightarrow{AB}=(-4,1,7)\\)"
                 },
                 {
-                  "explain": "A zero dot product means the sides are perpendicular, so the triangle has a right angle at \\(B\\)."
+                  "explain": "Take the scalar product of these.",
+                  "work": "\\((-4)(-4)+(1)(5)+(7)(-3)\\)"
+                },
+                {
+                  "explain": "Add up the three terms.",
+                  "work": "\\(16+5-21=0\\)"
+                },
+                {
+                  "explain": "A zero product means perpendicular sides.",
+                  "work": "\\(AB\\perp BC\\)"
+                },
+                {
+                  "explain": "So the angle at B is a right angle.",
+                  "work": "\\(\\angle B=90^{\\circ}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -20041,15 +20111,24 @@
               "hint": "The hypotenuse is opposite the right angle at B, i.e. AC.",
               "steps": [
                 {
-                  "explain": "The right angle is at \\(B\\), so the hypotenuse is the opposite side \\(AC\\).",
-                  "work": "\\(\\overrightarrow{AC}=(-4-4)\\mathbf{i}+(4+2)\\mathbf{j}+(1+3)\\mathbf{k}=-8\\mathbf{i}+6\\mathbf{j}+4\\mathbf{k}\\)"
+                  "explain": "The hypotenuse is opposite the right angle.",
+                  "work": "\\(AC\\)"
                 },
                 {
-                  "explain": "Its length.",
-                  "work": "\\(|\\overrightarrow{AC}|=\\sqrt{64+36+16}=\\sqrt{116}=2\\sqrt{29}\\)"
+                  "explain": "Find the vector from A to C.",
+                  "work": "\\(\\overrightarrow{AC}=(-8,6,4)\\)"
                 },
                 {
-                  "explain": "Check with Pythagoras: \\(|AB|^2+|BC|^2=66+50=116\\) ✓."
+                  "explain": "Square each component and add.",
+                  "work": "\\(64+36+16=116\\)"
+                },
+                {
+                  "explain": "Take the square root of the total.",
+                  "work": "\\(\\sqrt{116}\\)"
+                },
+                {
+                  "explain": "Simplify the surd.",
+                  "work": "\\(2\\sqrt{29}\\)"
                 }
               ],
               "xp": 1,
@@ -28160,30 +28239,31 @@
           "hint": "Expand; the angle between two vectors is measured with their tails together.",
           "steps": [
             {
-              "explain": "Distribute the dot product.",
-              "work": "\\(\\mathbf{a}\\cdot(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})=\\mathbf{a}\\cdot\\mathbf{a}+\\mathbf{a}\\cdot\\mathbf{b}+\\mathbf{a}\\cdot\\mathbf{c}\\)"
-            },
-            {
-              "explain": "\\(\\mathbf{a}\\cdot\\mathbf{a}=|\\mathbf{a}|^2\\).",
-              "work": "\\(\\mathbf{a}\\cdot\\mathbf{a}=2^2=4\\)"
-            },
-            {
-              "explain": "From the diagram, \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) both start at the bottom-left corner, so the angle between them is the triangle's angle \\(60^\\circ\\).",
-              "work": "\\(\\mathbf{a}\\cdot\\mathbf{b}=2\\times2\\times\\cos60^\\circ=2\\)",
+              "explain": "Distribute a over the sum of three sides.",
+              "work": "\\(a\\cdot a+a\\cdot b+a\\cdot c\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"260\" height=\"210\"><defs><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ah16a34a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#16a34a\"/></marker><marker id=\"ahea580c\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#ea580c\"/></marker></defs><rect width=\"260\" height=\"210\" rx=\"8\" fill=\"white\"/><line x1=\"50.0\" y1=\"180.0\" x2=\"210.0\" y2=\"180.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"50.0\" y1=\"180.0\" x2=\"130.0\" y2=\"41.4\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah16a34a)\"/><line x1=\"210.0\" y1=\"180.0\" x2=\"130.0\" y2=\"41.4\" stroke=\"#ea580c\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ahea580c)\"/><text x=\"126.0\" y=\"200.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#2563eb\" font-weight=\"bold\">a</text><text x=\"67.2\" y=\"108.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#16a34a\" font-weight=\"bold\">b</text><text x=\"184.0\" y=\"108.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#ea580c\" font-weight=\"bold\">c</text><text x=\"76.0\" y=\"172.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#16a34a\" text-anchor=\"start\">60°</text><text x=\"180.0\" y=\"172.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#ea580c\" text-anchor=\"end\">120°</text></svg>"
               }
             },
             {
-              "explain": "\\(\\mathbf{c}\\) starts at the bottom-right corner and points up-left; placed tail-to-tail with \\(\\mathbf{a}\\) (pointing right) the angle is \\(180^\\circ-60^\\circ=120^\\circ\\).",
-              "work": "\\(\\mathbf{a}\\cdot\\mathbf{c}=2\\times2\\times\\cos120^\\circ=-2\\)"
+              "explain": "Use the length of each side.",
+              "work": "\\(a\\cdot a=2^{2}=4\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(4+2-2=4\\)"
+              "explain": "The angle between a and b is sixty degrees.",
+              "work": "\\(a\\cdot b=2\\times2\\times\\cos60^{\\circ}=2\\)"
             },
             {
-              "explain": "(0 would be the answer only if the three vectors went head-to-tail around the triangle, so that \\(\\mathbf{a}+\\mathbf{b}+\\mathbf{c}=\\mathbf 0\\) — read the arrow directions carefully.)"
+              "explain": "The angle between a and c is obtuse.",
+              "work": "\\(a\\cdot c=2\\times2\\times\\cos120^{\\circ}=-2\\)"
+            },
+            {
+              "explain": "Add the three results.",
+              "work": "\\(4+2-2\\)"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "\\(4\\)"
             }
           ],
           "xp": 1,

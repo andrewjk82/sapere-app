@@ -28,12 +28,24 @@
               "hint": "Expand both compound angles and add.",
               "steps": [
                 {
-                  "explain": "Expand both with the compound angle formulas.",
-                  "work": "\\(\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B,\\qquad\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B\\)"
+                  "explain": "Expand the sine of the sum.",
+                  "work": "\\(\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B\\)"
                 },
                 {
-                  "explain": "Add: the \\(\\cos A\\sin B\\) terms cancel.",
-                  "work": "\\(\\sin(A+B)+\\sin(A-B)=2\\sin A\\cos B\\)"
+                  "explain": "Expand the sine of the difference.",
+                  "work": "\\(\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B\\)"
+                },
+                {
+                  "explain": "Add the two expansions.",
+                  "work": "\\(\\sin(A+B)+\\sin(A-B)\\)"
+                },
+                {
+                  "explain": "The cosine sine terms cancel.",
+                  "work": "\\(=2\\sin A\\cos B\\)"
+                },
+                {
+                  "explain": "This is the required identity.",
+                  "work": "\\(\\sin(A+B)+\\sin(A-B)=2\\sin A\\cos B\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -61,24 +73,24 @@
               "hint": "Turn the product into ½(sin 15x + sin 3x) using (i).",
               "steps": [
                 {
-                  "explain": "Use (i) with \\(A=9x\\), \\(B=6x\\): \\(\\sin9x\\cos6x=\\frac12\\left(\\sin15x+\\sin3x\\right)\\).",
-                  "work": "\\(\\int_0^{\\frac\\pi2}\\sin9x\\cos6x\\,dx=\\frac12\\int_0^{\\frac\\pi2}\\left(\\sin15x+\\sin3x\\right)dx\\)"
+                  "explain": "Apply the identity with A equal nine x.",
+                  "work": "\\(\\sin9x\\cos6x=\\dfrac12(\\sin15x+\\sin3x)\\)"
                 },
                 {
-                  "explain": "Integrate each sine: \\(\\int\\sin kx\\,dx=-\\frac1k\\cos kx\\).",
-                  "work": "\\(=\\frac12\\left[-\\frac{\\cos15x}{15}-\\frac{\\cos3x}{3}\\right]_0^{\\frac\\pi2}\\)"
+                  "explain": "Integrate each sine term.",
+                  "work": "\\(\\dfrac12\\left[-\\dfrac{\\cos15x}{15}-\\dfrac{\\cos3x}{3}\\right]_{0}^{\\dfrac{\\pi}{2}}\\)"
                 },
                 {
-                  "explain": "Upper limit: \\(\\cos\\frac{15\\pi}{2}=0\\) and \\(\\cos\\frac{3\\pi}{2}=0\\).",
-                  "work": "\\(\\left[\\dots\\right]_{x=\\frac\\pi2}=0\\)"
+                  "explain": "Both cosines vanish at the upper limit.",
+                  "work": "\\(\\cos\\dfrac{15\\pi}{2}=0,\\quad\\cos\\dfrac{3\\pi}{2}=0\\)"
                 },
                 {
-                  "explain": "Lower limit: \\(\\cos0=1\\).",
-                  "work": "\\(\\left[\\dots\\right]_{x=0}=-\\frac{1}{15}-\\frac13=-\\frac{6}{15}\\)"
+                  "explain": "Find the value at the lower limit.",
+                  "work": "\\(-\\dfrac{1}{15}-\\dfrac13=-\\dfrac{6}{15}\\)"
                 },
                 {
-                  "explain": "Subtract and multiply by \\(\\frac12\\).",
-                  "work": "\\(\\frac12\\left(0-\\left(-\\frac{6}{15}\\right)\\right)=\\frac{3}{15}=\\frac15\\)"
+                  "explain": "Subtract and halve.",
+                  "work": "\\(\\dfrac12\\times\\dfrac{6}{15}=\\dfrac15\\)"
                 }
               ],
               "xp": 1,
@@ -90,9 +102,9 @@
               },
               "options": [
                 "\\(0\\)",
-                "\\(\\frac15\\)",
-                "\\(\\frac25\\)",
-                "\\(\\frac{1}{15}\\)"
+                "\\(\\dfrac15\\)",
+                "\\(\\dfrac25\\)",
+                "\\(\\dfrac{1}{15}\\)"
               ],
               "answer": 1,
               "keyPoints": [

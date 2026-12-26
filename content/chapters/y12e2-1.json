@@ -719,23 +719,28 @@
           "hint": "Powers of i repeat every 4: find each exponent's remainder when divided by 4.",
           "steps": [
             {
-              "explain": "Powers of \\(i\\) repeat in a cycle of 4, so only the remainder of the power when divided by 4 matters.",
-              "work": "\\(i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1\\)"
+              "explain": "The powers of i repeat in a cycle of four.",
+              "work": "\\(i,\\ -1,\\ -i,\\ 1\\)"
             },
             {
-              "explain": "Find the remainder of 2020 on division by 4.",
-              "work": "\\(2020=4\\times505+0\\ \\Rightarrow\\ i^{2020}=\\left(i^4\\right)^{505}=1^{505}=1\\)"
+              "explain": "Divide the exponent by four to find the remainder.",
+              "work": "\\(2020=4\\times505+0\\)"
             },
             {
-              "explain": "Now evaluate each option the same way.",
-              "work": "\\(i^{100}:\\ 100=4\\times25\\Rightarrow1;\\qquad\\left(i^{11}\\right)^5=i^{55}:\\ 55=4\\times13+3\\Rightarrow-i\\)"
+              "explain": "A zero remainder gives the value one.",
+              "work": "\\(i^{2020}=(i^{4})^{505}=1\\)"
             },
             {
-              "explain": "Continue with C and D.",
-              "work": "\\(\\left(i^{21}\\right)^5=i^{105}:\\ 105=4\\times26+1\\Rightarrow i;\\qquad i^{10}:\\ 10=4\\times2+2\\Rightarrow-1\\)"
+              "explain": "Check the option with exponent one hundred.",
+              "work": "\\(100=4\\times25,\\quad i^{100}=1\\)"
             },
             {
-              "explain": "Only \\(i^{100}\\) also equals 1, so the answer is A."
+              "explain": "The other options leave different remainders.",
+              "work": "\\(i^{55}=-i,\\quad i^{105}=i,\\quad i^{10}=-1\\)"
+            },
+            {
+              "explain": "So the matching option has exponent one hundred.",
+              "work": "\\(i^{2020}=i^{100}\\)"
             }
           ],
           "xp": 1,
@@ -779,12 +784,24 @@
               "hint": "Subtract real from real, imaginary from imaginary.",
               "steps": [
                 {
-                  "explain": "Subtract real parts and imaginary parts separately.",
-                  "work": "\\(z_1-z_2=(1-2i)-(3+4i)=(1-3)+(-2-4)i\\)"
+                  "explain": "Substitute both complex numbers into the subtraction.",
+                  "work": "\\((1-2i)-(3+4i)\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=-2-6i\\)"
+                  "explain": "Remove the brackets, changing signs in the second.",
+                  "work": "\\(1-2i-3-4i\\)"
+                },
+                {
+                  "explain": "Group the real parts together.",
+                  "work": "\\(1-3=-2\\)"
+                },
+                {
+                  "explain": "Group the imaginary parts together.",
+                  "work": "\\(-2i-4i=-6i\\)"
+                },
+                {
+                  "explain": "Write the result in standard form.",
+                  "work": "\\(-2-6i\\)"
                 }
               ],
               "xp": 1,
@@ -817,19 +834,24 @@
               "hint": "Conjugate z₂ first, then expand and use i² = −1.",
               "steps": [
                 {
-                  "explain": "First the conjugate of \\(z_2\\).",
-                  "work": "\\(\\overline{z_2}=3-4i\\)"
+                  "explain": "Find the conjugate of the second number.",
+                  "work": "\\(\\overline{z_{2}}=3-4i\\)"
                 },
                 {
-                  "explain": "Expand the product like brackets.",
-                  "work": "\\((1-2i)(3-4i)=3-4i-6i+8i^2\\)"
+                  "explain": "Multiply the two brackets term by term.",
+                  "work": "\\((1-2i)(3-4i)=3-4i-6i+8i^{2}\\)"
                 },
                 {
-                  "explain": "Use \\(i^2=-1\\) and collect.",
-                  "work": "\\(=3-10i-8=-5-10i\\)"
+                  "explain": "Replace i squared with negative one.",
+                  "work": "\\(3-10i-8\\)"
                 },
                 {
-                  "explain": "Using \\(z_2\\) instead of \\(\\overline{z_2}\\) gives \\(11-2i\\)."
+                  "explain": "Combine the two real numbers.",
+                  "work": "\\(-5-10i\\)"
+                },
+                {
+                  "explain": "State the answer in the required form.",
+                  "work": "\\(z_{1}\\overline{z_{2}}=-5-10i\\)"
                 }
               ],
               "xp": 1,
@@ -858,27 +880,32 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Show that \\(\\frac{2+i}{z_2}-\\frac{z_1}{5i}\\) is a real number.",
+              "stem": "Show that \\(\\dfrac{2+i}{z_2}-\\dfrac{z_1}{5i}\\) is a real number.",
               "hint": "Realise each denominator separately, then subtract.",
               "steps": [
                 {
-                  "explain": "First fraction: multiply top and bottom by the conjugate \\(3-4i\\).",
-                  "work": "\\(\\frac{2+i}{3+4i}\\times\\frac{3-4i}{3-4i}=\\frac{(2+i)(3-4i)}{3^2+4^2}\\)"
+                  "explain": "Multiply top and bottom by the conjugate.",
+                  "work": "\\(\\dfrac{(2+i)(3-4i)}{25}\\)"
                 },
                 {
-                  "explain": "Expand the numerator.",
-                  "work": "\\((2+i)(3-4i)=6-8i+3i-4i^2=6-5i+4=10-5i\\ \\Rightarrow\\ \\frac{10-5i}{25}\\)"
+                  "explain": "Expand the numerator of this first fraction.",
+                  "work": "\\(\\dfrac{10-5i}{25}\\)"
                 },
                 {
-                  "explain": "Second fraction: multiply top and bottom by \\(-i\\) (since \\(i\\times(-i)=1\\)).",
-                  "work": "\\(\\frac{1-2i}{5i}\\times\\frac{-i}{-i}=\\frac{-i+2i^2}{5}=\\frac{-2-i}{5}=\\frac{-10-5i}{25}\\)"
+                  "explain": "Multiply the second fraction by negative i.",
+                  "work": "\\(\\dfrac{1-2i}{5i}\\times\\dfrac{-i}{-i}=\\dfrac{-2-i}{5}\\)"
                 },
                 {
-                  "explain": "Subtract; the imaginary parts cancel.",
-                  "work": "\\(\\frac{10-5i}{25}-\\frac{-10-5i}{25}=\\frac{10-5i+10+5i}{25}=\\frac{20}{25}=\\frac45\\)"
+                  "explain": "Write it over the same denominator.",
+                  "work": "\\(\\dfrac{-10-5i}{25}\\)"
                 },
                 {
-                  "explain": "The result \\(\\frac45\\) has no imaginary part, so it is real."
+                  "explain": "Subtract the second fraction from the first.",
+                  "work": "\\(\\dfrac{10-5i+10+5i}{25}=\\dfrac{20}{25}\\)"
+                },
+                {
+                  "explain": "The imaginary parts cancel so it is real.",
+                  "work": "\\(\\dfrac45\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -888,7 +915,7 @@
                 "year": 2020,
                 "number": "11(a)(iii)"
               },
-              "answer": "\\(\\frac{2+i}{3+4i}=\\frac{(2+i)(3-4i)}{25}=\\frac{10-5i}{25}\\); \\(\\frac{1-2i}{5i}=\\frac{(1-2i)(-i)}{5}=\\frac{-2-i}{5}=\\frac{-10-5i}{25}\\). Difference: \\(\\frac{10-5i+10+5i}{25}=\\frac{20}{25}=\\frac45\\), which is real.",
+              "answer": "\\(\\dfrac{2+i}{3+4i}=\\dfrac{(2+i)(3-4i)}{25}=\\dfrac{10-5i}{25}\\); \\(\\dfrac{1-2i}{5i}=\\dfrac{(1-2i)(-i)}{5}=\\dfrac{-2-i}{5}=\\dfrac{-10-5i}{25}\\). Difference: \\(\\dfrac{10-5i+10+5i}{25}=\\dfrac{20}{25}=\\dfrac45\\), which is real.",
               "manual": true,
               "keyPoints": [
                 {
@@ -908,19 +935,24 @@
           "hint": "Write z̄ = x − yi, collect parts, and equate.",
           "steps": [
             {
-              "explain": "Substitute \\(z=x+yi\\) and \\(\\overline z=x-yi\\).",
+              "explain": "Substitute z and its conjugate into the equation.",
               "work": "\\(2(x+yi)+(x-yi)=21-8i\\)"
             },
             {
-              "explain": "Expand and collect real and imaginary parts.",
-              "work": "\\(2x+2yi+x-yi=3x+yi\\)"
+              "explain": "Expand and collect the like terms.",
+              "work": "\\(3x+yi=21-8i\\)"
             },
             {
-              "explain": "Equate real parts and imaginary parts.",
-              "work": "\\(3x=21\\Rightarrow x=7,\\qquad y=-8\\)"
+              "explain": "Compare the real parts on each side.",
+              "work": "\\(3x=21\\)"
             },
             {
-              "explain": "Check: \\(z=7-8i\\): \\(2z+\\overline z=14-16i+7+8i=21-8i\\) ✓."
+              "explain": "Solve this for x.",
+              "work": "\\(x=7\\)"
+            },
+            {
+              "explain": "Compare the imaginary parts on each side.",
+              "work": "\\(y=-8\\)"
             }
           ],
           "xp": 1,
@@ -933,7 +965,7 @@
           "options": [
             "\\(x=7,\\ y=8\\)",
             "\\(x=21,\\ y=-8\\)",
-            "\\(x=7,\\ y=-\\frac83\\)",
+            "\\(x=7,\\ y=-\\dfrac83\\)",
             "\\(x=7,\\ y=-8\\)"
           ],
           "answer": 3,
@@ -6283,27 +6315,28 @@
               "hint": "Expand (x + iy)², equate parts, solve the quartic in x² .",
               "steps": [
                 {
-                  "explain": "Expand the left side.",
-                  "work": "\\((x+iy)^2=x^2-y^2+2xyi\\)"
+                  "explain": "Expand the square on the left side.",
+                  "work": "\\(x^{2}-y^{2}+2xyi=9-40i\\)"
                 },
                 {
-                  "explain": "Equate real and imaginary parts.",
-                  "work": "\\(x^2-y^2=9\\quad(1),\\qquad2xy=-40\\Rightarrow y=-\\frac{20}{x}\\quad(2)\\)"
+                  "explain": "Compare real and imaginary parts.",
+                  "work": "\\(x^{2}-y^{2}=9,\\quad2xy=-40\\)"
                 },
                 {
-                  "explain": "Substitute (2) into (1) and multiply by \\(x^2\\).",
-                  "work": "\\(x^2-\\frac{400}{x^2}=9\\ \\Rightarrow\\ x^4-9x^2-400=0\\)"
+                  "explain": "Make y the subject of the second equation.",
+                  "work": "\\(y=-\\dfrac{20}{x}\\)"
                 },
                 {
-                  "explain": "Factorise as a quadratic in \\(x^2\\).",
-                  "work": "\\(\\left(x^2-25\\right)\\left(x^2+16\\right)=0\\ \\Rightarrow\\ x^2=25\\quad(x^2=-16\\text{ is impossible for real }x)\\)"
+                  "explain": "Substitute into the first and clear fractions.",
+                  "work": "\\(x^{4}-9x^{2}-400=0\\)"
                 },
                 {
-                  "explain": "So \\(x=\\pm5\\) and \\(y=-\\frac{20}{x}=\\mp4\\).",
-                  "work": "\\(x=5,\\ y=-4\\) or \\( x=-5,\\ y=4\\)"
+                  "explain": "Factorise this quadratic in x squared.",
+                  "work": "\\((x^{2}-25)(x^{2}+16)=0\\)"
                 },
                 {
-                  "explain": "Check: \\((5-4i)^2=25-40i-16=9-40i\\) ✓."
+                  "explain": "Take real roots and find the matching y.",
+                  "work": "\\(x=5,\\ y=-4\\ \\text{or}\\ x=-5,\\ y=4\\)"
                 }
               ],
               "xp": 1,
@@ -6316,7 +6349,7 @@
               "options": [
                 "\\(x=5,\\ y=4\\) or \\(x=-5,\\ y=-4\\)",
                 "\\(x=4,\\ y=-5\\) or \\(x=-4,\\ y=5\\)",
-                "\\(x=3,\\ y=-\\frac{20}{3}\\)",
+                "\\(x=3,\\ y=-\\dfrac{20}{3}\\)",
                 "\\(x=5,\\ y=-4\\) or \\(x=-5,\\ y=4\\)"
               ],
               "answer": 3,
@@ -6336,23 +6369,24 @@
               "hint": "Quadratic formula: the discriminant is 9 − 40i, whose square root you found in (i).",
               "steps": [
                 {
-                  "explain": "Use the quadratic formula with \\(a=1\\), \\(b=-7\\), \\(c=10+10i\\).",
-                  "work": "\\(z=\\frac{7\\pm\\sqrt{49-4(10+10i)}}{2}=\\frac{7\\pm\\sqrt{9-40i}}{2}\\)"
+                  "explain": "Apply the quadratic formula to this equation.",
+                  "work": "\\(z=\\dfrac{7\\pm\\sqrt{49-4(10+10i)}}{2}\\)"
                 },
                 {
-                  "explain": "From (i), the square roots of \\(9-40i\\) are \\(\\pm(5-4i)\\).",
+                  "explain": "Simplify the expression under the root.",
+                  "work": "\\(49-40-40i=9-40i\\)"
+                },
+                {
+                  "explain": "Use the square root from part one.",
                   "work": "\\(\\sqrt{9-40i}=\\pm(5-4i)\\)"
                 },
                 {
-                  "explain": "Plus sign.",
-                  "work": "\\(z=\\frac{7+5-4i}{2}=\\frac{12-4i}{2}=6-2i\\)"
+                  "explain": "Take the plus sign first.",
+                  "work": "\\(z=\\dfrac{12-4i}{2}=6-2i\\)"
                 },
                 {
-                  "explain": "Minus sign.",
-                  "work": "\\(z=\\frac{7-5+4i}{2}=\\frac{2+4i}{2}=1+2i\\)"
-                },
-                {
-                  "explain": "Check with sum and product: \\((6-2i)+(1+2i)=7\\) ✓ and \\((6-2i)(1+2i)=6+12i-2i+4=10+10i\\) ✓."
+                  "explain": "Take the minus sign second.",
+                  "work": "\\(z=\\dfrac{2+4i}{2}=1+2i\\)"
                 }
               ],
               "xp": 1,
@@ -6364,7 +6398,7 @@
               },
               "options": [
                 "\\(z=5-4i\\) or \\(z=2+4i\\)",
-                "\\(z=\\frac{7\\pm\\sqrt{9}}{2}\\)",
+                "\\(z=\\dfrac{7\\pm\\sqrt{9}}{2}\\)",
                 "\\(z=6-2i\\) or \\(z=1+2i\\)",
                 "\\(z=6+2i\\) or \\(z=1-2i\\)"
               ],
@@ -10369,23 +10403,24 @@
           "hint": "Conjugate flips the argument; reciprocal flips it again and inverts the modulus.",
           "steps": [
             {
-              "explain": "Read off the modulus and argument of \\(z\\).",
-              "work": "\\(z=5e^{\\frac{i\\pi}{6}}:\\qquad|z|=5,\\quad\\arg z=\\frac{\\pi}{6}\\)"
+              "explain": "Read the modulus and argument of z.",
+              "work": "\\(|z|=5,\\quad\\arg z=\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "The conjugate keeps the modulus and changes the sign of the argument.",
-              "work": "\\(\\overline{z}=5e^{-\\frac{i\\pi}{6}}\\)"
+              "explain": "The conjugate changes the sign of the argument.",
+              "work": "\\(\\overline z=5e^{-\\dfrac{\\pi}{6}i}\\)"
             },
             {
-              "explain": "Taking the reciprocal (power \\(-1\\)) inverts the modulus and changes the sign of the argument again.",
-              "work": "\\((\\overline{z})^{-1}=\\frac{1}{5}e^{+\\frac{i\\pi}{6}}\\)"
+              "explain": "The reciprocal inverts modulus and reverses argument.",
+              "work": "\\((\\overline z)^{-1}=\\dfrac15e^{\\dfrac{\\pi}{6}i}\\)"
             },
             {
-              "explain": "Write it in cos–sin form.",
-              "work": "\\((\\overline{z})^{-1}=\\frac15\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)\\)"
+              "explain": "Write this in cosine and sine form.",
+              "work": "\\(\\dfrac15\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)"
             },
             {
-              "explain": "Both the conjugate and the reciprocal flip the argument, so the two sign changes cancel. Option C forgets that the reciprocal flips it back."
+              "explain": "This matches the listed option.",
+              "work": "\\(|(\\overline z)^{-1}|=\\dfrac15\\)"
             }
           ],
           "xp": 1,
@@ -10396,10 +10431,10 @@
             "number": "2"
           },
           "options": [
-            "\\(\\frac15\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)\\)",
-            "\\(5\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)\\)",
-            "\\(\\frac15\\left(\\cos\\frac{\\pi}{6}-i\\sin\\frac{\\pi}{6}\\right)\\)",
-            "\\(5\\left(\\cos\\frac{\\pi}{6}-i\\sin\\frac{\\pi}{6}\\right)\\)"
+            "\\(\\dfrac15\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(5\\left(\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(\\dfrac15\\left(\\cos\\dfrac{\\pi}{6}-i\\sin\\dfrac{\\pi}{6}\\right)\\)",
+            "\\(5\\left(\\cos\\dfrac{\\pi}{6}-i\\sin\\dfrac{\\pi}{6}\\right)\\)"
           ],
           "answer": 0,
           "keyPoints": [
@@ -21554,26 +21589,27 @@
           "hint": "Reflect e^(iθ) in the real axis to get e^(−iθ), then rotate 90° anticlockwise for the factor i.",
           "steps": [
             {
-              "explain": "From the diagram, \\(e^{i\\theta}\\) is in the second quadrant, a little past the imaginary axis: \\(\\frac\\pi2\\lt\\theta\\lt\\pi\\). All the options have modulus 1, so only the argument matters.",
-              "work": "\\(\\frac{\\pi}{2}\\lt\\theta\\lt\\pi\\)"
-            },
-            {
-              "explain": "\\(e^{-i\\theta}\\) has argument \\(-\\theta\\): it is the reflection of \\(e^{i\\theta}\\) in the real axis, so it lands in the third quadrant.",
-              "work": "\\(\\arg e^{-i\\theta}=-\\theta\\)"
-            },
-            {
-              "explain": "Multiplying by \\(i\\) rotates a point \\(90^\\circ\\) anticlockwise (adds \\(\\frac\\pi2\\) to the argument).",
-              "work": "\\(\\arg\\left(ie^{-i\\theta}\\right)=\\frac{\\pi}{2}-\\theta\\)"
-            },
-            {
-              "explain": "Since \\(\\frac\\pi2\\lt\\theta\\lt\\pi\\), the new argument is between \\(-\\frac\\pi2\\) and 0: the fourth quadrant, close to the positive real axis (because \\(\\theta\\) is only a little more than \\(\\frac\\pi2\\)).",
-              "work": "\\(-\\frac{\\pi}{2}\\lt\\frac{\\pi}{2}-\\theta\\lt0\\)",
+              "explain": "Read where the given point sits in the diagram.",
+              "work": "\\(\\dfrac{\\pi}{2}<\\theta<\\pi\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" width=\"260\" height=\"200\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"white\"/><line x1=\"20.0\" y1=\"110.0\" x2=\"246.0\" y2=\"110.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"192.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"113.0\" y=\"126.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">O</text><line x1=\"130.0\" y1=\"110.0\" x2=\"106.8\" y2=\"52.5\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"106.8\" cy=\"52.5\" r=\"4\" fill=\"#64748b\"/><text x=\"79.9\" y=\"44.5\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">e</text><text x=\"88.1\" y=\"39.1\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#64748b\" font-style=\"italic\">i</text><text x=\"92.1\" y=\"39.1\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#64748b\" font-style=\"italic\">θ</text><line x1=\"130.0\" y1=\"110.0\" x2=\"106.8\" y2=\"167.5\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"106.8\" cy=\"167.5\" r=\"4\" fill=\"#2563eb\"/><text x=\"74.9\" y=\"159.5\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">e</text><text x=\"83.1\" y=\"154.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"8.8\" fill=\"#2563eb\">−</text><text x=\"88.1\" y=\"154.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#2563eb\" font-style=\"italic\">i</text><text x=\"92.1\" y=\"154.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#2563eb\" font-style=\"italic\">θ</text><line x1=\"130.0\" y1=\"110.0\" x2=\"187.5\" y2=\"133.2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"187.5\" cy=\"133.2\" r=\"4\" fill=\"#dc2626\"/><text x=\"195.5\" y=\"125.2\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">i</text><text x=\"200.7\" y=\"125.2\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">e</text><text x=\"208.9\" y=\"119.8\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"8.8\" fill=\"#dc2626\">−</text><text x=\"213.9\" y=\"119.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#dc2626\" font-style=\"italic\">i</text><text x=\"217.8\" y=\"119.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"9.9\" fill=\"#dc2626\" font-style=\"italic\">θ</text></svg>"
               }
             },
             {
-              "explain": "That is diagram C."
+              "explain": "The negative exponent reflects in the real axis.",
+              "work": "\\(\\arg e^{-i\\theta}=-\\theta\\)"
+            },
+            {
+              "explain": "Multiplying by i adds a right angle.",
+              "work": "\\(\\arg(ie^{-i\\theta})=\\dfrac{\\pi}{2}-\\theta\\)"
+            },
+            {
+              "explain": "Find the range of this new argument.",
+              "work": "\\(-\\dfrac{\\pi}{2}<\\dfrac{\\pi}{2}-\\theta<0\\)"
+            },
+            {
+              "explain": "So the point is in the fourth quadrant.",
+              "work": "\\(\\text{diagram C}\\)"
             }
           ],
           "xp": 1,
@@ -21640,15 +21676,24 @@
               "hint": "R = P + Q gives a parallelogram; multiplying by i gives a right angle.",
               "steps": [
                 {
-                  "explain": "\\(R\\) represents \\(z+i\\sqrt3z\\), the sum of the complex numbers at \\(P\\) and \\(Q\\). By the parallelogram rule of addition, \\(OPRQ\\) is a parallelogram.",
+                  "explain": "Addition of vectors gives the fourth corner.",
                   "work": "\\(\\overrightarrow{OR}=\\overrightarrow{OP}+\\overrightarrow{OQ}\\)"
                 },
                 {
-                  "explain": "\\(Q\\) is \\(z\\) multiplied by \\(i\\sqrt3\\). Multiplying by \\(i\\) rotates \\(90^\\circ\\) anticlockwise; multiplying by \\(\\sqrt3\\) only stretches.",
-                  "work": "\\(\\arg\\left(i\\sqrt3z\\right)=\\arg z+\\frac{\\pi}{2}\\ \\Rightarrow\\ \\angle POQ=90^\\circ\\)"
+                  "explain": "Therefore OPRQ is a parallelogram.",
+                  "work": "\\(OP\\parallel QR,\\quad OQ\\parallel PR\\)"
                 },
                 {
-                  "explain": "A parallelogram with one right angle is a rectangle."
+                  "explain": "Multiplying by i turns through a right angle.",
+                  "work": "\\(\\arg(i\\sqrt3z)=\\alpha+\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So the angle at O is ninety degrees.",
+                  "work": "\\(\\angle POQ=90^{\\circ}\\)"
+                },
+                {
+                  "explain": "A parallelogram with a right angle is a rectangle.",
+                  "work": "\\(\\text{OPRQ is a rectangle}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -21676,12 +21721,24 @@
               "hint": "OR is the diagonal of a 1 × √3 rectangle.",
               "steps": [
                 {
-                  "explain": "Side lengths of the rectangle.",
-                  "work": "\\(OP=|z|=1,\\qquad OQ=\\left|i\\sqrt3z\\right|=|i|\\cdot\\sqrt3\\cdot|z|=\\sqrt3\\)"
+                  "explain": "The point P has unit modulus.",
+                  "work": "\\(OP=|z|=1\\)"
                 },
                 {
-                  "explain": "\\(OR\\) is the diagonal, so use Pythagoras in the right triangle \\(OPR\\) (\\(PR=OQ=\\sqrt3\\)).",
-                  "work": "\\(\\left|z+i\\sqrt3z\\right|=OR=\\sqrt{1^2+\\left(\\sqrt3\\right)^2}=\\sqrt4=2\\)"
+                  "explain": "Find the length of the second side.",
+                  "work": "\\(OQ=|i|\\times\\sqrt3\\times|z|=\\sqrt3\\)"
+                },
+                {
+                  "explain": "The diagonal of a rectangle uses Pythagoras.",
+                  "work": "\\(OR^{2}=OP^{2}+OQ^{2}\\)"
+                },
+                {
+                  "explain": "Substitute the two side lengths.",
+                  "work": "\\(OR^{2}=1+3=4\\)"
+                },
+                {
+                  "explain": "Take the positive square root.",
+                  "work": "\\(|z+i\\sqrt3z|=2\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -21705,20 +21762,28 @@
               "type": "review",
               "difficulty": "easy",
               "timeLimit": 60,
-              "stem": "Show that \\(\\arg\\left(z+i\\sqrt3z\\right)=\\alpha+\\frac{\\pi}{3}\\)",
+              "stem": "Show that \\(\\arg\\left(z+i\\sqrt3z\\right)=\\alpha+\\dfrac{\\pi}{3}\\)",
               "hint": "Factor out z: z(1 + i√3).",
               "steps": [
                 {
-                  "explain": "Factor out \\(z\\).",
-                  "work": "\\(z+i\\sqrt3z=z\\left(1+i\\sqrt3\\right)\\)"
+                  "explain": "Take z out as a common factor.",
+                  "work": "\\(z+i\\sqrt3z=z(1+i\\sqrt3)\\)"
                 },
                 {
-                  "explain": "Argument of \\(1+i\\sqrt3\\) (first quadrant).",
-                  "work": "\\(\\tan^{-1}\\frac{\\sqrt3}{1}=\\frac{\\pi}{3}\\)"
+                  "explain": "Find the argument of the second factor.",
+                  "work": "\\(\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}\\)"
                 },
                 {
-                  "explain": "When multiplying complex numbers, arguments add.",
-                  "work": "\\(\\arg\\left(z+i\\sqrt3z\\right)=\\arg z+\\arg\\left(1+i\\sqrt3\\right)=\\alpha+\\frac{\\pi}{3}\\)"
+                  "explain": "The argument of a product adds the arguments.",
+                  "work": "\\(\\arg z+\\arg(1+i\\sqrt3)\\)"
+                },
+                {
+                  "explain": "Substitute the argument of z.",
+                  "work": "\\(=\\alpha+\\dfrac{\\pi}{3}\\)"
+                },
+                {
+                  "explain": "This is the required result.",
+                  "work": "\\(\\arg(z+i\\sqrt3z)=\\alpha+\\dfrac{\\pi}{3}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -21742,24 +21807,28 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "By considering the imaginary part of \\(z+i\\sqrt3z\\), deduce that\n\n\\(\\sin\\alpha+\\sqrt3\\cos\\alpha=2\\sin\\left(\\alpha+\\frac{\\pi}{3}\\right)\\)",
+              "stem": "By considering the imaginary part of \\(z+i\\sqrt3z\\), deduce that\n\n\\(\\sin\\alpha+\\sqrt3\\cos\\alpha=2\\sin\\left(\\alpha+\\dfrac{\\pi}{3}\\right)\\)",
               "hint": "Find Im(z + i√3z) two ways: from 2cis(α + π/3), and by expanding.",
               "steps": [
                 {
-                  "explain": "From (ii) and (iii), in mod-arg form:",
-                  "work": "\\(z+i\\sqrt3z=2\\left(\\cos\\left(\\alpha+\\tfrac\\pi3\\right)+i\\sin\\left(\\alpha+\\tfrac\\pi3\\right)\\right)\\ \\Rightarrow\\ \\operatorname{Im}=2\\sin\\left(\\alpha+\\tfrac\\pi3\\right)\\)"
+                  "explain": "Use the modulus and argument already found.",
+                  "work": "\\(z+i\\sqrt3z=2\\,\\mathrm{cis}\\left(\\alpha+\\dfrac{\\pi}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Directly from \\(z=\\cos\\alpha+i\\sin\\alpha\\):",
-                  "work": "\\(i\\sqrt3z=i\\sqrt3\\cos\\alpha+i^2\\sqrt3\\sin\\alpha=-\\sqrt3\\sin\\alpha+i\\sqrt3\\cos\\alpha\\)"
+                  "explain": "Its imaginary part is twice a sine.",
+                  "work": "\\(\\operatorname{Im}=2\\sin\\left(\\alpha+\\dfrac{\\pi}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Add and take the imaginary part.",
-                  "work": "\\(\\operatorname{Im}\\left(z+i\\sqrt3z\\right)=\\sin\\alpha+\\sqrt3\\cos\\alpha\\)"
+                  "explain": "Expand the other form directly.",
+                  "work": "\\(i\\sqrt3z=-\\sqrt3\\sin\\alpha+i\\sqrt3\\cos\\alpha\\)"
                 },
                 {
-                  "explain": "The same number written two ways, so",
-                  "work": "\\(\\sin\\alpha+\\sqrt3\\cos\\alpha=2\\sin\\left(\\alpha+\\frac{\\pi}{3}\\right)\\)"
+                  "explain": "Add the imaginary parts of both terms.",
+                  "work": "\\(\\operatorname{Im}=\\sin\\alpha+\\sqrt3\\cos\\alpha\\)"
+                },
+                {
+                  "explain": "Equate the two imaginary parts.",
+                  "work": "\\(\\sin\\alpha+\\sqrt3\\cos\\alpha=2\\sin\\left(\\alpha+\\dfrac{\\pi}{3}\\right)\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26420,26 +26489,31 @@
           "type": "review",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "Sketch the region in the complex plane showing the inequalities\n\n\\(1\\le|z-1+i|\\le2\\) and \\(\\frac{3\\pi}{4}\\le\\arg(z-1+i)\\le\\pi\\)",
+          "stem": "Sketch the region in the complex plane showing the inequalities\n\n\\(1\\le|z-1+i|\\le2\\) and \\(\\dfrac{3\\pi}{4}\\le\\arg(z-1+i)\\le\\pi\\)",
           "hint": "Both conditions are measured from the point 1 − i.",
           "steps": [
             {
-              "explain": "Rewrite with the centre visible: \\(z-1+i=z-(1-i)\\). So both conditions are measured from the point \\(1-i\\), i.e. \\((1,-1)\\).",
-              "work": "\\(|z-(1-i)|,\\qquad\\arg\\left(z-(1-i)\\right)\\)"
+              "explain": "The modulus describes distance from a fixed point.",
+              "work": "\\(|z-(1-i)|\\)"
             },
             {
-              "explain": "\\(1\\le|z-(1-i)|\\le2\\): the ring between circles of radius 1 and 2 centred at \\((1,-1)\\), boundaries included (solid).",
-              "work": "\\(\\text{radius }1\\text{ to }2\\)"
-            },
-            {
-              "explain": "\\(\\frac{3\\pi}{4}\\le\\arg\\le\\pi\\): from \\((1,-1)\\), the region between the ray pointing up-left at \\(135^\\circ\\) and the ray pointing straight left at \\(180^\\circ\\).",
-              "work": "\\(135^\\circ\\le\\theta\\le180^\\circ\\)"
-            },
-            {
-              "explain": "Shade the part of the ring inside that sector (centre point excluded).",
+              "explain": "The inequality gives an annulus between two circles.",
+              "work": "\\(1\\le r\\le2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"280\" rx=\"8\" fill=\"white\"/><path d=\"M132.6 102.6L131.4 103.8L130.3 105.0L129.2 106.2L128.1 107.4L127.1 108.7L126.0 110.0L125.0 111.3L124.0 112.6L123.1 114.0L122.2 115.3L121.3 116.7L120.4 118.1L119.5 119.5L118.7 121.0L117.9 122.4L117.2 123.9L116.4 125.3L115.7 126.8L115.0 128.3L114.4 129.9L113.8 131.4L113.2 132.9L112.6 134.5L112.1 136.0L111.6 137.6L111.2 139.2L110.7 140.8L110.3 142.4L110.0 144.0L109.6 145.6L109.3 147.2L109.0 148.9L108.8 150.5L108.6 152.1L108.4 153.8L108.3 155.4L108.1 157.1L108.1 158.7L108.0 160.4L108.0 162.0L150.0 162.0L150.0 161.2L150.0 160.4L150.1 159.5L150.1 158.7L150.2 157.9L150.3 157.1L150.4 156.2L150.5 155.4L150.7 154.6L150.8 153.8L151.0 153.0L151.2 152.2L151.4 151.4L151.6 150.6L151.8 149.8L152.1 149.0L152.3 148.2L152.6 147.5L152.9 146.7L153.2 145.9L153.5 145.2L153.9 144.4L154.2 143.7L154.6 142.9L155.0 142.2L155.4 141.5L155.8 140.8L156.2 140.1L156.6 139.4L157.1 138.7L157.5 138.0L158.0 137.3L158.5 136.7L159.0 136.0L159.5 135.4L160.1 134.7L160.6 134.1L161.2 133.5L161.7 132.9L162.3 132.3Z\" fill=\"#93c5fd\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\" fill-opacity=\"0.6\"/><line x1=\"40.8\" y1=\"120.0\" x2=\"305.4\" y2=\"120.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"267.0\" x2=\"150.0\" y2=\"10.8\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"293.7\" y=\"112.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"158.0\" y=\"22.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">y</text><line x1=\"192.0\" y1=\"116.0\" x2=\"192.0\" y2=\"124.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"188.6\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">1</text><line x1=\"108.0\" y1=\"116.0\" x2=\"108.0\" y2=\"124.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"101.1\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">−1</text><line x1=\"234.0\" y1=\"116.0\" x2=\"234.0\" y2=\"124.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"230.6\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">2</text><line x1=\"146.0\" y1=\"78.0\" x2=\"154.0\" y2=\"78.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"135.2\" y=\"82.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">1</text><line x1=\"146.0\" y1=\"162.0\" x2=\"154.0\" y2=\"162.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.2\" y=\"166.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">−1</text><text x=\"144.0\" y=\"136.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><circle cx=\"192.0\" cy=\"162.0\" r=\"42.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"192.0\" cy=\"162.0\" r=\"84.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"192.0\" y1=\"162.0\" x2=\"82.8\" y2=\"162.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"192.0\" y1=\"162.0\" x2=\"91.6\" y2=\"61.6\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"192.0\" cy=\"162.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"200.0\" y=\"178.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">1 − </text><text x=\"220.2\" y=\"178.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#dc2626\" font-style=\"italic\">i</text><text x=\"200.0\" y=\"126.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"8.6\" fill=\"#dc2626\">3π</text><text x=\"203.0\" y=\"136.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"8.6\" fill=\"#dc2626\">4</text><line x1=\"199.0\" y1=\"128.4\" x2=\"211.8\" y2=\"128.4\" stroke=\"#dc2626\" stroke-width=\"1.00\"/></svg>"
               }
+            },
+            {
+              "explain": "The argument is measured from the same point.",
+              "work": "\\(\\arg(z-(1-i))\\)"
+            },
+            {
+              "explain": "The angle lies between these two rays.",
+              "work": "\\(135^{\\circ}\\le\\theta\\le180^{\\circ}\\)"
+            },
+            {
+              "explain": "Shade the part of the ring in that sector.",
+              "work": "\\(\\text{sector of annulus}\\)"
             }
           ],
           "xp": 1,

@@ -583,18 +583,24 @@
           "hint": "Logically equivalent = contrapositive.",
           "steps": [
             {
-              "explain": "Label the slogan \\(P\\Rightarrow Q\\).",
-              "work": "\\(P:\\ \\text{strong swimmer},\\qquad Q:\\ \\text{unlikely to drown}\\)"
+              "explain": "Name the two parts of the slogan.",
+              "work": "\\(P:\\ \\text{strong swimmer},\\quad Q:\\ \\text{unlikely to drown}\\)"
             },
             {
-              "explain": "Only the contrapositive \\(\\neg Q\\Rightarrow\\neg P\\) is always logically equivalent to \\(P\\Rightarrow Q\\).",
-              "work": "\\(P\\Rightarrow Q\\ \\equiv\\ \\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "The statement is an implication.",
+              "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "\\(\\neg Q\\): likely to drown. \\(\\neg P\\): not a strong swimmer. So: if you are likely to drown, then you are not a strong swimmer — D."
+              "explain": "Its contrapositive is logically equivalent.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "A is the converse \\(Q\\Rightarrow P\\), C is the inverse \\(\\neg P\\Rightarrow\\neg Q\\); neither is equivalent. B contradicts the slogan."
+              "explain": "Negate both parts in words.",
+              "work": "\\(\\text{likely to drown}\\Rightarrow\\text{not strong swimmer}\\)"
+            },
+            {
+              "explain": "The converse is not equivalent, so reject it.",
+              "work": "\\(Q\\Rightarrow P\\)"
             }
           ],
           "xp": 1,
@@ -5824,22 +5830,28 @@
           "hint": "Test each statement with a counterexample; watch the order of ∀ and ∃.",
           "steps": [
             {
-              "explain": "A says every real \\(x\\) has a \\(y\\) with \\(xy=10\\). Test \\(x=0\\): \\(0\\cdot y=0\\neq10\\) for every \\(y\\). So A is false (one counterexample is enough).",
-              "work": "\\(x=0:\\ 0\\times y=0\\neq10\\)"
+              "explain": "Test a statement with x equal to zero.",
+              "work": "\\(0\\times y=0\\ne10\\)"
             },
             {
-              "explain": "B says every real \\(x\\) has a real \\(y\\) equal to \\(x^2\\). That is always possible: just choose \\(y=x^2\\), which is a real number. So B is true.",
-              "work": "\\(\\text{choose }y=x^2\\in\\mathbb{R}\\)"
+              "explain": "This disproves statements needing a product of ten.",
+              "work": "\\(xy=10\\)"
             },
             {
-              "explain": "C says one fixed \\(x\\) makes \\(xy=10\\) for EVERY \\(y\\). Impossible: \\(y=0\\) gives \\(xy=0\\).",
-              "work": "\\(y=0:\\ x\\cdot0=0\\neq10\\)"
+              "explain": "Now test the statement with a square.",
+              "work": "\\(y=x^{2}\\)"
             },
             {
-              "explain": "D says one fixed \\(x\\) has every real \\(y\\) equal to \\(x^2\\) — but \\(x^2\\) is a single number, so it cannot equal every \\(y\\). False."
+              "explain": "Every real x has a real square.",
+              "work": "\\(x^{2}\\in\\mathbb{R}\\)"
             },
             {
-              "explain": "Only B is true. Notice how the ORDER of \\(\\forall\\) and \\(\\exists\\) changes the meaning: in B, \\(y\\) may depend on \\(x\\)."
+              "explain": "So that existence statement is true.",
+              "work": "\\(\\forall x\\ \\exists y:\\ y=x^{2}\\)"
+            },
+            {
+              "explain": "Another option fails when y is zero.",
+              "work": "\\(x\\times0=0\\ne10\\)"
             }
           ],
           "xp": 1,
@@ -9399,18 +9411,28 @@
           "hint": "Assume log₅14 = p/q and rewrite as 14^q = 5^p.",
           "steps": [
             {
-              "explain": "Proof by contradiction: suppose \\(\\log_514\\) is rational. Since \\(14\\gt5\\), it is positive.",
-              "work": "\\(\\log_514=\\frac{p}{q},\\qquad p,q\\in\\mathbb{Z}^+\\)"
+              "explain": "Suppose the logarithm is rational in lowest terms.",
+              "work": "\\(\\log_{5}14=\\dfrac pq,\\quad p,q\\in\\mathbb{Z}^{+}\\)"
             },
             {
-              "explain": "Convert the log to index form.",
-              "work": "\\(5^{\\frac pq}=14\\ \\Rightarrow\\ 14^q=5^p\\)"
+              "explain": "Rewrite this in index form.",
+              "work": "\\(5^{\\dfrac pq}=14\\)"
             },
             {
-              "explain": "\\(14^q\\) is even (14 is even) but \\(5^p\\) is odd (a product of odd numbers). An even number cannot equal an odd number."
+              "explain": "Raise both sides to the power q.",
+              "work": "\\(5^{p}=14^{q}\\)"
             },
             {
-              "explain": "This contradiction shows the assumption is false: \\(\\log_514\\) is irrational."
+              "explain": "The left side is odd and ends in five.",
+              "work": "\\(5^{p}\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "The right side is even, which is impossible.",
+              "work": "\\(14^{q}\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "So the logarithm must be irrational.",
+              "work": "\\(\\log_{5}14\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9420,7 +9442,7 @@
             "year": 2020,
             "number": "14(c)"
           },
-          "answer": "\\(\\log_514=\\frac{p}{q},\\qquad p,q\\in\\mathbb{Z}^+\\)\n\\(5^{\\frac pq}=14\\ \\Rightarrow\\ 14^q=5^p\\)",
+          "answer": "\\(\\log_514=\\dfrac{p}{q},\\qquad p,q\\in\\mathbb{Z}^+\\)\n\\(5^{\\frac pq}=14\\ \\Rightarrow\\ 14^q=5^p\\)",
           "manual": true,
           "keyPoints": [
             {
@@ -14358,12 +14380,24 @@
               "hint": "Start from (√p − √q)² ≥ 0.",
               "steps": [
                 {
-                  "explain": "A square of a real number is never negative (\\(\\sqrt p\\), \\(\\sqrt q\\) are real since \\(p,q\\gt0\\)).",
-                  "work": "\\(\\left(\\sqrt{p}-\\sqrt{q}\\right)^2\\ge0\\)"
+                  "explain": "A square of a real number is never negative.",
+                  "work": "\\((\\sqrt p-\\sqrt q)^{2}\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\(p-2\\sqrt{pq}+q\\ge0\\ \\Rightarrow\\ p+q\\ge2\\sqrt{pq}\\)"
+                  "explain": "Expand the left side of the inequality.",
+                  "work": "\\(p-2\\sqrt{pq}+q\\ge0\\)"
+                },
+                {
+                  "explain": "Add twice the root to both sides.",
+                  "work": "\\(p+q\\ge2\\sqrt{pq}\\)"
+                },
+                {
+                  "explain": "Equality holds only when both are equal.",
+                  "work": "\\(p=q\\)"
+                },
+                {
+                  "explain": "This proves the required inequality.",
+                  "work": "\\(p+q\\ge2\\sqrt{pq}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14387,20 +14421,32 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "If \\(p+q=1\\), show that \\(\\frac1p+\\frac1q\\ge4\\)",
+              "stem": "If \\(p+q=1\\), show that \\(\\dfrac1p+\\dfrac1q\\ge4\\)",
               "hint": "1/p + 1/q = 1/(pq); use (i) to bound pq.",
               "steps": [
                 {
-                  "explain": "Combine the fractions.",
-                  "work": "\\(\\frac1p+\\frac1q=\\frac{p+q}{pq}=\\frac{1}{pq}\\quad(\\text{since }p+q=1)\\)"
+                  "explain": "Add the two fractions with a common denominator.",
+                  "work": "\\(\\dfrac{1}{p}+\\dfrac{1}{q}=\\dfrac{p+q}{pq}\\)"
                 },
                 {
-                  "explain": "From (i) with \\(p+q=1\\).",
-                  "work": "\\(1\\ge2\\sqrt{pq}\\ \\Rightarrow\\ \\sqrt{pq}\\le\\frac12\\ \\Rightarrow\\ pq\\le\\frac14\\)"
+                  "explain": "Use that the sum is one.",
+                  "work": "\\(=\\dfrac{1}{pq}\\)"
                 },
                 {
-                  "explain": "Take reciprocals of positive numbers (this reverses the inequality).",
-                  "work": "\\(\\frac{1}{pq}\\ge4\\ \\Rightarrow\\ \\frac1p+\\frac1q\\ge4\\)"
+                  "explain": "Apply the previous result with sum one.",
+                  "work": "\\(1\\ge2\\sqrt{pq}\\)"
+                },
+                {
+                  "explain": "Square to bound the product.",
+                  "work": "\\(pq\\le\\dfrac14\\)"
+                },
+                {
+                  "explain": "Take reciprocals, reversing the inequality.",
+                  "work": "\\(\\dfrac{1}{pq}\\ge4\\)"
+                },
+                {
+                  "explain": "So the required bound holds.",
+                  "work": "\\(\\dfrac{1}{p}+\\dfrac{1}{q}\\ge4\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14410,7 +14456,7 @@
                 "year": 2020,
                 "number": "16(a)(ii)"
               },
-              "answer": "\\(\\frac1p+\\frac1q=\\frac{p+q}{pq}=\\frac{1}{pq}\\). From (i), 1 = p + q ≥ 2√(pq) ⇒ √(pq) ≤ ½ ⇒ pq ≤ ¼ ⇒ 1/(pq) ≥ 4.",
+              "answer": "\\(\\dfrac1p+\\dfrac1q=\\dfrac{p+q}{pq}=\\dfrac{1}{pq}\\). From (i), 1 = p + q ≥ 2√(pq) ⇒ √(pq) ≤ ½ ⇒ pq ≤ ¼ ⇒ 1/(pq) ≥ 4.",
               "manual": true,
               "keyPoints": [
                 {
@@ -22104,27 +22150,28 @@
           "hint": "Rewrite the assumption as (k+1)^(k−1)/k^k < 1 and use it to bound (k+1)^(k+1)/(k+2)^k from below.",
           "steps": [
             {
-              "explain": "Base case \\(n=2\\).",
-              "work": "\\(2^3=8,\\qquad2\\times3^{1}=6,\\qquad8\\gt6\\ \\checkmark\\)"
+              "explain": "Check the statement for n equal two.",
+              "work": "\\(2^{3}=8>2\\times3=6\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\ge2\\). Divide both sides by \\(k\\gt0\\).",
-              "work": "\\(k^{k+1}\\gt k(k+1)^{k-1}\\ \\Rightarrow\\ k^k\\gt(k+1)^{k-1}\\ \\Rightarrow\\ \\frac{(k+1)^{k-1}}{k^k}\\lt1\\)"
+              "explain": "Assume it is true for n equal k.",
+              "work": "\\(k^{k+1}>k(k+1)^{k-1}\\)"
             },
             {
-              "explain": "Goal for \\(n=k+1\\): \\((k+1)^{k+2}\\gt(k+1)(k+2)^k\\). Divide by \\(k+1\\): we need",
-              "work": "\\(\\frac{(k+1)^{k+1}}{(k+2)^k}\\gt1\\)"
+              "explain": "Divide by k to get a useful ratio.",
+              "work": "\\(\\dfrac{(k+1)^{k-1}}{k^{k}}<1\\)"
             },
             {
-              "explain": "Multiply the goal's left side by \\(\\frac{(k+1)^{k-1}}{k^k}\\), which is less than 1 — this makes it SMALLER. So if the smaller quantity is above 1, the original is too.",
-              "work": "\\(\\frac{(k+1)^{k+1}}{(k+2)^k}\\gt\\frac{(k+1)^{k+1}}{(k+2)^k}\\cdot\\frac{(k+1)^{k-1}}{k^k}=\\frac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}\\)"
+              "explain": "We must show this for the next case.",
+              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^{k}}>1\\)"
             },
             {
-              "explain": "Simplify using \\((k+1)^2=k^2+2k+1\\) and \\(k(k+2)=k^2+2k\\).",
-              "work": "\\(\\frac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}=\\left(\\frac{k^2+2k+1}{k^2+2k}\\right)^k=\\left(1+\\frac{1}{k^2+2k}\\right)^k\\gt1\\)"
+              "explain": "Multiply by the fraction smaller than one.",
+              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^{k}}>\\dfrac{(k+1)^{2k}}{[k(k+2)]^{k}}\\)"
             },
             {
-              "explain": "So \\(\\frac{(k+1)^{k+1}}{(k+2)^k}\\gt1\\), which is the statement for \\(n=k+1\\). By induction it holds for all integers \\(n\\ge2\\)."
+              "explain": "Write the base as one plus a positive term.",
+              "work": "\\(\\left(1+\\dfrac{1}{k^{2}+2k}\\right)^{k}>1\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -22134,7 +22181,7 @@
             "year": 2020,
             "number": "14(d)"
           },
-          "answer": "\\(2^3=8,\\qquad2\\times3^{1}=6,\\qquad8\\gt6\\ \\checkmark\\)\n\\(k^{k+1}\\gt k(k+1)^{k-1}\\ \\Rightarrow\\ k^k\\gt(k+1)^{k-1}\\ \\Rightarrow\\ \\frac{(k+1)^{k-1}}{k^k}\\lt1\\)\n\\(\\frac{(k+1)^{k+1}}{(k+2)^k}\\gt1\\)\n\\(\\frac{(k+1)^{k+1}}{(k+2)^k}\\gt\\frac{(k+1)^{k+1}}{(k+2)^k}\\cdot\\frac{(k+1)^{k-1}}{k^k}=\\frac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}\\)\n\\(\\frac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}=\\left(\\frac{k^2+2k+1}{k^2+2k}\\right)^k=\\left(1+\\frac{1}{k^2+2k}\\right)^k\\gt1\\)",
+          "answer": "\\(2^3=8,\\qquad2\\times3^{1}=6,\\qquad8\\gt6\\ \\checkmark\\)\n\\(k^{k+1}\\gt k(k+1)^{k-1}\\ \\Rightarrow\\ k^k\\gt(k+1)^{k-1}\\ \\Rightarrow\\ \\dfrac{(k+1)^{k-1}}{k^k}\\lt1\\)\n\\(\\dfrac{(k+1)^{k+1}}{(k+2)^k}\\gt1\\)\n\\(\\dfrac{(k+1)^{k+1}}{(k+2)^k}\\gt\\dfrac{(k+1)^{k+1}}{(k+2)^k}\\cdot\\dfrac{(k+1)^{k-1}}{k^k}=\\dfrac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}\\)\n\\(\\dfrac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}=\\left(\\dfrac{k^2+2k+1}{k^2+2k}\\right)^k=\\left(1+\\dfrac{1}{k^2+2k}\\right)^k\\gt1\\)",
           "manual": true,
           "keyPoints": [
             {

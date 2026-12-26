@@ -1855,19 +1855,24 @@
           "hint": "Let u = x¹⁰; then x⁹ dx = du/10. Change the limits too.",
           "steps": [
             {
-              "explain": "The power \\(x^{10}\\) appears inside the exponential, and \\(x^9\\) is (a multiple of) its derivative. So let \\(u=x^{10}\\).",
-              "work": "\\(u=x^{10},\\qquad\\frac{du}{dx}=10x^9\\ \\Rightarrow\\ x^9\\,dx=\\frac{1}{10}\\,du\\)"
+              "explain": "Substitute u equals x to the tenth.",
+              "work": "\\(u=x^{10},\\quad\\dfrac{du}{dx}=10x^{9}\\)"
             },
             {
-              "explain": "Change the limits: when \\(x=a\\), \\(u=a^{10}\\); when \\(x=b\\), \\(u=b^{10}\\).",
-              "work": "\\(x=a\\Rightarrow u=a^{10},\\qquad x=b\\Rightarrow u=b^{10}\\)"
+              "explain": "Rearrange to replace the remaining part.",
+              "work": "\\(x^{9}dx=\\dfrac{du}{10}\\)"
             },
             {
-              "explain": "Substitute everything: \\(e^{3x^{10}}=e^{3u}\\).",
-              "work": "\\(\\int_a^bx^9e^{3x^{10}}\\,dx=\\frac{1}{10}\\int_{a^{10}}^{b^{10}}e^{3u}\\,du\\)"
+              "explain": "Change the lower and upper limits.",
+              "work": "\\(x=a\\to u=a^{10},\\quad x=b\\to u=b^{10}\\)"
             },
             {
-              "explain": "That is option B. (Option D uses \\(u=3x^{10}\\) but then the factor should be \\(\\frac{1}{30}\\), not \\(\\frac13\\).)"
+              "explain": "The exponent becomes three u.",
+              "work": "\\(e^{3x^{10}}=e^{3u}\\)"
+            },
+            {
+              "explain": "Assemble the new integral.",
+              "work": "\\(\\dfrac{1}{10}\\int_{a^{10}}^{b^{10}}e^{3u}du\\)"
             }
           ],
           "xp": 1,
@@ -1879,9 +1884,9 @@
           },
           "options": [
             "\\(\\int_a^be^{3u}\\,du\\)",
-            "\\(\\frac{1}{10}\\int_{a^{10}}^{b^{10}}e^{3u}\\,du\\)",
-            "\\(\\frac{1}{30}\\int_{30a^9}^{30b^9}e^u\\,du\\)",
-            "\\(\\frac13\\int_{3a^{10}}^{3b^{10}}e^u\\,du\\)"
+            "\\(\\dfrac{1}{10}\\int_{a^{10}}^{b^{10}}e^{3u}\\,du\\)",
+            "\\(\\dfrac{1}{30}\\int_{30a^9}^{30b^9}e^u\\,du\\)",
+            "\\(\\dfrac13\\int_{3a^{10}}^{3b^{10}}e^u\\,du\\)"
           ],
           "answer": 1,
           "keyPoints": [
@@ -1896,28 +1901,32 @@
           "type": "review",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Use integration to show that\n\n\\(\\int\\frac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=\\log_e\\sqrt{e^{4x}+1}-x+c\\)",
+          "stem": "Use integration to show that\n\n\\(\\int\\dfrac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=\\log_e\\sqrt{e^{4x}+1}-x+c\\)",
           "hint": "Let u = e^(2x) + e^(−2x); the numerator is half of du/dx.",
           "steps": [
             {
-              "explain": "The numerator is half the derivative of the denominator. Let \\(u=e^{2x}+e^{-2x}\\).",
-              "work": "\\(\\frac{du}{dx}=2e^{2x}-2e^{-2x}=2\\left(e^{2x}-e^{-2x}\\right)\\)"
+              "explain": "Let u be the denominator of the fraction.",
+              "work": "\\(u=e^{2x}+e^{-2x}\\)"
             },
             {
-              "explain": "So the integral becomes \\(\\frac12\\int\\frac{du}{u}\\).",
-              "work": "\\(\\int\\frac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=\\frac12\\ln\\left(e^{2x}+e^{-2x}\\right)+c\\)"
+              "explain": "Differentiate to find the numerator.",
+              "work": "\\(\\dfrac{du}{dx}=2(e^{2x}-e^{-2x})\\)"
             },
             {
-              "explain": "Rewrite the inside with a common denominator \\(e^{2x}\\).",
-              "work": "\\(e^{2x}+e^{-2x}=\\frac{e^{4x}+1}{e^{2x}}\\)"
+              "explain": "Integrate as half a logarithm.",
+              "work": "\\(\\dfrac12\\ln(e^{2x}+e^{-2x})+c\\)"
             },
             {
-              "explain": "Use the log laws \\(\\ln\\frac AB=\\ln A-\\ln B\\) and \\(\\ln e^{2x}=2x\\).",
-              "work": "\\(\\frac12\\ln\\frac{e^{4x}+1}{e^{2x}}=\\frac12\\ln\\left(e^{4x}+1\\right)-\\frac12(2x)\\)"
+              "explain": "Combine the two exponentials over one term.",
+              "work": "\\(e^{2x}+e^{-2x}=\\dfrac{e^{4x}+1}{e^{2x}}\\)"
             },
             {
-              "explain": "Finally \\(\\frac12\\ln A=\\ln\\sqrt A\\).",
-              "work": "\\(=\\log_e\\sqrt{e^{4x}+1}-x+c\\)"
+              "explain": "Split the logarithm of the quotient.",
+              "work": "\\(\\dfrac12\\ln(e^{4x}+1)-x\\)"
+            },
+            {
+              "explain": "Write half a log as a root.",
+              "work": "\\(\\ln\\sqrt{e^{4x}+1}-x+c\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -1927,7 +1936,7 @@
             "year": 2020,
             "number": "12(b)"
           },
-          "answer": "\\(\\frac{du}{dx}=2e^{2x}-2e^{-2x}=2\\left(e^{2x}-e^{-2x}\\right)\\)\n\\(\\int\\frac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=\\frac12\\ln\\left(e^{2x}+e^{-2x}\\right)+c\\)\n\\(e^{2x}+e^{-2x}=\\frac{e^{4x}+1}{e^{2x}}\\)\n\\(\\frac12\\ln\\frac{e^{4x}+1}{e^{2x}}=\\frac12\\ln\\left(e^{4x}+1\\right)-\\frac12(2x)\\)\n\\(=\\log_e\\sqrt{e^{4x}+1}-x+c\\)",
+          "answer": "\\(\\dfrac{du}{dx}=2e^{2x}-2e^{-2x}=2\\left(e^{2x}-e^{-2x}\\right)\\)\n\\(\\int\\dfrac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=\\dfrac12\\ln\\left(e^{2x}+e^{-2x}\\right)+c\\)\n\\(e^{2x}+e^{-2x}=\\dfrac{e^{4x}+1}{e^{2x}}\\)\n\\(\\dfrac12\\ln\\dfrac{e^{4x}+1}{e^{2x}}=\\dfrac12\\ln\\left(e^{4x}+1\\right)-\\dfrac12(2x)\\)\n\\(=\\log_e\\sqrt{e^{4x}+1}-x+c\\)",
           "manual": true,
           "keyPoints": [
             {
@@ -1941,28 +1950,32 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Use the substitution \\(t=\\tan\\frac{x}{2}\\) to find the value of \\(a\\), given that\n\n\\(\\int_0^{\\frac{\\pi}{2}}\\frac{a}{5+3\\sin x+4\\cos x}\\,dx=1\\)",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to find the value of \\(a\\), given that\n\n\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac{a}{5+3\\sin x+4\\cos x}\\,dx=1\\)",
           "hint": "After the t-substitution the denominator becomes (t + 3)².",
           "steps": [
             {
-              "explain": "\\(t\\)-substitution: \\(dx=\\frac{2\\,dt}{1+t^2}\\), \\(\\sin x=\\frac{2t}{1+t^2}\\), \\(\\cos x=\\frac{1-t^2}{1+t^2}\\). Limits: \\(x=0\\to t=0\\); \\(x=\\frac\\pi2\\to t=\\tan\\frac\\pi4=1\\).",
-              "work": "\\(t=\\tan\\tfrac{x}{2}\\)"
+              "explain": "Substitute the half angle tangent.",
+              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Substitute and multiply the denominator through by \\(1+t^2\\).",
-              "work": "\\(a\\int_0^1\\frac{2\\,dt}{5(1+t^2)+3(2t)+4(1-t^2)}=1\\)"
+              "explain": "Change the limits to values of t.",
+              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Simplify the denominator.",
-              "work": "\\(5+5t^2+6t+4-4t^2=t^2+6t+9=(t+3)^2\\)"
+              "explain": "Simplify the denominator to a square.",
+              "work": "\\(t^{2}+6t+9=(t+3)^{2}\\)"
             },
             {
-              "explain": "Integrate \\((t+3)^{-2}\\).",
-              "work": "\\(2a\\int_0^1(t+3)^{-2}\\,dt=2a\\left[-\\frac{1}{t+3}\\right]_0^1=2a\\left(-\\frac14+\\frac13\\right)=2a\\cdot\\frac{1}{12}=\\frac{a}{6}\\)"
+              "explain": "The integral becomes a simple power.",
+              "work": "\\(2a\\int_{0}^{1}(t+3)^{-2}dt\\)"
             },
             {
-              "explain": "Set equal to 1.",
-              "work": "\\(\\frac{a}{6}=1\\ \\Rightarrow\\ a=6\\)"
+              "explain": "Evaluate between the limits.",
+              "work": "\\(2a\\left(\\dfrac13-\\dfrac14\\right)=\\dfrac a6\\)"
+            },
+            {
+              "explain": "Set this equal to one and solve.",
+              "work": "\\(\\dfrac a6=1,\\quad a=6\\)"
             }
           ],
           "xp": 1,
@@ -1974,14 +1987,14 @@
           },
           "options": [
             "\\(a=3\\)",
-            "\\(a=\\frac16\\)",
+            "\\(a=\\dfrac16\\)",
             "\\(a=6\\)",
             "\\(a=12\\)"
           ],
           "answer": 2,
           "keyPoints": [
             {
-              "text": "Use the substitution \\(t=\\tan\\frac{x}{2}\\)",
+              "text": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
               "note": "Change limits to t = 0 and t = 1; the denominator simplifies to a perfect square."
             }
           ]
@@ -9763,27 +9776,28 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Find the values of \\(A,B\\) and \\(C\\) such that \\(\\frac{6x^2+7x-3}{(x-5)\\left(x^2+1\\right)}=\\frac{A}{x-5}+\\frac{Bx+C}{x^2+1}\\)",
+              "stem": "Find the values of \\(A,B\\) and \\(C\\) such that \\(\\dfrac{6x^2+7x-3}{(x-5)\\left(x^2+1\\right)}=\\dfrac{A}{x-5}+\\dfrac{Bx+C}{x^2+1}\\)",
               "hint": "Multiply through; x = 5 gives A; x = 0 gives C; x² coefficients give B.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by \\((x-5)(x^2+1)\\).",
-                  "work": "\\(6x^2+7x-3=A\\left(x^2+1\\right)+(Bx+C)(x-5)\\)"
+                  "explain": "Multiply both sides by the denominator.",
+                  "work": "\\(6x^{2}+7x-3=A(x^{2}+1)+(Bx+C)(x-5)\\)"
                 },
                 {
-                  "explain": "\\(x=5\\) removes the second term.",
-                  "work": "\\(150+35-3=26A\\ \\Rightarrow\\ 182=26A\\ \\Rightarrow\\ A=7\\)"
+                  "explain": "Put x equal to five.",
+                  "work": "\\(182=26A,\\quad A=7\\)"
                 },
                 {
-                  "explain": "\\(x=0\\):",
-                  "work": "\\(-3=A-5C=7-5C\\ \\Rightarrow\\ C=2\\)"
+                  "explain": "Compare the constant terms.",
+                  "work": "\\(-3=A-5C\\)"
                 },
                 {
-                  "explain": "Compare \\(x^2\\) coefficients.",
-                  "work": "\\(6=A+B=7+B\\ \\Rightarrow\\ B=-1\\)"
+                  "explain": "Solve for C.",
+                  "work": "\\(C=2\\)"
                 },
                 {
-                  "explain": "Check with \\(x=1\\): LHS \\(10\\); RHS \\(2A+(B+C)(-4)=14-4=10\\) ✓."
+                  "explain": "Compare the squared terms.",
+                  "work": "\\(6=A+B,\\quad B=-1\\)"
                 }
               ],
               "xp": 1,
@@ -9812,28 +9826,28 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Hence find \\(\\int\\frac{6x^2+7x-3}{(x-5)\\left(x^2+1\\right)}\\,dx\\)",
+              "stem": "Hence find \\(\\int\\dfrac{6x^2+7x-3}{(x-5)\\left(x^2+1\\right)}\\,dx\\)",
               "hint": "Split (−x + 2)/(x² + 1) into a log part and an inverse-tan part.",
               "steps": [
                 {
-                  "explain": "Use (i) and split the second fraction into two parts.",
-                  "work": "\\(\\int\\left(\\frac{7}{x-5}+\\frac{-x}{x^2+1}+\\frac{2}{x^2+1}\\right)dx\\)"
+                  "explain": "Use the partial fractions found.",
+                  "work": "\\(\\int\\left(\\dfrac{7}{x-5}+\\dfrac{-x}{x^{2}+1}+\\dfrac{2}{x^{2}+1}\\right)dx\\)"
                 },
                 {
-                  "explain": "First part: a log.",
-                  "work": "\\(\\int\\frac{7}{x-5}\\,dx=7\\ln|x-5|\\)"
+                  "explain": "Integrate the first as a logarithm.",
+                  "work": "\\(\\int\\dfrac{7}{x-5}dx=7\\ln|x-5|\\)"
                 },
                 {
-                  "explain": "Second part: \\(-x\\) is \\(-\\frac12\\) of the derivative of \\(x^2+1\\).",
-                  "work": "\\(\\int\\frac{-x}{x^2+1}\\,dx=-\\frac12\\int\\frac{2x}{x^2+1}\\,dx=-\\frac12\\ln\\left(x^2+1\\right)\\)"
+                  "explain": "Integrate the second using the derivative.",
+                  "work": "\\(-\\dfrac12\\ln(x^{2}+1)\\)"
                 },
                 {
-                  "explain": "Third part: inverse tan.",
-                  "work": "\\(\\int\\frac{2}{x^2+1}\\,dx=2\\tan^{-1}x\\)"
+                  "explain": "Integrate the third as inverse tangent.",
+                  "work": "\\(2\\tan^{-1}x\\)"
                 },
                 {
-                  "explain": "Combine.",
-                  "work": "\\(7\\ln|x-5|-\\frac12\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)"
+                  "explain": "Add the three results together.",
+                  "work": "\\(7\\ln|x-5|-\\dfrac12\\ln(x^{2}+1)+2\\tan^{-1}x+c\\)"
                 }
               ],
               "xp": 1,
@@ -9845,9 +9859,9 @@
               },
               "options": [
                 "\\(7\\ln|x-5|-\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)",
-                "\\(7\\ln|x-5|-\\frac12\\ln\\left(x^2+1\\right)-2\\tan^{-1}x+c\\)",
-                "\\(7\\ln|x-5|-\\frac12\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)",
-                "\\(7\\ln|x-5|+\\frac12\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)"
+                "\\(7\\ln|x-5|-\\dfrac12\\ln\\left(x^2+1\\right)-2\\tan^{-1}x+c\\)",
+                "\\(7\\ln|x-5|-\\dfrac12\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)",
+                "\\(7\\ln|x-5|+\\dfrac12\\ln\\left(x^2+1\\right)+2\\tan^{-1}x+c\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -15128,23 +15142,28 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "\\(\\int\\frac{2\\,dx}{x^2-8x+21}\\)",
+              "stem": "\\(\\int\\dfrac{2\\,dx}{x^2-8x+21}\\)",
               "hint": "Complete the square: (x − 4)² + 5.",
               "steps": [
                 {
-                  "explain": "The denominator has no real factors, so complete the square: half of \\(-8\\) is \\(-4\\).",
-                  "work": "\\(x^2-8x+21=(x^2-8x+16)+5=(x-4)^2+5\\)"
+                  "explain": "Complete the square in the denominator.",
+                  "work": "\\(x^{2}-8x+21=(x-4)^{2}+5\\)"
                 },
                 {
-                  "explain": "Now it matches \\(\\int\\frac{du}{u^2+a^2}=\\frac{1}{a}\\tan^{-1}\\frac{u}{a}\\) with \\(u=x-4\\) and \\(a=\\sqrt5\\).",
-                  "work": "\\(2\\int\\frac{dx}{(x-4)^2+\\left(\\sqrt5\\right)^2}\\)"
+                  "explain": "Write this in the standard form.",
+                  "work": "\\(2\\int\\dfrac{dx}{(x-4)^{2}+(\\sqrt5)^{2}}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(=2\\cdot\\frac{1}{\\sqrt5}\\tan^{-1}\\left(\\frac{x-4}{\\sqrt5}\\right)+c=\\frac{2}{\\sqrt5}\\tan^{-1}\\left(\\frac{x-4}{\\sqrt5}\\right)+c\\)"
+                  "explain": "Use the inverse tangent integral.",
+                  "work": "\\(\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac ua\\)"
                 },
                 {
-                  "explain": "Remember \\(a=\\sqrt5\\), not 5."
+                  "explain": "Substitute u and a.",
+                  "work": "\\(\\dfrac{2}{\\sqrt5}\\tan^{-1}\\dfrac{x-4}{\\sqrt5}\\)"
+                },
+                {
+                  "explain": "Add the constant.",
+                  "work": "\\(\\dfrac{2}{\\sqrt5}\\tan^{-1}\\dfrac{x-4}{\\sqrt5}+c\\)"
                 }
               ],
               "xp": 1,
@@ -15155,15 +15174,15 @@
                 "number": "12(a)(i)"
               },
               "options": [
-                "\\(\\frac{1}{\\sqrt5}\\tan^{-1}\\left(\\frac{x-4}{\\sqrt5}\\right)+c\\)",
-                "\\(2\\tan^{-1}\\left(\\frac{x-4}{\\sqrt5}\\right)+c\\)",
-                "\\(\\frac{2}{5}\\tan^{-1}\\left(\\frac{x-4}{5}\\right)+c\\)",
-                "\\(\\frac{2}{\\sqrt5}\\tan^{-1}\\left(\\frac{x-4}{\\sqrt5}\\right)+c\\)"
+                "\\(\\dfrac{1}{\\sqrt5}\\tan^{-1}\\left(\\dfrac{x-4}{\\sqrt5}\\right)+c\\)",
+                "\\(2\\tan^{-1}\\left(\\dfrac{x-4}{\\sqrt5}\\right)+c\\)",
+                "\\(\\dfrac{2}{5}\\tan^{-1}\\left(\\dfrac{x-4}{5}\\right)+c\\)",
+                "\\(\\dfrac{2}{\\sqrt5}\\tan^{-1}\\left(\\dfrac{x-4}{\\sqrt5}\\right)+c\\)"
               ],
               "answer": 3,
               "keyPoints": [
                 {
-                  "text": "\\(\\int\\frac{2\\,dx}{x^2-8x+21}\\)",
+                  "text": "\\(\\int\\dfrac{2\\,dx}{x^2-8x+21}\\)",
                   "note": "Complete the square in the denominator, then use the inverse-tan standard integral."
                 }
               ]
@@ -15177,23 +15196,24 @@
               "hint": "Parts with u = ln x, v′ = x².",
               "steps": [
                 {
-                  "explain": "Integration by parts \\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\). Choose \\(u=\\log_ex\\) because its derivative is simpler.",
-                  "work": "\\(u=\\log_ex,\\ u'=\\frac1x,\\qquad v'=x^2,\\ v=\\frac{x^3}{3}\\)"
+                  "explain": "Choose u as the logarithm for parts.",
+                  "work": "\\(u=\\ln x,\\quad v'=x^{2}\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
-                  "work": "\\(\\int x^2\\log_ex\\,dx=\\frac{x^3}{3}\\log_ex-\\int\\frac1x\\cdot\\frac{x^3}{3}\\,dx\\)"
+                  "explain": "Find u prime and v.",
+                  "work": "\\(u'=\\dfrac{1}{x},\\quad v=\\dfrac{x^{3}}{3}\\)"
                 },
                 {
-                  "explain": "Simplify the remaining integrand: \\(\\frac1x\\cdot\\frac{x^3}{3}=\\frac{x^2}{3}\\).",
-                  "work": "\\(=\\frac{x^3}{3}\\log_ex-\\frac13\\int x^2\\,dx\\)"
+                  "explain": "Apply the integration by parts formula.",
+                  "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\int\\dfrac{x^{2}}{3}dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(=\\frac{x^3}{3}\\log_ex-\\frac{x^3}{9}+c\\)"
+                  "explain": "Integrate the remaining power.",
+                  "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\)"
                 },
                 {
-                  "explain": "Check by differentiating: \\(x^2\\log_ex+\\frac{x^3}{3}\\cdot\\frac1x-\\frac{x^2}{3}=x^2\\log_ex\\) ✓."
+                  "explain": "Add the constant of integration.",
+                  "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}+c\\)"
                 }
               ],
               "xp": 1,
@@ -15204,10 +15224,10 @@
                 "number": "12(a)(ii)"
               },
               "options": [
-                "\\(\\frac{x^3}{3}\\log_ex-\\frac{x^3}{3}+c\\)",
+                "\\(\\dfrac{x^3}{3}\\log_ex-\\dfrac{x^3}{3}+c\\)",
                 "\\(2x\\log_ex+x+c\\)",
-                "\\(\\frac{x^3}{3}\\log_ex-\\frac{x^3}{9}+c\\)",
-                "\\(\\frac{x^3}{3}\\log_ex+\\frac{x^3}{9}+c\\)"
+                "\\(\\dfrac{x^3}{3}\\log_ex-\\dfrac{x^3}{9}+c\\)",
+                "\\(\\dfrac{x^3}{3}\\log_ex+\\dfrac{x^3}{9}+c\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -26187,12 +26207,24 @@
               "hint": "Factor (1 − √x)^(n−1) out of the right side.",
               "steps": [
                 {
-                  "explain": "Start from the right side and factor out \\((1-\\sqrt x)^{n-1}\\).",
-                  "work": "\\(\\left(1-\\sqrt{x}\\right)^{n-1}-\\left(1-\\sqrt{x}\\right)^n=\\left(1-\\sqrt{x}\\right)^{n-1}\\left[1-\\left(1-\\sqrt{x}\\right)\\right]\\)"
+                  "explain": "Start from the right hand side.",
+                  "work": "\\((1-\\sqrt x)^{n-1}-(1-\\sqrt x)^{n}\\)"
                 },
                 {
-                  "explain": "Simplify the bracket.",
-                  "work": "\\(1-1+\\sqrt{x}=\\sqrt{x}\\ \\Rightarrow\\ \\text{RHS}=\\left(1-\\sqrt{x}\\right)^{n-1}\\sqrt{x}=\\text{LHS}\\)"
+                  "explain": "Take out the common factor.",
+                  "work": "\\((1-\\sqrt x)^{n-1}[1-(1-\\sqrt x)]\\)"
+                },
+                {
+                  "explain": "Simplify inside the square bracket.",
+                  "work": "\\(1-1+\\sqrt x=\\sqrt x\\)"
+                },
+                {
+                  "explain": "The result is the left hand side.",
+                  "work": "\\((1-\\sqrt x)^{n-1}\\sqrt x\\)"
+                },
+                {
+                  "explain": "Both sides are equal.",
+                  "work": "\\(\\text{LHS}=\\text{RHS}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26216,28 +26248,32 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "If \\(I_n=\\int_0^1\\left(1-\\sqrt{x}\\right)^ndx\\) for \\(n\\ge0\\), show that\n\\(I_n=\\frac{n}{n+2}I_{n-1}\\), for \\(n\\ge1\\)",
+              "stem": "If \\(I_n=\\int_0^1\\left(1-\\sqrt{x}\\right)^ndx\\) for \\(n\\ge0\\), show that\n\\(I_n=\\dfrac{n}{n+2}I_{n-1}\\), for \\(n\\ge1\\)",
               "hint": "Parts with v′ = 1, then use part (i) to write the new integral as I_{n−1} − I_n.",
               "steps": [
                 {
-                  "explain": "Integrate by parts with \\(u=(1-\\sqrt x)^n\\) and \\(v'=1\\).",
-                  "work": "\\(u'=n\\left(1-\\sqrt{x}\\right)^{n-1}\\cdot\\left(-\\frac{1}{2\\sqrt{x}}\\right),\\qquad v=x\\)"
+                  "explain": "Integrate by parts with v equal x.",
+                  "work": "\\(u=(1-\\sqrt x)^{n},\\quad v=x\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
-                  "work": "\\(I_n=\\Bigl[x\\left(1-\\sqrt{x}\\right)^n\\Bigr]_0^1+\\frac{n}{2}\\int_0^1\\frac{x}{\\sqrt{x}}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)"
+                  "explain": "Differentiate u using the chain rule.",
+                  "work": "\\(u'=-\\dfrac{n}{2\\sqrt x}(1-\\sqrt x)^{n-1}\\)"
                 },
                 {
-                  "explain": "The bracket is 0 at both ends (at \\(x=1\\), \\(1-\\sqrt1=0\\)). Also \\(\\frac{x}{\\sqrt x}=\\sqrt x\\).",
-                  "work": "\\(I_n=\\frac{n}{2}\\int_0^1\\sqrt{x}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)"
+                  "explain": "The boundary term vanishes at both ends.",
+                  "work": "\\(\\left[x(1-\\sqrt x)^{n}\\right]_{0}^{1}=0\\)"
                 },
                 {
-                  "explain": "Use (i) to split the integrand.",
-                  "work": "\\(I_n=\\frac{n}{2}\\int_0^1\\left[\\left(1-\\sqrt{x}\\right)^{n-1}-\\left(1-\\sqrt{x}\\right)^n\\right]dx=\\frac{n}{2}\\left(I_{n-1}-I_n\\right)\\)"
+                  "explain": "This leaves an integral with a square root.",
+                  "work": "\\(I_{n}=\\dfrac n2\\int_{0}^{1}\\sqrt x(1-\\sqrt x)^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Collect \\(I_n\\) on the left.",
-                  "work": "\\(I_n+\\frac{n}{2}I_n=\\frac{n}{2}I_{n-1}\\ \\Rightarrow\\ \\frac{n+2}{2}I_n=\\frac{n}{2}I_{n-1}\\ \\Rightarrow\\ I_n=\\frac{n}{n+2}I_{n-1}\\)"
+                  "explain": "Use the identity from part one.",
+                  "work": "\\(I_{n}=\\dfrac n2(I_{n-1}-I_{n})\\)"
+                },
+                {
+                  "explain": "Collect the terms in I n.",
+                  "work": "\\(I_{n}=\\dfrac{n}{n+2}I_{n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26247,7 +26283,7 @@
                 "year": 2020,
                 "number": "15(d)(ii)"
               },
-              "answer": "\\(u'=n\\left(1-\\sqrt{x}\\right)^{n-1}\\cdot\\left(-\\frac{1}{2\\sqrt{x}}\\right),\\qquad v=x\\)\n\\(I_n=\\Bigl[x\\left(1-\\sqrt{x}\\right)^n\\Bigr]_0^1+\\frac{n}{2}\\int_0^1\\frac{x}{\\sqrt{x}}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)\n\\(I_n=\\frac{n}{2}\\int_0^1\\sqrt{x}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)\n\\(I_n=\\frac{n}{2}\\int_0^1\\left[\\left(1-\\sqrt{x}\\right)^{n-1}-\\left(1-\\sqrt{x}\\right)^n\\right]dx=\\frac{n}{2}\\left(I_{n-1}-I_n\\right)\\)\n\\(I_n+\\frac{n}{2}I_n=\\frac{n}{2}I_{n-1}\\ \\Rightarrow\\ \\frac{n+2}{2}I_n=\\frac{n}{2}I_{n-1}\\ \\Rightarrow\\ I_n=\\frac{n}{n+2}I_{n-1}\\)",
+              "answer": "\\(u'=n\\left(1-\\sqrt{x}\\right)^{n-1}\\cdot\\left(-\\dfrac{1}{2\\sqrt{x}}\\right),\\qquad v=x\\)\n\\(I_n=\\Bigl[x\\left(1-\\sqrt{x}\\right)^n\\Bigr]_0^1+\\dfrac{n}{2}\\int_0^1\\dfrac{x}{\\sqrt{x}}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)\n\\(I_n=\\dfrac{n}{2}\\int_0^1\\sqrt{x}\\left(1-\\sqrt{x}\\right)^{n-1}dx\\)\n\\(I_n=\\dfrac{n}{2}\\int_0^1\\left[\\left(1-\\sqrt{x}\\right)^{n-1}-\\left(1-\\sqrt{x}\\right)^n\\right]dx=\\dfrac{n}{2}\\left(I_{n-1}-I_n\\right)\\)\n\\(I_n+\\dfrac{n}{2}I_n=\\dfrac{n}{2}I_{n-1}\\ \\Rightarrow\\ \\dfrac{n+2}{2}I_n=\\dfrac{n}{2}I_{n-1}\\ \\Rightarrow\\ I_n=\\dfrac{n}{n+2}I_{n-1}\\)",
               "manual": true,
               "keyPoints": [
                 {
@@ -26265,19 +26301,24 @@
               "hint": "Start from I₀ = 1 and use the formula four times.",
               "steps": [
                 {
-                  "explain": "Start with \\(I_0\\).",
-                  "work": "\\(I_0=\\int_0^1dx=1\\)"
+                  "explain": "Find the first integral directly.",
+                  "work": "\\(I_{0}=\\int_{0}^{1}1\\,dx=1\\)"
                 },
                 {
-                  "explain": "Apply the formula repeatedly.",
-                  "work": "\\(I_1=\\frac13I_0=\\frac13,\\qquad I_2=\\frac24I_1=\\frac16\\)"
+                  "explain": "Apply the formula for n equal one.",
+                  "work": "\\(I_{1}=\\dfrac13I_{0}=\\dfrac13\\)"
                 },
                 {
-                  "explain": "Two more steps.",
-                  "work": "\\(I_3=\\frac35I_2=\\frac{1}{10},\\qquad I_4=\\frac46I_3=\\frac{1}{15}\\)"
+                  "explain": "Apply it for n equal two.",
+                  "work": "\\(I_{2}=\\dfrac24I_{1}=\\dfrac16\\)"
                 },
                 {
-                  "explain": "Check: \\(I_4=\\int_0^1(1-\\sqrt x)^4dx\\approx0.0667\\) ✓."
+                  "explain": "Apply it for n equal three.",
+                  "work": "\\(I_{3}=\\dfrac35I_{2}=\\dfrac{1}{10}\\)"
+                },
+                {
+                  "explain": "Apply it for n equal four.",
+                  "work": "\\(I_{4}=\\dfrac46I_{3}=\\dfrac{1}{15}\\)"
                 }
               ],
               "xp": 1,
@@ -26288,10 +26329,10 @@
                 "number": "15(d)(iii)"
               },
               "options": [
-                "\\(\\frac{2}{15}\\)",
-                "\\(\\frac{1}{5}\\)",
-                "\\(\\frac{1}{15}\\)",
-                "\\(\\frac{1}{10}\\)"
+                "\\(\\dfrac{2}{15}\\)",
+                "\\(\\dfrac{1}{5}\\)",
+                "\\(\\dfrac{1}{15}\\)",
+                "\\(\\dfrac{1}{10}\\)"
               ],
               "answer": 2,
               "keyPoints": [
