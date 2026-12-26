@@ -2065,7 +2065,7 @@
             },
             {
               "explain": "Put \\(z=1\\) and use the formula for the sum of the first \\(n-1\\) whole numbers.",
-              "work": "\\(P'(1)=1+2+\\dots+(n-1)=\\dfrac{n(n-1)}{2}\\)"
+              "work": "\\(\\begin{aligned}P'(1)=1+2+\\dots+(n-1)\\\\ =\\dfrac{(n-1)\\times n}{2}=\\dfrac{n(n-1)}{2}\\end{aligned}\\)"
             },
             {
               "explain": "Divide the two results and cancel \\(n\\).",
@@ -17172,7 +17172,7 @@
             },
             {
               "explain": "Inside the square bracket the signs cancel and we get \\(\\omega^{3}\\), which is \\(1\\).",
-              "work": "\\(\\left[\\omega^{3}\\right]^{2020}=1^{2020}=1\\)"
+              "work": "\\(\\begin{aligned}(-\\omega)(-\\omega^{2})=\\omega^{3}=1\\\\ 1^{2020}=1\\end{aligned}\\)"
             },
             {
               "explain": "Only the extra factor is left. Since \\(\\omega^{3}=1\\), we can write \\(\\omega^{2}\\) as \\(\\dfrac{1}{\\omega}\\).",
@@ -17220,11 +17220,11 @@
             },
             {
               "explain": "Subtract. Each matching power has coefficients that differ by \\(1\\).",
-              "work": "\\(S-\\omega S=1+\\omega+\\omega^{2}+\\dots+\\omega^{n-1}-n\\omega^{n}\\)"
+              "work": "\\(\\begin{aligned}S-\\omega S=1+(2-1)\\omega+(3-2)\\omega^{2}+\\dots+(n-(n-1))\\omega^{n-1}-n\\omega^{n}\\\\ =1+\\omega+\\omega^{2}+\\dots+\\omega^{n-1}-n\\omega^{n}\\end{aligned}\\)"
             },
             {
               "explain": "The first \\(n\\) terms add to zero, and \\(\\omega^{n}=1\\) because \\(\\omega\\) is an \\(n\\)-th root of unity.",
-              "work": "\\(S(1-\\omega)=0-n=-n\\)"
+              "work": "\\(\\begin{aligned}1+\\omega+\\dots+\\omega^{n-1}=0,\\qquad\\omega^{n}=1\\\\ S(1-\\omega)=0-n\\times 1=-n\\end{aligned}\\)"
             },
             {
               "explain": "Divide by \\(1-\\omega\\), which is not zero as \\(\\omega\\ne 1\\).",
@@ -17279,7 +17279,7 @@
             },
             {
               "explain": "Substitute \\(z=1\\). The left side is \\(n\\) ones added together.",
-              "work": "\\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\quad\\blacksquare\\)"
+              "work": "\\(\\begin{aligned}z=1:\\ \\ 1+1+\\dots+1=n\\quad(n\\text{ terms})\\\\ n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [

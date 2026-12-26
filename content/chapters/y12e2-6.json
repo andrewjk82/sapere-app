@@ -551,7 +551,7 @@
             },
             {
               "explain": "Put the two integrals together and add the constant.",
-              "work": "\\(\\int(1+\\sin x\\cos x)\\,dx=x+\\dfrac{1}{2}\\sin^{2}x+c\\)"
+              "work": "\\(\\begin{aligned}\\int(1+\\sin x\\cos x)\\,dx=\\int 1\\,dx+\\int\\sin x\\cos x\\,dx\\\\ =x+\\dfrac{1}{2}\\sin^{2}x+c\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: A and B fail the check by differentiating: \\(\\dfrac{d}{dx}\\left(x\\pm\\dfrac12\\cos2x\\right)=1\\mp\\sin2x=1\\mp2\\sin x\\cos x\\), but we need \\(1+\\sin x\\cos x\\). D has the wrong sign: \\(\\dfrac{d}{dx}\\left(x-\\dfrac12\\sin^{2}x\\right)=1-\\sin x\\cos x\\).",
@@ -11135,15 +11135,15 @@
             },
             {
               "explain": "The left side has no \\(x^{2}\\) term, so its coefficient is zero.",
-              "work": "\\(c-a=0,\\qquad a=2\\)"
+              "work": "\\(x^{2}:\\ c-a=0,\\qquad a=c=2\\)"
             },
             {
               "explain": "The left side has no \\(x\\) term either.",
-              "work": "\\(2a-b=0,\\qquad b=4\\)"
+              "work": "\\(x:\\ 2a-b=0,\\qquad b=2\\times 2=4\\)"
             },
             {
               "explain": "Check with the constant terms.",
-              "work": "\\(2b+4c=8+8=16\\ \\checkmark\\)"
+              "work": "\\(\\text{constant: }2b+4c=2(4)+4(2)=16\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B swaps \\(a\\) and \\(b\\). C swaps \\(b\\) and \\(c\\) values. D has the wrong sign for \\(a\\) (then \\(c-a\\neq0\\)).",
@@ -28161,22 +28161,22 @@
             },
             {
               "explain": "For the second, the integral of \\(\\tan x\\) is \\(-\\ln(\\cos x)\\).",
-              "work": "\\(\\begin{aligned}I_{1}=\\left[x-\\ln(\\cos x)\\right]_{0}^{\\frac{\\pi}{4}}\\\\ =\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln 2\\end{aligned}\\)",
+              "work": "\\(\\begin{aligned}I_{1}=\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)\\,dx=\\left[x-\\ln(\\cos x)\\right]_{0}^{\\frac{\\pi}{4}}\\\\ =\\dfrac{\\pi}{4}-\\ln\\dfrac{1}{\\sqrt{2}}=\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln 2\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><polygon points=\"50.0,210.0 50.0,125.0 57.9,122.8 65.7,120.5 73.6,118.3 81.4,116.1 89.3,113.8 97.1,111.5 105.0,109.2 112.8,106.9 120.7,104.6 128.5,102.2 136.4,99.8 144.2,97.4 152.1,94.9 160.0,92.4 167.8,89.8 175.7,87.2 183.5,84.5 191.4,81.7 199.2,78.8 207.1,75.9 214.9,72.9 222.8,69.8 230.6,66.6 238.5,63.2 246.3,59.8 254.2,56.2 262.1,52.4 269.9,48.5 277.8,44.3 285.6,40.0 285.6,210.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"210.0\" x2=\"318.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,210.0 308.9,205.9 308.9,214.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"227.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"220.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"223.8\" x2=\"290.8\" y2=\"223.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"237.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"34.0\" y=\"130.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"34.0\" y=\"45.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"190.0\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = 1 + tan x</text></svg>"
               }
             },
             {
               "explain": "Use the formula with \\(n=2\\).",
-              "work": "\\(\\begin{aligned}I_{2}=1+2I_{1}-2I_{0}\\\\ =1+\\ln 2\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}I_{2}=\\dfrac{2^{1}-1}{1}+2I_{1}-2I_{0}\\\\ =1+\\dfrac{\\pi}{2}+\\ln 2-\\dfrac{\\pi}{2}=1+\\ln 2\\end{aligned}\\)"
             },
             {
               "explain": "Then with \\(n=3\\).",
-              "work": "\\(\\begin{aligned}I_{3}=\\dfrac{3}{2}+2I_{2}-2I_{1}\\\\ =\\dfrac{7}{2}-\\dfrac{\\pi}{2}+\\ln 2\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}I_{3}=\\dfrac{2^{2}-1}{2}+2I_{2}-2I_{1}\\\\ =\\dfrac{3}{2}+2+2\\ln 2-\\dfrac{\\pi}{2}-\\ln 2\\\\ =\\dfrac{7}{2}-\\dfrac{\\pi}{2}+\\ln 2\\end{aligned}\\)"
             },
             {
               "explain": "Then with \\(n=4\\).",
-              "work": "\\(\\begin{aligned}I_{4}=\\dfrac{7}{3}+2I_{3}-2I_{2}\\\\ =\\dfrac{22}{3}-\\pi\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}I_{4}=\\dfrac{2^{3}-1}{3}+2I_{3}-2I_{2}\\\\ =\\dfrac{7}{3}+(7-\\pi+2\\ln 2)-(2+2\\ln 2)\\\\ =\\dfrac{22}{3}-\\pi\\end{aligned}\\)"
             },
             {
               "explain": "Then with \\(n=5\\).",
@@ -28184,7 +28184,7 @@
             },
             {
               "explain": "Add the fractions over the denominator \\(12\\).",
-              "work": "\\(I_{5}=\\dfrac{137}{12}-\\pi-2\\ln 2\\approx 6.89\\)"
+              "work": "\\(\\begin{aligned}I_{5}=\\dfrac{45+176-84}{12}-\\pi-2\\ln 2\\\\ =\\dfrac{137}{12}-\\pi-2\\ln 2\\\\ \\approx 11.417-3.142-1.386\\approx 6.89\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign for \\(2\\ln2\\) (the \\(\\ln2\\) terms do not add). C is \\(I_{4}\\). D doubles the \\(\\pi\\) term (a slip when combining \\(-2\\pi+\\pi\\)).",
@@ -28228,11 +28228,11 @@
             },
             {
               "explain": "Substitute (\\(2\\)) into (\\(1\\)).",
-              "work": "\\(\\begin{aligned}I_{n}=P+2Q+4I_{n-2}-4I_{n-3}-2I_{n-2}\\\\ =P+2Q+2I_{n-2}-4I_{n-3}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}I_{n}=P+2(Q+2I_{n-2}-2I_{n-3})-2I_{n-2}\\\\ =P+2Q+4I_{n-2}-4I_{n-3}-2I_{n-2}\\\\ =P+2Q+2I_{n-2}-4I_{n-3}\\end{aligned}\\)"
             },
             {
               "explain": "Now substitute (3) for the term \\(I_{n-2}\\).",
-              "work": "\\(I_{n}=P+2Q+2R+4I_{n-3}-4I_{n-4}-4I_{n-3}\\)"
+              "work": "\\(\\begin{aligned}I_{n}=P+2Q+2(R+2I_{n-3}-2I_{n-4})-4I_{n-3}\\\\ =P+2Q+2R+4I_{n-3}-4I_{n-4}-4I_{n-3}\\end{aligned}\\)"
             },
             {
               "explain": "The two \\(I_{n-3}\\) terms cancel.",
@@ -28282,7 +28282,7 @@
             },
             {
               "explain": "Add them over the denominator \\(12\\).",
-              "work": "\\(\\dfrac{45+56+36}{12}=\\dfrac{137}{12}\\)"
+              "work": "\\(\\dfrac{15}{4}+\\dfrac{14}{3}+3=\\dfrac{45+56+36}{12}=\\dfrac{137}{12}\\)"
             },
             {
               "explain": "Use the value of \\(I_{1}\\) from direct integration.",
@@ -28354,7 +28354,7 @@
             },
             {
               "explain": "Check the size: the value is positive and less than the width \\(\\dfrac{\\pi}{4}\\), as the graph shows.",
-              "work": "\\(\\approx 0.215\\)",
+              "work": "\\(\\begin{aligned}\\dfrac{137}{12}-\\pi-2\\ln 2\\approx 11.417-3.142-1.386=6.888\\\\ \\dfrac{6.888}{32}\\approx 0.215\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><polygon points=\"50.0,210.0 50.0,125.0 57.9,127.2 65.7,129.2 73.6,131.2 81.4,133.1 89.3,134.9 97.1,136.6 105.0,138.3 112.8,139.9 120.7,141.5 128.5,143.0 136.4,144.4 144.2,145.8 152.1,147.2 160.0,148.6 167.8,149.9 175.7,151.2 183.5,152.4 191.4,153.7 199.2,154.9 207.1,156.1 214.9,157.3 222.8,158.5 230.6,159.6 238.5,160.8 246.3,161.9 254.2,163.0 262.1,164.2 269.9,165.3 277.8,166.4 285.6,167.5 285.6,210.0\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"210.0\" x2=\"318.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"318.0,210.0 308.9,205.9 308.9,214.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"227.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"285.6\" y=\"220.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">π</text><line x1=\"280.4\" y1=\"223.8\" x2=\"290.8\" y2=\"223.8\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"285.6\" y=\"237.8\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">4</text><text x=\"34.0\" y=\"130.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"34.0\" y=\"45.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">2</text><text x=\"190.0\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y = 1/(1 + tan x)</text></svg>"
               }
@@ -35297,7 +35297,7 @@
             },
             {
               "explain": "Substitute into the rule.",
-              "work": "\\(\\dfrac{1}{x^{2}-1}\\times 2x-\\dfrac{1}{x-1}\\times 1\\)"
+              "work": "\\(f(h)\\,h'-f(g)\\,g'=\\dfrac{1}{x^{2}-1}\\times 2x-\\dfrac{1}{x-1}\\times 1\\)"
             },
             {
               "explain": "Use a common denominator, since \\(x^{2}-1=(x-1)(x+1)\\).",
@@ -35305,7 +35305,7 @@
             },
             {
               "explain": "Subtract the numerators.",
-              "work": "\\(=\\dfrac{x-1}{(x-1)(x+1)}\\)"
+              "work": "\\(=\\dfrac{2x-(x+1)}{(x-1)(x+1)}=\\dfrac{x-1}{(x-1)(x+1)}\\)"
             },
             {
               "explain": "Cancel the common factor to finish.",
@@ -35358,7 +35358,7 @@
             },
             {
               "explain": "Bring everything to one side.",
-              "work": "\\(x^{2}-2x+y^{2}=0\\)"
+              "work": "\\(\\begin{aligned}y^{2}=2x-x^{2}\\\\ x^{2}-2x+y^{2}=0\\end{aligned}\\)"
             },
             {
               "explain": "Complete the square in \\(x\\): add \\(1\\) to both sides.",
@@ -35439,7 +35439,7 @@
             },
             {
               "explain": "So every cut point is used once, except the middle height \\(f(1)\\), which no rectangle uses. Add all the heights and then take away the middle one.",
-              "work": "\\(S=\\dfrac{2}{n}\\left[\\sum_{k=1}^{n-1}f\\left(\\dfrac{2k}{n}\\right)-f(1)\\right]\\)"
+              "work": "\\(\\begin{aligned}\\text{rectangle heights use the smaller end of each strip}\\\\ S=\\dfrac{2}{n}\\left[\\sum_{k=1}^{n-1}f\\left(\\dfrac{2k}{n}\\right)-f(1)\\right]\\end{aligned}\\)"
             },
             {
               "explain": "Work out the height at a general cut point.",
@@ -35455,7 +35455,7 @@
             },
             {
               "explain": "Substitute and multiply out the factor \\(\\dfrac{2}{n}\\).",
-              "work": "\\(S=4\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac{2}{n}\\)"
+              "work": "\\(\\begin{aligned}S=\\dfrac{2}{n}\\left[\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}-1\\right]\\\\ =\\dfrac{2}{n}\\times\\dfrac{2}{n}\\sum_{k=1}^{n-1}\\sqrt{k(n-k)}-\\dfrac{2}{n}\\\\ =4\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac{2}{n}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B adds \\(\\dfrac2n\\) (that is the UPPER sum, part (iii)). C leaves out a factor \\(\\dfrac2n\\) per term. D sums to \\(k=n\\) and does not subtract the missing middle bar.",
@@ -35518,7 +35518,7 @@
             },
             {
               "explain": "Substitute them.",
-              "work": "\\(S=\\dfrac{2}{n}\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}+\\dfrac{2}{n}\\)"
+              "work": "\\(\\begin{aligned}S=\\dfrac{2}{n}\\left[\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}+1\\right]\\\\ =\\dfrac{2}{n}\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}+\\dfrac{2}{n}\\end{aligned}\\)"
             },
             {
               "explain": "Multiply the constant factors together.",
@@ -35572,11 +35572,11 @@
             },
             {
               "explain": "Rearrange so that \\(4T_{n}\\) is trapped instead.",
-              "work": "\\(\\dfrac{\\pi}{2}-\\dfrac{2}{n}\\le 4T_{n}\\le\\dfrac{\\pi}{2}+\\dfrac{2}{n}\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{\\pi}{2}\\le 4T_{n}+\\dfrac{2}{n}\\ \\Rightarrow\\ 4T_{n}\\ge\\dfrac{\\pi}{2}-\\dfrac{2}{n}\\\\ 4T_{n}-\\dfrac{2}{n}\\le\\dfrac{\\pi}{2}\\ \\Rightarrow\\ 4T_{n}\\le\\dfrac{\\pi}{2}+\\dfrac{2}{n}\\end{aligned}\\)"
             },
             {
               "explain": "As \\(n\\) gets very large, \\(\\dfrac{2}{n}\\) goes to \\(0\\), so both sides go to \\(\\dfrac{\\pi}{2}\\). By the squeeze theorem so does the middle.",
-              "work": "\\(\\lim_{n\\to\\infty}4T_{n}=\\dfrac{\\pi}{2}\\)"
+              "work": "\\(\\begin{aligned}\\lim_{n\\to\\infty}\\dfrac{2}{n}=0\\\\ \\lim_{n\\to\\infty}4T_{n}=\\dfrac{\\pi}{2},\\qquad\\lim_{n\\to\\infty}T_{n}=\\dfrac{\\pi}{8}\\end{aligned}\\)"
             },
             {
               "explain": "The question's sum goes up to \\(r=n\\). That extra term is zero, so it changes nothing.",

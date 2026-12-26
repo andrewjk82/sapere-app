@@ -16516,7 +16516,7 @@
           "steps": [
             {
               "explain": "Find \\(x-1\\) by writing \\(1\\) with the same denominator as \\(x\\).",
-              "work": "\\(x-1=\\dfrac{a}{a-b}-\\dfrac{a-b}{a-b}=\\dfrac{b}{a-b}\\)"
+              "work": "\\(x-1=\\dfrac{a}{a-b}-\\dfrac{a-b}{a-b}=\\dfrac{a-a+b}{a-b}=\\dfrac{b}{a-b}\\)"
             },
             {
               "explain": "Do the same for \\(y\\).",
@@ -16620,11 +16620,11 @@
             },
             {
               "explain": "Let \\(S=x+y+z\\) and \\(Q=xy+yz+zx\\). Part (ii) gives a link between them.",
-              "work": "\\(S=Q+1,\\qquad Q=S-1\\)"
+              "work": "\\(\\begin{aligned}\\text{let }S=x+y+z,\\qquad Q=xy+yz+zx\\\\ \\text{from (ii): }S=Q+1,\\qquad Q=S-1\\end{aligned}\\)"
             },
             {
               "explain": "Use the identity for a sum of squares.",
-              "work": "\\(x^{2}+y^{2}+z^{2}=S^{2}-2Q=S^{2}-2S+2\\)"
+              "work": "\\(\\begin{aligned}x^{2}+y^{2}+z^{2}=(x+y+z)^{2}-2(xy+yz+zx)\\\\ =S^{2}-2(S-1)=S^{2}-2S+2\\end{aligned}\\)"
             },
             {
               "explain": "Substitute and simplify. The \\(S\\) terms cancel.",
@@ -23250,11 +23250,11 @@
             },
             {
               "explain": "Expand, using \\(\\alpha\\beta=1\\) on the mixed terms.",
-              "work": "\\((\\alpha+\\beta)y_{k}=\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k-1}+\\dfrac{1}{2}\\alpha^{k-1}+\\dfrac{3}{2}\\beta^{k+1}\\)"
+              "work": "\\(\\begin{aligned}(\\alpha+\\beta)\\left(\\dfrac{1}{2}\\alpha^{k}+\\dfrac{3}{2}\\beta^{k}\\right)\\\\ =\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\alpha\\beta^{k}+\\dfrac{1}{2}\\alpha^{k}\\beta+\\dfrac{3}{2}\\beta^{k+1}\\\\ \\alpha\\beta=1:\\ \\ =\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k-1}+\\dfrac{1}{2}\\alpha^{k-1}+\\dfrac{3}{2}\\beta^{k+1}\\end{aligned}\\)"
             },
             {
               "explain": "Subtract \\(y_{k-1}\\). The terms with power \\(k-1\\) cancel.",
-              "work": "\\(y_{k+1}=\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k+1}\\)"
+              "work": "\\(\\begin{aligned}y_{k+1}=(\\alpha+\\beta)y_{k}-y_{k-1}\\\\ =\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k+1}+\\left(\\dfrac{1}{2}\\alpha^{k-1}-\\dfrac{1}{2}\\alpha^{k-1}\\right)+\\left(\\dfrac{3}{2}\\beta^{k-1}-\\dfrac{3}{2}\\beta^{k-1}\\right)\\\\ y_{k+1}=\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k+1}\\end{aligned}\\)"
             },
             {
               "explain": "This is the formula for \\(n=k+1\\), so by induction it holds for all \\(n\\ge 0\\).",

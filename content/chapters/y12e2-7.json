@@ -7976,7 +7976,7 @@
             },
             {
               "explain": "Divide every term by \\(-9\\).",
-              "work": "\\(x^{2}-2x-3=0\\)"
+              "work": "\\(\\text{divide by }-9:\\ x^{2}-2x-3=0\\)"
             },
             {
               "explain": "Factorise: two numbers with product \\(-3\\) and sum \\(-2\\) are \\(-3\\) and \\(1\\).",
@@ -20483,7 +20483,7 @@
             },
             {
               "explain": "Integrate with respect to \\(v\\).",
-              "work": "\\(x=-\\dfrac{1}{3}\\int\\dfrac{1}{1+v}\\,dv\\)"
+              "work": "\\(\\begin{aligned}\\int dx=-\\dfrac{1}{3}\\int\\dfrac{dv}{1+v}\\\\ x=-\\dfrac{1}{3}\\ln(1+v)+C\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign (resistance is negative). C and D keep the factor \\(v\\) in the denominator, which only happens if you forget to cancel \\(v\\) (the left side \\(v\\dfrac{dv}{dx}\\) already contained it).",
@@ -23673,11 +23673,11 @@
             },
             {
               "explain": "Cancel \\(m\\) and make \\(v^{2}\\) the subject.",
-              "work": "\\(\\begin{aligned}v^{2}=40g\\\\ =40\\times 9.8=392\\end{aligned}\\)"
+              "work": "\\(v^{2}=40g=40\\times 9.8=392\\)"
             },
             {
               "explain": "Take the positive square root, because speed is positive.",
-              "work": "\\(\\begin{aligned}v=\\sqrt{392}=14\\sqrt{2}\\\\ \\approx 19.8\\ \\text{m s}^{-1}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}v=\\sqrt{392}=\\sqrt{196\\times 2}=14\\sqrt{2}\\\\ \\approx 19.8\\ \\text{m s}^{-1}\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B is \\(\\sqrt{784}\\) (forgetting the \\(\\dfrac{1}{40}\\)). C is just \\(g\\) (the numerical value of the acceleration, not a speed). D is the constant \\(40\\).",
@@ -23721,7 +23721,7 @@
             },
             {
               "explain": "Integrate. The derivative of \\(g-kv\\) is \\(-k\\), so divide by \\(-k\\).",
-              "work": "\\(\\begin{aligned}t_{A}=-\\dfrac{1}{k}\\left[\\ln(g-kv)\\right]_{0}^{v_{A}}\\\\ =-\\dfrac{1}{k}\\ln\\left(\\dfrac{g-kv_{A}}{g}\\right)\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\int\\dfrac{dv}{g-kv}=-\\dfrac{1}{k}\\ln(g-kv)\\\\ t_{A}=-\\dfrac{1}{k}\\left[\\ln(g-kv_{A})-\\ln g\\right]\\\\ =-\\dfrac{1}{k}\\ln\\left(\\dfrac{g-kv_{A}}{g}\\right)\\end{aligned}\\)"
             },
             {
               "explain": "Particle \\(B\\) starts with velocity \\(u\\), so only the lower limit changes.",
@@ -23781,7 +23781,7 @@
             },
             {
               "explain": "Integrate each term. The second gives a log divided by \\(-k\\).",
-              "work": "\\(x_{B}=\\left[-\\dfrac{v}{k}-\\dfrac{g}{k^{2}}\\ln(g-kv)\\right]_{u}^{v_{B}}\\)"
+              "work": "\\(\\begin{aligned}\\int\\dfrac{g}{k(g-kv)}\\,dv=-\\dfrac{g}{k^{2}}\\ln(g-kv)\\\\ x_{B}=\\left[-\\dfrac{v}{k}-\\dfrac{g}{k^{2}}\\ln(g-kv)\\right]_{u}^{v_{B}}\\end{aligned}\\)"
             },
             {
               "explain": "Put in both limits.",
@@ -23832,7 +23832,7 @@
             },
             {
               "explain": "Put the logs on one side and combine them.",
-              "work": "\\(u-v_{B}+v_{A}=\\dfrac{g}{k}\\ln\\left(\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{A})}\\right)\\)"
+              "work": "\\(\\begin{aligned}u-v_{B}+v_{A}=\\dfrac{g}{k}\\left[\\ln\\dfrac{g}{g-kv_{A}}-\\ln\\dfrac{g-ku}{g-kv_{B}}\\right]\\\\ =\\dfrac{g}{k}\\ln\\left(\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{A})}\\right)\\end{aligned}\\)"
             },
             {
               "explain": "Part (i) says that this logarithm equals \\(kT\\).",
