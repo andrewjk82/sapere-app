@@ -4940,16 +4940,24 @@
           "hint": "Look for a function whose DERIVATIVE is also in the integrand: \\(\\dfrac{d}{dx}\\tan^{-1}x=\\dfrac{1}{1+x^{2}}\\). So let \\(u=\\tan^{-1}x\\), and CHANGE the limits.",
           "steps": [
             {
-              "explain": "Let \\(u=\\tan^{-1}x\\). Then \\(du=\\dfrac{1}{1+x^{2}}dx\\): the factor \\(\\dfrac{dx}{1+x^{2}}\\) in the integral becomes exactly \\(du\\).",
-              "work": "\\(\\begin{aligned}u&=\\tan^{-1}x,\\quad du=\\dfrac{dx}{1+x^{2}}\\end{aligned}\\)"
+              "explain": "Let u equal inverse tangent of x.",
+              "work": "\\(u=\\tan^{-1}x,\\ du=\\dfrac{dx}{1+x^{2}}\\)"
             },
             {
-              "explain": "Change the limits: \\(x=0\\Rightarrow u=\\tan^{-1}0=0\\); \\(x=\\sqrt{3}\\Rightarrow u=\\tan^{-1}\\sqrt{3}=\\dfrac{\\pi}{3}\\).",
-              "work": "\\(\\begin{aligned}x=0\\to u=0,\\qquad x=\\sqrt{3}\\to u=\\dfrac{\\pi}{3}\\end{aligned}\\)"
+              "explain": "Find the lower limit for u.",
+              "work": "\\(x=0,\\ u=0\\)"
             },
             {
-              "explain": "Rewrite the integral entirely in \\(u\\).",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\sqrt{3}}\\dfrac{\\ln\\left(\\tan^{-1}x\\right)}{1+x^{2}}dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{3}}\\ln u\\,du\\end{aligned}\\)"
+              "explain": "Find the upper limit for u.",
+              "work": "\\(x=\\sqrt3,\\ u=\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Rewrite the integrand using u here.",
+              "work": "\\(\\ln u\\)"
+            },
+            {
+              "explain": "Write the integral with new limits.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{3}}\\ln u\\,du\\)"
             },
             {
               "explain": "Why not the others: B leaves an extra \\(\\dfrac{1}{1+\\tan^{2}u}\\) (it already used up \\(\\dfrac{1}{1+x^{2}}\\) in \\(du\\)). C and D keep the \\(x\\)-limit \\(\\sqrt{3}\\) (limits must be converted to \\(u\\)-values).",
@@ -12025,20 +12033,28 @@
           "hint": "Multiply both sides by \\((x+1)(x-1)^{2}\\) to clear the denominators, then substitute CONVENIENT values of \\(x\\) (the roots \\(x=-1\\) and \\(x=1\\)) to isolate \\(a\\) and \\(b\\).",
           "steps": [
             {
-              "explain": "Multiply both sides by \\((x+1)(x-1)^{2}\\).",
-              "work": "\\(\\begin{aligned}4&=\\mathit{a}(x-1)^{2}-(x+1)(x-1)+b(x+1)\\end{aligned}\\)"
+              "explain": "Multiply through by the denominator.",
+              "work": "\\(4=a(x-1)^{2}-(x+1)(x-1)+b(x+1)\\)"
             },
             {
-              "explain": "Put \\(x=-1\\): the terms with \\((x+1)\\) vanish, leaving \\(a\\).",
-              "work": "\\(\\begin{aligned}4&=\\mathit{a}(-2)^{2}=4\\mathit{a}\\\\ \\mathit{a}&=1\\end{aligned}\\)"
+              "explain": "Substitute x equal negative one.",
+              "work": "\\(4=4a\\)"
             },
             {
-              "explain": "Put \\(x=1\\): the terms with \\((x-1)\\) vanish, leaving \\(b\\).",
-              "work": "\\(\\begin{aligned}4&=b(2)\\\\ b&=2\\end{aligned}\\)"
+              "explain": "So the first constant is found.",
+              "work": "\\(a=1\\)"
             },
             {
-              "explain": "Check with \\(x=0\\): \\(a(1)-(1)(-1)+b(1)=a+1+b=1+1+2=4\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Substitute x equal positive one.",
+              "work": "\\(4=2b\\)"
+            },
+            {
+              "explain": "So the second constant is found.",
+              "work": "\\(b=2\\)"
+            },
+            {
+              "explain": "State both values of the constants.",
+              "work": "\\(a=1,\\ b=2\\)"
             },
             {
               "explain": "Why not the others: B and D have \\(b=-2\\) (sign error when substituting \\(x=1\\)). C and D have \\(a=-1\\) (sign error when substituting \\(x=-1\\)).",
@@ -17064,20 +17080,28 @@
           "hint": "Split the fraction into two: \\(\\dfrac{1}{1+x^{2}}+\\dfrac{x}{1+x^{2}}\\). The first is a standard \\(\\tan^{-1}\\) integral; the second has numerator \\(=\\dfrac{1}{2}\\) of the derivative of the denominator, so it gives a \\(\\ln\\).",
           "steps": [
             {
-              "explain": "Split the numerator.",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{1}\\dfrac{1+x}{1+x^{2}}dx&=\\displaystyle\\int_{0}^{1}\\dfrac{1}{1+x^{2}}dx+\\displaystyle\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\end{aligned}\\)"
+              "explain": "Split the integrand into two parts.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{dx}{1+x^{2}}+\\int_{0}^{1}\\dfrac{x\\,dx}{1+x^{2}}\\)"
             },
             {
-              "explain": "First integral: standard form \\(\\displaystyle\\int\\dfrac{dx}{1+x^{2}}=\\tan^{-1}x\\).",
-              "work": "\\(\\begin{aligned}\\left[\\tan^{-1}x\\right]_{0}^{1}&=\\dfrac{\\pi}{4}-0=\\dfrac{\\pi}{4}\\end{aligned}\\)"
+              "explain": "Integrate the first as inverse tangent.",
+              "work": "\\(\\left[\\tan^{-1}x\\right]_{0}^{1}=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Second integral: \\(\\dfrac{d}{dx}(1+x^{2})=2x\\), so \\(\\displaystyle\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\).",
-              "work": "\\(\\begin{aligned}\\left[\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\right]_{0}^{1}&=\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1=\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+              "explain": "Integrate the second as a logarithm.",
+              "work": "\\(\\left[\\dfrac12\\ln(1+x^{2})\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Add the two parts.",
-              "work": "\\(\\begin{aligned}&=\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+              "explain": "Substitute the limits into logarithm.",
+              "work": "\\(\\dfrac12\\ln2-\\dfrac12\\ln1\\)"
+            },
+            {
+              "explain": "Simplify since logarithm of one zero.",
+              "work": "\\(\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Add the two results together here.",
+              "work": "\\(\\dfrac{\\pi}{4}+\\dfrac12\\ln2\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (from \\(2x\\)). C has \\(\\tan^{-1}1=\\dfrac{\\pi}{2}\\) (it is \\(\\dfrac{\\pi}{4}\\)). D subtracts the \\(\\ln\\) term.",
@@ -20930,24 +20954,32 @@
           "hint": "Integration BY PARTS: choose \\(u=\\ln x\\) (it gets simpler when differentiated) and \\(dv=x^{2}dx\\). Formula: \\(\\displaystyle\\int u\\,dv=uv-\\displaystyle\\int v\\,du\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=\\ln x\\), \\(dv=x^{2}dx\\). Then \\(du=\\dfrac{1}{x}dx\\) and \\(v=\\dfrac{x^{3}}{3}\\).",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int x^{2}\\ln x\\,dx&=\\dfrac{x^{3}}{3}\\ln x-\\displaystyle\\int\\dfrac{x^{3}}{3}\\cdot\\dfrac{1}{x}dx\\end{aligned}\\)"
+              "explain": "Choose u as the logarithm here.",
+              "work": "\\(u=\\ln x,\\ dv=x^{2}dx\\)"
             },
             {
-              "explain": "Simplify the remaining integral: \\(\\dfrac{x^{3}}{3}\\cdot\\dfrac{1}{x}=\\dfrac{x^{2}}{3}\\), whose integral is \\(\\dfrac{x^{3}}{9}\\).",
-              "work": "\\(\\begin{aligned}&=\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\end{aligned}\\)"
+              "explain": "Differentiate and integrate these parts.",
+              "work": "\\(du=\\dfrac{dx}{x},\\ v=\\dfrac{x^{3}}{3}\\)"
             },
             {
-              "explain": "Apply the limits \\(1\\) to \\(2\\).",
-              "work": "\\(\\begin{aligned}\\left[\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\right]_{1}^{2}&=\\left(\\dfrac{8}{3}\\ln2-\\dfrac{8}{9}\\right)-\\left(0-\\dfrac{1}{9}\\right)\\end{aligned}\\)"
+              "explain": "Apply integration by parts formula.",
+              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\int\\dfrac{x^{2}}{3}dx\\)"
             },
             {
-              "explain": "Combine: \\(-\\dfrac{8}{9}+\\dfrac{1}{9}=-\\dfrac{7}{9}\\) (and \\(\\ln1=0\\)).",
-              "work": "\\(\\begin{aligned}&=\\dfrac{8}{3}\\ln2-\\dfrac{7}{9}\\end{aligned}\\)"
+              "explain": "Integrate the remaining power term.",
+              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{8}{3}(0.6931)-0.7778=1.8484-0.7778=1.0706\\). The integrand \\(x^{2}\\ln x\\) rises from 0 to \\(2.77\\) over a width of 1, so about 1.07 is reasonable \\(\\checkmark\\).",
-              "work": ""
+              "explain": "Substitute the upper limit two.",
+              "work": "\\(\\dfrac83\\ln2-\\dfrac89\\)"
+            },
+            {
+              "explain": "Substitute the lower limit one.",
+              "work": "\\(0-\\dfrac19\\)"
+            },
+            {
+              "explain": "Subtract to obtain the final value.",
+              "work": "\\(\\dfrac83\\ln2-\\dfrac79\\)"
             },
             {
               "explain": "Why not the others: B forgets to subtract the lower limit \\(\\left(-\\dfrac{1}{9}\\right)\\). C has the wrong sign for the lower limit. D uses \\(\\dfrac{1}{3}\\) instead of \\(\\dfrac{8}{3}\\) (forgot \\(x^{3}=8\\) at the upper limit).",
@@ -20982,20 +21014,28 @@
           "hint": "By parts with \\(u=x^{p}\\) (the power drops by 1 when differentiated), \\(dv=e^{-x}dx\\). The boundary term contains \\(t^{p}e^{-t}\\), which tends to 0.",
           "steps": [
             {
-              "explain": "Replace \\(p\\) by \\(p+1\\) in the definition.",
-              "work": "\\(\\begin{aligned}F(p+1)&=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p}e^{-x}dx\\end{aligned}\\)"
+              "explain": "Write F of p plus one here.",
+              "work": "\\(F(p+1)=\\lim_{t\\to\\infty}\\int_{0}^{t}x^{p}e^{-x}dx\\)"
             },
             {
-              "explain": "By parts: \\(u=x^{p}\\), \\(dv=e^{-x}dx\\); \\(du=px^{p-1}dx\\), \\(v=-e^{-x}\\).",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{t}x^{p}e^{-x}dx&=\\left[-x^{p}e^{-x}\\right]_{0}^{t}+p\\displaystyle\\int_{0}^{t}x^{p-1}e^{-x}dx\\end{aligned}\\)"
+              "explain": "Integrate by parts with u as power.",
+              "work": "\\(\\left[-x^{p}e^{-x}\\right]_{0}^{t}+p\\int_{0}^{t}x^{p-1}e^{-x}dx\\)"
             },
             {
-              "explain": "Evaluate the bracket: at \\(t\\) it is \\(-t^{p}e^{-t}\\); at 0 it is \\(0\\) (since \\(p>0\\)).",
-              "work": "\\(\\begin{aligned}&=-t^{p}e^{-t}+p\\displaystyle\\int_{0}^{t}x^{p-1}e^{-x}dx\\end{aligned}\\)"
+              "explain": "Evaluate the boundary term at limits.",
+              "work": "\\(-t^{p}e^{-t}+p\\int_{0}^{t}x^{p-1}e^{-x}dx\\)"
             },
             {
-              "explain": "Let \\(t\\to\\infty\\). Exponential decay beats any power: \\(t^{p}e^{-t}\\to0\\). The integral becomes \\(F(p)\\).",
-              "work": "\\(\\begin{aligned}F(p+1)&=0+pF(p)=pF(p)\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Exponential decay beats any power growth.",
+              "work": "\\(\\lim_{t\\to\\infty}t^{p}e^{-t}=0\\)"
+            },
+            {
+              "explain": "The remaining integral becomes F of p.",
+              "work": "\\(F(p+1)=pF(p)\\)"
+            },
+            {
+              "explain": "This proves the required recurrence relation.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -30372,24 +30412,28 @@
           "hint": "Integrate BY PARTS with \\(u=(4-x^{2})^{n}\\), \\(dv=dx\\). After differentiating you get \\(x^{2}\\); rewrite it as \\(4-(4-x^{2})\\) to produce \\(I_{n-1}\\) and \\(I_{n}\\) again.",
           "steps": [
             {
-              "explain": "By parts: \\(u=(4-x^{2})^{n}\\), \\(dv=dx\\), so \\(du=n(4-x^{2})^{n-1}(-2x)\\,dx\\) and \\(v=x\\).",
-              "work": "\\(\\begin{aligned}I_{n}&=\\left[x(4-x^{2})^{n}\\right]_{0}^{2}+2n\\displaystyle\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\end{aligned}\\)"
+              "explain": "Integrate by parts with dv equal dx.",
+              "work": "\\(\\left[x(4-x^{2})^{n}\\right]_{0}^{2}+2n\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\)"
             },
             {
-              "explain": "Evaluate the bracket: at \\(x=2\\), \\((4-4)^{n}=0\\) (for \\(n\\ge1\\)); at \\(x=0\\) the factor \\(x\\) is 0. So the bracket is 0.",
-              "work": "\\(\\begin{aligned}I_{n}&=2n\\displaystyle\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\end{aligned}\\)"
+              "explain": "The bracket vanishes at both limits.",
+              "work": "\\(I_{n}=2n\\int_{0}^{2}x^{2}(4-x^{2})^{n-1}dx\\)"
             },
             {
-              "explain": "Rewrite \\(x^{2}=4-(4-x^{2})\\) inside the integral.",
-              "work": "\\(\\begin{aligned}x^{2}(4-x^{2})^{n-1}&=\\left[4-(4-x^{2})\\right](4-x^{2})^{n-1}=4(4-x^{2})^{n-1}-(4-x^{2})^{n}\\end{aligned}\\)"
+              "explain": "Write x squared as four minus bracket.",
+              "work": "\\(x^{2}=4-(4-x^{2})\\)"
             },
             {
-              "explain": "Integrate from 0 to 2: the two pieces are \\(4I_{n-1}\\) and \\(I_{n}\\).",
-              "work": "\\(\\begin{aligned}I_{n}&=2n\\left(4I_{n-1}-I_{n}\\right)=8nI_{n-1}-2nI_{n}\\end{aligned}\\)"
+              "explain": "Split the integral into two pieces.",
+              "work": "\\(I_{n}=2n(4I_{n-1}-I_{n})\\)"
             },
             {
-              "explain": "Collect the \\(I_{n}\\) terms on the left.",
-              "work": "\\(\\begin{aligned}(2n+1)I_{n}&=8nI_{n-1}\\\\ I_{n}&=\\dfrac{8n}{2n+1}I_{n-1}\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Expand and collect the I n terms.",
+              "work": "\\((2n+1)I_{n}=8nI_{n-1}\\)"
+            },
+            {
+              "explain": "Divide to make I n subject.",
+              "work": "\\(I_{n}=\\dfrac{8n}{2n+1}I_{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -30422,24 +30466,32 @@
           "hint": "Start from \\(I_{0}=\\displaystyle\\int_{0}^{2}1\\,dx=2\\) and apply the reduction formula three times: \\(I_{0}\\to I_{1}\\to I_{2}\\to I_{3}\\).",
           "steps": [
             {
-              "explain": "\\(I_{0}=\\displaystyle\\int_{0}^{2}\\left(4-x^{2}\\right)^{0}dx=\\displaystyle\\int_{0}^{2}1\\,dx=2\\).",
-              "work": "\\(\\begin{aligned}I_{0}=2\\end{aligned}\\)"
+              "explain": "Find the starting value I zero.",
+              "work": "\\(I_{0}=\\int_{0}^{2}1\\,dx=2\\)"
             },
             {
-              "explain": "\\(n=1\\): \\(I_{1}=\\dfrac{8}{3}I_{0}\\).",
-              "work": "\\(\\begin{aligned}I_{1}&=\\dfrac{8}{3}\\times2=\\dfrac{16}{3}\\end{aligned}\\)"
+              "explain": "Apply the formula with n one.",
+              "work": "\\(I_{1}=\\dfrac83\\times2=\\dfrac{16}{3}\\)"
             },
             {
-              "explain": "\\(n=2\\): \\(I_{2}=\\dfrac{16}{5}I_{1}\\).",
-              "work": "\\(\\begin{aligned}I_{2}&=\\dfrac{16}{5}\\times\\dfrac{16}{3}=\\dfrac{256}{15}\\end{aligned}\\)"
+              "explain": "Apply the formula with n two.",
+              "work": "\\(I_{2}=\\dfrac{16}{5}\\times\\dfrac{16}{3}=\\dfrac{256}{15}\\)"
             },
             {
-              "explain": "\\(n=3\\): \\(I_{3}=\\dfrac{24}{7}I_{2}\\).",
-              "work": "\\(\\begin{aligned}I_{3}&=\\dfrac{24}{7}\\times\\dfrac{256}{15}=\\dfrac{6144}{105}=\\dfrac{2048}{35}\\end{aligned}\\)"
+              "explain": "Apply the formula with n three.",
+              "work": "\\(I_{3}=\\dfrac{24}{7}\\times\\dfrac{256}{15}\\)"
             },
             {
-              "explain": "Check \\(I_{1}\\) directly: \\(\\displaystyle\\int_{0}^{2}(4-x^{2})dx=\\left[4x-\\dfrac{x^{3}}{3}\\right]_{0}^{2}=8-\\dfrac{8}{3}=\\dfrac{16}{3}\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Multiply the two fractions together.",
+              "work": "\\(\\dfrac{6144}{105}\\)"
+            },
+            {
+              "explain": "Simplify by dividing by three here.",
+              "work": "\\(\\dfrac{2048}{35}\\)"
+            },
+            {
+              "explain": "State the final value of integral.",
+              "work": "\\(\\dfrac{2048}{35}\\)"
             },
             {
               "explain": "Why not the others: B divides by 3 again (slip in cancelling). C \\(\\left(\\dfrac{512}{35}\\right)\\) uses \\(\\dfrac{16}{7}\\) instead of \\(\\dfrac{24}{7}\\). D is \\(I_{2}\\) (stopped one step early).",
@@ -37591,20 +37643,24 @@
           "hint": "Substitute \\(u=a-x\\) in the RIGHT-hand integral. Remember to change the LIMITS and the sign of \\(dx\\).",
           "steps": [
             {
-              "explain": "Let \\(u=a-x\\). Then \\(du=-dx\\), so \\(dx=-du\\).",
-              "work": "\\(\\begin{aligned}x=0\\Rightarrow u=\\mathit{a},\\qquad x=\\mathit{a}\\Rightarrow u=0\\end{aligned}\\)"
+              "explain": "Make the substitution u equals a minus x.",
+              "work": "\\(u=a-x,\\ du=-dx\\)"
             },
             {
-              "explain": "Substitute into \\(\\displaystyle\\int_{0}^{a}f(a-x)dx\\).",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{x=0}^{x=\\mathit{a}}f(\\mathit{a}-x)dx&=\\displaystyle\\int_{u=\\mathit{a}}^{u=0}f(u)(-du)\\end{aligned}\\)"
+              "explain": "Change both limits for new variable.",
+              "work": "\\(x:0\\to a,\\ u:a\\to0\\)"
             },
             {
-              "explain": "Swap the limits to remove the minus sign.",
-              "work": "\\(\\begin{aligned}&=\\displaystyle\\int_{0}^{\\mathit{a}}f(u)du\\end{aligned}\\)"
+              "explain": "Rewrite the integral using u.",
+              "work": "\\(\\int_{a}^{0}f(u)(-du)\\)"
             },
             {
-              "explain": "The name of the variable of integration does not matter: \\(\\displaystyle\\int_{0}^{a}f(u)du=\\displaystyle\\int_{0}^{a}f(x)dx\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Swap limits to remove minus sign.",
+              "work": "\\(\\int_{0}^{a}f(u)du\\)"
+            },
+            {
+              "explain": "Rename the dummy variable to x.",
+              "work": "\\(\\int_{0}^{a}f(x)dx\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -37631,20 +37687,24 @@
           "hint": "Apply part (i) with \\(a=\\dfrac{\\pi}{4}\\) and \\(f(x)=\\ln(1+\\tan x)\\), so \\(f\\left(\\dfrac{\\pi}{4}-x\\right)=\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)\\). Then use the subtraction formula for \\(\\tan\\).",
           "steps": [
             {
-              "explain": "By part (i) with \\(a=\\dfrac{\\pi}{4}\\): replace \\(x\\) by \\(\\dfrac{\\pi}{4}-x\\) in the integrand.",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)dx\\end{aligned}\\)"
+              "explain": "Use part one with a quarter pi.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\ln\\left(1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\right)dx\\)"
             },
             {
-              "explain": "Tan subtraction formula with \\(\\tan\\dfrac{\\pi}{4}=1\\): \\(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}\\).",
-              "work": "\\(\\begin{aligned}1+\\tan\\left(\\dfrac{\\pi}{4}-x\\right)&=1+\\dfrac{1-\\tan x}{1+\\tan x}\\end{aligned}\\)"
+              "explain": "Expand tangent of the difference here.",
+              "work": "\\(\\tan\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1-\\tan x}{1+\\tan x}\\)"
             },
             {
-              "explain": "Common denominator.",
-              "work": "\\(\\begin{aligned}&=\\dfrac{(1+\\tan x)+(1-\\tan x)}{1+\\tan x}=\\dfrac{2}{1+\\tan x}\\end{aligned}\\)"
+              "explain": "Add one to this expression.",
+              "work": "\\(1+\\dfrac{1-\\tan x}{1+\\tan x}\\)"
             },
             {
-              "explain": "Substitute back. \\(\\blacksquare\\)",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\end{aligned}\\)"
+              "explain": "Combine over a single denominator.",
+              "work": "\\(\\dfrac{2}{1+\\tan x}\\)"
+            },
+            {
+              "explain": "Substitute this into the integral.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\ln\\dfrac{2}{1+\\tan x}dx\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -37677,20 +37737,28 @@
           "hint": "Call the integral \\(I\\). Split \\(\\ln\\dfrac{2}{1+\\tan x}=\\ln2-\\ln(1+\\tan x)\\). The second part is \\(I\\) again, so you get an equation for \\(I\\).",
           "steps": [
             {
-              "explain": "Let \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln(1+\\tan x)dx\\). By part (ii), \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\). Use \\(\\ln\\dfrac{A}{B}=\\ln A-\\ln B\\).",
-              "work": "\\(\\begin{aligned}I&=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\left[\\ln2-\\ln(1+\\tan x)\\right]dx\\end{aligned}\\)"
+              "explain": "Split the logarithm of the quotient.",
+              "work": "\\(I=\\int_{0}^{\\dfrac{\\pi}{4}}\\left(\\ln2-\\ln(1+\\tan x)\\right)dx\\)"
             },
             {
-              "explain": "Split into two integrals: the first is a constant, the second is \\(I\\).",
-              "work": "\\(\\begin{aligned}I&=\\ln2\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}dx-I=\\dfrac{\\pi}{4}\\ln2-I\\end{aligned}\\)"
+              "explain": "Integrate the constant term first.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\ln2\\,dx=\\dfrac{\\pi}{4}\\ln2\\)"
             },
             {
-              "explain": "Solve for \\(I\\).",
-              "work": "\\(\\begin{aligned}2I&=\\dfrac{\\pi}{4}\\ln2\\\\ I&=\\dfrac{\\pi}{8}\\ln2\\end{aligned}\\)"
+              "explain": "The second integral is I itself.",
+              "work": "\\(I=\\dfrac{\\pi}{4}\\ln2-I\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{\\pi}{8}\\ln2=0.272\\). The integrand \\(\\ln(1+\\tan x)\\) rises from 0 to \\(\\ln2=0.693\\) over a width of \\(0.785\\); the average is about \\(0.35\\), so \\(0.785\\times0.35\\approx0.27\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Add I to both of sides.",
+              "work": "\\(2I=\\dfrac{\\pi}{4}\\ln2\\)"
+            },
+            {
+              "explain": "Divide by two to finish here.",
+              "work": "\\(I=\\dfrac{\\pi}{8}\\ln2\\)"
+            },
+            {
+              "explain": "State the final value of integral.",
+              "work": "\\(\\dfrac{\\pi}{8}\\ln2\\)"
             },
             {
               "explain": "Why not the others: B forgets to halve (\\(2I\\) vs \\(I\\)). C and D come from \\(\\displaystyle\\int\\ln2\\,dx\\) with wrong limits.",
@@ -37725,16 +37793,24 @@
           "hint": "Put \\(p=1\\): the integrand is \\(x^{0}e^{-x}=e^{-x}\\). Integrate, then let \\(t\\to\\infty\\); \\(e^{-t}\\to0\\).",
           "steps": [
             {
-              "explain": "Put \\(p=1\\): \\(x^{p-1}=x^{0}=1\\).",
-              "work": "\\(\\begin{aligned}F(1)&=\\displaystyle\\lim_{t\\to\\infty}\\int_{0}^{t}e^{-x}dx\\end{aligned}\\)"
+              "explain": "Substitute p equals one into definition.",
+              "work": "\\(F(1)=\\lim_{t\\to\\infty}\\int_{0}^{t}e^{-x}dx\\)"
             },
             {
-              "explain": "Integrate: \\(\\displaystyle\\int e^{-x}dx=-e^{-x}\\).",
-              "work": "\\(\\begin{aligned}&=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_{0}^{t}=\\lim_{t\\to\\infty}\\left(-e^{-t}+1\\right)\\end{aligned}\\)"
+              "explain": "Integrate the exponential function here.",
+              "work": "\\(\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_{0}^{t}\\)"
             },
             {
-              "explain": "As \\(t\\to\\infty\\), \\(e^{-t}\\to0\\).",
-              "work": "\\(\\begin{aligned}F(1)&=1\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Substitute the limits into the result.",
+              "work": "\\(\\lim_{t\\to\\infty}(1-e^{-t})\\)"
+            },
+            {
+              "explain": "The exponential term tends to zero.",
+              "work": "\\(e^{-t}\\to0\\)"
+            },
+            {
+              "explain": "So the value equals one.",
+              "work": "\\(F(1)=1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -37767,16 +37843,24 @@
           "hint": "Apply \\(F(p+1)=pF(p)\\) repeatedly starting from \\(F(1)=1\\) and look for the pattern \\(1,1,2,6,24,\\dots\\) (factorials).",
           "steps": [
             {
-              "explain": "Start from \\(F(1)=1\\) and use \\(F(p+1)=pF(p)\\) with \\(p=1,2,3,\\dots\\)",
-              "work": "\\(\\begin{aligned}F(2)&=1\\cdot F(1)=1\\\\ F(3)&=2\\cdot F(2)=2\\\\ F(4)&=3\\cdot F(3)=6\\\\ F(5)&=4\\cdot F(4)=24\\end{aligned}\\)"
+              "explain": "Start from F of one is one.",
+              "work": "\\(F(1)=1\\)"
             },
             {
-              "explain": "Pattern: \\(1,1,2,6,24\\) are \\(0!,1!,2!,3!,4!\\). So \\(F(n)=(n-1)!\\).",
-              "work": "\\(\\begin{aligned}F(n)&=(n-1)!\\end{aligned}\\)"
+              "explain": "Use the recurrence with p one.",
+              "work": "\\(F(2)=1\\times F(1)=1\\)"
             },
             {
-              "explain": "Prove it (induction idea): \\(F(1)=1=0!\\). If \\(F(k)=(k-1)!\\) then \\(F(k+1)=kF(k)=k\\cdot(k-1)!=k!\\).",
-              "work": ""
+              "explain": "Use the recurrence with p two.",
+              "work": "\\(F(3)=2\\times F(2)=2\\)"
+            },
+            {
+              "explain": "Use it again to find next ones.",
+              "work": "\\(F(4)=6,\\ F(5)=24\\)"
+            },
+            {
+              "explain": "Recognise the pattern of factorials here.",
+              "work": "\\(F(n)=(n-1)!\\)"
             },
             {
               "explain": "Why not the others: B is shifted by one (\\(F(2)=1\\), but \\(2!=2\\)). C is shifted by two. D does not match \\(F(3)=2\\) (it gives 9).",

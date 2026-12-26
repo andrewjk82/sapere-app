@@ -8989,19 +8989,27 @@
           "hint": "“6 cm either side” = amplitude \\(a=6\\). Period \\(T=\\dfrac{2\\pi}{n}\\) gives \\(n\\). In SHM the maximum speed is at the centre: \\(v_{\\max}=an\\) (from \\(v^{2}=n^{2}(a^{2}-x^{2})\\) with \\(x=0\\)).",
           "steps": [
             {
-              "explain": "Amplitude: the particle goes 6 cm each side of the centre, so \\(a=6\\) cm.",
-              "work": "\\(\\begin{aligned}\\mathit{a}=6\\ \\text{cm}\\end{aligned}\\)",
+              "explain": "Read the amplitude from the motion.",
+              "work": "\\(a=6\\)"
+            },
+            {
+              "explain": "Find the angular frequency from period.",
+              "work": "\\(n=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"40.0\" x2=\"313.2\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"318.0,40.0 310.6,43.1 310.6,36.9\" fill=\"#1e293b\"/><line x1=\"57.0\" y1=\"34.0\" x2=\"57.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"57.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><line x1=\"165.0\" y1=\"34.0\" x2=\"165.0\" y2=\"46.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0 centre</text><line x1=\"273.0\" y1=\"34.0\" x2=\"273.0\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"273.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"57.0\" y1=\"24.0\" x2=\"273.0\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"16.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">oscillates between ±6 cm</text></svg>"
               }
             },
             {
-              "explain": "Angular frequency from the period: \\(T=\\dfrac{2\\pi}{n}\\Rightarrow n=\\dfrac{2\\pi}{T}\\).",
-              "work": "\\(\\begin{aligned}n=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}\\ \\text{rad s}^{-1}\\end{aligned}\\)"
+              "explain": "Maximum speed equals amplitude times frequency.",
+              "work": "\\(v_{\\max}=an\\)"
             },
             {
-              "explain": "Maximum speed at the centre \\((x=0)\\): \\(v^{2}=n^{2}\\left(a^{2}-0\\right)\\Rightarrow v_{\\max}=an\\).",
-              "work": "\\(\\begin{aligned}v_{\\max}&=6\\times\\dfrac{\\pi}{3}=2\\pi\\ \\text{cm s}^{-1}\\end{aligned}\\)"
+              "explain": "Substitute both of the values here.",
+              "work": "\\(6\\times\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "State the speed with its unit.",
+              "work": "\\(2\\pi\\ \\mathrm{cm\\,s^{-1}}\\)"
             },
             {
               "explain": "Why not the others: A \\(\\left(\\dfrac{1}{2}\\right)\\) and B \\((1)\\) are not related to \\(an\\). C \\((\\pi)\\) uses \\(a=3\\) (half the total distance) or \\(n=\\dfrac{\\pi}{6}\\).",
@@ -9042,12 +9050,24 @@
           "hint": "From \\(\\ddot{x}=-8(x-2)\\) we have \\(n^{2}=8\\), so \\(n=2\\sqrt{2}\\). Then \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "\\(v^{2}=50-8(x-2)^{2}=8\\left[\\dfrac{25}{4}-(x-2)^{2}\\right]\\), so \\(n^{2}=8\\).",
-              "work": "\\(\\begin{aligned}n=\\sqrt{8}=2\\sqrt{2}\\end{aligned}\\)"
+              "explain": "Read the angular frequency squared here.",
+              "work": "\\(n^{2}=8\\)"
             },
             {
-              "explain": "Period \\(T=\\dfrac{2\\pi}{n}\\).",
-              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{2\\sqrt{2}}=\\dfrac{\\pi}{\\sqrt{2}}\\approx2.22\\ \\text{s}\\end{aligned}\\)"
+              "explain": "Take the positive square root of it.",
+              "work": "\\(n=2\\sqrt2\\)"
+            },
+            {
+              "explain": "Recall the formula for period here.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+            },
+            {
+              "explain": "Substitute the value of n now.",
+              "work": "\\(\\dfrac{2\\pi}{2\\sqrt2}=\\dfrac{\\pi}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "State the period in seconds too.",
+              "work": "\\(\\dfrac{\\pi}{\\sqrt2}\\ \\text{s}\\)"
             },
             {
               "explain": "Why not the others: B uses \\(n=4\\). C is \\(\\dfrac{2\\pi}{n}\\) with \\(n=\\sqrt{2}\\). D is \\(2\\pi n\\) (multiplied instead of divided).",
@@ -15805,20 +15825,24 @@
           "hint": "For motion along a line use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). SHM means \\(\\ddot{x}=-n^{2}(x-c)\\): acceleration proportional to the displacement from a centre, pointing towards it.",
           "steps": [
             {
-              "explain": "Acceleration from \\(v^{2}\\): \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). First write \\(\\dfrac{1}{2}v^{2}=9+16x-4x^{2}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{2}v^{2}&=9+16x-4x^{2}\\end{aligned}\\)"
+              "explain": "Halve the velocity squared expression first.",
+              "work": "\\(\\dfrac12v^{2}=9+16x-4x^{2}\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\).",
-              "work": "\\(\\begin{aligned}\\ddot{x}&=16-8x\\end{aligned}\\)"
+              "explain": "Differentiate with respect to x here.",
+              "work": "\\(\\ddot x=16-8x\\)"
             },
             {
-              "explain": "Factor out \\(-8\\) to see the form \\(-n^{2}(x-c)\\).",
-              "work": "\\(\\begin{aligned}\\ddot{x}&=-8(x-2)\\end{aligned}\\)"
+              "explain": "Factor out negative eight from it.",
+              "work": "\\(\\ddot x=-8(x-2)\\)"
             },
             {
-              "explain": "This is \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n^{2}=8>0\\) and \\(c=2\\): acceleration is proportional to the displacement from \\(x=2\\) and directed towards it. So the motion is simple harmonic. \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "This has the simple harmonic form.",
+              "work": "\\(\\ddot x=-n^{2}(x-c)\\)"
+            },
+            {
+              "explain": "So the motion is simple harmonic.",
+              "work": "\\(n^{2}=8,\\ c=2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15851,16 +15875,24 @@
           "hint": "The centre is where the acceleration is zero (and the speed is greatest). From the previous part \\(\\ddot{x}=-8(x-2)\\), or complete the square in \\(v^{2}\\): \\(v^{2}=n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(-8x^{2}+32x=-8\\left(x^{2}-4x\\right)=-8\\left[(x-2)^{2}-4\\right]\\).",
-              "work": "\\(\\begin{aligned}v^{2}&=18-8\\left[(x-2)^{2}-4\\right]=50-8(x-2)^{2}\\end{aligned}\\)"
+              "explain": "Differentiate to find the acceleration here.",
+              "work": "\\(\\ddot x=-8(x-2)\\)"
             },
             {
-              "explain": "Compare with \\(n^{2}\\left[a^{2}-(x-c)^{2}\\right]\\): the centre is where \\((x-c)=0\\).",
-              "work": "\\(\\begin{aligned}c=2\\end{aligned}\\)"
+              "explain": "The centre is where acceleration zero.",
+              "work": "\\(-8(x-2)=0\\)"
             },
             {
-              "explain": "Check: at \\(x=2\\), \\(\\ddot{x}=16-16=0\\) and \\(v^{2}=50\\) (the maximum). \\(\\checkmark\\)",
-              "work": ""
+              "explain": "Solve this equation for the position.",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Check by completing the square of v.",
+              "work": "\\(v^{2}=50-8(x-2)^{2}\\)"
+            },
+            {
+              "explain": "State the centre of the motion.",
+              "work": "\\(x=2\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign. C is \\(x=4\\), where \\(v^{2}=18\\) (not the maximum). D is where \\(\\ddot{x}=8\\ne0\\).",
@@ -15901,23 +15933,31 @@
           "hint": "At the extreme points the particle stops momentarily: \\(v=0\\). Solve \\(v^{2}=0\\) for \\(x\\). The amplitude is half the distance between the two extremes (or the distance from the centre to an extreme).",
           "steps": [
             {
-              "explain": "Set \\(v^{2}=0\\): \\(18+32x-8x^{2}=0\\). Divide by 2: \\(4x^{2}-16x-9=0\\).",
-              "work": "\\(\\begin{aligned}4x^{2}-16x-9&=0\\end{aligned}\\)"
-            },
-            {
-              "explain": "Factorise: \\((2x-9)(2x+1)=4x^{2}+2x-18x-9=4x^{2}-16x-9\\ \\checkmark\\).",
-              "work": "\\(\\begin{aligned}x=\\dfrac{9}{2}\\quad\\text{or}\\quad x=-\\dfrac{1}{2}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Amplitude \\(=\\) distance from the centre \\(x=2\\) to an extreme point: \\(4.5-2=2.5\\) (and \\(2-(-0.5)=2.5\\)).",
-              "work": "\\(\\begin{aligned}\\mathit{a}=\\dfrac{9}{2}-2=\\dfrac{5}{2}\\end{aligned}\\)",
+              "explain": "The extremities occur where velocity zero.",
+              "work": "\\(18+32x-8x^{2}=0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 80\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"40.0\" x2=\"313.2\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"318.0,40.0 310.6,43.1 310.6,36.9\" fill=\"#1e293b\"/><line x1=\"68.6\" y1=\"34.0\" x2=\"68.6\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"68.6\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−½</text><line x1=\"165.0\" y1=\"34.0\" x2=\"165.0\" y2=\"46.0\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 centre</text><line x1=\"261.4\" y1=\"34.0\" x2=\"261.4\" y2=\"46.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"261.4\" y=\"62.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4½</text><line x1=\"165.0\" y1=\"24.0\" x2=\"261.4\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"213.2\" y=\"16.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 5/2</text></svg>"
               }
             },
             {
-              "explain": "From the completed square: \\(v^{2}=8\\left[\\dfrac{25}{4}-(x-2)^{2}\\right]\\), so \\(a^{2}=\\dfrac{25}{4}\\) and \\(a=\\dfrac{5}{2}\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Divide through by negative two here.",
+              "work": "\\(4x^{2}-16x-9=0\\)"
+            },
+            {
+              "explain": "Apply the quadratic formula to it.",
+              "work": "\\(x=\\dfrac{16\\pm20}{8}\\)"
+            },
+            {
+              "explain": "State the two extreme positions found.",
+              "work": "\\(x=\\dfrac92,\\ -\\dfrac12\\)"
+            },
+            {
+              "explain": "Subtract the centre from larger one.",
+              "work": "\\(a=\\dfrac92-2\\)"
+            },
+            {
+              "explain": "Simplify to obtain the amplitude.",
+              "work": "\\(\\dfrac52\\)"
             },
             {
               "explain": "Why not the others: B is the full distance between extremes (\\(5\\)). C is \\(a^{2}\\). D is \\(\\sqrt{50}\\), from \\(v_{\\max}^{2}=50\\).",
@@ -21776,28 +21816,32 @@
           "hint": "Acceleration \\(=\\dfrac{dv}{dt}\\) here (we want \\(v\\) as a function of \\(t\\), so use \\(\\dfrac{dv}{dt}\\), not \\(v\\dfrac{dv}{dx}\\)). Separate variables, integrate, and use \\(v(0)=1\\) to find the constant.",
           "steps": [
             {
-              "explain": "Write the acceleration as \\(\\dfrac{dv}{dt}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=\\sqrt{v}=v^{\\frac{1}{2}}\\end{aligned}\\)"
+              "explain": "Write acceleration as derivative of velocity.",
+              "work": "\\(\\dfrac{dv}{dt}=\\sqrt v\\)"
             },
             {
-              "explain": "Separate variables: all \\(v\\) on one side, \\(t\\) on the other.",
-              "work": "\\(\\begin{aligned}v^{-\\dfrac{1}{2}}\\,dv&=dt\\end{aligned}\\)"
+              "explain": "Separate the variables before integrating.",
+              "work": "\\(v^{-\\dfrac12}dv=dt\\)"
             },
             {
-              "explain": "Integrate both sides: \\(\\displaystyle\\int v^{-\\dfrac{1}{2}}dv=2v^{\\frac{1}{2}}\\).",
-              "work": "\\(\\begin{aligned}2\\sqrt{v}&=t+C\\end{aligned}\\)"
+              "explain": "Integrate both sides of equation.",
+              "work": "\\(2\\sqrt v=t+C\\)"
             },
             {
-              "explain": "Initial condition: \\(t=0\\), \\(v=1\\): \\(2=C\\).",
-              "work": "\\(\\begin{aligned}2\\sqrt{v}&=t+2\\end{aligned}\\)"
+              "explain": "Use the initial velocity of one.",
+              "work": "\\(2=0+C,\\ C=2\\)"
             },
             {
-              "explain": "Solve for \\(v\\): divide by 2 and square.",
-              "work": "\\(\\begin{aligned}v&=\\left(\\dfrac{t+2}{2}\\right)^{2}\\end{aligned}\\)"
+              "explain": "Substitute this constant back in.",
+              "work": "\\(2\\sqrt v=t+2\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{dv}{dt}=2\\left(\\dfrac{t+2}{2}\\right)\\cdot\\dfrac{1}{2}=\\dfrac{t+2}{2}=\\sqrt{v}\\ \\checkmark\\), and \\(v(0)=1\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Divide by two on both sides.",
+              "work": "\\(\\sqrt v=\\dfrac{t+2}{2}\\)"
+            },
+            {
+              "explain": "Square both sides for velocity.",
+              "work": "\\(v=\\left(\\dfrac{t+2}{2}\\right)^{2}\\)"
             },
             {
               "explain": "Why not the others: B has \\(v(0)=1\\) but \\(\\dfrac{dv}{dt}<0\\). C and D do not satisfy \\(\\dfrac{dv}{dt}=\\sqrt{v}\\).",
@@ -25544,19 +25588,27 @@
           "hint": "Draw the particle, put in BOTH forces, choose a positive direction (down), then write \\(\\text{net force}=m\\ddot{x}\\). Resistance always opposes the motion.",
           "steps": [
             {
-              "explain": "Force diagram (down positive). The particle falls, so resistance acts UP (blue); weight acts DOWN (red).",
-              "work": "\\(\\begin{aligned}\\text{Down: }mg,\\qquad\\text{Up: }mkv^{2}\\end{aligned}\\)",
+              "explain": "Take downward as the positive direction.",
+              "work": "\\(\\text{down positive}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"120\" cy=\"115\" r=\"16\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"120.0\" y=\"119.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">m</text><line x1=\"120.0\" y1=\"131.0\" x2=\"120.0\" y2=\"201.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,207.0 116.1,197.8 123.9,197.8\" fill=\"#dc2626\"/><text x=\"130.0\" y=\"183.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"120.0\" y1=\"99.0\" x2=\"120.0\" y2=\"37.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,31.0 123.9,40.2 116.1,40.2\" fill=\"#2563eb\"/><text x=\"130.0\" y=\"63.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mkv²</text><line x1=\"210.0\" y1=\"50.0\" x2=\"210.0\" y2=\"164.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"210.0,170.0 206.1,160.8 213.9,160.8\" fill=\"#047857\"/><text x=\"222.0\" y=\"112.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (down)</text><text x=\"222.0\" y=\"128.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+ve direction</text><text x=\"120.0\" y=\"227.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">falling: v is downward</text></svg>"
               }
             },
             {
-              "explain": "Net force (down positive) \\(=mg-mkv^{2}\\). Newton's second law: net force \\(=m\\ddot{x}\\).",
-              "work": "\\(\\begin{aligned}m\\ddot{x}&=mg-mkv^{2}\\end{aligned}\\)"
+              "explain": "Weight acts downward with size mg.",
+              "work": "\\(mg\\)"
             },
             {
-              "explain": "Divide by \\(m\\).",
-              "work": "\\(\\begin{aligned}\\ddot{x}&=g-kv^{2}\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Air resistance acts upward against motion.",
+              "work": "\\(-mkv^{2}\\)"
+            },
+            {
+              "explain": "Apply Newton second law to particle.",
+              "work": "\\(m\\ddot x=mg-mkv^{2}\\)"
+            },
+            {
+              "explain": "Divide by mass to finish proof.",
+              "work": "\\(\\ddot x=g-kv^{2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25589,12 +25641,24 @@
           "hint": "Terminal velocity = the speed at which the forces BALANCE, so the acceleration is zero and the speed stops changing. Put \\(\\ddot{x}=0\\) in the equation of motion and solve for \\(v\\).",
           "steps": [
             {
-              "explain": "At terminal velocity the velocity is constant, so \\(\\ddot{x}=0\\) and \\(v=W\\).",
-              "work": "\\(\\begin{aligned}0&=g-kW^{2}\\end{aligned}\\)"
+              "explain": "Terminal velocity means zero acceleration.",
+              "work": "\\(\\ddot x=0\\)"
             },
             {
-              "explain": "Solve for \\(W\\) (take the positive root since \\(W>0\\)).",
-              "work": "\\(\\begin{aligned}kW^{2}&=g\\\\ W&=\\sqrt{\\dfrac{g}{k}}\\end{aligned}\\)"
+              "explain": "Substitute W for the velocity here.",
+              "work": "\\(0=g-kW^{2}\\)"
+            },
+            {
+              "explain": "Rearrange to isolate the square term.",
+              "work": "\\(kW^{2}=g\\)"
+            },
+            {
+              "explain": "Divide both sides by constant k.",
+              "work": "\\(W^{2}=\\dfrac{g}{k}\\)"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "\\(W=\\sqrt{\\dfrac gk}\\)"
             },
             {
               "explain": "Why not the others: B forgets the square root. C finds the velocity when it STARTS (from rest), not the terminal velocity. D has the wrong formula (\\(kW^{2}=g\\), not \\(\\dfrac{W^{2}}{k}=g\\)).",
@@ -25629,32 +25693,32 @@
           "hint": "Write \\(g=kW^{2}\\) so \\(\\dfrac{dv}{dt}=k\\left(W^{2}-v^{2}\\right)\\). Separate variables, use PARTIAL FRACTIONS for \\(\\dfrac{1}{W^{2}-v^{2}}\\), integrate with \\(v(0)=0\\), then solve for \\(v\\).",
           "steps": [
             {
-              "explain": "Acceleration \\(=\\dfrac{dv}{dt}\\) (we want \\(v\\) as a function of \\(t\\)). Use \\(g=kW^{2}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=g-kv^{2}=k\\left(W^{2}-v^{2}\\right)\\end{aligned}\\)"
+              "explain": "Write acceleration as rate of velocity.",
+              "work": "\\(\\dfrac{dv}{dt}=k(W^{2}-v^{2})\\)"
             },
             {
-              "explain": "Separate variables.",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dv}{W^{2}-v^{2}}&=\\displaystyle\\int k\\,dt\\end{aligned}\\)"
+              "explain": "Separate variables ready for integration.",
+              "work": "\\(\\int\\dfrac{dv}{W^{2}-v^{2}}=\\int k\\,dt\\)"
             },
             {
-              "explain": "Partial fractions: \\(\\dfrac{1}{W^{2}-v^{2}}=\\dfrac{1}{(W-v)(W+v)}=\\dfrac{1}{2W}\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{2W}\\displaystyle\\int\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)dv&=\\dfrac{1}{2W}\\left[-\\ln(W-v)+\\ln(W+v)\\right]\\end{aligned}\\)"
+              "explain": "Use partial fractions on left side.",
+              "work": "\\(\\dfrac{1}{2W}\\left(\\dfrac{1}{W-v}+\\dfrac{1}{W+v}\\right)\\)"
             },
             {
-              "explain": "Integrate. Initial condition: \\(t=0\\), \\(v=0\\) gives \\(\\ln\\dfrac{W}{W}=0\\), so \\(C=0\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{2W}\\ln\\dfrac{W+v}{W-v}&=kt\\end{aligned}\\)"
+              "explain": "Integrate using logarithms on left.",
+              "work": "\\(\\dfrac{1}{2W}\\ln\\dfrac{W+v}{W-v}=kt+C\\)"
             },
             {
-              "explain": "Rearrange: \\(\\ln\\dfrac{W+v}{W-v}=2kWt\\), then take exponentials.",
-              "work": "\\(\\begin{aligned}\\dfrac{W+v}{W-v}&=e^{2kWt}\\end{aligned}\\)"
+              "explain": "Use zero velocity at time zero.",
+              "work": "\\(C=0\\)"
             },
             {
-              "explain": "Solve for \\(v\\): \\(W+v=e^{2kWt}(W-v)\\), so \\(v\\left(1+e^{2kWt}\\right)=W\\left(e^{2kWt}-1\\right)\\).",
-              "work": "\\(\\begin{aligned}v&=W\\left(\\dfrac{e^{2kWt}-1}{e^{2kWt}+1}\\right)\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Take exponentials of both sides.",
+              "work": "\\(\\dfrac{W+v}{W-v}=e^{2kWt}\\)"
             },
             {
-              "explain": "Check: as \\(t\\to\\infty\\), \\(e^{2kWt}\\to\\infty\\) so \\(v\\to W\\) (terminal velocity) and at \\(t=0\\), \\(v=0\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Make v the subject of equation.",
+              "work": "\\(v=W\\dfrac{e^{2kWt}-1}{e^{2kWt}+1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25681,24 +25745,28 @@
           "hint": "This time you want distance, so write the acceleration as \\(v\\dfrac{dv}{dx}\\). The numerator \\(v\\) is \\(-\\dfrac{1}{2k}\\) times the derivative of the denominator \\(g-kv^{2}\\).",
           "steps": [
             {
-              "explain": "Acceleration in terms of \\(v\\) and \\(x\\): \\(\\ddot{x}=v\\dfrac{dv}{dx}\\).",
-              "work": "\\(\\begin{aligned}v\\dfrac{dv}{dx}&=g-kv^{2}\\end{aligned}\\)"
+              "explain": "Write acceleration as velocity derivative.",
+              "work": "\\(v\\dfrac{dv}{dx}=g-kv^{2}\\)"
             },
             {
-              "explain": "Separate variables.",
-              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{v}{g-kv^{2}}dv&=\\displaystyle\\int dx\\end{aligned}\\)"
+              "explain": "Separate variables and integrate both sides.",
+              "work": "\\(\\int\\dfrac{v\\,dv}{g-kv^{2}}=\\int dx\\)"
             },
             {
-              "explain": "\\(\\dfrac{d}{dv}\\left(g-kv^{2}\\right)=-2kv\\), so the left side is \\(-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|\\).",
-              "work": "\\(\\begin{aligned}-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|&=x+C\\end{aligned}\\)"
+              "explain": "Integrate the left side as logarithm.",
+              "work": "\\(-\\dfrac{1}{2k}\\ln|g-kv^{2}|=x+C\\)"
             },
             {
-              "explain": "Initial conditions \\(x=0\\), \\(v=0\\): \\(C=-\\dfrac{1}{2k}\\ln g\\).",
-              "work": "\\(\\begin{aligned}x&=-\\dfrac{1}{2k}\\ln\\left|g-kv^{2}\\right|+\\dfrac{1}{2k}\\ln g\\end{aligned}\\)"
+              "explain": "Use zero velocity at zero position.",
+              "work": "\\(C=-\\dfrac{1}{2k}\\ln g\\)"
             },
             {
-              "explain": "Combine the logs: \\(\\ln g-\\ln|g-kv^{2}|=\\ln\\left|\\dfrac{g}{g-kv^{2}}\\right|\\).",
-              "work": "\\(\\begin{aligned}x&=\\dfrac{1}{2k}\\log_{e}\\left|\\dfrac{g}{g-kv^{2}}\\right|\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Substitute the constant into equation.",
+              "work": "\\(x=\\dfrac{1}{2k}\\ln g-\\dfrac{1}{2k}\\ln|g-kv^{2}|\\)"
+            },
+            {
+              "explain": "Combine logarithms into one term.",
+              "work": "\\(x=\\dfrac{1}{2k}\\ln\\left|\\dfrac{g}{g-kv^{2}}\\right|\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -30197,16 +30265,28 @@
           "hint": "Horizontal firing means \\(\\theta=0^{\\circ}\\). The water is \\(H\\) metres BELOW the point of projection, so \\(y=-H\\).",
           "steps": [
             {
-              "explain": "Horizontal projection: \\(\\theta=0\\), \\(\\sin0=0\\).",
-              "work": "\\(\\begin{aligned}y&=Vt\\sin0-\\dfrac{1}{2}gt^{2}=-\\dfrac{1}{2}gt^{2}\\end{aligned}\\)"
+              "explain": "Horizontal firing means angle equals zero.",
+              "work": "\\(\\theta=0\\)"
             },
             {
-              "explain": "The target is at the water, \\(H\\) metres below the top of the cliff (the point of projection), so \\(y=-H\\) when \\(t=T\\).",
-              "work": "\\(\\begin{aligned}-H&=-\\dfrac{1}{2}gT^{2}\\end{aligned}\\)"
+              "explain": "Write the vertical displacement equation.",
+              "work": "\\(y=Vt\\sin0-\\dfrac12gt^{2}\\)"
             },
             {
-              "explain": "Cancel the minus signs.",
-              "work": "\\(\\begin{aligned}H&=\\dfrac{1}{2}gT^{2}\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Sine of zero removes first term.",
+              "work": "\\(y=-\\dfrac12gt^{2}\\)"
+            },
+            {
+              "explain": "The target is H below the start.",
+              "work": "\\(y=-H\\ \\text{at}\\ t=T\\)"
+            },
+            {
+              "explain": "Substitute both conditions into equation.",
+              "work": "\\(-H=-\\dfrac12gT^{2}\\)"
+            },
+            {
+              "explain": "Multiply by negative one to finish.",
+              "work": "\\(H=\\dfrac12gT^{2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -30233,28 +30313,32 @@
           "hint": "The target is the SAME point as in (i): horizontal distance \\(VT\\), height \\(-H=-\\dfrac{1}{2}gT^{2}\\). Use \\(x\\) to find the new time \\(t\\), put it in \\(y\\), and use \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\).",
           "steps": [
             {
-              "explain": "Target position from part (i): \\(x=VT\\) (horizontal speed \\(V\\) for \\(T\\) seconds), \\(y=-H=-\\dfrac{1}{2}gT^{2}\\).",
-              "work": "\\(\\begin{aligned}\\text{Target}=\\left(VT,\\ -\\dfrac{1}{2}gT^{2}\\right)\\end{aligned}\\)"
+              "explain": "The target has these horizontal coordinates.",
+              "work": "\\(\\left(VT,\\ -\\dfrac12gT^{2}\\right)\\)"
             },
             {
-              "explain": "Second projectile: \\(x=Vt\\cos\\alpha=VT\\), so the time taken is \\(t=\\dfrac{T}{\\cos\\alpha}\\).",
-              "work": "\\(\\begin{aligned}t&=\\dfrac{T}{\\cos\\alpha}\\end{aligned}\\)"
+              "explain": "Find the time for second projectile.",
+              "work": "\\(t=\\dfrac{T}{\\cos\\alpha}\\)"
             },
             {
-              "explain": "Put \\(t\\) into \\(y=Vt\\sin\\alpha-\\dfrac{1}{2}gt^{2}\\) and set \\(y=-\\dfrac{1}{2}gT^{2}\\).",
-              "work": "\\(\\begin{aligned}V\\sin\\alpha\\cdot\\dfrac{T}{\\cos\\alpha}-\\dfrac{1}{2}g\\dfrac{T^{2}}{\\cos^{2}\\alpha}&=-\\dfrac{1}{2}gT^{2}\\\\ VT\\tan\\alpha-\\dfrac{1}{2}gT^{2}\\sec^{2}\\alpha&=-\\dfrac{1}{2}gT^{2}\\end{aligned}\\)"
+              "explain": "Substitute into vertical displacement equation.",
+              "work": "\\(V\\sin\\alpha\\dfrac{T}{\\cos\\alpha}-\\dfrac{gT^{2}}{2\\cos^{2}\\alpha}=-\\dfrac12gT^{2}\\)"
             },
             {
-              "explain": "Use \\(\\sec^{2}\\alpha=1+\\tan^{2}\\alpha\\) and move \\(-\\dfrac{1}{2}gT^{2}\\) across.",
-              "work": "\\(\\begin{aligned}VT\\tan\\alpha&=\\dfrac{1}{2}gT^{2}\\left(\\sec^{2}\\alpha-1\\right)=\\dfrac{1}{2}gT^{2}\\tan^{2}\\alpha\\end{aligned}\\)"
+              "explain": "Use sine over cosine as tangent.",
+              "work": "\\(VT\\tan\\alpha=\\dfrac12gT^{2}(\\sec^{2}\\alpha-1)\\)"
             },
             {
-              "explain": "Divide by \\(T\\tan\\alpha\\) (non-zero because \\(\\alpha\\ne0\\)).",
-              "work": "\\(\\begin{aligned}V&=\\dfrac{1}{2}gT\\tan\\alpha\\end{aligned}\\)"
+              "explain": "Replace using the trigonometric identity.",
+              "work": "\\(VT\\tan\\alpha=\\dfrac12gT^{2}\\tan^{2}\\alpha\\)"
             },
             {
-              "explain": "Solve for \\(\\tan\\alpha\\).",
-              "work": "\\(\\begin{aligned}\\tan\\alpha&=\\dfrac{2V}{gT}\\qquad\\blacksquare\\end{aligned}\\)"
+              "explain": "Divide by T tan alpha here.",
+              "work": "\\(V=\\dfrac12gT\\tan\\alpha\\)"
+            },
+            {
+              "explain": "Make tangent the subject to finish.",
+              "work": "\\(\\tan\\alpha=\\dfrac{2V}{gT}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

@@ -2678,20 +2678,24 @@
           "hint": "De Morgan's laws: \\(\\neg(P\\wedge Q)\\equiv\\neg P\\vee\\neg Q\\). The negation of “\\(P\\) AND \\(Q\\)” is “NOT \\(P\\) OR NOT \\(Q\\)”: change the AND to OR and negate each piece.",
           "steps": [
             {
-              "explain": "Name the pieces: \\(P\\): “\\(n\\) is a multiple of 3”. \\(Q\\): “\\(n\\) is divisible by 7”. The statement is \\(P\\wedge Q\\).",
-              "work": "\\(\\begin{aligned}P\\wedge Q\\end{aligned}\\)"
+              "explain": "Write the statement as a conjunction here.",
+              "work": "\\(P\\wedge Q\\)"
             },
             {
-              "explain": "Negate using De Morgan: \\(\\neg(P\\wedge Q)=\\neg P\\vee\\neg Q\\).",
-              "work": "\\(\\begin{aligned}\\neg(P\\wedge Q)&=\\neg P\\ \\vee\\ \\neg Q\\end{aligned}\\)"
+              "explain": "De Morgan turns and into or.",
+              "work": "\\(\\neg(P\\wedge Q)=\\neg P\\vee\\neg Q\\)"
             },
             {
-              "explain": "In words: “\\(n\\) is not a multiple of 3” OR “\\(n\\) is not divisible by 7”. (At least one of the two fails.)",
-              "work": ""
+              "explain": "Negate the first part of statement.",
+              "work": "\\(\\neg P:\\ \\text{not multiple of }3\\)"
             },
             {
-              "explain": "Test with \\(n=9\\): it is a multiple of 3 but not of 7, so the original statement is false and its negation should be TRUE: “not a multiple of 7” is true. \\(\\checkmark\\)",
-              "work": ""
+              "explain": "Negate the second part of statement.",
+              "work": "\\(\\neg Q:\\ \\text{not multiple of }7\\)"
+            },
+            {
+              "explain": "Join the two negations with or.",
+              "work": "\\(\\neg P\\vee\\neg Q\\)"
             },
             {
               "explain": "Why not the others: A keeps AND (that says both fail; \\(n=9\\) is a counterexample). B drops the negations. D is only one specific way the original can fail.",
@@ -7999,24 +8003,28 @@
           "hint": "Assume \\(\\log_{4}6=\\dfrac{p}{q}\\), convert to INDEX form, and compare prime factors on the two sides.",
           "steps": [
             {
-              "explain": "Assume the opposite: \\(\\log_{4}6\\) is rational. \\(\\log_{4}6>0\\), so we may write \\(\\log_{4}6=\\dfrac{p}{q}\\) with positive integers \\(p,q\\).",
-              "work": "\\(\\begin{aligned}\\log_{4}6&=\\dfrac{p}{q}\\end{aligned}\\)"
+              "explain": "Assume the logarithm is a rational number.",
+              "work": "\\(\\log_{4}6=\\dfrac pq,\\ p,q>0\\)"
             },
             {
-              "explain": "Convert to index form: \\(\\log_{a}b=c\\iff a^{c}=b\\). Raise both sides to the power \\(q\\).",
-              "work": "\\(\\begin{aligned}4^{\\frac{p}{q}}&=6\\\\ 4^{p}&=6^{q}\\end{aligned}\\)"
+              "explain": "Rewrite this in exponential form here.",
+              "work": "\\(4^{\\dfrac pq}=6\\)"
             },
             {
-              "explain": "Write in prime factors: \\(4=2^{2}\\) and \\(6=2\\times3\\).",
-              "work": "\\(\\begin{aligned}2^{2p}&=2^{q}\\times3^{q}\\end{aligned}\\)"
+              "explain": "Raise both sides to the power q.",
+              "work": "\\(4^{p}=6^{q}\\)"
             },
             {
-              "explain": "The left side is a power of 2 only. The right side is divisible by \\(3^{q}\\) (and \\(q\\ge1\\)), so it has the prime factor 3. By the uniqueness of prime factorisation these cannot be equal: CONTRADICTION.",
-              "work": ""
+              "explain": "Write each side using prime factors.",
+              "work": "\\(2^{2p}=2^{q}3^{q}\\)"
             },
             {
-              "explain": "Hence the assumption was false and \\(\\log_{4}6\\) is irrational. \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "The left has no factor of three.",
+              "work": "\\(3^{q}\\nmid2^{2p}\\)"
+            },
+            {
+              "explain": "This contradiction proves it is irrational.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -18332,16 +18340,28 @@
           "hint": "Split the expression into SQUARES. The cross term \\(-4xy\\) suggests \\(2(x-y)^{2}=2x^{2}-4xy+2y^{2}\\); what is left over?",
           "steps": [
             {
-              "explain": "Use \\(2(x-y)^{2}=2x^{2}-4xy+2y^{2}\\) to capture the \\(-4xy\\) term.",
-              "work": "\\(\\begin{aligned}3x^{2}-4xy+3y^{2}&=\\left(2x^{2}-4xy+2y^{2}\\right)+x^{2}+y^{2}\\end{aligned}\\)"
+              "explain": "Split the expression into square terms.",
+              "work": "\\((2x^{2}-4xy+2y^{2})+x^{2}+y^{2}\\)"
             },
             {
-              "explain": "Rewrite using the perfect square.",
-              "work": "\\(\\begin{aligned}&=2(x-y)^{2}+x^{2}+y^{2}\\end{aligned}\\)"
+              "explain": "Factorise the first bracket as square.",
+              "work": "\\(2(x-y)^{2}+x^{2}+y^{2}\\)"
             },
             {
-              "explain": "\\(2(x-y)^{2}\\ge0\\) for all real \\(x,y\\). Also \\(x^{2}>0\\) and \\(y^{2}>0\\) since \\(x,y\\ne0\\). A non-negative number plus positive numbers is positive. \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "The squared difference is never negative.",
+              "work": "\\(2(x-y)^{2}\\ge0\\)"
+            },
+            {
+              "explain": "The other squares are positive here.",
+              "work": "\\(x^{2}+y^{2}>0\\)"
+            },
+            {
+              "explain": "Add the two facts for the total.",
+              "work": "\\(3x^{2}-4xy+3y^{2}>0\\)"
+            },
+            {
+              "explain": "This proves the inequality for all.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25429,28 +25449,28 @@
           "hint": "Standard induction: base case \\(N=1\\); assume for \\(N=k\\); add the \\((k+1)\\)th term \\(\\dfrac{1}{(2k+3)(2k+1)}\\) and FACTORISE the numerator to cancel.",
           "steps": [
             {
-              "explain": "Base case \\(N=1\\): the sum has one term.",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{(3)(1)}=\\dfrac{1}{3},\\quad\\text{RHS}=\\dfrac{1}{2(1)+1}=\\dfrac{1}{3}\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Check the sum at N equal one.",
+              "work": "\\(\\dfrac{1}{3\\times1}=\\dfrac13=\\dfrac{1}{2+1}\\)"
             },
             {
-              "explain": "Assume true for \\(N=k\\): \\(\\displaystyle\\sum_{n=1}^{k}\\dfrac{1}{(2n+1)(2n-1)}=\\dfrac{k}{2k+1}\\).",
-              "work": ""
+              "explain": "Assume it is true for integer k.",
+              "work": "\\(S_{k}=\\dfrac{k}{2k+1}\\)"
             },
             {
-              "explain": "Prove for \\(N=k+1\\): the new term is \\(n=k+1\\): \\(\\dfrac{1}{(2k+3)(2k+1)}\\). Add it to the assumed sum.",
-              "work": "\\(\\begin{aligned}\\text{Sum}_{k+1}&=\\dfrac{k}{2k+1}+\\dfrac{1}{(2k+3)(2k+1)}\\end{aligned}\\)"
+              "explain": "Add the next term of series.",
+              "work": "\\(S_{k+1}=\\dfrac{k}{2k+1}+\\dfrac{1}{(2k+3)(2k+1)}\\)"
             },
             {
-              "explain": "Common denominator \\((2k+1)(2k+3)\\).",
-              "work": "\\(\\begin{aligned}&=\\dfrac{k(2k+3)+1}{(2k+1)(2k+3)}=\\dfrac{2k^{2}+3k+1}{(2k+1)(2k+3)}\\end{aligned}\\)"
+              "explain": "Combine over a common denominator here.",
+              "work": "\\(\\dfrac{2k^{2}+3k+1}{(2k+1)(2k+3)}\\)"
             },
             {
-              "explain": "Factorise \\(2k^{2}+3k+1=(2k+1)(k+1)\\) and cancel \\((2k+1)\\).",
-              "work": "\\(\\begin{aligned}&=\\dfrac{(2k+1)(k+1)}{(2k+1)(2k+3)}=\\dfrac{k+1}{2k+3}=\\dfrac{k+1}{2(k+1)+1}\\end{aligned}\\)"
+              "explain": "Factorise the numerator and cancel terms.",
+              "work": "\\(\\dfrac{(2k+1)(k+1)}{(2k+1)(2k+3)}=\\dfrac{k+1}{2k+3}\\)"
             },
             {
-              "explain": "This is the formula with \\(N=k+1\\). Conclusion: true for \\(N=1\\); true for \\(k\\Rightarrow\\) true for \\(k+1\\); so by mathematical induction true for all integers \\(N\\ge1\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "So it holds for all N at least one.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [

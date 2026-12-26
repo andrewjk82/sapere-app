@@ -9085,20 +9085,28 @@
           "hint": "At an intersection the two position vectors are EQUAL: set the \\(x\\), \\(y\\), \\(z\\) components equal. Use two equations to find \\(\\lambda,\\phi\\) and check the third.",
           "steps": [
             {
-              "explain": "Equate the components.",
-              "work": "\\(\\begin{aligned}8+2\\lambda&=14+12\\phi\\quad(1)\\\\ 16+4\\lambda&=12+8\\phi\\quad(2)\\\\ 6+2\\lambda&=10+10\\phi\\quad(3)\\end{aligned}\\)"
+              "explain": "Equate the components of both lines.",
+              "work": "\\(8+2\\lambda=14+12\\phi,\\ 16+4\\lambda=12+8\\phi\\)"
             },
             {
-              "explain": "From \\((1)\\): \\(2\\lambda=6+12\\phi\\), so \\(\\lambda=3+6\\phi\\). Substitute into \\((2)\\).",
-              "work": "\\(\\begin{aligned}16+4(3+6\\phi)&=12+8\\phi\\\\ 28+24\\phi&=12+8\\phi\\\\ 16\\phi&=-16\\Rightarrow\\phi=-1,\\ \\lambda=-3\\end{aligned}\\)"
+              "explain": "Solve first equation for lambda here.",
+              "work": "\\(\\lambda=3+6\\phi\\)"
             },
             {
-              "explain": "Check in \\((3)\\): left \\(6+2(-3)=0\\); right \\(10+10(-1)=0\\). They agree, so the lines really do intersect.",
-              "work": "\\(\\begin{aligned}0=0\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Substitute into the second equation.",
+              "work": "\\(28+24\\phi=12+8\\phi\\)"
             },
             {
-              "explain": "Point: substitute \\(\\lambda=-3\\) into line \\(\\mathbf{a}\\) (or \\(\\phi=-1\\) into \\(\\mathbf{b}\\)).",
-              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}&=\\begin{pmatrix}8-6\\\\ 16-12\\\\ 6-6\\end{pmatrix}=\\begin{pmatrix}2\\\\ 4\\\\ 0\\end{pmatrix}\\\\ \\mathbf{b}&=\\begin{pmatrix}14-12\\\\ 12-8\\\\ 10-10\\end{pmatrix}=\\begin{pmatrix}2\\\\ 4\\\\ 0\\end{pmatrix}\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Solve for phi and then lambda.",
+              "work": "\\(\\phi=-1,\\ \\lambda=-3\\)"
+            },
+            {
+              "explain": "Check the third equation is satisfied.",
+              "work": "\\(6+2(-3)=0=10+10(-1)\\)"
+            },
+            {
+              "explain": "Substitute to find the intersection point.",
+              "work": "\\((2,4,0)\\)"
             },
             {
               "explain": "Why not the others: B and C are just the starting points of the lines (\\(\\phi=0\\) or \\(\\lambda=0\\)). D has a sign error in the \\(x\\)-coordinate.",
@@ -13640,24 +13648,24 @@
           "hint": "Perpendicular vectors have DOT PRODUCT \\(=0\\). Find \\(\\mathbf{a}-\\mathbf{b}\\) in components, dot it with \\(\\mathbf{b}\\), and solve the resulting quadratic in \\(m\\).",
           "steps": [
             {
-              "explain": "Compute \\(\\mathbf{a}-\\mathbf{b}\\), component by component.",
-              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}-\\mathbf{b}&=\\left(-2+m,\\ -1-1,\\ 3-2\\right)=\\left(m-2,\\ -2,\\ 1\\right)\\end{aligned}\\)"
+              "explain": "Subtract vector b from vector a.",
+              "work": "\\(a-b=(m-2,-2,1)\\)"
             },
             {
-              "explain": "Dot with \\(\\mathbf{b}=(-m,1,2)\\) and set to zero.",
-              "work": "\\(\\begin{aligned}(\\mathbf{\\mathit{a}}-\\mathbf{b})\\cdot\\mathbf{b}&=(m-2)(-m)+(-2)(1)+(1)(2)=0\\end{aligned}\\)"
+              "explain": "Perpendicular means scalar product is zero.",
+              "work": "\\((a-b)\\cdot b=0\\)"
             },
             {
-              "explain": "Expand: \\(-m^{2}+2m-2+2=-m^{2}+2m\\).",
-              "work": "\\(\\begin{aligned}-m^{2}+2m&=0\\\\ -m(m-2)&=0\\end{aligned}\\)"
+              "explain": "Expand the scalar product of these.",
+              "work": "\\((m-2)(-m)-2+2=0\\)"
             },
             {
-              "explain": "Solve: \\(m=0\\) or \\(m=2\\). Both give a perpendicular pair.",
-              "work": "\\(\\begin{aligned}m=0\\ \\text{or}\\ m=2\\end{aligned}\\)"
+              "explain": "Simplify the equation in m here.",
+              "work": "\\(-m(m-2)=0\\)"
             },
             {
-              "explain": "Check \\(m=2\\): \\(\\mathbf{a}-\\mathbf{b}=(0,-2,1)\\), \\(\\mathbf{b}=(-2,1,2)\\): \\(0-2+2=0\\ \\checkmark\\). Check \\(m=0\\): \\((-2,-2,1)\\cdot(0,1,2)=0-2+2=0\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Solve each factor equal to zero.",
+              "work": "\\(m=0\\ \\text{or}\\ m=2\\)"
             },
             {
               "explain": "Why not the others: A and B each find only one root (you must keep both factors). D has \\(m=-2\\), which gives \\(-4-4=-8\\ne0\\).",
@@ -13698,20 +13706,28 @@
           "hint": "The angle between two lines is the angle between their DIRECTION vectors: \\(\\cos\\theta=\\dfrac{|\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}|}{|\\mathbf{d}_{1}||\\mathbf{d}_{2}|}\\). Taking the absolute value of the dot product gives the ACUTE angle.",
           "steps": [
             {
-              "explain": "Direction vectors: \\(\\mathbf{d}_{1}=(2,4,2)\\), \\(\\mathbf{d}_{2}=(12,8,10)\\).",
-              "work": "\\(\\begin{aligned}\\mathbf{d}_{1}\\cdot\\mathbf{d}_{2}&=24+32+20=76\\end{aligned}\\)"
+              "explain": "Take the scalar product of directions.",
+              "work": "\\(24+32+20=76\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(\\begin{aligned}|\\mathbf{d}_{1}|&=\\sqrt{4+16+4}=\\sqrt{24}\\\\ |\\mathbf{d}_{2}|&=\\sqrt{144+64+100}=\\sqrt{308}\\end{aligned}\\)"
+              "explain": "Find the length of first direction.",
+              "work": "\\(\\sqrt{4+16+4}=\\sqrt{24}\\)"
             },
             {
-              "explain": "Cosine of the angle.",
-              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{76}{\\sqrt{24}\\sqrt{308}}=\\dfrac{76}{\\sqrt{7392}}\\approx0.8839\\end{aligned}\\)"
+              "explain": "Find the length of second direction.",
+              "work": "\\(\\sqrt{144+64+100}=\\sqrt{308}\\)"
             },
             {
-              "explain": "Inverse cosine.",
-              "work": "\\(\\begin{aligned}\\theta&=\\cos^{-1}(0.8839)\\approx27.9^{\\circ}\\approx28^{\\circ}\\end{aligned}\\)"
+              "explain": "Substitute into the cosine formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{76}{\\sqrt{24}\\sqrt{308}}\\)"
+            },
+            {
+              "explain": "Evaluate as a decimal number here.",
+              "work": "\\(\\cos\\theta\\approx0.8839\\)"
+            },
+            {
+              "explain": "Take inverse cosine and round off.",
+              "work": "\\(\\theta\\approx28^{\\circ}\\)"
             },
             {
               "explain": "Why not the others: B is \\(90^{\\circ}-28^{\\circ}\\) (used \\(\\sin\\)). C comes from an arithmetic slip in \\(|\\mathbf{d}_{2}|\\). D is \\(180^{\\circ}-28^{\\circ}\\), the obtuse angle (the question wants the ACUTE one).",
@@ -16860,23 +16876,27 @@
           "hint": "A sphere is every point at a FIXED DISTANCE from a centre: \\(|\\mathbf{r}-\\mathbf{c}|=\\text{radius}\\), where \\(\\mathbf{c}\\) is the position vector of the centre.",
           "steps": [
             {
-              "explain": "The distance from a general point \\(\\mathbf{r}\\) to the centre \\(\\mathbf{c}=(1,3,1)\\) is \\(|\\mathbf{r}-\\mathbf{c}|\\).",
-              "work": "\\(\\begin{aligned}\\left|\\mathbf{r}-\\mathbf{c}\\right|=\\text{radius}\\end{aligned}\\)"
+              "explain": "The sphere is points at fixed distance.",
+              "work": "\\(|r-c|=R\\)"
             },
             {
-              "explain": "Here the radius is 14.",
-              "work": "\\(\\begin{aligned}\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|&=14\\end{aligned}\\)"
+              "explain": "Identify the centre position vector here.",
+              "work": "\\(c=(1,3,1)\\)"
             },
             {
-              "explain": "In coordinates this is \\((x-1)^{2}+(y-3)^{2}+(z-1)^{2}=196\\).",
-              "work": ""
+              "explain": "Identify the radius of the sphere.",
+              "work": "\\(R=\\sqrt{14}\\ \\text{or}\\ 14\\)"
+            },
+            {
+              "explain": "The question states the radius fourteen.",
+              "work": "\\(R=14\\)"
+            },
+            {
+              "explain": "Write the vector equation of sphere.",
+              "work": "\\(|r-(1,3,1)|=14\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\mathbf{r}+\\mathbf{c}\\) (centre at \\((-1,-3,-1)\\)). C has radius \\(\\sqrt{14}\\). D squares only the left side (radius \\(\\sqrt{14}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "(Note on the paper: the point \\(Q(2,1,4)\\) in part (ii) is \\(\\sqrt{1+4+9}=\\sqrt{14}\\) from \\(P\\), so the paper's radius 14 looks like a misprint for \\(\\sqrt{14}\\). The tangent plane in (ii) does not depend on the radius.)",
               "work": ""
             },
             {
@@ -16914,20 +16934,24 @@
           "hint": "The radius \\(\\overrightarrow{PQ}\\) is PERPENDICULAR to the tangent plane, so \\(\\overrightarrow{PQ}\\) is a NORMAL vector. A plane with normal \\((a,b,c)\\) through \\(Q\\) is \\(ax+by+cz=\\mathbf{n}\\cdot\\mathbf{q}\\).",
           "steps": [
             {
-              "explain": "Normal vector: \\(\\mathbf{n}=\\overrightarrow{PQ}=Q-P\\).",
-              "work": "\\(\\begin{aligned}\\mathbf{n}&=\\begin{pmatrix}2-1\\\\ 1-3\\\\ 4-1\\end{pmatrix}=\\begin{pmatrix}1\\\\ -2\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+              "explain": "The normal is the radius to Q.",
+              "work": "\\(n=Q-P=(1,-2,3)\\)"
             },
             {
-              "explain": "A plane with normal \\((1,-2,3)\\) has the form \\(x-2y+3z=d\\).",
-              "work": "\\(\\begin{aligned}x-2y+3z&=d\\end{aligned}\\)"
+              "explain": "Write the plane with this normal.",
+              "work": "\\(x-2y+3z=d\\)"
             },
             {
-              "explain": "The plane passes through \\(Q(2,1,4)\\): substitute to find \\(d\\).",
-              "work": "\\(\\begin{aligned}d&=2-2(1)+3(4)=2-2+12=12\\end{aligned}\\)"
+              "explain": "Substitute the point Q to find d.",
+              "work": "\\(d=2-2(1)+3(4)\\)"
             },
             {
-              "explain": "Cartesian equation of the tangent plane.",
-              "work": "\\(\\begin{aligned}x-2y+3z&=12\\end{aligned}\\)"
+              "explain": "Evaluate the value of d here.",
+              "work": "\\(d=12\\)"
+            },
+            {
+              "explain": "Write the Cartesian equation of plane.",
+              "work": "\\(x-2y+3z=12\\)"
             },
             {
               "explain": "Why not the others: B uses the radius 14 as the constant. C has \\(d=2\\) (forgot the \\(3z\\) term). D uses \\(Q\\) itself as the normal vector.",
@@ -23835,16 +23859,24 @@
           "hint": "Scalar projection of \\(\\mathbf{a}\\) onto \\(\\mathbf{b}\\) \\(=\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|}\\): it is a NUMBER (not a vector), and the denominator is the length of the vector you project ONTO.",
           "steps": [
             {
-              "explain": "Dot product: multiply matching components and add. \\(\\mathbf{a}=(3,0,-1)\\), \\(\\mathbf{b}=(2,-1,-2)\\).",
-              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}&=3(2)+0(-1)+(-1)(-2)=6+0+2=8\\end{aligned}\\)"
+              "explain": "Take the scalar product of vectors.",
+              "work": "\\(3(2)+0(-1)+(-1)(-2)=8\\)"
             },
             {
-              "explain": "Length of \\(\\mathbf{b}\\) (the vector projected ONTO).",
-              "work": "\\(\\begin{aligned}|\\mathbf{b}|&=\\sqrt{2^{2}+(-1)^{2}+(-2)^{2}}=\\sqrt{9}=3\\end{aligned}\\)"
+              "explain": "Find the length of vector b.",
+              "work": "\\(|b|=\\sqrt{4+1+4}=3\\)"
             },
             {
-              "explain": "Scalar projection.",
-              "work": "\\(\\begin{aligned}\\dfrac{\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}}{|\\mathbf{b}|}&=\\dfrac{8}{3}\\end{aligned}\\)"
+              "explain": "Recall the scalar projection formula here.",
+              "work": "\\(\\dfrac{a\\cdot b}{|b|}\\)"
+            },
+            {
+              "explain": "Substitute both values into formula.",
+              "work": "\\(\\dfrac83\\)"
+            },
+            {
+              "explain": "This is the projection value required.",
+              "work": "\\(\\dfrac83\\)"
             },
             {
               "explain": "Why not the others: A divides by \\(|\\mathbf{a}|=\\sqrt{10}\\) (projection of \\(\\mathbf{b}\\) onto \\(\\mathbf{a}\\)). B is that number times \\(\\mathbf{b}\\) (a vector, and the wrong magnitude). C is the VECTOR projection of \\(\\mathbf{b}\\) onto \\(\\mathbf{a}\\): \\(\\dfrac{8}{10}\\mathbf{a}\\).",
@@ -31870,20 +31902,24 @@
           "hint": "A parallelogram is a RHOMBUS when its diagonals are PERPENDICULAR (dot product 0). Compute \\(\\mathbf{a}\\cdot\\mathbf{b}\\).",
           "steps": [
             {
-              "explain": "Fact: the diagonals of a rhombus are perpendicular, and conversely a parallelogram with perpendicular diagonals is a rhombus.",
-              "work": ""
+              "explain": "Diagonals of rhombus are perpendicular always.",
+              "work": "\\(a\\cdot b=0\\)"
             },
             {
-              "explain": "Dot product of the diagonals \\(\\mathbf{a}=(3,-4,-1)\\) and \\(\\mathbf{b}=(2,3,-6)\\).",
-              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}\\cdot\\mathbf{b}&=3(2)+(-4)(3)+(-1)(-6)\\\\ &=6-12+6=0\\end{aligned}\\)"
+              "explain": "Expand the scalar product of diagonals.",
+              "work": "\\(3(2)+(-4)(3)+(-1)(-6)\\)"
             },
             {
-              "explain": "Dot product 0 means the diagonals are perpendicular, so the parallelogram is a rhombus. \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Add these three products together.",
+              "work": "\\(6-12+6=0\\)"
             },
             {
-              "explain": "Second check (sides equal): \\(\\mathbf{a}+\\mathbf{b}=(5,-1,-7)\\) and \\(\\mathbf{a}-\\mathbf{b}=(1,-7,5)\\), both of squared length \\(75\\) (twice the side vectors).",
-              "work": "\\(\\begin{aligned}|\\mathbf{\\mathit{a}}+\\mathbf{b}|^{2}&=25+1+49=75,\\quad|\\mathbf{\\mathit{a}}-\\mathbf{b}|^{2}=1+49+25=75\\end{aligned}\\)"
+              "explain": "The diagonals are therefore at right angles.",
+              "work": "\\(a\\perp b\\)"
+            },
+            {
+              "explain": "A parallelogram with this is rhombus.",
+              "work": "\\(\\text{rhombus}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -31916,20 +31952,28 @@
           "hint": "The sides of the parallelogram are \\(\\dfrac{1}{2}(\\mathbf{a}+\\mathbf{b})\\) and \\(\\dfrac{1}{2}(\\mathbf{a}-\\mathbf{b})\\) (the diagonals are \\(\\mathbf{s}_{1}+\\mathbf{s}_{2}\\) and \\(\\mathbf{s}_{1}-\\mathbf{s}_{2}\\)). Find the length of one of them.",
           "steps": [
             {
-              "explain": "If the sides are \\(\\mathbf{s}_{1},\\mathbf{s}_{2}\\), the diagonals are \\(\\mathbf{a}=\\mathbf{s}_{1}+\\mathbf{s}_{2}\\) and \\(\\mathbf{b}=\\mathbf{s}_{1}-\\mathbf{s}_{2}\\) (or the reverse). Add and subtract to solve for the sides.",
-              "work": "\\(\\begin{aligned}\\mathbf{s}_{1}&=\\dfrac{\\mathbf{\\mathit{a}}+\\mathbf{b}}{2}=\\dfrac{1}{2}(5,-1,-7)\\\\ \\mathbf{s}_{2}&=\\dfrac{\\mathbf{\\mathit{a}}-\\mathbf{b}}{2}=\\dfrac{1}{2}(1,-7,5)\\end{aligned}\\)"
+              "explain": "Sides are half of sum of diagonals.",
+              "work": "\\(s_{1}=\\dfrac{a+b}{2}=\\dfrac12(5,-1,-7)\\)"
             },
             {
-              "explain": "Length of \\(\\mathbf{s}_{1}\\).",
-              "work": "\\(\\begin{aligned}|\\mathbf{s}_{1}|&=\\dfrac{1}{2}\\sqrt{25+1+49}=\\dfrac{\\sqrt{75}}{2}\\end{aligned}\\)"
+              "explain": "The other side uses the difference.",
+              "work": "\\(s_{2}=\\dfrac{a-b}{2}=\\dfrac12(1,-7,5)\\)"
             },
             {
-              "explain": "Simplify: \\(\\sqrt{75}=5\\sqrt{3}\\).",
-              "work": "\\(\\begin{aligned}|\\mathbf{s}_{1}|&=\\dfrac{5\\sqrt{3}}{2}\\approx4.33\\end{aligned}\\)"
+              "explain": "Find the length of first side.",
+              "work": "\\(|s_{1}|=\\dfrac12\\sqrt{25+1+49}\\)"
             },
             {
-              "explain": "Check \\(\\mathbf{s}_{2}\\): \\(\\dfrac{1}{2}\\sqrt{1+49+25}=\\dfrac{\\sqrt{75}}{2}\\), the same (it is a rhombus).",
-              "work": ""
+              "explain": "Simplify the surd inside this.",
+              "work": "\\(\\dfrac{\\sqrt{75}}{2}\\)"
+            },
+            {
+              "explain": "Write the length in simplest form.",
+              "work": "\\(\\dfrac{5\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Check the second side is equal.",
+              "work": "\\(|s_{2}|=\\dfrac{5\\sqrt3}{2}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (that is the diagonal-sum length). C forgets the square root. D is half of \\(|\\mathbf{a}|\\) only.",
@@ -31970,20 +32014,28 @@
           "hint": "Use the dot product of the two SIDE vectors \\(\\mathbf{s}_{1}=\\dfrac{\\mathbf{a}+\\mathbf{b}}{2}\\), \\(\\mathbf{s}_{2}=\\dfrac{\\mathbf{a}-\\mathbf{b}}{2}\\). A negative cosine means an OBTUSE angle; the adjacent angle is \\(180^{\\circ}\\) minus it.",
           "steps": [
             {
-              "explain": "Side vectors: \\(\\mathbf{s}_{1}=\\dfrac{1}{2}(5,-1,-7)\\), \\(\\mathbf{s}_{2}=\\dfrac{1}{2}(1,-7,5)\\). Dot product: \\(\\dfrac{1}{4}(5+7-35)\\).",
-              "work": "\\(\\begin{aligned}\\mathbf{s}_{1}\\cdot\\mathbf{s}_{2}&=\\dfrac{1}{4}(5\\cdot1+(-1)(-7)+(-7)(5))=\\dfrac{-23}{4}\\end{aligned}\\)"
+              "explain": "Take scalar product of adjacent sides.",
+              "work": "\\(s_{1}\\cdot s_{2}=\\dfrac14(5+7-35)=-\\dfrac{23}{4}\\)"
             },
             {
-              "explain": "Both lengths are \\(\\dfrac{\\sqrt{75}}{2}\\), so \\(|\\mathbf{s}_{1}||\\mathbf{s}_{2}|=\\dfrac{75}{4}\\).",
-              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{-23}{4}\\div\\dfrac{75}{4}=-\\dfrac{23}{75}\\end{aligned}\\)"
+              "explain": "Both sides have the same length.",
+              "work": "\\(|s_{1}|^{2}=\\dfrac{75}{4}\\)"
             },
             {
-              "explain": "\\(\\theta=\\cos^{-1}\\left(-\\dfrac{23}{75}\\right)\\approx107.9^{\\circ}\\approx108^{\\circ}\\). Adjacent angles of a parallelogram add to \\(180^{\\circ}\\).",
-              "work": "\\(\\begin{aligned}\\theta&\\approx108^{\\circ},\\quad180^{\\circ}-108^{\\circ}=72^{\\circ}\\end{aligned}\\)"
+              "explain": "Substitute into the cosine formula here.",
+              "work": "\\(\\cos\\theta=-\\dfrac{23}{75}\\)"
             },
             {
-              "explain": "The parallelogram (rhombus) has two angles of \\(108^{\\circ}\\) and two angles of \\(72^{\\circ}\\). Quick check with the diagonals: \\(\\cos\\theta=\\dfrac{|\\mathbf{a}|^{2}-|\\mathbf{b}|^{2}}{|\\mathbf{a}|^{2}+|\\mathbf{b}|^{2}}=\\dfrac{26-49}{75}=-\\dfrac{23}{75}\\ \\checkmark\\).",
-              "work": ""
+              "explain": "Take inverse cosine for the angle.",
+              "work": "\\(\\theta\\approx108^{\\circ}\\)"
+            },
+            {
+              "explain": "Adjacent angles add to straight angle.",
+              "work": "\\(180^{\\circ}-108^{\\circ}=72^{\\circ}\\)"
+            },
+            {
+              "explain": "State both interior angles found here.",
+              "work": "\\(108^{\\circ},\\ 72^{\\circ}\\)"
             },
             {
               "explain": "Why not the others: B gives only one angle. C comes from a slip in the dot product. D would need perpendicular sides (a square), but the dot product is \\(-\\dfrac{23}{4}\\ne0\\).",
