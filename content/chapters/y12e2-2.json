@@ -1517,23 +1517,27 @@
           "hint": "Negate a statement with quantifiers by swapping each quantifier (\\(\\forall\\leftrightarrow\\exists\\)) IN ORDER and negating the final condition: \\(\\neg(\\forall x\\,\\exists y\\,P)\\equiv\\exists x\\,\\forall y\\,\\neg P\\).",
           "steps": [
             {
-              "explain": "Original: \\(\\forall x\\ \\exists y:\\ xy=1\\) (every positive real has a reciprocal).",
-              "work": "\\(\\forall x\\in R^{+}\\ \\exists y\\in R^{+}:\\ xy=1\\)"
+              "explain": "Write the statement with its two quantifiers.",
+              "work": "\\(\\forall x\\in R^+\\,\\exists y\\in R^+:\\ xy=1\\)"
             },
             {
-              "explain": "Negate the outer quantifier: \\(\\neg\\forall x=\\exists x\\neg\\). Then negate the inner quantifier: \\(\\neg\\exists y=\\forall y\\neg\\). Finally \\(\\neg(xy=1)\\) is \\(xy\\ne1\\).",
-              "work": "\\(\\exists x\\in R^{+}:\\ \\forall y\\in R^{+},\\ xy\\ne1\\)"
+              "explain": "Negating for all gives there exists.",
+              "work": "\\(\\exists x\\in R^+:\\ \\neg(\\exists y:\\ xy=1)\\)"
             },
             {
-              "explain": "In words: there is a positive real number \\(x\\) such that NO positive \\(y\\) satisfies \\(xy=1\\).",
-              "work": ""
+              "explain": "Negating there exists gives for all.",
+              "work": "\\(\\exists x:\\ \\forall y\\in R^+,\\ \\neg(xy=1)\\)"
+            },
+            {
+              "explain": "Negate the equation for this question.",
+              "work": "\\(xy\\ne1\\)"
+            },
+            {
+              "explain": "Put these together for the negation.",
+              "work": "\\(\\exists x\\in R^+:\\ \\forall y\\in R^+,\\ xy\\ne1\\)"
             },
             {
               "explain": "Why not the others: A changes both quantifiers to \\(\\exists\\) (not the right order); B changes both to \\(\\forall\\); D keeps \\(\\forall x\\) (the outer quantifier must become \\(\\exists x\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -9576,20 +9580,24 @@
           "hint": "Proof by contradiction: assume the NEGATION of the statement. The statement is “for all irrational \\(s\\), \\(2s+1\\) is irrational”, so its negation is “there EXISTS an irrational \\(s\\) such that \\(2s+1\\) is RATIONAL”. Write \\(2s+1=\\dfrac{p}{q}\\) and solve for \\(s\\) to show \\(s\\) would be rational: a contradiction.",
           "steps": [
             {
-              "explain": "ASSUME the opposite: for some irrational \\(s\\), \\(2s+1\\) is rational. A rational number is a ratio of integers.",
-              "work": "\\(2s+1=\\dfrac{p}{q},\\qquad p,q\\in\\mathbb Z,\\ q\\ne0\\)"
+              "explain": "Assume the opposite of the statement.",
+              "work": "\\(2s+1=\\dfrac pq,\\ q\\ne0\\)"
             },
             {
-              "explain": "Solve for \\(s\\): subtract 1 (write \\(1=\\dfrac{q}{q}\\)) and divide by 2.",
-              "work": "\\(s=\\dfrac{1}{2}\\left(\\dfrac{p}{q}-1\\right)=\\dfrac{1}{2}\\cdot\\dfrac{p-q}{q}=\\dfrac{p-q}{2q}\\)"
+              "explain": "Make \\(s\\) the subject for this question.",
+              "work": "\\(s=\\dfrac12\\left(\\dfrac pq-1\\right)\\)"
             },
             {
-              "explain": "\\(p-q\\) and \\(2q\\) are integers and \\(2q\\ne0\\), so \\(s\\) is RATIONAL. But \\(s\\) was assumed IRRATIONAL: CONTRADICTION.",
-              "work": "\\(s\\in\\mathbb Q\\quad\\text{contradicts}\\quad s\\notin\\mathbb Q\\)"
+              "explain": "Simplify to one fraction for this question.",
+              "work": "\\(s=\\dfrac{p-q}{2q}\\)"
             },
             {
-              "explain": "Hence the assumption is false, and for every irrational \\(s\\), \\(2s+1\\) is irrational.",
-              "work": ""
+              "explain": "This shows \\(s\\) is rational, which contradicts the assumption.",
+              "work": "\\(s\\in\\mathbb Q\\)"
+            },
+            {
+              "explain": "So the statement is true for this question.",
+              "work": "\\(2s+1\\notin\\mathbb Q\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15301,16 +15309,24 @@
           "hint": "The square of a NON-ZERO real number is strictly positive. \\(a\\) and \\(b\\) are DISTINCT, so \\(a-b\\ne0\\). Use \\((a-b)^{2}>0\\) and expand.",
           "steps": [
             {
-              "explain": "\\(a\\ne b\\Rightarrow a-b\\ne0\\Rightarrow(a-b)^{2}>0\\) (strictly, because the square of a non-zero real number is positive).",
-              "work": "\\((a-b)^{2}>0\\)"
+              "explain": "The numbers are different, so their difference is not zero.",
+              "work": "\\(a-b\\ne0\\)"
             },
             {
-              "explain": "Expand \\((a-b)^{2}=a^{2}-2ab+b^{2}\\).",
-              "work": "\\(a^{2}-2ab+b^{2}>0\\)"
+              "explain": "A square of a non-zero number is positive.",
+              "work": "\\((a-b)^2>0\\)"
             },
             {
-              "explain": "Add \\(2ab\\) to both sides.",
-              "work": "\\(a^{2}+b^{2}>2ab\\)"
+              "explain": "Expand the square for this question.",
+              "work": "\\(a^2-2ab+b^2>0\\)"
+            },
+            {
+              "explain": "Add twice the product to both sides.",
+              "work": "\\(a^2+b^2>2ab\\)"
+            },
+            {
+              "explain": "This holds for any two distinct positive numbers.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15343,23 +15359,27 @@
           "hint": "Apply part (i) to the THREE pairs \\((a,b)\\), \\((b,c)\\), \\((c,a)\\) and ADD the three inequalities (inequalities in the same direction can be added). Each square appears twice on the left.",
           "steps": [
             {
-              "explain": "Part (i) for each pair of the numbers.",
-              "work": "\\(\\begin{aligned}&a^{2}+b^{2}&>2ab\\\\ &b^{2}+c^{2}&>2bc\\\\ &c^{2}+a^{2}&>2ca\\end{aligned}\\)"
+              "explain": "Apply part (i) to the first pair.",
+              "work": "\\(a^2+b^2>2ab\\)"
             },
             {
-              "explain": "Add the three inequalities (adding inequalities pointing the same way is allowed). Each of \\(a^{2},b^{2},c^{2}\\) appears twice on the left.",
-              "work": "\\(2\\left(a^{2}+b^{2}+c^{2}\\right)>2(ab+bc+ca)\\)"
+              "explain": "Apply it to the second and third pairs.",
+              "work": "\\(b^2+c^2>2bc,\\ c^2+a^2>2ca\\)"
             },
             {
-              "explain": "Divide by 2.",
-              "work": "\\(a^{2}+b^{2}+c^{2}>ab+bc+ca\\)"
+              "explain": "Add the three inequalities for this question.",
+              "work": "\\(2(a^2+b^2+c^2)>2(ab+bc+ca)\\)"
+            },
+            {
+              "explain": "Divide both sides by two for this question.",
+              "work": "\\(a^2+b^2+c^2>ab+bc+ca\\)"
+            },
+            {
+              "explain": "This proves the result for this question.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B multiplies (that is a different inequality and the conclusion does not follow); C subtracts (not allowed with inequalities); D uses the equal case \\(a=b=c\\), which is excluded (the numbers are distinct).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15393,23 +15413,27 @@
           "hint": "Replace \\(a,b,c\\) in the result of (ii) by the products \\(ab\\), \\(bc\\), \\(ca\\). Simplify the right side: \\(ab\\cdot bc+bc\\cdot ca+ca\\cdot ab=abc(b+c+a)\\). Then divide by the POSITIVE number \\(a+b+c\\).",
           "steps": [
             {
-              "explain": "Let \\(x=ab\\), \\(y=bc\\), \\(z=ca\\) (distinct positive numbers). Part (ii) says \\(x^{2}+y^{2}+z^{2}>xy+yz+zx\\).",
-              "work": "\\((ab)^{2}+(bc)^{2}+(ca)^{2}>(ab)(bc)+(bc)(ca)+(ca)(ab)\\)"
+              "explain": "Use part (ii) with these three products.",
+              "work": "\\(ab,\\ bc,\\ ca\\)"
             },
             {
-              "explain": "Simplify the right side: \\((ab)(bc)=ab^{2}c\\); \\((bc)(ca)=abc^{2}\\); \\((ca)(ab)=a^{2}bc\\). Factor out \\(abc\\).",
-              "work": "\\(ab^{2}c+abc^{2}+a^{2}bc=abc\\,(b+c+a)\\)"
+              "explain": "Write the resulting inequality for this question.",
+              "work": "\\(a^2b^2+b^2c^2+c^2a^2>ab^2c+abc^2+a^2bc\\)"
             },
             {
-              "explain": "So \\(a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}>abc\\,(a+b+c)\\). Divide both sides by \\(a+b+c>0\\) (the direction stays).",
-              "work": "\\(\\dfrac{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}}{a+b+c}>abc\\)"
+              "explain": "Factor the common product on the right.",
+              "work": "\\(abc(a+b+c)\\)"
+            },
+            {
+              "explain": "The sum of positive numbers is positive, so divide.",
+              "work": "\\(a+b+c>0\\)"
+            },
+            {
+              "explain": "Divide to get the result for this question.",
+              "work": "\\(\\dfrac{a^2b^2+b^2c^2+c^2a^2}{a+b+c}>abc\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B applies the result to \\(a,b,c\\) (which gives a different inequality); C divides by \\(abc\\) instead of \\(a+b+c\\); D uses equal numbers (they must be distinct).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27336,26 +27360,30 @@
           "hint": "Integrals of non-negative functions are AREAS under the curves. Sketch both curves above the \\(x\\)-axis with \\(f\\) above \\(g\\) and compare the two areas.",
           "steps": [
             {
-              "explain": "Because \\(f(x)>g(x)\\ge0\\) on \\([a,b]\\), both curves are on or above the \\(x\\)-axis, and \\(y=f(x)\\) is above \\(y=g(x)\\) everywhere. Each integral is the area between its curve and the \\(x\\)-axis.",
-              "work": "\\(\\int_{a}^{b}f\\,dx=\\text{area under }f,\\qquad\\int_{a}^{b}g\\,dx=\\text{area under }g\\)"
+              "explain": "A definite integral of a non-negative function is an area.",
+              "work": "\\(\\int_a^bf(x)\\,dx\\)"
             },
             {
-              "explain": "In the sketch the blue region (under \\(g\\)) is contained in the larger region under \\(f\\). The difference is the YELLOW region between the two curves.",
-              "work": "\\(\\text{area under }f=\\text{area under }g+\\text{area between the curves}\\)",
+              "explain": "The graph of \\(f\\) lies above the graph of \\(g\\).",
+              "work": "\\(f(x)>g(x)\\ge0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><polygon points=\"70.2,213.2 70.2,152.8 73.4,154.3 76.6,155.9 79.8,157.6 82.9,159.3 86.1,161.0 89.3,162.7 92.4,164.5 95.6,166.3 98.8,168.0 101.9,169.8 105.1,171.6 108.3,173.3 111.4,175.0 114.6,176.6 117.8,178.2 120.9,179.8 124.1,181.3 127.3,182.7 130.4,184.0 133.6,185.3 136.8,186.5 140.0,187.6 143.1,188.5 146.3,189.4 149.5,190.2 152.6,190.8 155.8,191.4 159.0,191.8 162.1,192.1 165.3,192.3 168.5,192.4 171.6,192.3 174.8,192.2 178.0,191.9 181.1,191.5 184.3,191.0 187.5,190.3 190.6,189.6 193.8,188.7 197.0,187.7 200.2,186.7 203.3,185.5 206.5,184.3 209.7,182.9 212.8,181.5 216.0,180.1 219.2,178.5 222.3,176.9 225.5,175.3 228.7,173.6 231.8,171.9 235.0,170.1 238.2,168.4 241.3,166.6 244.5,164.8 247.7,163.0 250.8,161.3 254.0,159.6 257.2,157.9 260.4,156.2 263.5,154.6 266.7,153.1 269.9,151.6 273.0,150.1 276.2,148.8 279.4,147.5 282.5,146.4 285.7,145.3 288.9,144.3 292.0,143.4 295.2,142.6 298.4,142.0 301.5,141.4 304.7,141.0 307.9,140.7 311.0,140.5 314.2,140.4 317.4,140.4 320.6,140.6 323.7,140.9 323.7,213.2\" fill=\"#c4cae5\" fill-opacity=\"0.7\"/><polygon points=\"70.2,152.8 73.4,154.3 76.6,155.9 79.8,157.6 82.9,159.3 86.1,161.0 89.3,162.7 92.4,164.5 95.6,166.3 98.8,168.0 101.9,169.8 105.1,171.6 108.3,173.3 111.4,175.0 114.6,176.6 117.8,178.2 120.9,179.8 124.1,181.3 127.3,182.7 130.4,184.0 133.6,185.3 136.8,186.5 140.0,187.6 143.1,188.5 146.3,189.4 149.5,190.2 152.6,190.8 155.8,191.4 159.0,191.8 162.1,192.1 165.3,192.3 168.5,192.4 171.6,192.3 174.8,192.2 178.0,191.9 181.1,191.5 184.3,191.0 187.5,190.3 190.6,189.6 193.8,188.7 197.0,187.7 200.2,186.7 203.3,185.5 206.5,184.3 209.7,182.9 212.8,181.5 216.0,180.1 219.2,178.5 222.3,176.9 225.5,175.3 228.7,173.6 231.8,171.9 235.0,170.1 238.2,168.4 241.3,166.6 244.5,164.8 247.7,163.0 250.8,161.3 254.0,159.6 257.2,157.9 260.4,156.2 263.5,154.6 266.7,153.1 269.9,151.6 273.0,150.1 276.2,148.8 279.4,147.5 282.5,146.4 285.7,145.3 288.9,144.3 292.0,143.4 295.2,142.6 298.4,142.0 301.5,141.4 304.7,141.0 307.9,140.7 311.0,140.5 314.2,140.4 317.4,140.4 320.6,140.6 323.7,140.9 323.7,62.2 320.6,64.0 317.4,66.0 314.2,68.2 311.0,70.7 307.9,73.4 304.7,76.3 301.5,79.3 298.4,82.4 295.2,85.7 292.0,89.0 288.9,92.5 285.7,95.9 282.5,99.4 279.4,102.9 276.2,106.4 273.0,109.8 269.9,113.1 266.7,116.3 263.5,119.4 260.4,122.4 257.2,125.2 254.0,127.8 250.8,130.2 247.7,132.4 244.5,134.3 241.3,136.0 238.2,137.4 235.0,138.6 231.8,139.5 228.7,140.1 225.5,140.4 222.3,140.4 219.2,140.1 216.0,139.5 212.8,138.6 209.7,137.5 206.5,136.1 203.3,134.4 200.2,132.5 197.0,130.3 193.8,127.9 190.6,125.3 187.5,122.5 184.3,119.6 181.1,116.5 178.0,113.2 174.8,109.9 171.6,106.5 168.5,103.1 165.3,99.6 162.1,96.1 159.0,92.6 155.8,89.2 152.6,85.8 149.5,82.5 146.3,79.4 143.1,76.4 140.0,73.5 136.8,70.8 133.6,68.3 130.4,66.1 127.3,64.0 124.1,62.2 120.9,60.7 117.8,59.4 114.6,58.4 111.4,57.7 108.3,57.3 105.1,57.2 101.9,57.4 98.8,57.8 95.6,58.6 92.4,59.6 89.3,60.9 86.1,62.5 82.9,64.3 79.8,66.4 76.6,68.7 73.4,71.2 70.2,74.0\" fill=\"#fde68a\" fill-opacity=\"0.75\"/><line x1=\"6.0\" y1=\"213.2\" x2=\"394.0\" y2=\"213.2\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"46.1\" y1=\"254.0\" x2=\"46.1\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"213.2\" x2=\"387.1\" y2=\"209.2\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"394.0\" y1=\"213.2\" x2=\"387.1\" y2=\"217.2\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"46.1\" y1=\"6.0\" x2=\"42.1\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"46.1\" y1=\"6.0\" x2=\"50.1\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"228.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"55.1\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"70.2,74.0 70.8,73.5 71.3,73.1 71.8,72.6 72.3,72.2 72.8,71.8 73.3,71.3 73.8,70.9 74.3,70.5 74.8,70.1 75.3,69.7 75.8,69.3 76.3,68.9 76.8,68.5 77.3,68.2 77.8,67.8 78.4,67.4 78.9,67.0 79.4,66.7 79.9,66.3 80.4,66.0 80.9,65.6 81.4,65.3 81.9,65.0 82.4,64.7 82.9,64.3 83.4,64.0 83.9,63.7 84.4,63.4 84.9,63.1 85.5,62.9 86.0,62.6 86.5,62.3 87.0,62.0 87.5,61.8 88.0,61.5 88.5,61.3 89.0,61.0 89.5,60.8 90.0,60.6 90.5,60.4 91.0,60.2 91.5,60.0 92.0,59.8 92.6,59.6 93.1,59.4 93.6,59.2 94.1,59.0 94.6,58.9 95.1,58.7 95.6,58.6 96.1,58.4 96.6,58.3 97.1,58.2 97.6,58.1 98.1,58.0 98.6,57.9 99.1,57.8 99.6,57.7 100.2,57.6 100.7,57.5 101.2,57.5 101.7,57.4 102.2,57.3 102.7,57.3 103.2,57.3 103.7,57.2 104.2,57.2 104.7,57.2 105.2,57.2 105.7,57.2 106.2,57.2 106.7,57.2 107.3,57.3 107.8,57.3 108.3,57.3 108.8,57.4 109.3,57.4 109.8,57.5 110.3,57.6 110.8,57.6 111.3,57.7 111.8,57.8 112.3,57.9 112.8,58.0 113.3,58.1 113.8,58.2 114.4,58.4 114.9,58.5 115.4,58.7 115.9,58.8 116.4,59.0 116.9,59.1 117.4,59.3 117.9,59.5 118.4,59.7 118.9,59.9 119.4,60.1 119.9,60.3 120.4,60.5 120.9,60.7 121.4,60.9 122.0,61.2 122.5,61.4 123.0,61.7 123.5,61.9 124.0,62.2 124.5,62.4 125.0,62.7 125.5,63.0 126.0,63.3 126.5,63.6 127.0,63.9 127.5,64.2 128.0,64.5 128.5,64.8 129.1,65.1 129.6,65.5 130.1,65.8 130.6,66.2 131.1,66.5 131.6,66.9 132.1,67.2 132.6,67.6 133.1,68.0 133.6,68.3 134.1,68.7 134.6,69.1 135.1,69.5 135.6,69.9 136.1,70.3 136.7,70.7 137.2,71.1 137.7,71.6 138.2,72.0 138.7,72.4 139.2,72.8 139.7,73.3 140.2,73.7 140.7,74.2 141.2,74.6 141.7,75.1 142.2,75.5 142.7,76.0 143.2,76.5 143.8,77.0 144.3,77.4 144.8,77.9 145.3,78.4 145.8,78.9 146.3,79.4 146.8,79.9 147.3,80.4 147.8,80.9 148.3,81.4 148.8,81.9 149.3,82.4 149.8,82.9 150.3,83.4 150.9,84.0 151.4,84.5 151.9,85.0 152.4,85.5 152.9,86.1 153.4,86.6 153.9,87.1 154.4,87.7 154.9,88.2 155.4,88.8 155.9,89.3 156.4,89.9 156.9,90.4 157.4,90.9 157.9,91.5 158.5,92.0 159.0,92.6 159.5,93.2 160.0,93.7 160.5,94.3 161.0,94.8 161.5,95.4 162.0,95.9 162.5,96.5 163.0,97.1 163.5,97.6 164.0,98.2 164.5,98.7 165.0,99.3 165.6,99.8 166.1,100.4 166.6,101.0 167.1,101.5 167.6,102.1 168.1,102.6 168.6,103.2 169.1,103.7 169.6,104.3 170.1,104.9 170.6,105.4 171.1,106.0 171.6,106.5 172.1,107.1 172.6,107.6 173.2,108.2 173.7,108.7 174.2,109.2 174.7,109.8 175.2,110.3 175.7,110.9 176.2,111.4 176.7,111.9 177.2,112.4 177.7,113.0 178.2,113.5 178.7,114.0 179.2,114.5 179.7,115.1 180.3,115.6 180.8,116.1 181.3,116.6 181.8,117.1 182.3,117.6 182.8,118.1 183.3,118.6 183.8,119.1 184.3,119.6 184.8,120.0 185.3,120.5 185.8,121.0 186.3,121.5 186.8,121.9 187.4,122.4 187.9,122.9 188.4,123.3 188.9,123.8 189.4,124.2 189.9,124.6 190.4,125.1 190.9,125.5 191.4,125.9 191.9,126.4 192.4,126.8 192.9,127.2 193.4,127.6 193.9,128.0 194.4,128.4 195.0,128.8 195.5,129.2 196.0,129.5 196.5,129.9 197.0,130.3 197.5,130.6 198.0,131.0 198.5,131.4 199.0,131.7 199.5,132.0 200.0,132.4 200.5,132.7 201.0,133.0 201.5,133.3 202.1,133.6 202.6,133.9 203.1,134.2 203.6,134.5 204.1,134.8 204.6,135.1 205.1,135.4 205.6,135.6 206.1,135.9 206.6,136.1 207.1,136.4 207.6,136.6 208.1,136.8 208.6,137.1 209.1,137.3 209.7,137.5 210.2,137.7 210.7,137.9 211.2,138.1 211.7,138.3 212.2,138.4 212.7,138.6 213.2,138.8 213.7,138.9 214.2,139.1 214.7,139.2 215.2,139.3 215.7,139.4 216.2,139.6 216.8,139.7 217.3,139.8 217.8,139.9 218.3,139.9 218.8,140.0 219.3,140.1 219.8,140.2 220.3,140.2 220.8,140.3 221.3,140.3 221.8,140.3 222.3,140.4 222.8,140.4 223.3,140.4 223.9,140.4 224.4,140.4 224.9,140.4 225.4,140.4 225.9,140.3 226.4,140.3 226.9,140.3 227.4,140.2 227.9,140.2 228.4,140.1 228.9,140.0 229.4,139.9 229.9,139.9 230.4,139.8 230.9,139.7 231.5,139.6 232.0,139.4 232.5,139.3 233.0,139.2 233.5,139.1 234.0,138.9 234.5,138.8 235.0,138.6 235.5,138.4 236.0,138.3 236.5,138.1 237.0,137.9 237.5,137.7 238.0,137.5 238.6,137.3 239.1,137.1 239.6,136.8 240.1,136.6 240.6,136.4 241.1,136.1 241.6,135.9 242.1,135.6 242.6,135.4 243.1,135.1 243.6,134.8 244.1,134.5 244.6,134.2 245.1,133.9 245.6,133.6 246.2,133.3 246.7,133.0 247.2,132.7 247.7,132.4 248.2,132.0 248.7,131.7 249.2,131.4 249.7,131.0 250.2,130.6 250.7,130.3 251.2,129.9 251.7,129.5 252.2,129.2 252.7,128.8 253.3,128.4 253.8,128.0 254.3,127.6 254.8,127.2 255.3,126.8 255.8,126.4 256.3,125.9 256.8,125.5 257.3,125.1 257.8,124.6 258.3,124.2 258.8,123.8 259.3,123.3 259.8,122.9 260.4,122.4 260.9,121.9 261.4,121.5 261.9,121.0 262.4,120.5 262.9,120.0 263.4,119.6 263.9,119.1 264.4,118.6 264.9,118.1 265.4,117.6 265.9,117.1 266.4,116.6 266.9,116.1 267.4,115.6 268.0,115.1 268.5,114.5 269.0,114.0 269.5,113.5 270.0,113.0 270.5,112.5 271.0,111.9 271.5,111.4 272.0,110.9 272.5,110.3 273.0,109.8 273.5,109.2 274.0,108.7 274.5,108.2 275.1,107.6 275.6,107.1 276.1,106.5 276.6,106.0 277.1,105.4 277.6,104.9 278.1,104.3 278.6,103.8 279.1,103.2 279.6,102.6 280.1,102.1 280.6,101.5 281.1,101.0 281.6,100.4 282.1,99.9 282.7,99.3 283.2,98.7 283.7,98.2 284.2,97.6 284.7,97.1 285.2,96.5 285.7,95.9 286.2,95.4 286.7,94.8 287.2,94.3 287.7,93.7 288.2,93.2 288.7,92.6 289.2,92.1 289.8,91.5 290.3,91.0 290.8,90.4 291.3,89.9 291.8,89.3 292.3,88.8 292.8,88.2 293.3,87.7 293.8,87.1 294.3,86.6 294.8,86.1 295.3,85.5 295.8,85.0 296.3,84.5 296.9,84.0 297.4,83.4 297.9,82.9 298.4,82.4 298.9,81.9 299.4,81.4 299.9,80.9 300.4,80.4 300.9,79.9 301.4,79.4 301.9,78.9 302.4,78.4 302.9,77.9 303.4,77.4 303.9,77.0 304.5,76.5 305.0,76.0 305.5,75.6 306.0,75.1 306.5,74.6 307.0,74.2 307.5,73.7 308.0,73.3 308.5,72.8 309.0,72.4 309.5,72.0 310.0,71.6 310.5,71.1 311.0,70.7 311.6,70.3 312.1,69.9 312.6,69.5 313.1,69.1 313.6,68.7 314.1,68.3 314.6,68.0 315.1,67.6 315.6,67.2 316.1,66.9 316.6,66.5 317.1,66.2 317.6,65.8 318.1,65.5 318.6,65.1 319.2,64.8 319.7,64.5 320.2,64.2 320.7,63.9 321.2,63.6 321.7,63.3 322.2,63.0 322.7,62.7 323.2,62.4 323.7,62.2\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><polyline points=\"70.2,152.8 70.8,153.0 71.3,153.3 71.8,153.5 72.3,153.8 72.8,154.0 73.3,154.3 73.8,154.5 74.3,154.8 74.8,155.0 75.3,155.3 75.8,155.5 76.3,155.8 76.8,156.1 77.3,156.3 77.8,156.6 78.4,156.9 78.9,157.1 79.4,157.4 79.9,157.6 80.4,157.9 80.9,158.2 81.4,158.5 81.9,158.7 82.4,159.0 82.9,159.3 83.4,159.5 83.9,159.8 84.4,160.1 84.9,160.4 85.5,160.6 86.0,160.9 86.5,161.2 87.0,161.5 87.5,161.8 88.0,162.0 88.5,162.3 89.0,162.6 89.5,162.9 90.0,163.2 90.5,163.4 91.0,163.7 91.5,164.0 92.0,164.3 92.6,164.6 93.1,164.9 93.6,165.1 94.1,165.4 94.6,165.7 95.1,166.0 95.6,166.3 96.1,166.6 96.6,166.8 97.1,167.1 97.6,167.4 98.1,167.7 98.6,168.0 99.1,168.3 99.6,168.5 100.2,168.8 100.7,169.1 101.2,169.4 101.7,169.7 102.2,170.0 102.7,170.2 103.2,170.5 103.7,170.8 104.2,171.1 104.7,171.4 105.2,171.6 105.7,171.9 106.2,172.2 106.7,172.5 107.3,172.7 107.8,173.0 108.3,173.3 108.8,173.6 109.3,173.8 109.8,174.1 110.3,174.4 110.8,174.6 111.3,174.9 111.8,175.2 112.3,175.5 112.8,175.7 113.3,176.0 113.8,176.2 114.4,176.5 114.9,176.8 115.4,177.0 115.9,177.3 116.4,177.5 116.9,177.8 117.4,178.1 117.9,178.3 118.4,178.6 118.9,178.8 119.4,179.1 119.9,179.3 120.4,179.6 120.9,179.8 121.4,180.0 122.0,180.3 122.5,180.5 123.0,180.8 123.5,181.0 124.0,181.2 124.5,181.5 125.0,181.7 125.5,181.9 126.0,182.1 126.5,182.4 127.0,182.6 127.5,182.8 128.0,183.0 128.5,183.2 129.1,183.5 129.6,183.7 130.1,183.9 130.6,184.1 131.1,184.3 131.6,184.5 132.1,184.7 132.6,184.9 133.1,185.1 133.6,185.3 134.1,185.5 134.6,185.7 135.1,185.9 135.6,186.1 136.1,186.3 136.7,186.4 137.2,186.6 137.7,186.8 138.2,187.0 138.7,187.1 139.2,187.3 139.7,187.5 140.2,187.6 140.7,187.8 141.2,188.0 141.7,188.1 142.2,188.3 142.7,188.4 143.2,188.6 143.8,188.7 144.3,188.9 144.8,189.0 145.3,189.1 145.8,189.3 146.3,189.4 146.8,189.5 147.3,189.7 147.8,189.8 148.3,189.9 148.8,190.0 149.3,190.2 149.8,190.3 150.3,190.4 150.9,190.5 151.4,190.6 151.9,190.7 152.4,190.8 152.9,190.9 153.4,191.0 153.9,191.1 154.4,191.2 154.9,191.3 155.4,191.3 155.9,191.4 156.4,191.5 156.9,191.6 157.4,191.6 157.9,191.7 158.5,191.8 159.0,191.8 159.5,191.9 160.0,191.9 160.5,192.0 161.0,192.0 161.5,192.1 162.0,192.1 162.5,192.2 163.0,192.2 163.5,192.2 164.0,192.3 164.5,192.3 165.0,192.3 165.6,192.3 166.1,192.4 166.6,192.4 167.1,192.4 167.6,192.4 168.1,192.4 168.6,192.4 169.1,192.4 169.6,192.4 170.1,192.4 170.6,192.4 171.1,192.4 171.6,192.3 172.1,192.3 172.6,192.3 173.2,192.3 173.7,192.3 174.2,192.2 174.7,192.2 175.2,192.1 175.7,192.1 176.2,192.1 176.7,192.0 177.2,192.0 177.7,191.9 178.2,191.9 178.7,191.8 179.2,191.7 179.7,191.7 180.3,191.6 180.8,191.5 181.3,191.5 181.8,191.4 182.3,191.3 182.8,191.2 183.3,191.1 183.8,191.0 184.3,191.0 184.8,190.9 185.3,190.8 185.8,190.7 186.3,190.6 186.8,190.4 187.4,190.3 187.9,190.2 188.4,190.1 188.9,190.0 189.4,189.9 189.9,189.7 190.4,189.6 190.9,189.5 191.4,189.4 191.9,189.2 192.4,189.1 192.9,188.9 193.4,188.8 193.9,188.7 194.4,188.5 195.0,188.4 195.5,188.2 196.0,188.1 196.5,187.9 197.0,187.7 197.5,187.6 198.0,187.4 198.5,187.2 199.0,187.1 199.5,186.9 200.0,186.7 200.5,186.5 201.0,186.4 201.5,186.2 202.1,186.0 202.6,185.8 203.1,185.6 203.6,185.4 204.1,185.2 204.6,185.0 205.1,184.8 205.6,184.6 206.1,184.4 206.6,184.2 207.1,184.0 207.6,183.8 208.1,183.6 208.6,183.4 209.1,183.2 209.7,182.9 210.2,182.7 210.7,182.5 211.2,182.3 211.7,182.0 212.2,181.8 212.7,181.6 213.2,181.4 213.7,181.1 214.2,180.9 214.7,180.7 215.2,180.4 215.7,180.2 216.2,179.9 216.8,179.7 217.3,179.4 217.8,179.2 218.3,179.0 218.8,178.7 219.3,178.5 219.8,178.2 220.3,177.9 220.8,177.7 221.3,177.4 221.8,177.2 222.3,176.9 222.8,176.7 223.3,176.4 223.9,176.1 224.4,175.9 224.9,175.6 225.4,175.3 225.9,175.1 226.4,174.8 226.9,174.5 227.4,174.3 227.9,174.0 228.4,173.7 228.9,173.4 229.4,173.2 229.9,172.9 230.4,172.6 230.9,172.3 231.5,172.1 232.0,171.8 232.5,171.5 233.0,171.2 233.5,171.0 234.0,170.7 234.5,170.4 235.0,170.1 235.5,169.8 236.0,169.6 236.5,169.3 237.0,169.0 237.5,168.7 238.0,168.4 238.6,168.1 239.1,167.9 239.6,167.6 240.1,167.3 240.6,167.0 241.1,166.7 241.6,166.4 242.1,166.2 242.6,165.9 243.1,165.6 243.6,165.3 244.1,165.0 244.6,164.7 245.1,164.5 245.6,164.2 246.2,163.9 246.7,163.6 247.2,163.3 247.7,163.0 248.2,162.8 248.7,162.5 249.2,162.2 249.7,161.9 250.2,161.6 250.7,161.4 251.2,161.1 251.7,160.8 252.2,160.5 252.7,160.2 253.3,160.0 253.8,159.7 254.3,159.4 254.8,159.2 255.3,158.9 255.8,158.6 256.3,158.3 256.8,158.1 257.3,157.8 257.8,157.5 258.3,157.3 258.8,157.0 259.3,156.7 259.8,156.5 260.4,156.2 260.9,156.0 261.4,155.7 261.9,155.4 262.4,155.2 262.9,154.9 263.4,154.7 263.9,154.4 264.4,154.2 264.9,153.9 265.4,153.7 265.9,153.4 266.4,153.2 266.9,152.9 267.4,152.7 268.0,152.4 268.5,152.2 269.0,152.0 269.5,151.7 270.0,151.5 270.5,151.3 271.0,151.0 271.5,150.8 272.0,150.6 272.5,150.4 273.0,150.1 273.5,149.9 274.0,149.7 274.5,149.5 275.1,149.3 275.6,149.1 276.1,148.8 276.6,148.6 277.1,148.4 277.6,148.2 278.1,148.0 278.6,147.8 279.1,147.6 279.6,147.4 280.1,147.2 280.6,147.0 281.1,146.9 281.6,146.7 282.1,146.5 282.7,146.3 283.2,146.1 283.7,146.0 284.2,145.8 284.7,145.6 285.2,145.4 285.7,145.3 286.2,145.1 286.7,144.9 287.2,144.8 287.7,144.6 288.2,144.5 288.7,144.3 289.2,144.2 289.8,144.0 290.3,143.9 290.8,143.7 291.3,143.6 291.8,143.5 292.3,143.3 292.8,143.2 293.3,143.1 293.8,143.0 294.3,142.8 294.8,142.7 295.3,142.6 295.8,142.5 296.3,142.4 296.9,142.3 297.4,142.2 297.9,142.1 298.4,142.0 298.9,141.9 299.4,141.8 299.9,141.7 300.4,141.6 300.9,141.5 301.4,141.4 301.9,141.4 302.4,141.3 302.9,141.2 303.4,141.1 303.9,141.1 304.5,141.0 305.0,141.0 305.5,140.9 306.0,140.8 306.5,140.8 307.0,140.7 307.5,140.7 308.0,140.7 308.5,140.6 309.0,140.6 309.5,140.6 310.0,140.5 310.5,140.5 311.0,140.5 311.6,140.5 312.1,140.4 312.6,140.4 313.1,140.4 313.6,140.4 314.1,140.4 314.6,140.4 315.1,140.4 315.6,140.4 316.1,140.4 316.6,140.4 317.1,140.4 317.6,140.5 318.1,140.5 318.6,140.5 319.2,140.5 319.7,140.6 320.2,140.6 320.7,140.6 321.2,140.7 321.7,140.7 322.2,140.7 322.7,140.8 323.2,140.8 323.7,140.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><line x1=\"70.2\" y1=\"213.2\" x2=\"70.2\" y2=\"74.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"70.2\" y=\"229.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><line x1=\"323.7\" y1=\"213.2\" x2=\"323.7\" y2=\"62.2\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"323.7\" y=\"229.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><text x=\"341.8\" y=\"66.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">f(x)</text><text x=\"341.8\" y=\"144.9\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">g(x)</text><text x=\"184.9\" y=\"189.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">area under g</text><text x=\"203.0\" y=\"132.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">extra area</text></svg>"
               }
             },
             {
-              "explain": "The yellow region has POSITIVE area because \\(f(x)-g(x)>0\\) for every \\(x\\). In symbols: \\(\\displaystyle\\int_{a}^{b}\\left(f-g\\right)dx>0\\), so \\(\\displaystyle\\int f>\\int g\\).",
-              "work": "\\(\\int_{a}^{b}f\\,dx-\\int_{a}^{b}g\\,dx=\\int_{a}^{b}\\left(f(x)-g(x)\\right)dx>0\\)"
+              "explain": "So the area under \\(f\\) contains the area under \\(g\\).",
+              "work": "\\(\\text{area}_f=\\text{area}_g+\\text{extra}\\)"
+            },
+            {
+              "explain": "The extra area between the curves is positive.",
+              "work": "\\(\\int_a^b(f-g)\\,dx>0\\)"
+            },
+            {
+              "explain": "Therefore the first integral is bigger.",
+              "work": "\\(\\int_a^bf\\,dx>\\int_a^bg\\,dx\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B only compares the end values (the integral depends on every \\(x\\)); C is irrelevant (derivatives do not decide integrals); D reverses the comparison.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27389,23 +27417,27 @@
           "hint": "Compare the INTEGRANDS \\(f(t)=\\left(1-t^{2}\\right)^{\\frac{n-2}{2}}\\) (for \\(I_{n-1}\\)) and \\(g(t)=\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}\\) (for \\(I_{n}\\)). On \\((0,1)\\) the base \\(1-t^{2}\\) is between 0 and 1: bigger exponent means smaller value. Then use part (a).",
           "steps": [
             {
-              "explain": "For \\(0<t<1\\): \\(0<t^{2}<1\\), so \\(0<1-t^{2}<1\\). The exponent for \\(I_{n}\\) is \\(\\dfrac{n-1}{2}\\), which is \\(\\dfrac{1}{2}\\) MORE than \\(\\dfrac{n-2}{2}\\) (for \\(I_{n-1}\\)).",
-              "work": "\\(\\dfrac{n-1}{2}=\\dfrac{n-2}{2}+\\dfrac{1}{2}\\)"
+              "explain": "For \\(0<t<1\\) the base lies between zero and one.",
+              "work": "\\(0<1-t^2<1\\)"
             },
             {
-              "explain": "A number strictly between 0 and 1 gets smaller when the exponent increases, so \\(g(t)<f(t)\\). Both are positive (a positive base).",
-              "work": "\\(0<\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}<\\left(1-t^{2}\\right)^{\\frac{n-2}{2}}\\quad(0<t<1)\\)"
+              "explain": "The exponent of the first integral is larger.",
+              "work": "\\(\\dfrac{n-1}2=\\dfrac{n-2}2+\\dfrac12\\)"
             },
             {
-              "explain": "Part (a): \\(f>g\\ge0\\) implies \\(\\int f>\\int g\\). Here \\(\\int f=I_{n-1}\\) and \\(\\int g=I_{n}\\). Also \\(g>0\\) so \\(I_{n}>0\\).",
-              "work": "\\(0<I_{n}<I_{n-1}\\)"
+              "explain": "A larger power of such a number is smaller.",
+              "work": "\\(0<(1-t^2)^{\\frac{n-1}2}<(1-t^2)^{\\frac{n-2}2}\\)"
+            },
+            {
+              "explain": "Integrating keeps the inequality for this question.",
+              "work": "\\(0<I_n<I_{n-1}\\)"
+            },
+            {
+              "explain": "This holds for every \\(n\\ge1\\) for this question.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B reverses the effect of the exponent; C only says both are positive (it does not compare them); D is false (the exponents differ).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27439,23 +27471,27 @@
           "hint": "Use \\(nI_{n}I_{n-1}=\\dfrac\\pi2\\) with the inequality \\(I_{n}<I_{n-1}\\): replace \\(I_{n-1}\\) by the smaller \\(I_{n}\\) to get an inequality in \\(I_{n}^{2}\\). For the lower bound use \\(J_{n+1}=(n+1)I_{n+1}I_{n}=\\dfrac\\pi2\\) and \\(I_{n+1}<I_{n}\\).",
           "steps": [
             {
-              "explain": "UPPER bound. From \\(J_{n}=\\dfrac\\pi2\\): \\(nI_{n}I_{n-1}=\\dfrac\\pi2\\). Since \\(I_{n-1}>I_{n}>0\\), replacing \\(I_{n-1}\\) by the smaller \\(I_{n}\\) makes the product SMALLER.",
-              "work": "\\(\\dfrac\\pi2=nI_{n}I_{n-1}>nI_{n}\\cdot I_{n}=nI_{n}^{2}\\ \\Rightarrow\\ I_{n}^{2}<\\dfrac{\\pi}{2n}\\)"
+              "explain": "Replace \\(I_{n-1}\\) with the smaller \\(I_n\\).",
+              "work": "\\(\\dfrac\\pi2=nI_nI_{n-1}>nI_n^2\\)"
             },
             {
-              "explain": "LOWER bound. Use \\(J_{n+1}=\\dfrac\\pi2\\): \\((n+1)I_{n+1}I_{n}=\\dfrac\\pi2\\). Since \\(I_{n+1}<I_{n}\\), replacing \\(I_{n+1}\\) by the larger \\(I_{n}\\) makes the product LARGER.",
-              "work": "\\(\\dfrac\\pi2=(n+1)I_{n+1}I_{n}<(n+1)I_{n}\\cdot I_{n}=(n+1)I_{n}^{2}\\ \\Rightarrow\\ I_{n}^{2}>\\dfrac{\\pi}{2(n+1)}\\)"
+              "explain": "This gives the upper bound for this question.",
+              "work": "\\(I_n^2<\\dfrac\\pi{2n}\\)"
             },
             {
-              "explain": "Combine: \\(\\dfrac{\\pi}{2n+2}<I_{n}^{2}<\\dfrac{\\pi}{2n}\\). Since \\(I_{n}>0\\), take positive square roots.",
-              "work": "\\(\\sqrt{\\dfrac{\\pi}{2n+2}}<I_{n}<\\sqrt{\\dfrac{\\pi}{2n}}\\)"
+              "explain": "Use the same identity one step up.",
+              "work": "\\(\\dfrac\\pi2=(n+1)I_{n+1}I_n\\)"
+            },
+            {
+              "explain": "Replace \\(I_{n+1}\\) with the larger \\(I_n\\).",
+              "work": "\\(\\dfrac\\pi2<(n+1)I_n^2\\)"
+            },
+            {
+              "explain": "Take square roots of both bounds.",
+              "work": "\\(\\sqrt{\\dfrac\\pi{2n+2}}<I_n<\\sqrt{\\dfrac\\pi{2n}}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(I_{n-1}\\) on both sides (the direction would be wrong); C gives the weaker \\(\\dfrac\\pi n\\) and an invalid lower bound; D forgets the square root (\\(I_{n}\\) is bounded by the square root).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27483,20 +27519,24 @@
           "hint": "The series \\(1-t+t^{2}-\\cdots+(-1)^{n-1}t^{n-1}\\) is a finite GP with first term 1 and common ratio \\(-t\\), \\(n\\) terms: \\(S_{n}=\\dfrac{1-r^{n}}{1-r}\\). Write \\(S_{n}\\) as TWO fractions and integrate from 0 to \\(x\\). Each term \\((-1)^{k-1}t^{k-1}\\) integrates to \\((-1)^{k-1}\\dfrac{x^{k}}{k}\\).",
           "steps": [
             {
-              "explain": "GP: first term \\(a=1\\), ratio \\(r=-t\\), \\(n\\) terms. \\(S_{n}=\\dfrac{a\\left(1-r^{n}\\right)}{1-r}=\\dfrac{1-(-t)^{n}}{1+t}\\). Split.",
-              "work": "\\(S_{n}=\\dfrac{1}{1+t}-\\dfrac{(-1)^{n}t^{n}}{1+t}\\)"
+              "explain": "Add the geometric series with ratio \\(-t\\).",
+              "work": "\\(S_n=\\dfrac{1-(-t)^n}{1+t}\\)"
             },
             {
-              "explain": "Integrate the LEFT form (the series itself) term by term: \\(\\int_{0}^{x}(-1)^{k-1}t^{k-1}dt=(-1)^{k-1}\\dfrac{x^{k}}{k}\\).",
-              "work": "\\(\\int_{0}^{x}S_{n}dt=x-\\dfrac{x^{2}}{2}+\\dfrac{x^{3}}{3}-\\cdots+(-1)^{n-1}\\dfrac{x^{n}}{n}\\)"
+              "explain": "Split it into two fractions for this question.",
+              "work": "\\(\\dfrac1{1+t}-\\dfrac{(-1)^nt^n}{1+t}\\)"
             },
             {
-              "explain": "Integrate the RIGHT form: \\(\\int_{0}^{x}\\dfrac{dt}{1+t}=\\ln(1+x)\\) and keep the remainder integral.",
-              "work": "\\(\\int_{0}^{x}S_{n}dt=\\ln(1+x)-(-1)^{n}\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt\\)"
+              "explain": "Integrate the series term by term from zero to \\(x\\).",
+              "work": "\\(x-\\dfrac{x^2}2+\\dfrac{x^3}3-\\cdots+(-1)^{n-1}\\dfrac{x^n}n\\)"
             },
             {
-              "explain": "Equate the two expressions for \\(\\int_{0}^{x}S_{n}dt\\).",
-              "work": "\\(x-\\dfrac{x^{2}}{2}+\\cdots+(-1)^{n-1}\\dfrac{x^{n}}{n}=\\ln(1+x)-(-1)^{n}\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt\\)"
+              "explain": "Integrate the closed form as well.",
+              "work": "\\(\\ln(1+x)-(-1)^n\\int_0^x\\dfrac{t^n}{1+t}dt\\)"
+            },
+            {
+              "explain": "The two results are equal for this question.",
+              "work": "\\(x-\\dfrac{x^2}2+\\cdots+(-1)^{n-1}\\dfrac{x^n}n=\\ln(1+x)-(-1)^n\\int_0^x\\dfrac{t^n}{1+t}dt\\)"
             }
           ],
           "keyPoints": [
@@ -27529,23 +27569,27 @@
           "hint": "Compare the INTEGRANDS on \\(0<t\\le x\\): \\(\\dfrac{t^{n}}{1+t}\\) versus \\(t^{n}\\). The denominator \\(1+t\\) is bigger than 1 when \\(t>0\\), so the fraction is smaller. Then the integral of the smaller function is smaller (like part 15(a)).",
           "steps": [
             {
-              "explain": "For \\(t>0\\): \\(1+t>1\\). Taking reciprocals (positive numbers) REVERSES the inequality.",
-              "work": "\\(\\dfrac{1}{1+t}<1\\)"
+              "explain": "For positive \\(t\\) the denominator is bigger than one.",
+              "work": "\\(1+t>1\\)"
             },
             {
-              "explain": "Multiply both sides by \\(t^{n}>0\\) (the direction stays).",
-              "work": "\\(\\dfrac{t^{n}}{1+t}<t^{n}\\quad(0<t\\le x)\\)"
+              "explain": "So the reciprocal is less than one.",
+              "work": "\\(\\dfrac1{1+t}<1\\)"
             },
             {
-              "explain": "If \\(f(t)<g(t)\\) on the interval, then \\(\\int f<\\int g\\) (area under the smaller curve is smaller).",
-              "work": "\\(\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt<\\int_{0}^{x}t^{n}dt\\)"
+              "explain": "Multiply by the positive power for this question.",
+              "work": "\\(\\dfrac{t^n}{1+t}<t^n\\)"
+            },
+            {
+              "explain": "Integrate both sides from zero to \\(x\\).",
+              "work": "\\(\\int_0^x\\dfrac{t^n}{1+t}dt<\\int_0^xt^n\\,dt\\)"
+            },
+            {
+              "explain": "This proves the inequality for this question.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B reverses the reciprocal inequality; C claims equality (the integrands differ); D uses a false antiderivative.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27579,23 +27623,27 @@
           "hint": "Start from the result of (ii) and evaluate \\(\\int_{0}^{x}t^{n}dt=\\dfrac{x^{n+1}}{n+1}\\). Then use \\(0<x\\le1\\Rightarrow x^{n+1}\\le1\\) to bound it by \\(\\dfrac{1}{n+1}\\). Combine the two inequalities (chain).",
           "steps": [
             {
-              "explain": "By part (ii), \\(\\displaystyle\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt<\\int_{0}^{x}t^{n}dt\\). Evaluate the right side.",
-              "work": "\\(\\int_{0}^{x}t^{n}dt=\\left[\\dfrac{t^{n+1}}{n+1}\\right]_{0}^{x}=\\dfrac{x^{n+1}}{n+1}\\)"
+              "explain": "Use the previous inequality for this question.",
+              "work": "\\(\\int_0^x\\dfrac{t^n}{1+t}dt<\\int_0^xt^n\\,dt\\)"
             },
             {
-              "explain": "For \\(0<x\\le1\\), raising to the power \\(n+1\\) keeps a number in \\((0,1]\\): \\(x^{n+1}\\le1\\). Divide by \\(n+1>0\\).",
-              "work": "\\(\\dfrac{x^{n+1}}{n+1}\\le\\dfrac{1}{n+1}\\)"
+              "explain": "Integrate the power for this question.",
+              "work": "\\(\\int_0^xt^n\\,dt=\\dfrac{x^{n+1}}{n+1}\\)"
             },
             {
-              "explain": "Chain the inequalities.",
-              "work": "\\(\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt<\\dfrac{x^{n+1}}{n+1}\\le\\dfrac{1}{n+1}\\)"
+              "explain": "Since \\(x\\) is at most one, the power is too.",
+              "work": "\\(x^{n+1}\\le1\\)"
+            },
+            {
+              "explain": "So the right side is at most this fraction.",
+              "work": "\\(\\dfrac{x^{n+1}}{n+1}\\le\\dfrac1{n+1}\\)"
+            },
+            {
+              "explain": "Combine the two inequalities for this question.",
+              "work": "\\(\\int_0^x\\dfrac{t^n}{1+t}dt<\\dfrac1{n+1}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B reverses \\(x^{n+1}\\le1\\); C integrates \\(t^{n}\\) wrongly (\\(\\dfrac{x^{n+1}}{n+1}\\)); D wrongly claims equality at \\(x=1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

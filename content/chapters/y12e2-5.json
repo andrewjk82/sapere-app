@@ -1475,31 +1475,27 @@
           "hint": "With \\(t=\\tan\\dfrac\\theta2\\): \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits: \\(\\theta=0\\to t=0\\); \\(\\theta=\\dfrac\\pi2\\to t=1\\). The result is \\(\\int\\dfrac{2}{t^{2}+3}dt\\), a \\(\\tan^{-1}\\) integral.",
           "steps": [
             {
-              "explain": "Substitute: \\(\\dfrac{1}{2+\\dfrac{1-t^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\).",
-              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{2\\left(1+t^{2}\\right)+1-t^{2}}\\)"
+              "explain": "Write cosine and the differential in terms of \\(t\\).",
+              "work": "\\(\\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\ d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the denominator: \\(2+2t^{2}+1-t^{2}=t^{2}+3\\).",
-              "work": "\\(=\\int_{0}^{1}\\dfrac{2}{t^{2}+3}\\,dt=\\int_{0}^{1}\\dfrac{2}{t^{2}+\\left(\\sqrt3\\right)^{2}}\\,dt\\)"
+              "explain": "Change the limits to the new variable.",
+              "work": "\\(0\\Rightarrow0,\\ \\dfrac\\pi2\\Rightarrow1\\)"
             },
             {
-              "explain": "Standard integral \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{t}{a}\\) with \\(a=\\sqrt3\\) (times the constant 2).",
-              "work": "\\(=\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{t}{\\sqrt3}\\right]_{0}^{1}\\)"
+              "explain": "Simplify the integrand for this question.",
+              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{t^2+3}\\)"
             },
             {
-              "explain": "Limits: \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac\\pi6\\) and \\(\\tan^{-1}0=0\\).",
-              "work": "\\(=\\dfrac{2}{\\sqrt3}\\cdot\\dfrac\\pi6=\\dfrac{\\pi}{3\\sqrt3}\\)"
+              "explain": "Use the inverse tangent integral for this question.",
+              "work": "\\(\\dfrac2{\\sqrt3}\\left[\\tan^{-1}\\dfrac t{\\sqrt3}\\right]_0^1\\)"
             },
             {
-              "explain": "Rationalise: multiply top and bottom by \\(\\sqrt3\\).",
-              "work": "\\(=\\dfrac{\\pi\\sqrt3}{9}\\)"
+              "explain": "Evaluate and rationalise for this question.",
+              "work": "\\(\\dfrac{\\pi\\sqrt3}9\\)"
             },
             {
               "explain": "Why not the others: \\(\\dfrac\\pi9\\) forgets \\(\\sqrt3\\); \\(\\dfrac{\\pi\\sqrt3}{3}\\) and \\(\\dfrac{2\\pi}{3}\\) come from using \\(\\tan^{-1}1=\\dfrac\\pi4\\) or wrong constants.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

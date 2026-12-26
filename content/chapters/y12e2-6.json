@@ -3291,27 +3291,27 @@
           "hint": "Substitute \\(x=\\pi-y\\): the limits swap (\\(0\\to\\pi\\), \\(\\pi\\to0\\)) and \\(\\sin(\\pi-y)=\\sin y\\). The integral comes back (\\(I=\\pi\\int\\sin y\\,dy-I\\)): solve for \\(I\\).",
           "steps": [
             {
-              "explain": "Let \\(x=\\pi-y\\): \\(dx=-dy\\); limits \\(x=0\\Rightarrow y=\\pi\\), \\(x=\\pi\\Rightarrow y=0\\). Also \\(\\sin x=\\sin(\\pi-y)=\\sin y\\).",
-              "work": "\\(I=\\int_{0}^{\\pi}x\\sin x\\,dx=\\int_{y=\\pi}^{y=0}(\\pi-y)\\sin y\\,(-dy)\\)"
+              "explain": "Make the substitution and change the differential.",
+              "work": "\\(x=\\pi-y,\\quad dx=-dy\\)"
             },
             {
-              "explain": "The minus sign swaps the limits back to \\(0\\) to \\(\\pi\\).",
-              "work": "\\(I=\\int_{0}^{\\pi}(\\pi-y)\\sin y\\,dy\\)"
+              "explain": "Change the limits and remove the minus sign.",
+              "work": "\\(I=\\int_0^\\pi(\\pi-y)\\sin y\\,dy\\)"
             },
             {
-              "explain": "Expand: \\(\\pi\\sin y-y\\sin y\\). The second part is the ORIGINAL integral (the variable name does not matter).",
-              "work": "\\(I=\\pi\\int_{0}^{\\pi}\\sin y\\,dy-\\int_{0}^{\\pi}y\\sin y\\,dy=\\pi\\int_{0}^{\\pi}\\sin y\\,dy-I\\)"
+              "explain": "Split the integral into two parts.",
+              "work": "\\(\\pi\\int_0^\\pi\\sin y\\,dy-\\int_0^\\pi y\\sin y\\,dy\\)"
             },
             {
-              "explain": "Solve for \\(I\\): \\(2I=\\pi\\int_{0}^{\\pi}\\sin y\\,dy\\).",
-              "work": "\\(I=\\dfrac\\pi2\\int_{0}^{\\pi}\\sin x\\,dx\\)"
+              "explain": "The second integral is the original one.",
+              "work": "\\(I=\\pi\\int_0^\\pi\\sin x\\,dx-I\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\) for this question.",
+              "work": "\\(I=\\dfrac\\pi2\\int_0^\\pi\\sin x\\,dx\\)"
             },
             {
               "explain": "Why not the others: A (0) and B are not what the substitution gives (the value is \\(\\dfrac\\pi2\\cdot2=\\pi\\)); D loses the factor \\(\\dfrac\\pi2\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -3345,23 +3345,27 @@
           "hint": "Notice \\(\\dfrac{1}{x}\\) is the derivative of \\(\\ln x\\). Let \\(u=\\ln x\\), \\(du=\\dfrac{dx}{x}\\).",
           "steps": [
             {
-              "explain": "Substitute \\(u=\\ln x\\), \\(du=\\dfrac{1}{x}\\,dx\\).",
-              "work": "\\(\\int\\dfrac{dx}{x(\\ln x)^{2}}=\\int\\dfrac{du}{u^{2}}=\\int u^{-2}du\\)"
+              "explain": "Let the logarithm be the new variable.",
+              "work": "\\(u=\\ln x\\)"
             },
             {
-              "explain": "Integrate: \\(\\int u^{-2}du=\\dfrac{u^{-1}}{-1}=-\\dfrac{1}{u}\\).",
-              "work": "\\(=-\\dfrac{1}{u}+C\\)"
+              "explain": "Differentiate to replace the differential for this question.",
+              "work": "\\(du=\\dfrac{dx}x\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(=-\\dfrac{1}{\\ln x}+C\\)"
+              "explain": "Rewrite the integral for this question.",
+              "work": "\\(\\int u^{-2}\\,du\\)"
+            },
+            {
+              "explain": "Integrate the power for this question.",
+              "work": "\\(-u^{-1}+C\\)"
+            },
+            {
+              "explain": "Return to the original variable for this question.",
+              "work": "\\(-\\dfrac1{\\ln x}+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign; C has the wrong power (\\(\\int u^{-2}=-u^{-1}\\)); D is \\(\\int\\dfrac{du}{u}\\) (power \\(-1\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10613,24 +10617,28 @@
           "hint": "Partial fractions: \\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{A}{2t-1}+\\dfrac{B}{t+6}\\). Substitute \\(t=-6\\) (kills \\(A\\)) and \\(t=\\dfrac{1}{2}\\) (kills \\(B\\)). Remember \\(\\int\\dfrac{dt}{2t-1}=\\dfrac{1}{2}\\ln(2t-1)\\) (chain rule factor).",
           "steps": [
             {
-              "explain": "Clear denominators.",
+              "explain": "Write the integrand in partial fractions.",
               "work": "\\(6t+23=A(t+6)+B(2t-1)\\)"
             },
             {
-              "explain": "\\(t=-6\\): \\(-36+23=-13=B(-13)\\), so \\(B=1\\). \\(t=\\dfrac{1}{2}\\): \\(3+23=26=A\\left(\\dfrac{13}{2}\\right)\\), so \\(A=4\\).",
-              "work": "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{4}{2t-1}+\\dfrac{1}{t+6}\\)"
+              "explain": "Use \\(t=-6\\) and \\(t=\\frac12\\) for this question.",
+              "work": "\\(B=1,\\ A=4\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{4}{2t-1}dt=4\\cdot\\dfrac{1}{2}\\ln(2t-1)=2\\ln(2t-1)\\) (the 2 inside gives a factor \\(\\dfrac{1}{2}\\)); \\(\\int\\dfrac{dt}{t+6}=\\ln(t+6)\\).",
-              "work": "\\(\\int=\\left[2\\ln(2t-1)+\\ln(t+6)\\right]_{1}^{3}\\)"
+              "explain": "Rewrite the integrand for this question.",
+              "work": "\\(\\dfrac4{2t-1}+\\dfrac1{t+6}\\)"
             },
             {
-              "explain": "Limits: \\(t=3\\): \\(2\\ln5+\\ln9\\). \\(t=1\\): \\(2\\ln1+\\ln7=\\ln7\\).",
-              "work": "\\(=(2\\ln5+\\ln9)-\\ln7\\)"
+              "explain": "Integrate each term into a logarithm.",
+              "work": "\\(\\left[2\\ln(2t-1)+\\ln(t+6)\\right]_1^3\\)"
             },
             {
-              "explain": "Combine with log laws: \\(2\\ln5=\\ln25\\); \\(\\ln25+\\ln9=\\ln225\\); subtract \\(\\ln7\\).",
-              "work": "\\(=\\ln\\dfrac{225}{7}\\)"
+              "explain": "Substitute the upper and lower limits.",
+              "work": "\\((2\\ln5+\\ln9)-\\ln7\\)"
+            },
+            {
+              "explain": "Combine the logarithms for this question.",
+              "work": "\\(\\ln\\dfrac{225}7\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15469,23 +15477,27 @@
           "hint": "Complete the square in the denominator to get \\((x-h)^{2}+a^{2}\\), then use \\(\\displaystyle\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(x^{2}-6x+13=(x-3)^{2}-9+13\\).",
-              "work": "\\(x^{2}-6x+13=(x-3)^{2}+4\\)"
+              "explain": "Complete the square in the denominator.",
+              "work": "\\(x^2-6x+13=(x-3)^2+4\\)"
             },
             {
-              "explain": "Rewrite with \\(u=x-3\\) and \\(a=2\\).",
-              "work": "\\(\\int\\dfrac{dx}{(x-3)^{2}+2^{2}}\\)"
+              "explain": "Write the constant as a square.",
+              "work": "\\((x-3)^2+2^2\\)"
             },
             {
-              "explain": "Standard integral \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
-              "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x-3}{2}\\right)+C\\)"
+              "explain": "Use the inverse tangent integral for this question.",
+              "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+            },
+            {
+              "explain": "Identify the parts for this question.",
+              "work": "\\(u=x-3,\\ a=2\\)"
+            },
+            {
+              "explain": "Substitute these into the formula for this question.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x-3}2+C\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor \\(\\dfrac{1}{a}=\\dfrac{1}{2}\\); C forgets to divide by \\(a=2\\) inside; D uses \\(a=3\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27005,27 +27017,31 @@
           "hint": "Parts with \\(u=\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}\\), \\(v'=1\\), \\(v=t\\). The chain rule gives a factor \\(-2t\\), creating \\(t^{2}\\). Then write \\(t^{2}=1-\\left(1-t^{2}\\right)\\) to split the new integral into \\(I_{n-2}\\) and \\(I_{n}\\). Check the boundary term at \\(t=1\\) and \\(t=0\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}\\); \\(u'=\\dfrac{n-1}{2}\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}\\cdot(-2t)=-(n-1)\\,t\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}\\); \\(v=t\\).",
-              "work": "\\(I_{n}=\\left[t\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}\\right]_{0}^{1}-\\int_{0}^{1}t\\cdot\\left(-(n-1)t\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}\\right)dt\\)"
+              "explain": "Integrate by parts with a simple second factor.",
+              "work": "\\(u=(1-t^2)^{\\frac{n-1}2},\\ v'=1\\)"
             },
             {
-              "explain": "Boundary term: at \\(t=1\\): \\(1\\cdot0^{\\frac{n-1}{2}}=0\\) (the exponent \\(\\dfrac{n-1}{2}\\ge\\dfrac{1}{2}>0\\) for \\(n\\ge2\\)); at \\(t=0\\): 0. Minus a negative gives plus.",
-              "work": "\\(I_{n}=(n-1)\\int_{0}^{1}t^{2}\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}dt\\)"
+              "explain": "Differentiate and integrate the parts for this question.",
+              "work": "\\(u'=-(n-1)t(1-t^2)^{\\frac{n-3}2},\\ v=t\\)"
             },
             {
-              "explain": "Write \\(t^{2}=1-\\left(1-t^{2}\\right)\\) and distribute: \\(\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}-\\left(1-t^{2}\\right)^{\\frac{n-3}{2}+1}\\), and \\(\\dfrac{n-3}{2}+1=\\dfrac{n-1}{2}\\).",
-              "work": "\\(\\int t^{2}(\\cdots)dt=\\int\\left(1-t^{2}\\right)^{\\frac{n-3}{2}}dt-\\int\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}dt=I_{n-2}-I_{n}\\)"
+              "explain": "The bracket is zero at both limits.",
+              "work": "\\(I_n=(n-1)\\int_0^1t^2(1-t^2)^{\\frac{n-3}2}dt\\)"
             },
             {
-              "explain": "Substitute and collect \\(I_{n}\\) terms on the left: \\(I_{n}+(n-1)I_{n}=(n-1)I_{n-2}\\).",
-              "work": "\\(nI_{n}=(n-1)I_{n-2}\\)"
+              "explain": "Write \\(t^2\\) as one minus the other factor.",
+              "work": "\\(t^2=1-(1-t^2)\\)"
+            },
+            {
+              "explain": "This splits into two earlier integrals.",
+              "work": "\\(I_n=(n-1)(I_{n-2}-I_n)\\)"
+            },
+            {
+              "explain": "Solve for \\(I_n\\) for this question.",
+              "work": "\\(nI_n=(n-1)I_{n-2}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign (the double negative gives PLUS); C has the wrong boundary value (it is 0, not 1); D uses \\(t^{2}=1+\\left(1-t^{2}\\right)\\) (it is \\(1-\\left(1-t^{2}\\right)\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27053,20 +27069,24 @@
           "hint": "Show \\(J_{n}=J_{n-1}\\) using \\(nI_{n}=(n-1)I_{n-2}\\) (substitute for \\(nI_{n}\\)). Then every \\(J_{n}\\) equals \\(J_{1}\\); compute \\(J_{1}=I_{1}I_{0}\\) from the definitions (\\(I_{1}=\\int1\\,dt\\); \\(I_{0}\\) is a \\(\\sin^{-1}\\) integral).",
           "steps": [
             {
-              "explain": "Replace \\(nI_{n}\\) by \\((n-1)I_{n-2}\\) inside \\(J_{n}\\).",
-              "work": "\\(J_{n}=nI_{n}\\cdot I_{n-1}=(n-1)I_{n-2}\\cdot I_{n-1}\\)"
+              "explain": "Use the previous result inside the product.",
+              "work": "\\(J_n=(n-1)I_{n-2}I_{n-1}\\)"
             },
             {
-              "explain": "Rearrange the factors: \\((n-1)I_{n-2}\\,I_{n-1}=\\left((n-1)\\,I_{n-1}\\,I_{n-2}\\right)\\), which is exactly \\(J_{n-1}=(n-1)I_{n-1}I_{n-2}\\).",
-              "work": "\\(J_{n}=J_{n-1}\\quad(n\\ge2)\\)"
+              "explain": "This is the expression for the previous index.",
+              "work": "\\(J_n=J_{n-1}\\)"
             },
             {
-              "explain": "So \\(J_{n}=J_{n-1}=\\cdots=J_{1}\\). Find \\(J_{1}=1\\cdot I_{1}I_{0}\\). \\(I_{1}=\\int_{0}^{1}\\left(1-t^{2}\\right)^{0}dt=\\int_{0}^{1}1\\,dt=1\\). \\(I_{0}=\\int_{0}^{1}\\left(1-t^{2}\\right)^{-\\frac12}dt=\\left[\\sin^{-1}t\\right]_{0}^{1}\\).",
-              "work": "\\(I_{1}=1,\\qquad I_{0}=\\sin^{-1}1-\\sin^{-1}0=\\dfrac\\pi2\\)"
+              "explain": "So every term equals the first one.",
+              "work": "\\(J_n=J_1\\)"
             },
             {
-              "explain": "Therefore \\(J_{1}=1\\times\\dfrac\\pi2\\), and all \\(J_{n}\\) equal it.",
-              "work": "\\(J_{n}=\\dfrac\\pi2\\quad(\\forall n\\ge1)\\)"
+              "explain": "Work out the two starting integrals.",
+              "work": "\\(I_1=1,\\ I_0=\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Multiply to find the constant value.",
+              "work": "\\(J_n=\\dfrac\\pi2\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -34279,31 +34299,27 @@
           "hint": "Check each one. ODD function over a symmetric interval \\(\\Rightarrow\\) integral \\(=0\\). EVEN function \\(\\Rightarrow\\) \\(\\int_{-a}^{a}=2\\int_{0}^{a}\\). For inequalities, compute both sides or compare the integrands.",
           "steps": [
             {
-              "explain": "(A) \\(f(x)=x^{3}e^{-x^{2}}\\): \\(f(-x)=(-x)^{3}e^{-x^{2}}=-f(x)\\), an ODD function, over \\([-3,3]\\) (symmetric): the integral is 0. TRUE.",
-              "work": "\\(\\int_{-3}^{3}x^{3}e^{-x^{2}}dx=0\\ \\checkmark\\)"
+              "explain": "The first integrand is odd, so it gives zero.",
+              "work": "\\(\\int_{-3}^3x^3e^{-x^2}dx=0\\)"
             },
             {
-              "explain": "(B) \\(f(x)=\\dfrac{x^{2}}{x^{2}+4}\\) is EVEN (\\(f(-x)=f(x)\\)), so \\(\\int_{-4}^{4}=2\\int_{0}^{4}\\). TRUE.",
-              "work": "\\(f(-x)=f(x)\\ \\checkmark\\)"
+              "explain": "The second integrand is even, so it doubles.",
+              "work": "\\(f(-x)=f(x)\\)"
             },
             {
-              "explain": "(C) \\(\\int_{0}^{\\pi}\\sin^{4}\\theta\\,d\\theta=\\dfrac{3\\pi}{8}>0\\) (the integrand \\(\\ge0\\)), but \\(\\int_{0}^{\\pi}\\sin4\\theta\\,d\\theta=\\left[-\\dfrac{\\cos4\\theta}{4}\\right]_{0}^{\\pi}=-\\dfrac{1}{4}+\\dfrac{1}{4}=0\\). So \\(\\dfrac{3\\pi}{8}>0\\) is TRUE.",
-              "work": "\\(\\dfrac{3\\pi}{8}>0\\ \\checkmark\\)"
+              "explain": "The third compares a positive value with zero.",
+              "work": "\\(\\dfrac{3\\pi}8>0\\)"
             },
             {
-              "explain": "(D) On \\(0<x<1\\): \\(x^{4}>x^{5}\\) (a number between 0 and 1 gets smaller with a higher power). So \\(\\int_{0}^{1}x^{4}dx=\\dfrac{1}{5}>\\dfrac{1}{6}=\\int_{0}^{1}x^{5}dx\\). The statement “\\(<\\)” is FALSE.",
-              "work": "\\(\\dfrac{1}{5}>\\dfrac{1}{6}\\ \\Rightarrow\\ \\text{(D) is FALSE}\\)"
+              "explain": "Work out the two integrals in the last option.",
+              "work": "\\(\\int_0^1x^4=\\dfrac15,\\quad\\int_0^1x^5=\\dfrac16\\)"
             },
             {
-              "explain": "The false statement is (D).",
-              "work": ""
+              "explain": "One fifth is bigger than one sixth, so the last statement is false.",
+              "work": "\\(\\dfrac15>\\dfrac16\\)"
             },
             {
               "explain": "Why not the others: A, B and C are all true (shown above).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],

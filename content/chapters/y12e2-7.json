@@ -2947,27 +2947,27 @@
           "hint": "Acceleration as a function of \\(x\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Integrate with respect to \\(x\\); use \\(x=0\\), \\(v=u\\) for the constant (careful: it is \\(\\dfrac12u^{2}\\) because the left side is \\(\\dfrac12v^{2}\\)).",
           "steps": [
             {
-              "explain": "Write \\(\\dfrac{d^{2}x}{dt^{2}}=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate with respect to \\(x\\).",
-              "work": "\\(\\dfrac12v^{2}=\\int\\left(2x^{3}-10x\\right)dx=\\dfrac{x^{4}}{2}-5x^{2}+C\\)"
+              "explain": "Write acceleration using velocity and position.",
+              "work": "\\(\\dfrac d{dx}\\left(\\dfrac12v^2\\right)=2x^3-10x\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\), \\(v=u\\): \\(\\dfrac12u^{2}=0-0+C\\).",
-              "work": "\\(C=\\dfrac12u^{2}\\)"
+              "explain": "Integrate with respect to position for this question.",
+              "work": "\\(\\dfrac12v^2=\\dfrac{x^4}2-5x^2+C\\)"
             },
             {
-              "explain": "Substitute and multiply by 2.",
-              "work": "\\(v^{2}=x^{4}-10x^{2}+u^{2}\\)"
+              "explain": "Use the starting values at the origin.",
+              "work": "\\(C=\\dfrac12u^2\\)"
             },
             {
-              "explain": "Rearrange.",
-              "work": "\\(v^{2}-u^{2}=x^{4}-10x^{2}\\)"
+              "explain": "Multiply everything by two for this question.",
+              "work": "\\(v^2=x^4-10x^2+u^2\\)"
+            },
+            {
+              "explain": "Rearrange into the given form for this question.",
+              "work": "\\(v^2-u^2=x^4-10x^2\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B integrates \\(\\dfrac{dv}{dx}\\) (that is not the acceleration); C uses \\(C=u\\) (it is \\(\\dfrac12u^{2}\\)); D has the wrong integrals.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -13103,23 +13103,27 @@
           "hint": "Simple harmonic motion has a very specific definition: the acceleration is proportional to the displacement from a fixed point and directed towards it, \\(\\ddot x=-n^{2}(x-c)\\). Oscillating alone is NOT enough. Compare the given acceleration with this form.",
           "steps": [
             {
-              "explain": "SHM requires \\(\\ddot x=-n^{2}x\\) (centre at the origin), a LINEAR function of \\(x\\) with a negative coefficient.",
-              "work": "\\(\\ddot x=-n^{2}x\\)"
+              "explain": "Simple harmonic motion needs this form.",
+              "work": "\\(\\ddot x=-n^2(x-c)\\)"
             },
             {
-              "explain": "Here \\(\\ddot x=2x^{3}-10x=-2x\\left(5-x^{2}\\right)\\). The factor \\(5-x^{2}\\) is NOT constant (it depends on \\(x\\)), so \\(\\ddot x\\) is not proportional to \\(x\\). For example \\(x=0.5\\): \\(\\ddot x=-4.75\\); \\(x=1\\): \\(\\ddot x=-8\\). The ratios \\(\\dfrac{\\ddot x}{x}=-9.5\\) and \\(-8\\) are different.",
-              "work": "\\(\\dfrac{\\ddot x}{x}=2x^{2}-10\\ \\text{is not constant}\\)"
+              "explain": "Write the acceleration given here for this question.",
+              "work": "\\(\\ddot x=2x^3-10x\\)"
             },
             {
-              "explain": "Therefore the motion is oscillatory but NOT simple harmonic (the period also depends on the amplitude).",
-              "work": ""
+              "explain": "It contains a cubed term for this question.",
+              "work": "\\(2x^3\\)"
+            },
+            {
+              "explain": "So acceleration divided by displacement is not constant.",
+              "work": "\\(\\dfrac{\\ddot x}x=2x^2-10\\)"
+            },
+            {
+              "explain": "Therefore the motion is not simple harmonic.",
+              "work": "It is not simple harmonic."
             },
             {
               "explain": "Why not the others: B confuses “oscillates” with SHM; C is a wrong criterion (zero acceleration at the centre is true of many motions); D is wrong (in SHM the velocity is not constant either).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19152,20 +19156,24 @@
           "hint": "Newton's second law: mass \\(\\times\\) acceleration \\(=\\) net force. BOTH forces RETARD the jet, so they act in the NEGATIVE direction. Divide by \\(M\\). Remember \\(\\dfrac{1}{4}=\\dfrac{27}{108}\\).",
           "steps": [
             {
-              "explain": "Take the direction of motion as positive. The retarding forces act in the opposite direction, so they are negative: \\(M\\ddot x=-(\\text{retarding forces})\\).",
-              "work": "\\(M\\ddot x=-\\text{(friction)}-\\text{(thrust, when active)}\\)"
+              "explain": "Newton's second law relates mass, acceleration and force.",
+              "work": "\\(M\\ddot x=\\text{total force}\\)"
             },
             {
-              "explain": "For \\(0<t\\le20\\) only the constant friction \\(\\dfrac14M\\) acts. Divide by \\(M\\) (the mass cancels).",
-              "work": "\\(M\\ddot x=-\\dfrac14M\\ \\Rightarrow\\ \\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{4}\\)"
+              "explain": "Before twenty seconds only friction opposes the motion.",
+              "work": "\\(M\\ddot x=-\\dfrac14M\\)"
             },
             {
-              "explain": "For \\(t>20\\) the thrust \\(\\dfrac{1}{108}Mv^{2}\\) also acts. Divide by \\(M\\).",
-              "work": "\\(M\\ddot x=-\\dfrac14M-\\dfrac{1}{108}Mv^{2}\\ \\Rightarrow\\ \\ddot x=-\\dfrac{1}{4}-\\dfrac{v^{2}}{108}\\)"
+              "explain": "Cancel the mass for this question.",
+              "work": "\\(\\ddot x=-\\dfrac14\\)"
             },
             {
-              "explain": "Common denominator 108: \\(\\dfrac{1}{4}=\\dfrac{27}{108}\\).",
-              "work": "\\(\\ddot x=-\\dfrac{27}{108}-\\dfrac{v^{2}}{108}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\)"
+              "explain": "After twenty seconds the engines also oppose it.",
+              "work": "\\(M\\ddot x=-\\dfrac14M-\\dfrac{Mv^2}{108}\\)"
+            },
+            {
+              "explain": "Combine into one fraction for this question.",
+              "work": "\\(\\ddot x=-\\dfrac1{108}(27+v^2)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19192,20 +19200,24 @@
           "hint": "Constant acceleration: integrate once for velocity (use \\(v(0)=60\\)), integrate again for displacement (use \\(x(0)=0\\) at the touchdown point). Then substitute \\(t=20\\).",
           "steps": [
             {
-              "explain": "Integrate \\(\\ddot x=-\\dfrac{1}{4}\\) with respect to \\(t\\): \\(v=-\\dfrac{t}{4}+C\\). At \\(t=0\\), \\(v=60\\).",
-              "work": "\\(v=60-\\dfrac{t}{4}\\)"
+              "explain": "Integrate the constant acceleration for this question.",
+              "work": "\\(v=-\\dfrac t4+C\\)"
             },
             {
-              "explain": "At \\(t=20\\): \\(v=60-\\dfrac{20}{4}=60-5\\).",
-              "work": "\\(v(20)=55\\ \\text{metres per second}\\)"
+              "explain": "Use the touchdown speed for this question.",
+              "work": "\\(v=60-\\dfrac t4\\)"
             },
             {
-              "explain": "Integrate \\(v\\) with respect to \\(t\\): \\(x=60t-\\dfrac{t^{2}}{8}+D\\) (since \\(\\int\\dfrac{t}{4}\\,dt=\\dfrac{t^{2}}{8}\\)). \\(x=0\\) at \\(t=0\\) (touchdown point) gives \\(D=0\\).",
-              "work": "\\(x=60t-\\dfrac{t^{2}}{8}\\)"
+              "explain": "Substitute twenty seconds for this question.",
+              "work": "\\(v(20)=55\\)"
             },
             {
-              "explain": "At \\(t=20\\): \\(60(20)=1200\\) and \\(\\dfrac{20^{2}}{8}=50\\).",
-              "work": "\\(x(20)=1200-50=1150\\ \\text{m}\\)"
+              "explain": "Integrate again with zero starting distance.",
+              "work": "\\(x=60t-\\dfrac{t^2}8\\)"
+            },
+            {
+              "explain": "Substitute twenty seconds again for this question.",
+              "work": "\\(x(20)=1200-50=1150\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19232,20 +19244,24 @@
           "hint": "The acceleration is given in terms of \\(v\\), and we want \\(x\\) in terms of \\(v\\), so use \\(\\ddot x=v\\dfrac{dv}{dx}\\). Separate: \\(dx=-\\dfrac{108\\,v}{27+v^{2}}dv\\). The numerator \\(v\\) is half the derivative of \\(27+v^{2}\\), so the integral is a LOGARITHM. Use \\(x=1150\\) at \\(v=55\\) to find the constant.",
           "steps": [
             {
-              "explain": "\\(\\ddot x=v\\dfrac{dv}{dx}\\) so \\(v\\dfrac{dv}{dx}=-\\dfrac{27+v^{2}}{108}\\). Invert and separate variables.",
-              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{108\\,v}{27+v^{2}}\\)"
+              "explain": "Write the acceleration using velocity and position.",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{27+v^2}{108}\\)"
             },
             {
-              "explain": "Integrate with respect to \\(v\\): \\(\\int\\dfrac{v}{27+v^{2}}dv=\\dfrac{1}{2}\\ln\\left(27+v^{2}\\right)\\) (the derivative of the denominator is \\(2v\\)).",
-              "work": "\\(x=-108\\cdot\\dfrac{1}{2}\\ln\\left(27+v^{2}\\right)+C=-54\\ln\\left(27+v^{2}\\right)+C\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(dx=-\\dfrac{108v}{27+v^2}dv\\)"
             },
             {
-              "explain": "Use \\(x=1150\\) when \\(v=55\\).",
-              "work": "\\(1150=-54\\ln\\left(27+55^{2}\\right)+C\\ \\Rightarrow\\ C=1150+54\\ln\\left(27+55^{2}\\right)\\)"
+              "explain": "Integrate into a logarithm for this question.",
+              "work": "\\(x=-54\\ln(27+v^2)+C\\)"
             },
             {
-              "explain": "Substitute \\(C\\) and combine the logs.",
-              "work": "\\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\)"
+              "explain": "Use the values at twenty seconds.",
+              "work": "\\(C=1150+54\\ln(27+55^2)\\)"
+            },
+            {
+              "explain": "Substitute the constant back for this question.",
+              "work": "\\(x=1150+54\\big\\{\\ln(27+55^2)-\\ln(27+v^2)\\big\\}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19278,27 +19294,27 @@
           "hint": "The jet is at rest when \\(v=0\\). Substitute \\(v=0\\) into the formula (calculator, natural logs).",
           "steps": [
             {
-              "explain": "At rest: \\(v=0\\), so \\(\\ln\\left(27+v^{2}\\right)=\\ln27\\). Also \\(27+55^{2}=27+3025=3052\\).",
-              "work": "\\(x=1150+54\\left\\{\\ln3052-\\ln27\\right\\}=1150+54\\ln\\dfrac{3052}{27}\\)"
+              "explain": "The jet is at rest when the speed is zero.",
+              "work": "\\(v=0\\)"
             },
             {
-              "explain": "Compute \\(\\dfrac{3052}{27}\\approx113.04\\) and \\(\\ln113.04\\approx4.7277\\).",
-              "work": "\\(54\\ln113.04\\approx54\\times4.7277\\approx255.3\\)"
+              "explain": "Substitute into the formula for this question.",
+              "work": "\\(x=1150+54\\ln\\dfrac{3052}{27}\\)"
             },
             {
-              "explain": "Add.",
-              "work": "\\(x\\approx1150+255.3\\approx1405.3\\ \\text{m}\\)"
+              "explain": "Evaluate the fraction for this question.",
+              "work": "\\(\\dfrac{3052}{27}\\approx113.04\\)"
             },
             {
-              "explain": "To the nearest metre: 1405 m from the touchdown point.",
+              "explain": "Evaluate the logarithm term for this question.",
+              "work": "\\(54\\ln113.04\\approx255.3\\)"
+            },
+            {
+              "explain": "Add to get the distance for this question.",
               "work": "\\(x\\approx1405\\ \\text{m}\\)"
             },
             {
               "explain": "Why not the others: 1150 m is where the thrust STARTS; 1255 and 1460 come from slips in \\(54\\ln\\)(…) (e.g. using \\(\\log_{10}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
