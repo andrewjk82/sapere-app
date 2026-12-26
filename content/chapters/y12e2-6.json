@@ -6540,24 +6540,24 @@
               "hint": "Substitute \\(u=a-x\\).",
               "steps": [
                 {
-                  "explain": "Substitute in the left side.",
+                  "explain": "Make the substitution u equal to a minus x.",
                   "work": "\\(u=a-x,\\quad du=-dx\\)"
                 },
                 {
-                  "explain": "Change the limits.",
+                  "explain": "Change both limits of the integral to match u.",
                   "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
                 },
                 {
-                  "explain": "Rewrite the integral.",
-                  "work": "\\(\\int_a^0f(u)(-du)\\)"
+                  "explain": "Write the integral entirely in terms of u now.",
+                  "work": "\\(\\int_{a}^{0}f(u)(-du)\\)"
                 },
                 {
-                  "explain": "The minus sign swaps the limits.",
-                  "work": "\\(\\int_0^af(u)\\,du\\)"
+                  "explain": "Swap the limits to remove the negative sign.",
+                  "work": "\\(\\int_{0}^{a}f(u)\\,du\\)"
                 },
                 {
-                  "explain": "The variable name does not matter in a definite integral.",
-                  "work": "\\(\\int_0^af(x)\\,dx\\ \\blacksquare\\)"
+                  "explain": "The variable name does not matter in integrals.",
+                  "work": "\\(\\int_{0}^{a}f(x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6586,24 +6586,24 @@
               "hint": "Replace \\(x\\) by \\(\\pi-x\\) and add.",
               "steps": [
                 {
-                  "explain": "Call the integral \\(I\\) and replace \\(x\\) with \\(\\pi-x\\) using (i).",
-                  "work": "\\(I=\\int_0^\\pi(\\pi-x)\\sin(\\pi-x)\\,dx\\)"
+                  "explain": "Apply the reflection property with a equal to pi.",
+                  "work": "\\(I=\\int_{0}^{\\pi}(\\pi-x)\\sin(\\pi-x)\\,dx\\)"
                 },
                 {
-                  "explain": "Use \\(\\sin(\\pi-x)=\\sin x\\).",
-                  "work": "\\(I=\\int_0^\\pi(\\pi-x)\\sin x\\,dx\\)"
+                  "explain": "The sine of the supplement equals the original sine.",
+                  "work": "\\(I=\\int_{0}^{\\pi}(\\pi-x)\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Add this to the original form of \\(I\\).",
-                  "work": "\\(2I=\\pi\\int_0^\\pi\\sin x\\,dx\\)"
+                  "explain": "Add this to the original form of the integral.",
+                  "work": "\\(2I=\\pi\\int_{0}^{\\pi}\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(\\int_0^\\pi\\sin x\\,dx=2\\)"
+                  "explain": "Evaluate the remaining integral of sine directly.",
+                  "work": "\\(\\int_{0}^{\\pi}\\sin x\\,dx=2\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(2I=2\\pi\\ \\Rightarrow\\ I=\\pi\\)"
+                  "explain": "Solve the equation for the integral I itself.",
+                  "work": "\\(2I=2\\pi,\\quad I=\\pi\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13304,24 +13304,24 @@
               "hint": "Clear denominators and choose easy values of \\(x\\).",
               "steps": [
                 {
-                  "explain": "Multiply through by the whole denominator.",
-                  "work": "\\(9x-9=A(x+1)+B(x-2)(x+1)+C(x-2)^2\\)"
+                  "explain": "Multiply through by the whole denominator to clear fractions.",
+                  "work": "\\(9x-9=A(x+1)+B(x-2)(x+1)+C(x-2)^{2}\\)"
                 },
                 {
-                  "explain": "Put \\(x=2\\).",
-                  "work": "\\(9=3A\\ \\Rightarrow\\ A=3\\)"
+                  "explain": "Substitute x equals two so only the A term remains.",
+                  "work": "\\(9=3A,\\quad A=3\\)"
                 },
                 {
-                  "explain": "Put \\(x=-1\\).",
-                  "work": "\\(-18=9C\\ \\Rightarrow\\ C=-2\\)"
+                  "explain": "Substitute x equals negative one to leave only C.",
+                  "work": "\\(-18=9C,\\quad C=-2\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of \\(x^2\\).",
-                  "work": "\\(B+C=0\\ \\Rightarrow\\ B=2\\)"
+                  "explain": "Compare the coefficients of x squared on both sides.",
+                  "work": "\\(B+C=0,\\quad B=2\\)"
                 },
                 {
-                  "explain": "Write the result.",
-                  "work": "\\(\\dfrac{3}{(x-2)^2}+\\dfrac{2}{x-2}-\\dfrac{2}{x+1}\\)"
+                  "explain": "Write the three fractions with the constants found.",
+                  "work": "\\(\\dfrac{3}{(x-2)^{2}}+\\dfrac{2}{x-2}-\\dfrac{2}{x+1}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13359,19 +13359,23 @@
               "hint": "Integrate term by term.",
               "steps": [
                 {
-                  "explain": "Integrate the three fractions from (i) one at a time.",
+                  "explain": "Use the partial fractions found in the first part.",
                   "work": "\\(\\int\\left(3(x-2)^{-2}+\\dfrac{2}{x-2}-\\dfrac{2}{x+1}\\right)dx\\)"
                 },
                 {
-                  "explain": "The power term: add 1 to the power.",
+                  "explain": "Integrate the squared term using the power rule here.",
                   "work": "\\(\\int3(x-2)^{-2}dx=-\\dfrac{3}{x-2}\\)"
                 },
                 {
-                  "explain": "The log terms.",
+                  "explain": "Integrate the other two terms as natural logarithms.",
                   "work": "\\(2\\ln|x-2|-2\\ln|x+1|\\)"
                 },
                 {
-                  "explain": "Combine with the log law.",
+                  "explain": "Use the logarithm law to combine these two terms.",
+                  "work": "\\(2\\ln\\left|\\dfrac{x-2}{x+1}\\right|\\)"
+                },
+                {
+                  "explain": "Add the parts together with a constant of integration.",
                   "work": "\\(-\\dfrac{3}{x-2}+2\\ln\\left|\\dfrac{x-2}{x+1}\\right|+C\\)"
                 },
                 {
@@ -17537,20 +17541,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "The denominator has no real factors, so complete the square.",
-              "work": "\\(x^2-4x+7=(x-2)^2+3\\)"
+              "explain": "Complete the square in the quadratic denominator first.",
+              "work": "\\(x^{2}-4x+7=(x-2)^{2}+3\\)"
             },
             {
-              "explain": "Match the standard form.",
-              "work": "\\(\\int\\dfrac{dx}{u^2+a^2},\\quad u=x-2,\\ a=\\sqrt3\\)"
+              "explain": "Recognise the standard form for an inverse tangent.",
+              "work": "\\(u=x-2,\\quad a=\\sqrt3\\)"
             },
             {
-              "explain": "Use the standard result.",
-              "work": "\\(\\dfrac1a\\tan^{-1}\\dfrac ua\\)"
+              "explain": "State the standard integral that applies to this form.",
+              "work": "\\(\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x-2}{\\sqrt3}\\right)+C\\)"
+              "explain": "Substitute the values of u and a back into it.",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x-2}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Add the constant of integration to complete the answer.",
+              "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x-2}{\\sqrt3}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21549,23 +21557,23 @@
           "hint": "Integrate by parts with \\(u=\\ln x\\).",
           "steps": [
             {
-              "explain": "Use parts, differentiating the log.",
+              "explain": "Choose the logarithm as u for integration by parts.",
               "work": "\\(u=\\ln x,\\quad dv=x^{2021}dx\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Differentiate u and integrate dv to get the pieces.",
               "work": "\\(du=\\dfrac{dx}{x},\\quad v=\\dfrac{x^{2022}}{2022}\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Substitute these into the integration by parts formula.",
               "work": "\\(\\dfrac{x^{2022}}{2022}\\ln x-\\int\\dfrac{x^{2021}}{2022}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining power.",
-              "work": "\\(\\dfrac{x^{2022}}{2022}\\ln x-\\dfrac{x^{2022}}{2022^2}\\)"
+              "explain": "Integrate the remaining power of x in the term.",
+              "work": "\\(\\dfrac{x^{2022}}{2022}\\ln x-\\dfrac{x^{2022}}{2022^{2}}\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Take out the common factor to tidy the answer.",
               "work": "\\(\\dfrac{x^{2022}}{2022}\\left(\\ln x-\\dfrac{1}{2022}\\right)+C\\)"
             },
             {
@@ -21604,27 +21612,27 @@
           "hint": "Let \\(u=x\\).",
           "steps": [
             {
-              "explain": "Use parts with these choices.",
+              "explain": "Choose x as u so that differentiating removes it.",
               "work": "\\(u=x,\\quad dv=\\sin x\\,dx\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Find du and v from the chosen two parts.",
               "work": "\\(du=dx,\\quad v=-\\cos x\\)"
             },
             {
-              "explain": "Apply the formula.",
-              "work": "\\(\\left[-x\\cos x\\right]_0^\\pi+\\int_0^\\pi\\cos x\\,dx\\)"
+              "explain": "Apply the formula for integration by parts with limits.",
+              "work": "\\(\\left[-x\\cos x\\right]_{0}^{\\pi}+\\int_{0}^{\\pi}\\cos x\\,dx\\)"
             },
             {
-              "explain": "Evaluate the bracket.",
+              "explain": "Evaluate the boundary term at both of the limits.",
               "work": "\\(-\\pi\\cos\\pi-0=\\pi\\)"
             },
             {
-              "explain": "Evaluate the integral.",
-              "work": "\\(\\left[\\sin x\\right]_0^\\pi=0\\)"
+              "explain": "Evaluate the remaining cosine integral over this interval.",
+              "work": "\\(\\left[\\sin x\\right]_{0}^{\\pi}=0\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the two parts to obtain the final value.",
               "work": "\\(\\pi\\)"
             },
             {
@@ -32744,28 +32752,28 @@
               "hint": "Split off one \\(\\sin x\\).",
               "steps": [
                 {
-                  "explain": "Split off one factor of sine and use parts.",
+                  "explain": "Split one sine off and choose parts for it.",
                   "work": "\\(u=\\sin^{n-1}x,\\quad dv=\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Then",
+                  "explain": "Differentiate u using the chain rule and integrate dv.",
                   "work": "\\(du=(n-1)\\sin^{n-2}x\\cos x\\,dx,\\quad v=-\\cos x\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
-                  "work": "\\(I_n=-\\cos x\\sin^{n-1}x+(n-1)\\int\\sin^{n-2}x\\cos^2x\\,dx\\)"
+                  "explain": "Apply the parts formula and simplify the signs.",
+                  "work": "\\(-\\cos x\\sin^{n-1}x+(n-1)\\int\\sin^{n-2}x\\cos^{2}x\\,dx\\)"
                 },
                 {
-                  "explain": "Replace \\(\\cos^2x\\) by \\(1-\\sin^2x\\).",
-                  "work": "\\(I_n=-\\cos x\\sin^{n-1}x+(n-1)(I_{n-2}-I_n)\\)"
+                  "explain": "Replace cosine squared with one minus sine squared.",
+                  "work": "\\(-\\cos x\\sin^{n-1}x+(n-1)(I_{n-2}-I_{n})\\)"
                 },
                 {
-                  "explain": "Collect \\(I_n\\) on the left.",
-                  "work": "\\(nI_n=-\\cos x\\sin^{n-1}x+(n-1)I_{n-2}\\)"
+                  "explain": "Collect the integrals of order n on one side.",
+                  "work": "\\(nI_{n}=-\\cos x\\sin^{n-1}x+(n-1)I_{n-2}\\)"
                 },
                 {
-                  "explain": "Divide by \\(n\\).",
-                  "work": "\\(I_n=-\\dfrac{\\cos x\\sin^{n-1}x}{n}+\\dfrac{n-1}{n}I_{n-2}\\ \\blacksquare\\)"
+                  "explain": "Divide by n to obtain the reduction formula required.",
+                  "work": "\\(I_{n}=-\\dfrac{\\cos x\\sin^{n-1}x}{n}+\\dfrac{n-1}{n}I_{n-2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32794,24 +32802,24 @@
               "hint": "Apply (i) twice.",
               "steps": [
                 {
-                  "explain": "Put \\(n=4\\) into the formula.",
-                  "work": "\\(I_4=-\\dfrac{\\cos x\\sin^3x}{4}+\\dfrac34I_2\\)"
+                  "explain": "Apply the reduction formula with n equal to four.",
+                  "work": "\\(I_{4}=-\\dfrac{\\cos x\\sin^{3}x}{4}+\\dfrac34I_{2}\\)"
                 },
                 {
-                  "explain": "Put \\(n=2\\).",
-                  "work": "\\(I_2=-\\dfrac{\\cos x\\sin x}{2}+\\dfrac12I_0\\)"
+                  "explain": "Apply it again with n equal to two now.",
+                  "work": "\\(I_{2}=-\\dfrac{\\cos x\\sin x}{2}+\\dfrac12I_{0}\\)"
                 },
                 {
-                  "explain": "\\(I_0\\) is the integral of 1.",
-                  "work": "\\(I_0=x\\)"
+                  "explain": "The integral of order zero is simply x.",
+                  "work": "\\(I_{0}=x\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(I_2=-\\dfrac{\\cos x\\sin x}{2}+\\dfrac x2\\)"
+                  "explain": "Substitute this into the expression for order two.",
+                  "work": "\\(I_{2}=-\\dfrac{\\cos x\\sin x}{2}+\\dfrac{x}{2}\\)"
                 },
                 {
-                  "explain": "Substitute into \\(I_4\\).",
-                  "work": "\\(I_4=-\\dfrac14\\cos x\\sin^3x-\\dfrac38\\cos x\\sin x+\\dfrac{3x}{8}+C\\)"
+                  "explain": "Substitute order two into order four and simplify.",
+                  "work": "\\(-\\dfrac14\\cos x\\sin^{3}x-\\dfrac38\\cos x\\sin x+\\dfrac{3x}{8}+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

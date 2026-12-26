@@ -10082,20 +10082,24 @@
           "hint": "Find centre, amplitude and \\(n\\).",
           "steps": [
             {
-              "explain": "The centre is halfway between the end points.",
+              "explain": "The centre is midway between the two end positions.",
               "work": "\\(c=\\dfrac{1+5}{2}=3\\)"
             },
             {
-              "explain": "The amplitude is half the distance between them.",
+              "explain": "The amplitude is half the distance between the ends.",
               "work": "\\(a=\\dfrac{5-1}{2}=2\\)"
             },
             {
-              "explain": "Find \\(n\\) from the period.",
+              "explain": "Find n from the given period of the motion.",
               "work": "\\(n=\\dfrac{2\\pi}{T}=6\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Write the general sine form with these values.",
               "work": "\\(x=2\\sin6t+3\\)"
+            },
+            {
+              "explain": "Check the range of this equation is correct.",
+              "work": "\\(1\\le x\\le5\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17736,23 +17740,23 @@
               "hint": "\\(n^2\\) comes from \\(\\ddot x=-n^2x\\).",
               "steps": [
                 {
-                  "explain": "Simple harmonic motion about 0 has \\(\\ddot x=-n^2x\\).",
-                  "work": "\\(n^2=9,\\quad n=3\\)"
+                  "explain": "Acceleration of this form shows the value of n squared.",
+                  "work": "\\(\\ddot x=-9x,\\quad n=3\\)"
                 },
                 {
-                  "explain": "Put \\(v=9\\) and \\(x=4\\) into the velocity formula.",
-                  "work": "\\(81=9(a^2-16)\\)"
+                  "explain": "Use the velocity formula with the given data values.",
+                  "work": "\\(81=9(a^{2}-16)\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(a^2=25,\\ a=5\\)"
+                  "explain": "Solve for the amplitude squared and then the amplitude.",
+                  "work": "\\(a^{2}=25,\\quad a=5\\)"
                 },
                 {
-                  "explain": "Write the equation.",
-                  "work": "\\(v^2=9(25-x^2)\\)"
+                  "explain": "Write the velocity equation in the required form here.",
+                  "work": "\\(v^{2}=9(25-x^{2})\\)"
                 },
                 {
-                  "explain": "The period is",
+                  "explain": "The period comes from dividing two pi by n.",
                   "work": "\\(T=\\dfrac{2\\pi}{3}\\)"
                 },
                 {
@@ -17791,16 +17795,24 @@
               "hint": "Fastest at the centre.",
               "steps": [
                 {
-                  "explain": "Speed is greatest at the centre of motion.",
+                  "explain": "Velocity is greatest at the centre of the motion.",
                   "work": "\\(x=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(v^2=9\\times25=225\\)"
+                  "explain": "Substitute this position into the velocity equation found.",
+                  "work": "\\(v^{2}=9\\times25=225\\)"
                 },
                 {
-                  "explain": "Take the positive root.",
-                  "work": "\\(v=15\\ \\mathrm{m\\,s^{-1}}\\)"
+                  "explain": "Take the positive square root for the maximum speed.",
+                  "work": "\\(v=15\\)"
+                },
+                {
+                  "explain": "Include the units of metres per second here.",
+                  "work": "\\(15\\ \\mathrm{m\\,s^{-1}}\\)"
+                },
+                {
+                  "explain": "This equals n times the amplitude as expected.",
+                  "work": "\\(3\\times5=15\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22238,23 +22250,27 @@
               "hint": "Vertical forces balance.",
               "steps": [
                 {
-                  "explain": "The box stays on the ground, so there is no vertical acceleration.",
-                  "work": "\\(\\text{upward forces}=\\text{downward forces}\\)",
+                  "explain": "Vertical forces balance because the box stays on the ground.",
+                  "work": "\\(\\text{up}=\\text{down}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"280.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"166\" width=\"44\" height=\"24\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"122.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BOX</text><line x1=\"122.0\" y1=\"166.0\" x2=\"122.0\" y2=\"47.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"122.0,40.0 125.6,49.0 118.4,49.0\" fill=\"#2563eb\"/><line x1=\"122.0\" y1=\"190.0\" x2=\"122.0\" y2=\"262.8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"122.0,270.0 118.4,261.0 125.6,261.0\" fill=\"#2563eb\"/><text x=\"122.0\" y=\"290.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100g</text><text x=\"122.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"80.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(Normal Force)</text><line x1=\"132.0\" y1=\"166.0\" x2=\"191.4\" y2=\"63.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"195.0,57.0 193.6,66.6 187.4,63.0\" fill=\"#dc2626\"/><text x=\"235.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(Crane)</text><text x=\"240.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">800 Newtons</text><text x=\"160.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><line x1=\"290.0\" y1=\"170.0\" x2=\"212.2\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"205.0,170.0 214.0,166.4 214.0,173.6\" fill=\"#1e293b\"/><text x=\"330.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Resistance (100kv²)</text></svg>"
                   }
                 },
                 {
-                  "explain": "Upward: the normal force and the vertical part of the rope tension. Downward: weight.",
-                  "work": "\\(N+800\\sin60^\\circ=100\\times10\\)"
+                  "explain": "The rope pulls upward with its vertical component.",
+                  "work": "\\(N+800\\sin60^{\\circ}=100\\times10\\)"
                 },
                 {
-                  "explain": "Use the exact value.",
+                  "explain": "Evaluate the sine and simplify the vertical component.",
                   "work": "\\(N+400\\sqrt3=1000\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(N=1000-400\\sqrt3\\approx307\\ \\text{N}\\)"
+                  "explain": "Make the normal force the subject of the equation.",
+                  "work": "\\(N=1000-400\\sqrt3\\)"
+                },
+                {
+                  "explain": "Evaluate this as a decimal to check it is positive.",
+                  "work": "\\(N\\approx307\\ \\text{N}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22292,26 +22308,26 @@
               "hint": "Resolve the 800 N force horizontally.",
               "steps": [
                 {
-                  "explain": "Horizontally, the pull acts forwards and friction backwards.",
-                  "work": "\\(100\\ddot x=800\\cos60^\\circ-100kv^2\\)",
+                  "explain": "Resolve the forces horizontally using Newton second law.",
+                  "work": "\\(100\\ddot x=800\\cos60^{\\circ}-100kv^{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"280.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"166\" width=\"44\" height=\"24\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"122.0\" y=\"183.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BOX</text><line x1=\"122.0\" y1=\"166.0\" x2=\"122.0\" y2=\"47.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"122.0,40.0 125.6,49.0 118.4,49.0\" fill=\"#1e293b\"/><line x1=\"122.0\" y1=\"190.0\" x2=\"122.0\" y2=\"262.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"122.0,270.0 118.4,261.0 125.6,261.0\" fill=\"#1e293b\"/><text x=\"122.0\" y=\"290.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100g</text><text x=\"122.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"80.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(Normal Force)</text><line x1=\"132.0\" y1=\"166.0\" x2=\"191.4\" y2=\"63.2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"195.0,57.0 193.6,66.6 187.4,63.0\" fill=\"#dc2626\"/><text x=\"235.0\" y=\"34.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(Crane)</text><text x=\"240.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">800 Newtons</text><text x=\"160.0\" y=\"162.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><line x1=\"290.0\" y1=\"170.0\" x2=\"212.2\" y2=\"170.0\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"205.0,170.0 214.0,166.4 214.0,173.6\" fill=\"#16a34a\"/><text x=\"330.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Resistance (100kv²)</text></svg>"
                   }
                 },
                 {
-                  "explain": "Use \\(\\cos60^\\circ=\\dfrac12\\).",
-                  "work": "\\(100\\ddot x=400-100kv^2\\)"
+                  "explain": "Evaluate the cosine to find the horizontal pull.",
+                  "work": "\\(100\\ddot x=400-100kv^{2}\\)"
                 },
                 {
-                  "explain": "Divide by 100.",
-                  "work": "\\(\\ddot x=4-kv^2\\ \\blacksquare\\)"
+                  "explain": "Divide both sides of the equation by one hundred.",
+                  "work": "\\(\\ddot x=4-kv^{2}\\)"
                 },
                 {
-                  "explain": "At the limiting velocity the acceleration is zero.",
-                  "work": "\\(0=4-k(20)^2\\)"
+                  "explain": "At limiting velocity the acceleration becomes zero here.",
+                  "work": "\\(0=4-k(20)^{2}\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve this equation for the constant k value.",
                   "work": "\\(k=\\dfrac{1}{100}\\)"
                 }
               ],
@@ -22341,27 +22357,27 @@
               "hint": "Use \\(\\ddot x=v\\dfrac{dv}{dx}\\).",
               "steps": [
                 {
-                  "explain": "Distance is wanted, so write the acceleration as \\(v\\dfrac{dv}{dx}\\).",
-                  "work": "\\(v\\dfrac{dv}{dx}=4-kv^2\\)"
+                  "explain": "Write the acceleration as velocity times its derivative.",
+                  "work": "\\(v\\dfrac{dv}{dx}=4-kv^{2}\\)"
                 },
                 {
-                  "explain": "Separate the variables.",
-                  "work": "\\(dx=\\dfrac{v\\,dv}{4-kv^2}\\)"
+                  "explain": "Separate the variables ready to integrate both sides.",
+                  "work": "\\(dx=\\dfrac{v\\,dv}{4-kv^{2}}\\)"
                 },
                 {
-                  "explain": "Integrate from rest at \\(x=0\\). The top is \\(-\\dfrac{1}{2k}\\) times the derivative of the bottom.",
-                  "work": "\\(x=-\\dfrac{1}{2k}\\left[\\ln(4-kv^2)\\right]_0^v\\)"
+                  "explain": "Integrate from rest using a natural logarithm form.",
+                  "work": "\\(x=-\\dfrac{1}{2k}\\left[\\ln(4-kv^{2})\\right]_{0}^{v}\\)"
                 },
                 {
-                  "explain": "Combine the logs.",
-                  "work": "\\(x=-\\dfrac{1}{2k}\\ln\\left(1-\\dfrac{kv^2}{4}\\right)\\ \\blacksquare\\)"
+                  "explain": "Combine the logarithms into the required single expression.",
+                  "work": "\\(x=-\\dfrac{1}{2k}\\ln\\left(1-\\dfrac{kv^{2}}{4}\\right)\\)"
                 },
                 {
-                  "explain": "Put \\(k=0.01\\) and \\(v=10\\).",
+                  "explain": "Substitute the value of k and speed ten.",
                   "work": "\\(x=-50\\ln\\left(1-\\dfrac14\\right)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Simplify and evaluate the distance moved in metres.",
                   "work": "\\(x=50\\ln\\dfrac43\\approx14.4\\ \\text{m}\\)"
                 }
               ],
@@ -27022,26 +27038,26 @@
               "hint": "Terminal velocity means zero acceleration.",
               "steps": [
                 {
-                  "explain": "Take down as positive: weight acts down, resistance acts up.",
+                  "explain": "Gravity acts down and resistance acts up on it.",
                   "work": "\\(m\\ddot x=mg-mkv\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"60.0\" y1=\"15.0\" x2=\"60.0\" y2=\"67.8\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"60.0,75.0 56.4,66.0 63.6,66.0\" fill=\"#dc2626\"/><text x=\"60.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"60.0\" y1=\"185.0\" x2=\"60.0\" y2=\"137.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"60.0,130.0 63.6,139.0 56.4,139.0\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mkv</text><line x1=\"120.0\" y1=\"60.0\" x2=\"120.0\" y2=\"132.8\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"120.0,140.0 116.4,131.0 123.6,131.0\" fill=\"#16a34a\"/><text x=\"150.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">positive</text></svg>"
                   }
                 },
                 {
-                  "explain": "Divide by \\(m\\).",
+                  "explain": "Divide both sides of the equation by the mass.",
                   "work": "\\(\\ddot x=g-kv\\)"
                 },
                 {
-                  "explain": "Substitute the values.",
-                  "work": "\\(\\ddot x=10-\\dfrac v6\\)"
+                  "explain": "Substitute the given values of g and k.",
+                  "work": "\\(\\ddot x=10-\\dfrac{v}{6}\\)"
                 },
                 {
-                  "explain": "Terminal velocity is where the acceleration is zero.",
+                  "explain": "Terminal velocity occurs when the acceleration is zero.",
                   "work": "\\(10-\\dfrac v6=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve the equation for the terminal speed value.",
                   "work": "\\(v=60\\ \\mathrm{m\\,s^{-1}}\\)"
                 },
                 {
@@ -27080,27 +27096,27 @@
               "hint": "Separate \\(\\dfrac{dv}{dt}\\).",
               "steps": [
                 {
-                  "explain": "Write acceleration as \\(\\dfrac{dv}{dt}\\).",
+                  "explain": "Write acceleration as the rate of change of velocity.",
                   "work": "\\(\\dfrac{dv}{dt}=\\dfrac{60-v}{6}\\)"
                 },
                 {
-                  "explain": "Separate.",
+                  "explain": "Separate the variables so that time is isolated.",
                   "work": "\\(dt=\\dfrac{6\\,dv}{60-v}\\)"
                 },
                 {
-                  "explain": "Integrate from \\(v=0\\) at \\(t=0\\).",
-                  "work": "\\(t=-6\\left[\\ln(60-v)\\right]_0^v\\)"
+                  "explain": "Integrate from rest using a natural logarithm form.",
+                  "work": "\\(t=-6\\left[\\ln(60-v)\\right]_{0}^{v}\\)"
                 },
                 {
-                  "explain": "Combine the logs.",
-                  "work": "\\(t=-6\\ln\\left(1-\\dfrac{v}{60}\\right)\\ \\blacksquare\\)"
+                  "explain": "Combine the logarithms into the required single expression.",
+                  "work": "\\(t=-6\\ln\\left(1-\\dfrac{v}{60}\\right)\\)"
                 },
                 {
-                  "explain": "Half the terminal velocity is 30.",
+                  "explain": "Half the terminal velocity means a speed of thirty.",
                   "work": "\\(t=-6\\ln\\dfrac12\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the time at which it hits ground.",
                   "work": "\\(t=6\\ln2\\approx4.16\\ \\text{s}\\)"
                 }
               ],
@@ -27130,31 +27146,31 @@
               "hint": "Make \\(v\\) the subject first.",
               "steps": [
                 {
-                  "explain": "Make \\(v\\) the subject of (ii).",
-                  "work": "\\(1-\\dfrac{v}{60}=e^{-\\frac t6}\\)"
+                  "explain": "Rearrange the time formula to make the velocity subject.",
+                  "work": "\\(1-\\dfrac{v}{60}=e^{-\\dfrac t6}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(v=60\\left(1-e^{-\\frac t6}\\right)\\)"
+                  "explain": "Solve this for velocity as a function of time.",
+                  "work": "\\(v=60\\left(1-e^{-\\dfrac t6}\\right)\\)"
                 },
                 {
-                  "explain": "Integrate to get distance.",
-                  "work": "\\(x=60t+360e^{-\\frac t6}+C\\)"
+                  "explain": "Integrate velocity with respect to time to find distance.",
+                  "work": "\\(x=60t+360e^{-\\dfrac t6}+C\\)"
                 },
                 {
-                  "explain": "At \\(t=0\\), \\(x=0\\).",
+                  "explain": "The particle starts at zero distance when time is zero.",
                   "work": "\\(C=-360\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(x=60t+360\\left(e^{-\\frac t6}-1\\right)\\ \\blacksquare\\)"
+                  "explain": "Write the expression for distance fallen as required.",
+                  "work": "\\(x=60t+360\\left(e^{-\\dfrac t6}-1\\right)\\)"
                 },
                 {
-                  "explain": "The height is the distance fallen at \\(t=6\\ln2\\), where the exponential is one half.",
+                  "explain": "Substitute the landing time of six log two.",
                   "work": "\\(x=360\\ln2+360\\left(\\dfrac12-1\\right)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate to find the height of the drop.",
                   "work": "\\(x=360\\ln2-180\\approx69.5\\ \\text{m}\\)"
                 }
               ],
@@ -27201,19 +27217,27 @@
               "hint": "Use the surface.",
               "steps": [
                 {
-                  "explain": "At the surface the distance from the centre is \\(R\\).",
+                  "explain": "At the surface the distance equals the radius R.",
                   "work": "\\(x=R\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 170\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"70\" cy=\"110\" r=\"42\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"70.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre</text><line x1=\"112.0\" y1=\"110.0\" x2=\"332.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"340.0,110.0 331.0,113.6 331.0,106.4\" fill=\"#1e293b\"/><text x=\"352.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"68.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"82.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"112.0\" cy=\"110.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"112.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = R</text><circle cx=\"280.0\" cy=\"110.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 4R</text><line x1=\"225.0\" y1=\"85.0\" x2=\"181.4\" y2=\"85.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"175.0,85.0 183.0,81.8 183.0,88.2\" fill=\"#dc2626\"/><text x=\"200.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mk/x²</text></svg>"
                   }
                 },
                 {
-                  "explain": "The given force there equals \\(mg\\).",
-                  "work": "\\(\\dfrac{mk}{R^2}=mg\\)"
+                  "explain": "Set the given force equal to the weight there.",
+                  "work": "\\(\\dfrac{mk}{R^{2}}=mg\\)"
                 },
                 {
-                  "explain": "Cancel \\(m\\) and solve.",
-                  "work": "\\(k=gR^2\\ \\blacksquare\\)"
+                  "explain": "Cancel the mass from both sides of this equation.",
+                  "work": "\\(\\dfrac{k}{R^{2}}=g\\)"
+                },
+                {
+                  "explain": "Multiply through by R squared to find k.",
+                  "work": "\\(k=gR^{2}\\)"
+                },
+                {
+                  "explain": "This is the required expression for the constant.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27242,32 +27266,32 @@
               "hint": "Use \\(v\\dfrac{dv}{dx}\\).",
               "steps": [
                 {
-                  "explain": "Gravity pulls back towards the Earth, so it is negative.",
-                  "work": "\\(m\\ddot x=-\\dfrac{mgR^2}{x^2}\\)"
+                  "explain": "Apply Newton second law with gravity acting downward only.",
+                  "work": "\\(m\\ddot x=-\\dfrac{mgR^{2}}{x^{2}}\\)"
                 },
                 {
-                  "explain": "Write the acceleration as a derivative in \\(x\\).",
-                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)=-\\dfrac{gR^2}{x^2}\\)"
+                  "explain": "Write acceleration as the derivative of half v squared.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-\\dfrac{gR^{2}}{x^{2}}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\dfrac12v^2=\\dfrac{gR^2}{x}+C\\)"
+                  "explain": "Integrate both sides with respect to the distance x.",
+                  "work": "\\(\\dfrac12v^{2}=\\dfrac{gR^{2}}{x}+C\\)"
                 },
                 {
-                  "explain": "At launch \\(v=U\\) and \\(x=R\\).",
-                  "work": "\\(C=\\dfrac{U^2}{2}-gR\\)"
+                  "explain": "Use speed U at the surface to find C.",
+                  "work": "\\(C=\\dfrac{U^{2}}{2}-gR\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(v^2=\\dfrac{2gR^2}{x}+U^2-2gR\\ \\blacksquare\\)"
+                  "explain": "Multiply by two to get the required result.",
+                  "work": "\\(v^{2}=\\dfrac{2gR^{2}}{x}+U^{2}-2gR\\)"
                 },
                 {
-                  "explain": "The rocket never stops if \\(v^2\\) stays positive for very large \\(x\\).",
-                  "work": "\\(U^2-2gR\\ge0\\)"
+                  "explain": "The rocket escapes if speed squared stays positive forever.",
+                  "work": "\\(U^{2}-2gR\\ge0\\)"
                 },
                 {
-                  "explain": "So the escape velocity is",
-                  "work": "\\(\\sqrt{2gR}\\)"
+                  "explain": "So the smallest launch speed for escape is this.",
+                  "work": "\\(U=\\sqrt{2gR}\\)"
                 }
               ],
               "keyPoints": [
@@ -27296,26 +27320,26 @@
               "hint": "Set \\(v=0\\); height is measured from the surface.",
               "steps": [
                 {
-                  "explain": "Square the launch speed.",
-                  "work": "\\(U^2=\\dfrac{3gR}{2}\\)"
-                },
-                {
-                  "explain": "Substitute into (ii).",
-                  "work": "\\(v^2=\\dfrac{2gR^2}{x}-\\dfrac{gR}{2}\\)"
-                },
-                {
-                  "explain": "At the maximum height \\(v=0\\).",
-                  "work": "\\(\\dfrac{2gR^2}{x}=\\dfrac{gR}{2}\\)",
+                  "explain": "Square the given launch velocity to use it here.",
+                  "work": "\\(U^{2}=\\dfrac{3gR}{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 170\" width=\"100%\" height=\"auto\" style=\"max-width:370px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"70\" cy=\"110\" r=\"42\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><circle cx=\"70.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"70.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre</text><line x1=\"112.0\" y1=\"110.0\" x2=\"332.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"340.0,110.0 331.0,113.6 331.0,106.4\" fill=\"#1e293b\"/><text x=\"352.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"68.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"82.0\" y=\"92.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"112.0\" cy=\"110.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"112.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = R</text><circle cx=\"280.0\" cy=\"110.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"280.0\" y=\"132.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 4R</text><line x1=\"225.0\" y1=\"85.0\" x2=\"181.4\" y2=\"85.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"175.0,85.0 183.0,81.8 183.0,88.2\" fill=\"#dc2626\"/><text x=\"200.0\" y=\"74.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mk/x²</text></svg>"
                   }
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Substitute into the velocity formula from part two.",
+                  "work": "\\(v^{2}=\\dfrac{2gR^{2}}{x}-\\dfrac{gR}{2}\\)"
+                },
+                {
+                  "explain": "At maximum height the rocket momentarily stops moving.",
+                  "work": "\\(\\dfrac{2gR^{2}}{x}=\\dfrac{gR}{2}\\)"
+                },
+                {
+                  "explain": "Solve for the distance from the centre of earth.",
                   "work": "\\(x=4R\\)"
                 },
                 {
-                  "explain": "Height is measured from the surface.",
+                  "explain": "Subtract the radius to find height above the surface.",
                   "work": "\\(4R-R=3R\\)"
                 },
                 {
@@ -27354,35 +27378,35 @@
               "hint": "Separate \\(\\dfrac{dx}{dt}\\) and use \\(x=4R\\sin^2\\theta\\).",
               "steps": [
                 {
-                  "explain": "Put the expression from (iii) over one denominator.",
-                  "work": "\\(v^2=\\dfrac{4gR^2-gRx}{2x}\\)"
+                  "explain": "Put the launch speed into the velocity formula first.",
+                  "work": "\\(v^{2}=\\dfrac{4gR^{2}-gRx}{2x}\\)"
                 },
                 {
-                  "explain": "The rocket is rising, so take the positive root.",
-                  "work": "\\(v=\\dfrac{\\sqrt{4gR^2-gRx}}{\\sqrt{2x}}\\ \\blacksquare\\)"
+                  "explain": "Take the positive root since the rocket is rising.",
+                  "work": "\\(v=\\dfrac{\\sqrt{4gR^{2}-gRx}}{\\sqrt{2x}}\\)"
                 },
                 {
-                  "explain": "Turn \\(v=\\dfrac{dx}{dt}\\) over and integrate from the surface to the top.",
-                  "work": "\\(t=\\sqrt{\\dfrac{2}{gR}}\\int_R^{4R}\\sqrt{\\dfrac{x}{4R-x}}\\,dx\\)"
+                  "explain": "Write time as an integral of the reciprocal speed.",
+                  "work": "\\(t=\\sqrt{\\dfrac{2}{gR}}\\int_{R}^{4R}\\sqrt{\\dfrac{x}{4R-x}}\\,dx\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(x=4R\\sin^2\\theta,\\quad dx=8R\\sin\\theta\\cos\\theta\\,d\\theta\\)"
+                  "explain": "Use a sine squared substitution for this square root.",
+                  "work": "\\(x=4R\\sin^{2}\\theta,\\quad dx=8R\\sin\\theta\\cos\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Change the limits.",
-                  "work": "\\(x=R\\Rightarrow\\theta=\\dfrac{\\pi}{6},\\quad x=4R\\Rightarrow\\theta=\\dfrac{\\pi}{2}\\)"
+                  "explain": "Change both limits of the integral to angles.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{6}\\ \\text{to}\\ \\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "The root becomes \\(\\tan\\theta\\), so the integrand simplifies.",
-                  "work": "\\(t=8R\\sqrt{\\dfrac{2}{gR}}\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\sin^2\\theta\\,d\\theta\\)"
+                  "explain": "Simplify the integrand after substituting everything into it.",
+                  "work": "\\(t=8R\\sqrt{\\dfrac{2}{gR}}\\int_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{2}}\\sin^{2}\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Integrate using the double angle.",
-                  "work": "\\(\\left[\\dfrac\\theta2-\\dfrac{\\sin2\\theta}{4}\\right]_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}=\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{8}\\)"
+                  "explain": "Evaluate the integral using the double angle identity.",
+                  "work": "\\(\\left[\\dfrac\\theta2-\\dfrac{\\sin2\\theta}{4}\\right]_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{2}}=\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{8}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the product to get the total time taken.",
                   "work": "\\(t=\\sqrt{\\dfrac{2R}{g}}\\left(\\dfrac{4\\pi}{3}+\\sqrt3\\right)\\)"
                 }
               ],

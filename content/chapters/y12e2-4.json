@@ -4293,23 +4293,23 @@
           "hint": "Eliminate \\(\\lambda\\).",
           "steps": [
             {
-              "explain": "Write the two components of the line.",
+              "explain": "Write both coordinates of the line using the parameter.",
               "work": "\\(x=2+3\\lambda,\\quad y=1-4\\lambda\\)"
             },
             {
-              "explain": "Make \\(\\lambda\\) the subject of the first.",
+              "explain": "Solve the first equation to make lambda the subject.",
               "work": "\\(\\lambda=\\dfrac{x-2}{3}\\)"
             },
             {
-              "explain": "Substitute into the second.",
+              "explain": "Substitute this into the equation for the y coordinate.",
               "work": "\\(y=1-\\dfrac{4(x-2)}{3}\\)"
             },
             {
-              "explain": "Multiply by 3.",
+              "explain": "Multiply every term by three to clear the fraction.",
               "work": "\\(3y=3-4x+8\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Move all terms to one side of the equation.",
               "work": "\\(4x+3y-11=0\\)"
             },
             {
@@ -10311,20 +10311,24 @@
               "hint": "Substitute the coordinates.",
               "steps": [
                 {
-                  "explain": "A point lies on a plane if its coordinates satisfy the equation.",
+                  "explain": "Read the coordinates of the point to be tested.",
                   "work": "\\(A(1,3,-2)\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute them into the left side of the plane.",
                   "work": "\\(4(1)-12(3)+3(-2)+38\\)"
                 },
                 {
-                  "explain": "Evaluate each term.",
+                  "explain": "Work out each of the products in turn carefully.",
                   "work": "\\(4-36-6+38\\)"
                 },
                 {
-                  "explain": "The total is zero, so \\(A\\) is on the plane.",
-                  "work": "\\(0\\ \\blacksquare\\)"
+                  "explain": "Add them and see the result equals zero exactly.",
+                  "work": "\\(0\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "So the point satisfies the equation of the plane.",
+                  "work": "\\(A\\ \\text{lies on the plane}\\)"
                 }
               ],
               "keyPoints": [
@@ -10353,16 +10357,24 @@
               "hint": "Point plus direction.",
               "steps": [
                 {
-                  "explain": "The direction of \\(AC\\) is end minus start.",
+                  "explain": "Subtract the coordinates of A from those of C.",
                   "work": "\\(\\overrightarrow{AC}=(31-1,\\ 17-3,\\ 14+2)\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify each component of the direction vector found.",
                   "work": "\\(\\overrightarrow{AC}=(30,14,16)\\)"
                 },
                 {
-                  "explain": "The line passes through \\(A\\).",
-                  "work": "\\(\\underset{\\sim}{r}=(1,3,-2)+\\lambda(30,14,16)\\ \\blacksquare\\)"
+                  "explain": "A line passes through a point along a direction.",
+                  "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
+                },
+                {
+                  "explain": "Use point A and the direction vector AC here.",
+                  "work": "\\(\\underset{\\sim}{r}=(1,3,-2)+\\lambda(30,14,16)\\)"
+                },
+                {
+                  "explain": "This is the required equation of the line AC.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10391,34 +10403,34 @@
               "hint": "Use different parameters for the two lines.",
               "steps": [
                 {
-                  "explain": "At \\(E\\) both line equations give the same point. Use different parameters.",
+                  "explain": "Equate general points of the two lines together.",
                   "work": "\\((1+30\\lambda,\\ 3+14\\lambda)=(7+18\\mu,\\ 11-2\\mu)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
                 },
                 {
-                  "explain": "Simplify the first equation.",
+                  "explain": "Simplify the equation from the first coordinate by six.",
                   "work": "\\(5\\lambda-3\\mu=1\\)"
                 },
                 {
-                  "explain": "Simplify the second.",
+                  "explain": "Simplify the equation from the second coordinate by two.",
                   "work": "\\(7\\lambda+\\mu=4\\)"
                 },
                 {
-                  "explain": "Solve: multiply the second by 3 and add.",
-                  "work": "\\(26\\lambda=13\\ \\Rightarrow\\ \\lambda=\\dfrac12\\)"
+                  "explain": "Eliminate mu by tripling the second and adding them.",
+                  "work": "\\(26\\lambda=13,\\quad\\lambda=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Find \\(\\mu\\).",
+                  "explain": "Substitute back to find the value of mu.",
                   "work": "\\(\\mu=4-\\dfrac72=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Check the third components agree.",
+                  "explain": "Check the third coordinate agrees for these two values.",
                   "work": "\\(-2+16\\times\\dfrac12=6=22-32\\times\\dfrac12\\)"
                 },
                 {
-                  "explain": "Substitute \\(\\lambda\\) into the line \\(AC\\).",
+                  "explain": "Substitute lambda into the line AC to find E.",
                   "work": "\\(E=(16,10,6)\\)"
                 },
                 {
@@ -10457,20 +10469,24 @@
               "hint": "Dot the direction vectors.",
               "steps": [
                 {
-                  "explain": "Perpendicular lines have direction vectors with zero dot product.",
-                  "work": "\\(\\overrightarrow{AC}\\cdot(18,-2,-32)\\)"
+                  "explain": "Write the direction vectors of the two diagonal lines.",
+                  "work": "\\(\\overrightarrow{AC}=(30,14,16),\\quad\\overrightarrow{BD}\\parallel(18,-2,-32)\\)"
                 },
                 {
-                  "explain": "Multiply matching components.",
+                  "explain": "Take the scalar product by multiplying matching components.",
                   "work": "\\(30\\times18+14\\times(-2)+16\\times(-32)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Work out each product and then add them up.",
                   "work": "\\(540-28-512=0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(AC\\perp BD\\ \\blacksquare\\)"
+                  "explain": "A zero scalar product means the lines are perpendicular.",
+                  "work": "\\(AC\\perp BD\\)"
+                },
+                {
+                  "explain": "This proves that the two diagonals meet at right angles.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10499,16 +10515,24 @@
               "hint": "Average the end points.",
               "steps": [
                 {
-                  "explain": "The midpoint is the average of the end points.",
+                  "explain": "The midpoint is the average of the two endpoints.",
                   "work": "\\(M=\\dfrac{A+C}{2}\\)"
                 },
                 {
-                  "explain": "Average each coordinate.",
+                  "explain": "Substitute the coordinates of A and C into this.",
                   "work": "\\(\\left(\\dfrac{1+31}{2},\\ \\dfrac{3+17}{2},\\ \\dfrac{-2+14}{2}\\right)\\)"
                 },
                 {
-                  "explain": "This is \\(E\\).",
-                  "work": "\\((16,10,6)\\ \\blacksquare\\)"
+                  "explain": "Work out each of the three fractions in turn.",
+                  "work": "\\((16,10,6)\\)"
+                },
+                {
+                  "explain": "Compare with the point E found in part c.",
+                  "work": "\\(M=E\\)"
+                },
+                {
+                  "explain": "So E is the midpoint of the diagonal AC.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10537,27 +10561,27 @@
               "hint": "Compare the diagonal lengths.",
               "steps": [
                 {
-                  "explain": "\\(E\\) is the midpoint of both diagonals, so they bisect each other: \\(ABCD\\) is a parallelogram.",
-                  "work": "\\(\\text{by (e) and the given fact}\\)",
+                  "explain": "Both diagonals share this midpoint so they bisect each other.",
+                  "work": "\\(\\text{parallelogram}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
                 },
                 {
-                  "explain": "The diagonals are also perpendicular, so it is a rhombus.",
-                  "work": "\\(\\text{by (d)}\\)"
+                  "explain": "Perpendicular diagonals then make the figure a rhombus.",
+                  "work": "\\(AC\\perp BD\\)"
                 },
                 {
-                  "explain": "Find the squared length of \\(AC\\).",
-                  "work": "\\(30^2+14^2+16^2=1352\\)"
+                  "explain": "Find the squared length of the first diagonal vector.",
+                  "work": "\\(30^{2}+14^{2}+16^{2}=1352\\)"
                 },
                 {
-                  "explain": "Find the squared length of \\(BD\\).",
-                  "work": "\\(18^2+2^2+32^2=1352\\)"
+                  "explain": "Find the squared length of the second diagonal vector.",
+                  "work": "\\(18^{2}+2^{2}+32^{2}=1352\\)"
                 },
                 {
-                  "explain": "A rhombus with equal diagonals is a square.",
-                  "work": "\\(ABCD\\ \\text{is a square}\\ \\blacksquare\\)"
+                  "explain": "Equal diagonals turn the rhombus into a square shape.",
+                  "work": "\\(ABCD\\ \\text{is a square}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10586,26 +10610,30 @@
               "hint": "Project \\(AF\\) onto \\(AC\\).",
               "steps": [
                 {
-                  "explain": "Join \\(A\\) to \\(F\\).",
-                  "work": "\\(\\overrightarrow{AF}=(23,-17,14)\\)"
-                },
-                {
-                  "explain": "Find how far along \\(AC\\) the foot of the perpendicular is.",
-                  "work": "\\(\\lambda=\\dfrac{\\overrightarrow{AF}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AC}|^2}\\)"
-                },
-                {
-                  "explain": "Compute.",
-                  "work": "\\(\\lambda=\\dfrac{690-238+224}{1352}=\\dfrac{676}{1352}=\\dfrac12\\)"
-                },
-                {
-                  "explain": "So the foot of the perpendicular is \\(E\\).",
-                  "work": "\\(\\overrightarrow{EF}=(24-16,\\ -14-10,\\ 12-6)=(8,-24,6)\\)",
+                  "explain": "Find the vector from A to the outside point F.",
+                  "work": "\\(\\overrightarrow{AF}=(23,-17,14)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
                 },
                 {
-                  "explain": "The distance is the length of \\(EF\\).",
+                  "explain": "The closest point on the line uses a projection parameter.",
+                  "work": "\\(\\lambda=\\dfrac{\\overrightarrow{AF}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AC}|^{2}}\\)"
+                },
+                {
+                  "explain": "Substitute the scalar product and the squared length.",
+                  "work": "\\(\\lambda=\\dfrac{690-238+224}{1352}\\)"
+                },
+                {
+                  "explain": "Simplify the fraction to find the parameter value.",
+                  "work": "\\(\\lambda=\\dfrac{676}{1352}=\\dfrac12\\)"
+                },
+                {
+                  "explain": "The foot of the perpendicular is then point E.",
+                  "work": "\\((16,10,6)\\)"
+                },
+                {
+                  "explain": "Find the distance from F to that foot point.",
                   "work": "\\(\\sqrt{64+576+36}=\\sqrt{676}=26\\)"
                 },
                 {
@@ -10644,27 +10672,31 @@
               "hint": "Find a direction with zero dot product with both diagonals.",
               "steps": [
                 {
-                  "explain": "Let the direction be \\((p,q,r)\\), perpendicular to both diagonals.",
-                  "work": "\\(30p+14q+16r=0,\\quad18p-2q-32r=0\\)"
-                },
-                {
-                  "explain": "Halve both equations.",
-                  "work": "\\(15p+7q+8r=0,\\quad9p-q-16r=0\\)"
-                },
-                {
-                  "explain": "Make \\(q\\) the subject of the second and substitute.",
-                  "work": "\\(q=9p-16r\\ \\Rightarrow\\ 78p=104r\\)"
-                },
-                {
-                  "explain": "So \\(p\\) and \\(r\\) are in the ratio 4 to 3.",
-                  "work": "\\(p=4,\\ r=3,\\ q=-12\\)"
-                },
-                {
-                  "explain": "The line goes through \\(E\\).",
-                  "work": "\\(\\underset{\\sim}{r}=(16,10,6)+\\lambda(4,-12,3)\\)",
+                  "explain": "Let the direction be p, q and r, and test it.",
+                  "work": "\\(30p+14q+16r=0,\\quad18p-2q-32r=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
+                },
+                {
+                  "explain": "Divide each equation by two to simplify them.",
+                  "work": "\\(15p+7q+8r=0,\\quad9p-q-16r=0\\)"
+                },
+                {
+                  "explain": "Make q the subject of the second equation here.",
+                  "work": "\\(q=9p-16r\\)"
+                },
+                {
+                  "explain": "Substitute into the first and simplify the result.",
+                  "work": "\\(78p=104r\\)"
+                },
+                {
+                  "explain": "Choose convenient whole numbers satisfying this ratio.",
+                  "work": "\\(p=4,\\ r=3,\\ q=-12\\)"
+                },
+                {
+                  "explain": "Write the line through E with this direction.",
+                  "work": "\\(\\underset{\\sim}{r}=(16,10,6)+\\lambda(4,-12,3)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10702,23 +10734,27 @@
               "hint": "Find \\(\\lambda\\).",
               "steps": [
                 {
-                  "explain": "\\(F\\) is on the line if one value of \\(\\lambda\\) fits all three coordinates.",
-                  "work": "\\(16+4\\lambda=24\\ \\Rightarrow\\ \\lambda=2\\)"
-                },
-                {
-                  "explain": "Check the second coordinate.",
-                  "work": "\\(10-12\\times2=-14\\)"
-                },
-                {
-                  "explain": "Check the third.",
-                  "work": "\\(6+3\\times2=12\\)"
-                },
-                {
-                  "explain": "All match, so \\(F\\) lies on the line.",
-                  "work": "\\(F=(24,-14,12)\\ \\blacksquare\\)",
+                  "explain": "Find the parameter from the first coordinate of F.",
+                  "work": "\\(16+4\\lambda=24,\\quad\\lambda=2\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
+                },
+                {
+                  "explain": "Check the second coordinate with this parameter value.",
+                  "work": "\\(10-12\\times2=-14\\)"
+                },
+                {
+                  "explain": "Check the third coordinate with the same value too.",
+                  "work": "\\(6+3\\times2=12\\)"
+                },
+                {
+                  "explain": "All three coordinates agree with the point given.",
+                  "work": "\\(F=(24,-14,12)\\)"
+                },
+                {
+                  "explain": "So F lies on the perpendicular line through E.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -10747,23 +10783,27 @@
               "hint": "Base area times height over 3.",
               "steps": [
                 {
-                  "explain": "The pyramid has the square \\(ABCD\\) as base and apex \\(F\\).",
-                  "work": "\\(V=\\dfrac13\\times\\text{base area}\\times\\text{height}\\)"
-                },
-                {
-                  "explain": "The area of a square is half the diagonal squared.",
-                  "work": "\\(\\dfrac{1352}{2}=676\\)"
-                },
-                {
-                  "explain": "\\(EF\\) is perpendicular to both diagonals, so it is the height.",
-                  "work": "\\(h=|EF|=26\\)",
+                  "explain": "A pyramid volume is one third base times height.",
+                  "work": "\\(V=\\dfrac13\\times\\text{base area}\\times\\text{height}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 310\" width=\"100%\" height=\"auto\" style=\"max-width:440px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"15.0,100.0 330.0,8.0 430.0,215.0 160.0,300.0\" fill=\"#d1d5db\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"360.0\" y1=\"122.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"285.0\" y1=\"242.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"95.0\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"230.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"285.0\" y2=\"242.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"227.0\" y2=\"176.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"227.0\" cy=\"176.0\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><circle cx=\"95.0\" cy=\"230.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"170.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"159.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"360.0\" cy=\"122.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"373.0\" y=\"122.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"285.0\" cy=\"242.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"297.0\" y=\"250.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><circle cx=\"190.0\" cy=\"20.0\" r=\"3\" fill=\"#1e293b\"/><text x=\"203.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text></svg>"
                   }
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(V=\\dfrac13\\times676\\times26=\\dfrac{17576}{3}\\)"
+                  "explain": "The square area is half the squared diagonal length.",
+                  "work": "\\(\\dfrac{1352}{2}=676\\)"
+                },
+                {
+                  "explain": "The height is the distance from F to E.",
+                  "work": "\\(h=|EF|=26\\)"
+                },
+                {
+                  "explain": "Substitute the area and height into the formula.",
+                  "work": "\\(V=\\dfrac13\\times676\\times26\\)"
+                },
+                {
+                  "explain": "Multiply the numbers to get the volume required.",
+                  "work": "\\(V=\\dfrac{17576}{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -25527,16 +25567,24 @@
           "hint": "Square each component.",
           "steps": [
             {
-              "explain": "The magnitude is the square root of the sum of the squared components.",
-              "work": "\\(\\sqrt{3^2+(-2)^2+1^2}\\)"
+              "explain": "The magnitude is the root of summed squares here.",
+              "work": "\\(\\sqrt{a^{2}+b^{2}+c^{2}}\\)"
             },
             {
-              "explain": "Square each.",
-              "work": "\\(9+4+1=14\\)"
+              "explain": "Substitute the three components of the given vector.",
+              "work": "\\(\\sqrt{3^{2}+(-2)^{2}+1^{2}}\\)"
             },
             {
-              "explain": "So",
+              "explain": "Square each of the three numbers inside the root.",
+              "work": "\\(\\sqrt{9+4+1}\\)"
+            },
+            {
+              "explain": "Add the squares together to finish the calculation.",
               "work": "\\(\\sqrt{14}\\)"
+            },
+            {
+              "explain": "This is the length of the vector in space.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{14}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
