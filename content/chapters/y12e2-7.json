@@ -7694,20 +7694,24 @@
           "hint": "Simple harmonic motion means \\(\\ddot x=-n^{2}(x-x_{0})\\). To get acceleration from \\(v^{2}\\) as a function of \\(x\\), use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
           "steps": [
             {
-              "explain": "Acceleration in terms of \\(x\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
-              "work": "\\(\\dfrac12v^{2}=\\dfrac12\\left(-9x^{2}+18x+27\\right)\\)"
+              "explain": "The speed is given in terms of position, so use this form of acceleration.",
+              "work": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\).",
-              "work": "\\(\\begin{aligned}\\ddot x&=\\dfrac12(-18x+18)=-9x+9\\end{aligned}\\)"
+              "explain": "Halve the given expression first for this question.",
+              "work": "\\(\\dfrac12v^2=\\dfrac12(-9x^2+18x+27)\\)"
             },
             {
-              "explain": "Factor to match \\(-n^{2}(x-x_{0})\\).",
-              "work": "\\(\\begin{aligned}\\ddot x&=-9(x-1)=-3^{2}(x-1)\\end{aligned}\\)"
+              "explain": "Differentiate with respect to position for this question.",
+              "work": "\\(\\ddot x=\\dfrac12(-18x+18)=-9x+9\\)"
             },
             {
-              "explain": "This is \\(\\ddot x=-n^{2}(x-x_{0})\\) with \\(n=3\\) and \\(x_{0}=1\\): simple harmonic motion about \\(x=1\\).",
-              "work": ""
+              "explain": "Factorise to show the required form.",
+              "work": "\\(\\ddot x=-9(x-1)=-3^2(x-1)\\)"
+            },
+            {
+              "explain": "This has the form of simple harmonic motion about a centre.",
+              "work": "\\(\\ddot x=-n^2(x-x_0),\\ n=3,\\ x_0=1\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -7740,23 +7744,27 @@
           "hint": "Centre: where \\(\\ddot x=0\\). The particle momentarily stops at the extremes, so solve \\(v^{2}=0\\); the amplitude is HALF the distance between the two extremes (or the distance from the centre to an extreme).",
           "steps": [
             {
-              "explain": "From \\(\\ddot x=-9(x-1)\\): the centre is where \\(\\ddot x=0\\), so \\(x=1\\).",
-              "work": "\\(x_{0}=1\\)"
+              "explain": "The centre of the motion is read from the acceleration equation.",
+              "work": "\\(\\ddot x=-9(x-1)\\Rightarrow x=1\\)"
             },
             {
-              "explain": "Extremes: set \\(v^{2}=0\\) and factor.",
-              "work": "\\(\\begin{aligned}-9x^{2}+18x+27&=0\\\\ x^{2}-2x-3&=0\\Rightarrow(x-3)(x+1)=0\\\\ x&=-1\\ \\text{or}\\ x=3\\end{aligned}\\)"
+              "explain": "The particle stops momentarily at the two ends of its path.",
+              "work": "\\(v^2=0\\)"
             },
             {
-              "explain": "Amplitude = distance from the centre to an extreme, i.e. half the total range.",
-              "work": "\\(\\begin{aligned}\\mathit{a}&=3-1=2\\ \\ \\left(=\\dfrac{3-(-1)}{2}\\right)\\end{aligned}\\)"
+              "explain": "Set the expression to zero and divide by negative nine.",
+              "work": "\\(x^2-2x-3=0\\)"
+            },
+            {
+              "explain": "Factorise to find both end points.",
+              "work": "\\((x-3)(x+1)=0\\Rightarrow x=-1,\\ 3\\)"
+            },
+            {
+              "explain": "The amplitude is the distance from the centre to an end point.",
+              "work": "\\(a=3-1=2\\)"
             },
             {
               "explain": "Why not the others: B uses the full range \\(4\\). C takes an extreme as the centre. D uses the midpoint of the wrong values.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7790,27 +7798,27 @@
           "hint": "For SHM the acceleration \\(\\ddot x=-9(x-1)\\) is largest at the EXTREMES of the motion (where \\(v=0\\)), and zero at the centre. Evaluate \\(\\ddot x\\) at \\(x=-1\\) and \\(x=3\\).",
           "steps": [
             {
-              "explain": "Acceleration formula (part (i)): \\(\\ddot x=-9(x-1)\\). Extremes are \\(x=-1\\) and \\(x=3\\) (part (ii)).",
-              "work": ""
+              "explain": "Acceleration was found in the first part.",
+              "work": "\\(\\ddot x=-9(x-1)\\)"
             },
             {
-              "explain": "At \\(x=-1\\).",
-              "work": "\\(\\begin{aligned}\\ddot x&=-9(-1-1)=18\\end{aligned}\\)"
+              "explain": "Its size is largest when the particle is furthest from the centre, at the ends.",
+              "work": "\\(x=-1\\ \\text{or}\\ x=3\\)"
             },
             {
-              "explain": "At \\(x=3\\).",
-              "work": "\\(\\begin{aligned}\\ddot x&=-9(3-1)=-18\\end{aligned}\\)"
+              "explain": "Substitute the left end of the motion.",
+              "work": "\\(\\ddot x=-9(-1-1)=18\\)"
             },
             {
-              "explain": "The largest value (maximum, taking direction into account) is \\(+18\\), at \\(x=-1\\). (The greatest MAGNITUDE \\(18\\) occurs at both ends; at \\(x=3\\) it points the other way.)",
-              "work": "\\(\\ddot x_{\\max}=18\\ ms^{-2}\\ \\text{at}\\ x=-1\\)"
+              "explain": "Substitute the right end of the motion.",
+              "work": "\\(\\ddot x=-9(3-1)=-18\\)"
+            },
+            {
+              "explain": "The greatest value of the acceleration is the positive one.",
+              "work": "\\(\\ddot x_{\\max}=18\\ \\text{ms}^{-2}\\ \\text{at}\\ x=-1\\)"
             },
             {
               "explain": "Why not the others: B gives the magnitude at the wrong end (there \\(\\ddot x=-18\\)). C is the value of \\(n^{2}\\) at the centre (but \\(\\ddot x=0\\) there). D uses \\(9\\times3\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19652,27 +19660,31 @@
           "hint": "For motion in terms of \\(x\\) and \\(v\\) use \\(\\ddot x=v\\dfrac{dv}{dx}\\). The resistance ACTS AGAINST the motion, so the force is NEGATIVE: \\(m\\ddot x=-3m(v+v^{2})\\). Then separate variables (\\(v\\) on one side, \\(x\\) on the other).",
           "steps": [
             {
-              "explain": "Newton's second law; resistance opposes motion (negative).",
-              "work": "\\(m\\ddot x=-3m(v+v^{2})\\ \\Rightarrow\\ \\ddot x=-3v(1+v)\\)"
+              "explain": "Newton's law: the only horizontal force is resistance, which opposes the motion.",
+              "work": "\\(m\\ddot x=-3m(v+v^2)\\)"
             },
             {
-              "explain": "Replace \\(\\ddot x\\) by \\(v\\dfrac{dv}{dx}\\) (we want \\(x\\) in terms of \\(v\\)).",
-              "work": "\\(v\\dfrac{dv}{dx}=-3v(1+v)\\)"
+              "explain": "Cancel the mass and factorise for this question.",
+              "work": "\\(\\ddot x=-3v(1+v)\\)"
             },
             {
-              "explain": "Cancel \\(v\\) (\\(v\\neq0\\)) and separate the variables.",
-              "work": "\\(\\begin{aligned}\\dfrac{dv}{dx}&=-3(1+v)\\\\ dx&=-\\dfrac{1}{3}\\cdot\\dfrac{1}{1+v}\\,dv\\end{aligned}\\)"
+              "explain": "We want displacement in terms of velocity, so use this form of acceleration.",
+              "work": "\\(\\ddot x=v\\dfrac{dv}{dx}\\)"
             },
             {
-              "explain": "Integrate both sides.",
-              "work": "\\(x=-\\dfrac13\\displaystyle\\int\\dfrac{1}{1+v}\\,dv\\)"
+              "explain": "Substitute and divide both sides by the speed.",
+              "work": "\\(\\dfrac{dv}{dx}=-3(1+v)\\)"
+            },
+            {
+              "explain": "Turn the derivative upside down to get the rate of change of displacement.",
+              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{1}{3(1+v)}\\)"
+            },
+            {
+              "explain": "Integrate with respect to velocity for this question.",
+              "work": "\\(x=-\\dfrac13\\int\\dfrac{1}{1+v}\\,dv\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign (resistance is negative). C and D keep the factor \\(v\\) in the denominator, which only happens if you forget to cancel \\(v\\) (the left side \\(v\\dfrac{dv}{dx}\\) already contained it).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22737,23 +22749,27 @@
           "hint": "Terminal velocity means the acceleration is \\(0\\): the resistance force EQUALS the weight. Write \\(mg-\\dfrac{1}{40}mv^{2}=m\\ddot x\\), set \\(\\ddot x=0\\), and solve for \\(v\\).",
           "steps": [
             {
-              "explain": "Forces (down positive): weight \\(mg\\) down, resistance \\(\\dfrac{1}{40}mv^{2}\\) up.",
-              "work": "\\(m\\ddot x=mg-\\dfrac{1}{40}mv^{2}\\)"
+              "explain": "Take downwards as positive. Gravity pulls down and the resistance acts upwards.",
+              "work": "\\(m\\ddot x=mg-\\dfrac{1}{40}mv^2\\)"
             },
             {
-              "explain": "Terminal velocity: \\(\\ddot x=0\\).",
-              "work": "\\(\\begin{aligned}0&=mg-\\dfrac{1}{40}mv^{2}\\\\ v^{2}&=40g=40\\times9.8=392\\end{aligned}\\)"
+              "explain": "Terminal velocity is the speed at which the acceleration becomes zero.",
+              "work": "\\(0=mg-\\dfrac{1}{40}mv^2\\)"
             },
             {
-              "explain": "Take the positive root (speed).",
-              "work": "\\(v_T=\\sqrt{392}=14\\sqrt2\\approx19.8\\ ms^{-1}\\)"
+              "explain": "Divide both sides by the mass and rearrange for the square of the speed.",
+              "work": "\\(v^2=40g\\)"
+            },
+            {
+              "explain": "Substitute the given value of gravity.",
+              "work": "\\(v^2=40\\times9.8=392\\)"
+            },
+            {
+              "explain": "Take the positive square root since this is a speed.",
+              "work": "\\(v=\\sqrt{392}=14\\sqrt2\\approx19.8\\ \\text{ms}^{-1}\\)"
             },
             {
               "explain": "Why not the others: B is \\(\\sqrt{784}\\) (forgetting the \\(\\dfrac{1}{40}\\)). C is just \\(g\\) (the numerical value of the acceleration, not a speed). D is the constant \\(40\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22829,28 +22845,32 @@
           "hint": "The answer is in terms of the DISPLACEMENT \\(x_{B}\\) and the VELOCITY \\(v_{B}\\) (not time), so use \\(\\ddot x=v\\dfrac{dv}{dx}\\). Separate variables, then use the trick \\(\\dfrac{-kv}{g-kv}=\\dfrac{(g-kv)-g}{g-kv}=1-\\dfrac{g}{g-kv}\\) to make the integral easy.",
           "steps": [
             {
-              "explain": "Replace \\(\\ddot x\\) by \\(v_{B}\\dfrac{dv_{B}}{dx}\\) and separate the variables.",
-              "work": "\\(\\begin{aligned}v_{B}\\dfrac{dv_{B}}{dx}&=g-kv_{B}\\\\ \\dfrac{v_{B}\\,dv_{B}}{g-kv_{B}}&=dx\\end{aligned}\\)"
+              "explain": "We need distance in terms of velocity, so write the acceleration this way.",
+              "work": "\\(v_B\\dfrac{dv_B}{dx}=g-kv_B\\)"
             },
             {
-              "explain": "Multiply both sides by \\(-k\\) so the numerator becomes \\(-kv_{B}=(g-kv_{B})-g\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{-kv_{B}\\,dv_{B}}{g-kv_{B}}&=-k\\,dx\\\\ \\dfrac{(g-kv_{B})-g}{g-kv_{B}}\\,dv_{B}&=-k\\,dx\\\\ \\left(1-\\dfrac{g}{g-kv_{B}}\\right)dv_{B}&=-k\\,dx\\end{aligned}\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(dx=\\dfrac{v_B}{g-kv_B}\\,dv_B\\)"
             },
             {
-              "explain": "Integrate. \\(\\displaystyle\\int\\dfrac{g}{g-kv_{B}}dv_{B}=-\\dfrac gk\\ln(g-kv_{B})\\), so subtracting it adds \\(\\dfrac gk\\ln(g-kv_{B})\\).",
-              "work": "\\(\\begin{aligned}v_{B}+\\dfrac gk\\ln(g-kv_{B})&=-kx+C\\end{aligned}\\)"
+              "explain": "Multiply by \\(-k\\) and rewrite the top as the bottom minus \\(g\\).",
+              "work": "\\(-k\\,dx=\\left(1-\\dfrac{g}{g-kv_B}\\right)dv_B\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\) when \\(v_{B}=u\\).",
-              "work": "\\(\\begin{aligned}C&=u+\\dfrac gk\\ln(g-ku)\\end{aligned}\\)"
+              "explain": "Integrate both sides for this question.",
+              "work": "\\(-kx+C=v_B+\\dfrac gk\\ln(g-kv_B)\\)"
             },
             {
-              "explain": "Substitute \\(C\\) and rearrange so that the \\(x\\) term is alone.",
-              "work": "\\(\\begin{aligned}kx&=u-v_{B}+\\dfrac gk\\ln(g-ku)-\\dfrac gk\\ln(g-kv_{B})\\\\ kx&=u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\end{aligned}\\)"
+              "explain": "Use the starting condition: zero distance when the speed is \\(u\\).",
+              "work": "\\(C=u+\\dfrac gk\\ln(g-ku)\\)"
             },
             {
-              "explain": "Divide by \\(k\\).",
-              "work": "\\(x_{B}=\\dfrac1k\\left[u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\right]\\ \\text{ as required}\\)"
+              "explain": "Rearrange and combine the logarithms for this question.",
+              "work": "\\(kx=u-v_B+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_B}\\right)\\)"
+            },
+            {
+              "explain": "Divide by \\(k\\) to obtain the required expression.",
+              "work": "\\(x_B=\\dfrac1k\\left[u-v_B+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_B}\\right)\\right]\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22877,28 +22897,32 @@
           "hint": "When \\(B\\) catches \\(A\\) they are at the SAME position: \\(x_{A}=x_{B}\\). Use the formula from (ii) for both particles (for \\(A\\) use \\(u=0\\)), then substitute the result of (i). When \\(B\\) overtakes from behind, B is travelling at least as fast as A at that moment.",
           "steps": [
             {
-              "explain": "Displacement of \\(A\\): same formula as (ii) with \\(u=0\\) (\\(A\\) is dropped from rest) and \\(v_{A}\\) in place of \\(v_{B}\\).",
-              "work": "\\(x_{A}=\\dfrac1k\\left[-v_{A}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{A}}\\right]\\)"
+              "explain": "Particle \\(A\\) is dropped, so put zero initial speed into the previous result.",
+              "work": "\\(x_A=\\dfrac1k\\left[-v_A+\\dfrac gk\\ln\\dfrac{g}{g-kv_A}\\right]\\)"
             },
             {
-              "explain": "\\(B\\) catches \\(A\\): \\(x_{A}=x_{B}\\) (same position, both measured from the balloon). Multiply by \\(k\\).",
-              "work": "\\(\\begin{aligned}-v_{\\mathit{A}}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{\\mathit{A}}}&=u-v_{B}+\\dfrac gk\\ln\\dfrac{g-ku}{g-kv_{B}}\\end{aligned}\\)"
+              "explain": "Find the time each particle takes, by integrating \\(\\frac{dv}{dt}=g-kv\\).",
+              "work": "\\(t_A=\\dfrac1k\\ln\\dfrac{g}{g-kv_A},\\quad t_B=\\dfrac1k\\ln\\dfrac{g-ku}{g-kv_B}\\)"
             },
             {
-              "explain": "Collect the logarithms on one side and the velocities on the other.",
-              "work": "\\(\\begin{aligned}u-v_{B}+v_{\\mathit{A}}&=\\dfrac gk\\left[\\ln\\dfrac{g}{g-kv_{\\mathit{A}}}-\\ln\\dfrac{g-ku}{g-kv_{B}}\\right]=\\dfrac gk\\ln\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{\\mathit{A}})}\\end{aligned}\\)"
+              "explain": "When \\(B\\) catches \\(A\\) they have fallen equally far.",
+              "work": "\\(-v_A+\\dfrac gk\\ln\\dfrac{g}{g-kv_A}=u-v_B+\\dfrac gk\\ln\\dfrac{g-ku}{g-kv_B}\\)"
             },
             {
-              "explain": "From part (i): \\(kT=-\\ln\\left(\\dfrac{(g-ku)(g-kv_{A})}{g(g-kv_{B})}\\right)=\\ln\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{A})}\\). So the right side is \\(\\dfrac gk\\cdot kT=gT\\).",
-              "work": "\\(u-(v_{B}-v_{A})=gT\\)"
+              "explain": "Replace the logarithms with the times.",
+              "work": "\\(-v_A+g\\,t_A=u-v_B+g\\,t_B\\)"
             },
             {
-              "explain": "At the moment \\(B\\) catches \\(A\\) from behind, \\(B\\) is moving at least as fast: \\(v_{B}\\ge v_{A}\\) (if \\(B\\) were slower it would be falling back). So \\(v_{B}-v_{A}\\ge0\\).",
-              "work": "\\(\\begin{aligned}gT&=u-(v_{B}-v_{\\mathit{A}})\\le u\\end{aligned}\\)"
+              "explain": "Particle \\(A\\) has been falling \\(T\\) seconds longer than \\(B\\).",
+              "work": "\\(gT=g(t_A-t_B)=u-(v_B-v_A)\\)"
             },
             {
-              "explain": "Divide by \\(g>0\\).",
-              "work": "\\(T\\le\\dfrac{u}{g}\\ \\text{ as required}\\)"
+              "explain": "At the moment of catching up \\(B\\) cannot be slower than \\(A\\).",
+              "work": "\\(v_B-v_A\\ge0\\ \\Rightarrow\\ gT\\le u\\)"
+            },
+            {
+              "explain": "Divide by \\(g\\), which is positive.",
+              "work": "\\(T\\le\\dfrac ug\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
