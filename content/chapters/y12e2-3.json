@@ -1302,23 +1302,27 @@
           "hint": "\\(|z|\\) is the distance from the origin: compute it for each root. Then take the triangle with the vertical side \\(BC\\) as the BASE and the horizontal distance from \\(A\\) to the line \\(BC\\) as the HEIGHT.",
           "steps": [
             {
-              "explain": "Modulus of each root: \\(|5|=5\\); \\(|3\\pm4i|=\\sqrt{9+16}=5\\). All three equal 5, so they lie on the circle \\(|z|=5\\).",
-              "work": "\\(|5|=|3+4i|=|3-4i|=5\\ \\Rightarrow\\ k=5\\)"
+              "explain": "Find the distance of each point from the origin.",
+              "work": "\\(|5|=|3\\pm4i|=5\\)"
             },
             {
-              "explain": "\\(B(3,4)\\) and \\(C(3,-4)\\) lie on the vertical line \\(x=3\\): the base \\(BC\\) has length \\(4-(-4)=8\\).",
-              "work": "\\(BC=8\\)"
+              "explain": "So all three lie on the circle of this radius.",
+              "work": "\\(k=5\\)"
             },
             {
-              "explain": "The height is the horizontal distance from \\(A(5,0)\\) to the line \\(x=3\\).",
-              "work": "\\(h=5-3=2\\)"
-            },
-            {
-              "explain": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\) (the base and height are marked on the diagram).",
-              "work": "\\(\\text{Area}=\\dfrac{1}{2}\\times8\\times2=8\\)",
+              "explain": "The side joining the conjugate points is vertical.",
+              "work": "\\(BC=8\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
               }
+            },
+            {
+              "explain": "The height is the gap from that side to \\(A\\).",
+              "work": "\\(h=5-3=2\\)"
+            },
+            {
+              "explain": "Apply the triangle area formula for this question.",
+              "work": "\\(\\dfrac12\\times8\\times2=8\\)"
             }
           ],
           "keyPoints": [
@@ -9486,27 +9490,27 @@
           "hint": "Expand \\((c+is)^{5}\\) with the binomial coefficients \\(1,5,10,10,5,1\\) and \\(i^{2}=-1\\). The REAL part gives \\(\\cos5\\theta\\). Then replace every \\(s^{2}\\) by \\(1-c^{2}\\) and expand \\((1-c^{2})^{2}\\).",
           "steps": [
             {
-              "explain": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Binomial expansion with \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
-              "work": "\\((c+is)^{5}=c^{5}+5c^{4}(is)+10c^{3}(is)^{2}+10c^{2}(is)^{3}+5c(is)^{4}+(is)^{5}\\)"
+              "explain": "Raise the unit complex number to the fifth power.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\)"
             },
             {
-              "explain": "Real terms only (the even powers of \\(i\\): \\(i^{2}=-1\\), \\(i^{4}=1\\)).",
-              "work": "\\(\\cos5\\theta=c^{5}-10c^{3}s^{2}+5cs^{4}\\)"
+              "explain": "Expand with the binomial theorem for this question.",
+              "work": "\\(c^5+5c^4(is)+10c^3(is)^2+10c^2(is)^3+5c(is)^4+(is)^5\\)"
             },
             {
-              "explain": "Replace \\(s^{2}=1-c^{2}\\) and \\(s^{4}=\\left(1-c^{2}\\right)^{2}=1-2c^{2}+c^{4}\\).",
-              "work": "\\(=c^{5}-10c^{3}\\left(1-c^{2}\\right)+5c\\left(1-2c^{2}+c^{4}\\right)\\)"
+              "explain": "Keep the real terms only for this question.",
+              "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
             },
             {
-              "explain": "Expand: \\(c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}\\).",
-              "work": "\\(=(1+10+5)c^{5}-(10+10)c^{3}+5c=16c^{5}-20c^{3}+5c\\)"
+              "explain": "Replace the sine squared for this question.",
+              "work": "\\(c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
+            },
+            {
+              "explain": "Collect the powers of cosine for this question.",
+              "work": "\\(16c^5-20c^3+5c\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(s^{2}=1+c^{2}\\) (the identity is \\(1-c^{2}\\)); C uses the imaginary part (that is \\(\\sin5\\theta\\)); D has wrong binomial coefficients.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9540,23 +9544,27 @@
           "hint": "\\(\\cos\\varphi=-1\\) when \\(\\varphi=\\pi,3\\pi,5\\pi,\\dots\\) (ODD multiples of \\(\\pi\\)). Here \\(\\varphi=5\\theta\\), and \\(0\\le\\theta\\le2\\pi\\) means \\(0\\le5\\theta\\le10\\pi\\).",
           "steps": [
             {
-              "explain": "Let \\(\\varphi=5\\theta\\). Range: \\(0\\le\\varphi\\le10\\pi\\).",
+              "explain": "The angle five theta runs through this range.",
               "work": "\\(0\\le5\\theta\\le10\\pi\\)"
             },
             {
-              "explain": "\\(\\cos\\varphi=-1\\) at the odd multiples of \\(\\pi\\) in this range.",
-              "work": "\\(5\\theta=\\pi,\\ 3\\pi,\\ 5\\pi,\\ 7\\pi,\\ 9\\pi\\)"
+              "explain": "Cosine equals minus one at odd multiples of \\(\\pi\\).",
+              "work": "\\(5\\theta=\\pi,\\,3\\pi,\\,5\\pi,\\,7\\pi,\\,9\\pi\\)"
             },
             {
-              "explain": "Divide by 5.",
-              "work": "\\(\\theta=\\dfrac\\pi5,\\ \\dfrac{3\\pi}{5},\\ \\pi,\\ \\dfrac{7\\pi}{5},\\ \\dfrac{9\\pi}{5}\\)"
+              "explain": "Divide every value by five for this question.",
+              "work": "\\(\\theta=\\dfrac\\pi5,\\,\\dfrac{3\\pi}5,\\,\\pi\\)"
+            },
+            {
+              "explain": "Add the remaining two values for this question.",
+              "work": "\\(\\theta=\\dfrac{7\\pi}5,\\,\\dfrac{9\\pi}5\\)"
+            },
+            {
+              "explain": "These are all the solutions in the range.",
+              "work": "\\(\\dfrac\\pi5,\\dfrac{3\\pi}5,\\pi,\\dfrac{7\\pi}5,\\dfrac{9\\pi}5\\)"
             },
             {
               "explain": "Why not the others: B solves \\(\\cos5\\theta=+1\\) (EVEN multiples of \\(\\pi\\)); C solves \\(\\cos5\\theta=0\\); D includes values where \\(5\\theta\\) is an EVEN multiple of \\(\\pi\\) (\\(\\cos=+1\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9590,31 +9598,31 @@
           "hint": "Put \\(x=\\cos\\theta\\): \\(\\cos5\\theta=-1\\) becomes \\(16x^{5}-20x^{3}+5x+1=0\\). Factor out \\((x+1)\\) (since \\(\\theta=\\pi\\) gives \\(x=-1\\)); the quartic left is a perfect square. Use sum \\(=-\\dfrac{b}{a}\\) and product \\(=\\dfrac{c}{a}\\) for \\(ax^{2}+bx+c\\).",
           "steps": [
             {
-              "explain": "\\(\\cos5\\theta=-1\\) means \\(16x^{5}-20x^{3}+5x=-1\\), i.e. \\(16x^{5}-20x^{3}+5x+1=0\\), where \\(x=\\cos\\theta\\).",
-              "work": "\\(16x^{5}-20x^{3}+5x+1=0\\)"
+              "explain": "Let \\(x\\) be the cosine in the identity.",
+              "work": "\\(16x^5-20x^3+5x+1=0\\)"
             },
             {
-              "explain": "\\(\\theta=\\pi\\) gives the root \\(x=-1\\), so \\((x+1)\\) is a factor. Division: \\(16x^{5}-20x^{3}+5x+1=(x+1)\\left(16x^{4}-16x^{3}-4x^{2}+4x+1\\right)\\).",
-              "work": "\\(16x^{4}-16x^{3}-4x^{2}+4x+1=\\left(4x^{2}-2x-1\\right)^{2}\\)"
+              "explain": "The angle \\(\\pi\\) gives the root minus one.",
+              "work": "\\(x=-1\\)"
             },
             {
-              "explain": "Check the square: \\(\\left(4x^{2}-2x-1\\right)^{2}=16x^{4}-16x^{3}+4x^{2}-8x^{2}+4x+1=16x^{4}-16x^{3}-4x^{2}+4x+1\\) ✓.",
-              "work": ""
+              "explain": "Factorise the quintic for this question.",
+              "work": "\\((x+1)(4x^2-2x-1)^2=0\\)"
             },
             {
-              "explain": "The other four solutions are \\(\\cos\\dfrac\\pi5\\), \\(\\cos\\dfrac{3\\pi}{5}\\), \\(\\cos\\dfrac{7\\pi}{5}=\\cos\\dfrac{3\\pi}{5}\\) and \\(\\cos\\dfrac{9\\pi}{5}=\\cos\\dfrac\\pi5\\): so \\(\\cos\\dfrac\\pi5\\) and \\(\\cos\\dfrac{3\\pi}{5}\\) are the two roots of \\(4x^{2}-2x-1=0\\).",
-              "work": "\\(4x^{2}-2x-1=0\\)"
+              "explain": "The other two roots come from the quadratic.",
+              "work": "\\(4x^2-2x-1=0\\)"
             },
             {
-              "explain": "For \\(ax^{2}+bx+c\\): sum \\(=-\\dfrac{b}{a}=\\dfrac{2}{4}\\) and product \\(=\\dfrac{c}{a}=-\\dfrac{1}{4}\\).",
-              "work": "\\(\\cos\\dfrac\\pi5+\\cos\\dfrac{3\\pi}{5}=\\dfrac{1}{2},\\qquad\\cos\\dfrac\\pi5\\cos\\dfrac{3\\pi}{5}=-\\dfrac{1}{4}\\)"
+              "explain": "Its sum of roots gives the first result.",
+              "work": "\\(\\cos\\dfrac\\pi5+\\cos\\dfrac{3\\pi}5=\\dfrac12\\)"
+            },
+            {
+              "explain": "Its product of roots gives the second.",
+              "work": "\\(\\cos\\dfrac\\pi5\\cos\\dfrac{3\\pi}5=-\\dfrac14\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the signs of sum and product reversed; C uses \\(\\cos5\\theta=+1\\) (different equation); D skips the factor \\((x+1)\\) and the repeated roots.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

@@ -2850,20 +2850,24 @@
           "hint": "The acceleration is given in terms of \\(x\\), so use \\(a=v\\dfrac{dv}{dx}=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Integrate with respect to \\(x\\), use the initial condition to find the constant, then take the POSITIVE square root (the velocity is always positive).",
           "steps": [
             {
-              "explain": "Use \\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-2e^{-x}\\).",
-              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-2e^{-x}\\)"
+              "explain": "Write acceleration using velocity and position.",
+              "work": "\\(\\dfrac d{dx}\\left(\\dfrac12v^2\\right)=-2e^{-x}\\)"
             },
             {
-              "explain": "Integrate with respect to \\(x\\): \\(\\int-2e^{-x}dx=2e^{-x}\\) (since \\(\\dfrac{d}{dx}e^{-x}=-e^{-x}\\)).",
-              "work": "\\(\\dfrac12v^{2}=2e^{-x}+C\\)"
+              "explain": "Integrate with respect to position for this question.",
+              "work": "\\(\\dfrac12v^2=2e^{-x}+C\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\), \\(v=2\\): \\(\\dfrac{1}{2}(4)=2e^{0}+C\\), so \\(2=2+C\\).",
-              "work": "\\(C=0\\ \\Rightarrow\\ v^{2}=4e^{-x}\\)"
+              "explain": "Use the starting values to find the constant.",
+              "work": "\\(2=2+C\\Rightarrow C=0\\)"
             },
             {
-              "explain": "Take the square root; \\(v>0\\) always, so only the positive root.",
-              "work": "\\(v=2e^{-\\frac x2}\\)"
+              "explain": "Solve for the squared velocity for this question.",
+              "work": "\\(v^2=4e^{-x}\\)"
+            },
+            {
+              "explain": "Velocity stays positive, so take that root.",
+              "work": "\\(v=2e^{-\\frac x2}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -2896,31 +2900,31 @@
           "hint": "\\(v=\\dfrac{dx}{dt}\\). Separate the variables: put all \\(x\\) terms with \\(dx\\) and all \\(t\\) terms with \\(dt\\), integrate both sides, then use \\(x=0\\) when \\(t=0\\) and solve for \\(x\\).",
           "steps": [
             {
-              "explain": "Write \\(\\dfrac{dx}{dt}=2e^{-\\frac x2}\\) and separate: \\(e^{\\frac x2}dx=2\\,dt\\).",
-              "work": "\\(\\int e^{\\frac x2}dx=\\int2\\,dt\\)"
+              "explain": "Write velocity as the rate of change of position.",
+              "work": "\\(\\dfrac{dx}{dt}=2e^{-\\frac x2}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int e^{\\frac x2}dx=2e^{\\frac x2}\\).",
+              "explain": "Separate the variables for this question.",
+              "work": "\\(e^{\\frac x2}dx=2\\,dt\\)"
+            },
+            {
+              "explain": "Integrate both sides for this question.",
               "work": "\\(2e^{\\frac x2}=2t+C\\)"
             },
             {
-              "explain": "Initial condition: \\(x=0\\) at \\(t=0\\): \\(2e^{0}=C\\), so \\(C=2\\).",
-              "work": "\\(2e^{\\frac x2}=2t+2\\ \\Rightarrow\\ e^{\\frac x2}=t+1\\)"
+              "explain": "The particle starts at the origin.",
+              "work": "\\(C=2\\)"
             },
             {
-              "explain": "Take natural logs and multiply by 2.",
-              "work": "\\(\\dfrac{x}{2}=\\ln(t+1)\\ \\Rightarrow\\ x=2\\ln(t+1)\\)"
+              "explain": "Rearrange for the exponential for this question.",
+              "work": "\\(e^{\\frac x2}=t+1\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{dx}{dt}=\\dfrac{2}{t+1}\\) and \\(2e^{-\\frac x2}=2e^{-\\ln(t+1)}=\\dfrac{2}{t+1}\\) ✓.",
-              "work": ""
+              "explain": "Take logarithms for this question.",
+              "work": "\\(x=2\\ln(t+1)\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor 2 in \\(\\dfrac{x}{2}=\\ln(t+1)\\); C and D come from wrong integration or the wrong constant.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -12940,23 +12944,27 @@
           "hint": "Match with the SHM form \\(v^{2}=n^{2}\\left(a^{2}-(x-c)^{2}\\right)\\): the amplitude is \\(a\\) and the centre is \\(c\\). Factor out the coefficient of \\((x-c)^{2}\\) first. Alternatively the particle stops when \\(v=0\\).",
           "steps": [
             {
-              "explain": "Factor out 4 so that the coefficient of \\((x-1)^{2}\\) inside the bracket is \\(-1\\).",
-              "work": "\\(v^{2}=4\\left[\\dfrac{9}{4}-(x-1)^{2}\\right]\\)"
+              "explain": "Simple harmonic motion has this velocity relation.",
+              "work": "\\(v^2=n^2\\big(a^2-(x-c)^2\\big)\\)"
             },
             {
-              "explain": "Compare with \\(n^{2}\\left(a^{2}-(x-c)^{2}\\right)\\): \\(n^{2}=4\\), centre \\(c=1\\), \\(a^{2}=\\dfrac{9}{4}\\).",
-              "work": "\\(a=\\sqrt{\\dfrac{9}{4}}=\\dfrac{3}{2}=1.5\\)"
+              "explain": "Factor four out of the given equation.",
+              "work": "\\(v^2=4\\left[\\dfrac94-(x-1)^2\\right]\\)"
             },
             {
-              "explain": "Check by finding where \\(v=0\\): \\(4(x-1)^{2}=9\\Rightarrow x-1=\\pm\\dfrac{3}{2}\\), so \\(x=2.5\\) or \\(-0.5\\), which are \\(1.5\\) m either side of the centre \\(x=1\\) ✓.",
-              "work": ""
+              "explain": "Compare the two forms for this question.",
+              "work": "\\(n^2=4,\\ a^2=\\dfrac94\\)"
+            },
+            {
+              "explain": "Take the positive square root for the amplitude.",
+              "work": "\\(a=\\dfrac32\\)"
+            },
+            {
+              "explain": "State the amplitude with units for this question.",
+              "work": "\\(a=1.5\\ \\text{m}\\)"
             },
             {
               "explain": "Why not the others: 3 is \\(\\sqrt9\\) (it ignores the 4 that multiplies \\((x-1)^{2}\\)); 2 is \\(n\\); 2.5 is the position of an extreme, not the amplitude.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19061,27 +19069,27 @@
           "hint": "Newton’s second law: \\(m\\dfrac{dv}{dt}=-\\dfrac{1}{10}m\\sqrt{1+v}\\) (the force opposes the motion). Cancel \\(m\\), flip to \\(\\dfrac{dt}{dv}\\) and integrate with respect to \\(v\\) from \\(15\\) down to \\(0\\).",
           "steps": [
             {
-              "explain": "The resistance acts against the motion, so the acceleration is negative. Cancel \\(m\\).",
-              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{1}{10}\\sqrt{1+v}\\)"
+              "explain": "Divide the force by the mass to get acceleration.",
+              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac1{10}\\sqrt{1+v}\\)"
             },
             {
-              "explain": "Invert: \\(\\dfrac{dt}{dv}=-\\dfrac{10}{\\sqrt{1+v}}\\). Integrate from the start (\\(v=15\\)) to rest (\\(v=0\\)).",
-              "work": "\\(T=\\int_{15}^{0}-\\dfrac{10}{\\sqrt{1+v}}\\,dv=10\\int_{0}^{15}(1+v)^{-\\frac12}dv\\)"
+              "explain": "Separate the variables and set the limits.",
+              "work": "\\(T=10\\int_0^{15}(1+v)^{-\\frac12}dv\\)"
             },
             {
-              "explain": "\\(\\int(1+v)^{-\\frac12}dv=2\\sqrt{1+v}\\).",
-              "work": "\\(T=10\\left[2\\sqrt{1+v}\\right]_{0}^{15}=20\\left(\\sqrt{16}-\\sqrt1\\right)\\)"
+              "explain": "Integrate the power for this question.",
+              "work": "\\(10\\left[2\\sqrt{1+v}\\right]_0^{15}\\)"
             },
             {
-              "explain": "Evaluate: \\(\\sqrt{16}=4\\) and \\(\\sqrt1=1\\).",
-              "work": "\\(T=20(4-1)=60\\ \\text{seconds}\\)"
+              "explain": "Substitute the limits for this question.",
+              "work": "\\(20(4-1)\\)"
+            },
+            {
+              "explain": "Write the time with units for this question.",
+              "work": "\\(T=60\\ \\text{s}\\)"
             },
             {
               "explain": "Why not the others: 30 forgets the 2 from \\(\\int(1+v)^{-\\frac12}dv\\); 6 forgets the factor 10; 120 doubles \\(\\sqrt{16}\\) wrongly.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -19115,31 +19123,31 @@
           "hint": "Now we want distance, so use \\(\\ddot x=v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx}=-\\dfrac{1}{10}\\sqrt{1+v}\\). Separate variables as \\(\\dfrac{dx}{dv}\\) and integrate. Use the substitution \\(u=1+v\\) for \\(\\int\\dfrac{v}{\\sqrt{1+v}}dv\\).",
           "steps": [
             {
-              "explain": "Acceleration in terms of \\(v\\) and \\(x\\): \\(v\\dfrac{dv}{dx}=-\\dfrac{1}{10}\\sqrt{1+v}\\). Invert to get \\(\\dfrac{dx}{dv}\\).",
-              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{10v}{\\sqrt{1+v}}\\)"
+              "explain": "Write acceleration using velocity and distance.",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{\\sqrt{1+v}}{10}\\)"
             },
             {
-              "explain": "Distance \\(=\\) integral from \\(v=15\\) to \\(v=0\\); swap the limits to remove the minus sign.",
-              "work": "\\(D=10\\int_{0}^{15}\\dfrac{v}{\\sqrt{1+v}}\\,dv\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(D=10\\int_0^{15}\\dfrac{v}{\\sqrt{1+v}}dv\\)"
             },
             {
-              "explain": "Let \\(u=1+v\\) (so \\(v=u-1\\), \\(dv=du\\)); limits \\(u=1\\) to \\(16\\). Then \\(\\dfrac{u-1}{\\sqrt u}=u^{\\frac12}-u^{-\\frac12}\\).",
-              "work": "\\(D=10\\int_{1}^{16}\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
+              "explain": "Substitute one plus the speed for this question.",
+              "work": "\\(10\\int_1^{16}\\left(u^{\\frac12}-u^{-\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate: \\(\\dfrac23u^{\\frac32}-2u^{\\frac12}\\).",
-              "work": "\\(D=10\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_{1}^{16}\\)"
+              "explain": "Integrate both powers for this question.",
+              "work": "\\(10\\left[\\dfrac23u^{\\frac32}-2u^{\\frac12}\\right]_1^{16}\\)"
             },
             {
-              "explain": "Upper limit: \\(\\dfrac{2}{3}(64)-2(4)=\\dfrac{128}{3}-8=\\dfrac{104}{3}\\). Lower limit: \\(\\dfrac{2}{3}-2=-\\dfrac{4}{3}\\).",
-              "work": "\\(D=10\\left(\\dfrac{104}{3}+\\dfrac{4}{3}\\right)=10\\times36=360\\ \\text{m}\\)"
+              "explain": "Evaluate at the two limits for this question.",
+              "work": "\\(10\\times36\\)"
+            },
+            {
+              "explain": "Write the distance with units for this question.",
+              "work": "\\(360\\ \\text{m}\\)"
             },
             {
               "explain": "Why not the others: 180 and 36 lose the factor 10 or 2; 450 comes from using \\(\\int v\\,dv\\) incorrectly.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -27435,31 +27443,27 @@
           "hint": "Use the position vector: the stone is on the ground again when the \\(\\underset{\\sim}{j}\\)-component is 0 (gives the time of flight, then the range from the \\(\\underset{\\sim}{i}\\)-component). Maximum height is when the vertical velocity is 0.",
           "steps": [
             {
-              "explain": "Horizontal: \\(x=Vt\\). Vertical: \\(y=Vt-\\dfrac12gt^{2}=t\\left(V-\\dfrac12gt\\right)\\).",
-              "work": "\\(x=Vt,\\qquad y=Vt-\\dfrac12gt^{2}\\)"
+              "explain": "Resolve the launch speed into two equal parts.",
+              "work": "\\(V\\sqrt2\\cos45^\\circ=V\\)"
             },
             {
-              "explain": "Time of flight: \\(y=0\\) again when \\(V-\\dfrac12gt=0\\), i.e. \\(t=\\dfrac{2V}{g}\\). Range \\(R=x\\) at that time.",
-              "work": "\\(R=V\\cdot\\dfrac{2V}{g}=\\dfrac{2V^{2}}{g}\\)"
+              "explain": "Write the displacement equations for this question.",
+              "work": "\\(x=Vt,\\ y=Vt-\\dfrac12gt^2\\)"
             },
             {
-              "explain": "Maximum height: vertical velocity \\(\\dot y=V-gt=0\\) at \\(t=\\dfrac{V}{g}\\) (halfway). Substitute into \\(y\\).",
-              "work": "\\(H=V\\cdot\\dfrac{V}{g}-\\dfrac12g\\cdot\\dfrac{V^{2}}{g^{2}}=\\dfrac{V^{2}}{g}-\\dfrac{V^{2}}{2g}=\\dfrac{V^{2}}{2g}\\)"
+              "explain": "The range occurs when the height returns to zero.",
+              "work": "\\(R=\\dfrac{2V^2}g\\)"
             },
             {
-              "explain": "Ratio.",
-              "work": "\\(\\dfrac{R}{H}=\\dfrac{2V^{2}}{g}\\times\\dfrac{2g}{V^{2}}=4\\)"
+              "explain": "The greatest height occurs at half the flight time.",
+              "work": "\\(H=\\dfrac{V^2}{2g}\\)"
             },
             {
-              "explain": "So the range is 4 times the maximum height.",
-              "work": ""
+              "explain": "Divide the range by the height.",
+              "work": "\\(\\dfrac RH=4\\)"
             },
             {
               "explain": "Why not the others: 2, 3 and 5 do not match \\(\\dfrac{2V^{2}}{g}\\times\\dfrac{2g}{V^{2}}=4\\) (a common slip is to use \\(H=\\dfrac{V^{2}}{g}\\), which gives 2).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -31627,27 +31631,27 @@
           "hint": "Separate the variables: \\(\\dfrac{dx}{c^{2}-x^{2}}=a\\,dt\\). Use partial fractions on \\(\\dfrac{1}{c^{2}-x^{2}}=\\dfrac{1}{(c-x)(c+x)}\\), integrate, use \\(x(0)=0\\) for the constant, then make \\(x\\) the subject.",
           "steps": [
             {
-              "explain": "Separate variables: \\(\\dfrac{dx}{c^{2}-x^{2}}=a\\,dt\\). Partial fractions: \\(\\dfrac{1}{(c-x)(c+x)}=\\dfrac{A}{c-x}+\\dfrac{B}{c+x}\\) gives \\(1=A(c+x)+B(c-x)\\); \\(x=c\\): \\(A=\\dfrac1{2c}\\); \\(x=-c\\): \\(B=\\dfrac{1}{2c}\\).",
-              "work": "\\(\\dfrac{1}{c^{2}-x^{2}}=\\dfrac{1}{2c}\\left(\\dfrac{1}{c-x}+\\dfrac{1}{c+x}\\right)\\)"
+              "explain": "Separate variables to get time in terms of \\(x\\).",
+              "work": "\\(a\\,dt=\\dfrac{dx}{c^2-x^2}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{dx}{c-x}=-\\ln(c-x)\\) and \\(\\int\\dfrac{dx}{c+x}=\\ln(c+x)\\).",
-              "work": "\\(\\dfrac{1}{2c}\\ln\\dfrac{c+x}{c-x}=at+C\\)"
+              "explain": "Split into partial fractions for this question.",
+              "work": "\\(\\dfrac1{2c}\\left(\\dfrac1{c-x}+\\dfrac1{c+x}\\right)\\)"
             },
             {
-              "explain": "Use \\(x=0\\) at \\(t=0\\): \\(\\ln\\dfrac{c}{c}=0\\), so \\(C=0\\). Multiply by \\(2c\\).",
-              "work": "\\(\\ln\\dfrac{c+x}{c-x}=2act\\ \\Rightarrow\\ \\dfrac{c+x}{c-x}=e^{2act}\\)"
+              "explain": "Integrate and use the start to get zero constant.",
+              "work": "\\(at=\\dfrac1{2c}\\ln\\dfrac{c+x}{c-x}\\)"
             },
             {
-              "explain": "Make \\(x\\) the subject: \\(c+x=e^{2act}(c-x)\\), so \\(x\\left(1+e^{2act}\\right)=c\\left(e^{2act}-1\\right)\\).",
-              "work": "\\(x=\\dfrac{c\\left(e^{2act}-1\\right)}{e^{2act}+1}\\)"
+              "explain": "Rearrange into exponential form for this question.",
+              "work": "\\(\\dfrac{c+x}{c-x}=e^{2act}\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) for this question.",
+              "work": "\\(x=\\dfrac{c\\left(e^{2act}-1\\right)}{e^{2act}+1}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B inverts the fraction (the result would be \\(-x\\)); C uses \\(\\tan^{-1}\\) (that is for \\(c^{2}+x^{2}\\)); D integrates \\(\\dfrac{dx}{dt}\\) as if the right side were constant (it depends on \\(x\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -31681,31 +31685,31 @@
           "hint": "Rewrite \\(x\\) as \\(\\dfrac{c+x}{c-x}=e^{2act}\\). At \\(t=2\\) the exponent is DOUBLE the one at \\(t=1\\), so the ratio at \\(t=2\\) is the SQUARE of the ratio at \\(t=1\\). This gives an equation in \\(c\\) alone. Then find \\(a\\).",
           "steps": [
             {
-              "explain": "From the formula, \\(\\dfrac{c+x}{c-x}=e^{2act}\\). At \\(t=1\\), \\(x=3\\): \\(\\dfrac{c+3}{c-3}=e^{2ac}\\). At \\(t=2\\), \\(x=\\dfrac{75}{17}\\): \\(\\dfrac{c+\\dfrac{75}{17}}{c-\\dfrac{75}{17}}=\\dfrac{17c+75}{17c-75}=e^{4ac}\\).",
-              "work": "\\(\\dfrac{17c+75}{17c-75}=e^{4ac}=\\left(e^{2ac}\\right)^{2}=\\left(\\dfrac{c+3}{c-3}\\right)^{2}\\)"
+              "explain": "Turn the formula around at each time.",
+              "work": "\\(e^{2act}=\\dfrac{c+x}{c-x}\\)"
             },
             {
-              "explain": "Cross-multiply: \\((17c+75)(c-3)^{2}=(17c-75)(c+3)^{2}\\). Expand both sides.",
-              "work": "\\(\\begin{aligned}&\\text{LHS}&=17c^{3}-27c^{2}-297c+675\\\\ &\\text{RHS}&=17c^{3}+27c^{2}-297c-675\\end{aligned}\\)"
+              "explain": "Use both data points for this question.",
+              "work": "\\(e^{2ac}=\\dfrac{c+3}{c-3},\\ e^{4ac}=\\dfrac{17c+75}{17c-75}\\)"
             },
             {
-              "explain": "Subtract RHS from LHS: the \\(c^{3}\\) and \\(c\\) terms cancel.",
-              "work": "\\(-54c^{2}+1350=0\\ \\Rightarrow\\ c^{2}=25\\ \\Rightarrow\\ c=5\\ \\ (c>0)\\)"
+              "explain": "The second exponential is the square of the first.",
+              "work": "\\(\\dfrac{17c+75}{17c-75}=\\left(\\dfrac{c+3}{c-3}\\right)^2\\)"
             },
             {
-              "explain": "Now \\(a\\): with \\(c=5\\) and \\(t=1\\): \\(\\dfrac{5+3}{5-3}=4=e^{10a}\\). Take natural logs.",
-              "work": "\\(10a=\\ln4=2\\ln2\\ \\Rightarrow\\ a=\\dfrac{1}{5}\\ln2\\approx0.139\\)"
+              "explain": "Expand and simplify for this question.",
+              "work": "\\(-54c^2+1350=0\\)"
             },
             {
-              "explain": "Check \\(t=2\\): \\(e^{20a}=16\\), so \\(x=5\\cdot\\dfrac{16-1}{16+1}=\\dfrac{75}{17}\\) ✓.",
-              "work": ""
+              "explain": "Take the positive root for this question.",
+              "work": "\\(c=5\\)"
+            },
+            {
+              "explain": "Substitute to find \\(a\\) for this question.",
+              "work": "\\(e^{10a}=4\\Rightarrow a=\\dfrac15\\ln2\\)"
             },
             {
               "explain": "Why not the others: B forgets \\(\\ln4=2\\ln2\\); C forgets to divide by 10; D has the wrong factor.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

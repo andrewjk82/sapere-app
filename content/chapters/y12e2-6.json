@@ -3237,27 +3237,27 @@
           "hint": "The numerator \\(x\\) is a constant multiple of the DERIVATIVE of \\(1+3x^{2}\\) (which is \\(6x\\)). Let \\(u=1+3x^{2}\\), \\(du=6x\\,dx\\).",
           "steps": [
             {
-              "explain": "Substitute \\(u=1+3x^{2}\\); then \\(du=6x\\,dx\\), so \\(x\\,dx=\\dfrac16du\\).",
-              "work": "\\(\\int\\dfrac{x\\,dx}{\\sqrt{1+3x^{2}}}=\\dfrac{1}{6}\\int u^{-\\frac12}\\,du\\)"
+              "explain": "Let the inside of the root be the new variable.",
+              "work": "\\(u=1+3x^2\\)"
             },
             {
-              "explain": "Integrate: \\(\\int u^{-\\frac12}du=\\dfrac{u^{\\frac12}}{\\dfrac{1}{2}}=2\\sqrt u\\).",
-              "work": "\\(=\\dfrac{1}{6}\\cdot2\\sqrt u+C=\\dfrac{1}{3}\\sqrt u+C\\)"
+              "explain": "Differentiate to replace the numerator for this question.",
+              "work": "\\(du=6x\\,dx\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(=\\dfrac{1}{3}\\sqrt{1+3x^{2}}+C\\)"
+              "explain": "Rewrite the integral for this question.",
+              "work": "\\(\\dfrac16\\int u^{-\\frac12}du\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\dfrac{1}{3}\\sqrt{1+3x^{2}}=\\dfrac{1}{3}\\cdot\\dfrac{6x}{2\\sqrt{1+3x^{2}}}=\\dfrac{x}{\\sqrt{1+3x^{2}}}\\) ✓.",
-              "work": ""
+              "explain": "Integrate the power for this question.",
+              "work": "\\(\\dfrac13\\sqrt u+C\\)"
+            },
+            {
+              "explain": "Return to the original variable for this question.",
+              "work": "\\(\\dfrac13\\sqrt{1+3x^2}+C\\)"
             },
             {
               "explain": "Why not the others: B forgets that \\(\\int u^{-\\frac12}du=2\\sqrt u\\); C and D have the wrong constant factor.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10503,31 +10503,27 @@
           "hint": "Multiply both sides by \\(x^{2}(x-1)\\) to clear the denominators. Then substitute \\(x=1\\) (kills the \\(a\\) and \\(b\\) terms) and compare coefficients of \\(x^{2}\\) and the constant terms.",
           "steps": [
             {
-              "explain": "Multiply by \\(x^{2}(x-1)\\).",
-              "work": "\\(1=ax(x-1)+b(x-1)+cx^{2}\\)"
+              "explain": "Multiply both sides by the common denominator.",
+              "work": "\\(1=ax(x-1)+b(x-1)+cx^2\\)"
             },
             {
-              "explain": "Let \\(x=1\\): the first two terms vanish.",
-              "work": "\\(1=c(1)^{2}\\ \\Rightarrow\\ c=1\\)"
+              "explain": "Put \\(x=1\\) to find the last constant.",
+              "work": "\\(c=1\\)"
             },
             {
-              "explain": "Compare the coefficient of \\(x^{2}\\): left side 0; right side \\(a+c\\) (from \\(ax\\cdot x\\) and \\(cx^{2}\\)).",
-              "work": "\\(a+c=0\\ \\Rightarrow\\ a=-1\\)"
+              "explain": "Put \\(x=0\\) to find the middle constant.",
+              "work": "\\(1=-b\\Rightarrow b=-1\\)"
             },
             {
-              "explain": "Compare the constant terms: left side 1; right side \\(-b\\) (from \\(b\\cdot(-1)\\)).",
-              "work": "\\(1=-b\\ \\Rightarrow\\ b=-1\\)"
+              "explain": "Compare the coefficient of the squared term.",
+              "work": "\\(a+c=0\\Rightarrow a=-1\\)"
             },
             {
-              "explain": "Check with \\(x=2\\): left \\(\\dfrac{1}{4\\cdot1}=\\dfrac{1}{4}\\); right \\(-\\dfrac{1}{2}-\\dfrac{1}{4}+1=\\dfrac{1}{4}\\) ✓.",
+              "explain": "State all three values for this question.",
               "work": "\\(a=-1,\\ b=-1,\\ c=1\\)"
             },
             {
               "explain": "Why not the others: B, C, D have a sign error (they fail the check at \\(x=2\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10561,23 +10557,27 @@
           "hint": "Integrate the three partial fractions separately: \\(\\int\\dfrac{dx}{x}=\\ln|x|\\), \\(\\int x^{-2}dx=-\\dfrac{1}{x}\\), \\(\\int\\dfrac{dx}{x-1}=\\ln|x-1|\\). Combine the logs at the end.",
           "steps": [
             {
-              "explain": "Use \\(\\dfrac{1}{x^{2}(x-1)}=-\\dfrac{1}{x}-\\dfrac{1}{x^{2}}+\\dfrac{1}{x-1}\\) from part (i).",
-              "work": "\\(\\int\\left(-\\dfrac{1}{x}-\\dfrac1{x^{2}}+\\dfrac1{x-1}\\right)dx\\)"
+              "explain": "Use the partial fractions found before.",
+              "work": "\\(\\int\\left(-\\dfrac1x-\\dfrac1{x^2}+\\dfrac1{x-1}\\right)dx\\)"
             },
             {
-              "explain": "Integrate term by term: \\(-\\ln|x|\\); \\(-\\int x^{-2}dx=-\\left(-x^{-1}\\right)=+\\dfrac{1}{x}\\); \\(+\\ln|x-1|\\).",
-              "work": "\\(=-\\ln|x|+\\dfrac{1}{x}+\\ln|x-1|+C\\)"
+              "explain": "Integrate the first term for this question.",
+              "work": "\\(-\\ln|x|\\)"
             },
             {
-              "explain": "Combine the logs: \\(\\ln|x-1|-\\ln|x|=\\ln\\left|\\dfrac{x-1}{x}\\right|\\).",
-              "work": "\\(=\\dfrac{1}{x}+\\ln\\left|\\dfrac{x-1}{x}\\right|+C\\)"
+              "explain": "Integrate the second term for this question.",
+              "work": "\\(\\dfrac1x\\)"
+            },
+            {
+              "explain": "Integrate the third term for this question.",
+              "work": "\\(\\ln|x-1|\\)"
+            },
+            {
+              "explain": "Combine the two logarithms for this question.",
+              "work": "\\(\\dfrac1x+\\ln\\left|\\dfrac{x-1}x\\right|+C\\)"
             },
             {
               "explain": "Why not the others: B has \\(-\\dfrac{1}{x}\\) (\\(\\int-x^{-2}dx=+x^{-1}\\)); C inverts the log (that is the negative); D is not simplified incorrectly (\\(\\ln|x|^{2}\\) is the wrong term).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15411,23 +15411,27 @@
           "hint": "Complete the square under the root to get \\(a^{2}-(x-h)^{2}\\), then use \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(3-2x-x^{2}=-\\left(x^{2}+2x\\right)+3=-\\left(x^{2}+2x+1\\right)+1+3\\).",
-              "work": "\\(3-2x-x^{2}=4-(x+1)^{2}\\)"
+              "explain": "Complete the square for the expression under the root.",
+              "work": "\\(3-2x-x^2=4-(x+1)^2\\)"
             },
             {
-              "explain": "Rewrite: \\(a^{2}=4\\) so \\(a=2\\); \\(u=x+1\\) and \\(du=dx\\).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^{2}-(x+1)^{2}}}\\)"
+              "explain": "Write it in the standard inverse sine form.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^2-(x+1)^2}}\\)"
             },
             {
-              "explain": "Standard integral.",
-              "work": "\\(=\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
+              "explain": "Recall the standard inverse sine integral.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}+C\\)"
+            },
+            {
+              "explain": "Identify the two parts of the formula.",
+              "work": "\\(u=x+1,\\ a=2\\)"
+            },
+            {
+              "explain": "Substitute these into the result for this question.",
+              "work": "\\(\\sin^{-1}\\dfrac{x+1}2+C\\)"
             },
             {
               "explain": "Why not the others: A and C have \\(x-1\\) (the square gives \\(x+1\\)); C and D have \\(\\sqrt2\\) (that would need \\(a^{2}=2\\), but \\(a^{2}=4\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -18989,27 +18993,31 @@
           "hint": "Write \\(\\sec^{3}\\theta=\\sec\\theta\\cdot\\sec^{2}\\theta\\) and integrate BY PARTS with \\(u=\\sec\\theta\\), \\(v'=\\sec^{2}\\theta\\). The integral comes back (with \\(\\sec^{3}\\theta\\)) after using \\(\\tan^{2}\\theta=\\sec^{2}\\theta-1\\): move it to the left side.",
           "steps": [
             {
-              "explain": "Let \\(I=\\int\\sec^{3}\\theta\\,d\\theta\\). Parts: \\(u=\\sec\\theta\\Rightarrow u'=\\sec\\theta\\tan\\theta\\); \\(v'=\\sec^{2}\\theta\\Rightarrow v=\\tan\\theta\\).",
-              "work": "\\(I=\\sec\\theta\\tan\\theta-\\int\\sec\\theta\\tan^{2}\\theta\\,d\\theta\\)"
+              "explain": "Split the integrand into two secant factors.",
+              "work": "\\(\\int\\sec\\theta\\cdot\\sec^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use \\(\\tan^{2}\\theta=\\sec^{2}\\theta-1\\): the integral splits.",
-              "work": "\\(I=\\sec\\theta\\tan\\theta-\\int\\sec^{3}\\theta\\,d\\theta+\\int\\sec\\theta\\,d\\theta\\)"
+              "explain": "Integrate by parts for this question.",
+              "work": "\\(I=\\sec\\theta\\tan\\theta-\\int\\sec\\theta\\tan^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Recognise \\(\\int\\sec^{3}\\theta\\,d\\theta=I\\) and \\(\\int\\sec\\theta\\,d\\theta=\\ln|\\sec\\theta+\\tan\\theta|\\).",
-              "work": "\\(I=\\sec\\theta\\tan\\theta-I+\\ln|\\sec\\theta+\\tan\\theta|\\)"
+              "explain": "Replace the tangent squared for this question.",
+              "work": "\\(\\tan^2\\theta=\\sec^2\\theta-1\\)"
             },
             {
-              "explain": "Move \\(I\\) to the left side: \\(2I=\\dots\\) and divide by 2.",
-              "work": "\\(I=\\dfrac{1}{2}\\sec\\theta\\tan\\theta+\\dfrac{1}{2}\\ln|\\sec\\theta+\\tan\\theta|+C\\)"
+              "explain": "The original integral reappears for this question.",
+              "work": "\\(I=\\sec\\theta\\tan\\theta-I+\\int\\sec\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate the secant for this question.",
+              "work": "\\(\\ln|\\sec\\theta+\\tan\\theta|\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\) for this question.",
+              "work": "\\(I=\\dfrac12\\sec\\theta\\tan\\theta+\\dfrac12\\ln|\\sec\\theta+\\tan\\theta|+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign for the logarithm; C forgets to divide by 2; D uses the power rule on \\(\\sec\\theta\\) (not valid).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22681,27 +22689,27 @@
           "hint": "Write \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\): the numerator is MINUS the derivative of the denominator, so \\(\\int\\tan x\\,dx=-\\ln|\\cos x|\\). Then use the limits.",
           "steps": [
             {
-              "explain": "\\(\\int\\tan x\\,dx=\\int\\dfrac{\\sin x}{\\cos x}dx=-\\ln|\\cos x|\\) (let \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\)).",
-              "work": "\\(\\int_{0}^{\\frac\\pi4}\\tan x\\,dx=\\left[-\\ln\\cos x\\right]_{0}^{\\frac\\pi4}\\)"
+              "explain": "Write the tangent as sine over cosine.",
+              "work": "\\(\\int_0^{\\frac\\pi4}\\dfrac{\\sin x}{\\cos x}dx\\)"
             },
             {
-              "explain": "Substitute the limits: \\(\\cos\\dfrac\\pi4=\\dfrac1{\\sqrt2}\\) and \\(\\cos0=1\\).",
-              "work": "\\(=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
+              "explain": "The top is minus the derivative of the bottom.",
+              "work": "\\(\\left[-\\ln\\cos x\\right]_0^{\\frac\\pi4}\\)"
             },
             {
-              "explain": "Simplify: \\(-\\ln\\dfrac1{\\sqrt2}=\\ln\\sqrt2=\\dfrac{1}{2}\\ln2\\) and \\(\\ln1=0\\).",
-              "work": "\\(=\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Substitute the upper limit for this question.",
+              "work": "\\(-\\ln\\dfrac1{\\sqrt2}\\)"
             },
             {
-              "explain": "Numerical check: \\(\\dfrac{1}{2}\\ln2\\approx0.347\\), which is reasonable since \\(\\tan x\\) rises from 0 to 1 on an interval of width \\(\\dfrac\\pi4\\approx0.785\\) (average about \\(0.44\\)).",
-              "work": ""
+              "explain": "The lower limit gives zero for this question.",
+              "work": "\\(\\ln1=0\\)"
+            },
+            {
+              "explain": "Simplify the logarithm for this question.",
+              "work": "\\(\\dfrac12\\ln2\\)"
             },
             {
               "explain": "Why not the others: \\(\\ln2\\) forgets the \\(\\dfrac{1}{2}\\); \\(-\\dfrac{1}{2}\\ln2\\) has the wrong sign; 1 is \\(\\tan\\dfrac\\pi4\\), not the integral.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26947,27 +26955,27 @@
           "hint": "Integrate by parts with \\(u=(1-\\ln x)^{n}\\) and \\(v'=1\\) (so \\(v=x\\)). The chain rule gives the factor \\(-\\dfrac{1}{x}\\), which cancels the \\(x\\) in \\(vu'\\). Evaluate the boundary term carefully at BOTH limits \\(1\\) and \\(e\\).",
           "steps": [
             {
-              "explain": "Parts: \\(u=(1-\\ln x)^{n}\\); \\(u'=n(1-\\ln x)^{n-1}\\cdot\\left(-\\dfrac{1}{x}\\right)\\); \\(v'=1\\); \\(v=x\\).",
-              "work": "\\(I_{n}=\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}-\\int_{1}^{e}x\\cdot n(1-\\ln x)^{n-1}\\left(-\\dfrac{1}{x}\\right)dx\\)"
+              "explain": "Integrate by parts with a second factor of one.",
+              "work": "\\(u=(1-\\ln x)^n,\\ v'=1\\)"
             },
             {
-              "explain": "The \\(x\\) cancels with \\(\\dfrac{1}{x}\\), and \\(-\\)(negative) \\(=+\\): the integral becomes \\(+n\\int_{1}^{e}(1-\\ln x)^{n-1}dx=+nI_{n-1}\\).",
-              "work": "\\(I_{n}=\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}+nI_{n-1}\\)"
+              "explain": "Differentiate and integrate the parts for this question.",
+              "work": "\\(u'=-\\dfrac nx(1-\\ln x)^{n-1},\\ v=x\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=e\\): \\(e(1-1)^{n}=0\\) (for \\(n\\ge1\\)). At \\(x=1\\): \\(1\\cdot(1-0)^{n}=1\\). So the bracket is \\(0-1=-1\\).",
-              "work": "\\(\\left[x(1-\\ln x)^{n}\\right]_{1}^{e}=0-1=-1\\)"
+              "explain": "Apply the parts formula for this question.",
+              "work": "\\(\\left[x(1-\\ln x)^n\\right]_1^e+n\\int_1^e(1-\\ln x)^{n-1}dx\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(I_{n}=-1+nI_{n-1}\\)"
+              "explain": "Evaluate the bracket at both ends.",
+              "work": "\\(0-1=-1\\)"
+            },
+            {
+              "explain": "The last integral is the previous one.",
+              "work": "\\(I_n=-1+nI_{n-1}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on the integral (a minus times the negative \\(u'\\) is a PLUS); C evaluates the lower limit as 0 instead of 1; D chooses \\(u=1\\), \\(v'=(1-\\ln x)^{n}\\), which is not possible (that integral is not elementary).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -34233,23 +34241,27 @@
           "hint": "Substitute \\(u=5-x\\). Notice \\(1+4=5\\): the substitution sends the interval \\([1,4]\\) onto itself, but in REVERSE order.",
           "steps": [
             {
-              "explain": "Let \\(u=5-x\\). Then \\(du=-dx\\). Limits: \\(x=1\\Rightarrow u=4\\); \\(x=4\\Rightarrow u=1\\).",
-              "work": "\\(\\int_{1}^{4}f(5-x)\\,dx=\\int_{u=4}^{u=1}f(u)\\,(-du)\\)"
+              "explain": "Substitute to simplify the inside of the function.",
+              "work": "\\(u=5-x,\\ du=-dx\\)"
             },
             {
-              "explain": "The minus sign lets us swap the limits back: \\(-\\int_{4}^{1}=\\int_{1}^{4}\\).",
-              "work": "\\(=\\int_{1}^{4}f(u)\\,du\\)"
+              "explain": "Change the limits to the new variable.",
+              "work": "\\(x:1\\to4\\ \\text{gives}\\ u:4\\to1\\)"
             },
             {
-              "explain": "The variable name does not matter: this is the original integral.",
-              "work": "\\(=k\\)"
+              "explain": "Write the integral in the new variable.",
+              "work": "\\(\\int_4^1f(u)(-du)\\)"
+            },
+            {
+              "explain": "Swap the limits to remove the minus sign.",
+              "work": "\\(\\int_1^4f(u)\\,du\\)"
+            },
+            {
+              "explain": "This is the same as the original integral.",
+              "work": "\\(k\\)"
             },
             {
               "explain": "Why not the others: \\(-k\\) forgets to swap the limits back; \\(5-k\\) and \\(k+5\\) wrongly add the constant 5.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
