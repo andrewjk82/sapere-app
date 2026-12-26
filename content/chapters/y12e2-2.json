@@ -6350,7 +6350,7 @@
             "year": 2021,
             "number": "12(e)"
           },
-          "answer": "Proof by contradiction. Suppose there are integers \\(x,y\\) with \\(x^2-4y=2\\). Then \\(x^2=4y+2=2(2y+1)\\) is even, so \\(x\\) is even; write \\(x=2c\\) with \\(c\\in\\mathbb Z\\). Then \\(4c^2-4y=2\\), so \\(c^2-y=\\frac12\\). But \\(c^2-y\\) is an integer, which is a contradiction. Hence \\(x^2-4y\\neq2\\) for all integers \\(x,y\\).",
+          "answer": "Proof by contradiction. Suppose there are integers \\(x,y\\) with \\(x^2-4y=2\\). Then \\(x^2=4y+2=2(2y+1)\\) is even, so \\(x\\) is even; write \\(x=2c\\) with \\(c\\in\\mathbb Z\\). Then \\(4c^2-4y=2\\), so \\(c^2-y=\\dfrac12\\). But \\(c^2-y\\) is an integer, which is a contradiction. Hence \\(x^2-4y\\neq2\\) for all integers \\(x,y\\).",
           "manual": true,
           "keyPoints": [
             {
@@ -13735,7 +13735,7 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Prove for \\(k\\in\\mathbb{R}^+\\): \\(\\frac{2}{\\sqrt{k+1}+\\sqrt{k}} \\lt \\frac{1}{\\sqrt{k}}\\).",
+              "stem": "Prove for \\(k\\in\\mathbb{R}^+\\): \\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt{k}} \\lt \\dfrac{1}{\\sqrt{k}}\\).",
               "hint": "Start from √k < √(k + 1) and add √k to both sides.",
               "steps": [
                 {
@@ -13766,7 +13766,7 @@
                 "year": 2021,
                 "number": "16(a)(i)"
               },
-              "answer": "For \\(k \\gt 0\\), \\(\\sqrt k \\lt \\sqrt{k+1}\\). Adding \\(\\sqrt k\\): \\(2\\sqrt k \\lt \\sqrt{k+1}+\\sqrt k\\). Both sides are positive, so taking reciprocals reverses the inequality: \\(\\frac{1}{2\\sqrt k} \\gt \\frac{1}{\\sqrt{k+1}+\\sqrt k}\\), i.e. \\(\\frac{2}{\\sqrt{k+1}+\\sqrt k} \\lt \\frac{1}{\\sqrt k}\\).",
+              "answer": "For \\(k \\gt 0\\), \\(\\sqrt k \\lt \\sqrt{k+1}\\). Adding \\(\\sqrt k\\): \\(2\\sqrt k \\lt \\sqrt{k+1}+\\sqrt k\\). Both sides are positive, so taking reciprocals reverses the inequality: \\(\\dfrac{1}{2\\sqrt k} \\gt \\dfrac{1}{\\sqrt{k+1}+\\sqrt k}\\), i.e. \\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k} \\lt \\dfrac{1}{\\sqrt k}\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -13780,7 +13780,7 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Hence prove \\(16 \\lt \\sum_{k=1}^{80}\\frac{1}{\\sqrt{k}} \\lt 17\\).",
+              "stem": "Hence prove \\(16 \\lt \\sum_{k=1}^{80}\\dfrac{1}{\\sqrt{k}} \\lt 17\\).",
               "hint": "Rationalise (i) to get 1/√k > 2(√(k+1) − √k) and sum — it telescopes. For the upper bound start from √(k−1) < √k.",
               "steps": [
                 {
@@ -13819,7 +13819,7 @@
                 "year": 2021,
                 "number": "16(a)(ii)"
               },
-              "answer": "Rationalising, \\(\\frac{2}{\\sqrt{k+1}+\\sqrt k}=2(\\sqrt{k+1}-\\sqrt k)\\), so by (i) \\(\\frac1{\\sqrt k} \\gt 2(\\sqrt{k+1}-\\sqrt k)\\). Summing for \\(k=1\\) to \\(80\\) (telescoping): \\(\\sum\\frac1{\\sqrt k} \\gt 2(\\sqrt{81}-\\sqrt1)=16\\). Similarly, from \\(\\sqrt{k-1} \\lt \\sqrt k\\) we get \\(\\frac{2}{\\sqrt k+\\sqrt{k-1}} \\gt \\frac1{\\sqrt k}\\), i.e. \\(\\frac1{\\sqrt k} \\lt 2(\\sqrt k-\\sqrt{k-1})\\). Summing for \\(k=2\\) to \\(80\\): \\(\\sum_{k=2}^{80}\\frac1{\\sqrt k} \\lt 2(\\sqrt{80}-1)\\), so \\(\\sum_{k=1}^{80}\\frac1{\\sqrt k} \\lt 1+2\\sqrt{80}-2=2\\sqrt{80}-1\\approx16.89 \\lt 17\\).",
+              "answer": "Rationalising, \\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}=2(\\sqrt{k+1}-\\sqrt k)\\), so by (i) \\(\\dfrac1{\\sqrt k} \\gt 2(\\sqrt{k+1}-\\sqrt k)\\). Summing for \\(k=1\\) to \\(80\\) (telescoping): \\(\\sum\\dfrac1{\\sqrt k} \\gt 2(\\sqrt{81}-\\sqrt1)=16\\). Similarly, from \\(\\sqrt{k-1} \\lt \\sqrt k\\) we get \\(\\dfrac{2}{\\sqrt k+\\sqrt{k-1}} \\gt \\dfrac1{\\sqrt k}\\), i.e. \\(\\dfrac1{\\sqrt k} \\lt 2(\\sqrt k-\\sqrt{k-1})\\). Summing for \\(k=2\\) to \\(80\\): \\(\\sum_{k=2}^{80}\\dfrac1{\\sqrt k} \\lt 2(\\sqrt{80}-1)\\), so \\(\\sum_{k=1}^{80}\\dfrac1{\\sqrt k} \\lt 1+2\\sqrt{80}-2=2\\sqrt{80}-1\\approx16.89 \\lt 17\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -21306,7 +21306,7 @@
           "type": "review",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "Suppose that \\(a_n\\ (n\\ge1)\\) is a sequence defined by:\n\n\\(a_1=1,\\quad a_2=3\\) and \\(a_k=a_{k-1}+a_{k-2}\\ \\ \\forall\\,k\\ge3.\\)\n\nProve that \\(\\forall\\,n\\ge1\\), we have \\(a_n\\le\\left(\\frac74\\right)^n\\).",
+          "stem": "Suppose that \\(a_n\\ (n\\ge1)\\) is a sequence defined by:\n\n\\(a_1=1,\\quad a_2=3\\) and \\(a_k=a_{k-1}+a_{k-2}\\ \\ \\forall\\,k\\ge3.\\)\n\nProve that \\(\\forall\\,n\\ge1\\), we have \\(a_n\\le\\left(\\dfrac74\\right)^n\\).",
           "hint": "Check n = 1 and n = 2, assume true for all n ≤ k, then use a_{k+1} = a_k + a_{k−1}.",
           "steps": [
             {
@@ -21345,7 +21345,7 @@
             "year": 2021,
             "number": "14(b)"
           },
-          "answer": "Strong induction. Base cases: \\(a_1=1\\le\\frac74\\) and \\(a_2=3\\le\\frac{49}{16}=3\\tfrac1{16}\\). Inductive step: assume \\(a_n\\le\\left(\\frac74\\right)^n\\) for all \\(n\\le k\\) (\\(k\\ge2\\)). Then \\(a_{k+1}=a_k+a_{k-1}\\le\\left(\\frac74\\right)^k+\\left(\\frac74\\right)^{k-1}=\\left(\\frac74\\right)^{k-1}\\cdot\\frac{11}{4}=\\left(\\frac74\\right)^{k-1}\\cdot\\frac{44}{16} \\lt \\left(\\frac74\\right)^{k-1}\\cdot\\frac{49}{16}=\\left(\\frac74\\right)^{k+1}\\). Hence the result is true for all \\(n\\ge1\\) by induction.",
+          "answer": "Strong induction. Base cases: \\(a_1=1\\le\\dfrac74\\) and \\(a_2=3\\le\\dfrac{49}{16}=3\\dfrac1{16}\\). Inductive step: assume \\(a_n\\le\\left(\\dfrac74\\right)^n\\) for all \\(n\\le k\\) (\\(k\\ge2\\)). Then \\(a_{k+1}=a_k+a_{k-1}\\le\\left(\\dfrac74\\right)^k+\\left(\\dfrac74\\right)^{k-1}=\\left(\\dfrac74\\right)^{k-1}\\cdot\\dfrac{11}{4}=\\left(\\dfrac74\\right)^{k-1}\\cdot\\dfrac{44}{16} \\lt \\left(\\dfrac74\\right)^{k-1}\\cdot\\dfrac{49}{16}=\\left(\\dfrac74\\right)^{k+1}\\). Hence the result is true for all \\(n\\ge1\\) by induction.",
           "manual": true,
           "keyPoints": [
             {

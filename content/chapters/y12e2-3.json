@@ -6129,10 +6129,10 @@
                 "number": "11(c)(i)"
               },
               "options": [
-                "\\(w=2\\operatorname{cis}\\frac{2\\pi}{3}\\)",
-                "\\(w=4\\operatorname{cis}\\frac{5\\pi}{6}\\)",
-                "\\(w=2\\operatorname{cis}\\frac{5\\pi}{6}\\)",
-                "\\(w=2\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)\\)"
+                "\\(w=2\\operatorname{cis}\\dfrac{2\\pi}{3}\\)",
+                "\\(w=4\\operatorname{cis}\\dfrac{5\\pi}{6}\\)",
+                "\\(w=2\\operatorname{cis}\\dfrac{5\\pi}{6}\\)",
+                "\\(w=2\\operatorname{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -6182,7 +6182,7 @@
                 "year": 2021,
                 "number": "11(c)(ii)"
               },
-              "answer": "Using \\(w=2\\operatorname{cis}\\frac{5\\pi}{6}\\) and de Moivre's theorem: \\(w^7=2^7\\operatorname{cis}\\frac{35\\pi}{6}=128\\operatorname{cis}\\left(\\frac{35\\pi}{6}-6\\pi\\right)=128\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)=128\\left(\\frac{\\sqrt3}{2}-\\frac12i\\right)=64\\sqrt3-64i\\). Also \\(64w=-64\\sqrt3+64i\\). Adding, \\(w^7+64w=0\\). (Alternatively \\(w^6=64\\operatorname{cis}5\\pi=-64\\), so \\(w^7+64w=w(w^6+64)=0\\).)",
+              "answer": "Using \\(w=2\\operatorname{cis}\\dfrac{5\\pi}{6}\\) and de Moivre's theorem: \\(w^7=2^7\\operatorname{cis}\\dfrac{35\\pi}{6}=128\\operatorname{cis}\\left(\\dfrac{35\\pi}{6}-6\\pi\\right)=128\\operatorname{cis}\\left(-\\dfrac{\\pi}{6}\\right)=128\\left(\\dfrac{\\sqrt3}{2}-\\dfrac12i\\right)=64\\sqrt3-64i\\). Also \\(64w=-64\\sqrt3+64i\\). Adding, \\(w^7+64w=0\\). (Alternatively \\(w^6=64\\operatorname{cis}5\\pi=-64\\), so \\(w^7+64w=w(w^6+64)=0\\).)",
               "manual": true,
               "keyPoints": [
                 {
@@ -7899,10 +7899,10 @@
                 "number": "16(b)(i)"
               },
               "options": [
-                "\\(\\theta=\\frac{\\pi}{16},\\ \\frac{3\\pi}{16},\\ \\frac{5\\pi}{16},\\ \\frac{7\\pi}{16}\\)",
-                "\\(\\theta=\\frac{\\pi}{4},\\ \\frac{5\\pi}{4},\\ \\frac{9\\pi}{4},\\ \\frac{13\\pi}{4}\\)",
-                "\\(\\theta=\\frac{\\pi}{16},\\ \\frac{5\\pi}{16},\\ \\frac{9\\pi}{16},\\ \\frac{13\\pi}{16}\\)",
-                "\\(\\theta=\\frac{\\pi}{16},\\ \\frac{9\\pi}{16}\\)"
+                "\\(\\theta=\\dfrac{\\pi}{16},\\ \\dfrac{3\\pi}{16},\\ \\dfrac{5\\pi}{16},\\ \\dfrac{7\\pi}{16}\\)",
+                "\\(\\theta=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{9\\pi}{4},\\ \\dfrac{13\\pi}{4}\\)",
+                "\\(\\theta=\\dfrac{\\pi}{16},\\ \\dfrac{5\\pi}{16},\\ \\dfrac{9\\pi}{16},\\ \\dfrac{13\\pi}{16}\\)",
+                "\\(\\theta=\\dfrac{\\pi}{16},\\ \\dfrac{9\\pi}{16}\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -7949,10 +7949,10 @@
                 "number": "16(b)(ii)"
               },
               "options": [
-                "\\(\\tan2\\theta=\\frac{2\\tan\\theta}{1-2\\tan^2\\theta}\\)",
-                "\\(\\tan2\\theta=\\frac{2\\tan\\theta}{1-\\tan^2\\theta}\\)",
-                "\\(\\tan2\\theta=\\frac{2\\tan\\theta}{1+\\tan^2\\theta}\\)",
-                "\\(\\tan2\\theta=\\frac{\\tan\\theta}{1-\\tan^2\\theta}\\)"
+                "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-2\\tan^2\\theta}\\)",
+                "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^2\\theta}\\)",
+                "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1+\\tan^2\\theta}\\)",
+                "\\(\\tan2\\theta=\\dfrac{\\tan\\theta}{1-\\tan^2\\theta}\\)"
               ],
               "answer": 1,
               "keyPoints": [
@@ -7967,7 +7967,7 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Hence show \\(\\tan4\\theta=\\frac{4\\tan\\theta-4\\tan^3\\theta}{1-6\\tan^2\\theta+\\tan^4\\theta}\\).",
+              "stem": "Hence show \\(\\tan4\\theta=\\dfrac{4\\tan\\theta-4\\tan^3\\theta}{1-6\\tan^2\\theta+\\tan^4\\theta}\\).",
               "hint": "Apply the tan 2θ formula to 4θ = 2(2θ), then clear the fractions.",
               "steps": [
                 {
@@ -8002,7 +8002,7 @@
                 "year": 2021,
                 "number": "16(b)(iii)"
               },
-              "answer": "Let \\(t=\\tan\\theta\\). Then \\(\\tan4\\theta=\\frac{2\\tan2\\theta}{1-\\tan^22\\theta}=\\frac{\\frac{4t}{1-t^2}}{1-\\frac{4t^2}{(1-t^2)^2}}=\\frac{4t(1-t^2)}{(1-t^2)^2-4t^2}=\\frac{4t-4t^3}{1-2t^2+t^4-4t^2}=\\frac{4t-4t^3}{1-6t^2+t^4}\\).",
+              "answer": "Let \\(t=\\tan\\theta\\). Then \\(\\tan4\\theta=\\dfrac{2\\tan2\\theta}{1-\\tan^22\\theta}=\\dfrac{\\dfrac{4t}{1-t^2}}{1-\\dfrac{4t^2}{(1-t^2)^2}}=\\dfrac{4t(1-t^2)}{(1-t^2)^2-4t^2}=\\dfrac{4t-4t^3}{1-2t^2+t^4-4t^2}=\\dfrac{4t-4t^3}{1-6t^2+t^4}\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -8016,7 +8016,7 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Hence show \\(x^4+4x^3-6x^2-4x+1=0\\) has roots\n\n\\(\\tan\\frac{\\pi}{16},\\ \\tan\\frac{5\\pi}{16},\\ \\tan\\frac{9\\pi}{16}\\) and \\(\\tan\\frac{13\\pi}{16}\\).",
+              "stem": "Hence show \\(x^4+4x^3-6x^2-4x+1=0\\) has roots\n\n\\(\\tan\\dfrac{\\pi}{16},\\ \\tan\\dfrac{5\\pi}{16},\\ \\tan\\dfrac{9\\pi}{16}\\) and \\(\\tan\\dfrac{13\\pi}{16}\\).",
               "hint": "Put x = tan θ in (iii) with tan 4θ = 1, then use the solutions from (i).",
               "steps": [
                 {
@@ -8047,7 +8047,7 @@
                 "year": 2021,
                 "number": "16(b)(iv)"
               },
-              "answer": "Let \\(x=\\tan\\theta\\) where \\(\\tan4\\theta=1\\). By (iii), \\(\\frac{4x-4x^3}{1-6x^2+x^4}=1\\), so \\(1-6x^2+x^4=4x-4x^3\\), i.e. \\(x^4+4x^3-6x^2-4x+1=0\\). By (i) the solutions of \\(\\tan4\\theta=1\\) in \\([0,\\pi]\\) are \\(\\theta=\\frac\\pi{16},\\frac{5\\pi}{16},\\frac{9\\pi}{16},\\frac{13\\pi}{16}\\); their tangents are four different numbers, so they are the four roots of the quartic.",
+              "answer": "Let \\(x=\\tan\\theta\\) where \\(\\tan4\\theta=1\\). By (iii), \\(\\dfrac{4x-4x^3}{1-6x^2+x^4}=1\\), so \\(1-6x^2+x^4=4x-4x^3\\), i.e. \\(x^4+4x^3-6x^2-4x+1=0\\). By (i) the solutions of \\(\\tan4\\theta=1\\) in \\([0,\\pi]\\) are \\(\\theta=\\dfrac\\pi{16},\\dfrac{5\\pi}{16},\\dfrac{9\\pi}{16},\\dfrac{13\\pi}{16}\\); their tangents are four different numbers, so they are the four roots of the quartic.",
               "manual": true,
               "keyPoints": [
                 {
@@ -8061,7 +8061,7 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Hence evaluate \\(\\tan\\frac{\\pi}{16}\\tan\\frac{5\\pi}{16}\\tan\\frac{9\\pi}{16}\\tan\\frac{13\\pi}{16}\\).",
+              "stem": "Hence evaluate \\(\\tan\\dfrac{\\pi}{16}\\tan\\dfrac{5\\pi}{16}\\tan\\dfrac{9\\pi}{16}\\tan\\dfrac{13\\pi}{16}\\).",
               "hint": "Product of the roots of a quartic is e/a.",
               "steps": [
                 {
@@ -8111,7 +8111,7 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Reduce the quartic equation in (iv) to a quadratic equation in terms of \\(u\\) where \\(u=x-\\frac{1}{x}\\) to then show:\n\n\\(\\tan\\frac{\\pi}{16}-\\cot\\frac{\\pi}{16}=-2-2\\sqrt2.\\)",
+              "stem": "Reduce the quartic equation in (iv) to a quadratic equation in terms of \\(u\\) where \\(u=x-\\dfrac{1}{x}\\) to then show:\n\n\\(\\tan\\dfrac{\\pi}{16}-\\cot\\dfrac{\\pi}{16}=-2-2\\sqrt2.\\)",
               "hint": "Divide by x², use x² + 1/x² = u² + 2, then decide the sign of u for x = tan(π/16).",
               "steps": [
                 {
@@ -8150,7 +8150,7 @@
                 "year": 2021,
                 "number": "16(b)(vi)"
               },
-              "answer": "Divide the quartic by \\(x^2\\ (\\neq0)\\): \\(x^2+\\frac1{x^2}+4\\left(x-\\frac1x\\right)-6=0\\). Since \\(x^2+\\frac1{x^2}=u^2+2\\), this is \\(u^2+4u-4=0\\), so \\(u=-2\\pm2\\sqrt2\\). For \\(x=\\tan\\frac\\pi{16}\\), \\(0 \\lt x \\lt 1\\) so \\(u=x-\\frac1x \\lt 0\\); the only negative root is \\(-2-2\\sqrt2\\). Hence \\(\\tan\\frac\\pi{16}-\\cot\\frac\\pi{16}=-2-2\\sqrt2\\).",
+              "answer": "Divide the quartic by \\(x^2\\ (\\neq0)\\): \\(x^2+\\dfrac1{x^2}+4\\left(x-\\dfrac1x\\right)-6=0\\). Since \\(x^2+\\dfrac1{x^2}=u^2+2\\), this is \\(u^2+4u-4=0\\), so \\(u=-2\\pm2\\sqrt2\\). For \\(x=\\tan\\dfrac\\pi{16}\\), \\(0 \\lt x \\lt 1\\) so \\(u=x-\\dfrac1x \\lt 0\\); the only negative root is \\(-2-2\\sqrt2\\). Hence \\(\\tan\\dfrac\\pi{16}-\\cot\\dfrac\\pi{16}=-2-2\\sqrt2\\).",
               "manual": true,
               "keyPoints": [
                 {

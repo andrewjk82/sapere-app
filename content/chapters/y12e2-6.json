@@ -1194,7 +1194,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "By making the numerator rational, or otherwise, find \\(\\int\\sqrt{\\frac{5-x}{5+x}}\\,dx\\).",
+          "stem": "By making the numerator rational, or otherwise, find \\(\\int\\sqrt{\\dfrac{5-x}{5+x}}\\,dx\\).",
           "hint": "Multiply by √(5 − x)/√(5 − x) to get (5 − x)/√(25 − x²), then split.",
           "steps": [
             {
@@ -1226,10 +1226,10 @@
             "number": "13(c)"
           },
           "options": [
-            "\\(5\\sin^{-1}\\frac{x}{5}+\\frac12\\sqrt{25-x^2}+C\\)",
-            "\\(5\\sin^{-1}\\frac{x}{5}+\\sqrt{25-x^2}+C\\)",
-            "\\(5\\sin^{-1}\\frac{x}{5}-\\sqrt{25-x^2}+C\\)",
-            "\\(\\sin^{-1}\\frac{x}{5}+\\sqrt{25-x^2}+C\\)"
+            "\\(5\\sin^{-1}\\dfrac{x}{5}+\\dfrac12\\sqrt{25-x^2}+C\\)",
+            "\\(5\\sin^{-1}\\dfrac{x}{5}+\\sqrt{25-x^2}+C\\)",
+            "\\(5\\sin^{-1}\\dfrac{x}{5}-\\sqrt{25-x^2}+C\\)",
+            "\\(\\sin^{-1}\\dfrac{x}{5}+\\sqrt{25-x^2}+C\\)"
           ],
           "answer": 1,
           "keyPoints": [
@@ -1244,7 +1244,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Use a trigonometric substitution to find \\(\\int\\frac{dx}{x^2\\sqrt{4-x^2}}\\).",
+          "stem": "Use a trigonometric substitution to find \\(\\int\\dfrac{dx}{x^2\\sqrt{4-x^2}}\\).",
           "hint": "Let x = 2 sin θ; the integral becomes ¼∫cosec²θ dθ.",
           "steps": [
             {
@@ -1283,10 +1283,10 @@
             "number": "14(a)"
           },
           "options": [
-            "\\(-\\frac{\\sqrt{4-x^2}}{x}+C\\)",
-            "\\(-\\frac{x}{4\\sqrt{4-x^2}}+C\\)",
-            "\\(-\\frac{\\sqrt{4-x^2}}{4x}+C\\)",
-            "\\(\\frac{\\sqrt{4-x^2}}{4x}+C\\)"
+            "\\(-\\dfrac{\\sqrt{4-x^2}}{x}+C\\)",
+            "\\(-\\dfrac{x}{4\\sqrt{4-x^2}}+C\\)",
+            "\\(-\\dfrac{\\sqrt{4-x^2}}{4x}+C\\)",
+            "\\(\\dfrac{\\sqrt{4-x^2}}{4x}+C\\)"
           ],
           "answer": 2,
           "keyPoints": [
@@ -1453,10 +1453,10 @@
                 "number": "14(d)(iii)"
               },
               "options": [
-                "\\(\\frac{64\\sqrt2}{15}\\ \\text{units}^2\\)",
-                "\\(\\frac{32\\sqrt2}{15}\\ \\text{units}^2\\)",
-                "\\(\\frac{16\\sqrt2}{15}\\ \\text{units}^2\\)",
-                "\\(\\frac{16\\sqrt2}{3}\\ \\text{units}^2\\)"
+                "\\(\\dfrac{64\\sqrt2}{15}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{32\\sqrt2}{15}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{16\\sqrt2}{15}\\ \\text{units}^2\\)",
+                "\\(\\dfrac{16\\sqrt2}{3}\\ \\text{units}^2\\)"
               ],
               "answer": 1,
               "keyPoints": [
@@ -9199,7 +9199,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "\\(\\int\\frac{3x-A}{1-x^2}\\,dx\\) can be determined using the partial fractions \\(\\frac{-1}{1+x}+\\frac{2}{1-x}\\).\n\nThe value of \\(A\\) is:",
+          "stem": "\\(\\int\\dfrac{3x-A}{1-x^2}\\,dx\\) can be determined using the partial fractions \\(\\dfrac{-1}{1+x}+\\dfrac{2}{1-x}\\).\n\nThe value of \\(A\\) is:",
           "hint": "Combine the two partial fractions into one fraction and compare numerators.",
           "steps": [
             {
@@ -9253,7 +9253,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Find \\(\\int\\frac{1+x}{4+x^2}\\,dx\\).",
+          "stem": "Find \\(\\int\\dfrac{1+x}{4+x^2}\\,dx\\).",
           "hint": "Split into ∫1/(4 + x²) dx and ∫x/(4 + x²) dx.",
           "steps": [
             {
@@ -9285,15 +9285,15 @@
             "number": "11(b)"
           },
           "options": [
-            "\\(2\\tan^{-1}\\frac{x}{2}+\\frac12\\ln\\left(4+x^2\\right)+C\\)",
-            "\\(\\frac12\\tan^{-1}\\frac{x}{2}+\\frac12\\ln\\left(4+x^2\\right)+C\\)",
-            "\\(\\tan^{-1}\\frac{x}{2}+\\ln\\left(4+x^2\\right)+C\\)",
-            "\\(\\frac12\\tan^{-1}\\frac{x}{2}+\\ln\\left(4+x^2\\right)+C\\)"
+            "\\(2\\tan^{-1}\\dfrac{x}{2}+\\dfrac12\\ln\\left(4+x^2\\right)+C\\)",
+            "\\(\\dfrac12\\tan^{-1}\\dfrac{x}{2}+\\dfrac12\\ln\\left(4+x^2\\right)+C\\)",
+            "\\(\\tan^{-1}\\dfrac{x}{2}+\\ln\\left(4+x^2\\right)+C\\)",
+            "\\(\\dfrac12\\tan^{-1}\\dfrac{x}{2}+\\ln\\left(4+x^2\\right)+C\\)"
           ],
           "answer": 1,
           "keyPoints": [
             {
-              "text": "\\int\\frac{1+x}{4+x^2}\\,dx",
+              "text": "\\int\\dfrac{1+x}{4+x^2}\\,dx",
               "note": "Split into an inverse-tan integral (a = 2) and a log integral (numerator = ½ × derivative of denominator)."
             }
           ]
@@ -9316,7 +9316,7 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "If \\(\\frac{1}{x(\\pi-2x)}=\\frac{A}{x}+\\frac{B}{\\pi-2x}\\) and \\(A=\\frac{1}{\\pi}\\) find \\(B\\) in terms of \\(\\pi\\).",
+              "stem": "If \\(\\dfrac{1}{x(\\pi-2x)}=\\dfrac{A}{x}+\\dfrac{B}{\\pi-2x}\\) and \\(A=\\dfrac{1}{\\pi}\\) find \\(B\\) in terms of \\(\\pi\\).",
               "hint": "Multiply through by x(π − 2x) and substitute x = π/2.",
               "steps": [
                 {
@@ -9348,10 +9348,10 @@
                 "number": "15(b)(i)"
               },
               "options": [
-                "\\(B=\\frac{1}{\\pi}\\)",
-                "\\(B=\\frac{\\pi}{2}\\)",
-                "\\(B=-\\frac{2}{\\pi}\\)",
-                "\\(B=\\frac{2}{\\pi}\\)"
+                "\\(B=\\dfrac{1}{\\pi}\\)",
+                "\\(B=\\dfrac{\\pi}{2}\\)",
+                "\\(B=-\\dfrac{2}{\\pi}\\)",
+                "\\(B=\\dfrac{2}{\\pi}\\)"
               ],
               "answer": 3,
               "keyPoints": [
@@ -9366,7 +9366,7 @@
               "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Hence show that \\(\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\frac{dx}{x(\\pi-2x)}=\\frac{2}{\\pi}\\ln2\\).",
+              "stem": "Hence show that \\(\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{dx}{x(\\pi-2x)}=\\dfrac{2}{\\pi}\\ln2\\).",
               "hint": "Integrate (1/π)(1/x + 2/(π − 2x)); note ∫2/(π − 2x) dx = −ln(π − 2x).",
               "steps": [
                 {
@@ -9401,7 +9401,7 @@
                 "year": 2021,
                 "number": "15(b)(ii)"
               },
-              "answer": "Using (i), \\(\\int_{\\pi/6}^{\\pi/3}\\frac{dx}{x(\\pi-2x)}=\\frac1\\pi\\int_{\\pi/6}^{\\pi/3}\\left(\\frac1x+\\frac{2}{\\pi-2x}\\right)dx=\\frac1\\pi\\Bigl[\\ln x-\\ln(\\pi-2x)\\Bigr]_{\\pi/6}^{\\pi/3}=\\frac1\\pi\\left[\\ln\\frac{x}{\\pi-2x}\\right]_{\\pi/6}^{\\pi/3}=\\frac1\\pi\\left(\\ln1-\\ln\\frac14\\right)=\\frac1\\pi\\ln4=\\frac2\\pi\\ln2\\).",
+              "answer": "Using (i), \\(\\int_{\\pi/6}^{\\pi/3}\\dfrac{dx}{x(\\pi-2x)}=\\dfrac1\\pi\\int_{\\pi/6}^{\\pi/3}\\left(\\dfrac1x+\\dfrac{2}{\\pi-2x}\\right)dx=\\dfrac1\\pi\\Bigl[\\ln x-\\ln(\\pi-2x)\\Bigr]_{\\pi/6}^{\\pi/3}=\\dfrac1\\pi\\left[\\ln\\dfrac{x}{\\pi-2x}\\right]_{\\pi/6}^{\\pi/3}=\\dfrac1\\pi\\left(\\ln1-\\ln\\dfrac14\\right)=\\dfrac1\\pi\\ln4=\\dfrac2\\pi\\ln2\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -9464,7 +9464,7 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Hence evaluate \\(\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\frac{\\cos^2x\\,dx}{x(\\pi-2x)}\\).",
+              "stem": "Hence evaluate \\(\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\cos^2x\\,dx}{x(\\pi-2x)}\\).",
               "hint": "Use (iii) with a + b = π/2: cos² becomes sin², then add the two versions of I.",
               "steps": [
                 {
@@ -9500,10 +9500,10 @@
                 "number": "15(b)(iv)"
               },
               "options": [
-                "\\(\\frac{\\pi}{2}\\ln2\\)",
-                "\\(\\frac{1}{\\pi}\\ln2\\)",
-                "\\(\\frac{2}{\\pi}\\ln2\\)",
-                "\\(\\frac{1}{2\\pi}\\ln2\\)"
+                "\\(\\dfrac{\\pi}{2}\\ln2\\)",
+                "\\(\\dfrac{1}{\\pi}\\ln2\\)",
+                "\\(\\dfrac{2}{\\pi}\\ln2\\)",
+                "\\(\\dfrac{1}{2\\pi}\\ln2\\)"
               ],
               "answer": 1,
               "keyPoints": [
@@ -14802,7 +14802,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "By completing the square find \\(\\int\\frac{1}{\\sqrt{6-x^2-x}}\\,dx\\).",
+          "stem": "By completing the square find \\(\\int\\dfrac{1}{\\sqrt{6-x^2-x}}\\,dx\\).",
           "hint": "6 − x² − x = 25/4 − (x + ½)²; then use the inverse-sine standard integral.",
           "steps": [
             {
@@ -14834,10 +14834,10 @@
             "number": "12(b)"
           },
           "options": [
-            "\\(\\frac12\\sin^{-1}\\left(\\frac{2x+1}{5}\\right)+C\\)",
-            "\\(\\sin^{-1}\\left(\\frac{2x-1}{5}\\right)+C\\)",
-            "\\(\\sin^{-1}\\left(\\frac{2x+1}{25}\\right)+C\\)",
-            "\\(\\sin^{-1}\\left(\\frac{2x+1}{5}\\right)+C\\)"
+            "\\(\\dfrac12\\sin^{-1}\\left(\\dfrac{2x+1}{5}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{2x-1}{5}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{2x+1}{25}\\right)+C\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{2x+1}{5}\\right)+C\\)"
           ],
           "answer": 3,
           "keyPoints": [
@@ -14888,10 +14888,10 @@
             "number": "12(d)"
           },
           "options": [
-            "\\(\\frac13\\sin^3x-\\frac15\\sin^5x+C\\)",
-            "\\(\\frac{1}{16}\\sin^4x\\cos^4x+C\\)",
-            "\\(\\frac14\\sin^4x-\\frac16\\sin^6x+C\\)",
-            "\\(\\frac14\\sin^4x+\\frac16\\sin^6x+C\\)"
+            "\\(\\dfrac13\\sin^3x-\\dfrac15\\sin^5x+C\\)",
+            "\\(\\dfrac{1}{16}\\sin^4x\\cos^4x+C\\)",
+            "\\(\\dfrac14\\sin^4x-\\dfrac16\\sin^6x+C\\)",
+            "\\(\\dfrac14\\sin^4x+\\dfrac16\\sin^6x+C\\)"
           ],
           "answer": 2,
           "keyPoints": [
@@ -18293,7 +18293,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Given that \\(\\frac{d}{dx}\\bigl(x\\cos^{-1}(x)\\bigr)=\\cos^{-1}(x)-\\frac{x}{\\sqrt{1-x^2}}\\), it follows that \\(\\int\\cos^{-1}(x)\\,dx\\) is:",
+          "stem": "Given that \\(\\dfrac{d}{dx}\\bigl(x\\cos^{-1}(x)\\bigr)=\\cos^{-1}(x)-\\dfrac{x}{\\sqrt{1-x^2}}\\), it follows that \\(\\int\\cos^{-1}(x)\\,dx\\) is:",
           "hint": "Rearrange the given derivative so cos⁻¹x is on its own, then integrate both sides.",
           "steps": [
             {
@@ -18325,10 +18325,10 @@
             "number": "9"
           },
           "options": [
-            "\\(x\\cos^{-1}(x)+\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx+C\\)",
-            "\\(\\int x\\cos^{-1}(x)\\,dx+\\frac{x}{\\sqrt{1-x^2}}+C\\)",
-            "\\(x\\cos^{-1}(x)-\\frac{x}{\\sqrt{1-x^2}}+C\\)",
-            "\\(\\int x\\cos^{-1}(x)\\,dx+\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx+C\\)"
+            "\\(x\\cos^{-1}(x)+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx+C\\)",
+            "\\(\\int x\\cos^{-1}(x)\\,dx+\\dfrac{x}{\\sqrt{1-x^2}}+C\\)",
+            "\\(x\\cos^{-1}(x)-\\dfrac{x}{\\sqrt{1-x^2}}+C\\)",
+            "\\(\\int x\\cos^{-1}(x)\\,dx+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx+C\\)"
           ],
           "answer": 0,
           "keyPoints": [
@@ -18382,10 +18382,10 @@
             "number": "13(a)"
           },
           "options": [
-            "\\(\\frac12\\left(1+\\ln2\\right)\\)",
-            "\\(\\frac12\\left(\\ln2-1\\right)\\)",
-            "\\(1-\\frac12\\ln2\\)",
-            "\\(\\frac12\\left(1-\\ln2\\right)\\)"
+            "\\(\\dfrac12\\left(1+\\ln2\\right)\\)",
+            "\\(\\dfrac12\\left(\\ln2-1\\right)\\)",
+            "\\(1-\\dfrac12\\ln2\\)",
+            "\\(\\dfrac12\\left(1-\\ln2\\right)\\)"
           ],
           "answer": 3,
           "keyPoints": [
@@ -22669,7 +22669,7 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Show that \\(I_n+I_{n-2}=\\frac{1}{n-1}\\).",
+              "stem": "Show that \\(I_n+I_{n-2}=\\dfrac{1}{n-1}\\).",
               "hint": "Factor out tan^(n−2)x and use 1 + tan²x = sec²x.",
               "steps": [
                 {
@@ -22700,11 +22700,11 @@
                 "year": 2021,
                 "number": "15(a)(i)"
               },
-              "answer": "\\(I_n+I_{n-2}=\\int_0^{\\pi/4}\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx=\\int_0^{\\pi/4}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\frac{\\tan^{n-1}x}{n-1}\\right]_0^{\\pi/4}=\\frac{1}{n-1}(1-0)=\\frac{1}{n-1}\\).",
+              "answer": "\\(I_n+I_{n-2}=\\int_0^{\\pi/4}\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx=\\int_0^{\\pi/4}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\pi/4}=\\dfrac{1}{n-1}(1-0)=\\dfrac{1}{n-1}\\).",
               "manual": true,
               "keyPoints": [
                 {
-                  "text": "Show that \\(I_n+I_{n-2}=\\frac{1}{n-1}\\)",
+                  "text": "Show that \\(I_n+I_{n-2}=\\dfrac{1}{n-1}\\)",
                   "note": "Write the sum as ∫tan^(n−2)x (tan²x + 1) dx = ∫tan^(n−2)x sec²x dx."
                 }
               ]
@@ -22750,10 +22750,10 @@
                 "number": "15(a)(ii)"
               },
               "options": [
-                "\\(\\frac13\\)",
-                "\\(\\frac{\\pi}{4}+\\frac{1}{3}\\)",
-                "\\(\\frac{\\pi}{4}-\\frac{2}{3}\\)",
-                "\\(\\frac{4}{3}-\\frac{\\pi}{4}\\)"
+                "\\(\\dfrac13\\)",
+                "\\(\\dfrac{\\pi}{4}+\\dfrac{1}{3}\\)",
+                "\\(\\dfrac{\\pi}{4}-\\dfrac{2}{3}\\)",
+                "\\(\\dfrac{4}{3}-\\dfrac{\\pi}{4}\\)"
               ],
               "answer": 2,
               "keyPoints": [

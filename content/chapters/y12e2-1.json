@@ -174,7 +174,7 @@
           "type": "multipart",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "Let \\(z=\\frac{2-3i}{1+i}\\).",
+          "stem": "Let \\(z=\\dfrac{2-3i}{1+i}\\).",
           "meta": {
             "source": "Abbotsleigh 2021 4U Trials & Solutions",
             "school": "Abbotsleigh",
@@ -222,10 +222,10 @@
                 "number": "11(a)(i)"
               },
               "options": [
-                "\\(-\\frac12-\\frac52i\\)",
-                "\\(\\frac52+\\frac12i\\)",
-                "\\(\\frac12+\\frac52i\\)",
-                "\\(-\\frac12+\\frac52i\\)"
+                "\\(-\\dfrac12-\\dfrac52i\\)",
+                "\\(\\dfrac52+\\dfrac12i\\)",
+                "\\(\\dfrac12+\\dfrac52i\\)",
+                "\\(-\\dfrac12+\\dfrac52i\\)"
               ],
               "answer": 3,
               "keyPoints": [
@@ -273,9 +273,9 @@
               },
               "options": [
                 "\\(\\sqrt{26}\\)",
-                "\\(\\frac{\\sqrt{13}}{2}\\)",
-                "\\(\\frac{\\sqrt{26}}{2}\\)",
-                "\\(\\frac{13}{2}\\)"
+                "\\(\\dfrac{\\sqrt{13}}{2}\\)",
+                "\\(\\dfrac{\\sqrt{26}}{2}\\)",
+                "\\(\\dfrac{13}{2}\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -25421,7 +25421,7 @@
           "type": "mc",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "The Argand diagram representing \\(\\arg(z+i-1)+\\frac{\\pi}{4}=0\\) is:",
+          "stem": "The Argand diagram representing \\(\\arg(z+i-1)+\\dfrac{\\pi}{4}=0\\) is:",
           "hint": "Rewrite as arg(z − (1 − i)) = −π/4: a ray from 1 − i at angle −π/4.",
           "steps": [
             {
@@ -25488,7 +25488,7 @@
           "answer": 1,
           "keyPoints": [
             {
-              "text": "\\arg(z+i-1)+\\frac{\\pi}{4}=0",
+              "text": "\\arg(z+i-1)+\\dfrac{\\pi}{4}=0",
               "note": "Rearrange to arg(z − (1 − i)) = −π/4: the ray starts at (1, −1) and points down-right."
             }
           ]
@@ -25560,7 +25560,7 @@
           "type": "multipart",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "In an Argand diagram \\(z\\) is a point on the circle \\(|z|=2\\).\n\nGiven that \\(\\arg z=\\theta\\) and \\(0 \\lt \\theta \\lt \\frac{\\pi}{2}\\).",
+          "stem": "In an Argand diagram \\(z\\) is a point on the circle \\(|z|=2\\).\n\nGiven that \\(\\arg z=\\theta\\) and \\(0 \\lt \\theta \\lt \\dfrac{\\pi}{2}\\).",
           "meta": {
             "source": "Abbotsleigh 2021 4U Trials & Solutions",
             "school": "Abbotsleigh",
@@ -25656,7 +25656,7 @@
                 "\\(\\theta+\\pi\\)",
                 "\\(2\\theta\\)",
                 "\\(\\theta^2\\)",
-                "\\(\\frac{\\theta}{2}\\)"
+                "\\(\\dfrac{\\theta}{2}\\)"
               ],
               "answer": 1,
               "keyPoints": [
@@ -25707,8 +25707,8 @@
               },
               "options": [
                 "\\(2\\theta\\)",
-                "\\(\\frac{\\pi}{2}-\\frac{\\theta}{2}\\)",
-                "\\(\\frac{\\theta}{2}\\)",
+                "\\(\\dfrac{\\pi}{2}-\\dfrac{\\theta}{2}\\)",
+                "\\(\\dfrac{\\theta}{2}\\)",
                 "\\(\\theta\\)"
               ],
               "answer": 2,
@@ -25759,10 +25759,10 @@
                 "number": "12(c)(iii)(B)"
               },
               "options": [
-                "\\(\\frac{\\pi}{2}-\\frac{\\theta}{2}\\)",
+                "\\(\\dfrac{\\pi}{2}-\\dfrac{\\theta}{2}\\)",
                 "\\(\\pi-\\theta\\)",
-                "\\(\\frac{\\theta}{2}\\)",
-                "\\(\\frac{\\pi}{2}+\\frac{\\theta}{2}\\)"
+                "\\(\\dfrac{\\theta}{2}\\)",
+                "\\(\\dfrac{\\pi}{2}+\\dfrac{\\theta}{2}\\)"
               ],
               "answer": 3,
               "keyPoints": [
@@ -25777,7 +25777,7 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Find, in terms of \\(\\theta\\), giving brief reasons, an expression for:\n\n(C) \\(\\left|\\frac{z-2}{z+2}\\right|\\)",
+              "stem": "Find, in terms of \\(\\theta\\), giving brief reasons, an expression for:\n\n(C) \\(\\left|\\dfrac{z-2}{z+2}\\right|\\)",
               "hint": "The diagonals z + 2 and z − 2 of the rhombus are perpendicular.",
               "steps": [
                 {
@@ -25812,15 +25812,15 @@
                 "number": "12(c)(iii)(C)"
               },
               "options": [
-                "\\(\\sin\\frac{\\theta}{2}\\)",
-                "\\(\\tan\\frac{\\theta}{2}\\)",
-                "\\(\\cot\\frac{\\theta}{2}\\)",
+                "\\(\\sin\\dfrac{\\theta}{2}\\)",
+                "\\(\\tan\\dfrac{\\theta}{2}\\)",
+                "\\(\\cot\\dfrac{\\theta}{2}\\)",
                 "\\(\\tan\\theta\\)"
               ],
               "answer": 1,
               "keyPoints": [
                 {
-                  "text": "\\left|\\frac{z-2}{z+2}\\right|",
+                  "text": "\\left|\\dfrac{z-2}{z+2}\\right|",
                   "note": "z + 2 and z − 2 are perpendicular diagonals of the rhombus; use tan(θ/2) in the right-angled triangle."
                 }
               ]
