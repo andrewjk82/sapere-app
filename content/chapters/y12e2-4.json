@@ -2045,16 +2045,28 @@
           "hint": "A line needs a POINT on it and a DIRECTION. Use \\(A\\) (or \\(B\\)) as the point, and the direction vector \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\) (end minus start).",
           "steps": [
             {
-              "explain": "Direction vector \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{AB}&=\\begin{bmatrix}5\\\\ 2\\\\ 2\\end{bmatrix}-\\begin{bmatrix}4\\\\-3\\\\-3\\end{bmatrix}=\\begin{bmatrix}1\\\\ 5\\\\ 5\\end{bmatrix}\\end{aligned}\\)"
+              "explain": "A line needs one point and a direction vector.",
+              "work": "\\(\\underset{\\sim}{r}=\\overrightarrow{OA}+\\lambda\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "Vector equation: \\(\\underset{\\sim}{r}=\\overrightarrow{OA}+\\lambda\\overrightarrow{AB}\\), \\(\\lambda\\) a real parameter.",
+              "explain": "Subtract the coordinates of A from B for the direction.",
+              "work": "\\(\\overrightarrow{AB}=(5-4,\\ 2-(-3),\\ 2-(-3))\\)"
+            },
+            {
+              "explain": "Work out each component.",
+              "work": "\\(\\overrightarrow{AB}=(1,\\ 5,\\ 5)\\)"
+            },
+            {
+              "explain": "Use point A as the fixed position vector.",
+              "work": "\\(\\overrightarrow{OA}=\\begin{bmatrix}4\\\\-3\\\\-3\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Write the vector equation.",
               "work": "\\(\\underset{\\sim}{r}=\\begin{bmatrix}4\\\\-3\\\\-3\\end{bmatrix}+\\lambda\\begin{bmatrix}1\\\\ 5\\\\ 5\\end{bmatrix}\\)"
             },
             {
-              "explain": "Check: \\(\\lambda=0\\) gives \\(A\\); \\(\\lambda=1\\) gives \\((5,2,2)=B\\) ✓. (Other equivalent forms are possible, e.g. using \\(B\\) as the point.)",
-              "work": ""
+              "explain": "Check that lambda equals one gives point B.",
+              "work": "\\((5,\\ 2,\\ 2)\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B adds the position vectors (\\(\\overrightarrow{OA}+\\overrightarrow{OB}\\)) instead of subtracting. C has the wrong signs in the direction (it would not pass through \\(B\\)). D uses \\(\\overrightarrow{OA}\\) as the direction vector, so the line does not pass through \\(A\\) and \\(B\\).",
@@ -8218,24 +8230,32 @@
           "hint": "Write BOTH lines in parametric form with DIFFERENT parameters (\\(\\lambda\\) for \\(l_{1}\\), \\(\\mu\\) for \\(l_{2}\\)). At the intersection the \\(x,y,z\\) values are equal. Use the two equations with no \\(k\\) (the \\(y\\) and \\(z\\) ones) to find \\(\\lambda\\) and \\(\\mu\\), then the \\(x\\)-equation gives \\(k\\).",
           "steps": [
             {
-              "explain": "\\(l_1\\): \\(\\underset{\\sim}{r}=(4,-3,-3)+\\lambda(1,5,5)\\), so \\(x=4+\\lambda,\\ y=-3+5\\lambda,\\ z=-3+5\\lambda\\).",
-              "work": ""
+              "explain": "Write the second line in parametric form using a parameter mu.",
+              "work": "\\(x=1+k\\mu,\\quad y=-\\mu,\\quad z=-3+\\mu\\)"
             },
             {
-              "explain": "\\(l_2\\): put each fraction equal to \\(\\mu\\): \\(\\dfrac{x-1}{k}=\\dfrac{y}{-1}=\\dfrac{z+3}{1}=\\mu\\).",
-              "work": "\\(\\begin{aligned}x&=1+k\\mu\\\\ y&=-\\mu\\\\ z&=-3+\\mu\\end{aligned}\\)"
+              "explain": "Write the first line with parameter lambda.",
+              "work": "\\(x=4+\\lambda,\\quad y=-3+5\\lambda,\\quad z=-3+5\\lambda\\)"
             },
             {
-              "explain": "Equate the \\(z\\) values: \\(-3+5\\lambda=-3+\\mu\\).",
-              "work": "\\(\\mu=5\\lambda\\)"
+              "explain": "Equate the z components to link the parameters.",
+              "work": "\\(-3+\\mu=-3+5\\lambda,\\qquad\\mu=5\\lambda\\)"
             },
             {
-              "explain": "Equate the \\(y\\) values: \\(-3+5\\lambda=-\\mu\\), and substitute \\(\\mu=5\\lambda\\).",
-              "work": "\\(\\begin{aligned}-3+5\\lambda&=-5\\lambda\\\\ 10\\lambda&=3\\ \\Rightarrow\\ \\lambda=\\dfrac{3}{10},\\quad\\mu=5\\lambda=\\dfrac32\\end{aligned}\\)"
+              "explain": "Equate the y components and substitute.",
+              "work": "\\(-3+5\\lambda=-\\mu=-5\\lambda\\)"
             },
             {
-              "explain": "Equate the \\(x\\) values and substitute \\(\\lambda=\\dfrac3{10},\\ \\mu=\\dfrac32\\).",
-              "work": "\\(\\begin{aligned}4+\\lambda&=1+k\\mu\\\\ 4+\\dfrac{3}{10}&=1+\\dfrac{3k}{2}\\\\ \\dfrac{33}{10}&=\\dfrac{3k}{2}\\ \\Rightarrow\\ k=\\dfrac{33}{10}\\times\\dfrac{2}{3}=\\dfrac{11}{5}\\end{aligned}\\)"
+              "explain": "Solve for both parameters.",
+              "work": "\\(10\\lambda=3,\\quad\\lambda=\\dfrac{3}{10},\\quad\\mu=\\dfrac32\\)"
+            },
+            {
+              "explain": "Equate the x components to find k.",
+              "work": "\\(4+\\dfrac{3}{10}=1+\\dfrac32k\\)"
+            },
+            {
+              "explain": "Solve this linear equation.",
+              "work": "\\(\\dfrac{33}{10}=\\dfrac32k,\\qquad k=\\dfrac{33}{10}\\times\\dfrac23=\\dfrac{11}{5}\\)"
             },
             {
               "explain": "Why not the others: B is the reciprocal. C is the value of \\(\\dfrac{3k}{2}\\) before dividing by \\(\\dfrac32\\). D is just \\(\\mu\\).",
@@ -12624,20 +12644,28 @@
           "hint": "\\(\\overrightarrow{PA}\\) is perpendicular to the line, so it is perpendicular to the line's DIRECTION vector: \\(\\overrightarrow{PA}\\cdot\\vec d=0\\). Find \\(\\overrightarrow{PA}=A-P\\) first.",
           "steps": [
             {
-              "explain": "Position vector of \\(P\\) in column form: \\(P(-p,0,2p)\\). \\(\\overrightarrow{PA}=\\overrightarrow{OA}-\\overrightarrow{OP}\\) (end minus start).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{PA}&=\\begin{bmatrix}3\\\\-2\\\\ 6\\end{bmatrix}-\\begin{bmatrix}-p\\\\ 0\\\\ 2p\\end{bmatrix}=\\begin{bmatrix}3+p\\\\-2\\\\ 6-2p\\end{bmatrix}\\end{aligned}\\)"
+              "explain": "The position vector of P is given by the two components.",
+              "work": "\\(P=(-p,\\ 0,\\ 2p)\\)"
             },
             {
-              "explain": "Direction vector of \\(l\\): \\(\\vec d=\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\). Perpendicular \\(\\Rightarrow\\) dot product \\(=0\\).",
-              "work": "\\(\\overrightarrow{PA}\\cdot\\vec d=0\\)"
+              "explain": "Find the vector from P to A by subtracting.",
+              "work": "\\(\\overrightarrow{PA}=(3+p,\\ -2,\\ 6-2p)\\)"
             },
             {
-              "explain": "Compute the dot product.",
-              "work": "\\(\\begin{aligned}2(3+p)+2(-2)+(-1)(6-2p)&=0\\\\ 6+2p-4-6+2p&=0\\\\ 4p-4&=0\\end{aligned}\\)"
+              "explain": "Perpendicular to the line means a zero dot product with its direction.",
+              "work": "\\(\\overrightarrow{PA}\\cdot(2,\\ 2,\\ -1)=0\\)"
             },
             {
-              "explain": "Solve for \\(p\\).",
-              "work": "\\(p=1\\ \\blacksquare\\)"
+              "explain": "Expand the dot product.",
+              "work": "\\(2(3+p)+2(-2)+(-1)(6-2p)=0\\)"
+            },
+            {
+              "explain": "Remove the brackets and collect terms.",
+              "work": "\\(\\begin{aligned}6+2p-4-6+2p=0\\\\ 4p-4=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for p.",
+              "work": "\\(p=1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -12670,31 +12698,31 @@
           "hint": "Use \\(p=1\\) from part (i). \\(\\overrightarrow{PA}\\perp l\\) and \\(\\angle BPA=45^{\\circ}\\) make triangle \\(PAB\\) right-angled and ISOSCELES, so \\(AB=PA\\). Move a distance \\(AB\\) along \\(l\\) from \\(A\\) in EACH direction (that is why there are two answers).",
           "steps": [
             {
-              "explain": "With \\(p=1\\): \\(P(-1,0,2)\\), \\(\\overrightarrow{PA}=\\begin{bmatrix}4\\\\-2\\\\ 4\\end{bmatrix}\\). Length of \\(PA\\):",
-              "work": "\\(\\begin{aligned}|\\overrightarrow{PA}|&=\\sqrt{4^{2}+(-2)^{2}+4^{2}}=\\sqrt{36}=6\\end{aligned}\\)"
-            },
-            {
-              "explain": "Triangle \\(PAB\\) has a right angle at \\(A\\) (since \\(PA\\perp l\\)) and \\(\\angle BPA=45^{\\circ}\\), so the third angle is \\(45^{\\circ}\\): the triangle is ISOSCELES with \\(AB=PA=6\\). \\(B\\) can be on either side of \\(A\\) along \\(l\\) (\\(B\\) and \\(B'\\)).",
-              "work": "",
+              "explain": "With p equal to one, find the point P and the vector to A.",
+              "work": "\\(P=(-1,0,2),\\quad\\overrightarrow{PA}=(4,\\ -2,\\ 4)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"170.0\" x2=\"304.6\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"310.0,170.0 301.7,173.5 301.7,166.5\" fill=\"#1e293b\"/><line x1=\"310.0\" y1=\"170.0\" x2=\"35.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"30.0,170.0 38.3,166.5 38.3,173.5\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"170.0\" y2=\"170.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"300.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polyline points=\"181,170 181,159 170,159\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M170.0,74.0 A34,34 0 0 0 194.0,64.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M146.0,64.0 A34,34 0 0 0 170.0,74.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"191.4\" y=\"95.7\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"148.6\" y=\"95.7\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><circle cx=\"170.0\" cy=\"40.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"32.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"170.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"180.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"300.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"162.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"40.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"162.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B′</text><text x=\"158.0\" y=\"120.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"235.0\" y=\"192.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"105.0\" y=\"192.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"322.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text></svg>"
               }
             },
             {
-              "explain": "Unit vector along \\(l\\): \\(\\left|\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\right|=\\sqrt{4+4+1}=3\\), so \\(\\hat d=\\dfrac13\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\).",
-              "work": ""
+              "explain": "Find the length of this vector.",
+              "work": "\\(|\\overrightarrow{PA}|=\\sqrt{16+4+16}=6\\)"
             },
             {
-              "explain": "Move \\(6\\) units from \\(A\\) in each direction: \\(\\overrightarrow{OB}=\\overrightarrow{OA}\\pm6\\hat d\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{OB}&=\\begin{bmatrix}3\\\\-2\\\\ 6\\end{bmatrix}\\pm6\\cdot\\dfrac13\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}=\\begin{bmatrix}3\\\\-2\\\\ 6\\end{bmatrix}\\pm\\begin{bmatrix}4\\\\ 4\\\\-2\\end{bmatrix}\\end{aligned}\\)"
+              "explain": "The angle at A is a right angle and the angle at P is forty five degrees.",
+              "work": "\\(AB=PA\\tan45^{\\circ}=6\\)"
             },
             {
-              "explain": "Evaluate both signs.",
-              "work": "\\(\\begin{aligned}B&=(7,\\ 2,\\ 4)\\quad\\text{or}\\quad B=(-1,\\ -6,\\ 8)\\end{aligned}\\)"
+              "explain": "Find the unit vector along the line.",
+              "work": "\\(|(2,2,-1)|=\\sqrt{4+4+1}=3,\\quad\\hat d=\\dfrac13(2,2,-1)\\)"
             },
             {
-              "explain": "Check: \\(\\lambda=-3\\) gives \\((13-6,\\ 8-6,\\ 1+3)=(7,2,4)\\) ✓ and \\(\\lambda=-7\\) gives \\((-1,-6,8)\\) ✓ both on \\(l\\).",
-              "work": ""
+              "explain": "Move six units from A in either direction.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OB}=(3,-2,6)\\pm6\\times\\dfrac13(2,2,-1)\\\\ =(3,-2,6)\\pm(4,4,-2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Work out the two points.",
+              "work": "\\(B=(7,\\ 2,\\ 4)\\quad\\text{or}\\quad(-1,\\ -6,\\ 8)\\)"
             },
             {
               "explain": "Why not the others: B moves only \\(3\\) units (the length of the direction vector, not \\(6\\)). C moves \\(6\\) times the direction vector (\\(18\\) units). D has a slip in the \\(z\\)-coordinate of the second point.",
@@ -15440,12 +15468,24 @@
           "hint": "A sphere with centre \\((a,b,c)\\) and radius \\(r\\) has equation \\((x-a)^{2}+(y-b)^{2}+(z-c)^{2}=r^{2}\\): it is the set of points at distance \\(r\\) from the centre.",
           "steps": [
             {
-              "explain": "Distance from the origin to \\((x,y,z)\\) is \\(\\sqrt{x^{2}+y^{2}+z^{2}}\\). Radius \\(2\\) means this equals \\(2\\).",
-              "work": "\\(\\begin{aligned}\\sqrt{x^{2}+y^{2}+z^{2}}&=2\\end{aligned}\\)"
+              "explain": "A sphere centred at the origin has all points at the same distance.",
+              "work": "\\(\\sqrt{x^{2}+y^{2}+z^{2}}=r\\)"
             },
             {
-              "explain": "Square both sides.",
+              "explain": "Substitute the radius two.",
+              "work": "\\(\\sqrt{x^{2}+y^{2}+z^{2}}=2\\)"
+            },
+            {
+              "explain": "Square both sides to remove the root.",
               "work": "\\(x^{2}+y^{2}+z^{2}=4\\)"
+            },
+            {
+              "explain": "The right side is the radius squared, not the radius.",
+              "work": "\\(r^{2}=2^{2}=4\\)"
+            },
+            {
+              "explain": "Check with a point two units along the x axis.",
+              "work": "\\((2,0,0):\\ 4+0+0=4\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A is \\(x+y+z=\\pm2\\), which is a pair of parallel PLANES. C is \\(x+y+z=2\\), a single plane. D has cubes, so it is not even symmetric about the origin (not a sphere).",
@@ -18604,16 +18644,28 @@
           "hint": "Read off \\(x=\\sin t,\\ y=\\cos t,\\ z=\\cos2t\\) and ELIMINATE \\(t\\). Use the double angle formula \\(\\cos2t=\\cos^{2}t-\\sin^{2}t\\) (also \\(=2\\cos^{2}t-1=1-2\\sin^{2}t\\)).",
           "steps": [
             {
-              "explain": "Components: \\(x=\\sin t,\\ y=\\cos t,\\ z=\\cos2t\\).",
+              "explain": "Read the three components of the curve.",
               "work": "\\(x=\\sin t,\\quad y=\\cos t,\\quad z=\\cos2t\\)"
             },
             {
-              "explain": "Double angle formula \\(\\cos2t=\\cos^{2}t-\\sin^{2}t\\), then substitute \\(y=\\cos t\\), \\(x=\\sin t\\).",
-              "work": "\\(\\begin{aligned}z&=\\cos^{2}t-\\sin^{2}t\\\\ z&=y^{2}-x^{2}\\end{aligned}\\)"
+              "explain": "Use the double angle identity for cosine.",
+              "work": "\\(\\cos2t=\\cos^{2}t-\\sin^{2}t\\)"
             },
             {
-              "explain": "Note: the curve also satisfies \\(x^{2}+y^{2}=1\\), \\(z=2y^{2}-1\\) and \\(z=1-2x^{2}\\) (since \\(\\sin^{2}t+\\cos^{2}t=1\\)), so options A, B and C are also true statements about this curve. The paper's marked answer is D, the one relation connecting all three coordinates \\(x,y,z\\) directly from the double angle formula. (This is a flaw in the question.)",
-              "work": ""
+              "explain": "Replace cosine squared by y squared.",
+              "work": "\\(\\cos^{2}t=y^{2}\\)"
+            },
+            {
+              "explain": "Replace sine squared by x squared.",
+              "work": "\\(\\sin^{2}t=x^{2}\\)"
+            },
+            {
+              "explain": "Put these into the identity.",
+              "work": "\\(z=y^{2}-x^{2}\\)"
+            },
+            {
+              "explain": "Check with t equal to zero.",
+              "work": "\\((0,1,1):\\ 1-0=1\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A involves only \\(x,y\\) (it describes the cylinder, not \\(z\\)). B and C are correct but use only one of \\(x\\) or \\(y\\) with the identity \\(\\cos2t=2\\cos^{2}t-1=1-2\\sin^{2}t\\). The marked answer is D.",
@@ -22167,20 +22219,28 @@
           "hint": "Two vectors are PERPENDICULAR exactly when their DOT PRODUCT is \\(0\\). Write \\(\\mathbf u\\) in column form \\((-3,\\ 1,\\ 2t)\\), multiply matching components and add.",
           "steps": [
             {
-              "explain": "Column form of \\(\\mathbf u=-3\\underset{\\sim}{i}+\\underset{\\sim}{j}+2t\\underset{\\sim}{k}\\).",
-              "work": "\\(\\mathbf u=\\begin{bmatrix}-3\\\\ 1\\\\ 2t\\end{bmatrix}\\)"
+              "explain": "Write the first vector as a column.",
+              "work": "\\(u=(-3,\\ 1,\\ 2t),\\qquad v=(1,\\ t,\\ -1)\\)"
             },
             {
-              "explain": "Perpendicular means \\(\\mathbf u\\cdot\\mathbf v=0\\).",
-              "work": "\\(\\begin{aligned}\\mathbf u\\cdot\\mathbf v&=(-3)(1)+(1)(t)+(2t)(-1)\\\\ &=-3+t-2t=-3-t\\end{aligned}\\)"
+              "explain": "Perpendicular vectors have a zero dot product.",
+              "work": "\\(u\\cdot v=0\\)"
             },
             {
-              "explain": "Set it equal to \\(0\\).",
-              "work": "\\(\\begin{aligned}-3-t&=0\\\\ t&=-3\\end{aligned}\\)"
+              "explain": "Multiply matching components.",
+              "work": "\\((-3)(1)+(1)(t)+(2t)(-1)=0\\)"
             },
             {
-              "explain": "Check: \\(\\mathbf u=(-3,1,-6)\\), \\(\\mathbf v=(1,-3,-1)\\): \\(-3-3+6=0\\) ✓.",
-              "work": ""
+              "explain": "Simplify the left side.",
+              "work": "\\(-3+t-2t=0,\\qquad -3-t=0\\)"
+            },
+            {
+              "explain": "Solve for t.",
+              "work": "\\(t=-3\\)"
+            },
+            {
+              "explain": "Check the vectors with this value.",
+              "work": "\\((-3,1,-6)\\cdot(1,-3,-1)=-3-3+6=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B (\\(-2\\)), C (\\(\\dfrac23\\)) and D (\\(1\\)) come from sign slips such as \\(-3+t+2t=0\\) (giving \\(t=1\\)) or ignoring the \\(-1\\). Only \\(t=-3\\) makes the dot product \\(0\\).",
@@ -22221,12 +22281,24 @@
           "hint": "The dot product is DISTRIBUTIVE: \\(\\mathbf a\\cdot(\\mathbf a+\\mathbf b)=\\mathbf a\\cdot\\mathbf a+\\mathbf a\\cdot\\mathbf b\\). And \\(\\mathbf a\\cdot\\mathbf a=|\\mathbf a|^{2}\\).",
           "steps": [
             {
-              "explain": "Expand the dot product.",
-              "work": "\\(\\mathbf a\\cdot(\\mathbf a+\\mathbf b)=\\mathbf a\\cdot\\mathbf a+\\mathbf a\\cdot\\mathbf b\\)"
+              "explain": "Expand the dot product over the sum.",
+              "work": "\\(a\\cdot(a+b)=a\\cdot a+a\\cdot b\\)"
             },
             {
-              "explain": "Use \\(\\mathbf a\\cdot\\mathbf a=|\\mathbf a|^{2}=3^{2}=9\\) and \\(\\mathbf a\\cdot\\mathbf b=5\\).",
-              "work": "\\(\\begin{aligned}&=9+5\\\\ &=14\\end{aligned}\\)"
+              "explain": "A vector dotted with itself is its length squared.",
+              "work": "\\(a\\cdot a=|a|^{2}=3^{2}=9\\)"
+            },
+            {
+              "explain": "Use the given value of the other product.",
+              "work": "\\(a\\cdot b=5\\)"
+            },
+            {
+              "explain": "Add the two results.",
+              "work": "\\(a\\cdot(a+b)=9+5=14\\)"
+            },
+            {
+              "explain": "The length of b is not needed for this calculation.",
+              "work": "\\(14\\)"
             },
             {
               "explain": "Why not the others: A (\\(11\\)) uses \\(\\mathbf a\\cdot\\mathbf a=|\\mathbf a||\\mathbf b|=6\\) (wrong: \\(\\mathbf a\\cdot\\mathbf a=|\\mathbf a|^{2}=9\\)). C (\\(15\\)) multiplies \\(|\\mathbf a|\\times\\mathbf a\\cdot\\mathbf b\\). D (\\(21\\)) follows from no correct rule. Only \\(|\\mathbf a|^{2}+\\mathbf a\\cdot\\mathbf b=14\\) is correct.",
@@ -29649,23 +29721,31 @@
           "hint": "Draw the parallelogram with sides \\(\\hat a\\) and \\(\\hat b\\) from \\(O\\): its diagonal is \\(\\hat a+\\hat b\\). Both sides have length \\(1\\), so what special parallelogram is it? What do its diagonals do to the vertex angles?",
           "steps": [
             {
-              "explain": "Draw \\(\\hat a\\) (along \\(OA\\)) and \\(\\hat b\\) (along \\(OB\\)). The vector sum \\(\\hat a+\\hat b\\) is the diagonal of the parallelogram they span (orange).",
-              "work": "",
+              "explain": "The unit vectors have length one, so both are the same length.",
+              "work": "\\(|\\hat a|=|\\hat b|=1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"205.0\" x2=\"100.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"300.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"60.0\" x2=\"300.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"40.0,205.0 69.8,132.9 147.5,125.5 117.6,197.5\" fill=\"#fef3c755\" stroke=\"none\"/><line x1=\"69.8\" y1=\"132.9\" x2=\"147.5\" y2=\"125.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"117.6\" y1=\"197.5\" x2=\"147.5\" y2=\"125.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"67.5\" y2=\"138.5\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"69.8,132.9 69.9,142.9 62.7,139.9\" fill=\"#dc2626\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"111.7\" y2=\"198.1\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"117.6,197.5 108.8,202.3 108.1,194.5\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"142.2\" y2=\"129.4\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"147.5,125.5 141.9,134.9 136.8,128.0\" fill=\"#d97706\"/><text x=\"38.9\" y=\"165.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">â</text><text x=\"80.8\" y=\"219.3\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b̂</text><text x=\"139.5\" y=\"111.5\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">â + b̂</text><line x1=\"147.5\" y1=\"125.5\" x2=\"175.1\" y2=\"105.0\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"175.1\" cy=\"105.0\" r=\"3.8\" fill=\"#d97706\"/><text x=\"185.1\" y=\"97.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"100.0\" y=\"48.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"184.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"30.0\" y=\"221.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
               }
             },
             {
-              "explain": "Unit vectors both have length \\(1\\), so \\(|\\hat a|=|\\hat b|\\): all four sides of the parallelogram are equal, so it is a RHOMBUS.",
-              "work": "\\(|\\hat a|=|\\hat b|=1\\)"
+              "explain": "Adding them gives the diagonal of a parallelogram with equal sides.",
+              "work": "\\(\\overrightarrow{OC}=\\hat a+\\hat b\\)"
             },
             {
-              "explain": "The diagonal of a rhombus bisects the angle at the vertex it starts from. So \\(\\hat a+\\hat b\\) bisects \\(\\angle AOB\\): it points along \\(OX\\).",
-              "work": ""
+              "explain": "A parallelogram with equal adjacent sides is a rhombus.",
+              "work": "\\(\\text{rhombus with sides }1\\)"
             },
             {
-              "explain": "So \\(\\overrightarrow{OX}\\) is a scalar multiple of \\(\\hat a+\\hat b\\).",
-              "work": "\\(\\overrightarrow{OX}=\\lambda\\left(\\hat{\\underset{\\sim}{a}}+\\hat{\\underset{\\sim}{b}}\\right)\\ \\blacksquare\\)"
+              "explain": "The diagonal of a rhombus bisects the angle at its vertex.",
+              "work": "\\(\\angle AOC=\\angle COB\\)"
+            },
+            {
+              "explain": "So this diagonal lies along the bisector of angle AOB.",
+              "work": "\\(\\overrightarrow{OX}\\parallel\\hat a+\\hat b\\)"
+            },
+            {
+              "explain": "A parallel vector is a multiple of the diagonal.",
+              "work": "\\(\\overrightarrow{OX}=\\lambda(\\hat a+\\hat b)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -29695,31 +29775,35 @@
           "hint": "Write \\(\\overrightarrow{OX}\\) in TWO ways: (1) from (i), \\(\\lambda(\\hat a+\\hat b)\\); (2) by going \\(O\\to A\\to X\\): \\(\\overrightarrow{OA}+\\mu\\overrightarrow{AB}\\). Express \\(\\underset{\\sim}{a}=|a|\\hat a\\), \\(\\underset{\\sim}{b}=|b|\\hat b\\), then equate coefficients of \\(\\hat a\\) and \\(\\hat b\\) (they are not parallel).",
           "steps": [
             {
-              "explain": "From (i): \\(\\overrightarrow{OX}=\\lambda\\left(\\hat a+\\hat b\\right)\\). Second way: \\(\\overrightarrow{OX}=\\overrightarrow{OA}+\\overrightarrow{AX}\\) with \\(\\overrightarrow{AX}=\\mu\\overrightarrow{AB}=\\mu(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\).",
-              "work": "\\(\\begin{aligned}\\overrightarrow{OX}&=\\underset{\\sim}{\\mathit{a}}+\\mu(\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}})=(1-\\mu)\\underset{\\sim}{\\mathit{a}}+\\mu\\underset{\\sim}{b}\\end{aligned}\\)",
+              "explain": "Write the position of X by moving from O to A and then along AB.",
+              "work": "\\(\\overrightarrow{OX}=a+\\mu(b-a)=(1-\\mu)a+\\mu b\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"205.0\" x2=\"100.0\" y2=\"60.0\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"60.0\" x2=\"175.1\" y2=\"105.0\" stroke=\"#d97706\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"300.0\" y2=\"180.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"175.1\" y1=\"105.0\" x2=\"300.0\" y2=\"180.0\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"175.1\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"242.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AX : XB = OA : OB</text><text x=\"100.0\" y=\"48.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"184.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"30.0\" y=\"221.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"175.1\" cy=\"105.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"182.3\" y=\"97.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text></svg>"
               }
             },
             {
-              "explain": "Write each vector as length \\(\\times\\) unit vector: \\(\\underset{\\sim}{a}=|a|\\hat a\\), \\(\\underset{\\sim}{b}=|b|\\hat b\\).",
-              "work": "\\(\\overrightarrow{OX}=(1-\\mu)|a|\\,\\hat a+\\mu|b|\\,\\hat b\\)"
+              "explain": "Write each vector as its length times its unit vector.",
+              "work": "\\(a=|a|\\hat a,\\qquad b=|b|\\hat b\\)"
             },
             {
-              "explain": "Equate the two expressions for \\(\\overrightarrow{OX}\\): \\(\\lambda\\hat a+\\lambda\\hat b=(1-\\mu)|a|\\hat a+\\mu|b|\\hat b\\). \\(\\hat a,\\hat b\\) are not parallel, so the coefficients of each must match.",
-              "work": "\\(\\begin{aligned}\\lambda&=(1-\\mu)|\\mathit{a}|\\ \\Rightarrow\\ 1-\\mu=\\dfrac{\\lambda}{|\\mathit{a}|}\\\\ \\lambda&=\\mu|b|\\ \\Rightarrow\\ \\mu=\\dfrac{\\lambda}{|b|}\\end{aligned}\\)"
+              "explain": "So the same point has two forms.",
+              "work": "\\(\\lambda\\hat a+\\lambda\\hat b=(1-\\mu)|a|\\hat a+\\mu|b|\\hat b\\)"
             },
             {
-              "explain": "Divide: \\(\\dfrac{\\mu}{1-\\mu}=\\dfrac{\\lambda/|b|}{\\lambda/|a|}=\\dfrac{|a|}{|b|}\\).",
-              "work": "\\(\\dfrac{\\mu}{1-\\mu}=\\dfrac{|a|}{|b|}\\)"
+              "explain": "The unit vectors are independent, so match their coefficients.",
+              "work": "\\(\\lambda=(1-\\mu)|a|,\\qquad\\lambda=\\mu|b|\\)"
             },
             {
-              "explain": "Lengths on \\(AB\\): \\(AX=\\mu|AB|\\) and \\(XB=(1-\\mu)|AB|\\), because \\(\\overrightarrow{AX}=\\mu\\overrightarrow{AB}\\), \\(\\overrightarrow{XB}=(1-\\mu)\\overrightarrow{AB}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{AX}{XB}&=\\dfrac{\\mu|AB|}{(1-\\mu)|AB|}=\\dfrac{\\mu}{1-\\mu}=\\dfrac{|\\mathit{a}|}{|b|}=\\dfrac{OA}{OB}\\end{aligned}\\)"
+              "explain": "Set the two expressions for lambda equal.",
+              "work": "\\((1-\\mu)|a|=\\mu|b|,\\qquad\\dfrac{\\mu}{1-\\mu}=\\dfrac{|a|}{|b|}\\)"
             },
             {
-              "explain": "Therefore \\(AX:XB=OA:OB\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "The ratio of the two parts of AB uses the same numbers.",
+              "work": "\\(\\dfrac{AX}{XB}=\\dfrac{\\mu|AB|}{(1-\\mu)|AB|}=\\dfrac{\\mu}{1-\\mu}\\)"
+            },
+            {
+              "explain": "Combine the results to finish.",
+              "work": "\\(AX:XB=|a|:|b|=OA:OB\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

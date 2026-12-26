@@ -2265,20 +2265,28 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): SWAP the two parts and NEGATE both. Negating 'both \\(m\\) and \\(n\\)' gives '\\(m\\) OR \\(n\\) is not' (De Morgan).",
           "steps": [
             {
-              "explain": "Identify the parts: \\(P\\): both \\(m\\) and \\(n\\) are divisible by \\(d\\); \\(Q\\): \\(m-n\\) is divisible by \\(d\\).",
-              "work": ""
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(\\begin{aligned}P:\\ d\\mid m\\ \\text{and}\\ d\\mid n\\\\ Q:\\ d\\mid(m-n)\\end{aligned}\\)"
             },
             {
-              "explain": "Contrapositive \\(\\neg Q\\Rightarrow\\neg P\\). \\(\\neg Q\\): \\(m-n\\) is NOT divisible by \\(d\\).",
-              "work": ""
+              "explain": "The contrapositive swaps the parts and negates both of them.",
+              "work": "\\(P\\Rightarrow Q\\ \\ \\text{becomes}\\ \\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "\\(\\neg P\\): NOT (\\(m\\) divisible AND \\(n\\) divisible) \\(\\equiv\\) (\\(m\\) not divisible) OR (\\(n\\) not divisible) (De Morgan).",
-              "work": ""
+              "explain": "Negate the conclusion of the original statement.",
+              "work": "\\(\\neg Q:\\ d\\nmid(m-n)\\)"
             },
             {
-              "explain": "Combine: if \\(m-n\\) is not divisible by \\(d\\), then \\(m\\) or \\(n\\) is not divisible by \\(d\\).",
-              "work": ""
+              "explain": "Negating a statement with and gives a statement with or.",
+              "work": "\\(\\neg P:\\ d\\nmid m\\ \\text{or}\\ d\\nmid n\\)"
+            },
+            {
+              "explain": "Join the two negated parts in the new order.",
+              "work": "\\(d\\nmid(m-n)\\ \\Rightarrow\\ d\\nmid m\\ \\text{or}\\ d\\nmid n\\)"
+            },
+            {
+              "explain": "State it in words as the chosen option.",
+              "work": "\\(m-n\\ \\text{not divisible by}\\ d\\ \\Rightarrow\\ m\\ \\text{or}\\ n\\ \\text{is not}\\)"
             },
             {
               "explain": "Why not the others: A is the converse. B negates both parts but wrongly turns 'both' into 'both not' (it should be 'or'). D is the inverse (negates but does not swap).",
@@ -5959,12 +5967,24 @@
           "hint": "'No largest integer' means: whatever integer \\(x\\) you pick, there is a BIGGER one \\(y\\). The order of quantifiers matters: \\(\\forall x\\) first, then \\(\\exists y\\) that may depend on \\(x\\).",
           "steps": [
             {
-              "explain": "Say it as a sentence: for EVERY integer \\(x\\), there EXISTS an integer \\(y\\) with \\(y>x\\).",
-              "work": ""
+              "explain": "The statement says there is no integer larger than all the others.",
+              "work": "\\(\\neg\\left(\\exists x,\\ \\forall y:\\ y\\le x\\right)\\)"
             },
             {
-              "explain": "Write in symbols (\\(\\forall x\\) first, then \\(\\exists y\\)).",
-              "work": "\\(\\forall x,\\ (\\exists y:\\ y>x)\\)"
+              "explain": "Negating an exists quantifier turns it into a for all quantifier.",
+              "work": "\\(\\forall x,\\ \\neg\\left(\\forall y:\\ y\\le x\\right)\\)"
+            },
+            {
+              "explain": "Negating a for all quantifier turns it into an exists quantifier.",
+              "work": "\\(\\forall x,\\ \\exists y:\\ \\neg(y\\le x)\\)"
+            },
+            {
+              "explain": "The negation of at most is strictly greater than.",
+              "work": "\\(\\forall x,\\ \\exists y:\\ y>x\\)"
+            },
+            {
+              "explain": "Check the meaning with an example integer.",
+              "work": "\\(x=100:\\ y=101>100\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A says there is ONE integer \\(y\\) larger than every \\(x\\), i.e. there IS a largest integer (the opposite). C says there is a smallest integer (some \\(x\\) is below every \\(y\\)). D says every \\(y\\) has some \\(x<y\\), i.e. there is no smallest integer, a different statement.",
@@ -10296,24 +10316,32 @@
           "hint": "Proof by contradiction: ASSUME the negation (\\(\\exists a,b\\) with \\(a^{2}-4b=2\\)), and derive something impossible. Show \\(a\\) must be even (square even \\(\\Rightarrow\\) number even), substitute \\(a=2k\\) and compare PARITY (even/odd).",
           "steps": [
             {
-              "explain": "NEGATE the statement: \\(\\neg\\left(\\forall a,b,\\ a^{2}-4b\\neq2\\right)\\equiv\\exists a,b\\in\\mathbb Z^{+}:\\ a^{2}-4b=2\\). Assume this for contradiction.",
-              "work": "\\(\\text{Assume }\\exists\\,a,b\\in\\mathbb Z^{+}:\\ a^{2}-4b=2\\)"
+              "explain": "Proof by contradiction starts by assuming the opposite statement.",
+              "work": "\\(\\text{Suppose }a^{2}-4b=2,\\quad a,b\\in\\mathbb{Z}^{+}\\)"
             },
             {
-              "explain": "Then \\(a^{2}=4b+2=2(2b+1)\\), so \\(a^{2}\\) is EVEN. If \\(a\\) were odd, \\(a^{2}\\) would be odd; hence \\(a\\) is even.",
-              "work": "\\(a^{2}=2(2b+1)\\Rightarrow a\\text{ is even}\\)"
+              "explain": "Rearrange to show that the square is even.",
+              "work": "\\(a^{2}=4b+2=2(2b+1)\\)"
             },
             {
-              "explain": "Write \\(a=2k\\) for some \\(k\\in\\mathbb Z^{+}\\) and substitute.",
-              "work": "\\(\\begin{aligned}(2k)^{2}&=4b+2\\\\ 4k^{2}&=4b+2\\\\ 2k^{2}&=2b+1\\end{aligned}\\)"
+              "explain": "A square is even only when the number itself is even.",
+              "work": "\\(a=2k,\\qquad k\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "Parity check: \\(2k^{2}\\) is EVEN, but \\(2b+1\\) is ODD. An even number cannot equal an odd number: CONTRADICTION.",
-              "work": ""
+              "explain": "Substitute this form back into the equation.",
+              "work": "\\(\\begin{aligned}(2k)^{2}=4b+2\\\\ 4k^{2}=4b+2\\end{aligned}\\)"
             },
             {
-              "explain": "So the assumption is false. Therefore \\(\\forall a,b\\in\\mathbb Z^{+},\\ a^{2}-4b\\neq2\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Now divide both sides of this equation by two.",
+              "work": "\\(2k^{2}=2b+1\\)"
+            },
+            {
+              "explain": "The left side is even but the right side is odd, which is impossible.",
+              "work": "\\(\\text{even}\\ne\\text{odd}\\)"
+            },
+            {
+              "explain": "So the assumption is false and the statement holds.",
+              "work": "\\(a^{2}-4b\\ne2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16701,20 +16729,32 @@
           "hint": "For each option test whether it must hold, or find ONE counter-example with \\(0<a<b<c\\). Try a very large \\(c\\): the fractions with \\(c\\) in the denominator become tiny.",
           "steps": [
             {
-              "explain": "A: \\(c>a\\) so \\(\\dfrac1a>\\dfrac1c\\); and \\(\\dfrac1b>0\\). So \\(\\dfrac1a+\\dfrac1b-\\dfrac1c>0\\) always ✓.",
-              "work": ""
+              "explain": "Use the inequality between the letters to compare the fractions.",
+              "work": "\\(\\begin{aligned}0<a<b<c\\\\ a+b<a+c<b+c\\end{aligned}\\)"
             },
             {
-              "explain": "C: \\(\\dfrac{1}{ab}-\\dfrac{1}{bc}=\\dfrac{c-a}{abc}>0\\) since \\(c>a\\) ✓. D: common denominator \\(abc\\): \\(\\dfrac{c^{2}+a^{2}-b^{2}}{abc}>0\\) since \\(c>b\\Rightarrow c^{2}>b^{2}\\) ✓.",
-              "work": ""
+              "explain": "Larger positive denominators give smaller fractions.",
+              "work": "\\(\\dfrac{1}{a+b}>\\dfrac{1}{a+c}>\\dfrac{1}{b+c}\\)"
             },
             {
-              "explain": "B: try \\(a=1,\\ b=2,\\ c=100\\) (a large \\(c\\)).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{101}+\\dfrac{1}{102}-\\dfrac{1}{3}&\\approx0.0099+0.0098-0.3333\\\\ &\\approx-0.31<0\\end{aligned}\\)"
+              "explain": "The claimed expression subtracts the largest of these three fractions.",
+              "work": "\\(\\dfrac{1}{c+a}+\\dfrac{1}{b+c}-\\dfrac{1}{a+b}\\)"
             },
             {
-              "explain": "One counter-example is enough: B is NOT necessarily true.",
-              "work": ""
+              "explain": "Test with values where a is small and the others are large.",
+              "work": "\\(a=1,\\ b=2,\\ c=100\\)"
+            },
+            {
+              "explain": "Substitute these numbers into the expression.",
+              "work": "\\(\\dfrac{1}{101}+\\dfrac{1}{102}-\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Work out each decimal and combine them.",
+              "work": "\\(\\approx0.0099+0.0098-0.3333\\approx-0.31\\)"
+            },
+            {
+              "explain": "The value is negative, so this statement is not always true.",
+              "work": "\\(-0.31<0\\)"
             },
             {
               "explain": "Why not the others: A, C and D are proved true for ALL \\(0<a<b<c\\) above, so they are necessarily true.",
@@ -16749,20 +16789,28 @@
           "hint": "Move everything to one side and compare with \\(0\\): look at \\(1+xy-x-y\\). Can it be FACTORISED (try grouping)?",
           "steps": [
             {
-              "explain": "Consider the difference \\(1+xy-(x+y)\\) and show it is positive.",
+              "explain": "Move everything to one side so we can show it is positive.",
               "work": "\\(1+xy-x-y\\)"
             },
             {
-              "explain": "Factorise by grouping: \\((1-x)-y(1-x)=(1-x)(1-y)\\).",
-              "work": "\\(\\begin{aligned}1+xy-x-y&=(1-x)-y(1-x)\\\\ &=(1-x)(1-y)\\end{aligned}\\)"
+              "explain": "Group the terms in pairs that share a factor.",
+              "work": "\\(=(1-x)-y(1-x)\\)"
             },
             {
-              "explain": "\\(0<x<1\\Rightarrow 1-x>0\\) and \\(0<y<1\\Rightarrow1-y>0\\), so the product of two positive numbers is positive.",
+              "explain": "Take out the common bracket.",
+              "work": "\\(=(1-x)(1-y)\\)"
+            },
+            {
+              "explain": "Both brackets are positive because x and y are less than one.",
+              "work": "\\(1-x>0,\\qquad 1-y>0\\)"
+            },
+            {
+              "explain": "A product of two positive numbers is positive.",
               "work": "\\((1-x)(1-y)>0\\)"
             },
             {
-              "explain": "Therefore \\(1+xy-x-y>0\\), so \\(x+y<1+xy\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Rewrite the result as the required inequality.",
+              "work": "\\(1+xy>x+y\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23369,32 +23417,32 @@
           "hint": "Three parts: (1) test \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) use the recurrence \\(u_{k+1}=2u_k+(-1)^{k+1}\\) and your assumption to show it for \\(n=k+1\\). Only ONE earlier term is involved, so one base case is enough.",
           "steps": [
             {
-              "explain": "BASE CASE \\(n=1\\): compare both sides.",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=u_{1}=1\\\\ \\text{RHS}&=\\dfrac13\\left(2^{2}+(-1)^{1}\\right)=\\dfrac13(4-1)=1\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Check the first case with n equal to one.",
+              "work": "\\(\\dfrac13\\left(2^{2}+(-1)^{1}\\right)=\\dfrac13(4-1)=1=u_{1}\\ \\checkmark\\)"
             },
             {
-              "explain": "ASSUME true for \\(n=k\\), \\(k\\in\\mathbb Z^{+}\\).",
+              "explain": "Assume the formula is true when n equals k.",
               "work": "\\(u_{k}=\\dfrac13\\left(2^{k+1}+(-1)^{k}\\right)\\)"
             },
             {
-              "explain": "PROVE for \\(n=k+1\\). We must show \\(u_{k+1}=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\). Start from the recurrence relation and replace \\(u_k\\) using the assumption.",
-              "work": "\\(\\begin{aligned}u_{k+1}&=2u_{k}+(-1)^{k+1}\\\\ &=2\\cdot\\dfrac13\\left(2^{k+1}+(-1)^{k}\\right)+(-1)^{k+1}\\end{aligned}\\)"
+              "explain": "Use the recurrence to write the next term.",
+              "work": "\\(u_{k+1}=2u_{k}+(-1)^{k+1}\\)"
             },
             {
-              "explain": "Write over a common denominator \\(3\\) (\\(3(-1)^{k+1}\\) is the last term).",
-              "work": "\\(\\begin{aligned}&=\\dfrac13\\left(2^{k+2}+2(-1)^{k}+3(-1)^{k+1}\\right)\\end{aligned}\\)"
+              "explain": "Substitute the assumed formula into the recurrence.",
+              "work": "\\(u_{k+1}=\\dfrac23\\left(2^{k+1}+(-1)^{k}\\right)+(-1)^{k+1}\\)"
             },
             {
-              "explain": "Rewrite \\((-1)^{k+1}=-(-1)^{k}\\) so every term has \\((-1)^{k}\\).",
-              "work": "\\(\\begin{aligned}2(-1)^{k}+3(-1)^{k+1}&=2(-1)^{k}-3(-1)^{k}=-(-1)^{k}=(-1)^{k+1}\\end{aligned}\\)"
+              "explain": "Put everything over three and multiply the powers of two.",
+              "work": "\\(=\\dfrac13\\left(2^{k+2}+2(-1)^{k}+3(-1)^{k+1}\\right)\\)"
             },
             {
-              "explain": "Therefore \\(u_{k+1}=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\), the statement for \\(n=k+1\\).",
-              "work": ""
+              "explain": "Write the last term with the same power of negative one.",
+              "work": "\\(\\begin{aligned}3(-1)^{k+1}=-3(-1)^{k}\\\\ 2(-1)^{k}-3(-1)^{k}=-(-1)^{k}=(-1)^{k+1}\\end{aligned}\\)"
             },
             {
-              "explain": "CONCLUSION: true for \\(n=1\\); and true for \\(n=k\\) implies true for \\(n=k+1\\). By mathematical induction, \\(u_n=\\dfrac13\\left(2^{n+1}+(-1)^{n}\\right)\\) for all \\(n\\in\\mathbb Z^{+}\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "So the formula holds for the next case and induction is complete.",
+              "work": "\\(u_{k+1}=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23427,28 +23475,32 @@
               "hint": "Start the induction at \\(n=6\\) (not \\(1\\)). In the step, split \\((k+1)!=(k+1)\\cdot k!\\), apply the assumption, then compare \\(\\dfrac{1}{k+1}\\) with \\(\\dfrac1e\\) (note \\(e\\approx2.718\\) and \\(k+1\\ge7\\)).",
               "steps": [
                 {
-                  "explain": "BASE CASE \\(n=6\\).",
-                  "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.0014\\\\ \\text{RHS}&=\\dfrac{1}{e^{6}}\\approx0.0025\\\\ \\text{LHS}&<\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+                  "explain": "Check the first case, n equals six, on both sides.",
+                  "work": "\\(\\begin{aligned}\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.00139\\\\ \\dfrac{1}{e^{6}}=\\dfrac{1}{403.4}\\approx0.00248\\end{aligned}\\)"
                 },
                 {
-                  "explain": "ASSUME true for \\(n=k\\), \\(k\\ge6\\).",
-                  "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}}\\)"
+                  "explain": "The left side is smaller, so the first case is true.",
+                  "work": "\\(0.00139<0.00248\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "PROVE for \\(n=k+1\\): show \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e^{k+1}}\\). Use \\((k+1)!=(k+1)\\,k!\\).",
-                  "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)!}&=\\dfrac{1}{(k+1)}\\cdot\\dfrac{1}{k!}\\end{aligned}\\)"
+                  "explain": "Assume the inequality is true for n equal to k.",
+                  "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}},\\qquad k\\ge6\\)"
                 },
                 {
-                  "explain": "Use the assumption \\(\\dfrac{1}{k!}<\\dfrac1{e^{k}}\\) (multiplying by the positive \\(\\dfrac1{k+1}\\) keeps the inequality).",
-                  "work": "\\(\\begin{aligned}&<\\dfrac{1}{k+1}\\cdot\\dfrac{1}{e^{k}}\\end{aligned}\\)"
+                  "explain": "Write the next factorial in terms of the previous one.",
+                  "work": "\\(\\dfrac{1}{(k+1)!}=\\dfrac{1}{k+1}\\times\\dfrac{1}{k!}\\)"
                 },
                 {
-                  "explain": "Since \\(k\\ge6\\), \\(k+1\\ge7>e\\), so \\(\\dfrac{1}{k+1}<\\dfrac{1}{e}\\).",
-                  "work": "\\(\\begin{aligned}&<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac{1}{e^{k+1}}\\end{aligned}\\)"
+                  "explain": "Use the assumption on the second factor.",
+                  "work": "\\(<\\dfrac{1}{k+1}\\times\\dfrac{1}{e^{k}}\\)"
                 },
                 {
-                  "explain": "CONCLUSION: true for \\(n=6\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\). By induction, \\(\\dfrac1{n!}<\\dfrac1{e^{n}}\\) for all integers \\(n\\ge6\\). \\(\\blacksquare\\)",
-                  "work": ""
+                  "explain": "Since k plus one is at least seven, it is greater than e.",
+                  "work": "\\(k+1\\ge7>e,\\qquad\\dfrac{1}{k+1}<\\dfrac{1}{e}\\)"
+                },
+                {
+                  "explain": "Combine the two bounds to get the next case.",
+                  "work": "\\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e}\\times\\dfrac{1}{e^{k}}=\\dfrac{1}{e^{k+1}}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23475,24 +23527,28 @@
               "hint": "Write out the inequality from (i) for \\(n=6,7,8,\\ldots\\) and ADD them. The right-hand side is a GEOMETRIC series: find \\(a\\) and \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\).",
               "steps": [
                 {
-                  "explain": "Apply (i) for each \\(n\\ge6\\).",
-                  "work": "\\(\\begin{aligned}\\dfrac1{6!}&<\\dfrac1{e^{6}}\\\\ \\dfrac1{7!}&<\\dfrac1{e^{7}}\\\\ \\dfrac1{8!}&<\\dfrac1{e^{8}}\\ \\ \\ldots\\end{aligned}\\)"
+                  "explain": "Apply the result of part one to every term.",
+                  "work": "\\(\\dfrac{1}{6!}<\\dfrac{1}{e^{6}},\\quad\\dfrac{1}{7!}<\\dfrac{1}{e^{7}},\\quad\\dfrac{1}{8!}<\\dfrac{1}{e^{8}},\\ \\dots\\)"
                 },
                 {
-                  "explain": "Add all of them.",
-                  "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\dfrac1{8!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\dfrac1{e^{8}}+\\cdots\\)"
+                  "explain": "Add all the inequalities together.",
+                  "work": "\\(\\dfrac{1}{6!}+\\dfrac{1}{7!}+\\dots<\\dfrac{1}{e^{6}}+\\dfrac{1}{e^{7}}+\\dots\\)"
                 },
                 {
-                  "explain": "The right side is geometric: first term \\(a=\\dfrac1{e^{6}}\\), ratio \\(r=\\dfrac{1}{e}\\). Since \\(0<\\dfrac1e<1\\), the sum to infinity exists.",
+                  "explain": "The right side is a geometric series with ratio less than one.",
+                  "work": "\\(a=\\dfrac{1}{e^{6}},\\qquad r=\\dfrac1e\\)"
+                },
+                {
+                  "explain": "Use the limiting sum formula.",
                   "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
                 },
                 {
-                  "explain": "Simplify: \\(1-\\dfrac1e=\\dfrac{e-1}{e}\\), and dividing by it means multiplying by \\(\\dfrac{e}{e-1}\\).",
-                  "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac{1}{e^{6}-e^{5}}\\end{aligned}\\)"
+                  "explain": "Simplify the compound fraction.",
+                  "work": "\\(=\\dfrac{1}{e^{6}}\\times\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}\\)"
                 },
                 {
-                  "explain": "Therefore \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\). \\(\\blacksquare\\)",
-                  "work": ""
+                  "explain": "Expand the denominator to finish.",
+                  "work": "\\(=\\dfrac{1}{e^{6}-e^{5}}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23529,16 +23585,24 @@
           "hint": "Split \\(\\dfrac{1}{k(k+1)}\\) with PARTIAL FRACTIONS into \\(\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Write out the first few terms: most of them CANCEL (a telescoping sum).",
           "steps": [
             {
-              "explain": "Partial fractions: \\(\\dfrac{1}{k(k+1)}=\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Then \\(1=A(k+1)+Bk\\): \\(k=0\\Rightarrow A=1\\), \\(k=-1\\Rightarrow B=-1\\).",
+              "explain": "Split the general term into partial fractions.",
               "work": "\\(\\dfrac{1}{k(k+1)}=\\dfrac{1}{k}-\\dfrac{1}{k+1}\\)"
             },
             {
-              "explain": "Write out the sum term by term.",
-              "work": "\\(\\begin{aligned}\\sum_{k=1}^{n}\\dfrac{1}{k(k+1)}&=\\left(\\dfrac11-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\left(\\dfrac13-\\dfrac14\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)\\end{aligned}\\)"
+              "explain": "Check by combining the two fractions again.",
+              "work": "\\(\\dfrac{(k+1)-k}{k(k+1)}=\\dfrac{1}{k(k+1)}\\ \\checkmark\\)"
             },
             {
-              "explain": "Every middle term cancels with its neighbour (\\(-\\dfrac12+\\dfrac12\\), \\(-\\dfrac13+\\dfrac13\\), …). Only the first and last remain.",
-              "work": "\\(\\begin{aligned}&=1-\\dfrac{1}{n+1}=\\dfrac{n+1-1}{n+1}=\\dfrac{n}{n+1}\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Write out the first few terms of the sum.",
+              "work": "\\(\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\left(\\dfrac13-\\dfrac14\\right)+\\dots+\\left(\\dfrac1n-\\dfrac{1}{n+1}\\right)\\)"
+            },
+            {
+              "explain": "The middle terms cancel in pairs, leaving only two terms.",
+              "work": "\\(=1-\\dfrac{1}{n+1}\\)"
+            },
+            {
+              "explain": "Combine into a single fraction.",
+              "work": "\\(=\\dfrac{n+1-1}{n+1}=\\dfrac{n}{n+1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23565,16 +23629,28 @@
           "hint": "Keep the FIRST term \\(1\\). Compare each other term \\(\\dfrac{1}{k^{2}}\\) with the larger \\(\\dfrac{1}{(k-1)k}\\) (smaller denominator \\(\\Rightarrow\\) bigger fraction) so you can use part (i) with \\(n-1\\).",
           "steps": [
             {
-              "explain": "Keep the first term and bound the rest: for \\(k\\ge2\\), \\(k^{2}=k\\cdot k>(k-1)k\\), so \\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2\\cdot2}+\\dfrac{1}{3\\cdot3}+\\cdots+\\dfrac{1}{n\\cdot n}&<1+\\dfrac{1}{1\\cdot2}+\\dfrac{1}{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\end{aligned}\\)"
+              "explain": "For k at least two, the square is larger than k times k minus one.",
+              "work": "\\(k^{2}>k(k-1)\\)"
             },
             {
-              "explain": "The terms \\(\\dfrac{1}{1\\cdot2}+\\dfrac1{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\) are the sum in (i) with \\(n-1\\) in place of \\(n\\): \\(\\dfrac{n-1}{n}\\).",
-              "work": "\\(<1+\\dfrac{n-1}{n}\\)"
+              "explain": "Taking reciprocals reverses the inequality.",
+              "work": "\\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\)"
             },
             {
-              "explain": "Since \\(\\dfrac{n-1}{n}<1\\) for every positive integer \\(n\\), the total is less than \\(1+1=2\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2^{2}}+\\cdots+\\dfrac{1}{n^{2}}&<1+1=2\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Keep the first term and bound every other term.",
+              "work": "\\(\\sum_{k=1}^{n}\\dfrac{1}{k^{2}}<1+\\sum_{k=2}^{n}\\dfrac{1}{(k-1)k}\\)"
+            },
+            {
+              "explain": "Change the index so the sum matches part one.",
+              "work": "\\(=1+\\sum_{j=1}^{n-1}\\dfrac{1}{j(j+1)}\\)"
+            },
+            {
+              "explain": "Apply part one with n minus one in place of n.",
+              "work": "\\(=1+\\dfrac{n-1}{n}\\)"
+            },
+            {
+              "explain": "The fraction is less than one, so the total is less than two.",
+              "work": "\\(1+\\dfrac{n-1}{n}<1+1=2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

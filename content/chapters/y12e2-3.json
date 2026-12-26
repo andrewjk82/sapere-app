@@ -2118,24 +2118,32 @@
           "hint": "\\(f\\) has REAL coefficients, so non-real roots come in CONJUGATE pairs: \\(2-3i\\) is also a root. The pair gives a real quadratic factor \\(x^{2}-(\\text{sum})x+(\\text{product})\\). Divide it out to find the other factor.",
           "steps": [
             {
-              "explain": "Real coefficients \\(\\Rightarrow\\) the conjugate \\(2-3i\\) is also a root.",
-              "work": ""
+              "explain": "Real coefficients mean the conjugate of a root is also a root.",
+              "work": "\\(f(2+3i)=0\\ \\Rightarrow\\ f(2-3i)=0\\)"
             },
             {
-              "explain": "Quadratic factor from the pair: sum \\(=4\\), product \\(=2^{2}+3^{2}=13\\).",
-              "work": "\\((x-(2+3i))(x-(2-3i))=x^{2}-4x+13\\)"
+              "explain": "Multiply the two factors from this pair.",
+              "work": "\\(\\begin{aligned}(x-2-3i)(x-2+3i)=(x-2)^{2}-(3i)^{2}\\\\ =x^{2}-4x+13\\end{aligned}\\)"
             },
             {
-              "explain": "Divide \\(f(x)\\) by \\(x^{2}-4x+13\\) (long division).",
-              "work": "\\(\\begin{aligned}x^{4}+2x^{3}+2x^{2}+26x+169&=(x^{2}-4x+13)(x^{2}+6x+13)\\end{aligned}\\)"
+              "explain": "The other factor is quadratic with constant found from the last terms.",
+              "work": "\\(f(x)=(x^{2}-4x+13)(x^{2}+px+13),\\qquad 13\\times13=169\\)"
             },
             {
-              "explain": "Check the expansion: \\(x^{4}+6x^{3}+13x^{2}-4x^{3}-24x^{2}-52x+13x^{2}+78x+169=x^{4}+2x^{3}+2x^{2}+26x+169\\) ✓.",
-              "work": ""
+              "explain": "Compare the coefficients of x cubed.",
+              "work": "\\(p-4=2,\\qquad p=6\\)"
             },
             {
-              "explain": "Solve \\(x^{2}+6x+13=0\\): \\(x=\\dfrac{-6\\pm\\sqrt{36-52}}{2}=-3\\pm2i\\). So all four linear factors are:",
+              "explain": "Solve the second quadratic with the formula.",
+              "work": "\\(x=\\dfrac{-6\\pm\\sqrt{36-52}}{2}=\\dfrac{-6\\pm4i}{2}=-3\\pm2i\\)"
+            },
+            {
+              "explain": "Write the four linear factors.",
               "work": "\\((x-2-3i)(x-2+3i)(x+3-2i)(x+3+2i)\\)"
+            },
+            {
+              "explain": "Check the coefficient of x.",
+              "work": "\\((-4)(13)+(6)(13)=26\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B has the wrong roots \\(3\\pm2i\\) (sign slip). C uses \\(-2\\pm3i\\) instead of \\(2\\pm3i\\). D is only partly factorised (the quadratic \\(x^{2}+6x+13\\) still splits over the complex numbers).",
@@ -10580,19 +10588,27 @@
           "hint": "Write \\(e^{i\\theta}\\) and \\(e^{-i\\theta}\\) using Euler's formula (\\(\\cos(-\\theta)=\\cos\\theta\\), \\(\\sin(-\\theta)=-\\sin\\theta\\)). ADD them to get \\(\\cos\\), SUBTRACT them to get \\(\\sin\\).",
           "steps": [
             {
-              "explain": "Euler's formula for \\(\\theta\\) and \\(-\\theta\\).",
-              "work": "\\(\\begin{aligned}e^{i\\theta}&=\\cos\\theta+i\\sin\\theta\\\\ e^{-i\\theta}&=\\cos(-\\theta)+i\\sin(-\\theta)=\\cos\\theta-i\\sin\\theta\\end{aligned}\\)"
+              "explain": "Write the exponential form using cosine and sine.",
+              "work": "\\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\)"
             },
             {
-              "explain": "ADD the two equations: the \\(i\\sin\\theta\\) terms cancel.",
-              "work": "\\(\\begin{aligned}e^{i\\theta}+e^{-i\\theta}&=2\\cos\\theta\\\\ \\cos\\theta&=\\dfrac12\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\ \\checkmark\\end{aligned}\\)"
+              "explain": "Replace theta with negative theta, since cosine is even and sine is odd.",
+              "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
             },
             {
-              "explain": "SUBTRACT: the \\(\\cos\\theta\\) terms cancel and we get \\(2i\\sin\\theta\\).",
-              "work": "\\(\\begin{aligned}e^{i\\theta}-e^{-i\\theta}&=2i\\sin\\theta\\end{aligned}\\)"
+              "explain": "Add the two equations so the sine terms cancel.",
+              "work": "\\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\)"
             },
             {
-              "explain": "Divide by \\(2i\\).",
+              "explain": "Divide by two to obtain the first result.",
+              "work": "\\(\\cos\\theta=\\dfrac12\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\)"
+            },
+            {
+              "explain": "Subtract the two equations so the cosine terms cancel.",
+              "work": "\\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\)"
+            },
+            {
+              "explain": "Divide by two i to obtain the matching result for sine.",
               "work": "\\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\)"
             }
           ],
@@ -10620,20 +10636,24 @@
           "hint": "Replace \\(z\\) by \\(e^{i\\theta}\\). Multiply top and bottom by \\(e^{-\\dfrac{i\\theta}{2}}\\) so each side becomes \\(e^{\\frac{i\\theta}{2}}\\pm e^{-\\dfrac{i\\theta}{2}}\\), which are the sine and cosine forms from (ii) with angle \\(\\dfrac{\\theta}{2}\\).",
           "steps": [
             {
-              "explain": "Substitute \\(z=e^{i\\theta}\\).",
+              "explain": "Substitute z equals e to the i theta into the fraction.",
               "work": "\\(\\dfrac{z-1}{z+1}=\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}\\)"
             },
             {
-              "explain": "Multiply numerator and denominator by \\(e^{-\\dfrac{i\\theta}{2}}\\) (half the exponent).",
-              "work": "\\(\\begin{aligned}\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}&=\\dfrac{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\\\ &=\\dfrac{e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\end{aligned}\\)"
+              "explain": "Multiply top and bottom by e to the negative half angle.",
+              "work": "\\(=\\dfrac{e^{\\frac{i\\theta}{2}}-e^{-\\frac{i\\theta}{2}}}{e^{\\frac{i\\theta}{2}}+e^{-\\frac{i\\theta}{2}}}\\)"
             },
             {
-              "explain": "Use (ii) with angle \\(\\dfrac\\theta2\\): \\(e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}=2i\\sin\\dfrac\\theta2\\) and \\(e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}=2\\cos\\dfrac\\theta2\\).",
-              "work": "\\(\\begin{aligned}&=\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}\\end{aligned}\\)"
+              "explain": "Use the sine result with half the angle for the top.",
+              "work": "\\(\\text{top}=2i\\sin\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "Cancel the \\(2\\) and use \\(\\dfrac{\\sin}{\\cos}=\\tan\\).",
-              "work": "\\(=i\\tan\\dfrac{\\theta}{2}\\ \\checkmark\\)"
+              "explain": "Use the cosine result with half the angle for the bottom.",
+              "work": "\\(\\text{bottom}=2\\cos\\dfrac{\\theta}{2}\\)"
+            },
+            {
+              "explain": "Divide the two expressions and cancel the twos.",
+              "work": "\\(\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}=i\\tan\\dfrac{\\theta}{2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10660,20 +10680,28 @@
           "hint": "First write \\(\\cot\\theta\\pm i\\) over \\(\\sin\\theta\\) in terms of \\(\\cos\\theta\\pm i\\sin\\theta=\\operatorname{cis}(\\pm\\theta)\\). Then raise to the power \\(2n+1\\) using De Moivre: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}m\\theta\\). Finally \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=2i\\sin\\alpha\\).",
           "steps": [
             {
-              "explain": "Write \\(\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\) and put over a common denominator.",
-              "work": "\\(\\begin{aligned}\\cot\\theta+i&=\\dfrac{\\cos\\theta+i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}\\theta}{\\sin\\theta}\\\\ \\cot\\theta-i&=\\dfrac{\\cos\\theta-i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}(-\\theta)}{\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Write the first expression with sine as a common denominator.",
+              "work": "\\(\\cot\\theta+i=\\dfrac{\\cos\\theta+i\\sin\\theta}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Raise to the power \\(2n+1\\). De Moivre's theorem: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}(m\\theta)\\).",
-              "work": "\\(\\begin{aligned}(\\cot\\theta+i)^{2n+1}&=\\dfrac{\\operatorname{cis}(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\\\ (\\cot\\theta-i)^{2n+1}&=\\dfrac{\\operatorname{cis}\\left(-(2n+1)\\theta\\right)}{\\sin^{2n+1}\\theta}\\end{aligned}\\)"
+              "explain": "Do the same for the second expression.",
+              "work": "\\(\\cot\\theta-i=\\dfrac{\\cos(-\\theta)+i\\sin(-\\theta)}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Substitute into the left side and take out the common factor \\(\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\left[\\operatorname{cis}(2n+1)\\theta-\\operatorname{cis}\\left(-(2n+1)\\theta\\right)\\right]\\end{aligned}\\)"
+              "explain": "Raise the first to the power with De Moivre's theorem.",
+              "work": "\\((\\cot\\theta+i)^{2n+1}=\\dfrac{\\operatorname{cis}(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
             },
             {
-              "explain": "Use \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=(\\cos\\alpha+i\\sin\\alpha)-(\\cos\\alpha-i\\sin\\alpha)=2i\\sin\\alpha\\) with \\(\\alpha=(2n+1)\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{2i\\sin(2n+1)\\theta}{2i\\sin^{2n+1}\\theta}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}=\\text{RHS}\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Raise the second in the same way.",
+              "work": "\\((\\cot\\theta-i)^{2n+1}=\\dfrac{\\operatorname{cis}(-(2n+1)\\theta)}{\\sin^{2n+1}\\theta}\\)"
+            },
+            {
+              "explain": "Subtract the two, so the cosine terms cancel.",
+              "work": "\\(\\text{difference}=\\dfrac{2i\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
+            },
+            {
+              "explain": "Divide by two i to get the required identity.",
+              "work": "\\(\\dfrac{\\text{difference}}{2i}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10700,24 +10728,32 @@
           "hint": "Expand \\((\\cot\\theta+i)^{2n+1}-(\\cot\\theta-i)^{2n+1}\\) with the BINOMIAL theorem (even powers of \\(i\\) cancel). Let \\(x=\\cot^{2}\\theta\\) to match the given polynomial, then set \\(\\sin(2n+1)\\theta=0\\). Count the roots: a degree \\(n\\) polynomial has \\(n\\) roots.",
           "steps": [
             {
-              "explain": "Binomial expansion of both brackets (with \\(c=\\cot\\theta\\)). Terms with even powers of \\(i\\) are the same in both and cancel in the difference; terms with odd powers of \\(i\\) double.",
-              "work": "\\(\\begin{aligned}(c+i)^{2n+1}-(c-i)^{2n+1}&=2\\left[\\dbinom{2n+1}{1}c^{2n}i+\\dbinom{2n+1}{3}c^{2n-2}i^{3}+\\cdots+i^{2n+1}\\right]\\end{aligned}\\)"
+              "explain": "Expand both binomials and subtract; the even powers of i cancel.",
+              "work": "\\(\\dfrac{(c+i)^{2n+1}-(c-i)^{2n+1}}{2i},\\quad c=\\cot\\theta\\)"
             },
             {
-              "explain": "\\(i^{3}=-i,\\ i^{5}=i,\\ \\ldots\\) so the signs alternate. Factor out \\(2i\\) and divide by \\(2i\\): \\(\\dfrac{\\left(c+i\\right)^{2n+1}-\\left(c-i\\right)^{2n+1}}{2i}=\\dbinom{2n+1}{1}c^{2n}-\\dbinom{2n+1}{3}c^{2n-2}+\\cdots+(-1)^{n}\\).",
-              "work": ""
+              "explain": "The odd powers double, giving alternating terms.",
+              "work": "\\(=\\binom{2n+1}{1}c^{2n}-\\binom{2n+1}{3}c^{2n-2}+\\dots+(-1)^{n}\\)"
             },
             {
-              "explain": "Combine with part (i) and write \\(x=\\cot^{2}\\theta\\) (so \\(c^{2n}=x^{n}\\), \\(c^{2n-2}=x^{n-1}\\), …).",
-              "work": "\\(\\dbinom{2n+1}{1}x^{n}-\\dbinom{2n+1}{3}x^{n-1}+\\dbinom{2n+1}{5}x^{n-2}-\\cdots+(-1)^{n}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
+              "explain": "Put x equals cotangent squared to get the given polynomial.",
+              "work": "\\(x=\\cot^{2}\\theta\\)"
             },
             {
-              "explain": "The polynomial equals \\(0\\) when \\(\\sin(2n+1)\\theta=0\\) (and \\(\\sin\\theta\\neq0\\)): \\((2n+1)\\theta=m\\pi\\).",
-              "work": "\\(\\theta=\\dfrac{m\\pi}{2n+1},\\quad m\\in\\mathbb Z,\\ m\\neq0\\ (\\cot0\\text{ undefined})\\)"
+              "explain": "So the polynomial equals the trigonometric fraction from part one.",
+              "work": "\\(P(x)=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
             },
             {
-              "explain": "For \\(m=1,2,\\ldots,n\\): \\(0<\\dfrac{m\\pi}{2n+1}<\\dfrac{\\pi}{2}\\), where \\(\\cot\\theta\\) is one-to-one, so \\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right)\\) are \\(n\\) DISTINCT values. The equation has degree \\(n\\), so there are at most \\(n\\) roots: these are all of them.",
-              "work": "\\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right),\\ m=1,2,\\ldots,n\\ \\blacksquare\\)"
+              "explain": "It is zero when the sine of the multiple angle is zero.",
+              "work": "\\((2n+1)\\theta=m\\pi,\\qquad\\theta=\\dfrac{m\\pi}{2n+1}\\)"
+            },
+            {
+              "explain": "The values m from one to n give n different roots.",
+              "work": "\\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right),\\quad m=1,\\dots,n\\)"
+            },
+            {
+              "explain": "A polynomial of degree n has at most n roots, so these are all.",
+              "work": "\\(\\text{all }n\\text{ roots found}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10744,16 +10780,28 @@
           "hint": "The \\(\\cot^{2}\\) values are the ROOTS of the polynomial in (ii). Use the SUM OF ROOTS \\(=-\\dfrac{b}{a}\\) (coefficient of \\(x^{n-1}\\) over coefficient of \\(x^{n}\\)), then put \\(2n+1=17\\).",
           "steps": [
             {
-              "explain": "The \\(n\\) roots of the degree-\\(n\\) polynomial \\(a_{n}x^{n}+a_{n-1}x^{n-1}+\\cdots\\) have sum \\(-\\dfrac{a_{n-1}}{a_{n}}\\). Here \\(a_{n}=\\dbinom{2n+1}{1}\\) and \\(a_{n-1}=-\\dbinom{2n+1}{3}\\).",
-              "work": "\\(\\sum_{m=1}^{n}\\cot^{2}\\dfrac{m\\pi}{2n+1}=-\\dfrac{-\\binom{2n+1}{3}}{\\binom{2n+1}{1}}=\\dfrac{\\binom{2n+1}{3}}{\\binom{2n+1}{1}}\\)"
+              "explain": "The sum of the roots is minus the second coefficient over the first.",
+              "work": "\\(\\sum x=-\\dfrac{-\\binom{2n+1}{3}}{\\binom{2n+1}{1}}\\)"
             },
             {
-              "explain": "Evaluate the binomial coefficients: \\(\\dbinom{2n+1}{1}=2n+1\\), \\(\\dbinom{2n+1}{3}=\\dfrac{(2n+1)(2n)(2n-1)}{3\\cdot2\\cdot1}\\).",
-              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{(2n+1)(2n)(2n-1)}{6(2n+1)}=\\dfrac{2n(2n-1)}{6}=\\dfrac{n(2n-1)}{3}\\end{aligned}\\)"
+              "explain": "Write out both binomial coefficients.",
+              "work": "\\(\\binom{2n+1}{3}=\\dfrac{(2n+1)(2n)(2n-1)}{6},\\quad\\binom{2n+1}{1}=2n+1\\)"
             },
             {
-              "explain": "Now \\(2n+1=17\\Rightarrow n=8\\). The sum \\(\\cot^{2}\\dfrac{\\pi}{17}+\\cdots+\\cot^{2}\\dfrac{8\\pi}{17}\\) has \\(m=1,\\ldots,8\\).",
-              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{8(2\\cdot8-1)}{3}=\\dfrac{8\\times15}{3}=40\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Cancel the common factor two n plus one.",
+              "work": "\\(\\sum x=\\dfrac{2n(2n-1)}{6}=\\dfrac{n(2n-1)}{3}\\)"
+            },
+            {
+              "explain": "Seventeen equals two n plus one, so find n.",
+              "work": "\\(2n+1=17,\\qquad n=8\\)"
+            },
+            {
+              "explain": "Substitute n equals eight into the sum.",
+              "work": "\\(\\dfrac{8(16-1)}{3}=\\dfrac{8\\times15}{3}=40\\)"
+            },
+            {
+              "explain": "So the sum of the eight squared cotangents is forty.",
+              "work": "\\(\\sum_{m=1}^{8}\\cot^{2}\\dfrac{m\\pi}{17}=40\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -17352,24 +17400,32 @@
           "hint": "Write \\(\\sqrt3-i=re^{i\\theta}\\) first. For \\(z^{4}\\) take the 4th root of \\(r\\) and DIVIDE the argument by 4, adding \\(\\dfrac{2\\pi k}{4}\\) for \\(k=0,1,2,3\\). Finally bring every argument into \\(-\\pi<\\theta\\le\\pi\\).",
           "steps": [
             {
-              "explain": "Modulus and argument of \\(\\sqrt3-i\\) (fourth quadrant, \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{6}\\)).",
-              "work": "\\(\\begin{aligned}r&=\\sqrt{3+1}=2\\\\ \\theta&=-\\dfrac{\\pi}{6}\\\\ \\sqrt3-i&=2e^{-\\dfrac{i\\pi}{6}}\\end{aligned}\\)"
+              "explain": "Find the modulus of the number on the right side.",
+              "work": "\\(r=\\sqrt{(\\sqrt3)^{2}+(-1)^{2}}=\\sqrt4=2\\)"
             },
             {
-              "explain": "Solve \\(z^{4}=2e^{i\\left(-\\dfrac{\\pi}{6}+2\\pi k\\right)}\\). Fourth root of the modulus and divide the argument by \\(4\\).",
-              "work": "\\(z=\\sqrt[4]{2}\\,e^{i\\left(-\\dfrac{\\pi}{24}+\\dfrac{\\pi k}{2}\\right)},\\ k=0,1,2,3\\)"
+              "explain": "The point is in the fourth quadrant, so the argument is negative.",
+              "work": "\\(\\theta=-\\tan^{-1}\\dfrac{1}{\\sqrt3}=-\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Compute the four arguments.",
-              "work": "\\(\\begin{aligned}k=0:&\\ -\\dfrac{\\pi}{24}\\\\ k=1:&\\ -\\dfrac{\\pi}{24}+\\dfrac{12\\pi}{24}=\\dfrac{11\\pi}{24}\\\\ k=2:&\\ -\\dfrac{\\pi}{24}+\\dfrac{24\\pi}{24}=\\dfrac{23\\pi}{24}\\\\ k=3:&\\ -\\dfrac{\\pi}{24}+\\dfrac{36\\pi}{24}=\\dfrac{35\\pi}{24}\\end{aligned}\\)"
+              "explain": "Write the number in exponential form, adding full turns.",
+              "work": "\\(z^{4}=2e^{i\\left(-\\frac{\\pi}{6}+2\\pi k\\right)}\\)"
             },
             {
-              "explain": "Principal argument must lie in \\((-\\pi,\\pi]\\). \\(\\dfrac{35\\pi}{24}>\\pi\\), so subtract \\(2\\pi=\\dfrac{48\\pi}{24}\\).",
-              "work": "\\(\\dfrac{35\\pi}{24}-\\dfrac{48\\pi}{24}=-\\dfrac{13\\pi}{24}\\)"
+              "explain": "Take the fourth root of modulus and divide the angle by four.",
+              "work": "\\(z=\\sqrt[4]{2}\\,e^{i\\left(-\\frac{\\pi}{24}+\\frac{\\pi k}{2}\\right)},\\quad k=0,1,2,3\\)"
             },
             {
-              "explain": "Roots: \\(\\sqrt[4]{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{13i\\pi}{24}}\\).",
-              "work": ""
+              "explain": "Calculate the first two angles.",
+              "work": "\\(\\begin{aligned}k=0:\\ -\\dfrac{\\pi}{24}\\\\ k=1:\\ -\\dfrac{\\pi}{24}+\\dfrac{12\\pi}{24}=\\dfrac{11\\pi}{24}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Calculate the third angle.",
+              "work": "\\(k=2:\\ -\\dfrac{\\pi}{24}+\\dfrac{24\\pi}{24}=\\dfrac{23\\pi}{24}\\)"
+            },
+            {
+              "explain": "The fourth angle exceeds pi, so subtract a full turn.",
+              "work": "\\(k=3:\\ \\dfrac{35\\pi}{24}-\\dfrac{48\\pi}{24}=-\\dfrac{13\\pi}{24}\\)"
             },
             {
               "explain": "Why not the others: B uses the argument \\(+\\dfrac{\\pi}{6}\\) (wrong quadrant). C uses modulus \\(\\sqrt2\\) (took a square root instead of a fourth root). D leaves \\(\\dfrac{35\\pi}{24}\\) which is not a principal argument.",
