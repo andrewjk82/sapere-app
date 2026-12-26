@@ -1903,12 +1903,24 @@
           "hint": "\\(\\dfrac{P'}{P}=\\dfrac{d}{dz}\\ln P\\). Take the logarithm of the product so that it becomes a SUM, then differentiate each term (or use the product rule repeatedly).",
           "steps": [
             {
-              "explain": "Take \\(\\ln\\) of the product \\(P(z)=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\): the product becomes a sum.",
-              "work": "\\(\\ln P(z)=\\ln(z-\\omega)+\\ln(z-\\omega^{2})+\\cdots+\\ln(z-\\omega^{n-1})\\)"
+              "explain": "\\(P(z)\\) is a long product. Taking logarithms turns a product into a sum, which is easier to differentiate.",
+              "work": "\\(\\ln(ab)=\\ln a+\\ln b\\)"
             },
             {
-              "explain": "Differentiate both sides w.r.t. \\(z\\): \\(\\dfrac{d}{dz}\\ln P=\\dfrac{P'}{P}\\) and \\(\\dfrac{d}{dz}\\ln(z-a)=\\dfrac{1}{z-a}\\).",
-              "work": "\\(\\dfrac{P'(z)}{P(z)}=\\dfrac{1}{z-\\omega}+\\dfrac{1}{z-\\omega^{2}}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\)"
+              "explain": "Take the logarithm of both sides.",
+              "work": "\\(\\ln P(z)=\\ln(z-\\omega)+\\ln(z-\\omega^{2})+\\dots+\\ln(z-\\omega^{n-1})\\)"
+            },
+            {
+              "explain": "Differentiate the left side with the chain rule.",
+              "work": "\\(\\dfrac{d}{dz}\\ln P(z)=\\dfrac{P'(z)}{P(z)}\\)"
+            },
+            {
+              "explain": "Each term on the right differentiates in the same simple way.",
+              "work": "\\(\\dfrac{d}{dz}\\ln(z-\\omega^{k})=\\dfrac{1}{z-\\omega^{k}}\\)"
+            },
+            {
+              "explain": "Put the two sides together.",
+              "work": "\\(\\dfrac{P'(z)}{P(z)}=\\dfrac{1}{z-\\omega}+\\dfrac{1}{z-\\omega^{2}}+\\dots+\\dfrac{1}{z-\\omega^{n-1}}\\)"
             },
             {
               "explain": "Why not the others: B multiplies the reciprocals (product rule for logs would add, not multiply). C has an extra minus sign. D assumes all the factors equal \\(z-\\omega\\).",
@@ -1949,19 +1961,27 @@
           "hint": "Put \\(z=1\\) in \\(\\dfrac{P'(z)}{P(z)}=\\sum\\dfrac{1}{z-\\omega^{k}}\\): the right side becomes exactly the required sum. Then evaluate \\(P(1)\\) and \\(P'(1)\\) using \\(P(z)=1+z+z^{2}+\\cdots+z^{n-1}\\) (part (ii)).",
           "steps": [
             {
-              "explain": "Put \\(z=1\\) in the result of part A.",
-              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{1}{1-\\omega}+\\dfrac{1}{1-\\omega^{2}}+\\cdots+\\dfrac{1}{1-\\omega^{n-1}}\\)"
+              "explain": "The wanted sum is the result of part A with \\(z=1\\).",
+              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{1}{1-\\omega}+\\dfrac{1}{1-\\omega^{2}}+\\dots+\\dfrac{1}{1-\\omega^{n-1}}\\)"
             },
             {
-              "explain": "From (ii): \\(P(z)=\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\). So \\(P(1)\\) is the sum of \\(n\\) ones, and differentiate to get \\(P'\\).",
-              "work": "\\(\\begin{aligned}P(1)&=n\\\\ P'(z)&=1+2z+3z^{2}+\\cdots+(n-1)z^{n-2}\\end{aligned}\\)"
+              "explain": "From part (ii), \\(P(z)\\) can also be written as a simple series.",
+              "work": "\\(P(z)=1+z+z^{2}+\\dots+z^{n-1}\\)"
             },
             {
-              "explain": "\\(P'(1)=1+2+3+\\cdots+(n-1)=\\dfrac{(n-1)n}{2}\\) (sum of the first \\(n-1\\) integers).",
-              "work": "\\(P'(1)=\\dfrac{n(n-1)}{2}\\)"
+              "explain": "Put \\(z=1\\): there are \\(n\\) terms, each equal to \\(1\\).",
+              "work": "\\(P(1)=n\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Differentiate the series term by term.",
+              "work": "\\(P'(z)=1+2z+3z^{2}+\\dots+(n-1)z^{n-2}\\)"
+            },
+            {
+              "explain": "Put \\(z=1\\) and use the formula for the sum of the first \\(n-1\\) whole numbers.",
+              "work": "\\(P'(1)=1+2+\\dots+(n-1)=\\dfrac{n(n-1)}{2}\\)"
+            },
+            {
+              "explain": "Divide the two results and cancel \\(n\\).",
               "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{n(n-1)}{2n}=\\dfrac{n-1}{2}\\)"
             },
             {
@@ -16832,16 +16852,34 @@
           "hint": "Use the facts for a non-real cube root of unity: \\(1+\\omega+\\omega^{2}=0\\) and \\(\\omega^{3}=1\\). Combine each bracket into one fraction, then group the two brackets so the big power becomes \\(1\\).",
           "steps": [
             {
-              "explain": "Combine each bracket: \\(1+\\dfrac1\\omega=\\dfrac{1+\\omega}{\\omega}\\) and \\(1+\\dfrac{1}{\\omega^{2}}=\\dfrac{1+\\omega^{2}}{\\omega^{2}}\\). From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\) and \\(1+\\omega^{2}=-\\omega\\).",
-              "work": "\\(\\begin{aligned}1+\\dfrac1\\omega&=\\dfrac{-\\omega^{2}}{\\omega}=-\\omega\\\\ 1+\\dfrac{1}{\\omega^{2}}&=\\dfrac{-\\omega}{\\omega^{2}}=-\\dfrac{1}{\\omega}=-\\omega^{2}\\end{aligned}\\)"
+              "explain": "The cube roots of \\(1\\) are \\(1\\), \\(\\omega\\) and \\(\\omega^{2}\\), equally spaced on the unit circle. They give two facts.",
+              "work": "\\(\\omega^{3}=1,\\qquad 1+\\omega+\\omega^{2}=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"258.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.0,120.0 248.9,115.9 248.9,124.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"230.0\" x2=\"130.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"130.0,12.0 125.9,21.1 134.1,21.1\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"146.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"130\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 205.9,115.9 205.9,124.1\" fill=\"#1e293b\"/><text x=\"232.0\" y=\"105.7\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"46.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,46.4 88.5,56.3 95.6,52.3\" fill=\"#2563eb\"/><text x=\"66.6\" y=\"38.8\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"193.6\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,193.6 95.6,187.7 88.5,183.7\" fill=\"#047857\"/><text x=\"91.4\" y=\"215.5\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω²</text></svg>"
+              }
             },
             {
-              "explain": "Write \\(2021=2020+1\\) to pair the brackets.",
-              "work": "\\(\\begin{aligned}&\\left[(-\\omega)(-\\omega^{2})\\right]^{2020}\\cdot\\left(-\\omega^{2}\\right)\\end{aligned}\\)"
+              "explain": "Write the first bracket as one fraction, then use \\(1+\\omega=-\\omega^{2}\\).",
+              "work": "\\(\\begin{aligned}1+\\dfrac{1}{\\omega}=\\dfrac{\\omega+1}{\\omega}\\\\ =\\dfrac{-\\omega^{2}}{\\omega}=-\\omega\\end{aligned}\\)"
             },
             {
-              "explain": "\\((-\\omega)(-\\omega^{2})=\\omega^{3}=1\\), so the first part is \\(1^{2020}=1\\).",
-              "work": "\\(\\begin{aligned}&=1\\times\\left(-\\omega^{2}\\right)=-\\omega^{2}=-\\dfrac{1}{\\omega}\\ \\ (\\text{since }\\omega^{3}=1)\\end{aligned}\\)"
+              "explain": "Do the same for the second bracket, using \\(1+\\omega^{2}=-\\omega\\).",
+              "work": "\\(\\begin{aligned}1+\\dfrac{1}{\\omega^{2}}=\\dfrac{\\omega^{2}+1}{\\omega^{2}}\\\\ =\\dfrac{-\\omega}{\\omega^{2}}=-\\dfrac{1}{\\omega}=-\\omega^{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"258.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.0,120.0 248.9,115.9 248.9,124.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"230.0\" x2=\"130.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"130.0,12.0 125.9,21.1 134.1,21.1\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"146.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"130\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 205.9,115.9 205.9,124.1\" fill=\"#1e293b\"/><text x=\"232.0\" y=\"105.7\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"46.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,46.4 88.5,56.3 95.6,52.3\" fill=\"#2563eb\"/><text x=\"66.6\" y=\"38.8\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"193.6\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,193.6 95.6,187.7 88.5,183.7\" fill=\"#047857\"/><text x=\"91.4\" y=\"215.5\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω²</text><line x1=\"130.0\" y1=\"120.0\" x2=\"172.5\" y2=\"46.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polygon points=\"172.5,46.4 164.4,52.3 171.5,56.3\" fill=\"#dc2626\"/><text x=\"183.5\" y=\"27.3\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−ω²</text></svg>"
+              }
+            },
+            {
+              "explain": "Put the two simplified brackets into the product. Split off one factor so that both powers are \\(2020\\).",
+              "work": "\\(\\begin{aligned}(-\\omega)^{2020}(-\\omega^{2})^{2021}\\\\ =\\left[(-\\omega)(-\\omega^{2})\\right]^{2020}\\times(-\\omega^{2})\\end{aligned}\\)"
+            },
+            {
+              "explain": "Inside the square bracket the signs cancel and we get \\(\\omega^{3}\\), which is \\(1\\).",
+              "work": "\\(\\left[\\omega^{3}\\right]^{2020}=1^{2020}=1\\)"
+            },
+            {
+              "explain": "Only the extra factor is left. Since \\(\\omega^{3}=1\\), we can write \\(\\omega^{2}\\) as \\(\\dfrac{1}{\\omega}\\).",
+              "work": "\\(1\\times(-\\omega^{2})=-\\dfrac{1}{\\omega}\\)"
             },
             {
               "explain": "Why not the others: B and D come from slips with the signs; C would need a bracket equal to \\(0\\) (it is not: \\(1+\\dfrac1\\omega=-\\omega\\neq0\\)).",
@@ -16876,20 +16914,28 @@
           "hint": "This is an arithmetico-geometric series. Multiply it by \\(\\omega\\) and SUBTRACT: the coefficients \\(1,2,3,\\ldots\\) turn into \\(1,1,1,\\ldots\\), which sum to \\(0\\) by the given fact. Don't forget \\(\\omega^{n}=1\\) and \\(\\omega\\neq1\\).",
           "steps": [
             {
-              "explain": "Let \\(S=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\). Multiply by \\(\\omega\\) (each power goes up by one).",
-              "work": "\\(\\begin{aligned}S&=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\\\ \\omega S&=\\ \\ \\ \\ \\omega+2\\omega^{2}+\\cdots+(n-1)\\omega^{n-1}+n\\omega^{n}\\end{aligned}\\)"
+              "explain": "Give the sum a name.",
+              "work": "\\(S=1+2\\omega+3\\omega^{2}+\\dots+n\\omega^{n-1}\\)"
             },
             {
-              "explain": "Subtract: matching powers have coefficient differences \\(1\\).",
-              "work": "\\(\\begin{aligned}S-\\omega S&=1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}-n\\omega^{n}\\end{aligned}\\)"
+              "explain": "Multiply every term by \\(\\omega\\), which raises each power by one. Line up equal powers.",
+              "work": "\\(\\omega S=\\omega+2\\omega^{2}+\\dots+(n-1)\\omega^{n-1}+n\\omega^{n}\\)"
             },
             {
-              "explain": "The sum \\(1+\\omega+\\cdots+\\omega^{n-1}=0\\) (given) and \\(\\omega^{n}=1\\) (\\(\\omega\\) is an \\(n\\)-th root of unity).",
-              "work": "\\(\\begin{aligned}S(1-\\omega)&=0-n\\cdot1=-n\\end{aligned}\\)"
+              "explain": "Subtract. Each matching power has coefficients that differ by \\(1\\).",
+              "work": "\\(S-\\omega S=1+\\omega+\\omega^{2}+\\dots+\\omega^{n-1}-n\\omega^{n}\\)"
             },
             {
-              "explain": "Divide by \\(1-\\omega\\) (\\(\\omega\\neq1\\), so non-zero).",
-              "work": "\\(S=\\dfrac{-n}{1-\\omega}=\\dfrac{n}{\\omega-1}\\ \\text{ as required}\\)"
+              "explain": "The first \\(n\\) terms add to zero, and \\(\\omega^{n}=1\\) because \\(\\omega\\) is an \\(n\\)-th root of unity.",
+              "work": "\\(S(1-\\omega)=0-n=-n\\)"
+            },
+            {
+              "explain": "Divide by \\(1-\\omega\\), which is not zero as \\(\\omega\\ne 1\\).",
+              "work": "\\(S=\\dfrac{-n}{1-\\omega}\\)"
+            },
+            {
+              "explain": "Multiply top and bottom by \\(-1\\).",
+              "work": "\\(S=\\dfrac{n}{\\omega-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16916,16 +16962,27 @@
           "hint": "A polynomial with roots \\(r_{1},\\ldots,r_{n}\\) factorises as a product of \\((z-r_{k})\\). The \\(n\\) roots of \\(z^{n}-1\\) are the \\(n\\)-th roots of unity \\(1,\\omega,\\omega^{2},\\ldots,\\omega^{n-1}\\). Divide off \\((z-1)\\), then substitute \\(z=1\\).",
           "steps": [
             {
-              "explain": "\\(z^{n}-1=0\\) has the \\(n\\) roots \\(1,\\omega,\\ldots,\\omega^{n-1}\\), so it factorises into \\(n\\) linear factors (monic polynomial).",
+              "explain": "The \\(n\\) different roots of \\(z^{n}-1=0\\) are the powers of \\(\\omega\\) (taking \\(\\omega\\) as a primitive root), spread round the unit circle.",
+              "work": "\\(1,\\ \\omega,\\ \\omega^{2},\\ \\dots,\\ \\omega^{n-1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"238.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"238.0,120.0 228.9,115.9 228.9,124.1\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"230.0\" x2=\"120.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"120.0,12.0 115.9,21.1 124.1,21.1\" fill=\"#1e293b\"/><text x=\"236.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"136.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"120\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"120.0\" y1=\"120.0\" x2=\"205.0\" y2=\"120.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"205.0\" cy=\"120.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"224.4\" y=\"109.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><line x1=\"120.0\" y1=\"120.0\" x2=\"146.3\" y2=\"39.2\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"146.3\" cy=\"39.2\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"174.1\" y=\"30.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω</text><line x1=\"120.0\" y1=\"120.0\" x2=\"51.2\" y2=\"70.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"51.2\" cy=\"70.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"29.1\" y=\"67.5\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω²</text><line x1=\"120.0\" y1=\"120.0\" x2=\"51.2\" y2=\"170.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"51.2\" cy=\"170.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"42.0\" y=\"190.3\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω³</text><line x1=\"120.0\" y1=\"120.0\" x2=\"146.3\" y2=\"200.8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"146.3\" cy=\"200.8\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"162.7\" y=\"215.9\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω⁴</text><text x=\"62.0\" y=\"235.0\" fill=\"#94a3b8\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">(shown for n = 5)</text></svg>"
+              }
+            },
+            {
+              "explain": "A polynomial with leading coefficient \\(1\\) is the product of one factor for each root.",
               "work": "\\(z^{n}-1=(z-1)(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
             },
             {
-              "explain": "Divide both sides by \\(z-1\\). The left side is a geometric series: \\(\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\).",
-              "work": "\\(1+z+z^{2}+\\cdots+z^{n-1}=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
+              "explain": "Divide both sides by \\(z-1\\). On the left this is a geometric series.",
+              "work": "\\(\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\dots+z^{n-1}\\)"
             },
             {
-              "explain": "Substitute \\(z=1\\): the left side is \\(n\\) ones.",
-              "work": "\\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\ \\text{ as required}\\)"
+              "explain": "So we have an identity without the factor \\(z-1\\).",
+              "work": "\\(1+z+\\dots+z^{n-1}=(z-\\omega)\\cdots(z-\\omega^{n-1})\\)"
+            },
+            {
+              "explain": "Substitute \\(z=1\\). The left side is \\(n\\) ones added together.",
+              "work": "\\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

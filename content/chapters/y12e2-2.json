@@ -2129,16 +2129,24 @@
           "hint": "Negate step by step: \\(\\neg(\\forall)\\) becomes \\(\\exists\\), and \\(\\neg(A\\Rightarrow B)\\) becomes \\(A\\) AND \\(\\neg B\\) (an implication fails only when the 'if' is true and the 'then' is false).",
           "steps": [
             {
-              "explain": "Negating \\(\\forall p\\) turns it into \\(\\exists p\\) (there exists at least one counter-example).",
-              "work": "\\(\\neg\\left(\\forall p\\ (A\\Rightarrow B)\\right)\\equiv\\exists p\\ \\neg(A\\Rightarrow B)\\)"
+              "explain": "Name the parts. The statement says: for all \\(p\\), if \\(A\\) then \\(B\\).",
+              "work": "\\(\\begin{aligned}A:\\ p\\ \\text{is of the form}\\ 4m+1\\\\ B:\\ p\\ \\text{is a sum of two squares}\\end{aligned}\\)"
             },
             {
-              "explain": "\\(\\neg(A\\Rightarrow B)\\equiv A\\wedge\\neg B\\). Here \\(A\\): \\(p\\) is of the form \\(4m+1\\); \\(B\\): \\(p\\) can be written as a sum of two squares.",
-              "work": "\\(\\neg(A\\Rightarrow B)\\equiv A\\text{ and not }B\\)"
+              "explain": "To deny 'for all', it is enough to find one exception, so \\(\\forall\\) becomes \\(\\exists\\).",
+              "work": "\\(\\neg\\,\\forall p\\,(A\\Rightarrow B)\\equiv\\exists p\\,\\neg(A\\Rightarrow B)\\)"
             },
             {
-              "explain": "Combine: there is a prime of the form \\(4m+1\\) which can NOT be written as a sum of two squares.",
-              "work": "\\(\\exists p\\in P,\\ p=4m+1\\ \\text{and}\\ p\\ \\text{is not a sum of two squares}\\)"
+              "explain": "An 'if \\(A\\) then \\(B\\)' sentence is broken only when \\(A\\) is true and \\(B\\) is false.",
+              "work": "\\(\\neg(A\\Rightarrow B)\\equiv A\\ \\text{and not}\\ B\\)"
+            },
+            {
+              "explain": "Put the two ideas together.",
+              "work": "\\(\\exists p:\\ A\\ \\text{and not}\\ B\\)"
+            },
+            {
+              "explain": "Translate back into words.",
+              "work": "\\(\\text{there is a }p=4m+1\\text{ that is not a sum of two squares}\\)"
             },
             {
               "explain": "Why not the others: A keeps \\(\\forall\\). B negates the 'if' part instead of keeping it. C keeps \\(\\forall\\) and uses 'or' (that is the contrapositive style, not the negation).",
@@ -9982,15 +9990,23 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): NEGATE both parts and SWAP them. Remember \\(\\neg(\\text{odd})=\\text{even}\\) and \\(\\neg(A\\text{ and }B)=\\neg A\\text{ or }\\neg B\\).",
           "steps": [
             {
-              "explain": "Identify \\(P\\) and \\(Q\\).",
-              "work": "\\(\\begin{aligned}P&:\\ mn\\ \\text{is odd}\\\\ Q&:\\ m\\ \\text{and}\\ n\\ \\text{are odd}\\end{aligned}\\)"
+              "explain": "Split the statement into its two halves.",
+              "work": "\\(\\begin{aligned}P:\\ mn\\ \\text{is odd}\\\\ Q:\\ m\\ \\text{is odd and}\\ n\\ \\text{is odd}\\end{aligned}\\)"
             },
             {
-              "explain": "Negate each part. \\(\\neg P\\): \\(mn\\) is even. \\(\\neg Q\\): NOT(\\(m\\) odd AND \\(n\\) odd), i.e. \\(m\\) is even OR \\(n\\) is even (De Morgan).",
-              "work": "\\(\\begin{aligned}\\neg P&:\\ mn\\ \\text{is even}\\\\ \\neg Q&:\\ m\\ \\text{is even or}\\ n\\ \\text{is even}\\end{aligned}\\)"
+              "explain": "The contrapositive of 'if \\(P\\) then \\(Q\\)' is 'if not \\(Q\\) then not \\(P\\)'.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Swap: \\(\\neg Q\\Rightarrow\\neg P\\).",
+              "explain": "Negate \\(Q\\). By De Morgan, 'not (both odd)' means at least one is even.",
+              "work": "\\(\\neg Q:\\ m\\ \\text{is even or}\\ n\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Negate \\(P\\). A whole number that is not odd is even.",
+              "work": "\\(\\neg P:\\ mn\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Join them in the swapped order.",
               "work": "\\(\\text{If }m\\text{ or }n\\text{ is even, then }mn\\text{ is even.}\\)"
             },
             {
@@ -10026,24 +10042,28 @@
           "hint": "State the contrapositive, then prove it by CASES (\\(m\\) even / \\(n\\) even / both). Write an even number as \\(2k\\) and an odd one as \\(2p+1\\), and show the product has the form \\(2q\\).",
           "steps": [
             {
-              "explain": "Contrapositive (from part (i)): if \\(m\\) or \\(n\\) is even, then \\(mn\\) is even.",
-              "work": ""
+              "explain": "A statement and its contrapositive are always both true or both false. So prove: if \\(m\\) or \\(n\\) is even, then \\(mn\\) is even.",
+              "work": "\\(\\text{prove}\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Case 1: both even, \\(m=2k,\\ n=2l\\).",
-              "work": "\\(mn=4kl=2(2kl)\\ \\text{ is even}\\)"
+              "explain": "Case \\(1\\): both are even. Write each as twice a whole number.",
+              "work": "\\(\\begin{aligned}m=2k,\\ n=2l\\\\ mn=4kl=2(2kl)\\ \\text{(even)}\\end{aligned}\\)"
             },
             {
-              "explain": "Case 2: \\(m\\) even and \\(n\\) odd, \\(m=2k,\\ n=2p+1\\).",
-              "work": "\\(\\begin{aligned}mn&=2k(2p+1)=2(2kp+k)=2q\\end{aligned}\\)"
+              "explain": "Case 2: \\(m\\) is even and \\(n\\) is odd.",
+              "work": "\\(m=2k,\\ n=2p+1\\)"
             },
             {
-              "explain": "Case 3: \\(m\\) odd, \\(n\\) even is the same as Case 2 with the roles swapped.",
-              "work": ""
+              "explain": "Multiply and take out a factor of \\(2\\).",
+              "work": "\\(mn=2k(2p+1)=2(2kp+k)\\ \\text{(even)}\\)"
             },
             {
-              "explain": "In every case \\(mn\\) is even, so the contrapositive is TRUE. A statement and its contrapositive are logically equivalent, so the original statement is true.",
-              "work": ""
+              "explain": "Case 3: \\(m\\) is odd and \\(n\\) is even. This is Case 2 with the letters swapped.",
+              "work": "\\(mn\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "Every case gives an even product, so the contrapositive is true and therefore the original statement is true.",
+              "work": "\\(mn\\ \\text{odd}\\ \\Rightarrow\\ m,n\\ \\text{both odd}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16171,24 +16191,28 @@
           "hint": "Simplify each bracket \\(x-1\\), \\(y-1\\), \\(z-1\\) with a common denominator, then multiply the three results. Compare with \\(xyz\\): both should become \\(\\dfrac{abc}{(a-b)(b-c)(c-a)}\\).",
           "steps": [
             {
-              "explain": "Write \\(1=\\dfrac{a-b}{a-b}\\) and subtract.",
-              "work": "\\(\\begin{aligned}x-1&=\\dfrac{\\mathit{a}-(\\mathit{a}-b)}{\\mathit{a}-b}=\\dfrac{b}{\\mathit{a}-b}\\end{aligned}\\)"
+              "explain": "Find \\(x-1\\) by writing \\(1\\) with the same denominator as \\(x\\).",
+              "work": "\\(x-1=\\dfrac{a}{a-b}-\\dfrac{a-b}{a-b}=\\dfrac{b}{a-b}\\)"
             },
             {
-              "explain": "Same for \\(y\\) and \\(z\\) (cyclic: \\(a\\to b\\to c\\to a\\)).",
-              "work": "\\(\\begin{aligned}y-1&=\\dfrac{b-(b-c)}{b-c}=\\dfrac{c}{b-c}\\\\ z-1&=\\dfrac{c-(c-\\mathit{a})}{c-\\mathit{a}}=\\dfrac{\\mathit{a}}{c-\\mathit{a}}\\end{aligned}\\)"
+              "explain": "Do the same for \\(y\\).",
+              "work": "\\(y-1=\\dfrac{b-(b-c)}{b-c}=\\dfrac{c}{b-c}\\)"
             },
             {
-              "explain": "Multiply the three brackets.",
-              "work": "\\(\\begin{aligned}(x-1)(y-1)(z-1)&=\\dfrac{b}{\\mathit{a}-b}\\cdot\\dfrac{c}{b-c}\\cdot\\dfrac{\\mathit{a}}{c-\\mathit{a}}=\\dfrac{abc}{(\\mathit{a}-b)(b-c)(c-\\mathit{a})}\\end{aligned}\\)"
+              "explain": "And for \\(z\\).",
+              "work": "\\(z-1=\\dfrac{c-(c-a)}{c-a}=\\dfrac{a}{c-a}\\)"
             },
             {
-              "explain": "Multiply \\(x,y,z\\) directly.",
-              "work": "\\(\\begin{aligned}xyz&=\\dfrac{\\mathit{a}}{\\mathit{a}-b}\\cdot\\dfrac{b}{b-c}\\cdot\\dfrac{c}{c-\\mathit{a}}=\\dfrac{abc}{(\\mathit{a}-b)(b-c)(c-\\mathit{a})}\\end{aligned}\\)"
+              "explain": "Multiply the three results.",
+              "work": "\\((x-1)(y-1)(z-1)=\\dfrac{abc}{(a-b)(b-c)(c-a)}\\)"
             },
             {
-              "explain": "The two results are identical.",
-              "work": "\\((x-1)(y-1)(z-1)=xyz\\ \\text{ as required}\\)"
+              "explain": "Now multiply \\(x\\), \\(y\\) and \\(z\\) directly.",
+              "work": "\\(xyz=\\dfrac{abc}{(a-b)(b-c)(c-a)}\\)"
+            },
+            {
+              "explain": "The two expressions are identical.",
+              "work": "\\((x-1)(y-1)(z-1)=xyz\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16215,16 +16239,24 @@
           "hint": "Expand the LEFT side of part (i), \\((x-1)(y-1)(z-1)\\), fully. It equals \\(xyz\\) by (i), so the \\(xyz\\) terms cancel. Rearrange what is left.",
           "steps": [
             {
-              "explain": "Expand \\((x-1)(y-1)(z-1)\\): first \\((x-1)(y-1)=xy-x-y+1\\), then multiply by \\((z-1)\\).",
-              "work": "\\(\\begin{aligned}(x-1)(y-1)(z-1)&=(xy-x-y+1)(z-1)\\\\ &=xyz-xy-xz+x-yz+y+z-1\\end{aligned}\\)"
+              "explain": "Use the identity from part (i). Expand the left side, two brackets first.",
+              "work": "\\((x-1)(y-1)=xy-x-y+1\\)"
             },
             {
-              "explain": "Collect: \\(xyz-(xy+yz+zx)+(x+y+z)-1\\).",
-              "work": "\\((x-1)(y-1)(z-1)=xyz-(xy+yz+zx)+(x+y+z)-1\\)"
+              "explain": "Multiply this by the third bracket.",
+              "work": "\\(\\begin{aligned}(xy-x-y+1)(z-1)\\\\ =xyz-xy-xz+x-yz+y+z-1\\end{aligned}\\)"
             },
             {
-              "explain": "By part (i) this equals \\(xyz\\). The \\(xyz\\) terms cancel.",
-              "work": "\\(\\begin{aligned}xyz-(xy+yz+zx)+(x+y+z)-1&=xyz\\\\ (x+y+z)&=(xy+yz+zx)+1\\ \\text{ as required}\\end{aligned}\\)"
+              "explain": "Group the terms of the same kind.",
+              "work": "\\(=xyz-(xy+yz+zx)+(x+y+z)-1\\)"
+            },
+            {
+              "explain": "By part (i) this equals \\(xyz\\).",
+              "work": "\\(xyz-(xy+yz+zx)+(x+y+z)-1=xyz\\)"
+            },
+            {
+              "explain": "Cancel \\(xyz\\) and move the other terms across.",
+              "work": "\\(x+y+z=xy+yz+zx+1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16251,24 +16283,32 @@
           "hint": "Rewrite each fraction as \\(x+1\\), \\(y+1\\), \\(z+1\\). Expand the squares, then use \\(x^{2}+y^{2}+z^{2}=(x+y+z)^{2}-2(xy+yz+zx)\\) and the identity from (ii) to eliminate \\(xy+yz+zx\\). A square is never negative.",
           "steps": [
             {
-              "explain": "\\(\\dfrac{2a-b}{a-b}=\\dfrac{a+(a-b)}{a-b}=\\dfrac{a}{a-b}+1=x+1\\). Likewise for the other two.",
-              "work": "\\(\\begin{aligned}\\dfrac{2\\mathit{a}-b}{\\mathit{a}-b}&=x+1,\\ \\ \\dfrac{2b-c}{b-c}=y+1,\\ \\ \\dfrac{2c-\\mathit{a}}{c-\\mathit{a}}=z+1\\end{aligned}\\)"
+              "explain": "Rewrite each fraction so that it uses \\(x\\), \\(y\\) or \\(z\\).",
+              "work": "\\(\\dfrac{2a-b}{a-b}=\\dfrac{a}{a-b}+\\dfrac{a-b}{a-b}=x+1\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=(x+1)^{2}+(y+1)^{2}+(z+1)^{2}\\\\ &=x^{2}+y^{2}+z^{2}+2(x+y+z)+3\\end{aligned}\\)"
+              "explain": "The other two work the same way.",
+              "work": "\\(\\dfrac{2b-c}{b-c}=y+1,\\qquad\\dfrac{2c-a}{c-a}=z+1\\)"
             },
             {
-              "explain": "Let \\(S=x+y+z\\) and \\(P=xy+yz+zx\\). Then \\(x^{2}+y^{2}+z^{2}=S^{2}-2P\\). By part (ii), \\(S=P+1\\), so \\(P=S-1\\).",
-              "work": "\\(\\begin{aligned}x^{2}+y^{2}+z^{2}&=S^{2}-2(S-1)=S^{2}-2S+2\\end{aligned}\\)"
+              "explain": "Substitute and expand the three squares.",
+              "work": "\\(\\begin{aligned}\\text{LHS}=(x+1)^{2}+(y+1)^{2}+(z+1)^{2}\\\\ =x^{2}+y^{2}+z^{2}+2(x+y+z)+3\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute into the expansion.",
-              "work": "\\(\\begin{aligned}\\text{LHS}&=S^{2}-2S+2+2S+3=S^{2}+5\\end{aligned}\\)"
+              "explain": "Let \\(S=x+y+z\\) and \\(Q=xy+yz+zx\\). Part (ii) gives a link between them.",
+              "work": "\\(S=Q+1,\\qquad Q=S-1\\)"
             },
             {
-              "explain": "A real square is non-negative: \\(S^{2}\\ge0\\) (\\(x,y,z\\) are real).",
-              "work": "\\(\\text{LHS}=S^{2}+5\\ge5\\ \\text{ as required}\\)"
+              "explain": "Use the identity for a sum of squares.",
+              "work": "\\(x^{2}+y^{2}+z^{2}=S^{2}-2Q=S^{2}-2S+2\\)"
+            },
+            {
+              "explain": "Substitute and simplify. The \\(S\\) terms cancel.",
+              "work": "\\(\\text{LHS}=S^{2}-2S+2+2S+3=S^{2}+5\\)"
+            },
+            {
+              "explain": "A real square is never negative.",
+              "work": "\\(\\text{LHS}=S^{2}+5\\ge 5\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22754,36 +22794,36 @@
           "hint": "The recurrence uses TWO previous terms, so use STRONG induction: prove two base cases (\\(n=0\\) and \\(n=1\\)), assume the formula for \\(n=k\\) AND \\(n=k-1\\), and prove \\(n=k+1\\). Write \\(\\cos x\\pm i\\sin x=e^{\\pm ix}\\) so that \\(2\\cos x=e^{ix}+e^{-ix}\\) and \\(e^{ix}e^{-ix}=1\\).",
           "steps": [
             {
-              "explain": "Notation: \\(\\alpha=\\cos x+i\\sin x=e^{ix}\\) and \\(\\beta=\\cos x-i\\sin x=e^{-ix}\\). Then \\(\\alpha\\beta=1\\) and \\(\\alpha+\\beta=2\\cos x\\); by De Moivre \\(\\alpha^{n}=\\cos nx+i\\sin nx\\).",
-              "work": "\\(2\\cos x=e^{ix}+e^{-ix}\\)"
+              "explain": "Use short names for the two numbers. Then their product and sum are simple.",
+              "work": "\\(\\begin{aligned}\\alpha=\\cos x+i\\sin x,\\quad\\beta=\\cos x-i\\sin x\\\\ \\alpha\\beta=1,\\quad\\alpha+\\beta=2\\cos x\\end{aligned}\\)"
             },
             {
-              "explain": "Base case \\(n=0\\).",
-              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac12\\alpha^{0}+\\dfrac32\\beta^{0}=\\dfrac12+\\dfrac32=2=y_{0}\\end{aligned}\\)"
+              "explain": "The rule uses two earlier terms, so check two base cases. First \\(n=0\\).",
+              "work": "\\(\\dfrac{1}{2}\\alpha^{0}+\\dfrac{3}{2}\\beta^{0}=\\dfrac{1}{2}+\\dfrac{3}{2}=2=y_{0}\\)"
             },
             {
-              "explain": "Base case \\(n=1\\).",
-              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac12(\\cos x+i\\sin x)+\\dfrac32(\\cos x-i\\sin x)=2\\cos x-i\\sin x=y_{1}\\end{aligned}\\)"
+              "explain": "Then \\(n=1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}(\\cos x+i\\sin x)+\\dfrac{3}{2}(\\cos x-i\\sin x)\\\\ =2\\cos x-i\\sin x=y_{1}\\end{aligned}\\)"
             },
             {
-              "explain": "Inductive hypothesis: assume true for \\(n=k\\) and \\(n=k-1\\) where \\(k\\ge1\\).",
-              "work": "\\(\\begin{aligned}y_{k}&=\\dfrac12\\alpha^{k}+\\dfrac32\\beta^{k},\\quad y_{k-1}=\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+              "explain": "Assume the formula is true for \\(n=k\\) and for \\(n=k-1\\), where \\(k\\ge 1\\).",
+              "work": "\\(\\begin{aligned}y_{k}=\\dfrac{1}{2}\\alpha^{k}+\\dfrac{3}{2}\\beta^{k}\\\\ y_{k-1}=\\dfrac{1}{2}\\alpha^{k-1}+\\dfrac{3}{2}\\beta^{k-1}\\end{aligned}\\)"
             },
             {
-              "explain": "Prove for \\(n=k+1\\): use the recurrence and \\(2\\cos x=\\alpha+\\beta\\).",
-              "work": "\\(\\begin{aligned}y_{k+1}&=2\\cos x\\,y_{k}-y_{k-1}\\\\ &=(\\alpha+\\beta)\\left(\\dfrac12\\alpha^{k}+\\dfrac32\\beta^{k}\\right)-\\dfrac12\\alpha^{k-1}-\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+              "explain": "Prove it for \\(n=k+1\\). Use the rule, replacing \\(2\\cos x\\) by \\(\\alpha+\\beta\\).",
+              "work": "\\(y_{k+1}=(\\alpha+\\beta)\\,y_{k}-y_{k-1}\\)"
             },
             {
-              "explain": "Expand. Use \\(\\alpha\\beta=1\\): \\(\\beta\\alpha^{k}=\\alpha^{k-1}\\) and \\(\\alpha\\beta^{k}=\\beta^{k-1}\\).",
-              "work": "\\(\\begin{aligned}y_{k+1}&=\\dfrac12\\alpha^{k+1}+\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}+\\dfrac32\\beta^{k+1}-\\dfrac12\\alpha^{k-1}-\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+              "explain": "Expand, using \\(\\alpha\\beta=1\\) on the mixed terms.",
+              "work": "\\((\\alpha+\\beta)y_{k}=\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k-1}+\\dfrac{1}{2}\\alpha^{k-1}+\\dfrac{3}{2}\\beta^{k+1}\\)"
             },
             {
-              "explain": "The \\(\\alpha^{k-1}\\) terms and the \\(\\beta^{k-1}\\) terms cancel.",
-              "work": "\\(\\begin{aligned}y_{k+1}&=\\dfrac12\\alpha^{k+1}+\\dfrac32\\beta^{k+1}\\end{aligned}\\)"
+              "explain": "Subtract \\(y_{k-1}\\). The terms with power \\(k-1\\) cancel.",
+              "work": "\\(y_{k+1}=\\dfrac{1}{2}\\alpha^{k+1}+\\dfrac{3}{2}\\beta^{k+1}\\)"
             },
             {
-              "explain": "This is the formula for \\(n=k+1\\). Since it is true for \\(n=0,1\\) and true for \\(k+1\\) whenever true for \\(k\\) and \\(k-1\\), it is true for all integers \\(n\\ge0\\) by (strong) mathematical induction.",
-              "work": ""
+              "explain": "This is the formula for \\(n=k+1\\), so by induction it holds for all \\(n\\ge 0\\).",
+              "work": "\\(y_{n}=\\dfrac{1}{2}\\alpha^{n}+\\dfrac{3}{2}\\beta^{n}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22810,16 +22850,28 @@
           "hint": "Substitute the formula from (i) for \\(y_{n+1}\\) and \\(y_{n}\\), then factor \\(e^{i(n+1)x}\\) from the top and \\(e^{inx}\\) from the bottom. Check what happens to the remaining fraction as \\(n\\to\\infty\\).",
           "steps": [
             {
-              "explain": "Substitute part (i) for \\(y_{n+1}\\) and \\(y_{n}\\) (with \\(\\alpha^{n}=e^{inx}\\)).",
-              "work": "\\(\\dfrac{y_{n+1}}{y_{n}}=\\dfrac{\\dfrac12e^{i(n+1)x}+\\dfrac32e^{-i(n+1)x}}{\\dfrac12e^{inx}+\\dfrac32e^{-inx}}\\)"
+              "explain": "Use part (i) for both terms, with \\(\\alpha=e^{ix}\\) and \\(\\beta=e^{-ix}\\).",
+              "work": "\\(\\dfrac{y_{n+1}}{y_{n}}=\\dfrac{\\dfrac{1}{2}e^{i(n+1)x}+\\dfrac{3}{2}e^{-i(n+1)x}}{\\dfrac{1}{2}e^{inx}+\\dfrac{3}{2}e^{-inx}}\\)"
             },
             {
-              "explain": "Factor \\(e^{i(n+1)x}\\) out of the numerator and \\(e^{inx}\\) out of the denominator.",
-              "work": "\\(\\begin{aligned}&=\\dfrac{e^{i(n+1)x}\\left[\\dfrac12+\\dfrac32e^{-2i(n+1)x}\\right]}{e^{inx}\\left[\\dfrac12+\\dfrac32e^{-2inx}\\right]}\\\\ &=e^{ix}\\cdot\\dfrac{\\dfrac12+\\dfrac32e^{-2i(n+1)x}}{\\dfrac12+\\dfrac32e^{-2inx}}\\end{aligned}\\)"
+              "explain": "Take \\(e^{i(n+1)x}\\) out of the top.",
+              "work": "\\(\\text{top}=e^{i(n+1)x}\\left(\\dfrac{1}{2}+\\dfrac{3}{2}e^{-2i(n+1)x}\\right)\\)"
             },
             {
-              "explain": "The official solution says the fraction tends to \\(1\\) as \\(n\\to\\infty\\), giving \\(e^{ix}\\). Caution: \\(\\left|e^{-2inx}\\right|=1\\) for real \\(x\\), so these terms do not tend to \\(0\\); the two fractions are equal only if \\(e^{-2ix}=1\\), i.e. \\(x=0\\). So the stated limit is justified for \\(x=0\\) only; for other \\(x\\) the ratio keeps oscillating. (Doubt about the paper's question, not about your working.)",
-              "work": ""
+              "explain": "Take \\(e^{inx}\\) out of the bottom.",
+              "work": "\\(\\text{bottom}=e^{inx}\\left(\\dfrac{1}{2}+\\dfrac{3}{2}e^{-2inx}\\right)\\)"
+            },
+            {
+              "explain": "Divide the outside factors using index laws.",
+              "work": "\\(\\dfrac{y_{n+1}}{y_{n}}=e^{ix}\\times\\dfrac{\\dfrac{1}{2}+\\dfrac{3}{2}e^{-2i(n+1)x}}{\\dfrac{1}{2}+\\dfrac{3}{2}e^{-2inx}}\\)"
+            },
+            {
+              "explain": "The official solution takes the remaining fraction to approach \\(1\\), which gives the stated result.",
+              "work": "\\(\\lim_{n\\to\\infty}\\dfrac{y_{n+1}}{y_{n}}=e^{ix}\\)"
+            },
+            {
+              "explain": "Caution: for real \\(x\\) the terms \\(e^{-2inx}\\) stay on the unit circle and do not fade away. The fraction is exactly \\(1\\) when \\(x=0\\), but for other \\(x\\) in the range it does not settle down.",
+              "work": "\\(\\left|e^{-2inx}\\right|=1\\)"
             }
           ],
           "keyPoints": [
