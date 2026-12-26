@@ -1002,24 +1002,28 @@
           "hint": "\\\"If and only if\\\" statements must be true in BOTH directions. Look for ONE counterexample (a pair of numbers where one direction fails) to prove a statement false. Test small numbers such as 1 and 3.",
           "steps": [
             {
-              "explain": "Test whether the first statement about parity of consecutive numbers holds.",
-              "work": "\\(n\\ \\text{even}\\iff n+1\\ \\text{odd}\\ \\checkmark\\)"
+              "explain": "Test each statement using parity of small numbers.",
+              "work": "\\(n\\ \\text{even}\\iff n+1\\ \\text{odd}\\)"
             },
             {
-              "explain": "The difference of m plus n and m minus n is even, so they share parity.",
+              "explain": "The difference of sum and difference is even.",
               "work": "\\((m+n)-(m-n)=2n\\)"
             },
             {
-              "explain": "Now test the claim about an even sum with two odd numbers.",
+              "explain": "Try two odd numbers in the first statement.",
               "work": "\\(m=1,\\ n=3:\\ m+n=4\\)"
             },
             {
-              "explain": "The sum is even but neither number is even, so that statement is false.",
-              "work": "\\(m,n\\ \\text{odd}\\)"
+              "explain": "The sum is even although both numbers are odd.",
+              "work": "\\(\\text{statement is false}\\)"
             },
             {
-              "explain": "The statement about an odd product is true, since any even factor gives an even product.",
-              "work": "\\(mn\\ \\text{odd}\\iff m,n\\ \\text{odd}\\ \\checkmark\\)"
+              "explain": "The product is odd only when both are odd.",
+              "work": "\\(mn\\ \\text{odd}\\iff m,n\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "So the false statement is the one about sums.",
+              "work": "\\(\\text{false}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -6893,28 +6897,28 @@
           "hint": "Every integer is EVEN or ODD. Treat the two cases separately: write an even \\(k\\) as \\(2x\\) and an odd \\(k\\) as \\(2x+1\\), then show each time that \\(k^{2}+k\\) is a multiple of 2.",
           "steps": [
             {
-              "explain": "Every integer is either even or odd, so consider the even case first.",
-              "work": "\\(k=2x:\\ k^{2}+k=4x^{2}+2x\\)"
+              "explain": "Every integer is either even or odd so split cases.",
+              "work": "\\(k=2x\\ \\text{or}\\ k=2x+1\\)"
             },
             {
-              "explain": "Take out a factor of two to show this is even.",
-              "work": "\\(=2(2x^{2}+x),\\quad x\\in\\mathbb Z\\)"
+              "explain": "Substitute the even case into the given expression.",
+              "work": "\\(k^{2}+k=4x^{2}+2x=2(2x^{2}+x)\\)"
             },
             {
-              "explain": "Now consider the odd case by writing k as twice x plus one.",
-              "work": "\\(k=2x+1:\\ k^{2}+k=(2x+1)^{2}+(2x+1)\\)"
+              "explain": "Substitute the odd case into the expression next.",
+              "work": "\\((2x+1)^{2}+(2x+1)\\)"
             },
             {
-              "explain": "Expand and collect the terms.",
-              "work": "\\(=4x^{2}+4x+1+2x+1=4x^{2}+6x+2\\)"
+              "explain": "Expand the bracket and collect the like terms.",
+              "work": "\\(4x^{2}+6x+2\\)"
             },
             {
-              "explain": "Take out the factor of two again.",
-              "work": "\\(=2(2x^{2}+3x+1)\\)"
+              "explain": "Factor out two to show it is even.",
+              "work": "\\(2(2x^{2}+3x+1)\\)"
             },
             {
-              "explain": "Both cases give an even number, so the statement is proved.",
-              "work": "\\(k^{2}+k\\ \\text{is even}\\quad\\blacksquare\\)"
+              "explain": "Both cases are even, so the claim is proven.",
+              "work": "\\(k^{2}+k\\ \\text{even}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -6941,28 +6945,28 @@
           "hint": "\\(85=17\\times5\\) where 17 and 5 are DIFFERENT primes. Show it is divisible by 17 and by 5 separately using \\(a^{n}-b^{n}\\) is divisible by \\(a-b\\), then combine. Group the four terms in two different ways.",
           "steps": [
             {
-              "explain": "A difference of equal powers always has the difference of the bases as a factor.",
+              "explain": "Use the factorisation of a difference of powers.",
               "work": "\\(a^{n}-b^{n}=(a-b)(a^{n-1}+\\dots+b^{n-1})\\)"
             },
             {
-              "explain": "Group the terms so each bracket has base difference seventeen.",
+              "explain": "Group the terms to get differences of seventeen.",
               "work": "\\((33^{n}-16^{n})-(28^{n}-11^{n})\\)"
             },
             {
-              "explain": "Since thirty three minus sixteen and twenty eight minus eleven are both seventeen.",
-              "work": "\\(=17(A)-17(B)\\ \\Rightarrow\\ 17\\mid\\text{expression}\\)"
+              "explain": "Both bases differ by seventeen, so it divides.",
+              "work": "\\(17(A-B)\\)"
             },
             {
-              "explain": "Now regroup so that each bracket has base difference five.",
+              "explain": "Regroup the terms to get differences of five.",
               "work": "\\((33^{n}-28^{n})-(16^{n}-11^{n})\\)"
             },
             {
-              "explain": "Since thirty three minus twenty eight and sixteen minus eleven are five.",
-              "work": "\\(=5(C)-5(D)\\ \\Rightarrow\\ 5\\mid\\text{expression}\\)"
+              "explain": "Both bases differ by five, so it divides.",
+              "work": "\\(5(C-D)\\)"
             },
             {
-              "explain": "Seventeen and five are different primes, so their product divides the expression.",
-              "work": "\\(17\\times5=85\\ \\text{divides it}\\quad\\blacksquare\\)"
+              "explain": "Seventeen and five are prime so their product divides.",
+              "work": "\\(17\\times5=85\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B only checks \\(n=2\\) (an example); C wrongly adds the divisors (it should multiply coprime factors); D uses an invalid form of induction.",
@@ -9882,24 +9886,24 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate each. Negating \\\"and\\\" gives \\\"or\\\" (De Morgan), and negating \\\"even\\\" gives \\\"odd\\\" (for integers).",
           "steps": [
             {
-              "explain": "Identify the hypothesis and the conclusion of the statement.",
-              "work": "\\(P:\\ mn,\\ m+n\\ \\text{even},\\qquad Q:\\ m,n\\ \\text{even}\\)"
+              "explain": "Name the two parts of the given implication.",
+              "work": "\\(P:\\ mn,\\ m+n\\ \\text{even},\\quad Q:\\ m,n\\ \\text{even}\\)"
             },
             {
-              "explain": "The contrapositive negates both parts and swaps their order.",
+              "explain": "The contrapositive negates both and swaps the order.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "The negation of both even is that at least one is odd.",
+              "explain": "Negate the statement that both numbers are even.",
               "work": "\\(\\neg Q:\\ m\\ \\text{odd or}\\ n\\ \\text{odd}\\)"
             },
             {
-              "explain": "The negation of both quantities even is that at least one of them is odd.",
+              "explain": "Negate the statement that both results are even.",
               "work": "\\(\\neg P:\\ mn\\ \\text{odd or}\\ m+n\\ \\text{odd}\\)"
             },
             {
-              "explain": "Put the two negations together to form the contrapositive.",
-              "work": "\\(m\\text{ or }n\\text{ odd}\\Rightarrow mn\\text{ or }m+n\\text{ odd}\\)"
+              "explain": "Put the two negations together as one sentence.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
               "explain": "Why not the others: B and D use \\\"and\\\" where De Morgan gives \\\"or\\\"; C is neither swapped nor negated properly (it is a different statement).",
@@ -9934,28 +9938,28 @@
           "hint": "To prove \\(\\neg Q\\Rightarrow\\neg P\\) assume \\(m\\) or \\(n\\) is odd and split into ALL the possible cases: (odd, even), (even, odd), (odd, odd). Write odd as \\(2j+1\\) and even as \\(2k\\).",
           "steps": [
             {
-              "explain": "Case one has m odd and n even, so write both with integers j and k.",
-              "work": "\\(m=2j+1,\\ n=2k:\\ m+n=2(j+k)+1\\)"
+              "explain": "Take the first case where only m is odd.",
+              "work": "\\(m=2j+1,\\ n=2k\\)"
             },
             {
-              "explain": "This sum has the form of an odd number.",
-              "work": "\\(m+n\\ \\text{is odd}\\)"
+              "explain": "Add them and see that the sum is odd.",
+              "work": "\\(m+n=2(j+k)+1\\)"
             },
             {
-              "explain": "Case two swaps the roles of m and n, which gives the same result.",
-              "work": "\\(m=2j,\\ n=2k+1:\\ m+n=2(j+k)+1\\)"
+              "explain": "The second case with only n odd is symmetric.",
+              "work": "\\(m+n=2(j+k)+1\\)"
             },
             {
-              "explain": "Case three has both numbers odd, so find their product instead.",
-              "work": "\\(mn=(2j+1)(2k+1)=2(2jk+j+k)+1\\)"
+              "explain": "In the third case both numbers are odd ones.",
+              "work": "\\(m=2j+1,\\ n=2k+1\\)"
             },
             {
-              "explain": "This product has the form of an odd number as well.",
-              "work": "\\(mn\\ \\text{is odd}\\)"
+              "explain": "Multiply them and see the product is odd.",
+              "work": "\\(mn=2(2jk+j+k)+1\\)"
             },
             {
-              "explain": "In every case at least one of the two is odd, proving the contrapositive.",
-              "work": "\\(mn\\ \\text{or}\\ m+n\\ \\text{odd}\\quad\\blacksquare\\)"
+              "explain": "In every case one of them is odd here.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9982,28 +9986,28 @@
           "hint": "PROOF BY CONTRADICTION: assume \\(b\\) and \\(c\\) ARE both positive integers. Factorise \\(c^{2}-b^{2}=(c-b)(c+b)\\) and list ALL the ways to write 4 as a product of two positive integers.",
           "steps": [
             {
-              "explain": "Suppose both are positive integers and factorise the left side.",
-              "work": "\\(c^{2}-b^{2}=(c-b)(c+b)=4\\)"
+              "explain": "Suppose both numbers are positive integers and factorise.",
+              "work": "\\((c-b)(c+b)=4\\)"
             },
             {
-              "explain": "Both factors are positive integers, and c plus b is the larger one.",
-              "work": "\\((c-b,\\ c+b)=(1,4)\\ \\text{or}\\ (2,2)\\)"
+              "explain": "List the positive factor pairs of the number four.",
+              "work": "\\((1,4)\\ \\text{or}\\ (2,2)\\)"
             },
             {
-              "explain": "Add the two equations for the first pair to find c.",
-              "work": "\\(2c=5,\\qquad c=\\dfrac52\\)"
+              "explain": "Solve the first pair by adding the two equations.",
+              "work": "\\(2c=5,\\quad c=\\dfrac52\\)"
             },
             {
-              "explain": "This is not an integer, so the first pair is impossible.",
-              "work": "\\(c\\notin\\mathbb Z\\)"
+              "explain": "This value of c is not an integer at all.",
+              "work": "\\(c\\notin\\mathbb{Z}\\)"
             },
             {
-              "explain": "The second pair gives c equals two and b equals zero, which is not positive.",
-              "work": "\\(b=0\\)"
+              "explain": "Solve the second pair in the same way here.",
+              "work": "\\(c=2,\\ b=0\\)"
             },
             {
-              "explain": "Both possibilities fail, so no positive integers b and c exist.",
-              "work": "\\(\\text{contradiction}\\quad\\blacksquare\\)"
+              "explain": "The value b zero is not positive, a contradiction.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B and C check only ONE factor pair (they miss the other); D tests only two values of \\(b\\), which is not a proof.",
@@ -15261,22 +15265,22 @@
           "steps": [
             {
               "explain": "Test the reciprocal statement with two positive numbers.",
-              "work": "\\(a=2,b=1:\\ \\dfrac12>\\dfrac11\\ \\text{is false}\\)"
+              "work": "\\(a=2,b=1:\\ \\dfrac12>1\\ \\text{false}\\)"
             },
             {
-              "explain": "Test the second reciprocal form with numbers of different sign.",
-              "work": "\\(a=2,b=-1:\\ \\dfrac12<-1\\ \\text{is false}\\)"
+              "explain": "Test it again using a negative value for b.",
+              "work": "\\(a=2,b=-1:\\ \\dfrac12<-1\\ \\text{false}\\)"
             },
             {
-              "explain": "Test multiplication by a negative number, which reverses order.",
-              "work": "\\(a=2,b=1,c=-1:\\ -2<-1\\)"
+              "explain": "Test multiplying by a negative number next as well.",
+              "work": "\\(c=-1:\\ -2<-1\\)"
             },
             {
-              "explain": "Adding the same number to both sides never changes the order.",
-              "work": "\\(a>b\\ \\Rightarrow\\ a+c>b+c\\)"
+              "explain": "Adding the same number keeps the inequality order.",
+              "work": "\\(a>b\\Rightarrow a+c>b+c\\)"
             },
             {
-              "explain": "So only the addition statement is true for every value.",
+              "explain": "So only the addition statement is always true.",
               "work": "\\(a+c>b+c\\)"
             },
             {
@@ -15308,24 +15312,24 @@
           "hint": "To subtract fractions use a COMMON DENOMINATOR (here 1100, which is a multiple of 10, 11 and 100). Then compare the two numerators.",
           "steps": [
             {
-              "explain": "Write all three fractions with the same denominator so they can be compared.",
-              "work": "\\(\\dfrac{1}{10}=\\dfrac{110}{1100},\\quad\\dfrac{1}{11}=\\dfrac{100}{1100},\\quad\\dfrac{1}{100}=\\dfrac{11}{1100}\\)"
+              "explain": "Write all three fractions over one common denominator.",
+              "work": "\\(\\dfrac{110}{1100},\\quad\\dfrac{100}{1100},\\quad\\dfrac{11}{1100}\\)"
             },
             {
               "explain": "Subtract the two fractions on the left side.",
-              "work": "\\(\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{110-100}{1100}=\\dfrac{10}{1100}\\)"
+              "work": "\\(\\dfrac{110-100}{1100}=\\dfrac{10}{1100}\\)"
             },
             {
-              "explain": "Ten is smaller than eleven over the same denominator.",
+              "explain": "Compare this with the fraction on the right side.",
               "work": "\\(\\dfrac{10}{1100}<\\dfrac{11}{1100}\\)"
             },
             {
-              "explain": "The larger fraction is exactly one hundredth.",
+              "explain": "Simplify the right side fraction to check it.",
               "work": "\\(\\dfrac{11}{1100}=\\dfrac{1}{100}\\)"
             },
             {
-              "explain": "So the left side is less than one hundredth.",
-              "work": "\\(\\dfrac{1}{10}-\\dfrac{1}{11}<\\dfrac{1}{100}\\quad\\blacksquare\\)"
+              "explain": "So the required inequality is true as shown.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B subtracts denominators (not allowed; \\(\\dfrac{1}{a}-\\dfrac{1}{b}\\ne\\dfrac{1}{a-b}\\)); C claims \\(110<100\\) (false); D is not valid reasoning (a difference of two numbers is not bounded this way).",
@@ -15356,15 +15360,15 @@
           "hint": "Combine the left side into ONE fraction. Then compare \\(\\dfrac{1}{n^{2}+n}\\) with \\(\\dfrac{1}{n^{2}}\\): a BIGGER denominator gives a SMALLER fraction (for positive numbers).",
           "steps": [
             {
-              "explain": "Combine the two fractions on the left over a common denominator.",
-              "work": "\\(\\dfrac1n-\\dfrac{1}{n+1}=\\dfrac{(n+1)-n}{n(n+1)}\\)"
+              "explain": "Combine the two fractions over a common denominator.",
+              "work": "\\(\\dfrac{(n+1)-n}{n(n+1)}\\)"
             },
             {
-              "explain": "The top simplifies to one, leaving a product on the bottom.",
-              "work": "\\(=\\dfrac{1}{n(n+1)}=\\dfrac{1}{n^{2}+n}\\)"
+              "explain": "Simplify the numerator to leave only one.",
+              "work": "\\(\\dfrac{1}{n^{2}+n}\\)"
             },
             {
-              "explain": "Since n is positive, this denominator is larger than n squared.",
+              "explain": "Since n is positive, this denominator is larger.",
               "work": "\\(n^{2}+n>n^{2}\\)"
             },
             {
@@ -15372,8 +15376,8 @@
               "work": "\\(\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\)"
             },
             {
-              "explain": "This proves the required inequality for every positive n.",
-              "work": "\\(\\dfrac1n-\\dfrac{1}{n+1}<\\dfrac{1}{n^{2}}\\quad\\blacksquare\\)"
+              "explain": "This proves the inequality for all positive n.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15400,28 +15404,28 @@
           "hint": "Move everything to one side: show \\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})\\ge0\\). Expand both products carefully (watch the middle term \\(-2abcd\\)) and look for a perfect square.",
           "steps": [
             {
-              "explain": "Show the difference of the two sides is never negative, starting with the right.",
+              "explain": "Expand the square on the right hand side first.",
               "work": "\\((ac-bd)^{2}=a^{2}c^{2}-2abcd+b^{2}d^{2}\\)"
             },
             {
-              "explain": "Expand the left side of the inequality as well.",
-              "work": "\\((a^{2}-b^{2})(c^{2}-d^{2})=a^{2}c^{2}-a^{2}d^{2}-b^{2}c^{2}+b^{2}d^{2}\\)"
+              "explain": "Expand the product on the left hand side too.",
+              "work": "\\(a^{2}c^{2}-a^{2}d^{2}-b^{2}c^{2}+b^{2}d^{2}\\)"
             },
             {
-              "explain": "Subtract the second expansion from the first, changing each sign.",
-              "work": "\\(a^{2}c^{2}-2abcd+b^{2}d^{2}-a^{2}c^{2}+a^{2}d^{2}+b^{2}c^{2}-b^{2}d^{2}\\)"
+              "explain": "Subtract the left side from the right side.",
+              "work": "\\(a^{2}c^{2}-2abcd+b^{2}d^{2}-(a^{2}c^{2}-a^{2}d^{2}-b^{2}c^{2}+b^{2}d^{2})\\)"
             },
             {
-              "explain": "The matching terms cancel in pairs.",
-              "work": "\\(=a^{2}d^{2}-2abcd+b^{2}c^{2}\\)"
+              "explain": "Cancel the terms that appear twice in this.",
+              "work": "\\(a^{2}d^{2}-2abcd+b^{2}c^{2}\\)"
             },
             {
-              "explain": "What remains is a perfect square, which cannot be negative.",
-              "work": "\\(=(ad-bc)^{2}\\ge0\\)"
+              "explain": "This is a perfect square, so it is nonnegative.",
+              "work": "\\((ad-bc)^{2}\\ge0\\)"
             },
             {
-              "explain": "So the right side is at least as large as the left side.",
-              "work": "\\((a^{2}-b^{2})(c^{2}-d^{2})\\le(ac-bd)^{2}\\quad\\blacksquare\\)"
+              "explain": "So the required inequality must hold in general.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B forgets the middle term \\(-2abcd\\); C tests one example only (not a proof); D asserts the result without any algebra.",
@@ -15458,23 +15462,23 @@
           "hint": "Compare the two inequalities. In the target, the second bracket on the left is \\(a^{4}-b^{4}\\): which \\(c,d\\) give \\(c^{2}-d^{2}=a^{4}-b^{4}\\)? Then check that \\(ac-bd\\) becomes \\(a^{3}-b^{3}\\).",
           "steps": [
             {
-              "explain": "Compare the left side of the target with the previous result.",
+              "explain": "Compare the second factor with the previous result.",
               "work": "\\((a^{2}-b^{2})(a^{4}-b^{4})\\)"
             },
             {
-              "explain": "The second bracket matches if c squared is a to the fourth.",
+              "explain": "We need the squares of c and d to match.",
               "work": "\\(c^{2}=a^{4},\\quad d^{2}=b^{4}\\)"
             },
             {
-              "explain": "So choose these values for c and d.",
-              "work": "\\(c=a^{2},\\qquad d=b^{2}\\)"
+              "explain": "Choose c and d as the squares of the others.",
+              "work": "\\(c=a^{2},\\ d=b^{2}\\)"
             },
             {
-              "explain": "Now the right side of the previous result becomes the target.",
-              "work": "\\((ac-bd)^{2}=(a^{3}-b^{3})^{2}\\)"
+              "explain": "Then the right side becomes a difference of cubes.",
+              "work": "\\(ac-bd=a^{3}-b^{3}\\)"
             },
             {
-              "explain": "Therefore the substitution proves the new inequality.",
+              "explain": "Substitute to obtain the inequality that was requested.",
               "work": "\\((a^{2}-b^{2})(a^{4}-b^{4})\\le(a^{3}-b^{3})^{2}\\)"
             },
             {
@@ -22970,32 +22974,32 @@
           "hint": "Induction needs 3 parts: (1) BASE CASE \\(n=1\\); (2) ASSUMPTION for \\(n=k\\): \\(k^{3}+5k=6p\\); (3) STEP: expand \\((k+1)^{3}+5(k+1)\\), group the part equal to \\(6p\\), and show the rest is also a multiple of 6 (use \\(k^{2}+k\\) even).",
           "steps": [
             {
-              "explain": "Check the first case, where the expression equals six.",
+              "explain": "Check that the statement holds for the first value.",
               "work": "\\(1^{3}+5(1)=6\\)"
             },
             {
-              "explain": "Assume the expression is a multiple of six when n equals k.",
-              "work": "\\(k^{3}+5k=6p,\\qquad p\\in\\mathbb Z\\)"
+              "explain": "Assume the statement is true for n equals k.",
+              "work": "\\(k^{3}+5k=6p\\)"
             },
             {
               "explain": "Expand the expression for the next value of n.",
-              "work": "\\((k+1)^{3}+5(k+1)=k^{3}+3k^{2}+3k+1+5k+5\\)"
+              "work": "\\(k^{3}+3k^{2}+3k+1+5k+5\\)"
             },
             {
-              "explain": "Group the terms that form the assumed expression.",
-              "work": "\\(=(k^{3}+5k)+3k^{2}+3k+6\\)"
+              "explain": "Separate the assumed part from the rest here.",
+              "work": "\\((k^{3}+5k)+3k^{2}+3k+6\\)"
             },
             {
-              "explain": "Replace the group and factor three from the middle terms.",
-              "work": "\\(=6p+3(k^{2}+k)+6\\)"
+              "explain": "Use the assumption and factor out three.",
+              "work": "\\(6p+3(k^{2}+k)+6\\)"
             },
             {
-              "explain": "Use the previous result that k squared plus k is even.",
+              "explain": "The bracket is even by the previous part above.",
               "work": "\\(k^{2}+k=2y\\)"
             },
             {
-              "explain": "Every term is now a multiple of six, completing the induction.",
-              "work": "\\(=6p+6y+6=6(p+y+1)\\quad\\blacksquare\\)"
+              "explain": "So the whole expression is divisible by six.",
+              "work": "\\(6(p+y+1)\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has no base case and does not use the previous part to justify \\(3(k^{2}+k)\\); C assumes the wrong direction (\\(k+1\\Rightarrow k\\)); D gives a false reason (3 being divisible by 3 does not make \\(3(k^{2}+k)\\) divisible by 6).",

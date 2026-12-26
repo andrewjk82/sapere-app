@@ -810,28 +810,28 @@
           "hint": "The coefficients are REAL, so complex roots come in CONJUGATE pairs. Use the sum of the roots to find the third root, then the sum of products in pairs (for \\(a\\)) and the product of all roots (for \\(b\\)).",
           "steps": [
             {
-              "explain": "Real coefficients mean the conjugate of the given root is also a root.",
-              "work": "\\(3-2\\sqrt2i,\\quad3+2\\sqrt2i,\\quad r\\)"
+              "explain": "Real coefficients mean the conjugate is also a root.",
+              "work": "\\(3-2\\sqrt2i,\\ 3+2\\sqrt2i,\\ r\\)"
             },
             {
-              "explain": "The sum of the three roots equals five from the x squared coefficient.",
-              "work": "\\(6+r=5,\\qquad r=-1\\)"
+              "explain": "The sum of the three roots equals five here.",
+              "work": "\\(6+r=5,\\quad r=-1\\)"
             },
             {
-              "explain": "The product of the two conjugate roots is nine plus eight.",
-              "work": "\\((3-2\\sqrt2i)(3+2\\sqrt2i)=17\\)"
+              "explain": "Multiply the two complex roots together first.",
+              "work": "\\(9+8=17\\)"
             },
             {
               "explain": "The product of all roots equals negative b.",
-              "work": "\\(17\\times(-1)=-b,\\qquad b=17\\)"
+              "work": "\\(17\\times(-1)=-b,\\quad b=17\\)"
             },
             {
-              "explain": "The sum of the products in pairs equals a.",
+              "explain": "Add the products of pairs of roots for a.",
               "work": "\\(a=17+(-1)(6)=11\\)"
             },
             {
-              "explain": "These are the two constants a and b that the question asks for.",
-              "work": "\\(a=11,\\quad b=17\\)"
+              "explain": "State both values of the constants required here.",
+              "work": "\\(a=11,\\ b=17\\)"
             },
             {
               "explain": "Why not the others: B and C have a sign error (\\(b=-17\\) from product \\(=b\\); \\(a=-11\\) from sign of the pair sum); D swaps \\(a\\) and \\(b\\).",
@@ -9314,24 +9314,24 @@
           "hint": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)), use \\(i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1,\\ i^{5}=i\\), then equate REAL and IMAGINARY parts.",
           "steps": [
             {
-              "explain": "De Moivre's theorem gives the fifth power of a unit complex number.",
+              "explain": "Raise the polar form to the fifth power first.",
               "work": "\\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\)"
             },
             {
-              "explain": "Expand the same power with the binomial theorem, using c and s.",
+              "explain": "Expand the left side using the binomial theorem here.",
               "work": "\\(c^{5}+5ic^{4}s-10c^{3}s^{2}-10ic^{2}s^{3}+5cs^{4}+is^{5}\\)"
             },
             {
-              "explain": "The terms without i form the real part of the expansion.",
+              "explain": "Write c for cosine and s for sine above.",
+              "work": "\\(c=\\cos\\theta,\\ s=\\sin\\theta\\)"
+            },
+            {
+              "explain": "Equate the real parts of both of the sides.",
               "work": "\\(\\cos5\\theta=c^{5}-10c^{3}s^{2}+5cs^{4}\\)"
             },
             {
-              "explain": "The terms with i form the imaginary part.",
+              "explain": "Equate the imaginary parts of both of the sides.",
               "work": "\\(\\sin5\\theta=5c^{4}s-10c^{2}s^{3}+s^{5}\\)"
-            },
-            {
-              "explain": "Here c and s stand for the cosine and sine of theta.",
-              "work": "\\(c=\\cos\\theta,\\quad s=\\sin\\theta\\)"
             },
             {
               "explain": "Why not the others: B ignores the signs from \\(i^{2}\\) and \\(i^{3}\\); C swaps real and imaginary parts; D uses the wrong coefficient (5 instead of 10).",
@@ -9372,24 +9372,24 @@
           "hint": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Use the part (i) results, then divide TOP and BOTTOM by \\(\\cos^{5}\\theta\\) so that every \\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\) becomes \\(t\\).",
           "steps": [
             {
-              "explain": "The tangent of an angle is its sine divided by its cosine.",
+              "explain": "Tangent is sine divided by cosine of five theta.",
               "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\)"
             },
             {
               "explain": "Substitute the two expansions from the previous part.",
-              "work": "\\(=\\dfrac{5c^{4}s-10c^{2}s^{3}+s^{5}}{c^{5}-10c^{3}s^{2}+5cs^{4}}\\)"
+              "work": "\\(\\dfrac{5c^{4}s-10c^{2}s^{3}+s^{5}}{c^{5}-10c^{3}s^{2}+5cs^{4}}\\)"
             },
             {
-              "explain": "Divide every term, top and bottom, by cosine to the fifth power.",
-              "work": "\\(=\\dfrac{5\\tan\\theta-10\\tan^{3}\\theta+\\tan^{5}\\theta}{1-10\\tan^{2}\\theta+5\\tan^{4}\\theta}\\)"
+              "explain": "Divide every term by cosine to the fifth power.",
+              "work": "\\(\\dfrac{5\\tan\\theta-10\\tan^{3}\\theta+\\tan^{5}\\theta}{1-10\\tan^{2}\\theta+5\\tan^{4}\\theta}\\)"
             },
             {
-              "explain": "Replace each tangent of theta by t.",
-              "work": "\\(=\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
+              "explain": "Replace tangent theta with the letter t here.",
+              "work": "\\(\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
             },
             {
-              "explain": "Check at theta equal to zero, where both sides vanish.",
-              "work": "\\(t=0:\\ \\tan0=0\\ \\checkmark\\)"
+              "explain": "Check the value at zero agrees with tangent.",
+              "work": "\\(t=0:\\ \\tan0=0\\)"
             },
             {
               "explain": "Why not the others: B is upside down (that is \\(\\cot5\\theta\\)); C has the wrong signs; D has \\(t^{4}\\) with coefficient 1 instead of 5 in the denominator.",
@@ -9430,28 +9430,28 @@
           "hint": "Solve \\(\\tan5\\theta=0\\) in TWO ways: (1) by angles (\\(5\\theta\\) is a multiple of \\(\\pi\\)); (2) from the part (ii) numerator (\\(5t-10t^{3}+t^{5}=0\\)). Match the roots, then use the PRODUCT OF ROOTS formula for the quartic.",
           "steps": [
             {
-              "explain": "The tangent is zero exactly when the angle is a multiple of pi.",
+              "explain": "Set tangent of five theta equal to zero first.",
               "work": "\\(5\\theta=0,\\pi,2\\pi,3\\pi,4\\pi\\)"
             },
             {
-              "explain": "Divide by five to get the five values of theta.",
-              "work": "\\(\\theta=0,\\ \\dfrac{\\pi}{5},\\ \\dfrac{2\\pi}{5},\\ \\dfrac{3\\pi}{5},\\ \\dfrac{4\\pi}{5}\\)"
+              "explain": "Divide by five to list the five angles.",
+              "work": "\\(\\theta=0,\\dfrac{\\pi}{5},\\dfrac{2\\pi}{5},\\dfrac{3\\pi}{5},\\dfrac{4\\pi}{5}\\)"
             },
             {
-              "explain": "The fraction is zero when its top is zero, so factor out t.",
+              "explain": "The numerator of the fraction must equal zero here.",
               "work": "\\(t(t^{4}-10t^{2}+5)=0\\)"
             },
             {
-              "explain": "The root t equals zero belongs to theta zero, so discard it.",
+              "explain": "The root zero matches the angle zero only.",
               "work": "\\(t^{4}-10t^{2}+5=0\\)"
             },
             {
-              "explain": "The other four tangents are therefore the roots of this quartic.",
-              "work": "\\(t=\\tan\\dfrac{\\pi}{5},\\tan\\dfrac{2\\pi}{5},\\tan\\dfrac{3\\pi}{5},\\tan\\dfrac{4\\pi}{5}\\)"
+              "explain": "The other roots are the four tangents listed.",
+              "work": "\\(t=\\tan\\dfrac{k\\pi}{5},\\ k=1,2,3,4\\)"
             },
             {
-              "explain": "For a quartic the product of the roots is the constant over the leading coefficient.",
-              "work": "\\(\\tan\\dfrac{\\pi}{5}\\tan\\dfrac{2\\pi}{5}\\tan\\dfrac{3\\pi}{5}\\tan\\dfrac{4\\pi}{5}=\\dfrac51=5\\)"
+              "explain": "The product of roots is the constant term.",
+              "work": "\\(\\tan\\dfrac{\\pi}{5}\\tan\\dfrac{2\\pi}{5}\\tan\\dfrac{3\\pi}{5}\\tan\\dfrac{4\\pi}{5}=5\\)"
             },
             {
               "explain": "Why not the others: B uses the sign for an ODD-degree polynomial; C uses the sum of roots; D includes the root \\(t=0\\) (the product would then be 0).",
