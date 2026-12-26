@@ -1355,31 +1355,31 @@
           "hint": "Real coefficients mean the CONJUGATE \\(2-i\\) is also a root. For a cubic \\(z^{3}+az^{2}+\\dots+5=0\\): sum of roots \\(=-a\\) and product of roots \\(=-5\\). Use the product to find the third root, then the sum.",
           "steps": [
             {
-              "explain": "Real coefficients \\(\\Rightarrow\\) \\(2-i\\) is also a root. Let the third root be \\(r\\) (it must be real).",
-              "work": "\\(\\alpha=2+i,\\ \\beta=2-i,\\ \\gamma=r\\)"
+              "explain": "Real coefficients mean that complex roots come in conjugate pairs.",
+              "work": "\\(\\alpha=2+i,\\ \\beta=2-i\\)"
             },
             {
-              "explain": "Product of the roots of \\(z^{3}+az^{2}-bz+5\\) is \\(-\\dfrac{5}{1}=-5\\). \\(\\alpha\\beta=(2+i)(2-i)=4+1=5\\).",
-              "work": "\\(5r=-5\\ \\Rightarrow\\ r=-1\\)"
+              "explain": "The product of all three roots of this cubic equals minus the constant.",
+              "work": "\\(\\alpha\\beta\\gamma=-5\\)"
             },
             {
-              "explain": "Sum of the roots \\(=-\\dfrac{a}{1}=-a\\).",
-              "work": "\\((2+i)+(2-i)+(-1)=3=-a\\)"
+              "explain": "Multiply the conjugate pair first for this question.",
+              "work": "\\((2+i)(2-i)=5\\)"
             },
             {
-              "explain": "Solve for \\(a\\).",
+              "explain": "Solve for the third root for this question.",
+              "work": "\\(5\\gamma=-5\\Rightarrow\\gamma=-1\\)"
+            },
+            {
+              "explain": "The sum of the roots equals minus the coefficient of the squared term.",
+              "work": "\\((2+i)+(2-i)-1=3=-a\\)"
+            },
+            {
+              "explain": "Solve for the unknown for this question.",
               "work": "\\(a=-3\\)"
             },
             {
-              "explain": "Check: \\((z^{2}-4z+5)(z+1)=z^{3}-3z^{2}+z+5\\), so \\(a=-3\\) and \\(-b=1\\) ✓.",
-              "work": ""
-            },
-            {
               "explain": "Why not the others: \\(3\\) forgets the minus (sum \\(=-a\\)); \\(\\pm5\\) are the product of the pair or the constant.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -9806,23 +9806,27 @@
           "hint": "De Moivre for any integer \\(n\\): \\((\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta\\). For \\(-n\\) use \\(\\cos(-x)=\\cos x\\), \\(\\sin(-x)=-\\sin x\\). Subtract.",
           "steps": [
             {
-              "explain": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\) (de Moivre).",
-              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "De Moivre gives the powers of the number.",
+              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\), and cosine is even, sine is odd.",
+              "explain": "A negative power uses the negative angle.",
+              "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+            },
+            {
+              "explain": "Cosine is even and sine is odd.",
               "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract: the cosines cancel and the sines double.",
-              "work": "\\(z^{n}-z^{-n}=2i\\sin n\\theta\\)"
+              "explain": "Subtract the second expression from the first.",
+              "work": "\\(z^n-z^{-n}=2i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "This holds for every whole number.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B has the wrong \\(z^{-n}\\) (it is the conjugate, not the negative); C confuses with the SUM; D forgets the sign change of sine.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9856,31 +9860,31 @@
           "hint": "From part (i): \\(z-\\dfrac{1}{z}=2i\\sin\\theta\\), so \\(\\left(z-\\dfrac{1}{z}\\right)^{5}=32i\\sin^{5}\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)) and GROUP the terms \\(z^{k}-z^{-k}\\) so that part (i) can be used again.",
           "steps": [
             {
-              "explain": "LEFT: \\(\\left(z-\\dfrac{1}{z}\\right)^{5}=(2i\\sin\\theta)^{5}=32\\,i^{5}\\sin^{5}\\theta=32i\\sin^{5}\\theta\\) (since \\(i^{5}=i\\)).",
-              "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^{5}=32i\\sin^{5}\\theta\\)"
+              "explain": "Raise the case \\(n=1\\) to the fifth power.",
+              "work": "\\(\\left(z-\\dfrac1z\\right)^5=(2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
             },
             {
-              "explain": "RIGHT: binomial expansion \\(z^{5}-5z^{3}+10z-10z^{-1}+5z^{-3}-z^{-5}\\) (signs alternate, \\(\\left(-\\dfrac{1}{z}\\right)^{k}\\)).",
-              "work": "\\(=\\left(z^{5}-z^{-5}\\right)-5\\left(z^{3}-z^{-3}\\right)+10\\left(z-z^{-1}\\right)\\)"
+              "explain": "Expand the left side using the binomial theorem.",
+              "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac5{z^3}-\\dfrac1{z^5}\\)"
             },
             {
-              "explain": "Use part (i) for each bracket: \\(z^{k}-z^{-k}=2i\\sin k\\theta\\).",
-              "work": "\\(=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
+              "explain": "Group the terms in matching pairs.",
+              "work": "\\((z^5-z^{-5})-5(z^3-z^{-3})+10(z-z^{-1})\\)"
             },
             {
-              "explain": "Equate and divide by \\(32i\\).",
-              "work": "\\(\\sin^{5}\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac{5}{8}\\sin\\theta\\)"
+              "explain": "Use the previous result on each pair.",
+              "work": "\\(2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
             },
             {
-              "explain": "Check with \\(\\theta=\\dfrac\\pi2\\): LHS \\(=1\\); RHS \\(=\\dfrac1{16}(1)-\\dfrac5{16}(-1)+\\dfrac{5}{8}(1)=\\dfrac{1+5+10}{16}=1\\) ✓.",
-              "work": "\\(a=\\dfrac1{16},\\ b=-\\dfrac5{16},\\ c=\\dfrac{5}{8}\\)"
+              "explain": "Divide by \\(32i\\) to finish for this question.",
+              "work": "\\(\\sin^5\\theta=\\dfrac1{16}\\sin5\\theta-\\dfrac5{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\)"
+            },
+            {
+              "explain": "Read off the three coefficients for this question.",
+              "work": "\\(a=\\dfrac1{16},\\ b=-\\dfrac5{16},\\ c=\\dfrac58\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of \\(b\\) (\\(-5z^{3}\\)); C divides by 64 instead of 32; D forgets to divide.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16379,23 +16383,31 @@
           "hint": "Let \\((a+ib)^{2}=15-8i\\): equate real and imaginary parts, find integer pairs, and remember there are TWO square roots.",
           "steps": [
             {
-              "explain": "Expand \\((a+ib)^{2}=a^{2}-b^{2}+2abi\\) and equate.",
-              "work": "\\(\\begin{aligned}&a^{2}-b^{2}&=15\\quad(1)\\\\ &2ab&=-8\\ \\Rightarrow\\ ab=-4\\quad(2)\\end{aligned}\\)"
+              "explain": "Let the square root be a complex number with unknown parts.",
+              "work": "\\((a+ib)^2=15-8i\\)"
             },
             {
-              "explain": "Integer pairs with \\(ab=-4\\): \\((4,-1),(-4,1),(2,-2),(1,-4),\\dots\\). Test (1): \\(a=4,b=-1\\): \\(16-1=15\\) ✓.",
-              "work": "\\(a=4,\\ b=-1\\quad\\text{or}\\quad a=-4,\\ b=1\\)"
+              "explain": "Compare the real and the imaginary parts.",
+              "work": "\\(a^2-b^2=15,\\quad2ab=-8\\)"
             },
             {
-              "explain": "Check: \\((4-i)^{2}=16-8i+i^{2}=15-8i\\) ✓.",
-              "work": "\\(\\sqrt{15-8i}=\\pm(4-i)\\)"
+              "explain": "The moduli of both sides give a third equation.",
+              "work": "\\(a^2+b^2=\\sqrt{225+64}=17\\)"
+            },
+            {
+              "explain": "Add the first and third equations.",
+              "work": "\\(2a^2=32\\Rightarrow a=\\pm4\\)"
+            },
+            {
+              "explain": "Use the product to find the matching second part.",
+              "work": "\\(b=-\\dfrac4a=\\mp1\\)"
+            },
+            {
+              "explain": "Write the two square roots together.",
+              "work": "\\(\\pm(4-i)\\)"
             },
             {
               "explain": "Why not the others: \\((4+i)^{2}=15+8i\\) (wrong sign of imaginary part); \\((5-3i)^{2}=16-30i\\); D gives only one root.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16429,23 +16441,27 @@
           "hint": "The 7th roots of 1 are equally spaced on the unit circle: \\(z=e^{\\frac{2\\pi ik}{7}}\\) for \\(k=0,1,\\dots,6\\). Then bring each angle into the range \\(-\\pi<\\theta\\le\\pi\\) (subtract \\(2\\pi\\) from angles bigger than \\(\\pi\\)).",
           "steps": [
             {
-              "explain": "\\(z^{7}=1=e^{2\\pi ki}\\): modulus \\(r=1\\); argument \\(7\\theta=2\\pi k\\), so \\(\\theta=\\dfrac{2\\pi k}{7}\\).",
-              "work": "\\(\\theta=0,\\ \\dfrac{2\\pi}{7},\\ \\dfrac{4\\pi}{7},\\ \\dfrac{6\\pi}{7},\\ \\dfrac{8\\pi}{7},\\ \\dfrac{10\\pi}{7},\\ \\dfrac{12\\pi}{7}\\)"
+              "explain": "Write one in polar form using every possible angle.",
+              "work": "\\(z^7=1=e^{2k\\pi i}\\)"
             },
             {
-              "explain": "Reduce the angles bigger than \\(\\pi\\): \\(\\dfrac{8\\pi}{7}-2\\pi=-\\dfrac{6\\pi}{7}\\); \\(\\dfrac{10\\pi}{7}-2\\pi=-\\dfrac{4\\pi}{7}\\); \\(\\dfrac{12\\pi}{7}-2\\pi=-\\dfrac{2\\pi}{7}\\).",
-              "work": "\\(\\theta=0,\\ \\pm\\dfrac{2\\pi}{7},\\ \\pm\\dfrac{4\\pi}{7},\\ \\pm\\dfrac{6\\pi}{7}\\)"
+              "explain": "Divide the angle by seven to find the roots.",
+              "work": "\\(z=e^{\\frac{2k\\pi}{7}i}\\)"
             },
             {
-              "explain": "So the roots (they come in conjugate pairs) are \\(1\\) and \\(e^{\\pm\\frac{2\\pi i}{7}}\\), \\(e^{\\pm\\frac{4\\pi i}{7}}\\), \\(e^{\\pm\\frac{6\\pi i}{7}}\\).",
-              "work": "\\(1,\\ e^{\\pm\\frac{2\\pi i}{7}},\\ e^{\\pm\\frac{4\\pi i}{7}},\\ e^{\\pm\\frac{6\\pi i}{7}}\\)"
+              "explain": "Choose values of \\(k\\) so that all angles lie in the required range.",
+              "work": "\\(k=0,\\pm1,\\pm2,\\pm3\\)"
+            },
+            {
+              "explain": "List the seven distinct angles for this question.",
+              "work": "\\(\\theta=0,\\pm\\dfrac{2\\pi}{7},\\pm\\dfrac{4\\pi}{7},\\pm\\dfrac{6\\pi}{7}\\)"
+            },
+            {
+              "explain": "Write the roots in the form asked for.",
+              "work": "\\(1,\\ e^{\\pm\\frac{2\\pi}{7}i},\\ e^{\\pm\\frac{4\\pi}{7}i},\\ e^{\\pm\\frac{6\\pi}{7}i}\\)"
             },
             {
               "explain": "Why not the others: B leaves angles outside \\(-\\pi<\\theta\\le\\pi\\); C and D use the wrong spacing (\\(\\dfrac{\\pi}{7}\\), as for \\(z^{14}=1\\)) or include \\(-1\\) (which is not a root of \\(z^{7}=1\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16479,23 +16495,27 @@
           "hint": "The roots of \\(z^{7}-1=0\\) add up to \\(-\\dfrac{\\text{coefficient of }z^{6}}{\\text{coefficient of }z^{7}}=0\\). Group the 7 roots into conjugate pairs: \\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\); the root 1 is by itself.",
           "steps": [
             {
-              "explain": "\\(z^{7}-1=0\\) has no \\(z^{6}\\) term, so the sum of its 7 roots is 0.",
-              "work": "\\(1+\\sum_{k=1}^{3}\\left(e^{\\frac{2k\\pi i}{7}}+e^{-\\frac{2k\\pi i}{7}}\\right)=0\\)"
+              "explain": "The sum of the roots equals minus the coefficient of the next power.",
+              "work": "\\(\\text{sum of roots}=0\\)"
             },
             {
-              "explain": "Each conjugate pair adds to \\(2\\cos\\theta\\).",
+              "explain": "Add up all seven roots from the previous part.",
+              "work": "\\(1+\\sum_{k=1}^3\\left(e^{\\frac{2k\\pi}{7}i}+e^{-\\frac{2k\\pi}{7}i}\\right)=0\\)"
+            },
+            {
+              "explain": "Each conjugate pair adds to twice a cosine.",
+              "work": "\\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\)"
+            },
+            {
+              "explain": "Replace each pair in the sum.",
               "work": "\\(1+2\\cos\\dfrac{2\\pi}{7}+2\\cos\\dfrac{4\\pi}{7}+2\\cos\\dfrac{6\\pi}{7}=0\\)"
             },
             {
-              "explain": "Rearrange: subtract 1 and divide by 2.",
-              "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac{1}{2}\\)"
+              "explain": "Rearrange and divide by two for this question.",
+              "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac12\\)"
             },
             {
               "explain": "Why not the others: B uses the product (not the sum); C forgets the root \\(1\\) in the sum; D uses the constant term as the sum of the roots (that is the product, with sign).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
