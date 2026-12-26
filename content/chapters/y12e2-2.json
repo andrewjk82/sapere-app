@@ -25303,10 +25303,7 @@
           "steps": [
             {
               "explain": "Check the smallest tower, with one disk only.",
-              "work": "\\(2^{1}-1=1\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"130\" width=\"300\" height=\"14\" fill=\"#2563eb\" stroke=\"#1e293b\"/><rect x=\"74\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"80.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><rect x=\"164\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"170.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><rect x=\"254\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"260.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"36.0\" y=\"117\" width=\"88\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/><rect x=\"47.0\" y=\"104\" width=\"66\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/><rect x=\"60.0\" y=\"91\" width=\"40\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/></svg>"
-              }
+              "work": "\\(2^{1}-1=1\\)"
             },
             {
               "explain": "Assume moving k disks takes two to the k minus one moves.",
