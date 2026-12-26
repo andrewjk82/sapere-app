@@ -5743,16 +5743,24 @@
           "hint": "Swap the two parts and negate both.",
           "steps": [
             {
-              "explain": "The contrapositive of an implication is",
-              "work": "\\(P\\Rightarrow Q\\ \\ \\text{becomes}\\ \\ \\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "Write the statement as an implication here.",
+              "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Negate the conclusion and put it first.",
-              "work": "\\(\\text{you are not cool}\\)"
+              "explain": "The contrapositive negates and swaps both parts.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate the condition and put it second.",
-              "work": "\\(\\text{you do not like board games}\\)"
+              "explain": "Negate the conclusion about being cool.",
+              "work": "\\(\\neg Q:\\ \\text{not cool}\\)"
+            },
+            {
+              "explain": "Negate the condition about board games.",
+              "work": "\\(\\neg P:\\ \\text{not like board games}\\)"
+            },
+            {
+              "explain": "Join them into one sentence in order.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5790,20 +5798,24 @@
           "hint": "A counterexample must give a number that is not prime.",
           "steps": [
             {
-              "explain": "First value.",
-              "work": "\\(1-1+1=1\\ \\text{(not prime)}\\)"
+              "explain": "Test n equal one in the expression.",
+              "work": "\\(1-1+1=1\\)"
             },
             {
-              "explain": "Second value.",
-              "work": "\\(9-3+1=7\\ \\text{(prime)}\\)"
+              "explain": "Since one is not prime it works.",
+              "work": "\\(\\text{counterexample}\\)"
             },
             {
-              "explain": "Third value.",
-              "work": "\\(25-5+1=21=3\\times7\\)"
+              "explain": "Test n equal three in the expression.",
+              "work": "\\(9-3+1=7\\)"
             },
             {
-              "explain": "Fourth value.",
-              "work": "\\(64-8+1=57=3\\times19\\)"
+              "explain": "Seven is prime so it does not disprove.",
+              "work": "\\(n=3\\)"
+            },
+            {
+              "explain": "Check other options give composite values here.",
+              "work": "\\(21=3\\times7,\\ 57=3\\times19\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9102,20 +9114,24 @@
           "hint": "Factorise and look at consecutive integers.",
           "steps": [
             {
-              "explain": "Expand.",
-              "work": "\\((2n-1)^2-1=4n^2-4n\\)"
+              "explain": "Square the odd number and subtract one.",
+              "work": "\\((2n-1)^{2}-1\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Expand the bracket and simplify terms.",
+              "work": "\\(4n^{2}-4n\\)"
+            },
+            {
+              "explain": "Factorise out four and n from it.",
               "work": "\\(4n(n-1)\\)"
             },
             {
-              "explain": "One of two consecutive integers is even.",
+              "explain": "Consecutive integers include an even one always.",
               "work": "\\(n(n-1)=2m\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(4n(n-1)=8m\\)"
+              "explain": "So the whole expression is divisible by eight.",
+              "work": "\\(8m\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -13974,20 +13990,24 @@
           "hint": "Assume the opposite and clear the fractions.",
           "steps": [
             {
-              "explain": "Assume the opposite.",
-              "work": "\\(\\dfrac{p}{q}+\\dfrac{q}{p}<2\\)"
+              "explain": "Assume the statement is false for contradiction.",
+              "work": "\\(\\dfrac pq+\\dfrac qp<2\\)"
             },
             {
-              "explain": "Multiply by the positive product.",
-              "work": "\\(p^2+q^2<2pq\\)"
+              "explain": "Multiply both sides by positive pq here.",
+              "work": "\\(p^{2}+q^{2}<2pq\\)"
             },
             {
-              "explain": "Rearrange.",
-              "work": "\\((p-q)^2<0\\)"
+              "explain": "Bring all terms to one side.",
+              "work": "\\(p^{2}-2pq+q^{2}<0\\)"
             },
             {
-              "explain": "A square cannot be negative, so the assumption is false.",
-              "work": "\\(\\dfrac{p}{q}+\\dfrac{q}{p}\\ge2\\)"
+              "explain": "Factorise the left side as a square.",
+              "work": "\\((p-q)^{2}<0\\)"
+            },
+            {
+              "explain": "A square cannot be negative, so contradiction.",
+              "work": "\\(\\dfrac pq+\\dfrac{q}{p}\\ge2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -14022,12 +14042,24 @@
               "hint": "Swap and negate.",
               "steps": [
                 {
-                  "explain": "Negate the conclusion.",
-                  "work": "\\(x\\ \\text{is even}\\)"
+                  "explain": "The contrapositive negates and swaps the parts.",
+                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
                 },
                 {
-                  "explain": "Negate the condition.",
-                  "work": "\\(x^2-6x+5\\ \\text{is odd}\\)"
+                  "explain": "The negation of x odd is even.",
+                  "work": "\\(\\neg Q:\\ x\\ \\text{even}\\)"
+                },
+                {
+                  "explain": "The negation of expression even is odd.",
+                  "work": "\\(\\neg P:\\ \\text{odd value}\\)"
+                },
+                {
+                  "explain": "Write the statement in this order now.",
+                  "work": "\\(x\\ \\text{even}\\Rightarrow x^{2}-6x+5\\ \\text{odd}\\)"
+                },
+                {
+                  "explain": "This is logically equivalent to the original.",
+                  "work": "\\(\\text{contrapositive}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14065,20 +14097,24 @@
               "hint": "Substitute an even number.",
               "steps": [
                 {
-                  "explain": "Let the number be even.",
+                  "explain": "Write an even number as two n.",
                   "work": "\\(x=2n\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(4n^2-12n+5\\)"
+                  "explain": "Substitute this into the expression given.",
+                  "work": "\\(4n^{2}-12n+5\\)"
                 },
                 {
-                  "explain": "Write as one more than an even number.",
-                  "work": "\\(2(2n^2-6n+2)+1\\)"
+                  "explain": "Rewrite as twice an integer plus one.",
+                  "work": "\\(2(2n^{2}-6n+2)+1\\)"
                 },
                 {
-                  "explain": "The contrapositive is true, so the original is true.",
-                  "work": "\\(\\text{proved}\\)"
+                  "explain": "This shows the value is always odd.",
+                  "work": "\\(\\text{odd}\\)"
+                },
+                {
+                  "explain": "So the original statement is proven true.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -28260,28 +28296,28 @@
           "hint": "Multiply the assumption by a non-negative factor.",
           "steps": [
             {
-              "explain": "First case.",
-              "work": "\\((1+x)^1=1+x\\)"
+              "explain": "Check the inequality at n equal one.",
+              "work": "\\((1+x)^{1}=1+x\\)"
             },
             {
-              "explain": "Assume for k.",
-              "work": "\\((1+x)^k\\ge1+kx\\)"
+              "explain": "Assume it is true for some integer k.",
+              "work": "\\((1+x)^{k}\\ge1+kx\\)"
             },
             {
-              "explain": "Multiply by one plus x, which is not negative.",
+              "explain": "Multiply by one plus x which is nonnegative.",
               "work": "\\((1+x)^{k+1}\\ge(1+kx)(1+x)\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(1+(k+1)x+kx^2\\)"
+              "explain": "Expand the product on the right side.",
+              "work": "\\(1+(k+1)x+kx^{2}\\)"
             },
             {
-              "explain": "The last term is not negative.",
+              "explain": "Drop the nonnegative square term from it.",
               "work": "\\(\\ge1+(k+1)x\\)"
             },
             {
-              "explain": "By induction it holds for all positive integers.",
-              "work": "\\(\\text{proved}\\)"
+              "explain": "So the inequality holds for all n.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [

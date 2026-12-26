@@ -12523,12 +12523,24 @@
               "hint": "Put t equal to zero.",
               "steps": [
                 {
-                  "explain": "At midday.",
-                  "work": "\\(P\\left(-2,5,\\dfrac32\\right)\\)"
+                  "explain": "Substitute time zero into the first helicopter.",
+                  "work": "\\(P\\left(-2,\\ 5,\\ \\dfrac32\\right)\\)"
                 },
                 {
-                  "explain": "A negative first coordinate means west.",
-                  "work": "\\(2\\ \\text{km west},\\ 5\\ \\text{km north},\\ 1.5\\ \\text{km up}\\)"
+                  "explain": "The first coordinate is east so negative is west.",
+                  "work": "\\(2\\ \\text{km west}\\)"
+                },
+                {
+                  "explain": "The second coordinate measures distance north here.",
+                  "work": "\\(5\\ \\text{km north}\\)"
+                },
+                {
+                  "explain": "The third coordinate is the altitude above ground.",
+                  "work": "\\(1.5\\ \\text{km up}\\)"
+                },
+                {
+                  "explain": "Combine these to describe the position.",
+                  "work": "\\(\\text{2 west, 5 north, 1.5 up}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12566,8 +12578,24 @@
               "hint": "Take the coefficients of t.",
               "steps": [
                 {
-                  "explain": "Read the coefficients of time for each.",
-                  "work": "\\(\\left(3,-1,\\dfrac14\\right),\\ \\left(1,2,\\dfrac15\\right),\\ \\left(-2,1,-\\dfrac12\\right)\\)"
+                  "explain": "Read the coefficients of t for P.",
+                  "work": "\\(\\left(3,\\ -1,\\ \\dfrac14\\right)\\)"
+                },
+                {
+                  "explain": "Read the coefficients of t for Q.",
+                  "work": "\\(\\left(1,\\ 2,\\ \\dfrac15\\right)\\)"
+                },
+                {
+                  "explain": "Read the coefficients of t for R.",
+                  "work": "\\(\\left(-2,\\ 1,\\ -\\dfrac12\\right)\\)"
+                },
+                {
+                  "explain": "These are the direction vectors of paths.",
+                  "work": "\\(\\text{velocity vectors}\\)"
+                },
+                {
+                  "explain": "State all three vectors together here.",
+                  "work": "\\(P,\\ Q,\\ R\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12605,20 +12633,24 @@
               "hint": "Use a different parameter for each helicopter.",
               "steps": [
                 {
-                  "explain": "Match the first two coordinates.",
+                  "explain": "Use different times for the two helicopters.",
                   "work": "\\(3\\lambda-2=\\mu-1,\\quad5-\\lambda=2\\mu-7\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve these two equations simultaneously here.",
                   "work": "\\(\\lambda=2,\\ \\mu=5\\)"
                 },
                 {
-                  "explain": "Check the heights.",
+                  "explain": "Check the heights agree at these times.",
                   "work": "\\(\\dfrac32+\\dfrac24=2=1+\\dfrac55\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the time into the first helicopter.",
                   "work": "\\(A(4,3,2)\\)"
+                },
+                {
+                  "explain": "State the times that each one passes.",
+                  "work": "\\(P:\\ 12{:}02,\\ Q:\\ 12{:}05\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12656,16 +12688,24 @@
               "hint": "Find the time R reaches A.",
               "steps": [
                 {
-                  "explain": "Solve the first coordinate.",
-                  "work": "\\(8-2t=4\\Rightarrow t=2\\)"
+                  "explain": "Set the first coordinate of R to four.",
+                  "work": "\\(8-2t=4,\\quad t=2\\)"
                 },
                 {
-                  "explain": "Check the other two.",
-                  "work": "\\(t+1=3,\\quad3-\\dfrac{t}{2}=2\\)"
+                  "explain": "Check the second coordinate at this time.",
+                  "work": "\\(t+1=3\\)"
                 },
                 {
-                  "explain": "The same time as the first helicopter.",
-                  "work": "\\(R\\ \\text{meets}\\ P\\ \\text{at 12:02 pm}\\)"
+                  "explain": "Check the third coordinate at this time.",
+                  "work": "\\(3-\\dfrac{t}{2}=2\\)"
+                },
+                {
+                  "explain": "So R passes through point A also.",
+                  "work": "\\((4,3,2)\\)"
+                },
+                {
+                  "explain": "P is there at the same time too.",
+                  "work": "\\(t=2\\ \\text{collision}\\)"
                 }
               ],
               "keyPoints": [
@@ -28182,19 +28222,23 @@
           "hint": "Only the direction vectors matter.",
           "steps": [
             {
-              "explain": "Dot the direction vectors.",
+              "explain": "Take the scalar product of the direction vectors.",
               "work": "\\((-1)(-2)+(-2)(1)+(2)(2)=4\\)"
             },
             {
-              "explain": "Find both lengths.",
-              "work": "\\(\\sqrt{1+4+4}=3,\\quad\\sqrt{4+1+4}=3\\)"
+              "explain": "Find the length of the first direction.",
+              "work": "\\(\\sqrt{1+4+4}=3\\)"
             },
             {
-              "explain": "Use the angle formula.",
+              "explain": "Find the length of the second direction.",
+              "work": "\\(\\sqrt{4+1+4}=3\\)"
+            },
+            {
+              "explain": "Substitute into the cosine angle formula.",
               "work": "\\(\\cos\\theta=\\dfrac49\\)"
             },
             {
-              "explain": "So",
+              "explain": "Take the inverse cosine for the angle.",
               "work": "\\(\\theta=\\cos^{-1}\\dfrac49\\)"
             },
             {
@@ -28233,19 +28277,23 @@
           "hint": "Square the length and expand with dot products.",
           "steps": [
             {
-              "explain": "Write the square as a dot product.",
-              "work": "\\(|p-q|^2=(p-q)\\cdot(p-q)\\)"
+              "explain": "Write the squared length as scalar product.",
+              "work": "\\(|p-q|^{2}=(p-q)\\cdot(p-q)\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(|p|^2+|q|^2-2\\,p\\cdot q\\)"
+              "explain": "Expand this scalar product into terms.",
+              "work": "\\(|p|^{2}+|q|^{2}-2p\\cdot q\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(16+25-14=27\\)"
+              "explain": "Substitute the known values into this.",
+              "work": "\\(16+25-14\\)"
             },
             {
-              "explain": "Take the root.",
+              "explain": "Add these numbers to get the square.",
+              "work": "\\(27\\)"
+            },
+            {
+              "explain": "Take the positive square root for length.",
               "work": "\\(3\\sqrt3\\)"
             },
             {
