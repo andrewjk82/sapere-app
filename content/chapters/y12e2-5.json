@@ -1537,20 +1537,28 @@
           "hint": "With \\(t=\\tan\\dfrac\\theta2\\): \\(\\sin\\theta=\\dfrac{2t}{1+t^{2}}\\), \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\). Limits \\(\\theta=0\\to t=0\\); \\(\\theta=\\dfrac\\pi2\\to t=1\\). The denominator should simplify nicely.",
           "steps": [
             {
-              "explain": "Substitute everything. Put the denominator over \\(1+t^{2}\\): \\(1+\\dfrac{2t}{1+t^{2}}+\\dfrac{1-t^{2}}{1+t^{2}}=\\dfrac{(1+t^{2})+2t+(1-t^{2})}{1+t^{2}}\\).",
+              "explain": "Use the half angle substitution and change the limits.",
+              "work": "\\(d\\theta=\\dfrac{2\\,dt}{1+t^{2}},\\quad t:0\\to 1\\)"
+            },
+            {
+              "explain": "Replace the sine and cosine in the denominator.",
+              "work": "\\(1+\\dfrac{2t}{1+t^{2}}+\\dfrac{1-t^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Put it over a common denominator and simplify.",
               "work": "\\(=\\dfrac{2+2t}{1+t^{2}}\\)"
             },
             {
-              "explain": "The integrand: \\(\\dfrac{1+t^{2}}{2+2t}\\cdot\\dfrac{2}{1+t^{2}}\\): the \\(1+t^{2}\\) cancels.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{2}{2+2t}\\,dt=\\int_{0}^{1}\\dfrac{1}{1+t}\\,dt\\)"
+              "explain": "Divide the differential by this; the common factor cancels.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{1+t}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=\\left[\\ln(1+t)\\right]_{0}^{1}=\\ln2-\\ln1\\)"
+              "explain": "Integrate to get a logarithm.",
+              "work": "\\(\\left[\\ln(1+t)\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Result.",
-              "work": "\\(=\\ln2\\)"
+              "explain": "Substitute the limits to finish.",
+              "work": "\\(\\ln 2-\\ln 1=\\ln 2\\)"
             },
             {
               "explain": "Why not the others: \\(\\dfrac{1}{2}\\ln2\\) loses the 2 in \\(d\\theta\\); \\(\\ln3\\) uses the wrong limit (\\(t=2\\)); \\(2\\ln2\\) forgets to cancel the 2.",
