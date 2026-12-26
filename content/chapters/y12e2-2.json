@@ -634,16 +634,24 @@
           "solution": "\\(\\forall y(\\exists x:x>y)\\)",
           "steps": [
             {
-              "explain": "The statement in option C says: for every real \\(y\\), there exists a real \\(x\\) such that \\(x>y\\).",
-              "work": "\\(\\forall y\\in\\mathbb R,\\;\\exists x\\in\\mathbb R:\\;x>y.\\)"
+              "explain": "The statement allows x to depend on y.",
+              "work": "\\(\\forall y\\,\\exists x:\\ x>y\\)"
             },
             {
-              "explain": "For any chosen real y, choose \\(x=y+1\\). Since 1 is positive, this x is real and strictly greater than y.",
-              "work": "\\(x=y+1\\quad\\Longrightarrow\\quad x-y=1>0\\quad\\Longrightarrow\\quad x>y.\\)"
+              "explain": "Choose x to be one more than y.",
+              "work": "\\(x=y+1\\)"
             },
             {
-              "explain": "The same construction works for every real y, so C is true. The other choices fail for some y: for example, no absolute value is negative, and equality to y is not possible when y<0.",
-              "work": "\\(\\therefore\\;\\forall y\\;\\exists x:\\;x>y.\\)"
+              "explain": "The difference is then positive.",
+              "work": "\\(x-y=1>0\\)"
+            },
+            {
+              "explain": "This works for every real number y.",
+              "work": "\\(x>y\\)"
+            },
+            {
+              "explain": "So this statement is true.",
+              "work": "\\(\\forall y(\\exists x:x>y)\\)"
             }
           ],
           "xp": 1,
@@ -675,21 +683,29 @@
           "manual": true,
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "It is given that \\(a>0\\) and \\(b>0\\) are real numbers. Consider the statement \\(\\forall a\\,\\left(\\forall b,\\;\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\log_a b\\right)\\). Prove that the statement is true.",
-          "hint": "Rewrite each logarithm using natural logarithms. Track the negative signs from \\(\\ln\\left(\\frac{1}{a}\\right)=-\\ln a\\) and \\(\\ln\\left(\\frac{1}{b}\\right)=-\\ln b\\).",
-          "solution": "For a positive base different from 1, \\(\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\frac{\\ln\\left(\\frac{1}{b}\\right)}{\\ln\\left(\\frac{1}{a}\\right)}=\\frac{-\\ln b}{-\\ln a}=\\frac{\\ln b}{\\ln a}=\\log_a b\\). The source statement omits the necessary restriction \\(a\\ne1\\); at \\(a=1\\), both sides are undefined.",
+          "stem": "It is given that \\(a>0\\) and \\(b>0\\) are real numbers. Consider the statement \\(\\forall a\\,\\left(\\forall b,\\;\\log_{\\frac{1}{a}}\\left(\\dfrac{1}{b}\\right)=\\log_a b\\right)\\). Prove that the statement is true.",
+          "hint": "Rewrite each logarithm using natural logarithms. Track the negative signs from \\(\\ln\\left(\\dfrac{1}{a}\\right)=-\\ln a\\) and \\(\\ln\\left(\\dfrac{1}{b}\\right)=-\\ln b\\).",
+          "solution": "For a positive base different from 1, \\(\\log_{\\frac{1}{a}}\\left(\\dfrac{1}{b}\\right)=\\dfrac{\\ln\\left(\\dfrac{1}{b}\\right)}{\\ln\\left(\\dfrac{1}{a}\\right)}=\\dfrac{-\\ln b}{-\\ln a}=\\dfrac{\\ln b}{\\ln a}=\\log_a b\\). The source statement omits the necessary restriction \\(a\\ne1\\); at \\(a=1\\), both sides are undefined.",
           "steps": [
             {
-              "explain": "Use the change-of-base formula. The logarithms are defined only when their bases are positive and not equal to 1, so the stated identity is understood for \\(a>0, a\\ne1\\) and \\(b>0\\).",
-              "work": "\\(\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\frac{\\ln\\left(\\frac{1}{b}\\right)}{\\ln\\left(\\frac{1}{a}\\right)}\\)"
+              "explain": "Use the change of base formula.",
+              "work": "\\(\\log_{\\dfrac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\ln\\dfrac{1}{b}}{\\ln\\dfrac{1}{a}}\\)"
             },
             {
-              "explain": "Use \\(\\ln\\left(\\frac{1}{u}\\right)=-\\ln u\\) for positive \\(u\\) in both numerator and denominator. The two negative signs cancel.",
-              "work": "\\(\\frac{\\ln\\left(\\frac{1}{b}\\right)}{\\ln\\left(\\frac{1}{a}\\right)}=\\frac{-\\ln b}{-\\ln a}=\\frac{\\ln b}{\\ln a}\\)"
+              "explain": "Apply the rule for a reciprocal.",
+              "work": "\\(\\ln\\dfrac{1}{b}=-\\ln b,\\quad\\ln\\dfrac{1}{a}=-\\ln a\\)"
             },
             {
-              "explain": "Apply change of base again to recognise the final expression. Note that \\(a=1\\) is excluded because both logarithms with base 1 are undefined.",
-              "work": "\\(\\frac{\\ln b}{\\ln a}=\\log_a b\\quad\\therefore\\;\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\log_a b\\)"
+              "explain": "The negative signs cancel out.",
+              "work": "\\(\\dfrac{\\ln b}{\\ln a}\\)"
+            },
+            {
+              "explain": "This is the logarithm to base a.",
+              "work": "\\(=\\log_{a}b\\)"
+            },
+            {
+              "explain": "The base needs a not equal to one.",
+              "work": "\\(a\\ne1\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -703,11 +719,11 @@
           },
           "keyPoints": [
             {
-              "text": "\\(\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\log_a b\\)",
-              "note": "Rewrite each logarithm using natural logarithms. Track the negative signs from \\(\\ln\\left(\\frac{1}{a}\\right)=-\\ln a\\) and \\(\\ln\\left(\\frac{1}{b}\\right)=-\\ln b\\)."
+              "text": "\\(\\log_{\\frac{1}{a}}\\left(\\dfrac{1}{b}\\right)=\\log_a b\\)",
+              "note": "Rewrite each logarithm using natural logarithms. Track the negative signs from \\(\\ln\\left(\\dfrac{1}{a}\\right)=-\\ln a\\) and \\(\\ln\\left(\\dfrac{1}{b}\\right)=-\\ln b\\)."
             }
           ],
-          "answer": "For a positive base different from 1, \\(\\log_{\\frac{1}{a}}\\left(\\frac{1}{b}\\right)=\\frac{\\ln\\left(\\frac{1}{b}\\right)}{\\ln\\left(\\frac{1}{a}\\right)}=\\frac{-\\ln b}{-\\ln a}=\\frac{\\ln b}{\\ln a}=\\log_a b\\). The source statement omits the necessary restriction \\(a\\ne1\\); at \\(a=1\\), both sides are undefined."
+          "answer": "For a positive base different from 1, \\(\\log_{\\frac{1}{a}}\\left(\\dfrac{1}{b}\\right)=\\dfrac{\\ln\\left(\\dfrac{1}{b}\\right)}{\\ln\\left(\\dfrac{1}{a}\\right)}=\\dfrac{-\\ln b}{-\\ln a}=\\dfrac{\\ln b}{\\ln a}=\\log_a b\\). The source statement omits the necessary restriction \\(a\\ne1\\); at \\(a=1\\), both sides are undefined."
         },
         {
           "id": "ch13ext2-q3",
@@ -9518,16 +9534,24 @@
           "solution": "\\(x\\ne3\\Rightarrow x^2\\ne9\\)",
           "steps": [
             {
-              "explain": "Identify the antecedent and consequent: \\(P\\) is \\(x^2=9\\), and \\(Q\\) is \\(x=3\\).",
-              "work": "\\(P:\\;x^2=9,\\qquad Q:\\;x=3.\\)"
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ x^{2}=9,\\quad Q:\\ x=3\\)"
             },
             {
-              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\). Negating \\(x=3\\) gives \\(x\\ne3\\); negating \\(x^2=9\\) gives \\(x^2\\ne9\\).",
-              "work": "\\(\\neg Q:\\;x\\ne3,\\qquad\\neg P:\\;x^2\\ne9.\\)"
+              "explain": "The contrapositive negates and swaps them.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Put the negated consequent first and the negated antecedent second.",
-              "work": "\\(x\\ne3\\;\\Rightarrow\\;x^2\\ne9.\\)"
+              "explain": "Negate the conclusion.",
+              "work": "\\(\\neg Q:\\ x\\ne3\\)"
+            },
+            {
+              "explain": "Negate the condition.",
+              "work": "\\(\\neg P:\\ x^{2}\\ne9\\)"
+            },
+            {
+              "explain": "Put these in the new order.",
+              "work": "\\(x\\ne3\\Rightarrow x^{2}\\ne9\\)"
             }
           ],
           "xp": 1,
@@ -9561,19 +9585,31 @@
           "timeLimit": 60,
           "stem": "Use proof by contradiction to show that \\(\\log_2 5\\) is irrational.",
           "hint": "Assume the logarithm is rational and write it as a fraction in lowest terms. Exponentiate to turn the claim into an equation involving powers of 2 and 5.",
-          "solution": "Assuming \\(\\log_2 5=\\frac{p}{q}\\) in lowest terms gives \\(2^p=5^q\\), an even number equal to an odd number. This contradiction proves \\(\\log_2 5\\) is irrational.",
+          "solution": "Assuming \\(\\log_2 5=\\dfrac{p}{q}\\) in lowest terms gives \\(2^p=5^q\\), an even number equal to an odd number. This contradiction proves \\(\\log_2 5\\) is irrational.",
           "steps": [
             {
-              "explain": "Assume for contradiction that the logarithm is rational. Write it as \\(\\frac{p}{q}\\), where p and q are positive coprime integers.",
-              "work": "\\(\\log_2 5=\\frac{p}{q},\\qquad p,q\\in\\mathbb Z_{>0},\\quad\\gcd(p,q)=1\\)"
+              "explain": "Assume the logarithm is rational in lowest terms.",
+              "work": "\\(\\log_{2}5=\\dfrac pq,\\quad\\gcd(p,q)=1\\)"
             },
             {
-              "explain": "Convert from logarithmic to exponential form and raise both sides to the power q.",
-              "work": "\\(2^{\\frac{p}{q}}=5\\quad\\Longrightarrow\\quad2^p=5^q\\)"
+              "explain": "Write this in index form.",
+              "work": "\\(2^{\\dfrac pq}=5\\)"
             },
             {
-              "explain": "The left side is even because p≥1, while the right side is odd. This contradiction shows the assumption of rationality was false.",
-              "work": "\\(2^p\\text{ is even},\\qquad5^q\\text{ is odd};\\quad2^p\\ne5^q.\\quad\\text{Therefore }\\log_2 5\\notin\\mathbb Q\\)"
+              "explain": "Raise both sides to the power q.",
+              "work": "\\(2^{p}=5^{q}\\)"
+            },
+            {
+              "explain": "The left side is even.",
+              "work": "\\(2^{p}\\ \\text{even}\\)"
+            },
+            {
+              "explain": "The right side is odd, giving a contradiction.",
+              "work": "\\(5^{q}\\ \\text{odd}\\)"
+            },
+            {
+              "explain": "So the logarithm is irrational.",
+              "work": "\\(\\log_{2}5\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9591,7 +9627,7 @@
               "note": "Assume the logarithm is rational and write it as a fraction in lowest terms. Exponentiate to turn the claim into an equation involving powers of 2 and 5."
             }
           ],
-          "answer": "Assuming \\(\\log_2 5=\\frac{p}{q}\\) in lowest terms gives \\(2^p=5^q\\), an even number equal to an odd number. This contradiction proves \\(\\log_2 5\\) is irrational."
+          "answer": "Assuming \\(\\log_2 5=\\dfrac{p}{q}\\) in lowest terms gives \\(2^p=5^q\\), an even number equal to an odd number. This contradiction proves \\(\\log_2 5\\) is irrational."
         },
         {
           "id": "girr2020-y12e2-mc5",
@@ -14563,7 +14599,7 @@
           "type": "multipart",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "Recall that for any real number \\(x>0\\), \\(x+\\frac{1}{x}\\ge2\\). Do not prove this result.",
+          "stem": "Recall that for any real number \\(x>0\\), \\(x+\\dfrac{1}{x}\\ge2\\). Do not prove this result.",
           "hint": "Work through the linked parts in order; use each result only where the next part needs it.",
           "xp": 1,
           "meta": {
@@ -14581,21 +14617,29 @@
               "manual": true,
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Prove that \\((a+b+c)\\left(\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}\\right)\\ge9\\) for any real numbers \\(a>0, b>0, c>0\\).",
-              "hint": "Expand the product into three 1 terms and three pairs such as \\(\\frac{a}{b}+\\frac{b}{a}\\). Apply the supplied inequality to each positive ratio.",
-              "solution": "The expansion is \\(3+\\left(\\frac{a}{b}+\\frac{b}{a}\\right)+\\left(\\frac{a}{c}+\\frac{c}{a}\\right)+\\left(\\frac{b}{c}+\\frac{c}{b}\\right)\\). Each parenthesised pair is at least 2 by the supplied \\(x+\\frac{1}{x}\\ge2\\), so the product is at least \\(3+2+2+2=9\\).",
+              "stem": "Prove that \\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\) for any real numbers \\(a>0, b>0, c>0\\).",
+              "hint": "Expand the product into three 1 terms and three pairs such as \\(\\dfrac{a}{b}+\\dfrac{b}{a}\\). Apply the supplied inequality to each positive ratio.",
+              "solution": "The expansion is \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). Each parenthesised pair is at least 2 by the supplied \\(x+\\dfrac{1}{x}\\ge2\\), so the product is at least \\(3+2+2+2=9\\).",
               "steps": [
                 {
-                  "explain": "Expand the product by pairing each of a,b,c with each reciprocal. The three matching products are all 1.",
-                  "work": "\\((a+b+c)\\left(\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}\\right)=3+\\frac{a}{b}+\\frac{b}{a}+\\frac{a}{c}+\\frac{c}{a}+\\frac{b}{c}+\\frac{c}{b}\\)"
+                  "explain": "Expand the product of the two brackets.",
+                  "work": "\\(3+\\dfrac ab+\\dfrac ba+\\dfrac ac+\\dfrac ca+\\dfrac bc+\\dfrac cb\\)"
                 },
                 {
-                  "explain": "Each ratio is positive. Apply the given result to the pairs \\(\\frac{a}{b},\\frac{b}{a}\\), \\(\\frac{a}{c},\\frac{c}{a}\\), and \\(\\frac{b}{c},\\frac{c}{b}\\).",
-                  "work": "\\(\\frac{a}{b}+\\frac{b}{a}\\ge2,\\qquad\\frac{a}{c}+\\frac{c}{a}\\ge2,\\qquad\\frac{b}{c}+\\frac{c}{b}\\ge2\\)"
+                  "explain": "Apply the given result to the first pair.",
+                  "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
                 },
                 {
-                  "explain": "Add the three lower bounds to the initial 3.",
-                  "work": "\\((a+b+c)\\left(\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}\\right)\\ge3+2+2+2=9\\)"
+                  "explain": "Apply it to the other two pairs.",
+                  "work": "\\(\\dfrac ac+\\dfrac ca\\ge2,\\quad\\dfrac bc+\\dfrac cb\\ge2\\)"
+                },
+                {
+                  "explain": "Add all the lower bounds together.",
+                  "work": "\\(3+2+2+2\\)"
+                },
+                {
+                  "explain": "This gives the required inequality.",
+                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14609,11 +14653,11 @@
               },
               "keyPoints": [
                 {
-                  "text": "Prove that \\((a+b+c)\\left(\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}\\right)\\ge9\\)",
-                  "note": "Expand the product into three 1 terms and three pairs such as \\(\\frac{a}{b}+\\frac{b}{a}\\). Apply the supplied inequality to each positive ratio."
+                  "text": "Prove that \\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\)",
+                  "note": "Expand the product into three 1 terms and three pairs such as \\(\\dfrac{a}{b}+\\dfrac{b}{a}\\). Apply the supplied inequality to each positive ratio."
                 }
               ],
-              "answer": "The expansion is \\(3+\\left(\\frac{a}{b}+\\frac{b}{a}\\right)+\\left(\\frac{a}{c}+\\frac{c}{a}\\right)+\\left(\\frac{b}{c}+\\frac{c}{b}\\right)\\). Each parenthesised pair is at least 2 by the supplied \\(x+\\frac{1}{x}\\ge2\\), so the product is at least \\(3+2+2+2=9\\)."
+              "answer": "The expansion is \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). Each parenthesised pair is at least 2 by the supplied \\(x+\\dfrac{1}{x}\\ge2\\), so the product is at least \\(3+2+2+2=9\\)."
             },
             {
               "id": "caringbah2020-ext2-q15a-ii",
@@ -14621,21 +14665,29 @@
               "manual": true,
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Prove that \\(\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge\\frac{3}{2}\\) for any real numbers \\(a>0, b>0, c>0\\), by using the result in the previous part and transformations of the form \\(a\\to a+b\\).",
+              "stem": "Prove that \\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{3}{2}\\) for any real numbers \\(a>0, b>0, c>0\\), by using the result in the previous part and transformations of the form \\(a\\to a+b\\).",
               "hint": "In the previous inequality substitute the three positive values \\(a+b\\), \\(b+c\\), and \\(c+a\\). Then rewrite each total-over-pair term as 1 plus the corresponding fraction.",
-              "solution": "Substitute \\(A=a+b,\\;B=b+c,\\;C=c+a\\) into the previous result. Then \\(A+B+C=2(a+b+c)\\), so \\((a+b+c)\\left(\\frac{1}{a+b}+\\frac{1}{b+c}+\\frac{1}{c+a}\\right)\\ge\\frac{9}{2}\\). Since \\(\\frac{a+b+c}{b+c}=1+\\frac{a}{b+c}\\) and cyclically, the left side is \\(3+\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\). Subtract 3 to obtain the required \\(\\frac{3}{2}\\).",
+              "solution": "Substitute \\(A=a+b,\\;B=b+c,\\;C=c+a\\) into the previous result. Then \\(A+B+C=2(a+b+c)\\), so \\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac{9}{2}\\). Since \\(\\dfrac{a+b+c}{b+c}=1+\\dfrac{a}{b+c}\\) and cyclically, the left side is \\(3+\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\). Subtract 3 to obtain the required \\(\\dfrac{3}{2}\\).",
               "steps": [
                 {
-                  "explain": "Apply the result just proved with the positive substitutions \\(A=a+b\\), \\(B=b+c\\), \\(C=c+a\\).",
-                  "work": "\\(((a+b)+(b+c)+(c+a))\\left(\\frac{1}{a+b}+\\frac{1}{b+c}+\\frac{1}{c+a}\\right)\\ge9\\)"
+                  "explain": "Replace a, b and c in the previous result.",
+                  "work": "\\(A=a+b,\\ B=b+c,\\ C=c+a\\)"
                 },
                 {
-                  "explain": "The sum of the substituted values is \\(2(a+b+c)\\). Divide the inequality by 2, which is positive.",
-                  "work": "\\((a+b+c)\\left(\\frac{1}{a+b}+\\frac{1}{b+c}+\\frac{1}{c+a}\\right)\\ge\\frac{9}{2}\\)"
+                  "explain": "Their sum is twice the original sum.",
+                  "work": "\\(A+B+C=2(a+b+c)\\)"
                 },
                 {
-                  "explain": "Expand each fraction using the common numerator \\(a+b+c\\), for example \\(\\frac{a+b+c}{b+c}=1+\\frac{a}{b+c}\\). Then isolate the required sum.",
-                  "work": "\\(3+\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge\\frac{9}{2}\\quad\\Longrightarrow\\quad\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge\\frac{3}{2}\\)"
+                  "explain": "So the product is at least nine halves.",
+                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac92\\)"
+                },
+                {
+                  "explain": "Expand using one term at a time.",
+                  "work": "\\(\\dfrac{a+b+c}{b+c}=1+\\dfrac{a}{b+c}\\)"
+                },
+                {
+                  "explain": "Subtract three from both sides.",
+                  "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac32\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14649,11 +14701,11 @@
               },
               "keyPoints": [
                 {
-                  "text": "Prove that \\(\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\ge\\frac{3}{2}\\)",
+                  "text": "Prove that \\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{3}{2}\\)",
                   "note": "In the previous inequality substitute the three positive values \\(a+b\\), \\(b+c\\), and \\(c+a\\). Then rewrite each total-over-pair term as 1 plus the corresponding fraction."
                 }
               ],
-              "answer": "Substitute \\(A=a+b,\\;B=b+c,\\;C=c+a\\) into the previous result. Then \\(A+B+C=2(a+b+c)\\), so \\((a+b+c)\\left(\\frac{1}{a+b}+\\frac{1}{b+c}+\\frac{1}{c+a}\\right)\\ge\\frac{9}{2}\\). Since \\(\\frac{a+b+c}{b+c}=1+\\frac{a}{b+c}\\) and cyclically, the left side is \\(3+\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{a+b}\\). Subtract 3 to obtain the required \\(\\frac{3}{2}\\)."
+              "answer": "Substitute \\(A=a+b,\\;B=b+c,\\;C=c+a\\) into the previous result. Then \\(A+B+C=2(a+b+c)\\), so \\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac{9}{2}\\). Since \\(\\dfrac{a+b+c}{b+c}=1+\\dfrac{a}{b+c}\\) and cyclically, the left side is \\(3+\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\). Subtract 3 to obtain the required \\(\\dfrac{3}{2}\\)."
             }
           ]
         },

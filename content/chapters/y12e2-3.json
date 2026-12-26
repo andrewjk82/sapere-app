@@ -405,16 +405,24 @@
           "solution": "\\(a=-2,\\ b=2,\\ c=-1\\)",
           "steps": [
             {
-              "explain": "The non-real cube root has argument \\(2\\pi/3\\), hence \\(\\omega+\\bar\\omega=2\\cos(2\\pi/3)=-1\\) and \\(\\omega\\bar\\omega=1\\).",
-              "work": "\\(\\omega+\\bar\\omega=-1,\\qquad\\omega\\bar\\omega=1.\\)"
+              "explain": "The three zeros are one and the two others.",
+              "work": "\\(1,\\ -\\omega,\\ -\\bar\\omega\\)"
             },
             {
-              "explain": "For a monic cubic, the sum of roots is \\(-a\\). The roots sum to \\(1-\\omega-\\bar\\omega=2\\).",
-              "work": "\\(-a=1-(\\omega+\\bar\\omega)=2\\quad\\Longrightarrow\\quad a=-2.\\)"
+              "explain": "Recall the sum and product of omega and conjugate.",
+              "work": "\\(\\omega+\\bar\\omega=-1,\\quad\\omega\\bar\\omega=1\\)"
             },
             {
-              "explain": "The sum of pairwise products is b, and the product of all three roots is \\(-c\\).",
-              "work": "\\(b=(-\\omega)(-\\bar\\omega)-\\omega-\\bar\\omega=1+1=2,\\qquad -c=1\\cdot\\omega\\bar\\omega=1\\Longrightarrow c=-1.\\)"
+              "explain": "The sum of zeros equals negative a.",
+              "work": "\\(-a=1-(\\omega+\\bar\\omega)=2,\\quad a=-2\\)"
+            },
+            {
+              "explain": "The sum of products in pairs gives b.",
+              "work": "\\(b=-\\omega-\\bar\\omega+\\omega\\bar\\omega=2\\)"
+            },
+            {
+              "explain": "The product of zeros equals negative c.",
+              "work": "\\(-c=\\omega\\bar\\omega=1,\\quad c=-1\\)"
             }
           ],
           "xp": 1,
@@ -6500,16 +6508,24 @@
           "solution": "\\(5\\)",
           "steps": [
             {
-              "explain": "Factor the polynomial using its roots. The four nontrivial fifth roots are \\(\\omega, \\omega^2, \\omega^3, \\omega^4\\).",
-              "work": "\\(z^5-1=(z-1)(z-\\omega)(z-\\omega^2)(z-\\omega^3)(z-\\omega^4)\\)"
+              "explain": "Factorise the polynomial using all roots.",
+              "work": "\\(z^{5}-1=(z-1)(z-\\omega)(z-\\omega^{2})(z-\\omega^{3})(z-\\omega^{4})\\)"
             },
             {
-              "explain": "Differentiate the factorisation and then set \\(z=1\\). The product rule leaves only the term where the derivative falls on \\(z-1\\); every other term still contains that zero factor.",
-              "work": "\\(5z^4=\\prod_{k=1}^4(z-\\omega^k)+(z-1)R(z),\\quad\\text{so at }z=1:\\quad 5=\\prod_{k=1}^4(1-\\omega^k)\\)"
+              "explain": "Divide by the factor z minus one.",
+              "work": "\\(z^{4}+z^{3}+z^{2}+z+1=\\prod_{k=1}^{4}(z-\\omega^{k})\\)"
             },
             {
-              "explain": "The requested product is exactly the product on the right.",
-              "work": "\\((1-\\omega)(1-\\omega^2)(1-\\omega^3)(1-\\omega^4)=5\\)"
+              "explain": "Substitute z equals one.",
+              "work": "\\(1+1+1+1+1=\\prod_{k=1}^{4}(1-\\omega^{k})\\)"
+            },
+            {
+              "explain": "Add the five ones.",
+              "work": "\\(=5\\)"
+            },
+            {
+              "explain": "So the product equals five.",
+              "work": "\\((1-\\omega)(1-\\omega^{2})(1-\\omega^{3})(1-\\omega^{4})=5\\)"
             }
           ],
           "xp": 1,
@@ -15486,16 +15502,24 @@
               "solution": "\\(2e^{i\\pi/3}\\)",
               "steps": [
                 {
-                  "explain": "For \\(w=1+\\sqrt3 i\\), the modulus is the distance from the origin: square and add the components.",
-                  "work": "\\(|w|=\\sqrt{1^2+(\\sqrt3)^2}=\\sqrt4=2.\\)"
+                  "explain": "Find the modulus of the number.",
+                  "work": "\\(|w|=\\sqrt{1+3}=2\\)"
                 },
                 {
-                  "explain": "Both components are positive, so w lies in quadrant I. Its argument satisfies \\(\\tan\\theta=\\sqrt3/1\\).",
-                  "work": "\\(\\theta=\\tan^{-1}(\\sqrt3)=\\frac{\\pi}{3},\\quad -\\pi<\\frac{\\pi}{3}<\\pi.\\)"
+                  "explain": "Find its argument with tangent.",
+                  "work": "\\(\\tan\\theta=\\sqrt3,\\quad\\theta=\\dfrac{\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Combine the modulus and argument in polar form.",
-                  "work": "\\(1+\\sqrt3 i=2e^{i\\pi/3}.\\)"
+                  "explain": "The number is in the first quadrant.",
+                  "work": "\\(-\\pi<\\dfrac{\\pi}{3}<\\pi\\)"
+                },
+                {
+                  "explain": "Write it in exponential form.",
+                  "work": "\\(re^{i\\theta}\\)"
+                },
+                {
+                  "explain": "Substitute both values.",
+                  "work": "\\(1+\\sqrt3i=2e^{\\dfrac{\\pi}{3}i}\\)"
                 }
               ],
               "xp": 1,
@@ -15508,9 +15532,9 @@
                 "paper": "Mathematics Extension 2 HSC Course Assessment Task 4"
               },
               "options": [
-                "\\(2e^{i\\pi/3}\\)",
-                "\\(2e^{-i\\pi/3}\\)",
-                "\\(\\sqrt3e^{i\\pi/6}\\)",
+                "\\(2e^{\\frac{\\pi}{3}i}\\)",
+                "\\(2e^{-\\frac{\\pi}{3}i}\\)",
+                "\\(\\sqrt3e^{\\frac{\\pi}{6}i}\\)",
                 "\\(2e^{i2\\pi/3}\\)"
               ],
               "answer": 0,
@@ -15531,16 +15555,24 @@
               "solution": "\\(8\\)",
               "steps": [
                 {
-                  "explain": "Raise the given root to the fourth power: multiply its modulus by itself four times and multiply its argument by four.",
-                  "work": "\\(z^4=(2e^{i\\pi/12})^4=16e^{i\\pi/3}.\\)"
+                  "explain": "Raise the root to the fourth power.",
+                  "work": "\\(z^{4}=16e^{\\dfrac{\\pi}{3}i}\\)"
                 },
                 {
-                  "explain": "From the previous part, \\(1+\\sqrt3 i=2e^{i\\pi/3}\\). Substitute this into the right-hand side.",
-                  "work": "\\(a(1+\\sqrt3 i)=2a e^{i\\pi/3}.\\)"
+                  "explain": "Write the right side in exponential form.",
+                  "work": "\\(a(1+\\sqrt3i)=2ae^{\\dfrac{\\pi}{3}i}\\)"
                 },
                 {
-                  "explain": "Both sides have the same argument, so compare their moduli.",
-                  "work": "\\(16=2a\\quad\\Longrightarrow\\quad a=8.\\)"
+                  "explain": "Compare the two moduli.",
+                  "work": "\\(16=2a\\)"
+                },
+                {
+                  "explain": "Solve for a.",
+                  "work": "\\(a=8\\)"
+                },
+                {
+                  "explain": "Check the arguments also agree.",
+                  "work": "\\(\\dfrac{\\pi}{3}=\\dfrac{\\pi}{3}\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -15572,20 +15604,28 @@
               "difficulty": "hard",
               "timeLimit": 60,
               "stem": "Find the other three roots of the equation in the form \\(re^{i\\theta}\\), where \\(r>0\\) and \\(-\\pi<\\theta<\\pi\\).",
-              "hint": "Write the equation as \\(z^4=16e^{\\frac{i\\pi}{3}}\\). Fourth roots have modulus 2 and arguments separated by \\(\\frac{2\\pi}{4}=\\frac{\\pi}{2}\\).",
+              "hint": "Write the equation as \\(z^4=16e^{\\frac{i\\pi}{3}}\\). Fourth roots have modulus 2 and arguments separated by \\(\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}\\).",
               "solution": "\\(2e^{\\frac{7\\pi i}{12}},\\ 2e^{-\\frac{5\\pi i}{12}},\\ 2e^{-\\frac{11\\pi i}{12}}\\)",
               "steps": [
                 {
-                  "explain": "Using \\(a=8\\), the equation becomes \\(z^4=8(1+\\sqrt3 i)=16e^{\\frac{i\\pi}{3}}\\). The modulus of each fourth root is \\(16^{\\frac{1}{4}}=2\\).",
+                  "explain": "All four roots have the same modulus.",
                   "work": "\\(|z|=2\\)"
                 },
                 {
-                  "explain": "The arguments of the fourth roots are \\(\\frac{\\frac{\\pi}{3}+2k\\pi}{4}\\), for k=0,1,2,3.",
-                  "work": "\\(\\arg z=\\frac{\\pi}{12}+\\frac{k\\pi}{2},\\quad k=0,1,2,3\\)"
+                  "explain": "Arguments differ by quarter turns.",
+                  "work": "\\(\\arg z=\\dfrac{\\pi}{12}+\\dfrac{k\\pi}{2}\\)"
                 },
                 {
-                  "explain": "The known root is the k=0 root. Use k=1,2,3 and express all arguments in the required interval.",
-                  "work": "\\(k=1:\\frac{7\\pi}{12},\\qquad k=2:\\frac{13\\pi}{12}=-\\frac{11\\pi}{12},\\qquad k=3:\\frac{19\\pi}{12}=-\\frac{5\\pi}{12}\\)"
+                  "explain": "Take k equals one.",
+                  "work": "\\(\\dfrac{7\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Take k equals two and reduce by a full turn.",
+                  "work": "\\(\\dfrac{13\\pi}{12}-2\\pi=-\\dfrac{11\\pi}{12}\\)"
+                },
+                {
+                  "explain": "Take k equals three and reduce similarly.",
+                  "work": "\\(\\dfrac{19\\pi}{12}-2\\pi=-\\dfrac{5\\pi}{12}\\)"
                 }
               ],
               "xp": 1,
@@ -15607,7 +15647,7 @@
               "keyPoints": [
                 {
                   "text": "Find the other three roots of the equation in the form \\(re^{i\\theta}\\), where \\(r>0\\) and \\(-\\pi<\\theta<\\pi\\).",
-                  "note": "Write the equation as \\(z^4=16e^{\\frac{i\\pi}{3}}\\). Fourth roots have modulus 2 and arguments separated by \\(\\frac{2\\pi}{4}=\\frac{\\pi}{2}\\)."
+                  "note": "Write the equation as \\(z^4=16e^{\\frac{i\\pi}{3}}\\). Fourth roots have modulus 2 and arguments separated by \\(\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}\\)."
                 }
               ]
             }
@@ -15638,22 +15678,30 @@
               "timeLimit": 60,
               "stem": "Draw a sketch of the roots of \\(z^5+1=0\\) on an Argand diagram.",
               "hint": "Rewrite the equation as \\(z^5=-1=e^{i(\\pi+2k\\pi)}\\). The five roots lie on the unit circle at equally spaced arguments.",
-              "solution": "The five roots are the unit-circle points at arguments \\(\\frac{\\pi}{5},\\frac{3\\pi}{5},\\pi,\\frac{7\\pi}{5},\\frac{9\\pi}{5}\\), as shown in the final step diagram.",
+              "solution": "The five roots are the unit-circle points at arguments \\(\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\), as shown in the final step diagram.",
               "steps": [
                 {
-                  "explain": "Set the fifth power equal to −1 and write −1 in polar form with its full set of arguments.",
-                  "work": "\\(z^5=-1=e^{i(\\pi+2k\\pi)}\\)"
+                  "explain": "Write negative one in exponential form.",
+                  "work": "\\(z^{5}=e^{i(\\pi+2k\\pi)}\\)"
                 },
                 {
-                  "explain": "Take fifth roots: the modulus is 1 and the arguments are \\(\\frac{\\pi+2k\\pi}{5}\\), for k=0,1,2,3,4.",
-                  "work": "\\(z_k=e^{\\frac{i(\\pi+2k\\pi)}{5}},\\quad k=0,1,2,3,4\\)"
+                  "explain": "Divide the argument by five.",
+                  "work": "\\(z_{k}=e^{\\dfrac{i(\\pi+2k\\pi)}{5}},\\quad k=0,\\dots,4\\)"
                 },
                 {
-                  "explain": "Plot these five points on the unit circle at arguments \\(\\frac{\\pi}{5},\\frac{3\\pi}{5},\\pi,\\frac{7\\pi}{5},\\frac{9\\pi}{5}\\). The final diagram shows all five roots.",
-                  "work": "\\(\\arg z\\in\\left\\{\\frac{\\pi}{5},\\frac{3\\pi}{5},\\pi,\\frac{7\\pi}{5},\\frac{9\\pi}{5}\\right\\}\\)",
+                  "explain": "List the five arguments.",
+                  "work": "\\(\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"50%\" height=\"auto\" viewBox=\"0 0 320 260\"><rect width=\"320\" height=\"260\" fill=\"#fff\"/><line x1=\"28\" y1=\"130\" x2=\"292\" y2=\"130\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"238\" x2=\"160\" y2=\"22\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"160\" cy=\"130\" r=\"78\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><g stroke=\"#7c3aed\" stroke-width=\"2.6\" fill=\"#7c3aed\"><circle cx=\"223.1\" cy=\"84.2\" r=\"5\"/><circle cx=\"113.9\" cy=\"55.8\" r=\"5\"/><circle cx=\"82\" cy=\"130\" r=\"5\"/><circle cx=\"113.9\" cy=\"204.2\" r=\"5\"/><circle cx=\"223.1\" cy=\"175.8\" r=\"5\"/></g><g font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#334155\"><text x=\"230\" y=\"80\">π/5</text><text x=\"91\" y=\"47\">3π/5</text><text x=\"49\" y=\"126\">π</text><text x=\"80\" y=\"224\">7π/5</text><text x=\"230\" y=\"193\">9π/5</text><text x=\"296\" y=\"134\">Re</text><text x=\"164\" y=\"20\">Im</text><text x=\"165\" y=\"145\">O</text></g></svg>"
                   }
+                },
+                {
+                  "explain": "All roots lie on the unit circle.",
+                  "work": "\\(|z|=1\\)"
+                },
+                {
+                  "explain": "They are equally spaced by two fifths pi.",
+                  "work": "\\(\\dfrac{2\\pi}{5}\\)"
                 }
               ],
               "xp": 1,
@@ -15671,7 +15719,7 @@
                   "note": "Rewrite the equation as \\(z^5=-1=e^{i(\\pi+2k\\pi)}\\). The five roots lie on the unit circle at equally spaced arguments."
                 }
               ],
-              "answer": "The five roots are the unit-circle points at arguments \\(\\frac{\\pi}{5},\\frac{3\\pi}{5},\\pi,\\frac{7\\pi}{5},\\frac{9\\pi}{5}\\), as shown in the final step diagram."
+              "answer": "The five roots are the unit-circle points at arguments \\(\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\), as shown in the final step diagram."
             },
             {
               "id": "caringbah2020-ext2-q14a-ii",
@@ -15679,20 +15727,28 @@
               "difficulty": "medium",
               "timeLimit": 60,
               "stem": "Factor \\(z^5+1\\) into irreducible factors with real coefficients.",
-              "hint": "Pair the two non-real conjugate roots at arguments \\(\\pm\\frac{\\pi}{5}\\) and \\(\\pm\\frac{3\\pi}{5}\\). Each pair gives a real quadratic \\(z^2-2\\cos(\\theta)z+1\\).",
-              "solution": "\\((z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\frac{\\sqrt{5}-1}{2}z+1\\right)\\)",
+              "hint": "Pair the two non-real conjugate roots at arguments \\(\\pm\\dfrac{\\pi}{5}\\) and \\(\\pm\\dfrac{3\\pi}{5}\\). Each pair gives a real quadratic \\(z^2-2\\cos(\\theta)z+1\\).",
+              "solution": "\\((z+1)\\left(z^2-\\dfrac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\dfrac{\\sqrt{5}-1}{2}z+1\\right)\\)",
               "steps": [
                 {
-                  "explain": "The real root is \\(z=-1\\), so one factor is \\(z+1\\). Pair each conjugate pair of roots on the unit circle.",
-                  "work": "\\(z^5+1=(z+1)\\left(z^2-2\\cos\\left(\\frac{\\pi}{5}\\right)z+1\\right)\\left(z^2-2\\cos\\left(\\frac{3\\pi}{5}\\right)z+1\\right)\\)"
+                  "explain": "The real root is negative one.",
+                  "work": "\\(z+1\\)"
                 },
                 {
-                  "explain": "Use the exact values \\(2\\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{1+\\sqrt{5}}{2}\\) and \\(2\\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1-\\sqrt{5}}{2}\\) to give the irreducible real factors.",
-                  "work": "\\(z^5+1=(z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\frac{\\sqrt{5}-1}{2}z+1\\right)\\)"
+                  "explain": "Pair each root with its conjugate.",
+                  "work": "\\((z-e^{i\\theta})(z-e^{-i\\theta})=z^{2}-2\\cos\\theta z+1\\)"
                 },
                 {
-                  "explain": "Each quadratic has a non-real conjugate pair of roots, so neither quadratic factors further over the reals.",
-                  "work": "\\(\\boxed{(z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\frac{\\sqrt{5}-1}{2}z+1\\right)}\\)"
+                  "explain": "Use the two angles of the pairs.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{5},\\ \\dfrac{3\\pi}{5}\\)"
+                },
+                {
+                  "explain": "Use the exact cosine values.",
+                  "work": "\\(2\\cos\\dfrac{\\pi}{5}=\\dfrac{1+\\sqrt5}{2},\\quad2\\cos\\dfrac{3\\pi}{5}=\\dfrac{1-\\sqrt5}{2}\\)"
+                },
+                {
+                  "explain": "Write the full factorisation.",
+                  "work": "\\((z+1)\\left(z^{2}-\\dfrac{1+\\sqrt5}{2}z+1\\right)\\left(z^{2}+\\dfrac{\\sqrt5-1}{2}z+1\\right)\\)"
                 }
               ],
               "xp": 1,
@@ -15705,16 +15761,16 @@
                 "paper": "Mathematics Extension 2 HSC Course Assessment Task 4"
               },
               "options": [
-                "\\((z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\frac{\\sqrt{5}-1}{2}z+1\\right)\\)",
-                "\\((z-1)\\left(z^2+\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2-\\frac{\\sqrt{5}-1}{2}z+1\\right)\\)",
-                "\\((z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z-1\\right)\\left(z^2+\\frac{\\sqrt{5}-1}{2}z-1\\right)\\)",
-                "\\((z+1)\\left(z^2-\\frac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2-\\frac{\\sqrt{5}-1}{2}z+1\\right)\\)"
+                "\\((z+1)\\left(z^2-\\dfrac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2+\\dfrac{\\sqrt{5}-1}{2}z+1\\right)\\)",
+                "\\((z-1)\\left(z^2+\\dfrac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2-\\dfrac{\\sqrt{5}-1}{2}z+1\\right)\\)",
+                "\\((z+1)\\left(z^2-\\dfrac{1+\\sqrt{5}}{2}z-1\\right)\\left(z^2+\\dfrac{\\sqrt{5}-1}{2}z-1\\right)\\)",
+                "\\((z+1)\\left(z^2-\\dfrac{1+\\sqrt{5}}{2}z+1\\right)\\left(z^2-\\dfrac{\\sqrt{5}-1}{2}z+1\\right)\\)"
               ],
               "answer": 0,
               "keyPoints": [
                 {
                   "text": "Factor \\(z^5+1\\) into irreducible factors with real coefficients.",
-                  "note": "Pair the two non-real conjugate roots at arguments \\(\\pm\\frac{\\pi}{5}\\) and \\(\\pm\\frac{3\\pi}{5}\\). Each pair gives a real quadratic \\(z^2-2\\cos(\\theta)z+1\\)."
+                  "note": "Pair the two non-real conjugate roots at arguments \\(\\pm\\dfrac{\\pi}{5}\\) and \\(\\pm\\dfrac{3\\pi}{5}\\). Each pair gives a real quadratic \\(z^2-2\\cos(\\theta)z+1\\)."
                 }
               ]
             },
@@ -15724,21 +15780,29 @@
               "manual": true,
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Deduce that \\(\\cos\\left(\\frac{\\pi}{5}\\right)+\\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1}{2}\\) and \\(\\cos\\left(\\frac{\\pi}{5}\\right)\\cos\\left(\\frac{3\\pi}{5}\\right)=-\\frac{1}{4}\\).",
+              "stem": "Deduce that \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)+\\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1}{2}\\) and \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)\\cos\\left(\\dfrac{3\\pi}{5}\\right)=-\\dfrac{1}{4}\\).",
               "hint": "Compare the coefficient of z in the product of the two real quadratic factors with the sum of the cosine values; compare the constant and linear coefficients to obtain the product.",
-              "solution": "\\(u+v=\\frac{1}{2}\\) and \\(2+4uv=1\\), so \\(uv=-\\frac{1}{4}\\), for \\(u=\\cos\\left(\\frac{\\pi}{5}\\right)\\), \\(v=\\cos\\left(\\frac{3\\pi}{5}\\right)\\).",
+              "solution": "\\(u+v=\\dfrac{1}{2}\\) and \\(2+4uv=1\\), so \\(uv=-\\dfrac{1}{4}\\), for \\(u=\\cos\\left(\\dfrac{\\pi}{5}\\right)\\), \\(v=\\cos\\left(\\dfrac{3\\pi}{5}\\right)\\).",
               "steps": [
                 {
-                  "explain": "Write the two real quadratic factors as \\((z^2-2u z+1)(z^2-2v z+1)\\), where \\(u=\\cos\\left(\\frac{\\pi}{5}\\right)\\), \\(v=\\cos\\left(\\frac{3\\pi}{5}\\right)\\).",
-                  "work": "\\((z^2-2uz+1)(z^2-2vz+1)=z^4-2(u+v)z^3+(2+4uv)z^2-2(u+v)z+1\\)"
+                  "explain": "Let u and v be the two cosines.",
+                  "work": "\\(u=\\cos\\dfrac{\\pi}{5},\\quad v=\\cos\\dfrac{3\\pi}{5}\\)"
                 },
                 {
-                  "explain": "From the factorisation in the previous part, the product of these two quadratics is \\(z^4-z^3+z^2-z+1\\). Compare the z³ coefficients.",
-                  "work": "\\(-2(u+v)=-1\\quad\\Longrightarrow\\quad u+v=\\frac{1}{2}\\)"
+                  "explain": "Expand the two quadratics together.",
+                  "work": "\\(z^{4}-2(u+v)z^{3}+(2+4uv)z^{2}-2(u+v)z+1\\)"
                 },
                 {
-                  "explain": "Compare the z² coefficients and substitute the known sum.",
-                  "work": "\\(2+4uv=1\\quad\\Longrightarrow\\quad uv=-\\frac{1}{4}\\)"
+                  "explain": "Compare with the quartic from the division.",
+                  "work": "\\(z^{4}-z^{3}+z^{2}-z+1\\)"
+                },
+                {
+                  "explain": "Match the cubic coefficient.",
+                  "work": "\\(u+v=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Match the squared coefficient.",
+                  "work": "\\(uv=-\\dfrac14\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -15752,32 +15816,40 @@
               },
               "keyPoints": [
                 {
-                  "text": "Deduce that \\(\\cos\\left(\\frac{\\pi}{5}\\right)+\\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1}{2}\\) and \\(\\cos\\left(\\frac{\\pi}{5}\\right)\\cos\\left(\\frac{3\\pi}{5}\\right)=-\\frac{1}{4}\\).",
+                  "text": "Deduce that \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)+\\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1}{2}\\) and \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)\\cos\\left(\\dfrac{3\\pi}{5}\\right)=-\\dfrac{1}{4}\\).",
                   "note": "Compare the coefficient of z in the product of the two real quadratic factors with the sum of the cosine values; compare the constant and linear coefficients to obtain the product."
                 }
               ],
-              "answer": "\\(u+v=\\frac{1}{2}\\) and \\(2+4uv=1\\), so \\(uv=-\\frac{1}{4}\\), for \\(u=\\cos\\left(\\frac{\\pi}{5}\\right)\\), \\(v=\\cos\\left(\\frac{3\\pi}{5}\\right)\\)."
+              "answer": "\\(u+v=\\dfrac{1}{2}\\) and \\(2+4uv=1\\), so \\(uv=-\\dfrac{1}{4}\\), for \\(u=\\cos\\left(\\dfrac{\\pi}{5}\\right)\\), \\(v=\\cos\\left(\\dfrac{3\\pi}{5}\\right)\\)."
             },
             {
               "id": "caringbah2020-ext2-q14a-iv",
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Write a quadratic equation with integer coefficients which has roots \\(\\cos\\left(\\frac{\\pi}{5}\\right)\\) and \\(\\cos\\left(\\frac{3\\pi}{5}\\right)\\). Hence find these two values as surds.",
+              "stem": "Write a quadratic equation with integer coefficients which has roots \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)\\) and \\(\\cos\\left(\\dfrac{3\\pi}{5}\\right)\\). Hence find these two values as surds.",
               "hint": "Use the sum and product from the previous part as the roots’ sum and product, then apply the quadratic formula.",
-              "solution": "\\(4x^2-2x-1=0;\\quad\\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{1+\\sqrt{5}}{4},\\quad\\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1-\\sqrt{5}}{4}\\)",
+              "solution": "\\(4x^2-2x-1=0;\\quad\\cos\\left(\\dfrac{\\pi}{5}\\right)=\\dfrac{1+\\sqrt{5}}{4},\\quad\\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1-\\sqrt{5}}{4}\\)",
               "steps": [
                 {
-                  "explain": "Let the two roots be u and v. From the previous part, \\(u+v=\\frac{1}{2}\\) and \\(uv=-\\frac{1}{4}\\). The monic quadratic is \\(x^2-(u+v)x+uv=0\\).",
-                  "work": "\\(x^2-\\frac{1}{2}x-\\frac{1}{4}=0\\)"
+                  "explain": "A quadratic uses the sum and product.",
+                  "work": "\\(x^{2}-(u+v)x+uv=0\\)"
                 },
                 {
-                  "explain": "Multiply by 4 to obtain integer coefficients.",
-                  "work": "\\(4x^2-2x-1=0\\)"
+                  "explain": "Substitute the values just found.",
+                  "work": "\\(x^{2}-\\dfrac12x-\\dfrac14=0\\)"
                 },
                 {
-                  "explain": "Solve with the quadratic formula. The larger root is \\(\\cos\\left(\\frac{\\pi}{5}\\right)\\) and the smaller is \\(\\cos\\left(\\frac{3\\pi}{5}\\right)\\).",
-                  "work": "\\(x=\\frac{2\\pm\\sqrt{(-2)^2-4(4)(-1)}}{8}=\\frac{2\\pm\\sqrt{20}}{8}=\\frac{1\\pm\\sqrt{5}}{4}\\)"
+                  "explain": "Multiply by four for integer coefficients.",
+                  "work": "\\(4x^{2}-2x-1=0\\)"
+                },
+                {
+                  "explain": "Solve with the quadratic formula.",
+                  "work": "\\(x=\\dfrac{2\\pm\\sqrt{20}}{8}=\\dfrac{1\\pm\\sqrt5}{4}\\)"
+                },
+                {
+                  "explain": "The larger root is the first cosine.",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5}=\\dfrac{1+\\sqrt5}{4}\\)"
                 }
               ],
               "xp": 1,
@@ -15790,15 +15862,15 @@
                 "paper": "Mathematics Extension 2 HSC Course Assessment Task 4"
               },
               "options": [
-                "\\(4x^2-2x-1=0;\\quad \\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1-\\sqrt{5}}{4}\\)",
-                "\\(4x^2+2x-1=0;\\quad \\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{-1+\\sqrt{5}}{4},\\ \\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{-1-\\sqrt{5}}{4}\\)",
-                "\\(4x^2-2x+1=0;\\quad \\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1-\\sqrt{5}}{4}\\)",
-                "\\(x^2-\\frac{1}{2}x-\\frac{1}{4}=0;\\quad \\cos\\left(\\frac{\\pi}{5}\\right)=\\frac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\frac{3\\pi}{5}\\right)=\\frac{1-\\sqrt{5}}{4}\\)"
+                "\\(4x^2-2x-1=0;\\quad \\cos\\left(\\dfrac{\\pi}{5}\\right)=\\dfrac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1-\\sqrt{5}}{4}\\)",
+                "\\(4x^2+2x-1=0;\\quad \\cos\\left(\\dfrac{\\pi}{5}\\right)=\\dfrac{-1+\\sqrt{5}}{4},\\ \\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{-1-\\sqrt{5}}{4}\\)",
+                "\\(4x^2-2x+1=0;\\quad \\cos\\left(\\dfrac{\\pi}{5}\\right)=\\dfrac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1-\\sqrt{5}}{4}\\)",
+                "\\(x^2-\\dfrac{1}{2}x-\\dfrac{1}{4}=0;\\quad \\cos\\left(\\dfrac{\\pi}{5}\\right)=\\dfrac{1+\\sqrt{5}}{4},\\ \\cos\\left(\\dfrac{3\\pi}{5}\\right)=\\dfrac{1-\\sqrt{5}}{4}\\)"
               ],
               "answer": 0,
               "keyPoints": [
                 {
-                  "text": "Write a quadratic equation with integer coefficients which has roots \\(\\cos\\left(\\frac{\\pi}{5}\\right)\\) and \\(\\cos\\left(\\frac{3\\pi}{5}\\right)\\). Hence find these two values as surds.",
+                  "text": "Write a quadratic equation with integer coefficients which has roots \\(\\cos\\left(\\dfrac{\\pi}{5}\\right)\\) and \\(\\cos\\left(\\dfrac{3\\pi}{5}\\right)\\). Hence find these two values as surds.",
                   "note": "Use the sum and product from the previous part as the roots’ sum and product, then apply the quadratic formula."
                 }
               ]

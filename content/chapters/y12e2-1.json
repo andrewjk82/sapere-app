@@ -1026,19 +1026,27 @@
           "timeLimit": 60,
           "stem": "Which of the following is true for all complex numbers z?",
           "hint": "Write z=x+iy and its conjugate as x−iy; subtract them to isolate the imaginary part.",
-          "solution": "\\(\\operatorname{Im}z=\\frac{z-\\bar z}{2i}\\)",
+          "solution": "\\(\\operatorname{Im}z=\\dfrac{z-\\bar z}{2i}\\)",
           "steps": [
             {
-              "explain": "Let an arbitrary complex number be \\(z=x+iy\\), where \\(x,y\\in\\mathbb R\\). Its conjugate is \\(\\bar z=x-iy\\).",
-              "work": "\\(z-\\bar z=(x+iy)-(x-iy)=2iy.\\)"
+              "explain": "Write z and its conjugate with x and y.",
+              "work": "\\(z=x+iy,\\quad\\bar z=x-iy\\)"
             },
             {
-              "explain": "Divide the difference by \\(2i\\). This removes the factor \\(2i\\) and leaves the imaginary component.",
-              "work": "\\(\\frac{z-\\bar z}{2i}=\\frac{2iy}{2i}=y=\\operatorname{Im}z.\\)"
+              "explain": "Subtract the conjugate from z.",
+              "work": "\\(z-\\bar z=(x+iy)-(x-iy)=2iy\\)"
             },
             {
-              "explain": "The identity holds for every real pair \\((x,y)\\), so option A is the statement true for every complex number.",
-              "work": "\\(\\operatorname{Im}z=\\frac{z-\\bar z}{2i}.\\)"
+              "explain": "Divide the difference by two i.",
+              "work": "\\(\\dfrac{z-\\bar z}{2i}=\\dfrac{2iy}{2i}\\)"
+            },
+            {
+              "explain": "Cancel the common factor.",
+              "work": "\\(=y\\)"
+            },
+            {
+              "explain": "The imaginary part of z is y.",
+              "work": "\\(\\operatorname{Im}z=\\dfrac{z-\\bar z}{2i}\\)"
             }
           ],
           "xp": 1,
@@ -1051,10 +1059,10 @@
             "paper": "Mathematics Extension 2 HSC Course Assessment Task 4"
           },
           "options": [
-            "\\(\\operatorname{Im}z=\\frac{z-\\bar z}{2i}\\)",
-            "\\(\\operatorname{Im}z=\\frac{z+\\bar z}{2}\\)",
-            "\\(\\operatorname{Im}z=\\frac{z-\\bar z}{2}\\)",
-            "\\(\\operatorname{Im}z=\\frac{z+\\bar z}{2i}\\)"
+            "\\(\\operatorname{Im}z=\\dfrac{z-\\bar z}{2i}\\)",
+            "\\(\\operatorname{Im}z=\\dfrac{z+\\bar z}{2}\\)",
+            "\\(\\operatorname{Im}z=\\dfrac{z-\\bar z}{2}\\)",
+            "\\(\\operatorname{Im}z=\\dfrac{z+\\bar z}{2i}\\)"
           ],
           "answer": 0,
           "keyPoints": [
@@ -21974,7 +21982,7 @@
           "type": "multipart",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "In an Argand diagram, the point P represents \\(z_1=3+2i\\), the point Q represents \\(z_2=\\frac{12-5i}{z_1}\\), and O is the origin. The number \\(z_3\\) represents the centre C of the circle passing through P, Q and O.",
+          "stem": "In an Argand diagram, the point P represents \\(z_1=3+2i\\), the point Q represents \\(z_2=\\dfrac{12-5i}{z_1}\\), and O is the origin. The number \\(z_3\\) represents the centre C of the circle passing through P, Q and O.",
           "hint": "Work through the linked parts in order; use each result only where the next part needs it.",
           "xp": 1,
           "meta": {
@@ -21996,16 +22004,24 @@
               "solution": "\\(z_2=2-3i\\)",
               "steps": [
                 {
-                  "explain": "Substitute \\(z_1=3+2i\\), then multiply top and bottom by the conjugate of the denominator so the denominator becomes real.",
-                  "work": "\\(z_2=\\frac{12-5i}{3+2i}\\cdot\\frac{3-2i}{3-2i}=\\frac{(12-5i)(3-2i)}{3^2+2^2}.\\)"
+                  "explain": "Multiply top and bottom by the conjugate.",
+                  "work": "\\(z_{2}=\\dfrac{(12-5i)(3-2i)}{(3+2i)(3-2i)}\\)"
                 },
                 {
-                  "explain": "Expand the numerator, using \\(i^2=-1\\), and simplify the denominator.",
-                  "work": "\\((12-5i)(3-2i)=36-24i-15i+10i^2=26-39i,\\qquad 3^2+2^2=13.\\)"
+                  "explain": "Expand the numerator term by term.",
+                  "work": "\\(36-24i-15i+10i^{2}\\)"
                 },
                 {
-                  "explain": "Divide both real and imaginary parts by 13.",
-                  "work": "\\(z_2=\\frac{26-39i}{13}=2-3i.\\)"
+                  "explain": "Replace i squared with negative one.",
+                  "work": "\\(26-39i\\)"
+                },
+                {
+                  "explain": "The denominator is a sum of two squares.",
+                  "work": "\\(3^{2}+2^{2}=13\\)"
+                },
+                {
+                  "explain": "Divide each part by thirteen.",
+                  "work": "\\(z_{2}=2-3i\\)"
                 }
               ],
               "xp": 1,
@@ -22020,7 +22036,7 @@
               "options": [
                 "\\(2-3i\\)",
                 "\\(2+3i\\)",
-                "\\(\\frac{26}{13}-\\frac{15}{13}i\\)",
+                "\\(\\dfrac{26}{13}-\\dfrac{15}{13}i\\)",
                 "\\(3-2i\\)"
               ],
               "answer": 0,
@@ -22037,21 +22053,29 @@
               "manual": true,
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Show that \\(\\angle POQ=\\frac{\\pi}{2}\\).",
+              "stem": "Show that \\(\\angle POQ=\\dfrac{\\pi}{2}\\).",
               "hint": "Use the complex numbers from the previous part to compare their lengths and their dot product, or show that multiplying one by i gives the other.",
-              "solution": "\\(iz_2=z_1\\), so P and Q lie on perpendicular radii of equal length and \\(\\angle POQ=\\frac{\\pi}{2}\\).",
+              "solution": "\\(iz_2=z_1\\), so P and Q lie on perpendicular radii of equal length and \\(\\angle POQ=\\dfrac{\\pi}{2}\\).",
               "steps": [
                 {
-                  "explain": "From the previous part, \\(z_2=2-3i\\). Multiply by \\(i\\) and use \\(i^2=-1\\).",
-                  "work": "\\(iz_2=i(2-3i)=2i-3i^2=3+2i=z_1.\\)"
+                  "explain": "Multiply z two by i.",
+                  "work": "\\(iz_{2}=i(2-3i)\\)"
                 },
                 {
-                  "explain": "Multiplication by \\(i\\) rotates a complex number anticlockwise by \\(\\frac{\\pi}{2}\\). The modulus does not change, so the vectors OQ and OP have equal lengths.",
-                  "work": "\\(|z_1|=|iz_2|=|z_2|,\\qquad \\arg z_1=\\arg z_2+\\frac{\\pi}{2}.\\)"
+                  "explain": "Simplify using i squared equals negative one.",
+                  "work": "\\(=3+2i=z_{1}\\)"
                 },
                 {
-                  "explain": "Therefore OP and OQ are perpendicular. The requested angle at O is a right angle.",
-                  "work": "\\(\\angle POQ=\\frac{\\pi}{2}=90^\\circ.\\)"
+                  "explain": "Multiplying by i keeps the length unchanged.",
+                  "work": "\\(|z_{1}|=|z_{2}|\\)"
+                },
+                {
+                  "explain": "It also adds a right angle to the argument.",
+                  "work": "\\(\\arg z_{1}=\\arg z_{2}+\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So the angle between the radii is a right angle.",
+                  "work": "\\(\\angle POQ=\\dfrac{\\pi}{2}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -22065,11 +22089,11 @@
               },
               "keyPoints": [
                 {
-                  "text": "Show that \\(\\angle POQ=\\frac{\\pi}{2}\\).",
+                  "text": "Show that \\(\\angle POQ=\\dfrac{\\pi}{2}\\).",
                   "note": "Use the complex numbers from the previous part to compare their lengths and their dot product, or show that multiplying one by i gives the other."
                 }
               ],
-              "answer": "\\(iz_2=z_1\\), so P and Q lie on perpendicular radii of equal length and \\(\\angle POQ=\\frac{\\pi}{2}\\)."
+              "answer": "\\(iz_2=z_1\\), so P and Q lie on perpendicular radii of equal length and \\(\\angle POQ=\\dfrac{\\pi}{2}\\)."
             },
             {
               "id": "caringbah2020-ext2-q11b-iii",
@@ -22078,19 +22102,27 @@
               "timeLimit": 60,
               "stem": "Express \\(z_3\\) in the form \\(a+ib\\), where a and b are real.",
               "hint": "Since the triangle OPQ is right-angled at O, its circumcentre is the midpoint of its hypotenuse PQ.",
-              "solution": "\\(z_3=\\frac{5}{2}-\\frac{1}{2}i\\)",
+              "solution": "\\(z_3=\\dfrac{5}{2}-\\dfrac{1}{2}i\\)",
               "steps": [
                 {
-                  "explain": "The previous part established that triangle OPQ is right-angled at O. In a right triangle, the circumcentre is the midpoint of the hypotenuse PQ.",
-                  "work": "\\(C\\text{ is the midpoint of }PQ.\\)"
+                  "explain": "The angle at O is a right angle.",
+                  "work": "\\(\\angle POQ=90^{\\circ}\\)"
                 },
                 {
-                  "explain": "The complex number for the midpoint of points represented by \\(z_1\\) and \\(z_2\\) is their average.",
-                  "work": "\\(z_3=\\frac{z_1+z_2}{2}.\\)"
+                  "explain": "So PQ is a diameter of the circle.",
+                  "work": "\\(C\\ \\text{is the midpoint of }PQ\\)"
                 },
                 {
-                  "explain": "Substitute both values and combine real and imaginary parts, then divide each by 2.",
-                  "work": "\\(z_3=\\frac{(3+2i)+(2-3i)}{2}=\\frac{5-i}{2}=\\frac{5}{2}-\\frac{1}{2}i\\)"
+                  "explain": "The centre is the average of the two numbers.",
+                  "work": "\\(z_{3}=\\dfrac{z_{1}+z_{2}}{2}\\)"
+                },
+                {
+                  "explain": "Substitute both numbers.",
+                  "work": "\\(z_{3}=\\dfrac{(3+2i)+(2-3i)}{2}\\)"
+                },
+                {
+                  "explain": "Simplify the sum and halve it.",
+                  "work": "\\(\\dfrac52-\\dfrac12i\\)"
                 }
               ],
               "xp": 1,
@@ -22103,10 +22135,10 @@
                 "paper": "Mathematics Extension 2 HSC Course Assessment Task 4"
               },
               "options": [
-                "\\(\\frac{5}{2}-\\frac{1}{2}i\\)",
-                "\\(\\frac{5}{2}+\\frac{1}{2}i\\)",
+                "\\(\\dfrac{5}{2}-\\dfrac{1}{2}i\\)",
+                "\\(\\dfrac{5}{2}+\\dfrac{1}{2}i\\)",
                 "\\(5-i\\)",
-                "\\(\\frac{1}{2}-\\frac{5}{2}i\\)"
+                "\\(\\dfrac{1}{2}-\\dfrac{5}{2}i\\)"
               ],
               "answer": 0,
               "keyPoints": [
@@ -26708,7 +26740,7 @@
           "type": "multipart",
           "difficulty": "hard",
           "timeLimit": 60,
-          "stem": "In the Argand diagram, the points A and B represent \\(z_1\\) and \\(z_2\\), respectively. \\(\\angle AOB=\\frac{\\pi}{2}\\) and \\(OA=OB\\).",
+          "stem": "In the Argand diagram, the points A and B represent \\(z_1\\) and \\(z_2\\), respectively. \\(\\angle AOB=\\dfrac{\\pi}{2}\\) and \\(OA=OB\\).",
           "hint": "Use the right-angle rotation and equal-length information in the diagram. For the two loci, translate each modulus or argument condition into its geometric meaning.",
           "xp": 1,
           "meta": {
@@ -26733,19 +26765,27 @@
               "solution": "\\(z_2=iz_1\\)",
               "steps": [
                 {
-                  "explain": "The equal tick marks show \\(OA=OB\\), so the complex numbers have equal moduli. The marked directed angle from OA to OB is a quarter-turn anticlockwise.",
-                  "work": "\\(|z_2|=|z_1|,\\qquad \\arg z_2=\\arg z_1+\\frac{\\pi}{2}.\\)",
+                  "explain": "A and B are equally far from the origin.",
+                  "work": "\\(|z_{2}|=|z_{1}|\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"50%\" height=\"auto\" viewBox=\"0 0 300 260\"><rect width=\"300\" height=\"260\" fill=\"#fff\"/><line x1=\"18\" y1=\"205\" x2=\"284\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"244\" x2=\"90\" y2=\"18\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"284\" y=\"209\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Re</text><text x=\"94\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Im</text><line x1=\"90\" y1=\"205\" x2=\"162\" y2=\"169\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"205\" x2=\"54\" y2=\"133\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><path d=\"M106 197 A18 18 0 0 0 82 189\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"2\"/><text x=\"99\" y=\"177\" font-family=\"Arial\" font-size=\"10\" fill=\"#c2410c\">90°</text><path d=\"M124 180 L128 194 M69 171 L75 167\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M151 176 Q125 136 79 155\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"2.3\" stroke-dasharray=\"4 3\"/><path d=\"M78 155 L87 152 L84 161 Z\" fill=\"#0ea5e9\"/><text x=\"116\" y=\"143\" font-family=\"Arial\" font-size=\"11\" fill=\"#0369a1\">× i</text><circle cx=\"90\" cy=\"205\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"162\" cy=\"169\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"54\" cy=\"133\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"80\" y=\"224\" font-family=\"Arial\" font-size=\"12\">O</text><text x=\"168\" y=\"171\" font-family=\"Arial\" font-size=\"12\">A</text><text x=\"41\" y=\"129\" font-family=\"Arial\" font-size=\"12\">B</text></svg>"
                   }
                 },
                 {
-                  "explain": "A counterclockwise rotation of \\(\\frac{\\pi}{2}\\) radians multiplies a complex number by \\(e^{\\frac{i\\pi}{2}}=i\\).",
-                  "work": "\\(z_2=|z_1|e^{i\\left(\\arg z_1+\\frac{\\pi}{2}\\right)}=e^{\\frac{i\\pi}{2}}z_1=iz_1\\)"
+                  "explain": "The angle from OA to OB is a right angle.",
+                  "work": "\\(\\arg z_{2}=\\arg z_{1}+\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "This relation has the same modulus and the required direction, so it represents point B in terms of point A.",
-                  "work": "\\(\\boxed{z_2=iz_1}.\\)"
+                  "explain": "Write z two in exponential form.",
+                  "work": "\\(z_{2}=|z_{1}|e^{i(\\arg z_{1}+\\dfrac{\\pi}{2})}\\)"
+                },
+                {
+                  "explain": "Separate out the rotation factor.",
+                  "work": "\\(z_{2}=e^{\\dfrac{\\pi}{2}i}z_{1}\\)"
+                },
+                {
+                  "explain": "This factor equals i.",
+                  "work": "\\(z_{2}=iz_{1}\\)"
                 }
               ],
               "xp": 1,
@@ -26782,19 +26822,27 @@
               "solution": "Draw the perpendicular bisector of AB: a straight line through the midpoint of AB and perpendicular to AB.",
               "steps": [
                 {
-                  "explain": "For a general point P represented by z, the distances from P to A and B are \\(|z-z_1|\\) and \\(|z-z_2|\\).",
-                  "work": "\\(|z-z_1|=|z-z_2|\\quad\\Longrightarrow\\quad PA=PB.\\)"
-                },
-                {
-                  "explain": "The set of points equidistant from A and B is the perpendicular bisector of segment AB. It passes through the midpoint of AB and meets AB at 90 degrees.",
-                  "work": "\\(L_1\\perp AB\\quad\\text{and}\\quad L_1\\text{ passes through the midpoint of }AB.\\)"
-                },
-                {
-                  "explain": "Copy the diagram, mark the midpoint of AB, and draw the perpendicular bisector through it. The purple line is the required locus.",
-                  "work": "\\(L_1=\\text{perpendicular bisector of }AB.\\)",
+                  "explain": "Each modulus gives a distance from a point.",
+                  "work": "\\(PA=|z-z_{1}|,\\quad PB=|z-z_{2}|\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"50%\" height=\"auto\" viewBox=\"0 0 300 260\"><rect width=\"300\" height=\"260\" fill=\"#fff\"/><line x1=\"18\" y1=\"205\" x2=\"284\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"244\" x2=\"90\" y2=\"18\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"284\" y=\"209\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Re</text><text x=\"94\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Im</text><line x1=\"90\" y1=\"205\" x2=\"162\" y2=\"169\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"205\" x2=\"54\" y2=\"133\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><path d=\"M106 197 A18 18 0 0 0 82 189\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"2\"/><text x=\"99\" y=\"177\" font-family=\"Arial\" font-size=\"10\" fill=\"#c2410c\">90°</text><path d=\"M124 180 L128 194 M69 171 L75 167\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"78\" y1=\"241\" x2=\"153\" y2=\"16\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"142\" y=\"50\" font-family=\"Arial\" font-size=\"12\" font-style=\"italic\" fill=\"#7c3aed\">L1</text><circle cx=\"90\" cy=\"205\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"162\" cy=\"169\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"54\" cy=\"133\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"80\" y=\"224\" font-family=\"Arial\" font-size=\"12\">O</text><text x=\"168\" y=\"171\" font-family=\"Arial\" font-size=\"12\">A</text><text x=\"41\" y=\"129\" font-family=\"Arial\" font-size=\"12\">B</text></svg>"
                   }
+                },
+                {
+                  "explain": "Equal distances mean equidistant from A and B.",
+                  "work": "\\(PA=PB\\)"
+                },
+                {
+                  "explain": "The locus is the perpendicular bisector of AB.",
+                  "work": "\\(L_{1}\\perp AB\\)"
+                },
+                {
+                  "explain": "It passes through the midpoint of AB.",
+                  "work": "\\(M=\\dfrac{z_{1}+z_{2}}{2}\\)"
+                },
+                {
+                  "explain": "Draw the line through M at right angles.",
+                  "work": "\\(\\text{straight line}\\)"
                 }
               ],
               "xp": 1,
@@ -26825,19 +26873,27 @@
               "solution": "Draw the ray starting at B in the same direction as OA. The starting point B is excluded because arg(0) is undefined.",
               "steps": [
                 {
-                  "explain": "The difference \\(z-z_2\\) is the vector from B to P, so its argument gives the direction of the ray starting at B.",
-                  "work": "\\(\\arg(z-z_2)=\\arg z_1.\\)"
-                },
-                {
-                  "explain": "The right-hand side is the direction of OA. Therefore the ray from B must be parallel to OA and point in the same direction.",
-                  "work": "\\(L_2\\parallel OA,\\quad\\text{with direction from }B\\text{ matching }O\\to A.\\)"
-                },
-                {
-                  "explain": "Draw that directed ray on the copied diagram. Do not include B itself, since \\(\\arg(0)\\) is undefined. The blue ray is the required locus.",
-                  "work": "\\(L_2=\\text{ray from }B\\text{ parallel to and directed like }OA,\\quad B\\notin L_2.\\)",
+                  "explain": "An argument measures direction from the point.",
+                  "work": "\\(\\arg(z-z_{2})\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"50%\" height=\"auto\" viewBox=\"0 0 300 260\"><rect width=\"300\" height=\"260\" fill=\"#fff\"/><line x1=\"18\" y1=\"205\" x2=\"284\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"244\" x2=\"90\" y2=\"18\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"284\" y=\"209\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Re</text><text x=\"94\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Im</text><line x1=\"90\" y1=\"205\" x2=\"162\" y2=\"169\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"205\" x2=\"54\" y2=\"133\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><path d=\"M106 197 A18 18 0 0 0 82 189\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"2\"/><text x=\"99\" y=\"177\" font-family=\"Arial\" font-size=\"10\" fill=\"#c2410c\">90°</text><path d=\"M124 180 L128 194 M69 171 L75 167\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"78\" y1=\"241\" x2=\"153\" y2=\"16\" stroke=\"#a78bfa\" stroke-width=\"2.4\"/><text x=\"142\" y=\"50\" font-family=\"Arial\" font-size=\"12\" font-style=\"italic\" fill=\"#a78bfa\">L1</text><line x1=\"54\" y1=\"133\" x2=\"201\" y2=\"59.5\" stroke=\"#0ea5e9\" stroke-width=\"2.5\"/><text x=\"184\" y=\"75\" font-family=\"Arial\" font-size=\"12\" font-style=\"italic\" fill=\"#0369a1\">L2</text><circle cx=\"90\" cy=\"205\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"162\" cy=\"169\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"54\" cy=\"133\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"80\" y=\"224\" font-family=\"Arial\" font-size=\"12\">O</text><text x=\"168\" y=\"171\" font-family=\"Arial\" font-size=\"12\">A</text><text x=\"41\" y=\"129\" font-family=\"Arial\" font-size=\"12\">B</text></svg>"
                   }
+                },
+                {
+                  "explain": "It is fixed at the direction of OA.",
+                  "work": "\\(\\arg(z-z_{2})=\\arg z_{1}\\)"
+                },
+                {
+                  "explain": "So the locus is a ray starting at B.",
+                  "work": "\\(L_{2}\\parallel OA\\)"
+                },
+                {
+                  "explain": "Its direction matches that from O to A.",
+                  "work": "\\(\\text{same direction as }OA\\)"
+                },
+                {
+                  "explain": "The point B is excluded as arg zero is undefined.",
+                  "work": "\\(B\\notin L_{2}\\)"
                 }
               ],
               "xp": 1,
@@ -26867,23 +26923,31 @@
               "solution": "\\((1+i)z_1\\)",
               "steps": [
                 {
-                  "explain": "Since L₂ starts at B and points in the direction of z₁, write a general point on it as \\(z=z_2+t z_1\\), where \\(t\\ge0\\). Use \\(z_2=iz_1\\) from the first part.",
-                  "work": "\\(z=(i+t)z_1,\\qquad t\\ge0.\\)"
-                },
-                {
-                  "explain": "For this point to lie on L₁, its distances to A and B must be equal. Factor out the common modulus \\(|z_1|\\), which is nonzero.",
-                  "work": "\\(|z-z_1|=|z-z_2|\\quad\\Longrightarrow\\quad|(t+i-1)z_1|=|tz_1|\\quad\\Longrightarrow\\quad|t-1+i|=t.\\)"
-                },
-                {
-                  "explain": "Square both nonnegative sides and solve for the ray parameter.",
-                  "work": "\\((t-1)^2+1=t^2\\quad\\Longrightarrow\\quad t^2-2t+2=t^2\\quad\\Longrightarrow\\quad t=1.\\)"
-                },
-                {
-                  "explain": "Substitute t=1. The final figure shows the intersection C of the perpendicular bisector L₁ and the directed ray L₂.",
-                  "work": "\\(z=(i+1)z_1=(1+i)z_1.\\)",
+                  "explain": "Points on the ray have this form.",
+                  "work": "\\(z=(i+t)z_{1},\\quad t\\ge0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"50%\" height=\"auto\" viewBox=\"0 0 300 260\"><rect width=\"300\" height=\"260\" fill=\"#fff\"/><line x1=\"18\" y1=\"205\" x2=\"284\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"244\" x2=\"90\" y2=\"18\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"284\" y=\"209\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Re</text><text x=\"94\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#475569\">Im</text><polygon points=\"90,205 162,169 126,97 54,133\" fill=\"#f5f3ff\" fill-opacity=\"0.32\" stroke=\"none\"/><line x1=\"90\" y1=\"205\" x2=\"162\" y2=\"169\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"205\" x2=\"54\" y2=\"133\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><path d=\"M106 197 A18 18 0 0 0 82 189\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"2\"/><text x=\"99\" y=\"177\" font-family=\"Arial\" font-size=\"10\" fill=\"#c2410c\">90°</text><path d=\"M124 180 L128 194 M69 171 L75 167\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"78\" y1=\"241\" x2=\"153\" y2=\"16\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"142\" y=\"50\" font-family=\"Arial\" font-size=\"12\" font-style=\"italic\" fill=\"#7c3aed\">L1</text><line x1=\"54\" y1=\"133\" x2=\"201\" y2=\"59.5\" stroke=\"#0ea5e9\" stroke-width=\"2.5\"/><text x=\"184\" y=\"75\" font-family=\"Arial\" font-size=\"12\" font-style=\"italic\" fill=\"#0369a1\">L2</text><line x1=\"162\" y1=\"169\" x2=\"126\" y2=\"97\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"133\" x2=\"126\" y2=\"97\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"126\" cy=\"97\" r=\"4\" fill=\"#16a34a\"/><text x=\"133\" y=\"113\" font-family=\"Arial\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">C</text><circle cx=\"90\" cy=\"205\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"162\" cy=\"169\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"54\" cy=\"133\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"80\" y=\"224\" font-family=\"Arial\" font-size=\"12\">O</text><text x=\"168\" y=\"171\" font-family=\"Arial\" font-size=\"12\">A</text><text x=\"41\" y=\"129\" font-family=\"Arial\" font-size=\"12\">B</text></svg>"
                   }
+                },
+                {
+                  "explain": "They must also be equidistant from A and B.",
+                  "work": "\\(|z-z_{1}|=|z-z_{2}|\\)"
+                },
+                {
+                  "explain": "Substitute and divide by the modulus of z one.",
+                  "work": "\\(|t-1+i|=|t|\\)"
+                },
+                {
+                  "explain": "Square both sides and expand.",
+                  "work": "\\((t-1)^{2}+1=t^{2}\\)"
+                },
+                {
+                  "explain": "Solve this equation for t.",
+                  "work": "\\(t=1\\)"
+                },
+                {
+                  "explain": "Substitute back to get the point.",
+                  "work": "\\(z=(1+i)z_{1}\\)"
                 }
               ],
               "xp": 1,
