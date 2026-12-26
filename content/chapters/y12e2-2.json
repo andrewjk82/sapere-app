@@ -944,16 +944,24 @@
           "hint": "Read the symbols in order: \\(\\forall\\) means \\\"for all\\\", \\(\\exists\\) means \\\"there exists\\\", \\(\\mathbb{Z}^{+}\\) is the positive integers, \\(\\mathbb{Z}\\) the integers. The ORDER of the quantifiers matters.",
           "steps": [
             {
-              "explain": "\\(\\forall k\\in\\mathbb{Z}^{+}\\) reads \\\"for all positive integers \\(k\\)\\\".",
+              "explain": "Read the first symbol together with the set given.",
               "work": "\\(\\forall k\\in\\mathbb{Z}^{+}\\)"
             },
             {
-              "explain": "\\(\\exists x\\in\\mathbb{Z}\\) reads \\\"there exists an integer \\(x\\)\\\" (\\\"some\\\" integer, at least one).",
+              "explain": "This says for all positive integers called k.",
+              "work": "\\(\\text{for all positive integers }k\\)"
+            },
+            {
+              "explain": "Read the second symbol and its set of numbers.",
               "work": "\\(\\exists x\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "\\\"such that \\(x^{2}+x-k=0\\)\\\" is the condition. Keeping the order (first \\(k\\), then \\(x\\)): \\\"For all positive integers \\(k\\), there exists some integer \\(x\\) such that \\(x^{2}+x-k=0\\).\\\"",
-              "work": "\\(\\forall k\\ \\exists x:\\ x^{2}+x-k=0\\)"
+              "explain": "This says there exists some integer called x.",
+              "work": "\\(\\text{there exists an integer }x\\)"
+            },
+            {
+              "explain": "Join the two phrases with the given equation last.",
+              "work": "\\(x^{2}+x-k=0\\)"
             },
             {
               "explain": "Why not the others: B swaps the order (one \\(x\\) that works for every \\(k\\)); C weakens \\\"for all\\\" to \\\"for some\\\"; D swaps the roles of \\(k\\) and \\(x\\).",
@@ -5992,24 +6000,28 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Remember De Morgan's law when negating \\\"and\\\".",
           "steps": [
             {
-              "explain": "Identify the two parts. \\(P\\): \\\"you’re happy AND you know it\\\". \\(Q\\): \\\"you will clap your hands\\\".",
+              "explain": "Write the statement as an implication between two parts.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). Negate \\(Q\\): \\\"you don’t clap your hands\\\".",
-              "work": "\\(\\neg Q:\\ \\text{you don't clap your hands}\\)"
-            },
-            {
-              "explain": "Negate \\(P\\) using De Morgan's law: the negation of \\\"A and B\\\" is \\\"not A OR not B\\\", so \\(\\neg P\\): \\\"you’re not happy OR you don’t know it\\\".",
-              "work": "\\(\\neg(A\\wedge B)=\\neg A\\vee\\neg B\\)"
-            },
-            {
-              "explain": "Put them together: \\\"If you don’t clap your hands, then you’re either not happy or you don’t know it.\\\"",
+              "explain": "The contrapositive negates both parts and swaps order.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "A is the converse (swap only); B swaps but does not negate \\(Q\\); C negates \\(P\\) as \\\"not happy AND don't know it\\\" (wrong De Morgan).",
-              "work": ""
+              "explain": "Negate the conclusion about clapping your hands first.",
+              "work": "\\(\\neg Q:\\ \\text{you do not clap}\\)"
+            },
+            {
+              "explain": "The first part joins two conditions with and.",
+              "work": "\\(P=A\\wedge B\\)"
+            },
+            {
+              "explain": "Negating an and statement gives an or statement.",
+              "work": "\\(\\neg(A\\wedge B)=\\neg A\\vee\\neg B\\)"
+            },
+            {
+              "explain": "Put the negated parts in the correct order now.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg A\\vee\\neg B\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -6767,24 +6779,28 @@
           "hint": "Write the four integers as \\(k,\\ k+1,\\ k+2,\\ k+3\\). Test the sum algebraically, and for the product think about multiples of 2, 3 and 4 among four consecutive numbers.",
           "steps": [
             {
-              "explain": "Let the integers be \\(k,\\ k+1,\\ k+2,\\ k+3\\). Their sum is",
-              "work": "\\(a+b+c+d=k+(k+1)+(k+2)+(k+3)=4k+6\\)"
+              "explain": "Write four consecutive integers in terms of the first one.",
+              "work": "\\(k,\\ k+1,\\ k+2,\\ k+3\\)"
             },
             {
-              "explain": "\\(4k+6=2(2k+3)\\) is always even, so statement C is always true.",
-              "work": "\\(4k+6=2(2k+3)\\)"
+              "explain": "Add them together and collect the like terms.",
+              "work": "\\(4k+6\\)"
             },
             {
-              "explain": "\\(4k+6=4(k+1)+2\\) leaves remainder 2 when divided by 4, so it is NEVER divisible by 4: statement D is false (so it \\\"may be false\\\").",
+              "explain": "Divide by four and see that a remainder stays.",
               "work": "\\(4k+6=4(k+1)+2\\)"
             },
             {
-              "explain": "Statements A and B are always true: among 4 consecutive integers one is a multiple of 3, and there are two even numbers, one of which is a multiple of 4, so the product has a factor \\(2\\times4=8\\).",
-              "work": "\\(3\\mid abcd,\\qquad 8\\mid abcd\\)"
+              "explain": "So the sum is never divisible by four here.",
+              "work": "\\(4\\nmid4k+6\\)"
             },
             {
-              "explain": "Answer: D is the statement that may be false.",
-              "work": ""
+              "explain": "The other statements hold since factors are guaranteed there.",
+              "work": "\\(3\\mid abcd,\\quad8\\mid abcd\\)"
+            },
+            {
+              "explain": "The sum being divisible by two still holds.",
+              "work": "\\(4k+6=2(2k+3)\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -6821,20 +6837,28 @@
           "hint": "Contradiction: assume the statement is FALSE, i.e. \\(p\\) odd AND an integer \\(x\\) solves the equation. Split into cases (\\(x\\) even, \\(x\\) odd), show the left side is odd in both, so it can never equal 0.",
           "steps": [
             {
-              "explain": "Negate the statement. \\\"If \\(P\\) then \\(Q\\)\\\" is false when \\(P\\) is true and \\(Q\\) is false: assume \\(p\\) is odd AND \\(x^{2}+x-p^{2}=0\\) HAS an integer solution \\(x\\).",
-              "work": "\\(p=2k+1,\\ k\\in\\mathbb{Z}\\ \\Rightarrow\\ p^{2}=4k^{2}+4k+1=2(2k^{2}+2k)+1\\ (\\text{odd})\\)"
+              "explain": "Assume the odd number p and an integer solution exist.",
+              "work": "\\(p=2k+1,\\quad x^{2}+x-p^{2}=0\\)"
             },
             {
-              "explain": "Case I: \\(x\\) even, \\(x=2m\\). Then \\(x^{2}+x=4m^{2}+2m=2(2m^{2}+m)\\) is even, so even \\(-\\) odd \\(=\\) odd.",
-              "work": "\\(x^{2}+x-p^{2}=\\text{even}-\\text{odd}=\\text{odd}\\ne0\\)"
+              "explain": "The square of an odd number is always odd.",
+              "work": "\\(p^{2}=2(2k^{2}+2k)+1\\)"
             },
             {
-              "explain": "Case II: \\(x\\) odd, \\(x=2n+1\\). Then \\(x^{2}+x=4n^{2}+4n+1+2n+1=2(2n^{2}+3n+1)\\) is even (note \\(x(x+1)\\) is always even), so again even \\(-\\) odd \\(=\\) odd.",
+              "explain": "If x is even the first two terms are even.",
+              "work": "\\(x=2m:\\ x^{2}+x=4m^{2}+2m\\)"
+            },
+            {
+              "explain": "If x is odd they are also even too.",
+              "work": "\\(x=2n+1:\\ x^{2}+x=4n^{2}+6n+2\\)"
+            },
+            {
+              "explain": "Even minus odd is odd, which cannot equal zero.",
               "work": "\\(x^{2}+x-p^{2}=\\text{odd}\\ne0\\)"
             },
             {
-              "explain": "Every integer is even or odd, and both cases give a nonzero value, so no integer \\(x\\) satisfies the equation. This contradicts our assumption, so the original statement is true.",
-              "work": "\\(\\therefore\\ p\\text{ odd}\\Rightarrow x^{2}+x-p^{2}=0\\text{ has no integer solution}\\)"
+              "explain": "So no integer can satisfy the equation when p is odd.",
+              "work": "\\(\\text{contradiction}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B assumes the wrong thing (\\(p\\) even); C checks only the case \\(x\\) even; D wrongly claims \\(x^{2}+x\\) is odd (it is always even).",
@@ -15072,16 +15096,24 @@
           "hint": "Start from something that is always true, a square is never negative: \\(\\left(\\sqrt{a}-\\sqrt{b}\\right)^{2}\\ge0\\). Expand and rearrange.",
           "steps": [
             {
-              "explain": "Because \\(a>0\\) and \\(b>0\\), \\(\\sqrt{a}\\) and \\(\\sqrt{b}\\) are real, and the square of any real number is \\(\\ge0\\).",
-              "work": "\\(\\left(\\sqrt{a}-\\sqrt{b}\\right)^{2}\\ge0\\)"
+              "explain": "A square of a real number is never negative.",
+              "work": "\\((\\sqrt a-\\sqrt b)^{2}\\ge0\\)"
             },
             {
-              "explain": "Expand: \\(\\left(\\sqrt{a}\\right)^{2}=a\\), \\(\\left(\\sqrt{b}\\right)^{2}=b\\) and the middle term is \\(-2\\sqrt{a}\\sqrt{b}=-2\\sqrt{ab}\\).",
+              "explain": "Expand this square using the binomial pattern here.",
+              "work": "\\(a-2\\sqrt a\\sqrt b+b\\ge0\\)"
+            },
+            {
+              "explain": "Combine the surds since both numbers are positive.",
               "work": "\\(a-2\\sqrt{ab}+b\\ge0\\)"
             },
             {
-              "explain": "Add \\(2\\sqrt{ab}\\) to both sides.",
-              "work": "\\(a+b\\ge2\\sqrt{ab}\\ \\ \\checkmark\\)"
+              "explain": "Add twice the root to both sides of it.",
+              "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
+            },
+            {
+              "explain": "Equality happens only when the two numbers are equal.",
+              "work": "\\(a=b\\)"
             },
             {
               "explain": "Why not the others: B proves a different inequality (\\(a^{2}+b^{2}\\ge2ab\\)); C quotes the very statement we have to prove (circular); D tests one example, which is not a proof.",
@@ -15122,16 +15154,24 @@
           "hint": "Choose \\(a\\) and \\(b\\) in part (i) so that \\(a+b\\) becomes \\(\\sec^{2}x\\). The identity \\(\\tan^{2}x+1=\\sec^{2}x\\) suggests \\(a=\\tan^{2}x\\), \\(b=1\\). Remember \\(\\sqrt{\\tan^{2}x}=|\\tan x|\\).",
           "steps": [
             {
-              "explain": "We want \\(a+b=\\sec^{2}x\\). Use \\(\\sec^{2}x=\\tan^{2}x+1\\), so take \\(a=\\tan^{2}x\\) and \\(b=1\\) (both positive or non-negative; \\(\\tan^{2}x>0\\) when \\(\\tan x\\ne0\\)).",
-              "work": "\\(a=\\tan^{2}x,\\qquad b=1\\)"
+              "explain": "Choose values so that the sum gives secant squared.",
+              "work": "\\(a=\\tan^{2}x,\\quad b=1\\)"
             },
             {
-              "explain": "Apply \\(a+b\\ge2\\sqrt{ab}\\).",
-              "work": "\\(\\tan^{2}x+1\\ge2\\sqrt{\\tan^{2}x\\times1}=2|\\tan x|\\)"
+              "explain": "Substitute these into the inequality from part one.",
+              "work": "\\(\\tan^{2}x+1\\ge2\\sqrt{\\tan^{2}x}\\)"
             },
             {
-              "explain": "Replace the left side by \\(\\sec^{2}x\\). Finally \\(|\\tan x|\\ge\\tan x\\) (the absolute value is never smaller), so \\(2|\\tan x|\\ge2\\tan x\\).",
-              "work": "\\(\\sec^{2}x\\ge2|\\tan x|\\ge2\\tan x\\ \\ \\checkmark\\)"
+              "explain": "The square root of a square is the modulus.",
+              "work": "\\(\\sqrt{\\tan^{2}x}=|\\tan x|\\)"
+            },
+            {
+              "explain": "Use the Pythagorean identity on the left side.",
+              "work": "\\(\\sec^{2}x\\ge2|\\tan x|\\)"
+            },
+            {
+              "explain": "A modulus is at least the number itself always.",
+              "work": "\\(\\sec^{2}x\\ge2\\tan x\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B gives \\(\\sec^{2}x+1\\), not \\(\\sec^{2}x\\); C does not produce \\(\\sec^{2}x\\) on the left; D produces \\(1\\ge\\sin2x\\), a different inequality.",
@@ -15166,24 +15206,28 @@
           "hint": "Use part (ii) twice (once for \\(\\sec^{2}x\\) and once for \\(\\operatorname{cosec}^{2}x\\) with \\(\\cot x\\)), raise the inequalities to the power \\(n\\), add them, and use part (i) (AM-GM) on \\(\\tan^{n}x+\\cot^{n}x\\). Note \\(\\tan x\\cot x=1\\).",
           "steps": [
             {
-              "explain": "Part (ii) gives \\(\\sec^{2}x\\ge2\\tan x\\). Similarly with \\(a=\\cot^{2}x,\\ b=1\\): \\(\\operatorname{cosec}^{2}x\\ge2\\cot x\\). For \\(x\\in\\left(0,\\dfrac{\\pi}{2}\\right)\\) all these quantities are POSITIVE.",
-              "work": "\\(\\sec^{2}x\\ge2\\tan x,\\qquad\\operatorname{cosec}^{2}x\\ge2\\cot x\\)"
+              "explain": "Apply the previous result for tangent and then cotangent.",
+              "work": "\\(\\sec^{2}x\\ge2\\tan x,\\quad\\mathrm{cosec}^{2}x\\ge2\\cot x\\)"
             },
             {
-              "explain": "Both sides are positive, so we can raise both sides to the power \\(n\\) (the inequality is preserved).",
-              "work": "\\(\\sec^{2n}x\\ge2^{n}\\tan^{n}x,\\qquad\\operatorname{cosec}^{2n}x\\ge2^{n}\\cot^{n}x\\)"
+              "explain": "Raise both positive sides to the power of n.",
+              "work": "\\(\\sec^{2n}x\\ge2^{n}\\tan^{n}x,\\ \\mathrm{cosec}^{2n}x\\ge2^{n}\\cot^{n}x\\)"
             },
             {
-              "explain": "Add the two inequalities and take out the common factor \\(2^{n}\\).",
-              "work": "\\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n}\\left(\\tan^{n}x+\\cot^{n}x\\right)\\)"
+              "explain": "Add the two inequalities together term by term.",
+              "work": "\\(\\ge2^{n}(\\tan^{n}x+\\cot^{n}x)\\)"
             },
             {
-              "explain": "Part (i) with \\(a=\\tan^{n}x,\\ b=\\cot^{n}x\\) (positive): \\(\\tan^{n}x+\\cot^{n}x\\ge2\\sqrt{\\tan^{n}x\\cot^{n}x}\\). Since \\(\\tan x\\cot x=1\\), the product is 1, so the right side is \\(2\\).",
-              "work": "\\(\\tan^{n}x+\\cot^{n}x\\ge2\\sqrt{(\\tan x\\cot x)^{n}}=2\\)"
+              "explain": "Use the mean inequality on these two positive terms.",
+              "work": "\\(\\tan^{n}x+\\cot^{n}x\\ge2\\sqrt{\\tan^{n}x\\cot^{n}x}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n}\\times2=2^{n+1}\\ \\ \\checkmark\\)"
+              "explain": "The product of tangent and cotangent is one.",
+              "work": "\\(=2\\)"
+            },
+            {
+              "explain": "Multiply to reach the required lower bound here.",
+              "work": "\\(\\ge2^{n+1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22742,28 +22786,36 @@
           "hint": "Four parts: (1) BASE CASE \\(n=0\\) (the statement is for \\(n\\ge0\\)); (2) ASSUME true for \\(n=k\\); (3) PROVE for \\(n=k+1\\) using the recursion \\(a_{k+1}=a_{k}+3(k+1)^{2}\\), factorising \\((k+1)\\); (4) CONCLUDE.",
           "steps": [
             {
-              "explain": "Base case. The claim is for ALL \\(n\\ge0\\), so the base case is \\(n=0\\), not \\(n=1\\).",
-              "work": "\\(a_{0}=0,\\qquad\\dfrac{0(0+1)(2\\cdot0+1)}{2}=0\\ \\checkmark\\)"
+              "explain": "Check the first value of n against the formula.",
+              "work": "\\(a_{0}=0=\\dfrac{0\\times1\\times1}{2}\\)"
             },
             {
-              "explain": "Inductive hypothesis: assume the formula is true for \\(n=k\\) (some integer \\(k\\ge0\\)).",
+              "explain": "Assume the formula holds when n equals k here.",
               "work": "\\(a_{k}=\\dfrac{k(k+1)(2k+1)}{2}\\)"
             },
             {
-              "explain": "Goal: show \\(a_{k+1}=\\dfrac{(k+1)(k+2)(2k+3)}{2}\\). Start from the recursive definition and use the hypothesis for \\(a_{k}\\).",
-              "work": "\\(a_{k+1}=a_{k}+3(k+1)^{2}=\\dfrac{k(k+1)(2k+1)}{2}+3(k+1)^{2}\\)"
+              "explain": "Use the recursive rule to find the next term.",
+              "work": "\\(a_{k+1}=a_{k}+3(k+1)^{2}\\)"
             },
             {
-              "explain": "Take out the common factor \\((k+1)\\) and put over a common denominator (\\(3(k+1)^{2}=\\dfrac{6(k+1)^{2}}{2}\\)).",
-              "work": "\\(=\\dfrac{(k+1)\\left[k(2k+1)+6(k+1)\\right]}{2}=\\dfrac{(k+1)\\left(2k^{2}+k+6k+6\\right)}{2}\\)"
+              "explain": "Substitute the assumed expression into this rule now.",
+              "work": "\\(\\dfrac{k(k+1)(2k+1)}{2}+3(k+1)^{2}\\)"
             },
             {
-              "explain": "Factorise \\(2k^{2}+7k+6=(2k+3)(k+2)\\) (check: \\(2k^{2}+4k+3k+6\\)).",
-              "work": "\\(a_{k+1}=\\dfrac{(k+1)(k+2)(2k+3)}{2}=\\dfrac{(k+1)\\left((k+1)+1\\right)\\left(2(k+1)+1\\right)}{2}\\)"
+              "explain": "Take out the common factor from both of terms.",
+              "work": "\\(\\dfrac{(k+1)[k(2k+1)+6(k+1)]}{2}\\)"
             },
             {
-              "explain": "This is the formula with \\(n=k+1\\). Conclusion: true for \\(n=0\\), and if true for \\(k\\) then true for \\(k+1\\), so by mathematical induction true for all integers \\(n\\ge0\\).",
-              "work": "\\(\\therefore\\ a_{n}=\\dfrac{n(n+1)(2n+1)}{2}\\ \\ \\forall n\\ge0\\)"
+              "explain": "Expand the square bracket and then factorise it.",
+              "work": "\\(\\dfrac{(k+1)(2k^{2}+7k+6)}{2}\\)"
+            },
+            {
+              "explain": "This is the formula with k replaced by k plus one.",
+              "work": "\\(\\dfrac{(k+1)(k+2)(2k+3)}{2}\\)"
+            },
+            {
+              "explain": "So the formula is true for all such n.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses the wrong base case (\\(n=0\\) is part of the claim); C never writes the final factorisation, so the result is not shown to match; D assumes the \\(k+1\\) case (circular).",
@@ -22798,31 +22850,35 @@
           "hint": "Base case \\(n=1\\) (the sum starts at 1 term). Assume for \\(n=k\\); for \\(n=k+1\\) ADD the next term \\((k+1)z^{k}\\) to the left side, put everything over \\((1-z)^{2}\\), expand \\((1-z)^{2}=1-2z+z^{2}\\), and simplify to the required form.",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\) (not \\(n=0\\)): LHS is the single term 1. RHS: \\(\\dfrac{1-2z+z^{2}}{(1-z)^{2}}\\).",
-              "work": "\\(\\dfrac{1-(1+1)z^{1}+1\\cdot z^{2}}{(1-z)^{2}}=\\dfrac{(1-z)^{2}}{(1-z)^{2}}=1=\\text{LHS}\\ \\checkmark\\)"
+              "explain": "Check the first case where n equals one here.",
+              "work": "\\(\\dfrac{1-2z+z^{2}}{(1-z)^{2}}=1\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
-              "work": "\\(1+2z+\\cdots+kz^{k-1}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}\\quad(\\ast)\\)"
+              "explain": "Assume the statement is true for some value k.",
+              "work": "\\(S_{k}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}\\)"
             },
             {
-              "explain": "For \\(n=k+1\\) add the next term \\((k+1)z^{k}\\) to the LHS and use \\((\\ast)\\).",
-              "work": "\\(\\text{LHS}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}+(k+1)z^{k}\\)"
+              "explain": "Add the next term of the series to both sides.",
+              "work": "\\(S_{k+1}=S_{k}+(k+1)z^{k}\\)"
             },
             {
-              "explain": "Common denominator \\((1-z)^{2}\\): multiply the extra term by \\((1-z)^{2}=1-2z+z^{2}\\).",
-              "work": "\\(=\\dfrac{1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}\\left(1-2z+z^{2}\\right)}{(1-z)^{2}}\\)"
+              "explain": "Write the new term over the same denominator here.",
+              "work": "\\((k+1)z^{k}=\\dfrac{(k+1)z^{k}(1-2z+z^{2})}{(1-z)^{2}}\\)"
             },
             {
-              "explain": "Expand the last product and cancel the \\(\\pm(k+1)z^{k}\\) terms.",
-              "work": "\\(=\\dfrac{1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}-2(k+1)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}\\)"
+              "explain": "Add the numerators and expand the last product.",
+              "work": "\\(1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}-2(k+1)z^{k+1}+(k+1)z^{k+2}\\)"
             },
             {
-              "explain": "Collect \\(z^{k+1}\\): \\(k-2(k+1)=-(k+2)\\).",
-              "work": "\\(=\\dfrac{1-(k+2)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}=\\text{RHS for }n=k+1\\ \\checkmark\\)"
+              "explain": "Collect like powers to get the next formula.",
+              "work": "\\(\\dfrac{1-(k+2)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}\\)"
             },
             {
-              "explain": "Conclusion: true for \\(n=1\\) and \\(k\\Rightarrow k+1\\), so true for all integers \\(n\\ge1\\) by mathematical induction. Why not the others: B uses the wrong base case; C stops before simplifying; D assumes the \\(k+1\\) case.",
+              "explain": "So the result holds for all positive integers.",
+              "work": "\\(\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the wrong base case; C stops before simplifying; D assumes the \\(k+1\\) case.",
               "work": ""
             }
           ],
@@ -22856,28 +22912,28 @@
           "hint": "Use the formula from (i) with \\(z=\\dfrac{1}{2}\\) to get \\(S=1+\\dfrac{2}{2}+\\dfrac{3}{2^{2}}+\\cdots\\). The target series is NOT \\(S\\): it starts at the second term of \\(S\\) and every term is doubled.",
           "steps": [
             {
-              "explain": "Substitute \\(z=\\dfrac{1}{2}\\) into the left side of (i).",
-              "work": "\\(S=1+2\\left(\\dfrac{1}{2}\\right)+3\\left(\\dfrac{1}{2}\\right)^{2}+\\cdots+n\\left(\\dfrac{1}{2}\\right)^{n-1}=1+\\dfrac{2}{2}+\\dfrac{3}{2^{2}}+\\cdots+\\dfrac{n}{2^{n-1}}\\)"
+              "explain": "Choose the value of z that gives this series.",
+              "work": "\\(z=\\dfrac12\\)"
             },
             {
-              "explain": "Right side with \\(z=\\dfrac{1}{2}\\): \\((1-z)^{2}=\\dfrac{1}{4}\\), so dividing by it multiplies by 4.",
-              "work": "\\(S=4\\left[1-\\dfrac{n+1}{2^{n}}+\\dfrac{n}{2^{n+1}}\\right]=4-\\dfrac{4(n+1)}{2^{n}}+\\dfrac{4n}{2^{n+1}}\\)"
+              "explain": "Substitute it into the formula proven above here.",
+              "work": "\\(S=\\dfrac{1-(n+1)2^{-n}+n2^{-n-1}}{\\dfrac14}\\)"
             },
             {
-              "explain": "Common denominator \\(2^{n+1}\\): \\(\\dfrac{4(n+1)}{2^{n}}=\\dfrac{8(n+1)}{2^{n+1}}\\).",
-              "work": "\\(S=4-\\dfrac{8(n+1)-4n}{2^{n+1}}=4-\\dfrac{4n+8}{2^{n+1}}=4-\\dfrac{n+2}{2^{n-1}}\\)"
+              "explain": "Multiply out the four in the whole numerator.",
+              "work": "\\(S=4-\\dfrac{4(n+1)}{2^{n}}+\\dfrac{4n}{2^{n+1}}\\)"
             },
             {
-              "explain": "The target series starts at \\(\\dfrac{2}{2^{0}}\\) which is the SECOND term of \\(S\\) doubled: each term \\(\\dfrac{k}{2^{k-2}}=2\\cdot\\dfrac{k}{2^{k-1}}\\). So remove the first term (1) from \\(S\\) and double.",
-              "work": "\\(2+\\dfrac{3}{2}+\\cdots+\\dfrac{n}{2^{n-2}}=2(S-1)\\)"
+              "explain": "Put the two fractions over one common denominator.",
+              "work": "\\(S=4-\\dfrac{n+2}{2^{n-1}}\\)"
             },
             {
-              "explain": "Compute.",
-              "work": "\\(2(S-1)=2\\left(3-\\dfrac{n+2}{2^{n-1}}\\right)=6-\\dfrac{n+2}{2^{n-2}}\\ \\ \\checkmark\\)"
+              "explain": "Remove the first term and double the rest.",
+              "work": "\\(2(S-1)\\)"
             },
             {
-              "explain": "Check \\(n=2\\): LHS \\(=2\\); RHS \\(=6-\\dfrac{4}{1}=2\\) ✓. \\(n=3\\): LHS \\(=2+\\dfrac{3}{2}=3.5\\); RHS \\(=6-\\dfrac{5}{2}=3.5\\) ✓. Option C forgets to remove the first term and double; option D forgets to double.",
-              "work": ""
+              "explain": "Simplify this to obtain the required closed form.",
+              "work": "\\(6-\\dfrac{n+2}{2^{n-2}}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
