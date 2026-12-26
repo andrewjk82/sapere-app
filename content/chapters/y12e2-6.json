@@ -4003,7 +4003,7 @@
             },
             {
               "explain": "Put in the limits, using \\(\\tan\\dfrac{\\pi}{4}=1\\) and \\(\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-1\\).",
-              "work": "\\(\\begin{aligned}I=\\left(\\dfrac{\\pi}{2}-1\\right)-\\left(-\\dfrac{\\pi}{2}+1\\right)\\\\ =\\pi-2\\quad\\blacksquare\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}I=\\left(\\dfrac{\\pi}{2}-\\tan\\dfrac{\\pi}{4}\\right)-\\left(-\\dfrac{\\pi}{2}-\\tan\\left(-\\dfrac{\\pi}{4}\\right)\\right)\\\\ =\\left(\\dfrac{\\pi}{2}-1\\right)-\\left(-\\dfrac{\\pi}{2}+1\\right)=\\pi-2\\quad\\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -4049,7 +4049,7 @@
             },
             {
               "explain": "Split the top into two integrals.",
-              "work": "\\(I=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin u}{1+\\sin u}\\,du-\\int_{0}^{\\pi}\\dfrac{u\\sin u}{1+\\sin u}\\,du\\)"
+              "work": "\\(\\begin{aligned}(\\pi-u)\\sin u=\\pi\\sin u-u\\sin u\\\\ I=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin u}{1+\\sin u}\\,du-\\int_{0}^{\\pi}\\dfrac{u\\sin u}{1+\\sin u}\\,du\\end{aligned}\\)"
             },
             {
               "explain": "The second integral is \\(I\\) itself, because the letter used does not matter. The first is the given result \\(\\pi-2\\).",
@@ -27775,7 +27775,7 @@
             },
             {
               "explain": "Since \\(\\sin\\pi=0\\) and \\(\\sin 0=0\\), the bracket vanishes. The integral left is \\(I_{n-2}\\).",
-              "work": "\\(J=-(n-1)\\,I_{n-2}\\)"
+              "work": "\\(\\begin{aligned}\\left[x^{n-1}\\sin x\\right]_{0}^{\\pi}=\\pi^{n-1}\\sin\\pi-0=0\\\\ J=-(n-1)\\,I_{n-2}\\end{aligned}\\)"
             },
             {
               "explain": "Put \\(J\\) back into the line for \\(I_{n}\\).",
@@ -35163,7 +35163,7 @@
             },
             {
               "explain": "Option C: let \\(u=a+b-x\\), so \\(du=-dx\\). When \\(x=2b\\), \\(u=a-b\\), and when \\(x=0\\), \\(u=a+b\\).",
-              "work": "\\(\\int_{2b}^{0}f(a+b-x)\\,dx=-\\int_{a-b}^{a+b}f(u)\\,du\\)"
+              "work": "\\(\\begin{aligned}u=a+b-x,\\quad du=-dx:\\ \\ x=2b\\to u=a-b,\\ \\ x=0\\to u=a+b\\\\ \\int_{2b}^{0}f(a+b-x)\\,dx=-\\int_{a-b}^{a+b}f(u)\\,du\\end{aligned}\\)"
             },
             {
               "explain": "This time the limits already run from \\(a-b\\) to \\(a+b\\), so the minus sign stays. C is the negative of the target.",
@@ -35171,7 +35171,7 @@
             },
             {
               "explain": "Option D: let \\(u=a+b+x\\), so \\(du=dx\\). The limits \\(-2b\\) and \\(0\\) become \\(a-b\\) and \\(a+b\\), so D is equal. Only C is different.",
-              "work": "\\(\\int_{-2b}^{0}f(a+b+x)\\,dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}u=a+b+x,\\quad du=dx:\\ \\ x=-2b\\to u=a-b,\\ \\ x=0\\to u=a+b\\\\ \\int_{-2b}^{0}f(a+b+x)\\,dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",

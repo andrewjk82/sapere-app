@@ -1275,7 +1275,7 @@
             },
             {
               "explain": "Divide by \\(4\\). The answer is positive, so the \\(1\\) kg mass really does move up.",
-              "work": "\\(b=\\dfrac{g}{8}\\)"
+              "work": "\\(b=\\dfrac{g}{2}\\div 4=\\dfrac{g}{8}\\)"
             },
             {
               "explain": "Why not the others: A-type slips: C uses \\(\\dfrac{g}{2}\\) by forgetting the \\(1\\) kg mass in the total \\(4\\); B/D drop \\(\\sin30^{\\circ}\\).",
@@ -20150,11 +20150,11 @@
             },
             {
               "explain": "\\(U\\) is not zero, so divide both sides by \\(U^{2}\\), then cross-multiply.",
-              "work": "\\(\\begin{aligned}\\dfrac{81}{16}\\left(1-U^{4}\\right)=2\\\\ 1-U^{4}=\\dfrac{32}{81}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}81(1-U^{4})=32\\quad(\\text{divide by }U^{2})\\\\ 1-U^{4}=\\dfrac{32}{81}\\end{aligned}\\)"
             },
             {
               "explain": "Solve for \\(U^{4}\\), then take square roots. Speeds are positive.",
-              "work": "\\(\\begin{aligned}U^{4}=\\dfrac{49}{81}\\\\ U^{2}=\\dfrac{7}{9}\\\\ U=\\dfrac{\\sqrt{7}}{3}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}U^{4}=1-\\dfrac{32}{81}=\\dfrac{49}{81}\\\\ U^{2}=\\dfrac{7}{9},\\qquad U=\\dfrac{\\sqrt{7}}{3}\\end{aligned}\\)"
             },
             {
               "explain": "Check that doubling the angle is allowed: \\(2\\alpha\\) must be below \\(90^\\circ\\) to be an inverse tan.",
@@ -23498,7 +23498,7 @@
             },
             {
               "explain": "At the lower limit \\(v=0\\) the two logs cancel.",
-              "work": "\\(t=\\dfrac{1}{2}\\left[\\ln(g+v)-\\ln(g-v)\\right]-\\dfrac{1}{2}(\\ln g-\\ln g)\\)"
+              "work": "\\(\\begin{aligned}\\text{lower limit }v=0:\\ \\dfrac{1}{2}(-\\ln g+\\ln g)=0\\\\ t=\\dfrac{1}{2}\\left[\\ln(g+v)-\\ln(g-v)\\right]\\end{aligned}\\)"
             },
             {
               "explain": "Combine into one logarithm. The speed stays below \\(g\\), so both brackets are positive.",
@@ -23550,11 +23550,11 @@
             },
             {
               "explain": "Terminal velocity is what \\(v\\) approaches after a long time. Divide top and bottom by \\(e^{2t}\\).",
-              "work": "\\(v=g\\left(\\dfrac{1-e^{-2t}}{1+e^{-2t}}\\right)\\)"
+              "work": "\\(\\begin{aligned}\\text{divide top and bottom by }e^{2t}:\\\\ v=g\\left(\\dfrac{1-e^{-2t}}{1+e^{-2t}}\\right)\\end{aligned}\\)"
             },
             {
               "explain": "As \\(t\\to\\infty\\), \\(e^{-2t}\\to 0\\), so the fraction tends to \\(1\\). On the graph the curve levels off at \\(g\\).",
-              "work": "\\(v\\to g\\ \\text{m s}^{-1}\\quad\\blacksquare\\)",
+              "work": "\\(\\begin{aligned}t\\to\\infty:\\ e^{-2t}\\to 0\\\\ v\\to g\\times\\dfrac{1-0}{1+0}=g\\ \\text{m s}^{-1}\\quad\\blacksquare\\end{aligned}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><line x1=\"20.0\" y1=\"190.0\" x2=\"365.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"365.0,190.0 355.9,185.9 355.9,194.1\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"210.0\" x2=\"45.0\" y2=\"15.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"45.0,15.0 40.9,24.1 49.1,24.1\" fill=\"#1e293b\"/><text x=\"360.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">t</text><text x=\"62.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">v</text><line x1=\"45.0\" y1=\"40.0\" x2=\"350.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"30.0\" y=\"45.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">g</text><polyline points=\"45.0,190.0 52.5,175.0 60.0,160.4 67.5,146.3 75.0,133.0 82.5,120.7 90.0,109.4 97.5,99.3 105.0,90.4 112.5,82.6 120.0,75.8 127.5,69.9 135.0,65.0 142.5,60.7 150.0,57.2 157.5,54.2 165.0,51.7 172.5,49.7 180.0,48.0 187.5,46.6 195.0,45.4 202.5,44.4 210.0,43.6 217.5,43.0 225.0,42.4 232.5,42.0 240.0,41.6 247.5,41.3 255.0,41.1 262.5,40.9 270.0,40.7 277.5,40.6 285.0,40.5 292.5,40.4 300.0,40.3 307.5,40.3 315.0,40.2 322.5,40.2 330.0,40.2 337.5,40.1 345.0,40.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>"
               }
@@ -31181,7 +31181,7 @@
             },
             {
               "explain": "Put in both limits, remembering that \\(e^{0}=1\\).",
-              "work": "\\(\\begin{aligned}x=V\\cos\\alpha\\left(-\\dfrac{1}{k}e^{-kt}+\\dfrac{1}{k}\\right)\\\\ =\\dfrac{1}{k}V\\cos\\alpha\\left(1-e^{-kt}\\right)\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}x=\\dfrac{V\\cos\\alpha}{k}\\left(1-e^{-kt}\\right)\\\\ t\\to\\infty:\\ e^{-kt}\\to 0,\\qquad x\\to\\dfrac{V\\cos\\alpha}{k}\\end{aligned}\\)"
             },
             {
               "explain": "Check: at \\(t=0\\) this gives \\(x=0\\), and as \\(t\\) grows the distance levels off at a finite value, which makes sense with resistance.",
@@ -32755,11 +32755,11 @@
             },
             {
               "explain": "Simplify using \\(\\ln 4=2\\ln 2\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{\\ln 2}{2\\ln 2}=\\dfrac{1}{2}\\\\ \\dfrac{1}{2}v^{2}=\\dfrac{1}{2}\\times 4^{-x}+C\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}\\ln 4=2\\ln 2,\\qquad\\dfrac{\\ln 2}{\\ln 4}=\\dfrac{\\ln 2}{2\\ln 2}=\\dfrac{1}{2}\\\\ \\dfrac{1}{2}v^{2}=\\dfrac{1}{2}\\times 4^{-x}+C\\end{aligned}\\)"
             },
             {
               "explain": "Initially the particle is at \\(O\\) with speed \\(1\\), so put \\(x=0\\) and \\(v=1\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{2}=\\dfrac{1}{2}\\times 4^{0}+C\\\\ C=0\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}t=0:\\ x=0,\\ v=1:\\ \\ \\dfrac{1}{2}(1)^{2}=\\dfrac{1}{2}\\times 4^{0}+C\\\\ C=0\\end{aligned}\\)"
             },
             {
               "explain": "Multiply by \\(2\\) and write \\(4^{-x}\\) as a square.",
@@ -32811,7 +32811,7 @@
             },
             {
               "explain": "Multiply both sides by \\(\\ln 2\\) to get \\(2^{x}\\) alone.",
-              "work": "\\(2^{x}=t\\ln 2+1\\)"
+              "work": "\\(\\begin{aligned}\\dfrac{2^{x}}{\\ln 2}=t+\\dfrac{1}{\\ln 2}\\\\ 2^{x}=t\\ln 2+1\\end{aligned}\\)"
             },
             {
               "explain": "Write the right side as one logarithm, using \\(1=\\ln e\\), \\(t\\ln 2=\\ln 2^{t}\\) and \\(\\ln A+\\ln B=\\ln AB\\).",

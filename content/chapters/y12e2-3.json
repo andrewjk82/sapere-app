@@ -1863,7 +1863,7 @@
           "steps": [
             {
               "explain": "We now know all three roots. For \\(z^{3}+bz^{2}+0z+d=0\\), the sum of the roots is \\(-b\\).",
-              "work": "\\((1+3i)+(1-3i)+(-5)=-b\\)"
+              "work": "\\(\\begin{aligned}\\text{sum of roots}=-\\dfrac{b}{1}\\\\ (1+3i)+(1-3i)+(-5)=-b\\end{aligned}\\)"
             },
             {
               "explain": "The imaginary parts cancel.",
@@ -10383,7 +10383,7 @@
             },
             {
               "explain": "The \\(1\\) in front is the \\(k=0\\) term, so the whole left side is a binomial expansion.",
-              "work": "\\(\\begin{aligned}\\text{LHS}=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\\\ =\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}k=0\\ \\text{term is }1\\\\ \\text{LHS}=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}=\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\end{aligned}\\)"
             },
             {
               "explain": "Simplify inside the bracket, using \\(1-\\cos^{2}\\theta=\\sin^{2}\\theta\\).",
@@ -10391,7 +10391,7 @@
             },
             {
               "explain": "Take out a factor of \\(-i\\) so that \\(\\cos\\theta+i\\sin\\theta\\) appears.",
-              "work": "\\(\\sin\\theta-i\\cos\\theta=-i(\\cos\\theta+i\\sin\\theta)\\)"
+              "work": "\\(\\begin{aligned}-i(\\cos\\theta+i\\sin\\theta)=-i\\cos\\theta-i^{2}\\sin\\theta\\\\ =\\sin\\theta-i\\cos\\theta\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "So the bracket is now a product.",
@@ -10453,11 +10453,11 @@
             },
             {
               "explain": "Check the first case with \\(n=1\\) against the original sum.",
-              "work": "\\(\\begin{aligned}S=1-\\cos^{2}\\theta=\\sin^{2}\\theta\\\\ \\sin^{1}\\theta\\,\\sin\\theta=\\sin^{2}\\theta\\ \\checkmark\\end{aligned}\\)"
+              "work": "\\(\\begin{aligned}m=0,\\ n=1:\\ \\ S=1-\\cos\\theta\\cos\\theta=\\sin^{2}\\theta\\\\ \\text{formula: }\\sin^{1}\\theta\\,\\sin\\theta=\\sin^{2}\\theta\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Check the second case with \\(n=2\\) and \\(\\theta=\\dfrac{\\pi}{2}\\).",
-              "work": "\\(S=1,\\qquad -\\sin^{2}\\dfrac{\\pi}{2}\\cos\\pi=1\\ \\checkmark\\)"
+              "work": "\\(\\begin{aligned}n=2,\\ \\theta=\\dfrac{\\pi}{2}:\\ \\ S=1-0+0=1\\\\ -\\sin^{2}\\dfrac{\\pi}{2}\\cos\\pi=-1\\times(-1)=1\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: they swap \\(\\sin\\)/\\(\\cos\\) or drop the sign from \\((-i)^{4m+2}=-1\\).",
